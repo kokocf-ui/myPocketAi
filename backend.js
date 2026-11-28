@@ -4714,7 +4714,10 @@ async function handleBackendRequest(request, env, runtime={}) {
           const extraOverrides={
             ...(roOriginPoint?{origin:{...roOriginPoint,city:roOriginPoint.city||origin,country_code:roOriginPoint.country_code||'RO'}}:{}),
             ...(roDestPoint?{destination:{...roDestPoint,city:roDestPoint.city||destination,country_code:roDestPoint.country_code||'RO'}}:{}),
-            includeGroundDiscovery:false,
+            // Road alternatives are explicitly requested by the passenger test
+            // feedback: coach/train operator discovery runs alongside flights
+            // (bounded 20 s in parallel; honest links, no invented schedules).
+            includeGroundDiscovery:true,
             maxFlightQueries:3,
             flightEnrichLimit:4
           };

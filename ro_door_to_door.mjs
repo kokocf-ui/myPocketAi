@@ -592,6 +592,11 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
   const allowFallback=env?.RO_OSM_URBAN_FALLBACK==='true'||
     (env?.RO_OSM_URBAN_FALLBACK!=='false'&&(typeof env?.RO_URBAN_VPC?.fetch==='function'||Boolean(env?.RO_URBAN_API_URL)));
   if(!allowFallback)return null;
+  // Airport terminals are gated, large facilities: their mapped public-transport
+  // stops sit along the access roads well beyond a 900 m urban ring. Airports
+  // keep the wider 1800 m ring; ordinary stops stay at 900 m.
+  const endpointRadius=pt=>/\b(?:aeroport\w*|airport)\b/i.test(String(pt?.name||pt?.label||''))||pt?.iata?1800:900;
+  const fromRadius=endpointRadius(fromPt),toRadius=endpointRadius(toPt);
 
   const gridKey=[fromPt.latitude.toFixed(3),fromPt.longitude.toFixed(3),
     toPt.latitude.toFixed(3),toPt.longitude.toFixed(3)].join('|');
@@ -606,15 +611,15 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
       // route members and access anchors.
       const f1=`${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)}`;
       const f2=`${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)}`;
-      const stopNodeFilters=(c)=>[
-        `node(around:900,${c})["public_transport"~"stop_position|platform|station"]`,
-        `node(around:900,${c})["highway"="bus_stop"]`,
-        `node(around:900,${c})["railway"~"tram_stop|station|halt|subway_entrance"]`
+      const stopNodeFilters=(c,r)=>[
+        `node(around:${r},${c})["public_transport"~"stop_position|platform|station"]`,
+        `node(around:${r},${c})["highway"="bus_stop"]`,
+        `node(around:${r},${c})["railway"~"tram_stop|station|halt|subway_entrance"]`
       ].join(';');
-      const wayPlatformFilters=(c)=>`way(around:900,${c})["public_transport"~"platform|station"]`;
+      const wayPlatformFilters=(c,r)=>`way(around:${r},${c})["public_transport"~"platform|station"]`;
       const routeSel='["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]';
-      const q=`[out:json][timeout:8];(${stopNodeFilters(f1)};${wayPlatformFilters(f1)};)->.starts;`+
-        `(${stopNodeFilters(f2)};${wayPlatformFilters(f2)};)->.ends;`+
+      const q=`[out:json][timeout:8];(${stopNodeFilters(f1,fromRadius)};${wayPlatformFilters(f1,fromRadius)};)->.starts;`+
+        `(${stopNodeFilters(f2,toRadius)};${wayPlatformFilters(f2,toRadius)};)->.ends;`+
         `(rel(bn.starts)${routeSel};rel(bw.starts)${routeSel};)->.r1;`+
         `(rel(bn.ends)${routeSel};rel(bw.ends)${routeSel};)->.r2;`+
         `(.r1;.r2;)->.allr;node(r.allr)->.rnodes;`+
@@ -715,11 +720,11 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
         for(let i=0;i<r.stops.length-1;i++){
           const aNode=r.stops[i];
           const dA=pointDistanceMeters(fromPt,{latitude:aNode.lat,longitude:aNode.lon});
-          if(dA>900)continue;
+          if(dA>fromRadius)continue;
           for(let k=i+1;k<r.stops.length;k++){
             const bNode=r.stops[k];
             const dB=pointDistanceMeters(toPt,{latitude:bNode.lat,longitude:bNode.lon});
-            if(dB>900)continue;
+            if(dB>toRadius)continue;
             if(pointDistanceMeters({latitude:aNode.lat,longitude:aNode.lon},{latitude:bNode.lat,longitude:bNode.lon})<450)continue;
             const score=dA+dB+(k-i)*14+modeBonusOf(r.mode);
             if(!best||score<best.score){
@@ -740,9 +745,9 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
           for(let idx=0;idx<r.stops.length;idx++){
             const pt={latitude:r.stops[idx].lat,longitude:r.stops[idx].lon};
             const dO=pointDistanceMeters(fromPt,pt);
-            if(dO<=900&&dO<bestOriginD&&idx<r.stops.length-1){bestOriginD=dO;bestOriginIdx=idx;}
+            if(dO<=fromRadius&&dO<bestOriginD&&idx<r.stops.length-1){bestOriginD=dO;bestOriginIdx=idx;}
             const dD=pointDistanceMeters(toPt,pt);
-            if(dD<=900&&dD<bestDestD&&idx>0){bestDestD=dD;bestDestIdx=idx;}
+            if(dD<=toRadius&&dD<bestDestD&&idx>0){bestDestD=dD;bestDestIdx=idx;}
           }
           if(bestOriginIdx>=0)originCandidates.push({r,iA:bestOriginIdx,dA:bestOriginD});
           if(bestDestIdx>=0)destCandidates.push({r,kB:bestDestIdx,dB:bestDestD});
