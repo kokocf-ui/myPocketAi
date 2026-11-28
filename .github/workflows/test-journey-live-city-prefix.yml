@@ -98,6 +98,59 @@ jobs:
           }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
+          // Airport ground-connection diagnostics: reuse the exact endpoint the
+          // app calls when the user opens a flight card. Statuses reveal why
+          // access/egress legs stay unverified on the device.
+          const connBody={
+            userInitiated:true,
+            flight:{legs:[{from:'OMR',to:'OTP',startLocal:'2026-11-30T19:25',endLocal:'2026-11-30T20:45'}],
+              airline:'TAROM',flightNumber:'RO 628'},
+            origin:{latitude:47.03588,longitude:21.94552,label:'Strada Nufărului 1, Oradea, Romania',country_code:'RO'},
+            destination:{latitude:44.4519,longitude:26.0478,label:'Calea Crângași 3, Bucharest, Romania',country_code:'RO'}
+          };
+          const connRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify(connBody),signal:AbortSignal.timeout(55000)});
+          const conn=await connRes.json().catch(()=>({}));
+          const connBlob=JSON.stringify({http:connRes.status,status:conn.status,complete:conn.completeDoorToDoor,
+            accessLegs:Array.isArray(conn.accessJourney?.legs)?conn.accessJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
+            egressLegs:Array.isArray(conn.egressJourney?.legs)?conn.egressJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
+            connStatus:conn.connection_status||null,regional:conn.onward_status||conn.regional_status||null,
+            keys:Object.keys(conn).slice(0,20)}).slice(0,3600);
+          console.log('::error title=connA::'+connBlob.slice(0,1800));
+          console.log('::error title=connB::'+connBlob.slice(1800,3600));
+
+          // Rail door-to-door leg composition: Nufărului 1 Oradea -> Calea Crângași 3 Bucharest.
+          const [railOrig,railDest]=await Promise.all([
+            fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:'Strada Nufărului 1, Oradea'}}),signal:AbortSignal.timeout(25000)}),
+            fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:'Calea Crângași 3, București'}}),signal:AbortSignal.timeout(25000)})
+          ]);
+          const railOrigCand=((await railOrig.json().catch(()=>({}))).candidates||[])[0];
+          const railDestCand=((await railDest.json().catch(()=>({}))).candidates||[])[0];
+          if(railOrigCand&&railDestCand){
+            const railRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({
+                message:'Transport mixt de la '+railOrigCand.label+' până la '+railDestCand.label,
+                language:'ro',module:'maps',history:[],
+                location_requested:true,location:railOrigCand,coordinates:railOrigCand,
+                journey_origin:railOrigCand,transit_destination:railDestCand,
+                transit_query:railDestCand.label,mixed_journey:true,mixed_composition:true,
+                transit_preference:'all'
+              }),signal:AbortSignal.timeout(55000)});
+            const railData=await railRes.json().catch(()=>({}));
+            const firstJourney=(Array.isArray(railData.transit)?railData.transit:[])[0]||{};
+            const railBlob=JSON.stringify({http:railRes.status,transitCount:(railData.transit||[]).length,
+              surface:(railData.scheduled_surface_options||[]).length,
+              operators:(railData.operator_options||[]).length,operatorStatus:railData.operator_discovery_status||null,
+              j:{provider:firstJourney.provider,start:firstJourney.startDateTime,
+                legs:(firstJourney.legs||[]).slice(0,7).map(l=>[String(l.mode).slice(0,8),String(l.from||'').slice(0,26),String(l.to||'').slice(0,26),String((l.lineNames||[])[0]||'').slice(0,16)])}}).slice(0,3600);
+            console.log('::error title=railA::'+railBlob.slice(0,1800));
+            console.log('::error title=railB::'+railBlob.slice(1800,3600));
+          }else{
+            console.log('::error title=railSkip::'+JSON.stringify({railOrigCand,railDestCand}).slice(0,300));
+          }
+
           // Live regression checks for bare multi-city POI, station deduplication, and London Victoria Station
           const ukGps={latitude:51.4775,longitude:0.3007};
           const museumRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
