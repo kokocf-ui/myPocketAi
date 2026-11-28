@@ -22257,9 +22257,11 @@ function renderMixedUnifiedResults(data,choice){
   host.append(groundNote);
  }
  if(surfaceOptions.length)appendMixedScheduledSurfaceCards(host,surfaceOptions,choice);
+ // Passenger-requested presentation: flight alternatives sit in the SAME options
+ // field, directly under the train/coach cards, not in a detached section below.
+ if(flights.length)appendMixedAirCandidateCards(host,flights,choice);
  if(connections.length)appendMixedGroundConnectionCards(host,connections,choice);
  if(providers.length)appendMixedGroundOperatorCards(host,providers,choice);
- if(flights.length)appendMixedAirCandidateCards(host,flights,choice);
  const nearby=data?.flight_airport_candidates;
  if(nearby){
   const group=document.createElement('section');group.className='mixed-airport-coverage';

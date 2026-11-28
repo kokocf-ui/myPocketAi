@@ -60,10 +60,13 @@ assert.equal(shown,1);
 assert.equal(body.children.filter(e=>e.className.includes('mixed-unified-section-title')).length,2);
 let cards=body.children.filter(e=>e.className.includes('mixed-unverified-candidate'));
 assert.equal(cards.length,2);
-assert.equal(cards[0].children[1].textContent,'🚌');
-assert.equal(cards[1].children[1].textContent,'✈️');
+// Flight alternatives now render in the SAME options field, directly under the
+// train/coach cards, before the ground-connection cards.
+assert.equal(cards[0].children[1].textContent,'✈️');
+assert.equal(cards[1].children[1].textContent,'🚌');
 
-cards[0].onclick();
+// The coach card now sits AFTER the flight card in the unified options field.
+cards[1].onclick();
 assert.equal(body.children[0].className,'quick-navigation-toolbar transit-detail-toolbar','Back stays pinned inside results and supports native Back');
 assert.equal(body.children[0].children[0].tag,'button');
 const link=body.children.find(e=>e.tag==='a');
@@ -74,7 +77,7 @@ assert.ok(body.children.some(e=>e.className==='mixed-unverified-egress-leg'));
 body.children[0].children[0].onclick();
 assert.equal(shown,2);
 cards=body.children.filter(e=>e.className.includes('mixed-unverified-candidate'));
-cards[1].onclick();
+cards[0].onclick();
 assert.equal(selectedFlights,1,'Tap opens PRECOMPUTED itinerary directly');
 assert.ok(body.children.some(e=>e.className==='mixed-selected-itinerary'));
 assert.ok(!body.children.some(e=>e.textContent==='Actualizează legăturile terestre'));
@@ -90,8 +93,10 @@ const combined={...data,ground_connections:[{
 api.renderMixedUnifiedResults(combined,choice);
 cards=body.children.filter(e=>e.className.includes('mixed-unverified-candidate'));
 assert.equal(cards.length,3);
-assert.equal(cards[0].children[1].textContent,'🚆 → 🚌');
-cards[0].onclick();
+// Unified field order after relocation: flight card, ground-connection card,
+// then the scheduled transit option card.
+assert.equal(cards[1].children[1].textContent,'🚆 → 🚌');
+cards[1].onclick();
 const sources=body.children.filter(e=>e.tag==='section'&&e.children.some(c=>c.tag==='a'));
 assert.equal(sources.length,2,'Both operator links remain available');
 assert.equal(sources[0].children[1].href,'https://www.eurostar.com/uk-en/train/london-to-brussels');
