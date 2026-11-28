@@ -2116,7 +2116,10 @@ async function handleBackendRequest(request, env, runtime={}) {
         const extraTexts=new Set();
         if(raw!==selected)extraTexts.add(raw);
         if(isRoLikeAddr&&!TRAVEL_STREET_WORDS.test(raw))extraTexts.add('Strada '+raw);
-        if(isSquare&&parsed.locality)extraTexts.add([streetOnly,parsed.locality].join(', '));
+        if((isSquare||(isRoLikeAddr&&!partialLocality))&&parsed.locality&&streetOnly){
+          const prefixedStreet=isRoLikeAddr&&!TRAVEL_STREET_WORDS.test(streetOnly)?'Strada '+streetOnly:streetOnly;
+          extraTexts.add([prefixedStreet,parsed.locality].join(', '));
+        }
         for(const extraText of extraTexts){
           if(!extraText)continue;
           promises.push((async()=>{
@@ -2183,13 +2186,14 @@ async function handleBackendRequest(request, env, runtime={}) {
           }
           const lat=Number(p.lat),lon=Number(p.lon);
           if(norm(p.city)==='oradea'&&Number.isFinite(lat)&&Number.isFinite(lon)){
-            if(lat>=46.960&&lat<=47.0175&&lon>=21.945&&lon<=22.035)return 'Sânmartin';
-            if(lat>=47.005&&lat<=47.048&&lon>=21.815&&lon<=21.895)return 'Sântandrei';
-            if(lat>=46.940&&lat<47.005&&lon>=21.840&&lon<21.945)return 'Nojorid';
-            if(lat>=47.095&&lat<=47.145&&lon>=21.780&&lon<=21.855)return 'Borș';
-            if(lat>=47.020&&lat<=47.068&&lon>=22.005&&lon<=22.090)return 'Oșorhei';
-            if(lat>=47.088&&lat<=47.150&&lon>=21.955&&lon<=22.050)return 'Paleu';
-            if(lat>47.125&&lat<=47.185&&lon>=21.880&&lon<=21.955)return 'Biharia';
+            if((lat>=47.068&&lat<47.095&&lon<21.885)||(lat>=47.068&&lat<47.095&&lon<21.868))return 'Sântion';
+            if((lat>=47.095&&lat<=47.155&&lon<21.885)||lon<21.855&&lat>=47.090)return 'Borș';
+            if(lat>=47.005&&lat<47.068&&lon<21.890)return 'Sântandrei';
+            if((lat>=46.935&&lat<47.005&&lon>=21.820&&lon<21.945)||(lat>=47.005&&lat<47.018&&lon>=21.850&&lon<21.938))return 'Nojorid';
+            if(lat>=46.955&&lat<=47.0235&&lon>=21.938&&lon<=22.045)return 'Sânmartin';
+            if(lat>=47.018&&lat<=47.082&&lon>22.004&&lon<=22.100)return 'Oșorhei';
+            if(lat>47.086&&lat<=47.155&&lon>=21.950&&lon<=22.060)return 'Paleu';
+            if(lat>47.115&&lat<=47.190&&lon>=21.868&&lon<21.960)return 'Biharia';
           }
         }
         return String(p.city||(isSupraLocalLocality(p.municipality)?'':p.municipality)||'').trim();
@@ -2197,6 +2201,22 @@ async function handleBackendRequest(request, env, runtime={}) {
       const canonSettle=value=>{
         const n=normalizeGeoName(value);
         return ({bucharest:'bucuresti',bukarest:'bucuresti'})[n]||n;
+      };
+      const normStreetCore=value=>normalizeGeoName(value)
+        .replace(/^(?:strada|str|ulica|calle|via|rue)\s+/i,'')
+        .trim();
+      const queryHasExplicitPostcode=/\b(?:[a-z]{1,2}\d[a-z\d]?\s*\d[a-z]{2}|\d{5,6})\b/i.test(raw);
+      const stripRoFallbackPostcode=(labelText,pcText,ccText)=>{
+        const ccUp=String(ccText||'').toUpperCase();
+        const pcTrim=String(pcText||'').trim();
+        if(queryHasExplicitPostcode||ccUp!=='RO')return {label:labelText,postcode:pcTrim};
+        const cleanLbl=String(labelText||'')
+          .replace(/,\s*\b\d{2}0100\b(?=\s*,|$)/g,'')
+          .replace(/\b\d{2}0100\s+/g,'')
+          .replace(/\s{2,}/g,' ')
+          .replace(/,\s*,/g,',')
+          .trim();
+        return {label:cleanLbl,postcode:/^\d{2}0100$/.test(pcTrim)?'':pcTrim};
       };
       const matchesVerifiedPlace=p=>{
         const settlement=specificLocality(p);
@@ -2232,7 +2252,9 @@ async function handleBackendRequest(request, env, runtime={}) {
         return travelPlaceCandidateMatches(parsed.name,p);
       };
       const streetRefAnchors=[];
+      let hadContradictedExactHouse=false;
       const requestedStreetName=parsed.kind==='address'?parsed.name.replace(/^\d+[a-z]?(?:[-/]\d+)?\s+/i,'').trim():'';
+      const reqStreetCore=requestedStreetName?normStreetCore(requestedStreetName):'';
       const isSquareAddress=parsed.kind==='address'&&/\b(?:piața|piata|p-ța|p-ta|square|plaza|platz|place|piazza)\b/iu.test(requestedStreetName);
       const collectVerified=answersToCollect=>{
        for(const answer of answersToCollect){
@@ -2242,27 +2264,33 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||Math.abs(latitude)>90||Math.abs(longitude)>180)continue;
           if(nationalCountry&&String(p.country_code||'').toUpperCase()!==nationalCountry)continue;
           const settlement=specificLocality(p);
-          if(isSquareAddress&&requestedStreetName&&settlement){
+          const claimedCity=String(p.city||'').trim();
+          const cityContradicted=Boolean(settlement&&claimedCity&&canonSettle(settlement)!==canonSettle(claimedCity));
+          if(parsed.kind==='address'&&reqStreetCore&&settlement){
             const streetCandidate=String(p.street||(/^(?:street|square)$/i.test(String(p.result_type||''))?p.name:'')||'');
-            if(streetCandidate&&normalizeGeoName(streetCandidate)===normalizeGeoName(requestedStreetName)){
+            if(streetCandidate&&normStreetCore(streetCandidate)===reqStreetCore){
               streetRefAnchors.push({
                 latitude,longitude,city:canonSettle(settlement),
-                isStreetFeature:/^(?:street|square)$/i.test(String(p.result_type||''))&&!p.housenumber
+                isStreetFeature:/^(?:street|square)$/i.test(String(p.result_type||''))&&!p.housenumber,
+                raw:p,settlement
               });
+              if(num&&cityContradicted&&houseNumberMatches(p.housenumber,num)){
+                hadContradictedExactHouse=true;
+              }
             }
           }
           // A requested house number requires a provider-confirmed matching number
           // (exact or verified range such as 1-3 on the same building).
           if(num&&!houseNumberMatches(p.housenumber,num))continue;
           if(!matchesVerifiedPlace(p))continue;
-          const claimedCity=String(p.city||'').trim();
-          const cityContradicted=Boolean(settlement&&claimedCity&&canonSettle(settlement)!==canonSettle(claimedCity));
           const streetLine=[p.street,p.housenumber].filter(Boolean).join(' ').trim();
           const namePrefix=p.name&&norm(p.name)!==norm(streetLine)&&norm(p.name)!==norm(p.street||'')?String(p.name).trim():'';
           const rawLabel=cityContradicted
             ?[namePrefix,streetLine||p.address_line1,settlement,p.country].filter(Boolean).join(', ')
             :String(p.formatted||[p.name,p.housenumber,p.street,settlement||p.city,p.country].filter(Boolean).join(', '));
-          const label=String(rawLabel).trim().slice(0,240);
+          const ccUp=String(p.country_code||'').toUpperCase().slice(0,2);
+          const cleanedPc=stripRoFallbackPostcode(rawLabel,cityContradicted?'':p.postcode,ccUp);
+          const label=String(cleanedPc.label).trim().slice(0,240);
           if(!label)continue;
           const key=latitude.toFixed(5)+'|'+longitude.toFixed(5)+'|'+norm(label);
           if(seen.has(key))continue;
@@ -2270,85 +2298,93 @@ async function handleBackendRequest(request, env, runtime={}) {
           const isTransitCat=Array.isArray(p.categories)&&
             p.categories.some(c=>/public_transport|railway|train|subway|metro/.test(String(c)));
           candidates.push({label,latitude,longitude,city:settlement.slice(0,100),
-            country_code:String(p.country_code||'').toUpperCase().slice(0,2),
+            country_code:ccUp,
             street:String(p.street||'').slice(0,120),house_number:String(p.housenumber||'').slice(0,20),
             suburb:String(p.suburb||p.district||'').slice(0,80),
             kind:String(isTransitCat?'public_transport':(p.result_type||'place')).slice(0,30),source:p.source||'Geoapify',
             stop_id:String(p.stop_id||''),_name:String(p.name||p.brand||'').slice(0,160),
-            _postcode:cityContradicted?'':String(p.postcode||'').slice(0,20),
+            _postcode:String(cleanedPc.postcode||'').slice(0,20),
             _categories:Array.isArray(p.categories)?p.categories.slice(0,12):[]});
         }
        }
       };
       collectVerified(answers);
-      // Filter mistagged OSM building outliers on squares (e.g. a building 650 m away
-      // on Strada Tudor Vladimirescu tagged addr:street="Piața Unirii", addr:housenumber="1").
-      if(isSquareAddress&&num&&candidates.length&&streetRefAnchors.length){
-        const filteredSquareCandidates=candidates.filter(cand=>{
+      // Filter mistagged OSM building outliers on squares (<=420 m) and urban streets (<=2800 m
+      // from the verified urban street feature in the same city).
+      if(parsed.kind==='address'&&num&&candidates.length&&streetRefAnchors.length){
+        const maxCorridorM=isSquareAddress?420:2800;
+        const filteredCorridorCandidates=candidates.filter(cand=>{
           const sameCityRefs=streetRefAnchors.filter(r=>r.city===canonSettle(cand.city));
-          const explicitSquareRefs=sameCityRefs.filter(r=>r.isStreetFeature);
-          const clusterRefs=explicitSquareRefs.length?explicitSquareRefs:
-            sameCityRefs.filter(r=>sameCityRefs.filter(o=>o!==r&&routeGeoDistance(r,o)<=300).length>=1);
+          const explicitRefs=sameCityRefs.filter(r=>r.isStreetFeature);
+          const clusterRefs=explicitRefs.length?explicitRefs:
+            (isSquareAddress?sameCityRefs.filter(r=>sameCityRefs.filter(o=>o!==r&&routeGeoDistance(r,o)<=300).length>=1):[]);
           if(!clusterRefs.length)return true;
           const minDist=Math.min(...clusterRefs.map(r=>routeGeoDistance(cand,r)));
-          return minDist<=420;
+          return minDist<=maxCorridorM;
         });
-        if(filteredSquareCandidates.length){
+        if(filteredCorridorCandidates.length){
           candidates.length=0;
-          candidates.push(...filteredSquareCandidates);
-        }else if(streetRefAnchors.some(r=>r.isStreetFeature)){
-          const sqRef=streetRefAnchors.find(r=>r.isStreetFeature);
-          const nearSquare=[];
-          for(const answer of answers){
-            if(answer.status!=='fulfilled')continue;
-            for(const p of answer.value){
-              const lat=Number(p.lat),lon=Number(p.lon);
-              if(!Number.isFinite(lat)||!Number.isFinite(lon))continue;
-              if(routeGeoDistance(sqRef,{latitude:lat,longitude:lon})>260)continue;
-              const sc=String(p.street||p.name||'');
-              if(normalizeGeoName(sc)!==normalizeGeoName(requestedStreetName))continue;
-              if(p.housenumber&&new RegExp('^'+num.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:[a-z]|\\s*[-/]\\s*\\d+)?$','i').test(String(p.housenumber).trim())){
-                nearSquare.push(p);
-              }
+          candidates.push(...filteredCorridorCandidates);
+        }else if(isSquareAddress&&streetRefAnchors.some(r=>r.isStreetFeature)){
+          candidates.length=0;
+        }
+      }
+      // When exact bare house number is absent in the requested city because apartment blocks
+      // use sub-letters (e.g. 1A, 1B at Strada Nufărului 1, Oradea) or a suburban homonym
+      // drowned out the urban street, recover from verified same-city apartment blocks or
+      // the verified urban street feature (never substituting unrelated numbers like 99).
+      if(parsed.kind==='address'&&num&&!candidates.length&&reqStreetCore){
+        const wantedCityNorm=parsed.locality&&!partialLocality?canonSettle(parsed.locality):'';
+        const subRx=new RegExp('^'+num.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:[a-d]|\\s*[-/,]\\s*\\d+[a-z]?|\\s+bl\\.?)(?:\\b|$)','i');
+        const cityStreetRefs=streetRefAnchors.filter(r=>r.isStreetFeature&&(!wantedCityNorm||r.city===wantedCityNorm));
+        const subMatches=[];
+        for(const answer of answers){
+          if(answer.status!=='fulfilled')continue;
+          for(const p of answer.value){
+            const lat=Number(p.lat),lon=Number(p.lon);
+            if(!Number.isFinite(lat)||!Number.isFinite(lon))continue;
+            if(nationalCountry&&String(p.country_code||'').toUpperCase()!==nationalCountry)continue;
+            const settlement=specificLocality(p);
+            if(!settlement)continue;
+            if(wantedCityNorm&&canonSettle(settlement)!==wantedCityNorm)continue;
+            if(partialLocality&&!canonSettle(settlement).startsWith(canonSettle(partialLocality)))continue;
+            const sc=String(p.street||p.name||'');
+            if(!sc||normStreetCore(sc)!==reqStreetCore)continue;
+            if(!p.housenumber||!subRx.test(String(p.housenumber).trim()))continue;
+            if(cityStreetRefs.length){
+              const minD=Math.min(...cityStreetRefs.map(r=>routeGeoDistance(r,{latitude:lat,longitude:lon})));
+              if(minD>(isSquareAddress?260:2800))continue;
             }
+            subMatches.push({p,settlement,lat,lon});
           }
-          if(nearSquare.length){
-            candidates.length=0;
-            for(const p of nearSquare){
-              const settlement=specificLocality(p);
-              const label=String(p.formatted||[p.street,p.housenumber,settlement,p.country].filter(Boolean).join(', ')).trim().slice(0,240);
-              candidates.push({label,latitude:Number(p.lat),longitude:Number(p.lon),city:settlement.slice(0,100),
-                country_code:String(p.country_code||'').toUpperCase().slice(0,2),
-                street:String(p.street||'').slice(0,120),house_number:String(p.housenumber||'').slice(0,20),
-                suburb:String(p.suburb||p.district||'').slice(0,80),
-                kind:String(p.result_type||'building').slice(0,30),source:p.source||'Geoapify',
-                stop_id:'',_name:String(p.name||'').slice(0,160),_postcode:String(p.postcode||'').slice(0,20),_categories:[]});
-            }
-          }else{
-            for(const answer of answers){
-              if(answer.status!=='fulfilled')continue;
-              for(const p of answer.value){
-                const lat=Number(p.lat),lon=Number(p.lon);
-                if(!Number.isFinite(lat)||!Number.isFinite(lon))continue;
-                if(/^(?:street|square)$/i.test(String(p.result_type||''))&&!p.housenumber&&
-                   normalizeGeoName(p.street||p.name||'')===normalizeGeoName(requestedStreetName)&&
-                   routeGeoDistance(sqRef,{latitude:lat,longitude:lon})<=80){
-                  const settlement=specificLocality(p);
-                  const sqName=String(p.street||p.name||requestedStreetName).trim();
-                  const label=[sqName+' '+num,settlement,p.country||'Romania'].filter(Boolean).join(', ');
-                  candidates.length=0;
-                  candidates.push({label,latitude:lat,longitude:lon,city:settlement.slice(0,100),
-                    country_code:String(p.country_code||'').toUpperCase().slice(0,2),
-                    street:sqName.slice(0,120),house_number:String(num).slice(0,20),
-                    suburb:String(p.suburb||p.district||'').slice(0,80),
-                    kind:'building',source:p.source||'Geoapify',
-                    stop_id:'',_name:'',_postcode:String(p.postcode||'').slice(0,20),_categories:[]});
-                  break;
-                }
-              }
-              if(candidates.length===1&&routeGeoDistance(candidates[0],sqRef)<=80)break;
-            }
+        }
+        if(subMatches.length){
+          for(const {p,settlement,lat,lon} of subMatches){
+            const ccUp=String(p.country_code||'').toUpperCase().slice(0,2);
+            const rawLbl=String(p.formatted||[p.street,p.housenumber,settlement,p.country].filter(Boolean).join(', ')).trim();
+            const cleanedPc=stripRoFallbackPostcode(rawLbl,p.postcode,ccUp);
+            const key=lat.toFixed(5)+'|'+lon.toFixed(5)+'|'+norm(cleanedPc.label);
+            if(seen.has(key))continue;
+            seen.add(key);
+            candidates.push({label:String(cleanedPc.label).slice(0,240),latitude:lat,longitude:lon,
+              city:settlement.slice(0,100),country_code:ccUp,
+              street:String(p.street||'').slice(0,120),house_number:String(p.housenumber||'').slice(0,20),
+              suburb:String(p.suburb||p.district||'').slice(0,80),
+              kind:String(p.result_type||'building').slice(0,30),source:p.source||'Geoapify',
+              stop_id:'',_name:String(p.name||'').slice(0,160),_postcode:String(cleanedPc.postcode||'').slice(0,20),_categories:[]});
           }
+        }else if(cityStreetRefs.length&&(isSquareAddress||hadContradictedExactHouse)){
+          const ref=cityStreetRefs[0];
+          const p=ref.raw||{};
+          const ccUp=String(p.country_code||'RO').toUpperCase().slice(0,2);
+          const stName=String(p.street||p.name||requestedStreetName).trim();
+          const cleanedPc=stripRoFallbackPostcode([stName+' '+num,ref.settlement,p.country||'Romania'].filter(Boolean).join(', '),p.postcode,ccUp);
+          candidates.push({label:String(cleanedPc.label).slice(0,240),latitude:ref.latitude,longitude:ref.longitude,
+            city:ref.settlement.slice(0,100),country_code:ccUp,
+            street:stName.slice(0,120),house_number:String(num).slice(0,20),
+            suburb:String(p.suburb||p.district||'').slice(0,80),
+            kind:'building',source:p.source||'Geoapify',
+            stop_id:'',_name:'',_postcode:String(cleanedPc.postcode||'').slice(0,20),_categories:[]});
         }
       }
       // Named POIs without locality: always query UTF-8 search/autocomplete and,
@@ -4675,14 +4711,14 @@ async function handleBackendRequest(request, env, runtime={}) {
             ...(roOriginPoint?{origin:{...roOriginPoint,city:roOriginPoint.city||origin,country_code:roOriginPoint.country_code||'RO'}}:{}),
             ...(roDestPoint?{destination:{...roDestPoint,city:roDestPoint.city||destination,country_code:roDestPoint.country_code||'RO'}}:{}),
             includeGroundDiscovery:false,
-            maxFlightQueries:4,
-            flightEnrichLimit:3
+            maxFlightQueries:3,
+            flightEnrichLimit:4
           };
           let [enrichedJourneys,extraMixed]=await Promise.all([
             enrichRomanianDoorToDoorJourneys(env,journeys,{
               originPoint:roOriginPoint,destinationPoint:roDestPoint,
               originCity:origin,destinationCity:destination,
-              lang,maxEnrich:5,maxSubrequests:16
+              lang,maxEnrich:5,maxSubrequests:26
             }).catch(()=>journeys),
             mixedExtraFields(extraOverrides).catch(()=>({}))
           ]);

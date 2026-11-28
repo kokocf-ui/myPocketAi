@@ -11,6 +11,18 @@ const fold=value=>{
   return ascii.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 };
 
+// Foreign-language exonyms used by Bilo/CFR feeds and operator pages for
+// Romanian cities ("Bucharest" instead of "București"); fold to the canonical
+// Romanian name so geocoding matches never reject the same city.
+const RO_CITY_EXONYMS={
+  bucharest:'bucuresti',bukarest:'bucuresti',bucarest:'bucuresti',bucureshti:'bucuresti',
+  cluj:'cluj napoca'
+};
+const foldCity=value=>{
+  const f=fold(value);
+  return RO_CITY_EXONYMS[f]||f;
+};
+
 const defaultFetch=(...args)=>globalThis.fetch(...args);
 
 const validPoint=p=>{
@@ -86,11 +98,11 @@ export function parseBiloStopLabel(rawName,locality='',cityHint=''){
 }
 
 async function resolveCityCenter(env,city,anchorPoint,fetchImpl=defaultFetch,inflight=null){
-  const cf=fold(city);
+  const cf=foldCity(city);
   if(!cf)return null;
   if(validPoint(anchorPoint)){
     const anchorPt=toLatLon(anchorPoint);
-    const anchorCity=fold(anchorPoint.city||anchorPoint.label||'');
+    const anchorCity=foldCity(anchorPoint.city||anchorPoint.label||'');
     if(inRomaniaApprox(anchorPt)&&(!anchorCity||anchorCity.includes(cf)||cf.split(' ').every(w=>anchorCity.includes(w)))){
       return anchorPt;
     }
@@ -115,7 +127,7 @@ async function resolveCityCenter(env,city,anchorPoint,fetchImpl=defaultFetch,inf
       const match=rows.find(p=>{
         const pt=toLatLon(p);
         if(!pt||!inRomaniaApprox(pt))return false;
-        const sc=fold(specificCity(p)||p.name||'');
+        const sc=foldCity(specificCity(p)||p.name||'');
         return sc===cf||sc.startsWith(cf)||cf.split(' ').every(w=>sc.split(' ').includes(w));
       });
       const pt=match?toLatLon(match):null;
@@ -126,7 +138,7 @@ async function resolveCityCenter(env,city,anchorPoint,fetchImpl=defaultFetch,inf
 }
 
 function candidateMatchesCity(p,pt,cityFold,cityCenter){
-  const sc=fold(specificCity(p));
+  const sc=foldCity(specificCity(p));
   const cityWords=cityFold.split(' ').filter(Boolean);
   if(sc&&(sc===cityFold||cityWords.every(w=>sc.split(' ').includes(w))))return true;
   if(cityCenter&&pointDistanceMeters(pt,cityCenter)<=14000){
@@ -189,7 +201,7 @@ export async function resolveRomanianIntercityStop(env,{
 
   if(!env?.GEOAPIFY_API_KEY)return null;
   return withInflight(inflight,'stop:'+cacheKey,async()=>{
-  const cityFold=fold(parsed.city);
+  const cityFold=foldCity(parsed.city);
   const cityCenter=await resolveCityCenter(env,parsed.city,anchorPoint,fetchImpl,inflight);
 
   const geocodeJson=async text=>{
@@ -265,10 +277,14 @@ export async function resolveRomanianIntercityStop(env,{
     return {pt,score:120+(isTransit?40:0)+(p.street?10:0),source:'geoapify_verified_stop'};
   };
 
-  // Tier 1a: Forward geocode primary query first (1 subrequest)
+  // Tier 1a: Forward geocode primary query first (1 subrequest). CFR rail
+  // labels carry platform-group suffixes ("București Nord Gr.A", "h.m.") that
+  // break geocoding; strip them so the station resolves in this one query.
+  const cfrTailRx=/\s*\b(?:gr(?:upa)?\.?\s*[a-z]|h\.?\s*m\.?|hc\.?)\s*$/i;
+  const geocodeStop=parsed.stop.replace(cfrTailRx,'').trim()||parsed.stop;
   const primaryQuery=parsed.isBareCity&&isRail
     ?`Gara ${parsed.city}, ${parsed.city}, Romania`
-    :`${parsed.stop}, ${parsed.city}, Romania`;
+    :`${geocodeStop}, ${parsed.city}, Romania`;
   const geoPrimary=await geocodeJson(primaryQuery);
   const tier1a=geoPrimary.map(scoreCandidate).filter(Boolean).sort((a,b)=>b.score-a.score);
   if(tier1a.length){
@@ -384,7 +400,7 @@ export async function buildVerifiedWalkingLeg(env,fromPt,toPt,{
         if(validCoords.length<2||!Number.isFinite(meters)||meters<=0||!Number.isFinite(seconds)||seconds<=0)return null;
         const startPt={latitude:validCoords[0][1],longitude:validCoords[0][0]};
         const endPt={latitude:validCoords.at(-1)[1],longitude:validCoords.at(-1)[0]};
-        if(pointDistanceMeters(startPt,a)>150||pointDistanceMeters(endPt,b)>150)return null;
+        if(pointDistanceMeters(startPt,a)>350||pointDistanceMeters(endPt,b)>350)return null;
         const coords=decimateWalkCoords(validCoords,200);
         const steps=(props?.legs?.[0]?.steps||[]).map(s=>({
           text:String(s?.instruction?.text||'').trim(),
@@ -582,31 +598,76 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
   let topo=osmUrbanCache.get(gridKey);
   if(!topo||topo.until<=Date.now()){
     topo=await withInflight(inflight,'osm-urban:'+gridKey,async()=>{
-      // Pure spatial node index query (~150-300 ms even in Bucharest/Cluj/Oradea),
-      // retrieving both origin routes (.r1) and destination routes (.r2) in 1 call
-      // so both 0-transfer direct lines and 1-transfer interchanges are solved cleanly.
-      const q=`[out:json][timeout:8];(node(around:1150,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["public_transport"~"stop_position|platform|station"];node(around:1150,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["highway"="bus_stop"];node(around:1150,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["railway"~"tram_stop|station|halt|subway_entrance"];)->.starts;(node(around:1150,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["public_transport"~"stop_position|platform|station"];node(around:1150,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["highway"="bus_stop"];node(around:1150,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["railway"~"tram_stop|station|halt|subway_entrance"];)->.ends;rel(bn.starts)["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]->.r1;rel(bn.ends)["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]->.r2;(.r1;.r2;)->.allr;node(r.allr)->.rnodes;(.starts;.ends;.allr;.rnodes;);out body;`;
+      // Pure spatial node+platform-way index query (~150-300 ms even in
+      // Bucharest/Cluj/Oradea), retrieving both origin routes (.r1) and
+      // destination routes (.r2) in 1 call so both 0-transfer direct lines and
+      // 1-transfer interchanges are solved cleanly. Platform ways (common for
+      // tram/bus islands) are fetched with `out center` and participate as
+      // route members and access anchors.
+      const f1=`${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)}`;
+      const f2=`${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)}`;
+      const stopNodeFilters=(c)=>[
+        `node(around:900,${c})["public_transport"~"stop_position|platform|station"]`,
+        `node(around:900,${c})["highway"="bus_stop"]`,
+        `node(around:900,${c})["railway"~"tram_stop|station|halt|subway_entrance"]`
+      ].join(';');
+      const wayPlatformFilters=(c)=>`way(around:900,${c})["public_transport"~"platform|station"]`;
+      const routeSel='["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]';
+      const q=`[out:json][timeout:8];(${stopNodeFilters(f1)};${wayPlatformFilters(f1)};)->.starts;`+
+        `(${stopNodeFilters(f2)};${wayPlatformFilters(f2)};)->.ends;`+
+        `(rel(bn.starts)${routeSel};rel(bw.starts)${routeSel};)->.r1;`+
+        `(rel(bn.ends)${routeSel};rel(bw.ends)${routeSel};)->.r2;`+
+        `(.r1;.r2;)->.allr;node(r.allr)->.rnodes;`+
+        `(.allr;.rnodes;);out body;(.starts;.ends;);out center;`;
+      const sharedCache=fetchImpl===defaultFetch&&typeof caches!=='undefined'?caches.default:null;
+      const cacheUrl='https://cache.mypocketai.internal/osm-urban-v2/'+encodeURIComponent(gridKey);
       let elements=null;
-      for(const endpoint of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
+      if(sharedCache){
         try{
-          const res=await fetchImpl(endpoint,{
-            method:'POST',
-            headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8','Accept':'application/json'},
-            body:'data='+encodeURIComponent(q),
-            signal:AbortSignal.timeout(7800)
-          });
-          if(!res.ok)continue;
-          const json=await res.json();
-          if(Array.isArray(json?.elements)){elements=json.elements;break;}
+          const hit=await sharedCache.match(cacheUrl);
+          if(hit&&hit.ok){
+            const cachedJson=await hit.json();
+            if(Array.isArray(cachedJson?.elements))elements=cachedJson.elements;
+          }
         }catch{}
+      }
+      if(!elements){
+        for(const endpoint of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
+          try{
+            const res=await fetchImpl(endpoint,{
+              method:'POST',
+              headers:{
+                'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8',
+                'Accept':'application/json',
+                'User-Agent':'myPocketAI urban transit planning (github.com/kokocf-ui/myPocketAi)'
+              },
+              body:'data='+encodeURIComponent(q),
+              signal:AbortSignal.timeout(7800)
+            });
+            if(!res.ok)continue;
+            const json=await res.json();
+            if(Array.isArray(json?.elements)){
+              elements=json.elements;
+              if(sharedCache){
+                try{
+                  await sharedCache.put(cacheUrl,new Response(JSON.stringify({elements}),{
+                    headers:{'content-type':'application/json','cache-control':'public,max-age=1800'}
+                  }));
+                }catch{}
+              }
+              break;
+            }
+          }catch{}
+        }
       }
       if(!elements){return null;}
       const nodes=new Map();
       const rels=[];
+      const relIds=new Set();
       for(const el of elements){
         if(el?.type==='node'&&Number.isFinite(el.lat)&&Number.isFinite(el.lon))nodes.set(el.id,el);
         else if(el?.type==='way'&&Number.isFinite(el.center?.lat)&&Number.isFinite(el.center?.lon))nodes.set(el.id,{...el,lat:el.center.lat,lon:el.center.lon});
-        else if(el?.type==='relation'&&Array.isArray(el.members))rels.push(el);
+        else if(el?.type==='relation'&&Array.isArray(el.members)&&!relIds.has(el.id)){relIds.add(el.id);rels.push(el);}
       }
       const modeMap={tram:'tram',light_rail:'tram',bus:'bus',trolleybus:'trolleybus',subway:'metro',train:'train'};
       const modeBonusOf=m=>m==='metro'?-90:m==='train'?-75:m==='tram'?-60:m==='trolleybus'?-30:0;
@@ -617,7 +678,7 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
         const ref=String(tags.ref||tags.name||'').trim().slice(0,40);
         if(!mode||!ref)continue;
         const rawStops=rel.members
-          .filter(m=>m?.type==='node'&&nodes.has(m.ref)&&!/^(?:way|track|forward|backward)$/i.test(String(m?.role||'')))
+          .filter(m=>(m?.type==='node'||m?.type==='way')&&nodes.has(m.ref)&&!/^(?:way|track|forward|backward)$/i.test(String(m?.role||'')))
           .map(m=>nodes.get(m.ref))
           .filter(n=>n?.tags&&(n.tags.public_transport||n.tags.highway==='bus_stop'||n.tags.railway||n.tags.name));
         const stopMembers=[];
@@ -654,11 +715,11 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
         for(let i=0;i<r.stops.length-1;i++){
           const aNode=r.stops[i];
           const dA=pointDistanceMeters(fromPt,{latitude:aNode.lat,longitude:aNode.lon});
-          if(dA>1150)continue;
+          if(dA>900)continue;
           for(let k=i+1;k<r.stops.length;k++){
             const bNode=r.stops[k];
             const dB=pointDistanceMeters(toPt,{latitude:bNode.lat,longitude:bNode.lon});
-            if(dB>1150)continue;
+            if(dB>900)continue;
             if(pointDistanceMeters({latitude:aNode.lat,longitude:aNode.lon},{latitude:bNode.lat,longitude:bNode.lon})<450)continue;
             const score=dA+dB+(k-i)*14+modeBonusOf(r.mode);
             if(!best||score<best.score){
@@ -679,9 +740,9 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
           for(let idx=0;idx<r.stops.length;idx++){
             const pt={latitude:r.stops[idx].lat,longitude:r.stops[idx].lon};
             const dO=pointDistanceMeters(fromPt,pt);
-            if(dO<=1150&&dO<bestOriginD&&idx<r.stops.length-1){bestOriginD=dO;bestOriginIdx=idx;}
+            if(dO<=900&&dO<bestOriginD&&idx<r.stops.length-1){bestOriginD=dO;bestOriginIdx=idx;}
             const dD=pointDistanceMeters(toPt,pt);
-            if(dD<=1150&&dD<bestDestD&&idx>0){bestDestD=dD;bestDestIdx=idx;}
+            if(dD<=900&&dD<bestDestD&&idx>0){bestDestD=dD;bestDestIdx=idx;}
           }
           if(bestOriginIdx>=0)originCandidates.push({r,iA:bestOriginIdx,dA:bestOriginD});
           if(bestDestIdx>=0)destCandidates.push({r,kB:bestDestIdx,dB:bestDestD});
@@ -757,7 +818,7 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
     const walkOk=(pointDistanceMeters(fromPt,firstA)<=140||Boolean(wAccess))&&
       (pointDistanceMeters(lastB,toPt)<=140||Boolean(wEgress));
     const totalWalkM=(wAccess?.distanceMeters||0)+(wEgress?.distanceMeters||0)+(pick.transferWalkM||0);
-    if(walkOk&&totalWalkM<dist*0.82){
+    if(walkOk&&totalWalkM<dist*1.15+350){
       if(latestArrivalMs!==null&&wEgress){
         lastVehArrMs=latestArrivalMs-wEgress.durationMinutes*60000-4*60000;
         firstVehDepMs=lastVehArrMs-totalTransitSpanMin*60000;
@@ -1163,6 +1224,7 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
       const boardingTarget={...boardingPt,label:firstLeg.from,country_code:'RO'};
       const latestArrMs=firstDepMs-6*60000;
       const nowMs=Date.now();
+      let plannedLegs=[];
       if(typeof localPlanner==='function'&&latestArrMs>nowMs+4*60000){
         try{
           const searchTimes=[latestArrMs-55*60000,latestArrMs-95*60000]
@@ -1177,24 +1239,28 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
               .map(j=>materializeLocalJourneyLegs(j,orig,boardingTarget))
               .filter(m=>m&&m.startMs>=nowMs-120000&&m.endMs<=latestArrMs)
               .sort((a,b)=>b.endMs-a.endMs||b.startMs-a.startMs);
-            if(materialized.length)return materialized[0].legs;
+            if(materialized.length)plannedLegs=materialized[0].legs;
           }
         }catch{}
-      }else if(!localPlanner&&priorityRank<8&&latestArrMs>nowMs+4*60000){
+      }
+      // Sequential fallback: even when a local planner answered without usable
+      // legs, the urban transit planners must still be tried before walking.
+      if(!plannedLegs.length&&priorityRank<8&&latestArrMs>nowMs+4*60000){
         try{
           const urbanLegs=await planDirectRomanianUrbanSegment(env,orig,boardingTarget,{
             departureAtMs:Math.max(nowMs,latestArrMs-50*60000),
             latestArrivalMs:latestArrMs,earliestStartMs:nowMs-120000,lang,fetchImpl:budgetedFetch,inflight
           });
-          if(urbanLegs?.length)return urbanLegs;
-          if(dist>=1350){
+          if(urbanLegs?.length)plannedLegs=urbanLegs;
+          if(!plannedLegs.length&&dist>=1350){
             const osmLegs=await planOsmUrbanTransitSegment(env,orig,boardingTarget,{
               latestArrivalMs:latestArrMs,earliestStartMs:nowMs-120000,lang,fetchImpl:budgetedFetch,inflight
             });
-            if(osmLegs?.length)return osmLegs;
+            if(osmLegs?.length)plannedLegs=osmLegs;
           }
         }catch{}
       }
+      if(plannedLegs.length)return plannedLegs;
       const walkLeg=await buildVerifiedWalkingLeg(env,orig,boardingTarget,{
         arrivalTime:new Date(latestArrMs).toISOString(),lang,fetchImpl:budgetedFetch,inflight
       });
@@ -1206,6 +1272,7 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
       const dist=pointDistanceMeters(alightingPt,dest);
       if(dist<=65)return [];
       const alightingSource={...alightingPt,label:lastLeg.to,country_code:'RO'};
+      let plannedLegs=[];
       if(typeof localPlanner==='function'){
         try{
           const egressAtMs=Math.max(Date.now(),lastArrMs+6*60000);
@@ -1216,23 +1283,28 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
             .map(j=>materializeLocalJourneyLegs(j,alightingSource,dest))
             .filter(m=>m&&m.startMs>=lastArrMs+4*60000)
             .sort((a,b)=>a.endMs-b.endMs||a.startMs-b.startMs);
-          if(materialized.length)return materialized[0].legs;
+          if(materialized.length)plannedLegs=materialized[0].legs;
         }catch{}
-      }else if(!localPlanner&&priorityRank<8){
+      }
+      // Sequential fallback: a local planner without usable egress legs must
+      // not collapse the last mile to a long verified walk without trying the
+      // urban transit planners first.
+      if(!plannedLegs.length&&priorityRank<8){
         try{
           const urbanLegs=await planDirectRomanianUrbanSegment(env,alightingSource,dest,{
             departureAtMs:Math.max(Date.now(),lastArrMs+6*60000),
             earliestStartMs:lastArrMs+4*60000,lang,fetchImpl:budgetedFetch,inflight
           });
-          if(urbanLegs?.length)return urbanLegs;
-          if(dist>=1350){
+          if(urbanLegs?.length)plannedLegs=urbanLegs;
+          if(!plannedLegs.length&&dist>=1350){
             const osmLegs=await planOsmUrbanTransitSegment(env,alightingSource,dest,{
               earliestStartMs:lastArrMs+4*60000,lang,fetchImpl:budgetedFetch,inflight
             });
-            if(osmLegs?.length)return osmLegs;
+            if(osmLegs?.length)plannedLegs=osmLegs;
           }
         }catch{}
       }
+      if(plannedLegs.length)return plannedLegs;
       const walkLeg=await buildVerifiedWalkingLeg(env,alightingSource,dest,{
         departureTime:new Date(lastArrMs+5*60000).toISOString(),lang,fetchImpl:budgetedFetch,inflight
       });

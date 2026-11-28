@@ -140,6 +140,16 @@ export function rankJourneySuggestions(query,candidates=[],{origin=null,national
  };
  for(const entry of scoped){
   const x=entry.item;
+  if(!queryHasPostcode&&String(x.country_code||'').toUpperCase()==='RO'){
+   const rawPc=String(x._postcode||'').trim();
+   if(/^\d{2}0100$/.test(rawPc)){
+    x.label=removePostcodeFromLabel(x.label,rawPc);
+    x._postcode='';
+   }else if(/\b\d{2}0100\b/.test(String(x.label||''))){
+    const mPc=String(x.label||'').match(/\b(\d{2}0100)\b/)?.[1];
+    if(mPc)x.label=removePostcodeFromLabel(x.label,mPc);
+   }
+  }
   const cHouse=norm(x.house_number),cStreet=streetCanon(x.street),cCity=norm(x.city);
   const hasStructuredAddress=Boolean(cHouse&&cStreet&&cCity);
   const key=hasStructuredAddress?[String(x.country_code||'').toUpperCase(),cCity,cStreet,cHouse].join('|'):'';

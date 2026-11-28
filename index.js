@@ -22177,7 +22177,11 @@ function renderMixedUnifiedResults(data,choice){
  const surfaceOptions=Array.isArray(data?.scheduled_surface_options)?data.scheduled_surface_options:[];
  const supplied=Array.isArray(data?.transit)?data.transit:[];
  const seenSurface=new Set(supplied.map(j=>j.openSurfaceCandidateId).filter(Boolean));
- const options=[...supplied,...surfaceOptions.filter(o=>o.completeDoorToDoor===true&&o.journey&&!seenSurface.has(o.id)).map(o=>o.journey)];
+ const flights=Array.isArray(data?.flight_candidates)?data.flight_candidates:[];
+ // Complete door-to-door air+ground itineraries join the unified top options;
+ // the remaining incomplete candidates stay in the flights section below.
+ const promotedAir=promoteCompleteMixedAirOptions(flights);
+ const options=[...supplied,...surfaceOptions.filter(o=>o.completeDoorToDoor===true&&o.journey&&!seenSurface.has(o.id)).map(o=>o.journey),...promotedAir];
  data={...data,transit:options};
  state.lastTransitResponse=data;
  renderTransitChoices(options);
@@ -22199,7 +22203,6 @@ function renderMixedUnifiedResults(data,choice){
  overview.style.cssText='font-size:13px;line-height:1.45;color:#d5e6ec';host.append(overview);
  const providers=Array.isArray(data?.operator_options)?data.operator_options:[];
  const connections=Array.isArray(data?.ground_connections)?data.ground_connections:[];
- const flights=Array.isArray(data?.flight_candidates)?data.flight_candidates:[];
  // An operator-page result must not hide a failed/empty flight search.
  // Never translate source failure into the assertion that flights do not exist.
  if(data?.international_journey===true&&(!flights.length||data.flight_search_incomplete===true)){
@@ -22487,17 +22490,105 @@ function appendMixedScheduledSurfaceCards(host,options,choice){
  }
 }
 function dataForMixed(){return state.lastTransitResponse||{}}
+// A complete door-to-door air+ground itinerary (access and egress both verified
+// by the connector) is promoted into the unified top options. Selection opens
+// the precomputed provider-backed details with no network request. Only the
+// flight fare was observed, so fareComplete stays false and no total fare is
+// ever claimed. Point fields are intentionally dropped from the display legs so
+// selecting the card renders the detail panel instead of a networked map.
+function promoteCompleteMixedAirOptions(flights){
+ const out=[],seen=new Set();
+ for(const flight of Array.isArray(flights)?flights:[]){
+  const it=flight?.itinerary;
+  if(it?.completeDoorToDoor!==true||!it.flight)continue;
+  const cleanLegs=journey=>(Array.isArray(journey?.legs)?journey.legs:[]).map(l=>({
+   mode:l.mode,from:String(l.from||''),to:String(l.to||''),
+   departureTime:l.departureTime||null,arrivalTime:l.arrivalTime||null,
+   durationMinutes:l.durationMinutes??null,distanceMeters:l.distanceMeters??null,
+   lineNames:Array.isArray(l.lineNames)?l.lineNames.slice(0,3):[],
+   operator:String(l.operator||''),timingEstimated:l.timingEstimated===true
+  }));
+  const flightLeg={
+   mode:'flight',
+   from:String(it.airportFrom?.name||it.flight.from||''),
+   to:String(it.airportTo?.name||it.flight.to||''),
+   departureTime:it.flight.departureTime||null,
+   arrivalTime:it.flight.arrivalTime||null,
+   durationMinutes:Number.isFinite(Date.parse(it.flight.departureTime))&&
+    Number.isFinite(Date.parse(it.flight.arrivalTime))?
+    Math.max(1,Math.round((Date.parse(it.flight.arrivalTime)-Date.parse(it.flight.departureTime))/60000)):null,
+   lineNames:[String(it.flight.flightNumber||'').trim()].filter(Boolean),
+   operator:String(it.flight.airline||'').trim(),
+   timingEstimated:true
+  };
+  const key=[it.flight.departureTime||'',it.flight.from||'',it.flight.to||'',
+   flightLeg.operator,flightLeg.lineNames[0]||''].join('|');
+  if(seen.has(key))continue;
+  seen.add(key);
+  const startIso=it.accessJourney?.startDateTime||flightLeg.departureTime;
+  const endIso=it.egressJourney?.arrivalDateTime||flightLeg.arrivalTime;
+  const minutes=Number.isFinite(Date.parse(startIso))&&Number.isFinite(Date.parse(endIso))?
+   Math.max(1,Math.round((Date.parse(endIso)-Date.parse(startIso))/60000)):null;
+  out.push({
+   legs:[...cleanLegs(it.accessJourney),flightLeg,...cleanLegs(it.egressJourney)],
+   startDateTime:startIso,
+   arrivalDateTime:endIso,
+   durationMinutes:minutes,
+   completeDoorToDoor:true,
+   fareComplete:false,
+   schedule_status:'provider_observed',
+   firstVehicleDepartureTime:flightLeg.departureTime,
+   time_zone:it.accessJourney?.timeZone||it.egressJourney?.timeZone||null,
+   provider:dialogText('Avion + transport local · etape precalculate',
+    'Flight + local transport · precomputed legs'),
+   mixedAirGroundCandidate:flight
+  });
+ }
+ return out;
+}
+// Detail view for a promoted air+ground option: the precomputed itinerary is
+// re-opened in place (resolveMixedFlightGroundOptions), never a network call.
+function appendMixedAirGroundDetails(body,journey){
+ const note=document.createElement('p');
+ note.style.cssText='font-size:13px;line-height:1.45;color:#d5e6ec;margin:2px 0 6px';
+ note.textContent=dialogText(
+  'Itinerariu avion + transport local pregătit din căutare; se deschide fără o nouă cerere. Tariful complet se confirmă la rezervare.',
+  'Flight + local transport itinerary prepared by the search; opens without a new request. Confirm the full fare when booking.');
+ body.append(note);
+ const details=document.createElement('div');
+ details.className='mixed-selected-itinerary';
+ details.style.cssText='display:flex;flex-direction:column;gap:9px;line-height:1.45';
+ body.append(details);
+ resolveMixedFlightGroundOptions(state.lastTransitChoice,journey.mixedAirGroundCandidate,details);
+}
 function appendMixedAirCandidateCards(host,flights,choice){
  mixedResultsSectionTitle(host,dialogText('Zboruri · etapele disponibile',
   'Flights · available journey legs'));
+ const seen=new Set();
  for(const flight of flights.slice(0,7)){
   const legs=Array.isArray(flight?.legs)?flight.legs:[];
   if(!legs.length)continue;
+  const sig=legs.map(l=>[l.from,l.to,l.startLocal,l.flightNumber||l.airline].join('|')).join('>');
+  if(seen.has(sig))continue;
+  seen.add(sig);
   const start=String(legs[0].from||''),end=String(legs.at(-1).to||'');
   const label=start+' → '+end;
+  const clock=s=>/^\d{4}-\d{2}-\d{2} [0-2]\d:[0-5]\d$/.test(String(s||''))?String(s).slice(11,16):'';
+  const startClock=clock(legs[0].startLocal),endClock=clock(legs.at(-1).endLocal);
+  const durationMin=Number(flight?.totalFlightDurationMinutes);
+  const duration=Number.isFinite(durationMin)&&durationMin>0?
+   formatTravelDurationMinutes(durationMin):'';
+  const carrier=String(legs[0].airline||'').trim();
+  const flightNo=String(legs[0].flightNumber||'').trim();
+  const summary=[
+   startClock&&endClock?startClock+' → '+endClock:(startClock?startClock+' →':''),
+   duration,
+   [carrier,flightNo].filter(Boolean).join(' '),
+   mixedFarePresentation(flight,true)||dialogText('Preț de verificat','Check fare')
+  ].filter(Boolean).join(' · ');
   mixedCandidateCard(host,{
    name:label,icons:'✈️',
-   summary:mixedFarePresentation(flight,true)||dialogText('Preț de verificat','Check fare'),
+   summary:summary||dialogText('Preț de verificat','Check fare'),
    subtitle:flight.itinerary?.completeDoorToDoor?
     dialogText('Itinerariul este pregătit în detalii, fără altă căutare.',
      'Journey legs are ready in details; no extra search required.'):
@@ -22572,7 +22663,9 @@ function renderTransitChoices(options,selectedIndex=null){
   body.append(comparison);
   void showTransitWalkingComparison(comparison,options);
  }
- if(selectedIndex!==null){const journey=options[selectedIndex];if(!journey)return;if(isRomanianRailJourney(journey)){appendRomanianRailDetails(body,journey);return;}const summary=document.createElement('p');
+ if(selectedIndex!==null){const journey=options[selectedIndex];if(!journey)return;if(isRomanianRailJourney(journey)){appendRomanianRailDetails(body,journey);return;}
+  if(journey.mixedAirGroundCandidate){appendMixedAirGroundDetails(body,journey);return;}
+  const summary=document.createElement('p');
   summary.textContent=dialogText('Data călătoriei: ','Journey date: ')+
    transitDateLabel(journey.startDateTime,journey.time_zone)+' · '+
    (validTransitBoardingStop(journey.boarding_stop)?transitBoardingSummary(journey):

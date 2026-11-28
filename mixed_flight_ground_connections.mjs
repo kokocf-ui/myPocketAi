@@ -165,18 +165,30 @@ export async function connectCandidateFlightToGround(env,{
     Date.parse(flightDeparture)<start-120000){
   return {status:'flight_time_incompatible',completeDoorToDoor:false};
  }
- // Boarding 90 minutes before an international flight; after landing allow
- // 45 minutes for luggage/passport control before ground departure.
+ // Boarding 90 minutes before an international flight, 55 before a domestic
+ // Romanian one (both endpoints inside RO); after landing allow 45 minutes
+ // for luggage/passport control before ground departure.
+ const domesticRoTrip=String(origin?.country_code||'').toUpperCase()==='RO'&&
+  String(destination?.country_code||'').toUpperCase()==='RO';
+ const checkInMinutes=domesticRoTrip?55:90;
  const departureMs=Date.parse(flightDeparture);
- const boardingCutoff=departureMs-90*60000;
+ const boardingCutoff=departureMs-checkInMinutes*60000;
  const egressAfter=Date.parse(flightArrival)+45*60000;
+ // Pre-requested grace window: when the boarding deadline falls before the
+ // requested door time (early-morning domestic service), ground access may
+ // begin up to the check-in buffer earlier than requested instead of
+ // discarding the flight outright; at least a 25-minute routing window must
+ // remain, otherwise the flight stays genuinely unreachable.
+ const accessEarliestMs=domesticRoTrip
+  ?Math.min(start,Math.max(now-120000,boardingCutoff-25*60000))
+  :start;
  // The airport is an ordinary, geographically identified point. Use the
  // same domestic public-transport planner as a street-address search, at
  // departure times that can actually reach the pre-boarding deadline.
  const [entryResult,exitResult]=await Promise.allSettled([
   planFixedPointBoardingAccess(env,{
    origin,boardingPoint:from,
-   earliestDeparture:new Date(start).toISOString(),
+   earliestDeparture:new Date(accessEarliestMs).toISOString(),
    latestArrival:new Date(boardingCutoff).toISOString()
   },{planner:planAccess,now,signal}),
   typeof planEgress==='function'?
@@ -248,7 +260,7 @@ export async function connectCandidateFlightToGround(env,{
   regionalOnwardStatus:onward?.status||'not_checked',
   regionalOnwardFromCity:onward?.fromCity||null,
   regionalOnwardToCity:onward?.toCity||null,
-  boardingDeadline:new Date(boardingCutoff).toISOString(),boardingBufferMinutes:90,
+  boardingDeadline:new Date(boardingCutoff).toISOString(),boardingBufferMinutes:checkInMinutes,
   groundSearchIncomplete:signal.aborted,
   accessStatus:entry.status||'local_transport_unavailable',
   accessSearch:{attemptedAt:entry.attemptedAt||[],providerStatuses:entry.providerStatuses||[]},

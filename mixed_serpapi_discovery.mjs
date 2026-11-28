@@ -59,6 +59,17 @@ async function untilAborted(work,signal,fallback){
 }
 
 const day = ms => new Date(ms).toISOString().slice(0,10);
+// Local wall-clock ("YYYY-MM-DD HH:MM") of an instant inside a known zone, used
+// to compare flight startLocal values against the requested departure time.
+const localClockInZone=(ms,zone)=>{
+ try{
+  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:zone,year:'numeric',month:'2-digit',
+   day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(ms));
+  const p=k=>parts.find(x=>x.type===k)?.value;
+  const s=`${p('year')}-${p('month')}-${p('day')} ${p('hour')}:${p('minute')}`;
+  return /^\d{4}-\d{2}-\d{2} [0-2]\d:[0-5]\d$/.test(s)?s:null;
+ }catch{return null}
+};
 const code = v => /^[A-Z]{3}$/.test(String(v||'').toUpperCase());
 const uniqueCodes = (airports,max) => [...new Set(
   (Array.isArray(airports)?airports:[]).map(a=>String(a?.iata||'').toUpperCase()).filter(code)
@@ -73,13 +84,27 @@ const priced = item => {
 // Rank unverified flight suggestions for exploration, NOT confirmed travel.
 // A direct flight is preferable to an unnecessary 2-3 connection detour.
 // Provider duration is preferred to subtraction of two different local clocks.
-export function rankMixedFlightCandidates(candidates,{max=12,airportCandidates=null}={}){
+// When the caller supplies the requested departure in local clock time, a
+// service the traveler cannot possibly reach in time (boarding buffer) ranks
+// behind reachable ones, and each origin>destination pair stays diverse.
+export function rankMixedFlightCandidates(candidates,{max=12,airportCandidates=null,
+  requestedDepartureLocal=null,checkInMinutes=90,maxPerRoute=3}={}){
  const seen=new Set(),distinct=[];
  for(const item of Array.isArray(candidates)?candidates:[]){
   if(!Array.isArray(item?.legs)||!item.legs.length)continue;
   const key=signature(item);if(!key||seen.has(key))continue;
   seen.add(key);distinct.push(item);
  }
+ const localMs=s=>/^\d{4}-\d{2}-\d{2} [0-2]\d:[0-5]\d$/.test(String(s||''))?
+  Date.parse(String(s).replace(' ','T')+':00Z'):NaN;
+ const requestedMs=localMs(requestedDepartureLocal);
+ const reachable=item=>{
+  if(!Number.isFinite(requestedMs))return true;
+  const depMs=localMs(item?.legs?.[0]?.startLocal);
+  if(!Number.isFinite(depMs))return true;
+  return depMs>=requestedMs+(Number(checkInMinutes)||90)*60000;
+ };
+ const routeKey=item=>`${String(item?.legs?.[0]?.from||'')}">${String(item?.legs?.at(-1)?.to||'')}`;
  const originDist=new Map(),destDist=new Map();
  for(const a of Array.isArray(airportCandidates?.origin)?airportCandidates.origin:[]){
   const c=String(a?.iata||'').toUpperCase();
@@ -100,6 +125,8 @@ export function rankMixedFlightCandidates(candidates,{max=12,airportCandidates=n
   return Math.round(km*1.1);
  };
  distinct.sort((a,b)=>{
+  const aReach=reachable(a),bReach=reachable(b);
+  if(aReach!==bReach)return aReach?-1:1;
   const aStops=a.legs.length-1,bStops=b.legs.length-1;
   if(aStops!==bStops)return aStops-bStops;
   const aDuration=Number(a.totalFlightDurationMinutes),bDuration=Number(b.totalFlightDurationMinutes);
@@ -114,7 +141,17 @@ export function rankMixedFlightCandidates(candidates,{max=12,airportCandidates=n
   if(priced(a)!==priced(b))return priced(a)-priced(b);
   return String(a.legs[0].startLocal||'').localeCompare(String(b.legs[0].startLocal||''));
  });
- return distinct.slice(0,Math.max(1,Math.min(40,Number(max)||12)));
+ // Route diversity: a single busy corridor must not crowd every other option
+ // out of the visible list; overflow variants are appended after the spread.
+ const primary=[],overflow=[],routeCounts=new Map();
+ for(const item of distinct){
+  const key=routeKey(item);
+  const count=routeCounts.get(key)||0;
+  routeCounts.set(key,count+1);
+  (count<Math.max(1,Number(maxPerRoute)||3)?primary:overflow).push(item);
+ }
+ const limit=Math.max(1,Math.min(40,Number(max)||12));
+ return [...primary,...overflow].slice(0,limit);
 }
 /**
  * SerpApi may return a narrow set of popular/nearby departures from a
@@ -155,7 +192,15 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
   String(a.iata||'').toUpperCase(),String(a.country_code||'').toUpperCase()
  ]));
  const referenceCountry=airportCountry.get(arrivalAirports[0])||'';
- const borderAirport=referenceCountry?arrivalAirports.find(iata=>
+ // A domestic same-country trip (e.g. Oradea -> Bucharest) must never probe a
+ // foreign cross-border gateway: its "practical gateway" role only applies to
+ // trips whose endpoints sit on opposite sides of a border.
+ const originCountryCode=String(origin?.country_code||'').toUpperCase()||
+  String((from.airports||[]).map(a=>String(a?.country_code||'').toUpperCase()).find(c=>c)||'');
+ const destinationCountryCode=String(destination?.country_code||'').toUpperCase()||referenceCountry;
+ const domesticSameCountry=Boolean(originCountryCode)&&Boolean(destinationCountryCode)&&
+  originCountryCode===destinationCountryCode;
+ const borderAirport=!domesticSameCountry&&referenceCountry?arrivalAirports.find(iata=>
   airportCountry.get(iata)&&airportCountry.get(iata)!==referenceCountry)||null:null;
  if(!departureAirports.length||!arrivalAirports.length)
   return {status:controller.signal.aborted?'search_timeout':'no_airport_pair',candidates:[],datesChecked:[],
@@ -163,6 +208,10 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
    airportDiscovery:{origin:from.status,destination:to.status},airportCandidates};
  const start=departureAt?Date.parse(departureAt):now;
  if(!Number.isFinite(start))return {status:'invalid_date',candidates:[],datesChecked:[]};
+ // Domestic Romanian searches compare flight departure clocks against the
+ // requested door time so an unreachable early service ranks last.
+ const requestedDepartureLocal=domesticSameCountry&&originCountryCode==='RO'&&
+  Number.isFinite(start)?localClockInZone(start,'Europe/Bucharest'):null;
  const days=departureAt?1:Math.max(1,Math.min(7,maxDays));
  const maxQueries=Math.max(1,Math.min(12,Number(maxProviderQueries)||9));
  const datesChecked=[],all=[],seen=new Set();
@@ -257,7 +306,8 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
   if(foundThisDay||!['candidate_results_only','provider_error'].includes(lastStatus))break;
  }
  return {status:all.length?'candidate_results_only':lastStatus,
-  candidates:rankMixedFlightCandidates(all,{max:20,airportCandidates}),datesChecked,
+  candidates:rankMixedFlightCandidates(all,{max:20,airportCandidates,
+   requestedDepartureLocal,checkInMinutes:requestedDepartureLocal?55:90}),datesChecked,
   departureAirports,arrivalAirports,borderAirport,airportCandidates,providerSearchCount:queries,
   searchIncomplete:controller.signal.aborted||queryBudgetExhausted||airportQueryRejected||lastStatus!=='candidate_results_only',
   airportQueryRejected,

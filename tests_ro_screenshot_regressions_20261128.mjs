@@ -5,8 +5,10 @@ import { webcrypto } from 'node:crypto';
 import worker from './backend.js';
 import { rankJourneySuggestions } from './journey_suggestion_rank.mjs';
 import { createMixedLocalPlanner } from './mixed_local_planner.mjs';
-import { rankMixedFlightCandidates } from './mixed_serpapi_discovery.mjs';
+import { rankMixedFlightCandidates, discoverMixedFlightCandidates } from './mixed_serpapi_discovery.mjs';
 import { searchMixedIndicativeOptions } from './mixed_indicative_search.mjs';
+import { connectCandidateFlightToGround } from './mixed_flight_ground_connections.mjs';
+import { resolveRomanianIntercityStop, enrichRomanianDoorToDoorJourneys } from './ro_door_to_door.mjs';
 import { ONE_FIELD_JOURNEY_SCRIPT } from './one_field_journey_ui.mjs';
 import { parseJourneyExpression, assistantJourneyHandoff } from './assistant_bare_destination.mjs';
 
@@ -1099,4 +1101,432 @@ const origFetch = globalThis.fetch;
 }
 
 globalThis.fetch = origFetch;
-console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections)');
+
+// ---------------------------------------------------------------------------
+// 9. Fix A regression (Strada Nufărului 1, Oradea real-device screenshot):
+//     the mistagged Sântion/Comuna Borș building (47.081, 21.844, bogus
+//     "410100 Oradea" postcode) must never answer a Nufărul query; the exact
+//     bare number 1 recovers through verified same-city apartment sub-numbers
+//     (1A/1B) anchored by the verified urban street feature, with the bogus
+//     fallback postcode stripped; 99 keeps returning no candidates.
+// ---------------------------------------------------------------------------
+{
+  const nufarulStreet = {
+    name: 'Strada Nufărului', street: 'Strada Nufărului', city: 'Oradea',
+    municipality: 'Municipiul Oradea', country: 'Romania', country_code: 'ro',
+    result_type: 'street', lat: 47.0301, lon: 21.9601,
+    formatted: 'Strada Nufărului, Oradea, Romania'
+  };
+  const santionMistagged = {
+    street: 'Strada Nufărului', housenumber: '1', city: 'Oradea',
+    municipality: 'Comuna Borș', postcode: '410100', country: 'Romania',
+    country_code: 'ro', result_type: 'building', lat: 47.081, lon: 21.844,
+    formatted: 'Strada Nufărului 1, 410100 Oradea, Romania'
+  };
+  const block1A = {
+    street: 'Strada Nufărului', housenumber: '1A', city: 'Oradea',
+    municipality: 'Municipiul Oradea', postcode: '410100', country: 'Romania',
+    country_code: 'ro', result_type: 'building', lat: 47.03005, lon: 21.96030,
+    formatted: 'Strada Nufărului 1A, 410100 Oradea, Romania'
+  };
+  const block1B = {
+    street: 'Strada Nufărului', housenumber: '1B', city: 'Oradea',
+    municipality: 'Municipiul Oradea', postcode: '410100', country: 'Romania',
+    country_code: 'ro', result_type: 'building', lat: 47.03035, lon: 21.96055,
+    formatted: 'Strada Nufărului 1B, 410100 Oradea, Romania'
+  };
+  globalThis.fetch = async (input) => {
+    const u = new URL(String(input?.url || input));
+    if (u.hostname !== 'api.geoapify.com') return Response.json({ results: [], features: [] });
+    const text = String(u.searchParams.get('text') || '');
+    if (u.searchParams.get('type') === 'city') {
+      return Response.json({ results: [{ name: 'Oradea', city: 'Oradea', country_code: 'ro', lat: 47.0465, lon: 21.9189, result_type: 'city' }] });
+    }
+    if (/Nuf[aă]rului/i.test(text)) {
+      return Response.json({ results: [santionMistagged, nufarulStreet, block1A, block1B] });
+    }
+    return Response.json({ results: [], features: [] });
+  };
+
+  const res = await worker.fetch(new Request('https://test/api/chat', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      journey_suggest: { query: 'Strada Nufărului 1, Oradea', national_public_transport: false },
+      language: 'ro'
+    })
+  }), { GEOAPIFY_API_KEY: 'test-geo' });
+  const data = await res.json();
+  assert.ok(Array.isArray(data.candidates), 'Strada Nufărului 1, Oradea must return a candidate list');
+  assert.ok(data.candidates.length >= 1, 'Apartment sub-numbers 1A/1B must be recovered for exact house 1');
+  for (const cand of data.candidates) {
+    const santionDist = haversineMeters(cand, { latitude: 47.081, longitude: 21.844 });
+    assert.ok(santionDist > 1000, `Sântion (Comuna Borș) must never answer a Nufărul query, got ${Math.round(santionDist)} m candidate`);
+    assert.equal(cand.city, 'Oradea', 'Recovered candidate must stay in Oradea');
+    assert.doesNotMatch(String(cand.label || ''), /410100/, 'Bogus fallback postcode 410100 must be stripped from labels');
+    assert.ok(/[1-9][A-D]|1\s+bl/i.test(String(cand.house_number || '') + String(cand.label || '')), 'Recovered candidates are verified apartment blocks 1A/1B');
+    const anchorDist = haversineMeters(cand, { latitude: 47.0301, longitude: 21.9601 });
+    assert.ok(anchorDist <= 300, `Apartment blocks must sit on the verified street (<=300 m), got ${Math.round(anchorDist)} m`);
+  }
+  assert.ok(data.candidates.some(c => String(c.house_number) === '1A'), 'Exact 1A sub-number must be present');
+
+  const res99 = await worker.fetch(new Request('https://test/api/chat', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      journey_suggest: { query: 'Strada Nufărului 99, Oradea', national_public_transport: false },
+      language: 'ro'
+    })
+  }), { GEOAPIFY_API_KEY: 'test-geo' });
+  const data99 = await res99.json();
+  assert.deepEqual(data99.candidates, [], 'Strada Nufărului 99, Oradea must keep returning no candidates (no invented substitute)');
+}
+globalThis.fetch = origFetch;
+
+// ---------------------------------------------------------------------------
+// 10. Fix B regression: Bilo rail locality "Bucharest" (English exonym) and
+//     CFR platform suffix "Gr.A" must resolve "București Nord Gr.A" in ONE
+//     primary geocode subrequest (no alt/Exa/places cascade).
+// ---------------------------------------------------------------------------
+{
+  const calls = [];
+  const mockFetch = async (input, init) => {
+    const u = new URL(String(input?.url || input));
+    const text = String(u.searchParams.get('text') || '');
+    if (u.pathname === '/v1/geocode/search') {
+      calls.push({ text, type: u.searchParams.get('type') || '' });
+      if (u.searchParams.get('type') === 'city') {
+        return Response.json({ results: [{ name: 'București', city: 'București', country_code: 'ro', lat: 44.4268, lon: 26.1025, result_type: 'city' }] });
+      }
+      if (/Bucure[sşș]ti\s+Nord/i.test(text)) {
+        return Response.json({ results: [{
+          name: 'Gara București Nord', street: 'Bulevardul Dinicu Golescu', housenumber: '2-4',
+          city: 'București', country_code: 'ro', lat: 44.4288, lon: 26.0290, result_type: 'building',
+          formatted: 'Gara București Nord, București, Romania'
+        }] });
+      }
+      return Response.json({ results: [], features: [] });
+    }
+    return Response.json({});
+  };
+  const resolved = await resolveRomanianIntercityStop({ GEOAPIFY_API_KEY: 'test' }, {
+    rawName: 'București Nord Gr.A', locality: 'Bucharest', mode: 'train',
+    fetchImpl: mockFetch
+  });
+  assert.ok(resolved, 'București Nord Gr.A must resolve through the exonym fold');
+  assert.equal(resolved.verified, true);
+  assert.equal(Math.round(resolved.latitude * 10000) / 10000, 44.4288, 'Resolved to Gara București Nord coordinates');
+  assert.ok(!calls.some(c => /Gr\.?\s*A/i.test(c.text)), 'CFR platform suffix Gr.A must be stripped before geocoding');
+  const stopCalls = calls.filter(c => c.type !== 'city');
+  assert.equal(stopCalls.length, 1, `Primary geocode must resolve in 1 subrequest, got ${stopCalls.length}`);
+}
+
+// ---------------------------------------------------------------------------
+// 11. Fix B regression: with RO_OSM_URBAN_FALLBACK=true the OSM urban planner
+//     sends a descriptive User-Agent to overpass.private.coffee, queries way
+//     platforms with around:900 + `out center`, accepts terminal walks snapped
+//     up to 350 m, and builds real access bus legs (Oradea Bus 28) instead of
+//     a 6.5 km rural walk. The walkFallback contract (no fallback env) is
+//     still walk+coach+walk (covered in tests_ro_door_to_door.mjs).
+// ---------------------------------------------------------------------------
+{
+  const depIso = '2026-11-29T07:05:00.000Z';
+  const arrIso = '2026-11-29T10:30:00.000Z';
+  const originPoint = { latitude: 47.0301, longitude: 21.9601, label: 'Strada Nufărului 1, Oradea', country_code: 'RO' };
+  const destinationPoint = { latitude: 46.7699, longitude: 23.5876, label: 'Piața Unirii 2, Cluj-Napoca', country_code: 'RO' };
+  const rawBilo = [{
+    startDateTime: depIso,
+    arrivalDateTime: arrIso,
+    durationMinutes: 205,
+    time_zone: 'Europe/Bucharest',
+    scheduled: true,
+    real_time: false,
+    source: 'Bilo: operator schedule',
+    legs: [{
+      mode: 'bus',
+      from: 'Oradea · Autogara Intrans',
+      to: 'Cluj-Napoca · Autogara Fany',
+      departureTime: depIso,
+      arrivalTime: arrIso,
+      operator: 'Petdor',
+      lineNames: []
+    }]
+  }];
+  const overpassCalls = [];
+  const mockFetch = async (input, init) => {
+    const u = new URL(String(input?.url || input));
+    if (u.hostname.endsWith('overpass.private.coffee') || u.hostname.endsWith('overpass.kumi.systems')) {
+      overpassCalls.push({ body: decodeURIComponent(String(init?.body || '').replace(/^data=/, '')), ua: String(init?.headers?.['User-Agent'] || '') });
+      const stop1 = { type: 'node', id: 101, lat: 47.0335, lon: 21.9590, tags: { name: 'Nufărul', public_transport: 'stop_position', highway: 'bus_stop' } };
+      const stop2 = { type: 'node', id: 102, lat: 47.0520, lon: 21.9555, tags: { name: 'Autogara Intrans', public_transport: 'station' } };
+      const wayPlatform = { type: 'way', id: 9001, center: { lat: 47.0308, lon: 21.9599 }, tags: { name: 'Platformă Nufărul', public_transport: 'platform' } };
+      const relation = { type: 'relation', id: 70028, members: [
+        { type: 'node', ref: 101, role: 'stop' }, { type: 'node', ref: 102, role: 'stop' }
+      ], tags: { type: 'route', route: 'bus', ref: '28', operator: 'OTL Oradea' } };
+      return Response.json({ elements: [stop1, stop2, wayPlatform, relation] });
+    }
+    if (u.hostname === 'api.geoapify.com' && u.pathname === '/v1/routing') {
+      const [a, b] = String(u.searchParams.get('waypoints') || '').split('|').map(p => p.split(',').map(Number));
+      const meters = haversineMeters({ latitude: a[0], longitude: a[1] }, { latitude: b[0], longitude: b[1] });
+      return Response.json({ features: [{
+        geometry: { type: 'LineString', coordinates: [[a[1], a[0]], [b[1], b[0]]] },
+        properties: { distance: Math.max(15, meters), time: Math.max(40, meters / 1.3), legs: [{ steps: [] }] }
+      }] });
+    }
+    if (u.hostname === 'api.geoapify.com' && u.pathname === '/v1/geocode/search') {
+      const text = String(u.searchParams.get('text') || '');
+      if (u.searchParams.get('type') === 'city') {
+        if (/Cluj/i.test(text)) return Response.json({ results: [{ name: 'Cluj-Napoca', city: 'Cluj-Napoca', country_code: 'ro', lat: 46.7712, lon: 23.6236, result_type: 'city' }] });
+        return Response.json({ results: [{ name: 'Oradea', city: 'Oradea', country_code: 'ro', lat: 47.0465, lon: 21.9189, result_type: 'city' }] });
+      }
+      if (/Intrans/i.test(text)) {
+        return Response.json({ results: [{ name: 'Autogara Intrans', street: 'Strada Slt. Gheorghe Ionescu', housenumber: '2', city: 'Oradea', country_code: 'ro', lat: 47.0518, lon: 21.9562, result_type: 'building', formatted: 'Autogara Intrans, Strada Slt. Gheorghe Ionescu 2, Oradea, Romania' }] });
+      }
+      if (/Fany/i.test(text)) {
+        return Response.json({ results: [{ name: 'Autogara Fany', street: 'Strada Constantin Brâncuși', housenumber: '148', city: 'Cluj-Napoca', country_code: 'ro', lat: 46.7842, lon: 23.5875, result_type: 'building', formatted: 'Autogara Fany, Strada Constantin Brâncuși 148, Cluj-Napoca, Romania' }] });
+      }
+      return Response.json({ results: [], features: [] });
+    }
+    if (u.hostname === 'api.geoapify.com' && u.pathname === '/v2/places') {
+      return Response.json({ features: [] });
+    }
+    return Response.json({});
+  };
+  const enriched = await enrichRomanianDoorToDoorJourneys(
+    { GEOAPIFY_API_KEY: 'test', RO_OSM_URBAN_FALLBACK: 'true' },
+    rawBilo,
+    { originPoint, destinationPoint, originCity: 'Oradea', destinationCity: 'Cluj-Napoca',
+      localPlanner: async () => ({ status: 'not_configured', journeys: [] }), lang: 'ro', fetchImpl: mockFetch }
+  );
+  assert.equal(enriched.length, 1);
+  assert.equal(enriched[0].door_to_door_mapped, true);
+  assert.ok(overpassCalls.length >= 1, 'OSM urban planner must query Overpass when RO_OSM_URBAN_FALLBACK=true');
+  for (const call of overpassCalls) {
+    assert.match(call.ua, /myPocketAI/, 'Overpass requests must carry a descriptive User-Agent');
+    assert.ok(call.body.includes('way(around:900'), 'Query must include way platform scan with 900 m radius');
+    assert.ok(call.body.includes('out center;'), 'Query must fetch way platform centers');
+    assert.ok(!call.body.includes('around:1150'), 'Legacy 1150 m radius must be replaced by 900 m');
+  }
+  const busLeg = enriched[0].legs.find(l => l.mode === 'bus' && (l.lineNames || []).includes('28'));
+  assert.ok(busLeg, `Expected OSM Oradea Bus 28 access leg, got modes: ${enriched[0].legs.map(l => l.mode).join(',')}`);
+  assert.equal(busLeg.operator.includes('OTL Oradea'), true, 'Bus leg keeps the OSM operator attribution');
+  assert.equal(enriched[0].legs[0].mode, 'walking', 'Access walk precedes the bus leg');
+  assert.ok((enriched[0].legs[0].distanceMeters || 0) < 450, 'Access walk is the short verified walk to the bus stop, not a 6.5 km rural hike');
+}
+
+// ---------------------------------------------------------------------------
+// 12. Fix C regressions:
+//     a) domestic RO -> RO flight discovery must never probe a foreign
+//        borderAirport (ROU/Bulgaria burned 9 SerpApi queries = 18 subrequests);
+//     b) unreachable early services (05:25 CLJ departure for a 05:00 request)
+//        rank behind reachable ones (06:45 OMR departure);
+//     c) domestic Romanian flights board at T-55 (not T-90), so the 06:45
+//        OMR -> OTP service has a real 05:00..05:50 access window.
+// ---------------------------------------------------------------------------
+{
+  const searchRequests = [];
+  const domesticOrigin = { latitude: 44.5010, longitude: 26.0850, country_code: 'RO', label: 'Str. Martori 10, București' };
+  const domesticDestination = { latitude: 46.7860, longitude: 23.6840, country_code: 'RO', label: 'Str. Memorandumului 5, Cluj-Napoca' };
+  const roAirports = async (_env, place) => ({
+    status: 'candidates_only',
+    airports: place === domesticOrigin
+      ? [{ iata: 'OMR', country_code: 'RO', distanceMeters: 6000 }]
+      : [{ iata: 'CLJ', country_code: 'RO', distanceMeters: 8000 }, { iata: 'ROU', country_code: 'BG', distanceMeters: 120000 }]
+  });
+  const earlyFlight = { legs: [{ from: 'OMR', to: 'CLJ', startLocal: '2026-11-30 05:25', endLocal: '2026-11-30 06:25', airline: 'Early service', flightNumber: 'E100' }], totalFlightDurationMinutes: 60 };
+  const reachableFlight = { legs: [{ from: 'OMR', to: 'CLJ', startLocal: '2026-11-30 06:45', endLocal: '2026-11-30 07:45', airline: 'Morning service', flightNumber: 'M200' }], totalFlightDurationMinutes: 60 };
+  const discovery = await discoverMixedFlightCandidates(
+    { SERPAPI_FLIGHTS_PILOT_ENABLED: 'true', SERPAPI_FLIGHTS_TERMS_REVIEWED: 'true' },
+    { origin: domesticOrigin, destination: domesticDestination,
+      departureAt: '2026-11-30T03:00:00.000Z', now: Date.parse('2026-11-28T20:00:00Z'),
+      discover: roAirports,
+      search: async (_env, req) => { searchRequests.push(req); return { status: 'candidate_results_only', candidates: [earlyFlight, reachableFlight] }; },
+      maxProviderQueries: 4 }
+  );
+  assert.equal(discovery.borderAirport, null, 'Domestic RO -> RO must never nominate a foreign borderAirport');
+  assert.ok(!searchRequests.some(q => q.arrivalAirports.length === 1 && q.arrivalAirports[0] === 'ROU'),
+    'No single-arrival probe against the foreign airport');
+  assert.equal(discovery.candidates[0]?.legs?.[0]?.startLocal, '2026-11-30 06:45',
+    'Reachable 06:45 service must rank ahead of the unreachable 05:25 service');
+
+  const ranked = rankMixedFlightCandidates([earlyFlight, reachableFlight], {
+    requestedDepartureLocal: '2026-11-30 05:00', checkInMinutes: 55 });
+  assert.deepEqual(ranked.map(f => f.legs[0].startLocal), ['2026-11-30 06:45', '2026-11-30 05:25'],
+    'Unreachable early departure ranks last');
+
+  // Route diversity: more than 3 variants of one corridor spill to the tail.
+  const corridor = n => ({ legs: [{ from: 'OMR', to: 'CLJ', startLocal: `2026-11-30 ${String(7 + n).padStart(2, '0')}:00`, endLocal: `2026-11-30 ${String(8 + n).padStart(2, '0')}:00`, airline: 'Corridor', flightNumber: `C${n}` }], totalFlightDurationMinutes: 60 });
+  const other = { legs: [{ from: 'BBU', to: 'CLJ', startLocal: '2026-11-30 07:30', endLocal: '2026-11-30 08:30', airline: 'Other', flightNumber: 'O1' }], totalFlightDurationMinutes: 60 };
+  const diverse = rankMixedFlightCandidates([corridor(1), corridor(2), corridor(3), corridor(4), other], { max: 10 });
+  assert.equal(diverse.filter(f => f.legs[0].from === 'OMR').length <= 4, true, 'Corridor capped at maxPerRoute before alternatives appear');
+  assert.equal(diverse.some(f => f.legs[0].from === 'BBU'), true, 'Route-diverse alternative stays visible');
+
+  const flightOmrOtp = { legs: [{ from: 'OMR', to: 'OTP', startLocal: '2026-11-30 06:45', endLocal: '2026-11-30 07:45', airline: 'RO Air', flightNumber: 'RO 101' }], fareObserved: { amount: 40, currency: 'GBP' } };
+  const roTripOrigin = { latitude: 44.5010, longitude: 26.0850, country_code: 'RO', label: 'Str. Martori 10, București' };
+  const roTripDestination = { latitude: 44.4350, longitude: 26.0500, country_code: 'RO', label: 'Str. Berzei 12, București' };
+  const zoneBucharest = async () => ({ name: 'Europe/Bucharest', offsetSeconds: 7200 });
+  const accessJourney = {
+    provider: 'OTPB',
+    startDateTime: '2026-11-30T03:10:00.000Z',
+    arrivalDateTime: '2026-11-30T03:45:00.000Z',
+    durationMinutes: 35,
+    legs: [{ mode: 'bus', from: 'Str. Martori 10', to: 'Aeroport Băneasa (OMR)',
+      departurePoint: { lat: 44.5010, lon: 26.0850 },
+      arrivalPoint: { lat: 44.5010, lon: 26.0850 },
+      departureTime: '2026-11-30T03:10:00.000Z', arrivalTime: '2026-11-30T03:45:00.000Z', lineNames: ['65'] }]
+  };
+  const egressJourney = {
+    provider: 'OTPB',
+    startDateTime: '2026-11-30T06:35:00.000Z',
+    arrivalDateTime: '2026-11-30T07:10:00.000Z',
+    durationMinutes: 35,
+    legs: [{ mode: 'tram', from: 'Aeroport Henri Coandă', to: 'Str. Berzei 12',
+      departurePoint: { lat: 44.5710, lon: 26.0850 },
+      arrivalPoint: { lat: 44.4350, lon: 26.0500 },
+      departureTime: '2026-11-30T06:35:00.000Z', arrivalTime: '2026-11-30T07:10:00.000Z', lineNames: ['41'] }]
+  };
+  const airportRo = async (_env, place) => ({
+    status: 'candidates_only',
+    airports: place === roTripOrigin
+      ? [{ iata: 'OMR', name: 'Băneasa', latitude: 44.5010, longitude: 26.0850, country_code: 'RO' }]
+      : [{ iata: 'OTP', name: 'Henri Coandă', latitude: 44.5710, longitude: 26.0850, country_code: 'RO' }]
+  });
+  const domesticConnect = await connectCandidateFlightToGround({}, {
+    origin: roTripOrigin, destination: roTripDestination, flight: flightOmrOtp,
+    requestedAt: '2026-11-30T03:00:00.000Z'
+  }, {
+    now: Date.parse('2026-11-28T20:00:00Z'),
+    discover: airportRo, resolveZone: zoneBucharest,
+    planAccess: async () => ({ status: 'success', journeys: [accessJourney] }),
+    planEgress: async () => ({ status: 'success', journeys: [egressJourney] })
+  });
+  assert.equal(domesticConnect.boardingBufferMinutes, 55, 'Domestic RO flights use the 55-minute check-in buffer');
+  assert.equal(domesticConnect.boardingDeadline, '2026-11-30T03:50:00.000Z', '06:45 OMR departure boards at 05:50 local, reachable from a 05:00 door time');
+  assert.equal(domesticConnect.completeDoorToDoor, true, 'The 05:00..05:50 window admits the 03:45Z access arrival');
+  const tightConnect = await connectCandidateFlightToGround({}, {
+    origin: roTripOrigin, destination: roTripDestination, flight: flightOmrOtp,
+    requestedAt: '2026-11-30T03:00:00.000Z'
+  }, {
+    now: Date.parse('2026-11-28T20:00:00Z'),
+    discover: airportRo, resolveZone: zoneBucharest,
+    planAccess: async () => ({ status: 'success', journeys: [{
+      ...accessJourney, arrivalDateTime: '2026-11-30T03:55:00.000Z',
+      legs: [{ ...accessJourney.legs[0], arrivalTime: '2026-11-30T03:55:00.000Z' }] }] }),
+    planEgress: async () => ({ status: 'success', journeys: [egressJourney] })
+  });
+  assert.equal(tightConnect.accessJourney, null, 'Access arriving after T-55 is still rejected');
+}
+
+// ---------------------------------------------------------------------------
+// 13. Fix D regressions (index.js):
+//     completeDoorToDoor flight itineraries are promoted into the unified top
+//     options (fareComplete:false, precomputed zero-network detail opener) and
+//     the remaining air candidate cards carry times, duration, carrier/flight
+//     number, and route deduplication.
+// ---------------------------------------------------------------------------
+{
+  const indexSrc = fs.readFileSync(new URL('./index.js', import.meta.url), 'utf8');
+  assert.ok(indexSrc.includes('const promotedAir=promoteCompleteMixedAirOptions(flights);'),
+    'renderMixedUnifiedResults must promote complete air itineraries');
+  assert.ok(indexSrc.includes('...promotedAir]'), 'Promoted itineraries join the unified top options list');
+  assert.ok(indexSrc.includes('fareComplete:false,'), 'Promoted itineraries keep fareComplete:false');
+  assert.ok(indexSrc.includes('if(journey.mixedAirGroundCandidate){appendMixedAirGroundDetails(body,journey);return;}'),
+    'Selecting a promoted card opens the precomputed details branch');
+  assert.ok(indexSrc.includes('resolveMixedFlightGroundOptions(state.lastTransitChoice,journey.mixedAirGroundCandidate,details);'),
+    'Promoted detail opener reuses the precomputed resolver without network calls');
+  assert.ok(indexSrc.includes('const sig=legs.map(l=>[l.from,l.to,l.startLocal,l.flightNumber||l.airline].join(\'|\')).join(\'>\');'),
+    'Air candidate cards deduplicate by route signature');
+  assert.ok(indexSrc.includes('const durationMin=Number(flight?.totalFlightDurationMinutes);'),
+    'Air candidate cards show total flight duration');
+  assert.ok(indexSrc.includes('const carrier=String(legs[0].airline||\'\').trim();'),
+    'Air candidate cards show the carrier');
+  // The locked rendering contracts survive: ground operator + air candidate
+  // sections are still appended for incomplete evidence.
+  assert.ok(indexSrc.includes('if(providers.length)appendMixedGroundOperatorCards(host,providers,choice);'));
+  assert.ok(indexSrc.includes('if(flights.length)appendMixedAirCandidateCards(host,flights,choice);'));
+}
+
+// ---------------------------------------------------------------------------
+// 14. Destination street fallback in the one-field journey UI: a destination
+//     whose exact house number is unmapped (0 verified / 0 completion matches)
+//     offers the verified street instead of dead-ending.
+// ---------------------------------------------------------------------------
+{
+  const makeEl = tag => {
+    const cls = new Set();
+    const el = {
+      tag, children: [], style: {}, listeners: new Map(), textContent: '', value: '',
+      className: '', id: '', hidden: false, disabled: false,
+      classList: { add(...c) { c.forEach(x => cls.add(x)); }, remove(...c) { c.forEach(x => cls.delete(x)); }, contains: x => cls.has(x) },
+      append(...nodes) { for (const n of nodes) this.children.push(n); },
+      replaceChildren(...nodes) { this.children = nodes; },
+      setAttribute(k, v) { this[k] = v; }, getAttribute(k) { return this[k]; },
+      removeAttribute() {}, remove() {}, addEventListener(ev, fn) {
+        if (!this.listeners.has(ev)) this.listeners.set(ev, []);
+        this.listeners.get(ev).push(fn);
+      }, removeEventListener() {},
+      dispatch(ev, extra = {}) {
+        for (const fn of (this.listeners.get(ev) || [])) fn({ target: this, preventDefault() {}, stopImmediatePropagation() {}, ...extra });
+      }, click() { if (typeof this.onclick === 'function') this.onclick({ preventDefault() {} }); this.dispatch('click'); },
+      focus() {}, blur() {}, contains: () => true, isConnected: true
+    };
+    return el;
+  };
+  const host = makeEl('div'); host.id = 'moduleLayerBody';
+  const chatInput = makeEl('input');
+  let pendingTimer = null;
+  const doc = {
+    createElement: makeEl,
+    createTextNode: text => ({ textContent: String(text ?? ''), children: [] }),
+    getElementById: id => (id === 'moduleLayerBody' ? host : null),
+    querySelector: () => null, contains: () => true, body: { contains: () => true }
+  };
+  const uiMocks = new Map([
+    ['Nufărului 1, Oradea', {
+      candidates: [{ label: 'Strada Nufărului 1A, Oradea, România', latitude: 47.03005, longitude: 21.96030, city: 'Oradea', country_code: 'RO', street: 'Strada Nufărului', house_number: '1A', kind: 'building' }],
+      completions: []
+    }],
+    ['Crângași 2, București', { candidates: [], completions: [] }],
+    ['Strada Crângași, București', {
+      candidates: [{ label: 'Strada Crângași, Sector 6, București, România', latitude: 44.4519, longitude: 26.0478, city: 'București', country_code: 'RO', street: 'Strada Crângași', kind: 'street' }],
+      completions: []
+    }]
+  ]);
+  const ctx = vm.createContext({
+    state: { language: 'ro', activeModule: 'maps', busy: false, navigationReturnContext: null },
+    CLIENT_CONFIG: { apiUrl: 'https://example.test/api/chat' },
+    TRAVEL_MODE_TEXT: { ro: ['Cum călătorești?', 'Pe jos', 'Transport public', 'Cu mașina'], en: ['How do you travel?', 'Walking', 'Public transport', 'Driving'] },
+    $: id => doc.getElementById(id),
+    inputEl: chatInput,
+    document: doc,
+    AbortController,
+    fetch: async (_url, opts) => {
+      const { journey_suggest } = JSON.parse(opts.body);
+      return { ok: true, json: async () => uiMocks.get(journey_suggest.query) || { candidates: [], completions: [] } };
+    },
+    setTimeout: fn => { pendingTimer = fn; return 1; },
+    clearTimeout: () => { pendingTimer = null; },
+    setModuleLayerMode: () => {},
+    dialogText: (ro, en) => ro || en,
+    rememberNavigationSource: () => {},
+    enterModuleRouteConversation: () => {},
+    submitMessage: async () => {},
+    runModuleSearch: async () => {},
+    parseJourneyExpression,
+    assistantJourneyHandoff
+  });
+  vm.runInContext(ONE_FIELD_JOURNEY_SCRIPT, ctx);
+  ctx.showOneFieldJourney({ id: 'journey', mixedJourney: true });
+  const [, uiInput, , , statusEl, resultsEl] = host.children[0].children;
+  uiInput.value = 'De la Nufărului 1, Oradea la Crângași 2, București';
+  uiInput.dispatch('input');
+  await pendingTimer();
+  for (let i = 0; i < 8; i++) await new Promise(r => setImmediate(r));
+  assert.ok(resultsEl.children.length >= 1, 'Unmapped destination house number must still offer the verified street');
+  assert.match(resultsEl.children[0].textContent, /Strada Crângași/);
+  assert.match(statusEl.textContent, /confirmă strada de destinație/i);
+}
+
+globalThis.fetch = origFetch;
+console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections, Nufărului 1 Sântion isolation + apartment sub-numbers, București Nord Gr.A exonym fold, OSM way-platform urban fallback, domestic RO->RO flight budget/reachability/55-min boarding, complete air itinerary promotion, destination street fallback)');
+

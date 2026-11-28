@@ -10,7 +10,7 @@ const point=p=>p&&p.latitude!=null&&p.longitude!=null&&Number.isFinite(+p.latitu
 export async function searchMixedIndicativeOptions(env,{
  origin,destination,departureAt=null,language='ro',international=false,cache=null,cacheBaseUrl=null,
  signal=null,onProgress=null,includeFlights=true,includeGroundDiscovery=true,
- maxFlightQueries=9,flightEnrichLimit=6
+ maxFlightQueries=4,flightEnrichLimit=6
 }={},dependencies={}){
  if(!point(origin)||!point(destination))return {};
  const rad=Math.PI/180,lat=(destination.latitude-origin.latitude)*rad,lon=(destination.longitude-origin.longitude)*rad;
@@ -46,7 +46,7 @@ export async function searchMixedIndicativeOptions(env,{
  },{planner:dependencies.planAccess});
  const airWork=(async()=>{
   const air=includeFlights&&(international||km>=150)?await bounded(
-   ()=>discoverAir(env,{origin,destination,departureAt,maxDays:3,maxQueries:maxFlightQueries,cache,cacheBaseUrl,budgetMs:22000,signal}),
+   ()=>discoverAir(env,{origin,destination,departureAt,maxDays:3,maxProviderQueries:maxFlightQueries,cache,cacheBaseUrl,budgetMs:22000,signal}),
    25000,{status:'provider_unavailable',candidates:[]}):{status:'disabled',candidates:[]};
   let flights=Array.isArray(air?.candidates)?air.candidates.slice(0,6):[],ready=false;
   if(flights.length){

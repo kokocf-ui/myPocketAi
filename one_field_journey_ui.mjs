@@ -481,7 +481,8 @@ function showOneFieldJourney(choice){
     observedRaw='';schedule();return;
    }
    results.replaceChildren();
-   for(const candidate of dedupeSuggestionItems(options)){
+   const items=dedupeSuggestionItems(options);
+   for(const candidate of items){
     if(candidate.completion_only){
      const completed=String(candidate.completion_query||'').trim();
      if(!completed||completed===query||completed===raw)continue;
@@ -499,6 +500,49 @@ function showOneFieldJourney(choice){
     const btn=makeButton(label,()=>void choose(candidate));
     styleDestinationButton(btn);
     results.append(btn);
+   }
+   if(!results.children.length){
+    // Mirror resolveOrigin: when the exact destination house number is unmapped
+    // (0 verified and 0 completion matches), offer the verified street instead.
+    let streetFallbackNote='';
+    const hasHouseNumber=/\b\d+[a-z]?(?:[-/]\d+[a-z]?)?\b/i.test(query);
+    const streetFallback=hasHouseNumber&&query.includes(',')
+     ?query
+      .replace(/(?:,\s*)?\b(?:nr\.?\s*|no\.?\s*)?\d+[a-z]?(?:[-/]\d+[a-z]?)?\b/gi,' ')
+      .replace(/\s+,/g,',')
+      .replace(/\s{2,}/g,' ')
+      .replace(/^,\s*|,\s*$/g,'')
+      .trim()
+     :'';
+    const fallbackQueries=[];
+    if(streetFallback.length>=3&&streetFallback.toLowerCase()!==query.toLowerCase()){
+     if(!/^(?:strada|str\.?|calea|bulevardul|bd\.?|aleea|piața|piata|splaiul|șoseaua|soseaua|intrarea|street|st\.?|road|rd\.?|avenue|ave\.?|lane|way|square)(?:\s|$)/i.test(streetFallback)&&/,/.test(streetFallback)){
+      fallbackQueries.push('Strada '+streetFallback);
+     }
+     fallbackQueries.push(streetFallback);
+    }
+    for(const fbq of fallbackQueries){
+     const fbOpts=await fetchMatches(fbq,new AbortController());
+     if(!alive()||n!==seq)return;
+     if(input.value.trim()!==typing){observedRaw='';schedule();return;}
+     const fbItems=dedupeSuggestionItems(fbOpts);
+     const fbVerified=fbItems.filter(p=>!p.completion_only&&Number.isFinite(Number(p.latitude))&&Number.isFinite(Number(p.longitude)));
+     if(fbVerified.length>=1){
+      streetFallbackNote=dialogText(
+       'Numărul exact nu este pe hartă; confirmă strada de destinație:',
+       'Exact house number is unmapped; confirm destination street:')+' '+query;
+      for(const candidate of fbItems){
+       if(candidate.completion_only)continue;
+       const label=String(candidate.label||'').trim();
+       const btn=makeButton(label,()=>void choose(candidate));
+       styleDestinationButton(btn);
+       results.append(btn);
+      }
+      break;
+     }
+    }
+    status.textContent=streetFallbackNote;
+    return;
    }
    status.textContent=results.children.length?'':text.noResults;
   }catch(err){

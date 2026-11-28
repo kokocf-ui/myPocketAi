@@ -19,6 +19,11 @@ SMART_COUNTRY_REGISTRY_ENABLED = "true"
 # Owner-authorized free-flight discovery pilot; no paid plan fallback.
 SERPAPI_FLIGHTS_PILOT_ENABLED = "true"
 SERPAPI_FLIGHTS_TERMS_REVIEWED = "true"
+# Verified OSM urban transit fallback (public TransportBis-style route graph via
+# overpass.private.coffee with descriptive User-Agent + caches.default). The
+# RO_URBAN_VPC Oracle planner remains the preferred planner; this only fills
+# urban gaps when the Oracle feed is unavailable (HTTP 503 feed_not_loaded).
+RO_OSM_URBAN_FALLBACK = "true"
 
 [ai]
 binding = "AI"
