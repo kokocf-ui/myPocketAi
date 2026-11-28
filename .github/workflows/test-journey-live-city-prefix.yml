@@ -115,25 +115,37 @@ jobs:
           const connBlob=JSON.stringify({http:connRes.status,status:conn.status,complete:conn.completeDoorToDoor,
             accessLegs:Array.isArray(conn.accessJourney?.legs)?conn.accessJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
             egressLegs:Array.isArray(conn.egressJourney?.legs)?conn.egressJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
-            connStatus:conn.connection_status||null,regional:conn.onward_status||conn.regional_status||null,
+            ap:[conn.airportFrom?.latitude,conn.airportFrom?.longitude,conn.airportTo?.latitude,conn.airportTo?.longitude],
             keys:Object.keys(conn).slice(0,20)}).slice(0,3400);
           const mid=Math.ceil(connBlob.length/2);
           console.log('::error title=connA::'+connBlob.slice(0,mid));
           console.log('::error title=connB::'+(connBlob.slice(mid)||'END'));
 
-          // Overpass census around the Oradea airport: which real public-transport
-          // stops and route relations exist within 1800 m? Decides whether the
-          // widened airport ring can find a scheduled connection.
+          // Overpass census around the DISCOVERED Oradea airport point: which
+          // real public-transport stops and route relations exist within 2500 m?
           try{
-            const ovRes=await fetch('https://overpass.private.coffee/api/interpreter',{
-              method:'POST',
-              headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8','User-Agent':'myPocketAI live probe'},
-              body:'data='+encodeURIComponent('[out:json][timeout:20];(node(around:1800,47.03560,21.90450)["highway"="bus_stop"];node(around:1800,47.03560,21.90450)["public_transport"];node(around:1800,47.03560,21.90450)["railway"~"station|halt"];)->.s;.s out center 12;'),
-              signal:AbortSignal.timeout(28000)});
-            const ov=await ovRes.json().catch(()=>({}));
-            const stops=(ov.elements||[]).slice(0,8).map(e=>String(e.tags?.name||e.tags?.ref||'?',0,30));
-            console.log('::notice title=omrStops::'+JSON.stringify({http:ovRes.status,count:(ov.elements||[]).length,stops}));
-          }catch(e){console.log('::notice title=omrStops::probe_failed '+String(e&&e.message||e).slice(0,80))}
+            const ap=conn.airportFrom||{};
+            const aLat=Number(ap.latitude)||47.03560,aLon=Number(ap.longitude)||21.90450;
+            const ovQ='[out:json][timeout:45];(node(around:2500,'+aLat.toFixed(5)+','+aLon.toFixed(5)+')["highway"="bus_stop"];'+
+              'node(around:2500,'+aLat.toFixed(5)+','+aLon.toFixed(5)+')["public_transport"~"stop_position|platform"];'+
+              'node(around:2500,'+aLat.toFixed(5)+','+aLon.toFixed(5)+')["railway"~"station|halt"];)->.s;'+
+              '(.s; rel(bn.s)["type"="route"]; ); out center 40;';
+            for(const ovUrl of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
+              try{
+                const ovRes=await fetch(ovUrl,{method:'POST',
+                  headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8','User-Agent':'myPocketAI live probe'},
+                  body:'data='+encodeURIComponent(ovQ),signal:AbortSignal.timeout(55000)});
+                const ov=await ovRes.json().catch(()=>({}));
+                const stops=(ov.elements||[]).filter(e=>e.type==='node').slice(0,10)
+                  .map(e=>[String(e.tags?.name||e.tags?.ref||'?').slice(0,28),String(e.tags?.route_ref||e.tags?.['bus:routes']||'').slice(0,20)]);
+                const rels=(ov.elements||[]).filter(e=>e.type==='relation').slice(0,8)
+                  .map(e=>[String(e.tags?.ref||'?').slice(0,8),String(e.tags?.name||'').slice(0,40)]);
+                console.log('::error title=omrStops::'+JSON.stringify({via:ovUrl.slice(8,30),apLat:aLat,apLon:aLon,
+                  nodes:stops,routeRels:rels}).slice(0,1400));
+                if((ov.elements||[]).length)break;
+              }catch(e){console.log('::error title=omrStops::'+ovUrl.slice(8,30)+' failed '+String(e&&e.message||e).slice(0,60))}
+            }
+          }catch(e){console.log('::error title=omrStops::probe_failed '+String(e&&e.message||e).slice(0,80))}
 
           // Rail door-to-door leg composition: Nufărului 1 Oradea -> Calea Crângași 3 Bucharest.
           const [railOrig,railDest]=await Promise.all([
