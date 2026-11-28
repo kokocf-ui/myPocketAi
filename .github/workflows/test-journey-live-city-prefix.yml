@@ -108,16 +108,18 @@ jobs:
             origin:{latitude:47.03588,longitude:21.94552,label:'Strada Nufărului 1, Oradea, Romania',country_code:'RO'},
             destination:{latitude:44.4519,longitude:26.0478,label:'Calea Crângași 3, Bucharest, Romania',country_code:'RO'}
           };
-          const connRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+          const connRes=await fetch(endpoint.replace('/api/chat','/api/mixed-flight-connections'),
+            {method:'POST',headers:{'Content-Type':'application/json'},
             body:JSON.stringify(connBody),signal:AbortSignal.timeout(55000)});
           const conn=await connRes.json().catch(()=>({}));
           const connBlob=JSON.stringify({http:connRes.status,status:conn.status,complete:conn.completeDoorToDoor,
             accessLegs:Array.isArray(conn.accessJourney?.legs)?conn.accessJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
             egressLegs:Array.isArray(conn.egressJourney?.legs)?conn.egressJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
             connStatus:conn.connection_status||null,regional:conn.onward_status||conn.regional_status||null,
-            keys:Object.keys(conn).slice(0,20)}).slice(0,3600);
-          console.log('::error title=connA::'+connBlob.slice(0,1800));
-          console.log('::error title=connB::'+connBlob.slice(1800,3600));
+            keys:Object.keys(conn).slice(0,20)}).slice(0,3400);
+          const mid=Math.ceil(connBlob.length/2);
+          console.log('::error title=connA::'+connBlob.slice(0,mid));
+          console.log('::error title=connB::'+(connBlob.slice(mid)||'END'));
 
           // Rail door-to-door leg composition: Nufărului 1 Oradea -> Calea Crângași 3 Bucharest.
           const [railOrig,railDest]=await Promise.all([
