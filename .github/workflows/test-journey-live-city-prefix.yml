@@ -20,23 +20,34 @@ jobs:
           let failed=false;
           for(const prefix of prefixes){
             const text=prefix==='__street'?'Nufărului 1':prefix==='__canonical'?'1 Nufărului':'Nufărului 1, '+prefix;
-            const response=await fetch(endpoint,{
-              method:'POST',headers:{'Content-Type':'application/json'},
-              body:JSON.stringify({journey_suggest:{query:text}}),
-              signal:AbortSignal.timeout(25000)
-            });
-            const data=await response.json().catch(()=>({}));
+            const channel=prefix.startsWith('__')?'::notice title=pfx::':'::error title=pfx::';
+            let data={},http=0,netErr='';
+            try{
+              const response=await fetch(endpoint,{
+                method:'POST',headers:{'Content-Type':'application/json'},
+                body:JSON.stringify({journey_suggest:{query:text}}),
+                signal:AbortSignal.timeout(25000)
+              });
+              http=response.status;
+              data=await response.json().catch(()=>({}));
+            }catch(e){netErr=String(e&&e.message||e).slice(0,120)}
             const options=[...(Array.isArray(data.completions)?data.completions:[]),
               ...(Array.isArray(data.candidates)?data.candidates:[])];
             const matches=options.filter(p=>/oradea/i.test(String(p.label||'')));
-            console.log(JSON.stringify({prefix,http:response.status,
+            console.log(JSON.stringify({prefix,http,
               completionCount:data.completions?.length||0,
               verifiedAddressCount:data.candidates?.length||0,
               exactNumberRequired:data.exact_number_required,
               matches:matches.slice(0,3).map(x=>x.label),
               topResults:options.slice(0,15).map(x=>x.label),
               error:data.error||''}));
-            if(!response.ok||(!prefix.startsWith('__')&&!matches.length))failed=true;
+            const diag={http,netErr,compl:data.completions?.length||0,ver:data.candidates?.length||0,
+              m:matches.slice(0,2).map(x=>String(x.label).slice(0,60)),
+              t:options.slice(0,4).map(x=>String(x.label).slice(0,60)),
+              err:String(data.error||'').slice(0,40)};
+            console.log(channel+prefix+'::'+JSON.stringify(diag).slice(0,700));
+            if(netErr||!http)console.log('::error title=pfx-net::'+prefix+' '+netErr);
+            if(!http||(!prefix.startsWith('__')&&!matches.length))failed=true;
           }
           // Diagnostic: compare the existing country-scoped structured city
           // resolver, without guessing a destination in the product.
@@ -48,6 +59,10 @@ jobs:
             console.log(JSON.stringify({structuredCityPrefix:query,http:r.status,
               candidateCount:result.candidates?.length||0,
               topResults:(result.candidates||[]).slice(0,12).map(v=>v.label),error:result.error||''}));
+            console.log('::notice title=struct::'+query+'::'+JSON.stringify({http:r.status,
+              n:result.candidates?.length||0,
+              t:(result.candidates||[]).slice(0,4).map(v=>String(v.label).slice(0,60)),
+              err:String(result.error||'').slice(0,40)}).slice(0,700));
           }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
