@@ -83,11 +83,10 @@ jobs:
                 signal:AbortSignal.timeout(25000)});
             }catch(e){netErr=String(e&&e.message||e).slice(0,100)}
             const result=r?await r.json().catch(()=>({})):{};
-            const opts=[...(result.completions||[]),...(result.candidates||[])];
             console.log('::notice title=diag::'+name+'::'+JSON.stringify({http:r?r.status:0,netErr,
-              cands:(result.candidates||[]).slice(0,3).map(v=>String(v.label).slice(0,70)),
-              compl:(result.completions||[]).slice(0,3).map(v=>String(v.label||v.query||'').slice(0,70)),
-              err:String(result.error||'').slice(0,40)}).slice(0,900));
+              cands:(result.candidates||[]).slice(0,4).map(v=>[String(v.label).slice(0,55),Number(v.latitude?.toFixed?.(5)||v.latitude),Number(v.longitude?.toFixed?.(5)||v.longitude),String(v.city||'').slice(0,20),String(v.kind||'')]),
+              compl:(result.completions||[]).slice(0,3).map(v=>String(v.label||v.query||'').slice(0,60)),
+              err:String(result.error||'').slice(0,40)}).slice(0,1000));
           }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
