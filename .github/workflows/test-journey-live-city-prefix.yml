@@ -88,6 +88,18 @@ jobs:
               compl:(result.completions||[]).slice(0,3).map(v=>String(v.label||v.query||'').slice(0,60)),
               err:String(result.error||'').slice(0,40)}).slice(0,1000));
           }
+          // Internal pipeline diagnostics for the failing street-first query.
+          for(const dbgQuery of ['Nufărului 1, Oradea']){
+            const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:dbgQuery},journey_debug:1}),
+              signal:AbortSignal.timeout(30000)});
+            const result=await r.json().catch(()=>({}));
+            console.log('::notice title=dbgq::'+JSON.stringify({http:r.status,
+              cands:(result.candidates||[]).length,compl:(result.completions||[]).length}));
+            for(const stage of (result.diag||[]))
+              console.log('::notice title='+String(stage.stage||'stage').replace(/[^a-z_]/gi,'')+'::'+JSON.stringify(stage).slice(0,850));
+            if(!result.diag)console.log('::notice title=nodiag::worker predates diagnostics');
+          }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
           // Live regression checks for bare multi-city POI, station deduplication, and London Victoria Station
