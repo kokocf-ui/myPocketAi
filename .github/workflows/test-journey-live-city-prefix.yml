@@ -64,6 +64,31 @@ jobs:
               t:(result.candidates||[]).slice(0,4).map(v=>String(v.label).slice(0,60)),
               err:String(result.error||'').slice(0,40)}).slice(0,700));
           }
+          // Deep diagnostics for the full-city regression: street-level query,
+          // GPS-biased query (device-like) and structured street/number stages.
+          const oradeaGps={latitude:47.0560,longitude:21.9370};
+          const diagProbes=[
+            ['streetOnly',null,{journey_suggest:{query:'Strada Nufărului, Oradea'}}],
+            ['numWithGps',oradeaGps,{journey_suggest:{query:'Nufărului 1, Oradea',location:oradeaGps}}],
+            ['bareWithGps',oradeaGps,{journey_suggest:{query:'Nufărului 1',location:oradeaGps}}],
+            ['streetStage',null,{address_lookup:{stage:'street',country:'ro',city:'Oradea',street:'',query:'Nufărului',postcode:'',region:''}}],
+            ['numberStage',null,{address_lookup:{stage:'number',country:'ro',city:'Oradea',street:'Nufărului',query:'1',postcode:'',region:''}}],
+            ['numStradaText',null,{journey_suggest:{query:'Strada Nufărului 1, Oradea'}}]
+          ];
+          for(const [name,gps,body] of diagProbes){
+            let r=null,netErr='';
+            try{
+              r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+                body:JSON.stringify(gps?{...body,...(body.journey_suggest?{journey_suggest:{...body.journey_suggest,location:gps}}:{})}:body),
+                signal:AbortSignal.timeout(25000)});
+            }catch(e){netErr=String(e&&e.message||e).slice(0,100)}
+            const result=r?await r.json().catch(()=>({})):{};
+            const opts=[...(result.completions||[]),...(result.candidates||[])];
+            console.log('::notice title=diag::'+name+'::'+JSON.stringify({http:r?r.status:0,netErr,
+              cands:(result.candidates||[]).slice(0,3).map(v=>String(v.label).slice(0,70)),
+              compl:(result.completions||[]).slice(0,3).map(v=>String(v.label||v.query||'').slice(0,70)),
+              err:String(result.error||'').slice(0,40)}).slice(0,900));
+          }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
           // Live regression checks for bare multi-city POI, station deduplication, and London Victoria Station
