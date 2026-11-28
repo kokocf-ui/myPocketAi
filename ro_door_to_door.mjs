@@ -527,15 +527,15 @@ function materializeLocalJourneyLegs(journey,fromPt,toPt,maxRadiusM=350){
 const osmUrbanCache=new Map();
 
 const RO_AIRPORT_TERMINALS=Object.freeze([
-  {iata:'OTP',latitude:44.5707,longitude:26.0744,label:'Aeroportul Internațional Henri Coandă București'},
+  {iata:'OTP',latitude:44.5712,longitude:26.0770,label:'Aeroportul Internațional Henri Coandă București'},
   {iata:'BBU',latitude:44.4961,longitude:26.0825,label:'Aeroportul Internațional București Băneasa'},
-  {iata:'OMR',latitude:47.0315,longitude:21.9038,label:'Aeroportul Internațional Oradea'},
-  {iata:'CLJ',latitude:46.7821,longitude:23.6869,label:'Aeroportul Internațional Avram Iancu Cluj'},
+  {iata:'OMR',latitude:47.0356,longitude:21.9045,label:'Aeroportul Internațional Oradea'},
+  {iata:'CLJ',latitude:46.7822,longitude:23.6868,label:'Aeroportul Internațional Avram Iancu Cluj'},
   {iata:'TSR',latitude:45.8086,longitude:21.3279,label:'Aeroportul Internațional Traian Vuia Timișoara'},
   {iata:'IAS',latitude:47.1785,longitude:27.6206,label:'Aeroportul Internațional Iași'},
   {iata:'SBZ',latitude:45.7874,longitude:24.0913,label:'Aeroportul Internațional Sibiu'},
   {iata:'GHV',latitude:45.7042,longitude:25.5249,label:'Aeroportul Internațional Brașov-Ghimbav'},
-  {iata:'BAY',latitude:47.6584,longitude:23.4701,label:'Aeroportul Internațional Maramureș'},
+  {iata:'BAY',latitude:47.6599,longitude:23.4682,label:'Aeroportul Internațional Maramureș'},
   {iata:'SUJ',latitude:47.6875,longitude:26.3541,label:'Aeroportul Internațional Ștefan cel Mare Suceava'},
   {iata:'BCM',latitude:46.5219,longitude:26.9103,label:'Aeroportul Internațional George Enescu Bacău'},
   {iata:'CRA',latitude:44.3181,longitude:23.8886,label:'Aeroportul Internațional Craiova'},
@@ -550,19 +550,17 @@ export function snapRomanianAirportTerminal(pt){
   if(!ll||!inRomaniaApprox(ll))return pt;
   const code=String(pt?.iata||'').trim().toUpperCase();
   const text=String(pt?.name||pt?.label||'');
-  const isAirportLike=Boolean(code)||/\b(?:aeroport\w*|airport|henri coand|avram iancu|traian vuia)\b/i.test(text);
+  const isAirportLike=Boolean(code)||/\b(?:aeroport\w*|airport|henri coand|avram iancu|traian vuia|maramure[sșş])\b/i.test(text);
   if(!isAirportLike)return pt;
   for(const term of RO_AIRPORT_TERMINALS){
     const d=pointDistanceMeters(ll,term);
-    if((code&&code===term.iata&&d<=3500)||(!code&&d<=2400)){
-      if(d<=1050){
-        return {...pt,latitude:term.latitude,longitude:term.longitude,label:String(pt?.label||pt?.name||term.label)};
-      }
-      const ratio=1050/d;
+    if((code&&code===term.iata&&d<=4500)||(!code&&d<=3200)){
       return {
         ...pt,
-        latitude:ll.latitude+(term.latitude-ll.latitude)*ratio,
-        longitude:ll.longitude+(term.longitude-ll.longitude)*ratio,
+        latitude:term.latitude,
+        longitude:term.longitude,
+        lat:term.latitude,
+        lon:term.longitude,
         label:String(pt?.label||pt?.name||term.label)
       };
     }
@@ -584,7 +582,10 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
   let topo=osmUrbanCache.get(gridKey);
   if(!topo||topo.until<=Date.now()){
     topo=await withInflight(inflight,'osm-urban:'+gridKey,async()=>{
-      const q=`[out:json][timeout:5];(nwr(around:950,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["public_transport"~"stop_position|platform"];node(around:950,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["highway"="bus_stop"];node(around:950,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["railway"~"tram_stop|station|halt"];)->.starts;(nwr(around:950,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["public_transport"~"stop_position|platform"];node(around:950,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["highway"="bus_stop"];node(around:950,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["railway"~"tram_stop|station|halt"];)->.ends;rel(bn.starts)["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]->.r1n;rel(bw.starts)["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]->.r1w;(.r1n;.r1w;)->.r1;(rel.r1(bn.ends);rel.r1(bw.ends);)->.direct;node(r.direct)->.rnodes;way(r.direct:"platform")->.rways;(.starts;.ends;.direct;.rnodes;.rways;);out body center;`;
+      // Pure spatial node index query (~150-300 ms even in Bucharest/Cluj/Oradea),
+      // retrieving both origin routes (.r1) and destination routes (.r2) in 1 call
+      // so both 0-transfer direct lines and 1-transfer interchanges are solved cleanly.
+      const q=`[out:json][timeout:8];(node(around:1150,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["public_transport"~"stop_position|platform|station"];node(around:1150,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["highway"="bus_stop"];node(around:1150,${fromPt.latitude.toFixed(5)},${fromPt.longitude.toFixed(5)})["railway"~"tram_stop|station|halt|subway_entrance"];)->.starts;(node(around:1150,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["public_transport"~"stop_position|platform|station"];node(around:1150,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["highway"="bus_stop"];node(around:1150,${toPt.latitude.toFixed(5)},${toPt.longitude.toFixed(5)})["railway"~"tram_stop|station|halt|subway_entrance"];)->.ends;rel(bn.starts)["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]->.r1;rel(bn.ends)["type"="route"]["route"~"^(tram|bus|trolleybus|subway|light_rail|train)$"]->.r2;(.r1;.r2;)->.allr;node(r.allr)->.rnodes;(.starts;.ends;.allr;.rnodes;);out body;`;
       let elements=null;
       for(const endpoint of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
         try{
@@ -592,7 +593,7 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
             method:'POST',
             headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8','Accept':'application/json'},
             body:'data='+encodeURIComponent(q),
-            signal:AbortSignal.timeout(5200)
+            signal:AbortSignal.timeout(7800)
           });
           if(!res.ok)continue;
           const json=await res.json();
@@ -601,53 +602,119 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
       }
       if(!elements){return null;}
       const nodes=new Map();
-      const ways=new Map();
       const rels=[];
       for(const el of elements){
         if(el?.type==='node'&&Number.isFinite(el.lat)&&Number.isFinite(el.lon))nodes.set(el.id,el);
-        else if(el?.type==='way'&&Number.isFinite(el.center?.lat)&&Number.isFinite(el.center?.lon))ways.set(el.id,{...el,lat:el.center.lat,lon:el.center.lon});
+        else if(el?.type==='way'&&Number.isFinite(el.center?.lat)&&Number.isFinite(el.center?.lon))nodes.set(el.id,{...el,lat:el.center.lat,lon:el.center.lon});
         else if(el?.type==='relation'&&Array.isArray(el.members))rels.push(el);
       }
       const modeMap={tram:'tram',light_rail:'tram',bus:'bus',trolleybus:'trolleybus',subway:'metro',train:'train'};
-      let best=null;
+      const modeBonusOf=m=>m==='metro'?-90:m==='train'?-75:m==='tram'?-60:m==='trolleybus'?-30:0;
+      const parsedRels=[];
       for(const rel of rels){
         const tags=rel.tags||{};
         const mode=modeMap[String(tags.route||'').toLowerCase()];
         const ref=String(tags.ref||tags.name||'').trim().slice(0,40);
         if(!mode||!ref)continue;
-        const stopMembers=rel.members
-          .filter(m=>!/^(?:way|track|forward|backward|)$/i.test(String(m?.role||'stop'))||(m?.type==='node'&&Boolean(nodes.get(m.ref)?.tags&&(nodes.get(m.ref).tags.public_transport||nodes.get(m.ref).tags.highway==='bus_stop'||nodes.get(m.ref).tags.railway||nodes.get(m.ref).tags.name))))
-          .map(m=>m?.type==='node'?nodes.get(m.ref):m?.type==='way'?ways.get(m.ref):null)
-          .filter(Boolean);
-        if(stopMembers.length<2)continue;
-        for(let i=0;i<stopMembers.length-1;i++){
-          const aNode=stopMembers[i];
+        const rawStops=rel.members
+          .filter(m=>m?.type==='node'&&nodes.has(m.ref)&&!/^(?:way|track|forward|backward)$/i.test(String(m?.role||'')))
+          .map(m=>nodes.get(m.ref))
+          .filter(n=>n?.tags&&(n.tags.public_transport||n.tags.highway==='bus_stop'||n.tags.railway||n.tags.name));
+        const stopMembers=[];
+        for(const n of rawStops){
+          const prev=stopMembers.at(-1);
+          if(prev&&pointDistanceMeters({latitude:prev.lat,longitude:prev.lon},{latitude:n.lat,longitude:n.lon})<35)continue;
+          stopMembers.push(n);
+        }
+        if(stopMembers.length>=2){
+          parsedRels.push({
+            id:rel.id,mode,ref,
+            operator:String(tags.operator||tags.network||'').trim().slice(0,60),
+            stops:stopMembers
+          });
+        }
+      }
+
+      const stopLabel=n=>String(n.tags?.name||n.tags?.['name:ro']||'Stație transport local').trim();
+      const makeSegment=(r,i,k)=>{
+        const aNode=r.stops[i],bNode=r.stops[k];
+        const slice=r.stops.slice(i,k+1);
+        return {
+          mode:r.mode,ref:r.ref,operator:r.operator,
+          stopCount:Math.max(1,k-i),
+          aPt:{latitude:Number(aNode.lat),longitude:Number(aNode.lon),label:stopLabel(aNode)},
+          bPt:{latitude:Number(bNode.lat),longitude:Number(bNode.lon),label:stopLabel(bNode)},
+          coords:slice.map(n=>[Number(n.lon),Number(n.lat)])
+        };
+      };
+
+      let best=null;
+      // Pass 1: Direct 0-transfer routes
+      for(const r of parsedRels){
+        for(let i=0;i<r.stops.length-1;i++){
+          const aNode=r.stops[i];
           const dA=pointDistanceMeters(fromPt,{latitude:aNode.lat,longitude:aNode.lon});
-          if(dA>950)continue;
-          for(let k=i+1;k<stopMembers.length;k++){
-            const bNode=stopMembers[k];
+          if(dA>1150)continue;
+          for(let k=i+1;k<r.stops.length;k++){
+            const bNode=r.stops[k];
             const dB=pointDistanceMeters(toPt,{latitude:bNode.lat,longitude:bNode.lon});
-            if(dB>950)continue;
-            if(pointDistanceMeters({latitude:aNode.lat,longitude:aNode.lon},{latitude:bNode.lat,longitude:bNode.lon})<500)continue;
-            const bonus=(mode==='tram'||mode==='metro')?-60:mode==='trolleybus'?-30:0;
-            const score=dA+dB+(k-i)*16+bonus;
+            if(dB>1150)continue;
+            if(pointDistanceMeters({latitude:aNode.lat,longitude:aNode.lon},{latitude:bNode.lat,longitude:bNode.lon})<450)continue;
+            const score=dA+dB+(k-i)*14+modeBonusOf(r.mode);
             if(!best||score<best.score){
-              const slice=stopMembers.slice(i,k+1);
-              const coords=slice.map(n=>[Number(n.lon),Number(n.lat)]);
-              const fromStopName=String(aNode.tags?.name||aNode.tags?.['name:ro']||'Stație transport local').trim();
-              const toStopName=String(bNode.tags?.name||bNode.tags?.['name:ro']||'Stație transport local').trim();
-              best={
-                score,mode,ref,
-                operator:String(tags.operator||tags.network||'').trim().slice(0,60),
-                stopCount:Math.max(1,k-i),
-                aPt:{latitude:Number(aNode.lat),longitude:Number(aNode.lon),label:fromStopName},
-                bPt:{latitude:Number(bNode.lat),longitude:Number(bNode.lon),label:toStopName},
-                coords
-              };
+              best={score,dA,dB,segments:[makeSegment(r,i,k)],transferWalkM:0};
             }
           }
         }
       }
+
+      // Pass 2: 1-transfer interchange routes (e.g. OTP Bus 100 -> Tram 41 Crângași,
+      // OTP CFR Train -> Metro M1 Crângași, Oradea Tram -> Bus 28 OMR, Sântandrei -> Tram Gara Oradea)
+      if(!best||(best.dA+best.dB)>1350){
+        const originCandidates=[];
+        const destCandidates=[];
+        for(const r of parsedRels){
+          let bestOriginIdx=-1,bestOriginD=Infinity;
+          let bestDestIdx=-1,bestDestD=Infinity;
+          for(let idx=0;idx<r.stops.length;idx++){
+            const pt={latitude:r.stops[idx].lat,longitude:r.stops[idx].lon};
+            const dO=pointDistanceMeters(fromPt,pt);
+            if(dO<=1150&&dO<bestOriginD&&idx<r.stops.length-1){bestOriginD=dO;bestOriginIdx=idx;}
+            const dD=pointDistanceMeters(toPt,pt);
+            if(dD<=1150&&dD<bestDestD&&idx>0){bestDestD=dD;bestDestIdx=idx;}
+          }
+          if(bestOriginIdx>=0)originCandidates.push({r,iA:bestOriginIdx,dA:bestOriginD});
+          if(bestDestIdx>=0)destCandidates.push({r,kB:bestDestIdx,dB:bestDestD});
+        }
+        for(const oc of originCandidates){
+          const aStart={latitude:oc.r.stops[oc.iA].lat,longitude:oc.r.stops[oc.iA].lon};
+          for(let kA=oc.iA+1;kA<oc.r.stops.length;kA++){
+            const xA={latitude:oc.r.stops[kA].lat,longitude:oc.r.stops[kA].lon};
+            const rideA=pointDistanceMeters(aStart,xA);
+            if(rideA<450)continue;
+            for(const dc of destCandidates){
+              if(dc.r.id===oc.r.id||(dc.r.mode===oc.r.mode&&dc.r.ref===oc.r.ref))continue;
+              const bEnd={latitude:dc.r.stops[dc.kB].lat,longitude:dc.r.stops[dc.kB].lon};
+              for(let iB=0;iB<dc.kB;iB++){
+                const xB={latitude:dc.r.stops[iB].lat,longitude:dc.r.stops[iB].lon};
+                const dTransfer=pointDistanceMeters(xA,xB);
+                if(dTransfer>360)continue;
+                const rideB=pointDistanceMeters(xB,bEnd);
+                if(rideB<450)continue;
+                if(rideA+rideB>dist*2.4+3000)continue;
+                const score=oc.dA+dc.dB+dTransfer*1.5+(kA-oc.iA+dc.kB-iB)*12+250+modeBonusOf(oc.r.mode)+modeBonusOf(dc.r.mode);
+                if(!best||score<best.score){
+                  best={
+                    score,dA:oc.dA,dB:dc.dB,transferWalkM:Math.round(dTransfer),
+                    segments:[makeSegment(oc.r,oc.iA,kA),makeSegment(dc.r,iB,dc.kB)]
+                  };
+                }
+              }
+            }
+          }
+        }
+      }
+
       const entry={until:Date.now()+(best?1800000:300000),value:best};
       if(osmUrbanCache.size>=64)osmUrbanCache.delete(osmUrbanCache.keys().next().value);
       osmUrbanCache.set(gridKey,entry);
@@ -657,67 +724,106 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
 
   if(topo?.value){
     const pick=topo.value;
-    const rideDist=pointDistanceMeters(pick.aPt,pick.bPt);
-    const rideMin=Math.max(6,Math.ceil(rideDist/290)+Math.min(22,pick.stopCount));
-    const waitBufferMin=10;
-    let vehDepMs,vehArrMs;
+    const segs=Array.isArray(pick.segments)?pick.segments:[pick];
+    const firstA=segs[0].aPt;
+    const lastB=segs.at(-1).bPt;
+    const segDurMins=segs.map(s=>Math.max(5,Math.ceil(pointDistanceMeters(s.aPt,s.bPt)/290)+Math.min(20,s.stopCount)));
+    const transferGapMin=segs.length>1?Math.max(5,Math.ceil((pick.transferWalkM||60)/65)+4):0;
+    const totalTransitSpanMin=segDurMins.reduce((a,b)=>a+b,0)+(segs.length-1)*transferGapMin;
+    const waitBufferMin=8;
+    let firstVehDepMs,lastVehArrMs;
     if(latestArrivalMs!==null){
-      const estWalkBMin=Math.max(2,Math.ceil((pointDistanceMeters(pick.bPt,toPt)*1.35)/72));
-      vehArrMs=latestArrivalMs-estWalkBMin*60000-4*60000;
-      vehDepMs=vehArrMs-rideMin*60000;
+      const estWalkBMin=Math.max(2,Math.ceil((pointDistanceMeters(lastB,toPt)*1.35)/72));
+      lastVehArrMs=latestArrivalMs-estWalkBMin*60000-4*60000;
+      firstVehDepMs=lastVehArrMs-totalTransitSpanMin*60000;
     }else{
       const baseMs=earliestStartMs??Date.now();
-      const estWalkAMin=Math.max(2,Math.ceil((pointDistanceMeters(fromPt,pick.aPt)*1.35)/72));
-      vehDepMs=baseMs+(estWalkAMin+waitBufferMin)*60000;
-      vehArrMs=vehDepMs+rideMin*60000;
+      const estWalkAMin=Math.max(2,Math.ceil((pointDistanceMeters(fromPt,firstA)*1.35)/72));
+      firstVehDepMs=baseMs+(estWalkAMin+waitBufferMin)*60000;
+      lastVehArrMs=firstVehDepMs+totalTransitSpanMin*60000;
     }
     const [wAccess,wEgress]=await Promise.all([
-      pointDistanceMeters(fromPt,pick.aPt)>=25
-        ?buildVerifiedWalkingLeg(env,fromPt,pick.aPt,{
-            arrivalTime:new Date(vehDepMs-waitBufferMin*60000).toISOString(),lang,fetchImpl,inflight
+      pointDistanceMeters(fromPt,firstA)>=25
+        ?buildVerifiedWalkingLeg(env,fromPt,firstA,{
+            arrivalTime:new Date(firstVehDepMs-waitBufferMin*60000).toISOString(),lang,fetchImpl,inflight
           })
         :Promise.resolve(null),
-      pointDistanceMeters(pick.bPt,toPt)>=25
-        ?buildVerifiedWalkingLeg(env,pick.bPt,toPt,{
-            departureTime:new Date(vehArrMs).toISOString(),lang,fetchImpl,inflight
+      pointDistanceMeters(lastB,toPt)>=25
+        ?buildVerifiedWalkingLeg(env,lastB,toPt,{
+            departureTime:new Date(lastVehArrMs).toISOString(),lang,fetchImpl,inflight
           })
         :Promise.resolve(null)
     ]);
-    const walkOk=(pointDistanceMeters(fromPt,pick.aPt)<=120||Boolean(wAccess))&&
-      (pointDistanceMeters(pick.bPt,toPt)<=120||Boolean(wEgress));
-    const totalWalkM=(wAccess?.distanceMeters||0)+(wEgress?.distanceMeters||0);
-    if(walkOk&&totalWalkM<dist*0.8){
+    const walkOk=(pointDistanceMeters(fromPt,firstA)<=140||Boolean(wAccess))&&
+      (pointDistanceMeters(lastB,toPt)<=140||Boolean(wEgress));
+    const totalWalkM=(wAccess?.distanceMeters||0)+(wEgress?.distanceMeters||0)+(pick.transferWalkM||0);
+    if(walkOk&&totalWalkM<dist*0.82){
       if(latestArrivalMs!==null&&wEgress){
-        vehArrMs=latestArrivalMs-wEgress.durationMinutes*60000-4*60000;
-        vehDepMs=vehArrMs-rideMin*60000;
+        lastVehArrMs=latestArrivalMs-wEgress.durationMinutes*60000-4*60000;
+        firstVehDepMs=lastVehArrMs-totalTransitSpanMin*60000;
         if(wAccess){
-          const aStart=vehDepMs-waitBufferMin*60000-wAccess.durationMinutes*60000;
+          const aStart=firstVehDepMs-waitBufferMin*60000-wAccess.durationMinutes*60000;
           wAccess.departureTime=new Date(aStart).toISOString();
-          wAccess.arrivalTime=new Date(vehDepMs-waitBufferMin*60000).toISOString();
+          wAccess.arrivalTime=new Date(firstVehDepMs-waitBufferMin*60000).toISOString();
         }
-        wEgress.departureTime=new Date(vehArrMs).toISOString();
-        wEgress.arrivalTime=new Date(vehArrMs+wEgress.durationMinutes*60000).toISOString();
+        wEgress.departureTime=new Date(lastVehArrMs).toISOString();
+        wEgress.arrivalTime=new Date(lastVehArrMs+wEgress.durationMinutes*60000).toISOString();
       }
       const opNote=lang==='en'?'OSM local line (verify local headway)':'linie locală OSM (verifică frecvența locală)';
-      const transitLeg={
-        mode:pick.mode,
-        lineNames:[pick.ref],
-        stops:[],
-        stopCount:pick.stopCount,
-        from:pick.aPt.label,
-        to:pick.bPt.label,
-        departurePoint:{lat:pick.aPt.latitude,lon:pick.aPt.longitude,latitude:pick.aPt.latitude,longitude:pick.aPt.longitude,label:pick.aPt.label},
-        arrivalPoint:{lat:pick.bPt.latitude,lon:pick.bPt.longitude,latitude:pick.bPt.latitude,longitude:pick.bPt.longitude,label:pick.bPt.label},
-        arrivalLatLon:{lat:pick.bPt.latitude,lon:pick.bPt.longitude},
-        departureTime:new Date(vehDepMs).toISOString(),
-        arrivalTime:new Date(vehArrMs).toISOString(),
-        durationMinutes:rideMin,
-        operator:pick.operator?`${pick.operator} · ${opNote}`:opNote,
-        coordinates:pick.coords.length>=2?pick.coords:[[pick.aPt.longitude,pick.aPt.latitude],[pick.bPt.longitude,pick.bPt.latitude]],
-        geometryAvailable:pick.coords.length>=2,
-        localScheduleEstimated:true
-      };
-      const full=[...(wAccess?[wAccess]:[]),transitLeg,...(wEgress?[wEgress]:[])];
+      const builtTransit=[];
+      let curMs=firstVehDepMs;
+      for(let idx=0;idx<segs.length;idx++){
+        const s=segs[idx];
+        const durM=segDurMins[idx];
+        const depIso=new Date(curMs).toISOString();
+        const arrIso=new Date(curMs+durM*60000).toISOString();
+        builtTransit.push({
+          mode:s.mode,
+          lineNames:[s.ref],
+          stops:[],
+          stopCount:s.stopCount,
+          from:s.aPt.label,
+          to:s.bPt.label,
+          departurePoint:{lat:s.aPt.latitude,lon:s.aPt.longitude,latitude:s.aPt.latitude,longitude:s.aPt.longitude,label:s.aPt.label},
+          arrivalPoint:{lat:s.bPt.latitude,lon:s.bPt.longitude,latitude:s.bPt.latitude,longitude:s.bPt.longitude,label:s.bPt.label},
+          arrivalLatLon:{lat:s.bPt.latitude,lon:s.bPt.longitude},
+          departureTime:depIso,
+          arrivalTime:arrIso,
+          durationMinutes:durM,
+          operator:s.operator?`${s.operator} · ${opNote}`:opNote,
+          coordinates:s.coords.length>=2?s.coords:[[s.aPt.longitude,s.aPt.latitude],[s.bPt.longitude,s.bPt.latitude]],
+          geometryAvailable:s.coords.length>=2,
+          localScheduleEstimated:true
+        });
+        curMs+=durM*60000;
+        if(idx<segs.length-1){
+          const nxt=segs[idx+1];
+          const xDist=pointDistanceMeters(s.bPt,nxt.aPt);
+          if(xDist>=45){
+            const xWalkMin=Math.max(2,Math.ceil(xDist/65));
+            builtTransit.push({
+              mode:'walking',
+              lineNames:[],
+              stops:[],
+              from:s.bPt.label,
+              to:nxt.aPt.label,
+              departurePoint:{lat:s.bPt.latitude,lon:s.bPt.longitude,latitude:s.bPt.latitude,longitude:s.bPt.longitude,label:s.bPt.label},
+              arrivalPoint:{lat:nxt.aPt.latitude,lon:nxt.aPt.longitude,latitude:nxt.aPt.latitude,longitude:nxt.aPt.longitude,label:nxt.aPt.label},
+              arrivalLatLon:{lat:nxt.aPt.latitude,lon:nxt.aPt.longitude},
+              departureTime:arrIso,
+              arrivalTime:new Date(curMs+xWalkMin*60000).toISOString(),
+              durationMinutes:xWalkMin,
+              distanceMeters:Math.round(xDist),
+              coordinates:[[s.bPt.longitude,s.bPt.latitude],[nxt.aPt.longitude,nxt.aPt.latitude]],
+              geometryAvailable:true,
+              verified:true,
+              provider:'OSM hub transfer'
+            });
+          }
+          curMs+=transferGapMin*60000;
+        }
+      }
+      const full=[...(wAccess?[wAccess]:[]),...builtTransit,...(wEgress?[wEgress]:[])];
       const sMs=Date.parse(full[0].departureTime||'');
       const eMs=Date.parse(full.at(-1).arrivalTime||'');
       if((earliestStartMs===null||sMs>=earliestStartMs)&&(latestArrivalMs===null||eMs<=latestArrivalMs)){

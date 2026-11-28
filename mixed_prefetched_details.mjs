@@ -55,7 +55,7 @@ export async function prepareMixedFlightOptions(env,{
   if(!zoneCache.has(key))zoneCache.set(key,Promise.resolve().then(()=>resolveZone(e,airport,at,options)));
   return zoneCache.get(key);
  };
- return Promise.all(selected.map(async (flight,index)=>{
+ const enrichOne=async (flight,index)=>{
   if(!Array.isArray(flight?.legs)||!flight.legs.length||flight.legs.length>6)return {
    ...flight,itinerary:incomplete(flight,origin,destination,'air_transfer_unverified')
   };
@@ -73,5 +73,19 @@ export async function prepareMixedFlightOptions(env,{
    return prepared;
   }catch{return {...flight,itinerary:incomplete(flight,origin,destination,
     'ground_provider_unavailable')}}
- }));
+ };
+ const results=[];
+ const waveSize=2;
+ for(let start=0;start<selected.length;start+=waveSize){
+  if(signal?.aborted){
+   for(let j=start;j<selected.length;j++){
+    results.push({...selected[j],itinerary:incomplete(selected[j],origin,destination,'search_timeout')});
+   }
+   break;
+  }
+  const slice=selected.slice(start,start+waveSize);
+  const batch=await Promise.all(slice.map((f,off)=>enrichOne(f,start+off)));
+  results.push(...batch);
+ }
+ return results;
 }

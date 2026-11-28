@@ -9,7 +9,8 @@ import {prepareMixedFlightOptions} from './mixed_prefetched_details.mjs';
 const point=p=>p&&p.latitude!=null&&p.longitude!=null&&Number.isFinite(+p.latitude)&&Number.isFinite(+p.longitude)&&Math.abs(+p.latitude)<=90&&Math.abs(+p.longitude)<=180;
 export async function searchMixedIndicativeOptions(env,{
  origin,destination,departureAt=null,language='ro',international=false,cache=null,cacheBaseUrl=null,
- signal=null,onProgress=null,includeFlights=true,includeGroundDiscovery=true
+ signal=null,onProgress=null,includeFlights=true,includeGroundDiscovery=true,
+ maxFlightQueries=9,flightEnrichLimit=6
 }={},dependencies={}){
  if(!point(origin)||!point(destination))return {};
  const rad=Math.PI/180,lat=(destination.latitude-origin.latitude)*rad,lon=(destination.longitude-origin.longitude)*rad;
@@ -45,10 +46,11 @@ export async function searchMixedIndicativeOptions(env,{
  },{planner:dependencies.planAccess});
  const airWork=(async()=>{
   const air=includeFlights&&(international||km>=150)?await bounded(
-   ()=>discoverAir(env,{origin,destination,departureAt,maxDays:3,cache,cacheBaseUrl,budgetMs:22000,signal}),
+   ()=>discoverAir(env,{origin,destination,departureAt,maxDays:3,maxQueries:maxFlightQueries,cache,cacheBaseUrl,budgetMs:22000,signal}),
    25000,{status:'provider_unavailable',candidates:[]}):{status:'disabled',candidates:[]};
   let flights=Array.isArray(air?.candidates)?air.candidates.slice(0,6):[],ready=false;
   if(flights.length){
+   const enrichCap=Math.max(1,Math.min(6,Number(flightEnrichLimit)||6));
    const enrichAbort=new AbortController();
    const cancelEnrichment=()=>enrichAbort.abort();
    signal?.addEventListener('abort',cancelEnrichment,{once:true});
@@ -61,10 +63,11 @@ export async function searchMixedIndicativeOptions(env,{
      flight_search_status:air?.status||'provider_unavailable',flight_search_incomplete:air?.searchIncomplete===true});
    };
    try{
-    const enriched=await beforeTransitAbort(()=>prepare(env,{candidates:flights,origin,destination,requestedAt:departureAt||new Date().toISOString(),language,limit:6,airportCandidates:air?.airportCandidates},
+    const enriched=await beforeTransitAbort(()=>prepare(env,{candidates:flights,origin,destination,requestedAt:departureAt||new Date().toISOString(),language,limit:enrichCap,airportCandidates:air?.airportCandidates},
       {planAccess:dependencies.planAccess,planEgress:dependencies.planEgress,planRegional:dependencies.planRegional,
        budgetMs:20000,signal:enrichAbort.signal,onPrepared:publishPrepared}),enrichAbort.signal,null);
     if(Array.isArray(enriched)&&enriched.length){
+     const merged=[...enriched,...flights.slice(enriched.length)];
      const completenessScore=f=>{
       const it=f?.itinerary;
       if(!it)return 0;
@@ -72,7 +75,7 @@ export async function searchMixedIndicativeOptions(env,{
       const hasA=Boolean(it.accessJourney?.legs?.length),hasE=Boolean(it.egressJourney?.legs?.length);
       return (hasA?1:0)+(hasE?1:0);
      };
-     flights=enriched
+     flights=merged
       .map((f,idx)=>({f,idx,score:completenessScore(f)}))
       .sort((x,y)=>y.score-x.score||x.idx-y.idx)
       .map(x=>x.f);

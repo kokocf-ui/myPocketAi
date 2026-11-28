@@ -206,8 +206,8 @@ export async function connectCandidateFlightToGround(env,{
     after:new Date(egressAfter).toISOString(),signal}),{status:'search_timeout',journey:null})||onward;
   }catch{onward={status:'regional_provider_unavailable',journey:null}}
  }
- const accessAnchored=Boolean(inbound&&journeyAnchoredToPoints(inbound,origin,from,{toRadius:1200}));
- const egressAnchored=Boolean(outbound&&journeyAnchoredToPoints(outbound,to,destination,{fromRadius:1200}));
+ const accessAnchored=Boolean(inbound&&journeyAnchoredToPoints(inbound,origin,from,{toRadius:3800}));
+ const egressAnchored=Boolean(outbound&&journeyAnchoredToPoints(outbound,to,destination,{fromRadius:3800}));
  // First/last-mile routing is useful even for an unverified air transfer.
  // Never promote a multi-flight chain to complete without terminal/connection
  // evidence for ALL its intermediate transfers (same IATA is not that proof).

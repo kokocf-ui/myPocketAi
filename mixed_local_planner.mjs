@@ -4,7 +4,7 @@
 import {beforeTransitAbort} from './transit_deadline.mjs';
 import {mixedGreatCircleKm} from './mixed_route_quality.mjs';
 import {walkingRouteConnection} from './mixed_walking_connection.mjs';
-import {planRomanianAirportOrUrbanConnection} from './ro_door_to_door.mjs';
+import {planRomanianAirportOrUrbanConnection,snapRomanianAirportTerminal} from './ro_door_to_door.mjs';
 const point=p=>p&&p.latitude!=null&&p.longitude!=null&&p.latitude!==''&&p.longitude!==''&&Number.isFinite(+p.latitude)&&
  Number.isFinite(+p.longitude)&&Math.abs(+p.latitude)<=90&&Math.abs(+p.longitude)<=180;
 const inRoBounds=p=>point(p)&&+p.latitude>=43.55&&+p.latitude<=48.35&&+p.longitude>=20.15&&+p.longitude<=29.95;
@@ -85,37 +85,39 @@ export function createMixedLocalPlanner({env,dispatch,language='ro',maxCalls=24}
     if(signal?.aborted)return {status:'search_timeout',journeys:[]};
     // Do not pass the outer international prompt/history/flags. The local
     // pipeline must treat an airport, station or address as an ordinary point.
-    const destination={...to,label:String(to.label||to.name||'Destination').slice(0,160)};
     const a=String(from.country_code||'').toUpperCase(),b=String(to.country_code||'').toUpperCase();
+    const bothRo=((a==='RO'||(!a&&inRoBounds(from)))&&(b==='RO'||(!b&&inRoBounds(to))));
+    const fromEff=bothRo?snapRomanianAirportTerminal(from):from;
+    const rawDest={...to,label:String(to.label||to.name||'Destination').slice(0,160)};
+    const destination=bothRo?snapRomanianAirportTerminal(rawDest):rawDest;
     // Other domestic territories use the existing GPS-country registry gate,
     // including its disabled-provider rules. Never enable a new country here.
     const national=Boolean(a&&a===b&&!['GB','RO'].includes(a));
     const request=new Request('https://mixed-local.internal/api/chat',{
      method:'POST',headers:{'Content-Type':'application/json'},...(signal?{signal}:{}),
      body:JSON.stringify({message:'Transport public',module:'maps',language,
-      history:[],location:from,coordinates:from,location_requested:true,
-      journey_origin:from,transit_destination:destination,transit_query:destination.label,
+      history:[],location:fromEff,coordinates:fromEff,location_requested:true,
+      journey_origin:fromEff,transit_destination:destination,transit_query:destination.label,
       transit_departure_at:departureAt,transit_count:Math.max(1,Math.min(4,limit)),
       mixed_journey:false,mixed_composition:false,national_public_transport:national})
     });
     try{
      const response=await dispatch(request,env),data=await response.json();
-     const journeys=(Array.isArray(data.transit)?data.transit:[]).map(j=>anchorLocalJourneyEndpoints(j,from,destination));
-     const distance=mixedGreatCircleKm(from,to);
+     const journeys=(Array.isArray(data.transit)?data.transit:[]).map(j=>anchorLocalJourneyEndpoints(j,fromEff,destination));
+     const distance=mixedGreatCircleKm(fromEff,destination);
      // For a short local gap, reuse standalone "Traseu pietonal" exactly as
      // the passenger can already use it. Never bypass an exhausted/denied
      // provider and never estimate a line/duration from geographic distance.
      const blocked=JSON.stringify([data.reason,data.error_code,data.provider_status]).match(/quota|exhausted|http[_ ]?(?:401|402|403|429)|access_denied|budget_exceeded/i);
-     const bothRo=((a==='RO'||(!a&&inRoBounds(from)))&&(b==='RO'||(!b&&inRoBounds(destination))));
-     const airportOrUrbanConfigured=Boolean(from?.iata||destination?.iata||
-      /\b(?:aeroport\w*|airport)\b/i.test(String(from?.name||from?.label||'')+' '+String(destination?.name||destination?.label||''))||
+     const airportOrUrbanConfigured=Boolean(fromEff?.iata||destination?.iata||
+      /\b(?:aeroport\w*|airport)\b/i.test(String(fromEff?.name||fromEff?.label||'')+' '+String(destination?.name||destination?.label||''))||
       typeof env?.RO_URBAN_VPC?.fetch==='function'||env?.RO_URBAN_API_URL);
      if(!journeys.length&&bothRo&&airportOrUrbanConfigured&&!blocked&&distance!==null&&distance>=0.5&&distance<=48&&!signal?.aborted&&env?.GEOAPIFY_API_KEY){
       const roConn=await (signal
-       ?beforeTransitAbort(()=>planRomanianAirportOrUrbanConnection(env,from,destination,{departureAt,lang:language}),signal,null)
-       :planRomanianAirportOrUrbanConnection(env,from,destination,{departureAt,lang:language}));
+       ?beforeTransitAbort(()=>planRomanianAirportOrUrbanConnection(env,fromEff,destination,{departureAt,lang:language}),signal,null)
+       :planRomanianAirportOrUrbanConnection(env,fromEff,destination,{departureAt,lang:language}));
       if(roConn){
-       const anchored=anchorLocalJourneyEndpoints(roConn,from,destination);
+       const anchored=anchorLocalJourneyEndpoints(roConn,fromEff,destination);
        return {status:'success',journeys:[anchored],provider:anchored.provider,provider_status:{ro_urban:'multimodal_verified'}};
       }
      }

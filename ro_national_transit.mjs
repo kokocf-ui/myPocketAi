@@ -675,6 +675,10 @@ async function officialBiloBusJourneys(query,date,limit,fetchImpl){
  }catch(e){return {status:e?.name==='TimeoutError'?'timeout':'network_error',
    journeys:[],records:0};}
 }
+const biloSearchCache=new Map();
+const biloDetailCache=new Map();
+const biloInflight=new Map();
+
 export async function planRomanianNationalJourney(env,query,opts={}){
  const key=String(env?.BILO_API_KEY||'').trim();
  if(!query?.origin||!query?.destination)return {status:'origin_or_destination_required',journeys:[]};
@@ -685,6 +689,14 @@ export async function planRomanianNationalJourney(env,query,opts={}){
  const canonicalDestination=canonicalizeRomanianCityName(query.destination)||query.destination;
  const normalizedQuery={...query,origin:canonicalOrigin,destination:canonicalDestination};
  const limit=Math.min(20,Math.max(1,Number(opts.limit)||10));
+ const useProdCache=!opts.fetchImpl;
+ const cacheKey=useProdCache?[normalize(canonicalOrigin),normalize(canonicalDestination),date,opts.vehicle||'all',limit].join('|'):'';
+ if(useProdCache){
+  const hit=biloSearchCache.get(cacheKey);
+  if(hit&&hit.until>Date.now())return hit.value;
+  if(biloInflight.has(cacheKey))return biloInflight.get(cacheKey);
+ }
+ const runSearch=async()=>{
  const url='https://mcp.bilo.ro/api/v1/search';
  const requestId=opts.idempotencyKey||crypto.randomUUID();
  const fetchImpl=opts.fetchImpl||fetch;
@@ -706,18 +718,20 @@ export async function planRomanianNationalJourney(env,query,opts={}){
   const payload=await response.json();
   const diagnosis=inspectBiloSearchResponse(payload);
   const {items,mode:rootMode}=biloRecords(payload);
-  // Enrich every returned record with a documented tripId, even when other
-  // search records are already usable. Previously the first parseable record
-  // caused all remaining details to be skipped.
+  const maxDetail=useProdCache?Math.min(limit,6):Math.min(limit,12);
   const candidates=[];
   const seenIds=new Set();
   for(const record of items){
    const id=biloTripId(record);
    if(!id||seenIds.has(id))continue;
    seenIds.add(id);candidates.push({id,record});
-   if(candidates.length>=Math.min(limit,12))break;
+   if(candidates.length>=maxDetail)break;
   }
   const fetchDetailRecord=async candidate=>{
+   if(useProdCache){
+    const dHit=biloDetailCache.get(candidate.id+'|'+date);
+    if(dHit&&dHit.until>Date.now())return {id:candidate.id,trip:dHit.trip};
+   }
    try{
     const detailResponse=await fetchImpl('https://mcp.bilo.ro/api/v1/trip-details',{
      method:'POST',headers,body:JSON.stringify({tripId:candidate.id}),
@@ -729,6 +743,10 @@ export async function planRomanianNationalJourney(env,query,opts={}){
     if(!detailed.length)return null;
     const trip=detailed[0];
     if(!trip.fareLocal)trip.fareLocal=biloFare(candidate.record);
+    if(useProdCache){
+     if(biloDetailCache.size>=256)biloDetailCache.delete(biloDetailCache.keys().next().value);
+     biloDetailCache.set(candidate.id+'|'+date,{trip,until:Date.now()+1800000});
+    }
     return {id:candidate.id,trip};
    }catch{return null;}
   };
@@ -776,7 +794,7 @@ export async function planRomanianNationalJourney(env,query,opts={}){
       const id=biloTripId(rec);
       if(!id||seenIds.has(id))continue;
       seenIds.add(id);busCands.push({id,record:rec});
-      if(busCands.length>=6)break;
+      if(busCands.length>=(useProdCache?3:6))break;
      }
      const busFetched=busCands.length?await Promise.all(busCands.map(fetchDetailRecord)):[];
      const busDetails=new Map(busFetched.filter(Boolean).map(x=>[x.id,x.trip]));
@@ -810,6 +828,17 @@ export async function planRomanianNationalJourney(env,query,opts={}){
     ?(candidates.length?'trip_details_not_usable':biloParseHint(payload,date)):null,
    detail_requests:candidates.length,detail_successes:details.size,journeys:[]};
  }catch(e){return {status:e?.name==='TimeoutError'?'timeout':'provider_network_error',journeys:[]};}
+ };
+ if(!useProdCache)return runSearch();
+ const p=runSearch().then(res=>{
+  if(res?.status==='ok'&&res.journeys?.length){
+   if(biloSearchCache.size>=64)biloSearchCache.delete(biloSearchCache.keys().next().value);
+   biloSearchCache.set(cacheKey,{value:res,until:Date.now()+300000});
+  }
+  return res;
+ }).finally(()=>biloInflight.delete(cacheKey));
+ biloInflight.set(cacheKey,p);
+ return p;
 }
 export async function reverseRomanianOriginCity(env,pt,fetchImpl=fetch){
  if(!isRoGPS(pt)||!env?.GEOAPIFY_API_KEY)return '';

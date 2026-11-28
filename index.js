@@ -20793,7 +20793,7 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
    String(origin.label||dialogText('Locația mea (GPS)','My location (GPS)')),
    String(data.airportFrom?.name||data.flight?.from||''),
    groundReason(data.accessStatus,true),{
-     fromPoint:origin,toPoint:data.airportFrom,fromRadius:350,toRadius:1200
+     fromPoint:origin,toPoint:data.airportFrom,fromRadius:350,toRadius:3800
    });
   if(legs.length>1){
    for(const [i,leg] of legs.entries()){

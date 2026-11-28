@@ -2104,11 +2104,20 @@ async function handleBackendRequest(request, env, runtime={}) {
         const result=await response.json();
         return Array.isArray(result.results)?result.results:Array.isArray(result.features)?result.features.map(f=>f.properties||{}):[];
       });
-      // Romanian/European squares ("Piața Unirii 1, Oradea") often index compound
-      // door ranges ("1-3") and square geometry under street-first UTF-8 text.
-      if(parsed.kind==='address'&&num&&/\b(?:piața|piata|p-ța|p-ta|square|plaza|platz|place|piazza)\b/iu.test(raw)&&raw!==selected){
+      // Romanian/European squares ("Piața Unirii 1, Oradea") and street-first or
+      // bare street names ("Strada Nufărului 1, Oradea", "Morii 15, Oradea")
+      // often index building numbers under UTF-8 street-first or "Strada <name>" text.
+      const suggestLang=String(data.journey_suggest.language||data.language||'').trim().toLowerCase();
+      const isRoLikeAddr=nationalCountry==='RO'||suggestLang==='ro'||/[ăâîșț]/iu.test(raw)||
+        /\b(?:oradea|bucure[sș]ti|bucharest|cluj|timi[sș]oara|ia[sș]i|constan[tț]a|bra[sș]ov|craiova|gala[tț]i|ploie[sș]ti|sibiu|arad|pite[sș]ti|bac[aă]u|baia\s+mare|suceava|t[aâ]rgu\s+mure[sș]|satu\s+mare)\b/iu.test(raw);
+      if(parsed.kind==='address'&&num&&(isRoLikeAddr||/\b(?:piața|piata|p-ța|p-ta|square|plaza|platz|place|piazza)\b/iu.test(raw))){
+        const isSquare=/\b(?:piața|piata|p-ța|p-ta|square|plaza|platz|place|piazza)\b/iu.test(raw);
         const streetOnly=parsed.name.replace(/^\d+[a-z]?(?:[-/]\d+)?\s+/i,'').trim();
-        for(const extraText of [raw,parsed.locality?[streetOnly,parsed.locality].join(', '):'']){
+        const extraTexts=new Set();
+        if(raw!==selected)extraTexts.add(raw);
+        if(isRoLikeAddr&&!TRAVEL_STREET_WORDS.test(raw))extraTexts.add('Strada '+raw);
+        if(isSquare&&parsed.locality)extraTexts.add([streetOnly,parsed.locality].join(', '));
+        for(const extraText of extraTexts){
           if(!extraText)continue;
           promises.push((async()=>{
             const url=new URL('https://api.geoapify.com/v1/geocode/search');
@@ -2173,9 +2182,14 @@ async function handleBackendRequest(request, env, runtime={}) {
             if(comm)return comm;
           }
           const lat=Number(p.lat),lon=Number(p.lon);
-          if(norm(p.city)==='oradea'&&Number.isFinite(lat)&&Number.isFinite(lon)&&
-             lat>=46.965&&lat<=47.0175&&lon>=21.945&&lon<=22.025){
-            return 'Sânmartin';
+          if(norm(p.city)==='oradea'&&Number.isFinite(lat)&&Number.isFinite(lon)){
+            if(lat>=46.960&&lat<=47.0175&&lon>=21.945&&lon<=22.035)return 'Sânmartin';
+            if(lat>=47.005&&lat<=47.048&&lon>=21.815&&lon<=21.895)return 'Sântandrei';
+            if(lat>=46.940&&lat<47.005&&lon>=21.840&&lon<21.945)return 'Nojorid';
+            if(lat>=47.095&&lat<=47.145&&lon>=21.780&&lon<=21.855)return 'Borș';
+            if(lat>=47.020&&lat<=47.068&&lon>=22.005&&lon<=22.090)return 'Oșorhei';
+            if(lat>=47.088&&lat<=47.150&&lon>=21.955&&lon<=22.050)return 'Paleu';
+            if(lat>47.125&&lat<=47.185&&lon>=21.880&&lon<=21.955)return 'Biharia';
           }
         }
         return String(p.city||(isSupraLocalLocality(p.municipality)?'':p.municipality)||'').trim();
@@ -4660,13 +4674,15 @@ async function handleBackendRequest(request, env, runtime={}) {
           const extraOverrides={
             ...(roOriginPoint?{origin:{...roOriginPoint,city:roOriginPoint.city||origin,country_code:roOriginPoint.country_code||'RO'}}:{}),
             ...(roDestPoint?{destination:{...roDestPoint,city:roDestPoint.city||destination,country_code:roDestPoint.country_code||'RO'}}:{}),
-            includeGroundDiscovery:false
+            includeGroundDiscovery:false,
+            maxFlightQueries:4,
+            flightEnrichLimit:3
           };
           let [enrichedJourneys,extraMixed]=await Promise.all([
             enrichRomanianDoorToDoorJourneys(env,journeys,{
               originPoint:roOriginPoint,destinationPoint:roDestPoint,
               originCity:origin,destinationCity:destination,
-              lang,maxEnrich:8,maxSubrequests:36
+              lang,maxEnrich:5,maxSubrequests:16
             }).catch(()=>journeys),
             mixedExtraFields(extraOverrides).catch(()=>({}))
           ]);

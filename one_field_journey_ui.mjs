@@ -426,6 +426,34 @@ function showOneFieldJourney(choice){
        completedOrigin=>void resolveOrigin(completedOrigin));
       return;
      }
+     const hasHouseNumber=/\b\d+[a-z]?(?:[-/]\d+[a-z]?)?\b/i.test(originQuery);
+     if(hasHouseNumber){
+      const streetFallback=originQuery
+       .replace(/(?:,\s*)?\b(?:nr\.?\s*|no\.?\s*)?\d+[a-z]?(?:[-/]\d+[a-z]?)?\b/gi,' ')
+       .replace(/\s+,/g,',')
+       .replace(/\s{2,}/g,' ')
+       .replace(/^,\s*|,\s*$/g,'')
+       .trim();
+      const fallbackQueries=[];
+      if(streetFallback.length>=3&&streetFallback.toLowerCase()!==originQuery.toLowerCase()){
+       if(!/^(?:strada|str\.?|calea|bulevardul|bd\.?|aleea|piața|piata|splaiul|șoseaua|soseaua|intrarea|street|st\.?|road|rd\.?|avenue|ave\.?|lane|way|square)(?:\s|$)/i.test(streetFallback)&&/,/.test(streetFallback)){
+        fallbackQueries.push('Strada '+streetFallback);
+       }
+       fallbackQueries.push(streetFallback);
+      }
+      for(const fbq of fallbackQueries){
+       const fbOpts=await fetchMatches(fbq,new AbortController());
+       if(!alive()||selected!==item)return;
+       const fbVerified=fbOpts.filter(p=>!p.completion_only&&Number.isFinite(Number(p.latitude))&&Number.isFinite(Number(p.longitude)));
+       if(fbVerified.length>=1){
+        status.textContent=dialogText(
+         'Numărul exact nu este pe hartă; confirmă strada de plecare:',
+         'Exact house number is unmapped; confirm departure street:')+' '+originQuery;
+        drawButtons(fbVerified,p=>{origin=p;showModes()},completedOrigin=>void resolveOrigin(completedOrigin));
+        return;
+       }
+      }
+     }
      status.textContent=text.missingFrom;return;
     }catch{if(alive())status.textContent=text.missingFrom;return}
    };
