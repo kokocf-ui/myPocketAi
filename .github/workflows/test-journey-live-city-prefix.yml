@@ -20,7 +20,7 @@ jobs:
           let failed=false;
           for(const prefix of prefixes){
             const text=prefix==='__street'?'Nufărului 1':prefix==='__canonical'?'1 Nufărului':'Nufărului 1, '+prefix;
-            const channel=prefix.startsWith('__')?'':'::error title=pfx::';
+            const channel='';
             let data={},http=0,netErr='';
             try{
               const response=await fetch(endpoint,{
@@ -46,8 +46,8 @@ jobs:
               t:options.slice(0,4).map(x=>String(x.label).slice(0,60)),
               err:String(data.error||'').slice(0,40)};
             console.log(channel+prefix+'::'+JSON.stringify(diag).slice(0,700));
-            if(netErr||!http)console.log('::error title=pfx-net::'+prefix+' '+netErr);
-            if(!http||(!prefix.startsWith('__')&&!matches.length))failed=true;
+            if(netErr||!http){console.log('::error::'+prefix+' '+netErr);failed=true;}
+            if(!http||(!prefix.startsWith('__')&&!matches.length)){failed=true;if(http)console.log('::error title=pfx-fail::'+prefix+' '+JSON.stringify(diag).slice(0,200));}
           }
           // Diagnostic: compare the existing country-scoped structured city
           // resolver, without guessing a destination in the product.
@@ -91,10 +91,10 @@ jobs:
             const stages=(result.diag||[]).map(st=>(st.stage||'?')+':'+JSON.stringify(st).slice(1,220));
             const blob=stages.join(' | ');
             const half=Math.ceil(blob.length/2);
-            console.log('::error title=dbgq::'+dbgQuery+' http '+r.status+' cands '+(result.candidates||[]).length);
-            console.log('::error title=dbgA::'+blob.slice(0,half));
-            console.log('::error title=dbgB::'+blob.slice(half,half+3900));
-            if(!result.diag)console.log('::error title=nodiag::worker predates diagnostics');
+            console.log('DBGQ '+dbgQuery+' http '+r.status+' cands '+(result.candidates||[]).length);
+            console.log('DBGA '+blob.slice(0,half));
+            console.log('DBGB '+blob.slice(half,half+3900));
+            if(!result.diag)console.log('NODIAG worker predates diagnostics');
           }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
