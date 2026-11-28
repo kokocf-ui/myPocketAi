@@ -2126,21 +2126,25 @@ async function handleBackendRequest(request, env, runtime={}) {
         const extraTexts=new Set();
         if(raw!==selected)extraTexts.add(raw);
         if(isRoLikeAddr&&!TRAVEL_STREET_WORDS.test(raw))extraTexts.add('Strada '+raw);
-        if((isSquare||(isRoLikeAddr&&!partialLocality))&&parsed.locality&&streetOnly){
+        if((isSquare||isRoLikeAddr)&&parsed.locality&&streetOnly){
           const prefixedStreet=isRoLikeAddr&&!TRAVEL_STREET_WORDS.test(streetOnly)?'Strada '+streetOnly:streetOnly;
-          extraTexts.add([prefixedStreet,parsed.locality].join(', '));
+          // The canonical name carries the door number first; the working
+          // street-first texts carry it last. Always re-attach it.
+          extraTexts.add([[prefixedStreet,num].filter(Boolean).join(' '),parsed.locality].join(', '));
         }
         for(const extraText of extraTexts){
           if(!extraText)continue;
-          promises.push((async()=>{
-            const url=new URL('https://api.geoapify.com/v1/geocode/search');
-            url.searchParams.set('text',extraText);
-            url.searchParams.set('format','json');
-            url.searchParams.set('limit','30');
-            url.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
-            if(nationalCountry)url.searchParams.set('filter','countrycode:'+nationalCountry.toLowerCase());
-            return geocodeResults(url).catch(()=>[]);
-          })());
+          for(const extraEndpoint of ['https://api.geoapify.com/v1/geocode/autocomplete','https://api.geoapify.com/v1/geocode/search']){
+            promises.push((async()=>{
+              const url=new URL(extraEndpoint);
+              url.searchParams.set('text',extraText);
+              url.searchParams.set('format','json');
+              url.searchParams.set('limit','30');
+              url.searchParams.set('apiKey',env.GEOAPIFY_API_KEY);
+              if(nationalCountry)url.searchParams.set('filter','countrycode:'+nationalCountry.toLowerCase());
+              return geocodeResults(url).catch(()=>[]);
+            })());
+          }
         }
       }
       // UK station searches use official TfL stop points alongside Geoapify.

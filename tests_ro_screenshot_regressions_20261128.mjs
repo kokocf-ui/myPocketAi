@@ -10,6 +10,7 @@ import { searchMixedIndicativeOptions } from './mixed_indicative_search.mjs';
 import { connectCandidateFlightToGround } from './mixed_flight_ground_connections.mjs';
 import { resolveRomanianIntercityStop, enrichRomanianDoorToDoorJourneys } from './ro_door_to_door.mjs';
 import { ONE_FIELD_JOURNEY_SCRIPT } from './one_field_journey_ui.mjs';
+import { TWO_FIELD_JOURNEY_SCRIPT } from './two_field_journey_ui.mjs';
 import { parseJourneyExpression, assistantJourneyHandoff } from './assistant_bare_destination.mjs';
 
 globalThis.crypto ??= webcrypto;
@@ -1527,6 +1528,216 @@ globalThis.fetch = origFetch;
   assert.match(statusEl.textContent, /confirmă strada de destinație/i);
 }
 
+// ---------------------------------------------------------------------------
+// 15. Two-field journey editor (De la: / Către:):
+//     - both fields are interactive from the first keystroke, with verified
+//       suggestions and explicit user selection per field;
+//     - an empty "De la" field means the journey departs from the phone GPS;
+//     - selected origin/destination feed the same mixed-journey stage as before.
+// ---------------------------------------------------------------------------
+{
+  const makeEl = tag => {
+    const cls = new Set();
+    const el = {
+      tag, children: [], style: {}, listeners: new Map(), textContent: '', value: '',
+      className: '', id: '', hidden: false, disabled: false, readOnly: false,
+      classList: { add(...c) { c.forEach(x => cls.add(x)); }, remove(...c) { c.forEach(x => cls.delete(x)); }, contains: x => cls.has(x) },
+      append(...nodes) { for (const n of nodes) this.children.push(n); },
+      replaceChildren(...nodes) { this.children = nodes; },
+      setAttribute(k, v) { this[k] = v; }, getAttribute(k) { return this[k]; },
+      removeAttribute() {}, remove() {}, addEventListener(ev, fn) {
+        if (!this.listeners.has(ev)) this.listeners.set(ev, []);
+        this.listeners.get(ev).push(fn);
+      }, removeEventListener() {},
+      querySelector(sel) {
+        const wanted = String(sel).replace(/^\./, '');
+        const stack = [...this.children];
+        while (stack.length) {
+          const n = stack.shift();
+          if (String(n.className || '').includes(wanted)) return n;
+          stack.unshift(...n.children);
+        }
+        return null;
+      },
+      dispatch(ev, extra = {}) {
+        for (const fn of (this.listeners.get(ev) || [])) fn({ target: this, preventDefault() {}, stopImmediatePropagation() {}, ...extra });
+      },
+      click() { if (typeof this.onclick === 'function') this.onclick({ preventDefault() {} }); this.dispatch('click'); },
+      focus() {}, blur() {}, contains: () => true, isConnected: true
+    };
+    return el;
+  };
+  const host = makeEl('div'); host.id = 'moduleLayerBody';
+  const chatInput = makeEl('input');
+  const uiMocks = new Map([
+    ['Nufărului 1, Oradea', {
+      candidates: [{ label: 'Strada Nufărului 1, Oradea, România', latitude: 47.03588, longitude: 21.94552, city: 'Oradea', country_code: 'RO', street: 'Strada Nufărului', house_number: '1', kind: 'building' }],
+      completions: []
+    }],
+    ['Crângași 2, București', {
+      candidates: [{ label: 'Strada Crângași 2, Sector 6, București, România', latitude: 44.4519, longitude: 26.0478, city: 'București', country_code: 'RO', street: 'Strada Crângași', house_number: '2', kind: 'building' }],
+      completions: []
+    }]
+  ]);
+  const suggestedQueries = [];
+  const timers = [];
+  const doc = {
+    createElement: makeEl,
+    createTextNode: text => ({ textContent: String(text ?? ''), children: [] }),
+    getElementById: id => (id === 'moduleLayerBody' ? host : null),
+    querySelector: () => null, contains: () => true, body: { contains: () => true }
+  };
+  const moduleSearchCalls = [];
+  let gpsCalls = 0;
+  let gpsMode = 'ok';
+  const ctx = vm.createContext({
+    state: { language: 'ro', activeModule: 'maps', busy: false, navigationReturnContext: null },
+    CLIENT_CONFIG: { apiUrl: 'https://example.test/api/chat' },
+    TRAVEL_MODE_TEXT: { ro: ['Cum călătorești?', 'Pe jos', 'Transport public', 'Cu mașina'], en: ['How do you travel?', 'Walking', 'Public transport', 'Driving'] },
+    $: id => doc.getElementById(id),
+    inputEl: chatInput,
+    document: doc,
+    AbortController,
+    fetch: async (_url, opts) => {
+      const { journey_suggest } = JSON.parse(opts.body);
+      suggestedQueries.push(journey_suggest.query);
+      return { ok: true, json: async () => uiMocks.get(journey_suggest.query) || { candidates: [], completions: [] } };
+    },
+    setTimeout: (fn, ms) => {
+      if (ms === 300) { timers.push(fn); return timers.length; }
+      return 0; // fetch deadline timers never fire in the harness
+    },
+    clearTimeout: () => {},
+    setModuleLayerMode: () => {},
+    dialogText: (ro, en) => ro || en,
+    rememberNavigationSource: () => {},
+    enterModuleRouteConversation: () => {},
+    submitMessage: async () => {},
+    runModuleSearch: async opts => { moduleSearchCalls.push(opts); },
+    getCurrentCoordinates: async () => {
+      gpsCalls++;
+      if (gpsMode === 'fail') throw new Error('gps_denied');
+      return { latitude: 47.0550, longitude: 21.9370, accuracy: 25 };
+    },
+    createTransportDepartureStep: undefined,
+    parseJourneyExpression,
+    assistantJourneyHandoff
+  });
+  vm.runInContext(ONE_FIELD_JOURNEY_SCRIPT, ctx);
+  vm.runInContext(TWO_FIELD_JOURNEY_SCRIPT, ctx);
+  const flushTimers = async () => {
+    const pending = timers.splice(0);
+    for (const fn of pending) if (fn) await fn();
+    for (let i = 0; i < 8; i++) await new Promise(r => setImmediate(r));
+  };
+  const deepFind = (el, pred) => {
+    const stack = [...el.children];
+    while (stack.length) {
+      const n = stack.shift();
+      if (pred(n)) return n;
+      stack.unshift(...n.children);
+    }
+    return null;
+  };
+  ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
+  const screen = host.children[0];
+  const [uiTitle, fromWrap, toWrap] = screen.children;
+  assert.match(String(uiTitle.textContent), /Delimitează plecarea/i, 'Two-field editor must be titled with departure/destination wording');
+  const [fromLabel, fromInput] = fromWrap.children;
+  const [toLabel, toInput] = toWrap.children;
+  assert.equal(String(fromLabel.textContent), 'De la:', 'First field must be labelled De la:');
+  assert.equal(String(toLabel.textContent), 'Către:', 'Second field must be labelled Către:');
+  assert.ok(String(fromInput.placeholder).includes('GPS'), 'Empty departure must advertise the GPS fallback');
+  // Interactive from the first keystroke: a single character explains itself,
+  // two or more characters immediately fetch verified suggestions.
+  toInput.value = 'N';
+  toInput.dispatch('input');
+  await flushTimers();
+  assert.match(String(toWrap.children[4].textContent || ''), /Începe să scrii/, 'A single character must explain itself before suggestions');
+  toInput.value = 'Nufărului 1, Oradea';
+  toInput.dispatch('input');
+  await flushTimers();
+  assert.ok(suggestedQueries.includes('Nufărului 1, Oradea'), 'Destination field must fetch suggestions while typing');
+  const toSuggestions = toWrap.children.find(c => String(c.className || '').includes('journey-two-field-to-suggestions'));
+  assert.ok(toSuggestions && toSuggestions.children.length >= 1, 'Destination suggestions must render from the first keystroke');
+  const toButton = toSuggestions.children[0];
+  assert.match(String(toButton.textContent), /Strada Nufărului 1, Oradea/);
+  toButton.click();
+  assert.ok(toInput.readOnly, 'Selecting a destination must confirm the Către field');
+  assert.match(String(toWrap.children.find(c => String(c.className || '').includes('journey-selected-destination')).children[0].textContent), /Destinație confirmată/);
+  // Origin field: same interactive behavior, user picks the departure address.
+  fromInput.value = 'Crângași 2, București';
+  fromInput.dispatch('input');
+  await flushTimers();
+  const fromSuggestions = fromWrap.children.find(c => String(c.className || '').includes('journey-two-field-from-suggestions'));
+  assert.ok(fromSuggestions && fromSuggestions.children.length >= 1, 'Departure suggestions must render while typing');
+  fromSuggestions.children[0].click();
+  assert.ok(fromInput.readOnly, 'Selecting an origin must confirm the De la field');
+  const gpsCallsAfterSelection = gpsCalls;
+  const actions = screen.children.find(c => String(c.className || '').includes('journey-two-field-actions'));
+  assert.ok(actions, 'Confirmed destination must reveal the travel-mode cards');
+  const transitCard = deepFind(actions, c => String(c.className || '').includes('journey-two-field-mode-transit'));
+  assert.ok(transitCard, 'Mixed-transport mode card must be present');
+  transitCard.click();
+  for (let i = 0; i < 8; i++) await new Promise(r => setImmediate(r));
+  const calendar = screen.children.find(c => String(c.className || '').includes('transport-departure-step'));
+  assert.ok(calendar, 'Confirmed origin+destination must open the departure calendar');
+  assert.equal(gpsCalls, gpsCallsAfterSelection, 'A selected departure must not consult the phone GPS');
+  const searchBtn = deepFind(calendar, c => String(c.textContent) === 'Caută trasee');
+  assert.ok(searchBtn, 'Departure calendar must offer the search action');
+  searchBtn.click();
+  for (let i = 0; i < 12; i++) await new Promise(r => setImmediate(r));
+  assert.equal(moduleSearchCalls.length, 1, 'Calendar search must run the mixed journey once');
+  assert.equal(moduleSearchCalls[0].journeyOrigin.label, 'Strada Crângași 2, Sector 6, București, România');
+  assert.equal(moduleSearchCalls[0].transitDestination.label, 'Strada Nufărului 1, Oradea, România');
+
+  // Empty "De la" field: the journey departs from the phone GPS location.
+  ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
+  const screen2 = host.children[0];
+  const fromWrap2 = screen2.children[1], toWrap2 = screen2.children[2];
+  const toInput2 = toWrap2.children[1];
+  toInput2.value = 'Nufărului 1, Oradea';
+  toInput2.dispatch('input');
+  await flushTimers();
+  const toSuggestions2 = toWrap2.children.find(c => String(c.className || '').includes('journey-two-field-to-suggestions'));
+  toSuggestions2.children[0].click();
+  const actions2 = screen2.children.find(c => String(c.className || '').includes('journey-two-field-actions'));
+  assert.ok(actions2, 'Destination-only confirmation must reveal the mode cards');
+  const departureNote = actions2.children[0];
+  assert.match(String(departureNote.textContent), /Locația telefonului \(GPS\)/, 'Empty departure must advertise the GPS origin');
+  const transitCard2 = deepFind(actions2, c => String(c.className || '').includes('journey-two-field-mode-transit'));
+  transitCard2.click();
+  for (let i = 0; i < 8; i++) await new Promise(r => setImmediate(r));
+  const calendar2 = screen2.children.find(c => String(c.className || '').includes('transport-departure-step'));
+  assert.ok(calendar2, 'GPS departure must open the departure calendar');
+  const searchBtn2 = deepFind(calendar2, c => String(c.textContent) === 'Caută trasee');
+  assert.ok(searchBtn2, 'GPS departure calendar must offer the search action');
+  searchBtn2.click();
+  for (let i = 0; i < 12; i++) await new Promise(r => setImmediate(r));
+  assert.equal(moduleSearchCalls.length, 2, 'GPS departure search must run the mixed journey');
+  assert.equal(gpsCalls, 1, 'Empty departure must resolve the phone GPS exactly once');
+  assert.equal(moduleSearchCalls[1].journeyOrigin.label, 'Locația telefonului (GPS)');
+  assert.ok(Math.abs(moduleSearchCalls[1].journeyOrigin.latitude - 47.055) < 1e-6);
+  assert.equal(moduleSearchCalls[1].transitDestination.label, 'Strada Nufărului 1, Oradea, România');
+
+  // GPS failure: the user is told to fill in the departure field instead of a dead end.
+  gpsMode = 'fail';
+  ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
+  const screen3 = host.children[0];
+  const fromWrap3 = screen3.children[1], toWrap3 = screen3.children[2];
+  const toInput3 = toWrap3.children[1];
+  toInput3.value = 'Nufărului 1, Oradea';
+  toInput3.dispatch('input');
+  await flushTimers();
+  const toSuggestions3 = toWrap3.children.find(c => String(c.className || '').includes('journey-two-field-to-suggestions'));
+  toSuggestions3.children[0].click();
+  const actions3 = screen3.children.find(c => String(c.className || '').includes('journey-two-field-actions'));
+  deepFind(actions3, c => String(c.className || '').includes('journey-two-field-mode-transit')).click();
+  for (let i = 0; i < 8; i++) await new Promise(r => setImmediate(r));
+  assert.ok(!screen3.children.some(c => String(c.className || '').includes('transport-departure-step')), 'No calendar may open without a resolvable departure');
+  assert.match(String(toWrap3.children[4].textContent || ''), /Completează câmpul „De la”/, 'GPS failure must instruct the user to fill the departure field');
+}
+
 globalThis.fetch = origFetch;
-console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections, Nufărului 1 Sântion isolation + apartment sub-numbers, București Nord Gr.A exonym fold, OSM way-platform urban fallback, domestic RO->RO flight budget/reachability/55-min boarding, complete air itinerary promotion, destination street fallback)');
+console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections, Nufărului 1 Sântion isolation + apartment sub-numbers, București Nord Gr.A exonym fold, OSM way-platform urban fallback, domestic RO->RO flight budget/reachability/55-min boarding, complete air itinerary promotion, destination street fallback, two-field De la/Către editor with GPS departure)');
 

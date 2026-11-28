@@ -20,6 +20,7 @@ import {ASSISTANT_CURRENT_LOCATION_UI_SCRIPT} from './assistant_current_location
 import {assistantBareDestinationQuery,assistantJourneyHandoff,parseJourneyExpression} from './assistant_bare_destination.mjs';
 import {assistantSelfLocationQuery} from './assistant_self_location.mjs';
 import {ONE_FIELD_JOURNEY_SCRIPT} from './one_field_journey_ui.mjs';
+import {TWO_FIELD_JOURNEY_SCRIPT} from './two_field_journey_ui.mjs';
 import {MIXED_TRANSPORT_COMPARISON_SCRIPT} from './mixed_transport_comparison.mjs';
 import {NATIONAL_PUBLIC_TRANSPORT_SCRIPT} from './national_public_transport_ui.mjs';
 import {ACCOUNT_STYLE,ACCOUNT_HTML,ACCOUNT_SCRIPT} from './account_settings_ui.mjs';
@@ -20108,13 +20109,14 @@ ${assistantBareDestinationQuery.toString()}
 ${parseJourneyExpression.toString()}
 ${assistantJourneyHandoff.toString()}
 ${ONE_FIELD_JOURNEY_SCRIPT}
+${TWO_FIELD_JOURNEY_SCRIPT}
 ${NATIONAL_PUBLIC_TRANSPORT_SCRIPT}
 ${MIXED_TRANSPORT_COMPARISON_SCRIPT}
 ${MIXED_PROGRESS_CLIENT_SCRIPT}
 ${TRANSIT_VIEWPORT_SCRIPT}
 ${ROUTE_NAVIGATION_SCRIPT}
 function showJourneyMode(choice){
- if(choice?.mixedJourney){showOneFieldJourney(choice);return;}
+ if(choice?.mixedJourney){showTwoFieldJourney(choice);return;}
  state.moduleSearchCategory=choice;
  const labels=TRAVEL_MODE_TEXT[state.language]||TRAVEL_MODE_TEXT.en;
  setModuleLayerMode(labels[0]);
@@ -20903,10 +20905,10 @@ function showTransitRetrySelector(choice,response=null){
   if(!destination?.label)return;
   const burgundy='background:linear-gradient(145deg,#903550,#602139)!important;border:2px solid #e9a9b8!important;color:white!important';
   const returnToDestination=()=>{
-   oneFieldJourneyIncoming={raw:destination.label,selected_destination:destination,selected_origin:origin};
+   twoFieldJourneyIncoming={raw:destination.label,selected_destination:destination,selected_origin:origin};
    body.replaceChildren();body.style.cssText='';
    document.querySelector('.module-quick-sheet')?.classList.remove('results-mode','details-mode');
-   showOneFieldJourney({...choice,mixedJourney:true});
+   showTwoFieldJourney({...choice,mixedJourney:true});
   };
   const openDeparture=()=>{
    const step=createTransportDepartureStep({
@@ -21064,7 +21066,7 @@ function openTransportModeFromAssistant(data){
  // Every route request originating from Eva goes into Deplasare spre….
  if(state.currentView==='assistant'){
   const point=data.route_context.destination;
-  return handoffJourneyFromAssistant({raw:String(data.route_context.destination_query||point.label||''),
+  return twoFieldJourneyHandoffFromAssistant({raw:String(data.route_context.destination_query||point.label||''),
    destination_query:String(data.route_context.destination_query||point.label||''),
    origin_query:String(data.route_context.origin_query||''),selected_destination:point});
  }
@@ -23398,11 +23400,11 @@ function returnFromMixedJourneyResults(){
  }
  const returnToDestination=()=>{
   state.moduleSearchCategory=null;
-  oneFieldJourneyIncoming={raw:destination.label,
+  twoFieldJourneyIncoming={raw:destination.label,
    selected_destination:destination,selected_origin:origin};
   document.querySelector('.module-quick-sheet')?.classList.remove('results-mode','details-mode');
   root.style.cssText='';
-  showOneFieldJourney({...choice,mixedJourney:true});
+  showTwoFieldJourney({...choice,mixedJourney:true});
  };
  // Once the calendar is visible, Back returns to the confirmed address step.
  if(root.querySelector('.transport-departure-datetime')){
@@ -23427,6 +23429,7 @@ function returnFromMixedJourneyResults(){
  return true;
 }
 function handleModuleLayerBack(){
+ if(twoFieldJourneySession?.back?.())return;
  if(oneFieldJourneySession?.back?.())return;
  if(returnFromMixedJourneyResults())return;
  cancelTransitAccess(true);
@@ -25300,7 +25303,7 @@ function requestedTransitCountInMessage(value){
  return Number(found[1])||words[found[1]]||null;
 }
 async function submitMessage({fromVoice=false}={}){if(state.busy)return;let message=inputEl.value.trim();if(!message)return;
-if(state.currentView==='assistant'){const route=assistantJourneyHandoff(message);if(route&&handoffJourneyFromAssistant(route))return;}
+if(state.currentView==='assistant'){const route=assistantJourneyHandoff(message);if(route&&twoFieldJourneyHandoffFromAssistant(route))return;}
 if(state.currentView==='module'&&state.currentModule==='learning'&&activeLearningSubject){const topic=learningLabel(activeLearningSubject[2],activeLearningSubject[3]);message=(state.language==='ro'?'Materia: ':'Subject: ')+topic+'. '+message;}if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}if(isEvaConversationClient(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isRecipeQuestion(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isCasualConversationReply(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;}if(state.pendingEncyclopediaDestination){const country=state.pendingEncyclopediaDestination;state.pendingEncyclopediaDestination=null;const chosenRegion=state.lastEncyclopediaArticle?.is_region===true&&state.lastEncyclopediaArticle.title===country;const searchArea=chosenRegion?country+', '+(state.lastEncyclopediaArticle.parent_country||''):country;state.tripCountryOnChoice=searchArea;message=(dialogText("Vreau să ajung la ","I want to get to "))+message+', '+searchArea;state.travelAccommodationIntent=false;state.lastEncyclopediaTripQuery=message;}if(message.length>CLIENT_CONFIG.maxMessageLength){notify('Mesajul este prea lung.');return}
 // Search actual saved conversations locally before the general AI/geography
 // pipeline. Only a direct, explicit history request can read this archive.
