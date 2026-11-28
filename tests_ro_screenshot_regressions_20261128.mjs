@@ -1590,8 +1590,9 @@ globalThis.fetch = origFetch;
   const moduleSearchCalls = [];
   let gpsCalls = 0;
   let gpsMode = 'ok';
+  const journeyState = { language: 'ro', activeModule: 'maps', busy: false, navigationReturnContext: null, deviceCountry: 'RO' };
   const ctx = vm.createContext({
-    state: { language: 'ro', activeModule: 'maps', busy: false, navigationReturnContext: null },
+    state: journeyState,
     CLIENT_CONFIG: { apiUrl: 'https://example.test/api/chat' },
     TRAVEL_MODE_TEXT: { ro: ['Cum călătorești?', 'Pe jos', 'Transport public', 'Cu mașina'], en: ['How do you travel?', 'Walking', 'Public transport', 'Driving'] },
     $: id => doc.getElementById(id),
@@ -1639,10 +1640,13 @@ globalThis.fetch = origFetch;
     }
     return null;
   };
+  journeyState.deviceCountry = 'RO';
   ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
   const screen = host.children[0];
-  const [uiTitle, fromWrap, toWrap] = screen.children;
+  const [uiTitle, countryLine, fromWrap, toWrap] = screen.children;
   assert.match(String(uiTitle.textContent), /Delimitează plecarea/i, 'Two-field editor must be titled with departure/destination wording');
+  assert.match(String(countryLine.textContent), /stradă, număr, localitate, județ/i, 'Romanian device country must show the Romanian address format');
+  assert.match(String(countryLine.textContent), /opțional/i, 'The Romanian hint must mark the postcode as optional');
   const [fromLabel, fromInput] = fromWrap.children;
   const [toLabel, toInput] = toWrap.children;
   assert.equal(String(fromLabel.textContent), 'De la:', 'First field must be labelled De la:');
@@ -1660,11 +1664,21 @@ globalThis.fetch = origFetch;
   assert.ok(suggestedQueries.includes('Nufărului 1, Oradea'), 'Destination field must fetch suggestions while typing');
   const toSuggestions = toWrap.children.find(c => String(c.className || '').includes('journey-two-field-to-suggestions'));
   assert.ok(toSuggestions && toSuggestions.children.length >= 1, 'Destination suggestions must render from the first keystroke');
+  // Android fires a redundant change event when focus leaves the field while
+  // the user taps a suggestion; the rendered buttons must survive it.
+  toInput.dispatch('change');
+  await flushTimers();
+  assert.ok(toSuggestions.children.length >= 1, 'A redundant change event must not destroy the suggestion buttons mid-tap');
   const toButton = toSuggestions.children[0];
   assert.match(String(toButton.textContent), /Strada Nufărului 1, Oradea/);
   toButton.click();
   assert.ok(toInput.readOnly, 'Selecting a destination must confirm the Către field');
   assert.match(String(toWrap.children.find(c => String(c.className || '').includes('journey-selected-destination')).children[0].textContent), /Destinație confirmată/);
+  assert.equal(toSuggestions.children.length, 0, 'The option list must disappear once an address is selected');
+  toInput.dispatch('input');
+  toInput.dispatch('change');
+  await flushTimers();
+  assert.equal(toSuggestions.children.length, 0, 'Duplicate Android events must not resurrect the option list after selection');
   // Origin field: same interactive behavior, user picks the departure address.
   fromInput.value = 'Crângași 2, București';
   fromInput.dispatch('input');
@@ -1692,9 +1706,12 @@ globalThis.fetch = origFetch;
   assert.equal(moduleSearchCalls[0].transitDestination.label, 'Strada Nufărului 1, Oradea, România');
 
   // Empty "De la" field: the journey departs from the phone GPS location.
+  journeyState.deviceCountry = 'GB';
   ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
   const screen2 = host.children[0];
-  const fromWrap2 = screen2.children[1], toWrap2 = screen2.children[2];
+  const countryLine2 = screen2.children[1], fromWrap2 = screen2.children[2], toWrap2 = screen2.children[3];
+  assert.match(String(countryLine2.textContent), /Marea Britanie|UK format/, 'A UK device country must show the UK address format');
+  assert.match(String(countryLine2.textContent), /codul poștal|postcode/i, 'The UK hint must mention postcode search');
   const toInput2 = toWrap2.children[1];
   toInput2.value = 'Nufărului 1, Oradea';
   toInput2.dispatch('input');
@@ -1724,7 +1741,7 @@ globalThis.fetch = origFetch;
   gpsMode = 'fail';
   ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
   const screen3 = host.children[0];
-  const fromWrap3 = screen3.children[1], toWrap3 = screen3.children[2];
+  const fromWrap3 = screen3.children[2], toWrap3 = screen3.children[3];
   const toInput3 = toWrap3.children[1];
   toInput3.value = 'Nufărului 1, Oradea';
   toInput3.dispatch('input');
@@ -1739,5 +1756,5 @@ globalThis.fetch = origFetch;
 }
 
 globalThis.fetch = origFetch;
-console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections, Nufărului 1 Sântion isolation + apartment sub-numbers, București Nord Gr.A exonym fold, OSM way-platform urban fallback, domestic RO->RO flight budget/reachability/55-min boarding, complete air itinerary promotion, destination street fallback, two-field De la/Către editor with GPS departure)');
+console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections, Nufărului 1 Sântion isolation + apartment sub-numbers, București Nord Gr.A exonym fold, OSM way-platform urban fallback, domestic RO->RO flight budget/reachability/55-min boarding, complete air itinerary promotion, destination street fallback, two-field De la/Către editor with GPS departure, mid-tap IME change protection, country-aware address format hints)');
 

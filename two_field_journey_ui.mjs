@@ -107,6 +107,33 @@ const TWO_FIELD_JOURNEY_TEXT={
   modes:'Jak chcesz podróżować?',walk:'Pieszo',transit:'Transport mieszany',drive:'Samochód',change:'Zmień'}
 };
 function twoFieldJourneyCopy(){return TWO_FIELD_JOURNEY_TEXT[state.language]||TWO_FIELD_JOURNEY_TEXT.en}
+// Address formats differ by country (Romania: street, number, town, county;
+// UK: house number, street, town, postcode). Guide the user with the format
+// they are used to, detected from the phone's locale region and time zone —
+// never from an IP lookup; the search itself accepts every order everywhere.
+function twoFieldDeviceCountry(){
+ try{if(state.deviceCountry)return String(state.deviceCountry).toUpperCase().slice(0,2)}catch{}
+ try{const region=new Intl.Locale(navigator.language||'').region;if(region)return region.toUpperCase()}catch{}
+ try{
+  const zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+  const zones={'Europe/Bucharest':'RO','Europe/London':'GB','Europe/Berlin':'DE','Europe/Paris':'FR',
+   'Europe/Rome':'IT','Europe/Madrid':'ES','Europe/Lisbon':'PT','Europe/Amsterdam':'NL','Europe/Warsaw':'PL'};
+  if(zones[zone])return zones[zone];
+ }catch{}
+ return '';
+}
+function twoFieldAddressFormatHint(countryCode){
+ const ro=state.language==='ro';
+ if(countryCode==='RO')return ro
+  ?'În România scrie: stradă, număr, localitate, județ — ex.: Strada Nufărului 1, Oradea, Bihor. Codul poștal este opțional.'
+  :'Romania format: street, number, town, county — e.g. Strada Nufărului 1, Oradea, Bihor. Postcode is optional.';
+ if(countryCode==='GB')return ro
+  ?'În Marea Britanie scrie: număr, stradă, oraș, cod poștal — ex.: 25 Oxford Street, London W1D 2DW. Poți căuta și doar după codul poștal.'
+  :'UK format: house number, street, town, postcode — e.g. 25 Oxford Street, London W1D 2DW. Searching by postcode alone also works.';
+ return ro
+  ?'Scrie adresa în formatul obișnuit din țara respectivă: stradă/număr, localitate, cod poștal (opțional).'
+  :'Type the address in the usual format of that country: street/number, town, postcode (optional).';
+}
 // Assistant handoff routes into the two-field editor: the parsed destination fills
 // "Către", the parsed origin (when present) fills "De la"; otherwise GPS is used.
 function twoFieldJourneyHandoffFromAssistant(handoff){
@@ -247,6 +274,11 @@ function showTwoFieldJourney(choice){
   return {role,label,input,clearBtn,hint,status,results,confirmed,wrap};
  };
  const fromField=makeField('from'),toField=makeField('to');
+ const countryLine=document.createElement('p');
+ countryLine.className='journey-two-field-country-hint';
+ countryLine.textContent=twoFieldAddressFormatHint(twoFieldDeviceCountry());
+ countryLine.style.cssText='margin:0;padding:7px 10px;border-radius:10px;border:1px dashed #4d7f97;color:#a9cadb;background:rgba(13,32,48,0.5);font-size:12.5px;line-height:1.45';
+ const editorNodes=[title,countryLine,fromField.wrap,toField.wrap];
  const makeButton=(caption,click)=>{
   const button=document.createElement('button');button.type='button';
   button.className='transit-choice-action journey-suggestion';
@@ -265,7 +297,7 @@ function showTwoFieldJourney(choice){
  // Per-field interactive suggestion engine: suggestions from the first keystroke,
  // user selection confirms the field; the two fields never share requests.
  const wireField=(field,onPick,onReset=()=>{})=>{
-  let seq=0,timer=null,controller=null;
+  let seq=0,timer=null,controller=null,observedRaw='';
   const stop=()=>{seq++;if(timer!==null)clearTimeout(timer);controller?.abort()};
   const lookup=async()=>{
    const raw=field.input.value.trim();
@@ -283,7 +315,7 @@ function showTwoFieldJourney(choice){
       const completed=String(candidate.completion_query||'').trim();
       if(!completed||completed===raw)continue;
       field.results.append(makeCompletionButton(text.completeCity+': '+String(candidate.label||completed),
-       ()=>{field.input.value=completed;lookup()}));
+       ()=>{observedRaw='';field.input.value=completed;lookup()}));
       continue;
      }
      const label=String(candidate.label||'').trim();
@@ -296,6 +328,12 @@ function showTwoFieldJourney(choice){
   };
   const schedule=()=>{
    const raw=field.input.value.trim();
+   // Android IMEs fire redundant change/compositionend events when focus
+   // leaves the field (for example while the user taps a suggestion).
+   // Re-running on them destroyed the tapped button mid-click, so only a
+   // real value change may clear and re-schedule the suggestions.
+   if(raw===observedRaw)return;
+   observedRaw=raw;
    seq++;if(timer!==null)clearTimeout(timer);controller?.abort();
    field.results.replaceChildren();
    if(raw.length<2){field.status.textContent=text.short;return}
@@ -311,12 +349,15 @@ function showTwoFieldJourney(choice){
   // Tapping a confirmed field returns to its suggestions on the same screen.
   field.input.addEventListener('click',()=>{
    if(!field.input.readOnly)return;
+   observedRaw='';
    onReset();
   });
-  return {stop,refresh:()=>schedule()};
+  return {stop,refresh:()=>{observedRaw='';schedule()},reset:()=>{observedRaw=''},
+   confirm:value=>{observedRaw=String(value||'').trim()}};
  };
- const confirmPick=(field,item,chipText)=>{
+ const confirmPick=(field,item,chipText,engine)=>{
   field.input.value=String(item.label||'');
+  engine?.confirm(String(item.label||''));
   field.input.readOnly=true;field.input.blur();
   field.results.replaceChildren();
   field.status.textContent='';
@@ -329,27 +370,27 @@ function showTwoFieldJourney(choice){
  };
  const fromEngine=wireField(fromField,item=>{
   origin=item;
-  confirmPick(fromField,item,text.fromConfirmed);
+  confirmPick(fromField,item,text.fromConfirmed,fromEngine);
   drawActions();
  },()=>{
   origin=null;drawActions();
  });
  const toEngine=wireField(toField,item=>{
   destination=item;
-  confirmPick(toField,item,text.toConfirmed);
+  confirmPick(toField,item,text.toConfirmed,toEngine);
   drawActions();
  },()=>{
   destination=null;drawActions();
  });
  fromField.clearBtn.onclick=()=>{
-  fromEngine.stop();origin=null;
+  fromEngine.stop();fromEngine.reset();origin=null;
   fromField.input.value='';fromField.input.readOnly=false;
   fromField.confirmed.replaceChildren();fromField.results.replaceChildren();
   fromField.status.textContent=text.fromHint;
   drawActions();fromField.input.focus();
  };
  toField.clearBtn.onclick=()=>{
-  toEngine.stop();destination=null;
+  toEngine.stop();toEngine.reset();destination=null;
   toField.input.value='';toField.input.readOnly=false;
   toField.confirmed.replaceChildren();toField.results.replaceChildren();
   toField.status.textContent=text.toHint;
@@ -418,6 +459,9 @@ function showTwoFieldJourney(choice){
   cards.append(makeModeCard('transit',art),makeModeCard('drive',carArt));
   actionsWrap.append(cards);
   root.append(actionsWrap);
+  // Newly confirmed journeys reveal the mode cards instead of hiding them
+  // below the fold on small phone screens.
+  try{for(let element=host;element&&element!==document.body;element=element.parentElement)element.scrollTop=element.scrollHeight}catch{}
  };
  // An empty "De la" field is a GPS departure, resolved at submit time so the
  // permission prompt never interrupts typing.
@@ -450,7 +494,7 @@ function showTwoFieldJourney(choice){
    const step=createTransportDepartureStep({
     title:dialogText('Când dorești să pleci?','When would you like to leave?'),
     destination:point.label,
-    onBack:()=>{state.moduleSearchCategory=null;root.replaceChildren(title,fromField.wrap,toField.wrap);drawActions()},
+    onBack:()=>{state.moduleSearchCategory=null;root.replaceChildren(...editorNodes);drawActions()},
     onSearch:async departureAt=>{
      twoFieldJourneySession?.stop?.();
      await runModuleSearch({...stageChoice,transitDepartureAt:departureAt});
@@ -474,20 +518,20 @@ function showTwoFieldJourney(choice){
    if(!root.isConnected||twoFieldJourneySession!==session)return false;
    if(root.querySelector('.transport-departure-datetime')){
     state.moduleSearchCategory=null;
-    root.replaceChildren(title,fromField.wrap,toField.wrap);drawActions();
+    root.replaceChildren(...editorNodes);drawActions();
     return true;
    }
    if(root.querySelector('.journey-two-field-actions')&&origin){
     origin=null;fromField.input.readOnly=false;fromField.confirmed.replaceChildren();
     fromField.input.value='';fromField.status.textContent=text.fromHint;
-    root.replaceChildren(title,fromField.wrap,toField.wrap);drawActions();
+    root.replaceChildren(...editorNodes);drawActions();
     return true;
    }
    return false;
   }
  };
  twoFieldJourneySession=session;
- root.append(title,fromField.wrap,toField.wrap);
+ root.append(...editorNodes);
  // Replace all old content atomically, just as the working national form does.
  host.replaceChildren(root);
  const incomingDestination=incoming?.selected_destination||null;
@@ -496,13 +540,13 @@ function showTwoFieldJourney(choice){
  if(incomingOrigin&&Number.isFinite(Number(incomingOrigin.latitude))&&Number.isFinite(Number(incomingOrigin.longitude))){
   origin={...incomingOrigin,latitude:Number(incomingOrigin.latitude),longitude:Number(incomingOrigin.longitude),
    label:String(incomingOrigin.label||''),country_code:String(incomingOrigin.country_code||''),city:String(incomingOrigin.city||'')};
-  confirmPick(fromField,origin,text.fromConfirmed);
+  confirmPick(fromField,origin,text.fromConfirmed,fromEngine);
  }
  if(incomingDestination&&Number.isFinite(Number(incomingDestination.latitude))&&Number.isFinite(Number(incomingDestination.longitude))){
   destination={...incomingDestination,latitude:Number(incomingDestination.latitude),longitude:Number(incomingDestination.longitude),
    label:String(incomingDestination.label||incoming?.destination_query||toField.input.value),
    country_code:String(incomingDestination.country_code||''),city:String(incomingDestination.city||'')};
-  confirmPick(toField,destination,text.toConfirmed);
+  confirmPick(toField,destination,text.toConfirmed,toEngine);
   drawActions();
  }else if(toField.input.value.trim().length>=2){
   toEngine.refresh();
