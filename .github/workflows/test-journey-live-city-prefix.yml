@@ -20,7 +20,7 @@ jobs:
           let failed=false;
           for(const prefix of prefixes){
             const text=prefix==='__street'?'Nufărului 1':prefix==='__canonical'?'1 Nufărului':'Nufărului 1, '+prefix;
-            const channel=prefix.startsWith('__')?'::notice title=pfx::':'::error title=pfx::';
+            const channel=prefix.startsWith('__')?'':'::error title=pfx::';
             let data={},http=0,netErr='';
             try{
               const response=await fetch(endpoint,{
@@ -59,20 +59,12 @@ jobs:
             console.log(JSON.stringify({structuredCityPrefix:query,http:r.status,
               candidateCount:result.candidates?.length||0,
               topResults:(result.candidates||[]).slice(0,12).map(v=>v.label),error:result.error||''}));
-            console.log('::notice title=struct::'+query+'::'+JSON.stringify({http:r.status,
-              n:result.candidates?.length||0,
-              t:(result.candidates||[]).slice(0,4).map(v=>String(v.label).slice(0,60)),
-              err:String(result.error||'').slice(0,40)}).slice(0,700));
           }
           // Deep diagnostics for the full-city regression: street-level query,
           // GPS-biased query (device-like) and structured street/number stages.
           const oradeaGps={latitude:47.0560,longitude:21.9370};
           const diagProbes=[
-            ['streetOnly',null,{journey_suggest:{query:'Strada Nufărului, Oradea'}}],
             ['numWithGps',oradeaGps,{journey_suggest:{query:'Nufărului 1, Oradea',location:oradeaGps}}],
-            ['bareWithGps',oradeaGps,{journey_suggest:{query:'Nufărului 1',location:oradeaGps}}],
-            ['streetStage',null,{address_lookup:{stage:'street',country:'ro',city:'Oradea',street:'',query:'Nufărului',postcode:'',region:''}}],
-            ['numberStage',null,{address_lookup:{stage:'number',country:'ro',city:'Oradea',street:'Nufărului',query:'1',postcode:'',region:''}}],
             ['numStradaText',null,{journey_suggest:{query:'Strada Nufărului 1, Oradea'}}]
           ];
           for(const [name,gps,body] of diagProbes){
@@ -89,16 +81,20 @@ jobs:
               err:String(result.error||'').slice(0,40)}).slice(0,1000));
           }
           // Internal pipeline diagnostics for the failing street-first query.
+          // GitHub caps step annotations at 10 per level, so all pipeline stages
+          // are merged into two compact annotations.
           for(const dbgQuery of ['Nufărului 1, Oradea']){
             const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
               body:JSON.stringify({journey_suggest:{query:dbgQuery},journey_debug:1}),
               signal:AbortSignal.timeout(30000)});
             const result=await r.json().catch(()=>({}));
-            console.log('::notice title=dbgq::'+JSON.stringify({http:r.status,
-              cands:(result.candidates||[]).length,compl:(result.completions||[]).length}));
-            for(const stage of (result.diag||[]))
-              console.log('::notice title='+String(stage.stage||'stage').replace(/[^a-z_]/gi,'')+'::'+JSON.stringify(stage).slice(0,850));
-            if(!result.diag)console.log('::notice title=nodiag::worker predates diagnostics');
+            const stages=(result.diag||[]).map(st=>(st.stage||'?')+':'+JSON.stringify(st).slice(1,220));
+            const blob=stages.join(' | ');
+            const half=Math.ceil(blob.length/2);
+            console.log('::error title=dbgq::'+dbgQuery+' http '+r.status+' cands '+(result.candidates||[]).length);
+            console.log('::error title=dbgA::'+blob.slice(0,half));
+            console.log('::error title=dbgB::'+blob.slice(half,half+3900));
+            if(!result.diag)console.log('::error title=nodiag::worker predates diagnostics');
           }
           if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
 
