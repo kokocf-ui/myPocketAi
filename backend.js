@@ -1965,12 +1965,6 @@ async function handleBackendRequest(request, env, runtime={}) {
       const parsed=travelPlaceSpec(raw);
       const selected=parsed.query;
       const num=parsed.kind==='address'?parsed.name.match(/^(\d+[a-z]?(?:[-/]\d+)?)\s+/i)?.[1]||'':'';
-      // Temporary journey_suggest diagnostics (removed after live regression triage):
-      // stages are only attached to the response when ?journey_debug=1 / journey_debug:1.
-      const journeyDebug=data.journey_debug===1||data.journey_debug==='1';
-      const jdiag=[];
-      const jdbg=(stage,info={})=>{if(journeyDebug&&jdiag.length<48)jdiag.push({stage,...info})};
-      jdbg('spec',{raw,selected,name:parsed.name,locality:parsed.locality,kind:parsed.kind,num});
       // A suffix such as ", Ora" can be a still-typed locality. In autocomplete
       // use provider-verified city prefixes but never relax street/door matching.
       const partialLocality=parsed.kind==='address'&&
@@ -1994,14 +1988,10 @@ async function handleBackendRequest(request, env, runtime={}) {
       const cityPrefix=citySuffix?citySuffix[2].trim():'';
       const geocodeResults=async url=>{
         const response=await fetch(url.href,{signal:AbortSignal.timeout(6500)});
-        jdbg('provider',{text:String(url.searchParams.get('text')||'').slice(0,60),type:String(url.searchParams.get('type')||''),status:response.status});
         if(!response.ok)return [];
         const data=await response.json();
-        const rows=Array.isArray(data.results)?data.results:
+        return Array.isArray(data.results)?data.results:
           Array.isArray(data.features)?data.features.map(f=>f.properties||{}):[];
-        jdbg('provider_rows',{text:String(url.searchParams.get('text')||'').slice(0,60),rows:rows.length,
-          first:rows.slice(0,3).map(p=>[String(p.formatted||p.name||'').slice(0,48),String(p.city||p.town||p.village||'').slice(0,20),String(p.street||'').slice(0,24),String(p.housenumber||''),p.result_type||''])});
-        return rows;
       };
       const cityQuery=(prefix,countryCode='')=>{
         const url=new URL('https://api.geoapify.com/v1/geocode/autocomplete');
@@ -2323,11 +2313,6 @@ async function handleBackendRequest(request, env, runtime={}) {
        }
       };
       collectVerified(answers);
-      jdbg('after_collect',{anchors:streetRefAnchors.length,
-        anchorCities:[...new Set(streetRefAnchors.map(a=>a.city))].slice(0,6),
-        anchorStreetFeatures:streetRefAnchors.filter(a=>a.isStreetFeature).length,
-        candidates:candidates.slice(0,6).map(c=>[String(c.label).slice(0,48),c.latitude,c.longitude,c.city,c.kind]),
-        hadContradictedExactHouse});
       // Filter mistagged OSM building outliers on squares (<=420 m) and urban streets (<=2800 m
       // from the verified urban street feature in the same city).
       if(parsed.kind==='address'&&num&&candidates.length&&streetRefAnchors.length){
@@ -2347,8 +2332,6 @@ async function handleBackendRequest(request, env, runtime={}) {
         }else if(isSquareAddress&&streetRefAnchors.some(r=>r.isStreetFeature)){
           candidates.length=0;
         }
-        jdbg('corridor',{maxCorridorM,kept:filteredCorridorCandidates.length,
-          refs:streetRefAnchors.slice(0,5).map(a=>[a.city,a.isStreetFeature,a.latitude,a.longitude])});
       }
       // When exact bare house number is absent in the requested city because apartment blocks
       // use sub-letters (e.g. 1A, 1B at Strada Nufărului 1, Oradea) or a suburban homonym
@@ -2408,8 +2391,6 @@ async function handleBackendRequest(request, env, runtime={}) {
             stop_id:'',_name:'',_postcode:String(cleanedPc.postcode||'').slice(0,20),_categories:[]});
         }
       }
-      jdbg('after_recovery',{candidateCount:candidates.length,
-        labels:candidates.slice(0,4).map(c=>String(c.label).slice(0,48))});
       // Named POIs without locality: always query UTF-8 search/autocomplete and,
       // when forward geocoding only surfaces one regional branch (e.g. Beiuș for
       // "Muzeul Țării Crișurilor" while Oradea is indexed in /v2/places), expand
@@ -2692,10 +2673,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       const rawCompletions=await completionPromise;
       const confirmedExactLocality=Boolean(cityPrefix)&&ranked.some(c=>norm(c.city)===norm(cityPrefix));
       const completions=confirmedExactLocality?[]:rawCompletions;
-      jdbg('final',{ranked:ranked.length,rawCompletions:rawCompletions.length,confirmedExactLocality,
-        rankedLabels:ranked.slice(0,4).map(c=>String(c.label).slice(0,48))});
-      return json({candidates:ranked,completions,provider:'geoapify_tfl_if_applicable',exact_number_required:Boolean(num),query:raw,
-        ...(journeyDebug?{diag:jdiag}:{})});
+      return json({candidates:ranked,completions,provider:'geoapify_tfl_if_applicable',exact_number_required:Boolean(num),query:raw});
     }
     const POCKET_LANGUAGE_NAMES=Object.freeze({
       ro:'Romanian',en:'English',fr:'French',de:'German',it:'Italian',es:'Spanish',
