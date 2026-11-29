@@ -245,8 +245,8 @@ jobs:
             echo 'Gradle build succeeded.'
             exit 0
           fi
-          grep -E "error:|What went wrong|FAILURE:|Caused by|\.java:[0-9]+|Execution failed" "$RUNNER_TEMP/apk-build.log" | tail -8 | sed 's/^/::error::/'
-          tail -2 "$RUNNER_TEMP/apk-build.log" | sed 's/^/::error::/'
+          grep -E "\.java:[0-9]+: error" "$RUNNER_TEMP/apk-build.log" | head -9 | sed 's/^/::error::/'
+          grep -E "What went wrong|FAILURE:" "$RUNNER_TEMP/apk-build.log" | head -1 | sed 's/^/::error::/'
           exit 1
       - name: Verify signing certificate, identity, version and snapshots
         run: |
