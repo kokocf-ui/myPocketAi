@@ -27,8 +27,9 @@ Toate cele 50 de jurisdicții aveau referințe oficiale reale, dar secvențele p
   (celulă → diversitate → plante/animale → organism uman → reproducere/genetică/ecologie);
   clasa V = Științe integrate. Sursa MD actualizată de la plan-cadru la curriculum verificat;
   kind `separate-lower`.
-- **Astronomie**: liceu profil real „Fizică. Astronomie" X–XII (ordin 906/2019) — deja citat
-  corect; nicio modificare.
+- **Astronomie**: două intrări verificate — gimnaziu: clasa IX predă „Originea şi componenta
+  Sistemului Solar" + legea atracției universale în Fizică (MECC 906/2019,
+  fizica_gimnaziu_ro.pdf); liceu: „Fizică. Astronomie" X–XII (ordin 906/2019).
 
 ## Franța
 
@@ -45,16 +46,23 @@ Toate cele 50 de jurisdicții aveau referințe oficiale reale, dar secvențele p
 - **Collège (6e–3e)**: programele de ciclu (BOEN n°31 du 30 juillet 2020) rămân onest
   „programme de cycle — ordinea anuală o decide școala"; secvențele per clasă rămân
   orientative, nota actualizată să citeze programul ajustat 2020.
-- **Astronomie**: FR CM1 (programa nouă 2026) și CM2/6e (cycle 3 „Le ciel et la Terre",
-  BOEN 2020) — verificate, corecte, nicio modificare necesară.
+- **Astronomie**: deja fazată corect în modul — CM1 primește programa nouă 2026 (prima
+  implementare 2026/27), CM2/6e păstrează programa de ciclu anterioară (marcată sourceYear
+  2023) până la 2027/28, cu temele „Le ciel et la Terre" (solar+sky) documentate; liceul FR
+  nu are astronomie disciplină separată în reforma 2019 — rămâne onest neverificat la upper.
 
 ## Anglia (GB-ENG)
 
 - KS3/KS4 programme of study (gov.uk): conținutul este prescris pe *key stage*, nu pe
-  Y7/Y8/Y9 — marcajele oneste existente erau corecte. Nota biologiei FR extinsă cu
+  Y7/Y8/Y9 — marcajele oneste existente erau corecte. Nota biologiei extinsă cu
   strand-urile POS (structura funcțiilor vii, materialul genetic și evoluția, ecosisteme);
   fizică/chimie deja corecte („topics are prescribed at key-stage level, NOT as a legally
   fixed sequence in each year").
+- **Astronomie (nou verificat)**: KS3 are strand-ul statistic „Space physics" — gravitație
+  (Pământ–Lună, Pământ–Soare), Soarele ca stea, alte stele/galaxii, sezoane și înclinarea
+  Terrei, an-lumina ca unitate astronomică; Y5 „Earth and space" rămâne la primar. Marcajul
+  precizează că alocarea pe Y7/Y8/Y9 e decisă de școală. Tema gravity rămâne în subiectul
+  de fizică (acolo e strand-ul său), nu în selectorul de astronomie.
 
 ## Onestitate păstrată
 
