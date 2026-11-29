@@ -224,14 +224,16 @@ export async function connectCandidateFlightToGround(env,{
  // Never promote a multi-flight chain to complete without terminal/connection
  // evidence for ALL its intermediate transfers (same IATA is not that proof).
  const airTransfersVerified=flight.legs.length===1;
- const full=Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&airTransfersVerified);
+ const full=Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&airTransfersVerified&&
+  entry.status==='scheduled_connection_found');
  const fare=flight.fareObserved&&Number.isFinite(Number(flight.fareObserved.amount))&&
   Number(flight.fareObserved.amount)>0?{
    amount:Number(flight.fareObserved.amount),currency:String(flight.fareObserved.currency||'')
   }:null;
  return {status:full?'provisional_air_ground_itinerary':'ground_transfer_incomplete',
   completeDoorToDoor:full,bookingVerified:false,
-  groundConnectionsVerified:Boolean(inbound&&outbound&&accessAnchored&&egressAnchored),
+  groundConnectionsVerified:Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&
+   entry.status==='scheduled_connection_found'),
   airTransfersVerified,airTransferStatus:airTransfersVerified?'not_required':'intermediate_air_transfer_unverified',
   fareComplete:false,flightFareOnly:fare,
   originLabel:String(origin.label||'').slice(0,140),

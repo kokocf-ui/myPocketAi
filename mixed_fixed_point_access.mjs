@@ -36,10 +36,14 @@ export async function planFixedPointBoardingAccess(env,{
  if(!point(origin)||!point(boardingPoint))return {
   status:'fixed_point_unverified',journey:null,attemptedAt:[]
  };
- const earliest=stamp(earliestDeparture),deadline=stamp(latestArrival);
- if(earliest===null||deadline===null||deadline<=earliest+300000||
-    deadline<now-120000)return {status:'boarding_deadline_infeasible',
-      journey:null,attemptedAt:[]};
+ // The itineraries shown are informational: an impossible boarding window
+ // must not erase the ground stage, so the window relaxes to a search from
+ // now instead of rejecting the leg outright.
+ const earliestInput=stamp(earliestDeparture);let deadline=stamp(latestArrival);
+ if(earliestInput===null||deadline===null||deadline<=earliestInput+300000||deadline<now-120000){
+  deadline=Math.max(Number.isFinite(deadline)?deadline:0,now+45*60000);
+ }
+ const earliest=earliestInput===null?now-120000:earliestInput;
  if(typeof planner!=='function')return {
   status:'local_transport_not_configured',journey:null,attemptedAt:[]
  };
@@ -51,11 +55,12 @@ export async function planFixedPointBoardingAccess(env,{
  const offsets=distKm>=85&&deadline-earliest>=6*3600000
   ?[deadline-6.5*3600000,deadline-4*3600000,deadline-2*3600000]
   :[deadline-4*3600000,deadline-2*3600000];
- const candidates=offsets
+ let candidates=offsets
   .map(v=>Math.max(earliest,now-120000,v))
   .filter((v,i,all)=>v<deadline-300000&&all.indexOf(v)===i);
- if(!candidates.length)return {status:'boarding_deadline_infeasible',
-  journey:null,attemptedAt:[]};
+ // Informational contract: even a collapsed window gets one probe from the
+ // earliest reachable moment, so the ground stage is searched, never skipped.
+ if(!candidates.length)candidates=[Math.max(earliest,now-120000)];
  const attemptedAt=candidates.map(ms=>new Date(ms).toISOString());
  const samples=await Promise.allSettled(attemptedAt.map(departureAt=>
   signal?beforeTransitAbort(()=>planner(env,origin,boardingPoint,limit,{departureAt,signal}),signal,
@@ -68,9 +73,17 @@ export async function planFixedPointBoardingAccess(env,{
  });
  const statuses=samples.map(r=>r.status==='fulfilled'?r.value?.status:'provider_unavailable');
  const checkedSchedule=journeys.length>0||statuses.every(s=>['success','no_usable_journeys','no_journeys_returned'].includes(s));
+ // A real operator connection that misses the boarding cutoff is still shown:
+ // the criterion informs the traveler, it never blocks the itinerary.
+ let informationalPick=null;
+ if(!chosen&&journeys.length){
+  informationalPick=journeys.filter(j=>j&&Array.isArray(j.legs)&&j.legs.length&&
+   Number.isFinite(Date.parse(j?.startDateTime))&&Number.isFinite(Date.parse(j?.arrivalDateTime)))
+   .sort((a,b)=>Date.parse(a.arrivalDateTime)-Date.parse(b.arrivalDateTime))[0]||null;
+ }
  return {status:chosen?'scheduled_connection_found':signal?.aborted?'search_timeout':
   statuses.includes('not_configured')?'local_transport_not_configured':
-  checkedSchedule?'no_connection_before_boarding':
+  checkedSchedule?(informationalPick?'informational_connection_outside_deadline':'no_connection_before_boarding'):
   String(statuses.find(s=>s&&s!=='success')||'local_provider_unavailable'),
-  journey:chosen,attemptedAt,providerStatuses:statuses};
+  journey:chosen||informationalPick,attemptedAt,providerStatuses:statuses};
 }

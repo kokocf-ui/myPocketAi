@@ -101,6 +101,12 @@ assert.equal(requests,0,'Missing local access must not start a second search');
 flight.itinerary={...responsePayload,completeDoorToDoor:false,
  accessJourney:null,egressJourney:null};
 resolve(choice,flight,host);
-const gaps=host.children.filter(e=>e.className.includes('mixed-stage-gap'));
-assert.equal(gaps.length,2,'Unverified first and last mile must be shown, never hidden');
+// The unverified first and last mile are presented as explicit stages with
+// the honest warning, so the itinerary reaches the selected door both ways.
+const warnings=host.children.filter(e=>e.children.some(c=>
+ String(c.textContent).includes('Transportul pe acest segment nu este încă verificat')));
+assert.equal(warnings.length,2,'Unverified first and last mile are shown as stages, never hidden');
+assert.equal(host.children.some(e=>e.className.includes('mixed-stage-gap')&&
+ e.children.some(c=>String(c.textContent).includes('Strada Nufărului'))),false,
+ 'No bare gap replaces the door stage');
 console.log('PASS selected mixed journey: walk metres/minutes, timezone, flight, gaps, no navigation');

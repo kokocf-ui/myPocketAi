@@ -20387,6 +20387,9 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
    }
   }
   function prewarmStreets(){prewarmNext('city');}
+  // Stage rows stay hidden while disabled: the picker shows only the fields
+  // the traveler can act on, with no empty space pushing the rest down.
+  const syncStageRows=()=>{for(const stage of order)fields[stage].row.hidden=fields[stage].input.disabled;};
   function clearAfter(stage){
    for(const key of order.slice(order.indexOf(stage)+1)){
     delete selected[key];fields[key].input.value='';fields[key].input.disabled=true;fields[key].list.replaceChildren();
@@ -20397,6 +20400,7 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
    approximateButton.hidden=true;
    // A rural number can be entered without a named street.
    if(selected.city&&!cityOnly){fields.number.input.disabled=false;fields.number.search.disabled=false;}
+   syncStageRows();
   }
   async function choose(stage,point){
    generation++;
@@ -20414,6 +20418,7 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
     prewarmStreets();
     fields.number.input.disabled=fields.number.search.disabled=cityOnly;
     fields.street.input.disabled=fields.street.search.disabled=cityOnly;
+    for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
     status.textContent=t('Localitate verificată. Poți căuta strada sau stația încă de la prima literă, ori confirma centrul localității.','Verified town. Search for a street or station from the first letter, or confirm the town centre.');
    // No automatic keyboard: the user taps Street when ready.
     return;
@@ -20422,11 +20427,13 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
      // A verified station is already an exact destination; no fictitious
      // street number should be requested for it.
      fields.number.input.disabled=fields.number.search.disabled=true;
+     for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
      status.textContent=t('Stație verificată. Poți confirma destinația.','Verified station. You can confirm the destination.');
      return;
    }
    const next=cityOnly?null:order[order.indexOf(stage)+1];
    if(next){fields[next].input.disabled=false;fields[next].search.disabled=false;/* Leave next input available without focusing it. */}
+   for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
    prewarmNext(stage);
   }
   async function lookup(stage,discover=false){
@@ -20524,6 +20531,7 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
     generation++;clearTimeout(timer);delete selected[stage];if(stage!=='number')withoutStreet=false;list.replaceChildren();clearAfter(stage);
     approximateButton.hidden=!selected.city||cityOnly||!Number.isFinite(selected.city.latitude)||!Number.isFinite(selected.city.longitude);
     if(stage==='street'&&selected.city&&!cityOnly){fields.number.input.disabled=false;fields.number.search.disabled=false;}
+    for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
     if(input.value.trim().length>=1){
      if(stage==='city'||stage==='street'||stage==='number'){
       const cached=matchCached(stage,input.value.trim());
@@ -20533,7 +20541,7 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
     }
    };
    input.onkeydown=event=>{if(event.key==='Enter')search.click();};
-   line.append(input,search);row.append(line,list);body.append(row);
+   line.append(input,search);row.append(line,list);row.hidden=input.disabled;body.append(row);
   });
   postcode.onfocus=()=>{if(postcode.value)postcode.select();};
   // Postal codes are optional hints, not a prerequisite for routing.
@@ -20556,6 +20564,7 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
      fields.city.row.hidden=true;
      confirmed.disabled=false;
      if(!cityOnly){fields.street.input.disabled=fields.street.search.disabled=false;fields.number.input.disabled=fields.number.search.disabled=false;}
+     for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
      status.textContent=t('Localitate verificată: ','Verified town: ')+fields.city.input.value;
      prewarmStreets();
     }else if(prefillCity){
@@ -20567,6 +20576,7 @@ function renderStructuredAddressPicker({body,prefix,onSelect,onBack,region='',co
      fields.city.row.hidden=true;
      confirmed.disabled=true;
      if(!cityOnly){fields.street.input.disabled=fields.street.search.disabled=false;fields.number.input.disabled=fields.number.search.disabled=false;}
+     for(const stage2 of order)fields[stage2].row.hidden=fields[stage2].input.disabled;
      status.textContent=t('Localitatea aleasă este păstrată. Coordonatele nu sunt încă verificate; caută strada sau numărul, fără a repeta alegerea localității.','The chosen town is retained. Its coordinates are not verified yet; search for a street or number without selecting the town again.');
     }
     fields.country.row.hidden=true;
@@ -20650,6 +20660,31 @@ function appendTransportTicketAction(host,leg){
  host.append(note);
 }
 function resolveMixedFlightGroundOptions(choice,flight,host){
+ // Client-side unverified stage for air itineraries: keeps the route complete
+ // from the selected door to the airport and back without inventing times,
+ // distances, stops or fares. Purely informational presentation.
+ const airUnverifiedStageJourney=(fromPt,toPt)=>{
+  const coords=p=>{
+   const lat=p?.lat??p?.latitude,lon=p?.lon??p?.longitude;
+   if(lat===null||lat===undefined||lon===null||lon===undefined||
+      !Number.isFinite(Number(lat))||!Number.isFinite(Number(lon))||
+      Math.abs(Number(lat))>90||Math.abs(Number(lon))>180)return null;
+   return {lat:Number(lat),lon:Number(lon)};
+  };
+  const a=coords(fromPt),b=coords(toPt);
+  if(!a||!b)return null;
+  const fromLabel=String(fromPt?.name||fromPt?.label||'').slice(0,120);
+  const toLabel=String(toPt?.label||toPt?.name||'').slice(0,120);
+  return {legs:[{
+   mode:'transit',from:fromLabel,to:toLabel,
+   departurePoint:{lat:a.lat,lon:a.lon,latitude:a.lat,longitude:a.lon,label:fromLabel},
+   arrivalPoint:{lat:b.lat,lon:b.lon,latitude:b.lat,longitude:b.lon,label:toLabel},
+   arrivalLatLon:{lat:b.lat,lon:b.lon},
+   operator:dialogText('Transport local · încă neverificat','Local transport · not yet verified'),
+   unverifiedConnection:true,stops:[],
+   coordinates:[[a.lon,a.lat],[b.lon,b.lat]],geometryAvailable:false
+  }]};
+ };
  const origin=choice?.journeyOrigin||state.lastTransitChoice?.journeyOrigin||{};
  const destination=choice?.transitDestination||state.lastTransitChoice?.transitDestination||{};
  const legs=Array.isArray(flight?.legs)?flight.legs:[];
@@ -20770,6 +20805,13 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
       'Exact distance is not provided for this walking leg.');
      item.append(note);
     }
+    if(leg.unverifiedConnection===true){
+     const unv=document.createElement('p');
+     unv.style.cssText='font-size:12px;color:#e4bfcb;line-height:1.45;margin:4px 0 0';
+     unv.textContent=dialogText('⚠ Transportul pe acest segment nu este încă verificat. Nu sunt inventate distanțe, stații, ore sau prețuri — verifică opțiunile locale la operator.',
+      '⚠ Transport on this segment is not verified yet. No distances, stops, times or fares are invented — check local options with the operator.');
+     item.append(unv);
+    }
     previous=leg;
    }
    if(toPoint){
@@ -20781,9 +20823,12 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
    }
   };
   const groundReason=(status,access)=>{
+   if(status==='informational_connection_outside_deadline')
+    return dialogText('Legătura locală există, dar sosirea înaintea îmbarcării nu este garantată — verifică orarul la operator.',
+     'The local connection exists, but arrival before boarding is not guaranteed — check the operator timetable.');
    if(['boarding_deadline_infeasible','no_connection_before_boarding'].includes(status))
-    return dialogText('Nu am găsit o legătură de la ora cerută care să ajungă la aeroport cu 90 min înaintea zborului. Alege o plecare mai devreme sau alt zbor.',
-     'No connection was found from the requested time that reaches the airport 90 minutes before the flight. Choose an earlier start or another flight.');
+    return dialogText('Nicio legătură locală verificată înaintea îmbarcării; etapa rămâne informativă — verifică opțiunile locale la operator.',
+     'No verified local connection before boarding; this stage stays informational — check local options with the operator.');
    if(status==='search_timeout')return dialogText('Verificarea acestei legături a atins limita de timp; nu înseamnă că nu există transport.',
     'This connection check reached its time limit; this does not mean transport is unavailable.');
    if(['not_configured','local_transport_not_configured','outside_coverage'].includes(status))
@@ -20794,7 +20839,9 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
     dialogText('Transportul local și ultima porțiune pietonală nu sunt încă verificate.',
      'Local transport and the final walking leg are not yet verified.');
   };
-  addJourney(data.accessJourney,
+  // An unverified door->airport stage is still rendered (with the honest
+  // warning) so the air itinerary presents the full route, not just the flight.
+  addJourney(data.accessJourney?.legs?.length?data.accessJourney:airUnverifiedStageJourney(origin,data.airportFrom),
    String(origin.label||dialogText('Locația mea (GPS)','My location (GPS)')),
    String(data.airportFrom?.name||data.flight?.from||''),
    groundReason(data.accessStatus,true),{
@@ -20840,7 +20887,13 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
     dialogText('Transportul și mersul pe jos până la adresa finală nu sunt verificate.',
      'Transport and walking to the final address are not verified.'));
   }else{
-   gap(String(data.airportTo?.name||data.flight?.to||''),
+   const egressAnchor=airUnverifiedStageJourney(data.airportTo,destination);
+   if(egressAnchor){
+    addJourney(egressAnchor,String(data.airportTo?.name||data.flight?.to||''),
+     String(destination.label||''),groundReason(data.egressStatus,false),{
+      fromPoint:data.airportTo,toPoint:destination,fromRadius:1200,toRadius:350
+     });
+   }else gap(String(data.airportTo?.name||data.flight?.to||''),
     String(destination.label||''),
     groundReason(data.egressStatus,false));
   }
@@ -20979,6 +21032,9 @@ function showPreciseJourney(choice){
  let origin=null;
  const ready=destination=>{
   setModuleLayerMode(t('Confirmă călătoria','Confirm journey'));
+  // The confirm step replaces the address-selection stack instead of
+  // continuing below it: transport-type selection opens as its own window.
+  body.replaceChildren();body.scrollTop=0;
   const summary=document.createElement('p');
   summary.textContent=(origin?.label||t('Locația mea','My location'))+' → '+destination.label;
   const filters=choice.journeyMode==='transit'?transitSearchSelectors():null;

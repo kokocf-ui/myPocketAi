@@ -23,6 +23,11 @@
   'html,body{background:transparent!important;background-color:transparent!important;background-image:none!important;}',
   'html::before,html::after,body::before,body::after{background:transparent!important;background-image:none!important;}',
   'body > div:not(#pocket-native-mist){background-color:transparent!important;background-image:none!important;}',
+  // The 3D renderer starts hidden at the CSS level so it can never flash for
+  // the fraction of a second before the first configureRenderer() call —
+  // that flash read as a first short avatar appearance. The reveal sets an
+  // inline opacity 1 !important, which overrides this rule exactly once.
+  'canvas:not(#pocket-native-mist){opacity:0!important;}',
   '#pocket-native-mist{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;background:transparent!important;pointer-events:none!important;z-index:2147483000!important;}'
  ].join('');
  (doc.head||root).append(style);

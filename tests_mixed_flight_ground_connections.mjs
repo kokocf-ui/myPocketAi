@@ -58,7 +58,9 @@ const tooLate=await connectCandidateFlightToGround(...args,{
  ...mocks,planAccess:async()=>({status:'success',journeys:[{
   ...access.journeys[0],arrivalDateTime:'2026-11-20T05:45:00.000Z'}]})
 });
-assert.equal(tooLate.accessJourney,null,'Reject ground access that leaves insufficient boarding time');
+assert.equal(tooLate.completeDoorToDoor,false,'A connection missing the boarding window never completes the itinerary');
+assert.equal(tooLate.accessStatus,'informational_connection_outside_deadline');
+assert.equal(tooLate.accessJourney.legs.length,1,'The real connection is still shown informationally');
 assert.equal((await connectCandidateFlightToGround({}, {origin,destination,
  flight:{legs:[{from:'LTN',to:'DEB'},{from:'DEB',to:'CLJ'}]}},mocks)).status,
  'invalid_or_unconnected_flight','Do not splice multi-leg flights without transfer evidence');

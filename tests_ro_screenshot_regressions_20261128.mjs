@@ -1415,7 +1415,10 @@ globalThis.fetch = origFetch;
       legs: [{ ...accessJourney.legs[0], arrivalTime: '2026-11-30T03:55:00.000Z' }] }] }),
     planEgress: async () => ({ status: 'success', journeys: [egressJourney] })
   });
-  assert.equal(tightConnect.accessJourney, null, 'Access arriving after T-55 is still rejected');
+  assert.equal(tightConnect.completeDoorToDoor, false, 'Access arriving after T-55 never completes the itinerary');
+  assert.equal(tightConnect.accessStatus, 'informational_connection_outside_deadline',
+    'The T-55 criterion is informational, not a rejection');
+  assert.equal(tightConnect.accessJourney.legs.length, 1, 'The real connection stays visible');
 }
 
 // ---------------------------------------------------------------------------

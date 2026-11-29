@@ -1262,10 +1262,16 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
     const lastArrMs=Date.parse(lastLeg?.arrivalTime||'');
 
     const accessPromise=(async()=>{
-      if(!orig||!boardingPt||!Number.isFinite(firstDepMs))return [];
+      if(!orig||!boardingPt)return [];
       const dist=pointDistanceMeters(orig,boardingPt);
       if(dist<=65)return [];
       const boardingTarget={...boardingPt,label:firstLeg.from,country_code:'RO'};
+      if(!Number.isFinite(firstDepMs)){
+        // Without a provider departure clock the time-anchored planners cannot
+        // run; the access stage must still reach the boarding stop as an
+        // explicitly unverified connection instead of vanishing.
+        return unverifiedAnchorLeg(orig,boardingTarget,lang);
+      }
       const latestArrMs=firstDepMs-6*60000;
       const nowMs=Date.now();
       let plannedLegs=[];
@@ -1315,10 +1321,16 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
     })();
 
     const egressPromise=(async()=>{
-      if(!dest||!alightingPt||!Number.isFinite(lastArrMs))return [];
+      if(!dest||!alightingPt)return [];
       const dist=pointDistanceMeters(alightingPt,dest);
       if(dist<=65)return [];
       const alightingSource={...alightingPt,label:lastLeg.to,country_code:'RO'};
+      if(!Number.isFinite(lastArrMs)){
+        // No provider arrival clock on the final intercity leg (variant-specific
+        // data gaps): the door stage is still appended as an explicitly
+        // unverified connection, so the itinerary never strands at the station.
+        return unverifiedAnchorLeg(alightingSource,dest,lang);
+      }
       let plannedLegs=[];
       if(typeof localPlanner==='function'){
         try{
