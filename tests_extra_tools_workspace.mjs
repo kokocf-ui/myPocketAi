@@ -19,12 +19,14 @@ assert.equal(pure.stats([2,4,8,10]).avg,6);
 assert.equal(pure.stats([2,4,8,10]).sum,24);
 assert.equal(pure.stats([4,3,2]).median,3);
 
-const missing=['native','foreign','french','german','polish','portuguese','spanish','dutch','art','music','oral'];
+const missing=['native','foreign','german','portuguese','spanish','dutch','art','music','oral'];
 assert.equal(EXAM_SUBJECTS.length,25,'Exam subject catalogue remains intact');
 for(const item of EXAM_SUBJECTS){
  const questions=EXAM_LOCAL_BANK[item.id];
  assert.ok(Array.isArray(questions)&&questions.length>=4,'Local practice absent for '+item.id);
 }
+// french, polish, italian and english carry expanded native-lane exam pools
+// (GB-ENG/FR/PL/IT native lanes); see tests_education_country_first.mjs.
 for(const key of missing){
  const questions=EXAM_LOCAL_BANK[key];
  assert.equal(questions.length,5,key+' must have five original local practice items');

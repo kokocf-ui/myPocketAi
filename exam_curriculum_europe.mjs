@@ -572,8 +572,7 @@ export const EXAM_SPECS=[
     "ro": "Matura",
     "en": "Matura",
     "grades": [
-      "Liceum IV",
-      "Technikum V"
+      "L4"
     ],
     "subjects": [
       "polish",
@@ -587,7 +586,7 @@ export const EXAM_SPECS=[
       "computing"
     ],
     "source": "https://egzaminy.gov.pl/cke",
-    "notice": "Distingere între nivelul de bază și extins, proba orală și disciplina aleasă; formulele de examene sunt specifice generației."
+    "notice": "Matura după liceu (klasa IV) și după technikum (klasa V): același id de an școlar L4. Distingere între nivelul de bază și extins, proba orală și disciplina aleasă; formulele de examene sunt specifice generației."
   },
   {
     "country": "PT",

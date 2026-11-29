@@ -93,19 +93,50 @@ import {educationCountrySchoolYears} from './education_all_country_subject_matri
 assert.ok(examByGrade('IT','M3').some(x=>x.id==='esame-primo'),'IT exam keys use real school-year ids: M3');
 assert.ok(examByGrade('IT','S5').some(x=>x.id==='maturita'),'IT exam keys use real school-year ids: S5');
 assert.equal(examByGrade('IT','P5').length,0,'No invented exam for P5');
-// Exam preparation parity for IT: the esame-primo Italian subject gets the
-// authored M3 pack (original Italian content, Indicazioni nazionali 221/2025).
+// Poland — same discipline: podstawa programowa school years, honest stage split.
+const plV=hgSchoolChapters('PL','history','lower','V');
+assert.equal(plV.status,'official-framework','PL klasa V history follows podstawa SP (Dz.U. 2017 poz. 356)');
+assert.ok(plV.source.includes('isap.sejm.gov.pl'),'PL SP history cites the Dz.U. 2017 poz. 356 text');
+const plL4h=hgSchoolChapters('PL','history','medium','L4');
+assert.equal(plL4h.status,'official-framework','PL liceum year 4 history follows podstawa (Dz.U. 2018 poz. 469)');
+assert.ok(plL4h.chapters.some(x=>/Solidarność|III Rzeczpospolita/.test(x.ro)),'PL liceum year 4 keeps the post-1939 nuclei');
+assert.ok(hgSchoolChapters('PL','geography','lower','VIII').status==='official-framework','PL klasa VIII geography (geografia Polski) is framework-covered');
+assert.equal(hgSchoolChapters('PL','history','beginner','I').status,'general-learning',
+ 'Historia as a subject starts in klasa IV - klasy I-III stay honest');
+assert.equal(hgSchoolChapters('PL','history','beginner','IV').status,'official-framework','PL klasa IV propedeutyka is framework-covered');
+assert.ok(examByGrade('PL','VIII').some(x=>x.id==='osmoklasisty'),'PL exam keys use real school-year ids: VIII');
+assert.ok(examByGrade('PL','L4').some(x=>x.id==='matura'),'PL exam keys use real school-year ids: L4');
+// Exam preparation parity: EVERY finished country's school exams get original
+// local practice — a diagnostic bank in the exam language and, where an exam
+// lane exists, written practice from an authored national pack.
 import {EXAM_LESSON_PRACTICE_SCRIPT} from './exam_lesson_practice.mjs';
 import {readFileSync} from 'node:fs';
-assert.ok(EXAM_LESSON_PRACTICE_SCRIPT.includes('async function italyPractice'),'IT written practice serializer present');
-assert.match(EXAM_LESSON_PRACTICE_SCRIPT,/j\.country==='IT'&&j\.exam==='esame-primo'&&subject==='literature'/,'IT esame-primo routes to the authored M3 practice');
-assert.match(EXAM_LESSON_PRACTICE_SCRIPT,/j\.subject==='romanian'\|\|j\.subject==='italian'\)\?'literature'/,'Italian exam subject maps to the literature practice lane');
-const itPackEntry=JSON.parse(readFileSync('./public/education/literature/authored/catalog.json','utf8')).years.find(y=>y.country==='IT'&&y.grade==='M3');
-assert.ok(itPackEntry&&itPackEntry.stage==='lower'&&itPackEntry.languages.some(l=>l.lang==='it'),'IT M3 authored pack is listed for the Italian language');
-const itPack=JSON.parse(readFileSync('./public/education/literature/authored/IT/it-m3.json','utf8'));
-assert.equal(Object.keys(itPack.chapters).length,10,'IT M3 pack covers the ten esame-primo sections');
-assert.ok(Object.values(itPack.chapters).every(r=>r.it&&r.it.exercises.length===5&&r.it.test.length===5&&r.it.answers.length===5),'IT M3 pack has the full tutor format');
-assert.ok(itPack.source.includes('normattiva.it'),'IT M3 pack cites the Indicazioni nazionali source');
+import {EXAM_LOCAL_BANK} from './exam_practice_bank.mjs';
+assert.ok(EXAM_LESSON_PRACTICE_SCRIPT.includes('async function examWrittenPractice'),'generic written-practice serializer present');
+assert.ok(EXAM_LESSON_PRACTICE_SCRIPT.includes('EXAM_WRITTEN_ROUTES'),'per-country written-practice routes present');
+assert.ok(EXAM_LESSON_PRACTICE_SCRIPT.includes('async function romanianPractice'),'RO written-practice route preserved');
+assert.ok(!EXAM_LESSON_PRACTICE_SCRIPT.includes('italyPractice'),'special-case IT route replaced by the generic table');
+const examCatalogData=JSON.parse(readFileSync('./public/education/literature/authored/catalog.json','utf8'));
+const EXAM_PACK_EXPECTATIONS=[
+ ['IT','esame-primo','lower','M3','it'],['FR','dnb','lower','3e','fr'],['FR','bac-fr-early','medium','1re','fr'],
+ ['GB-ENG','ks2','beginner','Y6','en'],['GB-ENG','gcse','medium','Y11','en'],['GB-ENG','alevel','medium','Y13','en'],
+ ['MD','en9','lower','9','ro'],['MD','bac12','medium','12','ro'],
+ ['PL','osmoklasisty','lower','VIII','pl'],['PL','matura','medium','L4','pl']];
+for(const [cc,exam,stage,grade,lang] of EXAM_PACK_EXPECTATIONS){
+ const entry=examCatalogData.years.find(y=>y.country===cc&&y.stage===stage&&y.grade===grade);
+ assert.ok(entry,cc+' '+exam+' ('+grade+') authored pack listed in the catalog');
+ assert.ok(entry.languages.some(l=>l.lang===lang),cc+' '+grade+' pack published in '+lang);
+ const pack=JSON.parse(readFileSync('./public/education/literature/authored/'+cc+'/'+entry.languages[0].file+'.json','utf8'));
+ assert.equal(Object.keys(pack.chapters).length,10,cc+' '+grade+' pack covers the ten exam-preparation sections');
+ assert.ok(Object.values(pack.chapters).every(r=>r[lang]&&r[lang].exercises.length===5&&r[lang].test.length===5&&r[lang].answers.length===5),cc+' '+grade+' full tutor format (5 exercises, 5 tests, 5 answers per section)');
+ assert.ok(/^https:\/\//.test(pack.source),cc+' '+grade+' cites an official framework source');
+ assert.ok(['review-pending','reviewed','original-independent-review-pending'].includes(pack.status),cc+' '+grade+' honest review status');
+}
+assert.ok(EXAM_LOCAL_BANK.italian.length>=20&&EXAM_LOCAL_BANK.italian.every(q=>!/[ăîâșț]/.test(q.prompt)),'italian diagnostic bank written in Italian');
+assert.ok(EXAM_LOCAL_BANK.english.length>=20,'english diagnostic bank expanded for GB-ENG and the shared English lane');
+assert.ok(EXAM_LOCAL_BANK.french.length>=20&&EXAM_LOCAL_BANK.french.every(q=>!/[ăîâșț]/.test(q.prompt)),'french diagnostic bank written in French');
+assert.ok(EXAM_LOCAL_BANK.polish.length>=20&&EXAM_LOCAL_BANK.polish.filter(q=>/[ąćęłńóśźż]/.test(q.prompt)).length>=10,'polish diagnostic bank written in Polish');
+assert.ok(EXAM_LOCAL_BANK.romanian.length>=20,'romanian diagnostic bank serves RO and MD native lanes');
 // University (Bologna first cycle) year ladders for the finished countries:
 // universities own annual plans, so the mark stays official-framework only as a
 // cycle/field reference, with the source citing the national authority.
@@ -123,12 +154,15 @@ const frUni=hgSchoolChapters('FR','geography','advanced','higher-education-year-
 assert.ok(frUni.source.includes('enseignementsup-recherche.gouv.fr'),'FR university cites the higher-education ministry');
 const mdUni=hgSchoolChapters('MD','history','advanced','higher-education-year-2');
 assert.ok(mdUni.source.includes('mecc.gov.md'),'MD university cites MECC');
-for(const ucode of ['RO','GB-ENG','MD','FR','IT']){
+for(const ucode of ['RO','GB-ENG','MD','FR','IT','PL']){
  const uniYears=educationCountrySchoolYears(ucode,'advanced').years;
  assert.equal(uniYears.length,3,ucode+' exposes a three-year Bologna university ladder');
  assert.ok(hgSchoolChapters(ucode,'geography','advanced',uniYears[2].id).status==='official-framework',
   ucode+' university year 3 geography resolves with its university source');
 }
+const plUni=hgSchoolChapters('PL','history','advanced','higher-education-year-1');
+assert.ok(plUni.source.includes('gov.pl'),'PL university cites the national higher-education authority');
+assert.ok(plUni.chapters.some(x=>/Metoda badań/.test(x.ro)),'PL university year 1 opens with the historical method');
 for(const [country,subjects] of Object.entries(HG_SCHOOL_PLANS))for(const [subject,grades] of Object.entries(subjects))for(const [grade,chapters] of Object.entries(grades)){
  assert.ok(chapters.length>=1,country+'/'+subject+'/'+grade+': no chapters');
  assert.ok(chapters.every(x=>x.length>=4&&x[3].length>45),country+'/'+subject+'/'+grade+': missing detail');

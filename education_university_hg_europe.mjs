@@ -1,5 +1,5 @@
 // University (Bologna first cycle, Licență/Laurea/Licence/BA-BSc) history and
-// geography year-paths for the finished countries: RO, GB-ENG, MD, FR, IT.
+// geography year-paths for the finished countries: RO, GB-ENG, MD, FR, IT, PL.
 // National frameworks set the cycle and the disciplinary fields; universities
 // own the annual study plans, so the ordering below is an original advisory
 // arc over the official disciplinary fields and is never marked as a mandated
@@ -8,7 +8,8 @@
 // Disciplinary fields cited: IT — D.M. 270/2004 classe L-06, SSD L-ANT/02-03,
 // M-STO/01-04, M-GGR/01-02; master LM-84 Scienze storiche (D.M. 16.03.2007).
 // GB-ENG — QAA Subject Benchmark Statements (History; Geography).
-// RO/MD — ARACIS/MECC Bologna cycles; FR — Bologna licence framework.
+// RO/MD — ARACIS/MECC Bologna cycles; FR — Bologna licence framework;
+// PL — Licencjat under Prawo o szkolnictwie wyższym i nauce (Dz.U. 2018 poz. 1668).
 export const UNIVERSITY_HG_YEARS={
  'RO':[
   {id:'universitate-anul-1',ro:'Universitate · Licență anul I',en:'University · Bachelor year 1'},
@@ -34,6 +35,11 @@ export const UNIVERSITY_HG_YEARS={
   {id:'higher-education-year-1',ro:'Università · Laurea anul I (L-06)',en:'Università · Laurea year 1 (L-06)'},
   {id:'higher-education-year-2',ro:'Università · Laurea anul II (L-06)',en:'Università · Laurea year 2 (L-06)'},
   {id:'higher-education-year-3',ro:'Università · Laurea anul III (L-06)',en:'Università · Laurea year 3 (L-06)'}
+ ],
+ 'PL':[
+  {id:'higher-education-year-1',ro:'Uniwersytet · Licencjat rok I',en:'University · Bachelor year 1'},
+  {id:'higher-education-year-2',ro:'Uniwersytet · Licencjat rok II',en:'University · Bachelor year 2'},
+  {id:'higher-education-year-3',ro:'Uniwersytet · Licencjat rok III',en:'University · Bachelor year 3'}
  ]
 };
 export const UNIVERSITY_HG_LESSONS={
@@ -396,5 +402,77 @@ export const UNIVERSITY_HG_LESSONS={
     ['Bilancio del ciclo','Bilancio del ciclo','La laurea magistrale resta il passo successivo del percorso Bologna.']
    ]
   }
+ },
+ 'PL':{
+ history:{
+  'higher-education-year-1':[
+   ['Metoda badań historycznych','Metoda badań historycznych','Licencjat (Prawo o szkolnictwie wyższym i nauce, Dz.U. 2018 poz. 1668): typologia źródeł, krytyka dokumentu, bibliografia.'],
+   ['Starożytność: Grecja i Rzym','Starożytność: Grecja i Rzym','Rok I: polis, republika, cesarstwo — źródła literackie i epigrafika.'],
+   ['Histografia antyczna','Histografia antyczna','Od Herodota do Tacyta; narodziny gatunku historycznego.'],
+   ['Nauki pomocnicze historii','Nauki pomocnicze historii','Epigrafika, numizmatyka, archeologia jako źródło historyczne.'],
+   ['Warsztat: kwerenda i przypis','Warsztat: kwerenda i przypis','Kwerenda archiwalna, przypis, bibliografia — seminarium wprowadzające.'],
+   ['Kartografia historyczna','Kartografia historyczna','Czytanie i tworzenie map historycznych; wprowadzenie do GIS.'],
+   ['Polska w starożytności i wczesne Średniowiecze','Polska w starożytności i wczesne Średniowiecze','Tło ogólne i słowiańskie początki — arc konwencjonalny programu.'],
+   ['Pisać historię','Pisać historię','Esej akademicki: teza, argumentacja, cytowanie.'],
+   ['Bilans roku','Bilans roku','Plany studiów ustala senat uczelni — kolejność orientacyjna.']
+  ],
+  'higher-education-year-2':[
+   ['Historia średniowiecza','Historia średniowiecza','Rok II: wczesne i pełne Średniowiecze, islam, cesarstwo, feudalizm.'],
+   ['Historia nowożytna','Historia nowożytna','Państwo nowożytne, reformacja, gospodarka atlantycka, oświecenie.'],
+   ['Historia Europy Wschodniej','Historia Europy Wschodniej','Bizancjum, Słowianie, Rzeczpospolita i jej sąsiedzi — tło wschodnie.'],
+   ['Dzieje Polski do 1815','Dzieje Polski do 1815','Arc narodowy: Piastowie, Jagiellonowie, Rzeczpospolita szlachecka, rozbiory.'],
+   ['Paleografia','Paleografia','Praktyka czytania pism dawniejszych: karolina, humanistyczna, ruska.'],
+   ['Źródła średniowieczne i nowożytne','Źródła średniowieczne i nowożytne','Dyplomatyka, archiwistyka — warsztat czytania źródła.'],
+   ['Historia gospodarcza i społeczna','Historia gospodarcza i społeczna','Serie statystyczne, demografia historyczna, ceny i ludność.'],
+   ['Laboratorium badawcze','Laboratorium badawcze','Projekt: pytanie, korpus źródeł, metoda.'],
+   ['Bilans roku','Bilans roku','Kolejność orientacyjna; każdy uniwersytet ma własny program.']
+  ],
+  'higher-education-year-3':[
+   ['Historia najnowsza','Historia najnowsza','Rok III: XIX–XX w., totalitaryzmy, wojny światowe, zimna wojna.'],
+   ['Dzieje Polski XIX i XX wieku','Dzieje Polski XIX i XX wieku','Powstania, II Rzeczpospolita, wojna, PRL, Solidarność, III Rzeczpospolita.'],
+   ['Historia Norymberga — pamięć i polityka historyczna','Pamięć i polityka historyczna','Katyn, Powstanie Warszawskie, spory o pamięć w publicznej przestrzeni.'],
+   ['Historia nauki i techniki','Historia nauki i techniki','Nauka, technika i społeczeństwo w epoce przemysłowej i po niej.'],
+   ['Historia cyfrowa i public history','Historia cyfrowa i public history','Bazy danych, GIS historyczny, publiczne użycia przeszłości.'],
+   ['Historia ekonomiczna XIX–XX wieku','Historia ekonomiczna XIX–XX wieku','Rozwój, kryzysy, integracja europejska — dane i interpretacje.'],
+   ['Seminarium dyplomowe','Seminarium dyplomowe','Projekt pracy licencjackiej: pytanie, źródła, metoda.'],
+   ['Praca licencjacka','Praca licencjacka','Redakcja i obrona pracy licencjackiej.'],
+   ['Bilans cyklu','Bilans cyklu','Studia magisterskie pozostają następnym etapem ścieżki bolońskiej.']
+  ]
+ },
+ geography:{
+  'higher-education-year-1':[
+   ['Geografia fizyczna I: geomorfologia','Geografia fizyczna I: geomorfologia','Licencjat (Prawo o szkolnictwie wyższym i nauce, Dz.U. 2018 poz. 1668): rzeźba, procesy, kartografia morfologiczna.'],
+   ['Klimatologia','Klimatologia','Bilans energetyczny, cyrkulacja ogólna, klasy klimatyczne świata.'],
+   ['Hydrografia','Hydrografia','Sieci i reżimy wodne, zlewnie, gospodarka wodna.'],
+   ['Kartografia i topografia','Kartografia i topografia','Odwzorowania, skala, semiologia graficzna.'],
+   ['Wprowadzenie do GIS','Wprowadzenie do GIS','Dane wektorowe i rastrowe, geometria, atrybuty.'],
+   ['Geografia Polski','Geografia Polski','Regiony fizycznogeograficzne i społeczno-ekonomiczne Polski.'],
+   ['Praktyka terenowa I','Praktyka terenowa I','Wyjazdy badawcze: obserwacja, pomiary, dziennik terenowy.'],
+   ['Statystyka dla geografów','Statystyka dla geografów','Wskaźniki, szeregi, reprezentacje graficzne.'],
+   ['Bilans roku','Bilans roku','Plany studiów ustala senat uczelni — kolejność orientacyjna.']
+  ],
+  'higher-education-year-2':[
+   ['Geografia ludności','Geografia ludności','Rok II: demografia, migracje, urbanizacja.'],
+   ['Geografia miast','Geografia miast','Miasta, sieci miejskie, metropolizacja, suburbanizacja.'],
+   ['Geografia ekonomiczna','Geografia ekonomiczna','Sektory, aglomeracje, globalizacja produkcji i usług.'],
+   ['Geografia regionalna Polski','Geografia regionalna Polski','Arc narodowy regionów Polski — kontrasty rozwoju.'],
+   ['Geografia regionalna świata','Geografia regionalna świata','Porównawcza analiza regionalna kontynentów.'],
+   ['Teledetekcja','Teledetekcja','Obrazy satelitarne i monitorowanie środowiska.'],
+   ['Praktyka terenowa II','Praktyka terenowa II','Studia przypadków regionalnych, kartografia terenowa.'],
+   ['Geografia krajobrazu','Geografia krajobrazu','Struktura i dynamika krajobrazu.'],
+   ['Bilans roku','Bilans roku','Kolejność orientacyjna; program ustala uczelnia.']
+  ],
+  'higher-education-year-3':[
+   ['Planowanie przestrzenne','Planowanie przestrzenne','Rok III: plany miejscowe, oceny oddziaływania na środowisko.'],
+   ['Geografia środowiska','Geografia środowiska','Ryzyka, ochrona przyrody, zrównoważony rozwój.'],
+   ['Geografia turyzmu','Geografia turyzmu','Zasoby i planowanie turystyki, waloryzacja regionów.'],
+   ['Geografia polityczna','Geografia polityczna','Granice, regiony, geopolityka — źródła napięć.'],
+   ['Projekt GIS','Projekt GIS','Zintegrowany projekt danych przestrzennych dla regionu.'],
+   ['Metody ilościowe','Metody ilościowe','Analizy przestrzenne i modelowanie.'],
+   ['Didaktyka geografii','Didaktyka geografii','Przygotowanie do nauczania (przygotowanie pedagogiczne).'],
+   ['Praca licencjacka','Praca licencjacka','Redakcja i obrona pracy licencjackiej.'],
+   ['Bilans cyklu','Bilans cyklu','Studia magisterskie pozostają następnym etapem ścieżki bolońskiej.']
+  ]
  }
+}
 };

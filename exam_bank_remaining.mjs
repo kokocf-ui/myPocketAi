@@ -3,65 +3,245 @@
 export const EXAM_REMAINING_BANK={
   "french": [
     {
-      "id": "french-local-1",
-      "prompt": "Ce înseamnă expresia sau cuvântul «bonjour» în contextul uzual?",
+      "id": "french-1",
+      "prompt": "Dans «elles ont chanté», le participe passé reste invariable car:",
       "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "la revedere"
-      ],
-      "correct": 0,
-      "explanation": "În uzul introductiv, «bonjour» se traduce prin «bună ziua». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "french-local-2",
-      "prompt": "Ce înseamnă expresia sau cuvântul «merci» în contextul uzual?",
-      "choices": [
-        "la revedere",
-        "mulțumesc",
-        "da",
-        "nu"
+            "le sujet est féminin pluriel",
+            "l'auxiliaire est avoir et le COD n'est pas placé avant",
+            "le verbe est à l'infinitif",
+            "la phrase est au présent"
       ],
       "correct": 1,
-      "explanation": "În uzul introductiv, «merci» se traduce prin «mulțumesc». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
+      "explanation": "Avec l'auxiliaire avoir, le participe passé ne s'accorde pas sauf si le COD précède le verbe."
+},
     {
-      "id": "french-local-3",
-      "prompt": "Ce înseamnă expresia sau cuvântul «au revoir» în contextul uzual?",
+      "id": "french-2",
+      "prompt": "«Cette idée est une lumière dans la nuit.» Figure de style utilisée:",
       "choices": [
-        "nu",
-        "carte",
-        "la revedere",
-        "pe mâine"
+            "une comparaison",
+            "une métaphore",
+            "une hyperbole",
+            "une énumération"
       ],
-      "correct": 2,
-      "explanation": "În uzul introductiv, «au revoir» se traduce prin «la revedere». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
+      "correct": 1,
+      "explanation": "Sans outil de comparaison, l'image identifie directement l'idée à une lumière: c'est une métaphore."
+},
     {
-      "id": "french-local-4",
-      "prompt": "Ce înseamnă expresia sau cuvântul «oui» în contextul uzual?",
+      "id": "french-3",
+      "prompt": "Dans un récit au passé, l'imparfait sert surtout à:",
       "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "da"
+            "raconter l'action qui fait avancer l'histoire",
+            "décrire une scène ou une habitude",
+            "exprimer un ordre",
+            "poser une question"
       ],
-      "correct": 3,
-      "explanation": "În uzul introductiv, «oui» se traduce prin «da». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
+      "correct": 1,
+      "explanation": "L'imparfait présente descriptions, arrière-plan et actions répétées; le passé simple relate les actions ponctuelles."
+},
     {
-      "id": "french-local-5",
-      "prompt": "Ce înseamnă expresia sau cuvântul «livre» în contextul uzual?",
+      "id": "french-4",
+      "prompt": "Dans «Le soir, elle rentre tôt», «le soir» a pour fonction:",
       "choices": [
-        "carte",
-        "mulțumesc",
-        "la revedere",
-        "da"
+            "sujet",
+            "complément circonstanciel de temps",
+            "attribut",
+            "complément d'objet"
+      ],
+      "correct": 1,
+      "explanation": "«Le soir» indique le moment de l'action: c'est un complément circonstanciel de temps."
+},
+    {
+      "id": "french-5",
+      "prompt": "Écrire «jouasse» au lieu de «jouais» relève du registre:",
+      "choices": [
+            "soutenu",
+            "familier",
+            "neutre",
+            "littéraire"
+      ],
+      "correct": 1,
+      "explanation": "«Jouasse» est une forme familière; le registre soutenu exigerait «jouais»."
+},
+    {
+      "id": "french-6",
+      "prompt": "Dans «mer, vague, sable, marée», l'ensemble forme:",
+      "choices": [
+            "un champ lexical de la mer",
+            "une conjonction de coordination",
+            "une phrase complexe",
+            "un pronom relatif"
       ],
       "correct": 0,
-      "explanation": "În uzul introductiv, «livre» se traduce prin «carte». Exercițiu de vocabular orientativ, nu probă oficială."
-    }
+      "explanation": "Des mots de même domaine sémantique constituent un champ lexical: ici celui de la mer."
+},
+    {
+      "id": "french-7",
+      "prompt": "Quel connecteur introduit une CONCLUSION dans un texte argumentatif?",
+      "choices": [
+            "d'abord",
+            "en revanche",
+            "en conclusion",
+            "par exemple"
+      ],
+      "correct": 2,
+      "explanation": "«En conclusion» clôt le raisonnement; «d'abord» ouvre, «en revanche» oppose, «par exemple» illustre."
+},
+    {
+      "id": "french-8",
+      "prompt": "Dans «le livre que j'ai lu», «que» est:",
+      "choices": [
+            "une préposition",
+            "un pronom relatif dont la fonction est COD",
+            "un adverbe",
+            "un article défini"
+      ],
+      "correct": 1,
+      "explanation": "«Que» relie la relative à son antécédent et y est complément d'objet direct."
+},
+    {
+      "id": "french-9",
+      "prompt": "«Il m'a dit qu'il viendrait» est du:",
+      "choices": [
+            "discours direct",
+            "discours indirect",
+            "dialogue théâtral",
+            "discours interrogatif"
+      ],
+      "correct": 1,
+      "explanation": "La subordination («que» + recul du temps: viendrait) transforme les paroles en discours indirect."
+},
+    {
+      "id": "french-10",
+      "prompt": "«Brave comme un lion» devient, sans outil de comparaison:",
+      "choices": [
+            "«un lion courageux» seulement",
+            "«ce lion de courage»",
+            "«le lion dort»",
+            "«brave et lion»"
+      ],
+      "correct": 1,
+      "explanation": "Supprimer «comme» et attribuer directement la qualité produit une métaphore: «ce lion de courage»."
+},
+    {
+      "id": "french-11",
+      "prompt": "«Cette obscure clarté qui tombe des étoiles» associe deux termes contradictoires: c'est:",
+      "choices": [
+            "un euphémisme",
+            "un oxymore",
+            "une litote",
+            "une anaphore"
+      ],
+      "correct": 1,
+      "explanation": "«Obscure» et «clarté» se contredisent dans le même groupe: c'est un oxymore."
+},
+    {
+      "id": "french-12",
+      "prompt": "Un poème qui exprime directement les sentiments du «je» relève du:",
+      "choices": [
+            "registre épique",
+            "registre lyrique",
+            "registre comique",
+            "registre didactique"
+      ],
+      "correct": 1,
+      "explanation": "Le registre lyrique met en avant l'expression du moi et des émotions personnelles."
+},
+    {
+      "id": "french-13",
+      "prompt": "Caractéristique du mouvement romantique en littérature:",
+      "choices": [
+            "l'expression du moi et des passions",
+            "la description scientifique des usines",
+            "la règle des trois unités comme seul sujet",
+            "l'absence totale d'émotion"
+      ],
+      "correct": 0,
+      "explanation": "Le romantisme privilégie les sentiments, le moi, la nature et la liberté créatrice."
+},
+    {
+      "id": "french-14",
+      "prompt": "Un roman qui décrit précisément la société et les milieux sociaux pratique:",
+      "choices": [
+            "le réalisme",
+            "le surréalisme",
+            "le symbolisme",
+            "le baroque"
+      ],
+      "correct": 0,
+      "explanation": "Le réalisme (XIXe siècle) observe et documente la réalité sociale dans la fiction."
+},
+    {
+      "id": "french-15",
+      "prompt": "Une fable qui critique les hommes à travers des animaux pratique:",
+      "choices": [
+            "l'argumentation directe",
+            "l'argumentation indirecte",
+            "la description objective",
+            "l'énumération"
+      ],
+      "correct": 1,
+      "explanation": "L'apologue détourne la critique par un récit: c'est l'argumentation indirecte."
+},
+    {
+      "id": "french-16",
+      "prompt": "Dans «Je te jure que je viendrai», la situation d'énonciation comprend:",
+      "choices": [
+            "un locuteur et un destinataire «te»",
+            "aucun émetteur",
+            "un seul personnage fictif",
+            "une narration au passé simple"
+      ],
+      "correct": 0,
+      "explanation": "«Je» et «te» désignent locuteur et destinataire présents au moment de l'énoncé."
+},
+    {
+      "id": "french-17",
+      "prompt": "«Hélas, ce soir encore, tout a mal tourné»: «hélas» est un indice de:",
+      "choices": [
+            "subjectivité du locuteur",
+            "objectivité scientifique",
+            "discours rapporté au style neutre",
+            "description technique"
+      ],
+      "correct": 0,
+      "explanation": "«Hélas» exprime un jugement et une émotion: la parole est modalisée, subjective."
+},
+    {
+      "id": "french-18",
+      "prompt": "Résumer un texte, c'est:",
+      "choices": [
+            "copier les phrases les plus longues",
+            "restituer l'essentiel avec ses propres mots, sans opinion",
+            "ajouter son avis sur la fin",
+            "inventer la suite"
+      ],
+      "correct": 1,
+      "explanation": "Le résumé condense fidèlement les idées du texte, sans jugement ni ajout."
+},
+    {
+      "id": "french-19",
+      "prompt": "Orthographe correcte:",
+      "choices": [
+            "elles sont venues",
+            "elles sont venu",
+            "elles sont venus",
+            "elles ont venues"
+      ],
+      "correct": 0,
+      "explanation": "Avec l'auxiliaire être, le participe s'accorde avec le sujet: féminin pluriel «venues»."
+},
+    {
+      "id": "french-20",
+      "prompt": "La problématique d'une dissertation est:",
+      "choices": [
+            "le titre du livre étudié",
+            "la question centrale que le développement va discuter",
+            "la biographie de l'auteur",
+            "le nombre de lignes exigé"
+      ],
+      "correct": 1,
+      "explanation": "La problématique formule l'enjeu du sujet; les parties du devoir y répondent."
+}
   ],
   "german": [
     {
@@ -127,65 +307,245 @@ export const EXAM_REMAINING_BANK={
   ],
   "polish": [
     {
-      "id": "polish-local-1",
-      "prompt": "Ce înseamnă expresia sau cuvântul «Dzień dobry» în contextul uzual?",
+      "id": "polish-1",
+      "prompt": "«Jego serce było lodem.» Środek stylistyczny to:",
       "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "la revedere"
-      ],
-      "correct": 0,
-      "explanation": "În uzul introductiv, «Dzień dobry» se traduce prin «bună ziua». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "polish-local-2",
-      "prompt": "Ce înseamnă expresia sau cuvântul «Dziękuję» în contextul uzual?",
-      "choices": [
-        "la revedere",
-        "mulțumesc",
-        "da",
-        "nu"
+            "porównanie",
+            "metafora",
+            "onomatopeja",
+            "wykrzyknik"
       ],
       "correct": 1,
-      "explanation": "În uzul introductiv, «Dziękuję» se traduce prin «mulțumesc». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
+      "explanation": "Bez partykuły porównującej cecha jest przypisana bezpośrednio: to metafora; porównanie zawierałoby «jak»."
+},
     {
-      "id": "polish-local-3",
-      "prompt": "Ce înseamnă expresia sau cuvântul «tak» în contextul uzual?",
+      "id": "polish-2",
+      "prompt": "«Żywy trup» to zestawienie dwóch wyrazów sprzecznych, czyli:",
       "choices": [
-        "nu",
-        "carte",
-        "da",
-        "pe mâine"
-      ],
-      "correct": 2,
-      "explanation": "În uzul introductiv, «tak» se traduce prin «da». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "polish-local-4",
-      "prompt": "Ce înseamnă expresia sau cuvântul «nie» în contextul uzual?",
-      "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "nu"
-      ],
-      "correct": 3,
-      "explanation": "În uzul introductiv, «nie» se traduce prin «nu». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "polish-local-5",
-      "prompt": "Ce înseamnă expresia sau cuvântul «książka» în contextul uzual?",
-      "choices": [
-        "carte",
-        "mulțumesc",
-        "la revedere",
-        "da"
+            "oksymoron",
+            "epitet",
+            "animizacja",
+            "hiperbola"
       ],
       "correct": 0,
-      "explanation": "În uzul introductiv, «książka» se traduce prin «carte». Exercițiu de vocabular orientativ, nu probă oficială."
-    }
+      "explanation": "Połączenie wyrazów o sprzecznych znaczeniach («żywy»–«trup») tworzy oksymoron."
+},
+    {
+      "id": "polish-3",
+      "prompt": "Grupa wersów w wierszu oddzielona przerwą to:",
+      "choices": [
+            "strofa",
+            "akapit",
+            "rozdział",
+            "rym"
+      ],
+      "correct": 0,
+      "explanation": "W poezji odpowiednik akapitu to strofa; rym to zgodność brzmień na końcu wersów."
+},
+    {
+      "id": "polish-4",
+      "prompt": "Narrator, który opowiada o sobie i używa form «ja, mnie, mnie», to narrator:",
+      "choices": [
+            "trzecioosobowy",
+            "pierwszoosobowy",
+            "wszystkowiedzący, nieuczestniczący",
+            "drugosobowy"
+      ],
+      "correct": 1,
+      "explanation": "Formy pierwszej osoby wskazują narratora pierwszoosobowego, uczestnika wydarzeń."
+},
+    {
+      "id": "polish-5",
+      "prompt": "Poprawna forma: «dziewczyny poszły», ponieważ:",
+      "choices": [
+            "podmiot jest w liczbie pojedynczej",
+            "podmiot jest rodzaju żeńskiego w liczbie mnogiej",
+            "to czas przyszły",
+            "orzeczenie jest w stronie biernej"
+      ],
+      "correct": 1,
+      "explanation": "Przy podmiocie żeńskim w liczbie mnogiej formy przeszłe przyjmują końcówkę -ły: «poszły»."
+},
+    {
+      "id": "polish-6",
+      "prompt": "Które zapisy są poprawne?",
+      "choices": [
+            "rzeka i żaba",
+            "rżeka i zżaba",
+            "żeka i rzaba",
+            "żęka i rzżaba"
+      ],
+      "correct": 0,
+      "explanation": "Piszemy «rzeka» i «żaba» — ortografia dyktowana słownikiem i wymianą głoski (rzeka: rzeki)."
+},
+    {
+      "id": "polish-7",
+      "prompt": "W zdaniu «Kot spał na kanapie» podmiotem jest:",
+      "choices": [
+            "spał",
+            "kot",
+            "na kanapie",
+            "kanapa"
+      ],
+      "correct": 1,
+      "explanation": "Podmiot odpowiada na pytanie «kto? co?» przy orzeczeniu: kot."
+},
+    {
+      "id": "polish-8",
+      "prompt": "«Myślę, że przyjdzie» jest zdaniem:",
+      "choices": [
+            "prostym",
+            "złożonym podrzędnie",
+            "złożonym współrzędnie",
+            "równoważnikiem zdania"
+      ],
+      "correct": 1,
+      "explanation": "Zdanie podrzędne odpowiada na pytanie o dopełnienie — zdanie złożone podrzędnie."
+},
+    {
+      "id": "polish-9",
+      "prompt": "Przecinek w zdaniu «Czytałem, bo było ciekawe» oddziela:",
+      "choices": [
+            "podmiot od orzeczenia",
+            "zdanie nadrzędne od podrzędnego",
+            "przymiotniki równorzędne",
+            "wyliczenie"
+      ],
+      "correct": 1,
+      "explanation": "W zdaniu złożonym podrzędnie przecinek stawiamy przed spójnikiem «bo» między zdaniami."
+},
+    {
+      "id": "polish-10",
+      "prompt": "Slogan «Nauka to siła — dołącz do nas!» stosuje głównie:",
+      "choices": [
+            "wyliczenie faktów",
+            "apel i perswazję",
+            "opis przyrody",
+            "dialog sceniczny"
+      ],
+      "correct": 1,
+      "explanation": "Zwrot «dołącz do nas!» to apel: funkcja perswazyjna tekstu reklamowego."
+},
+    {
+      "id": "polish-11",
+      "prompt": "List do dyrektora szkoły należy napisać w stylu:",
+      "choices": [
+            "potocznym",
+            "oficjalnym",
+            "gwarowym",
+            "ironicznym"
+      ],
+      "correct": 1,
+      "explanation": "Sytuacja oficjalna wymaga stylu oficjalnego: form grzecznościowych, braku potocyzmów."
+},
+    {
+      "id": "polish-12",
+      "prompt": "«Zielone wzgórze patrzyło na wsi» — «patrzyło» to przykład:",
+      "choices": [
+            "uosobienia (animizacji)",
+            "zdrobnienia",
+            "kalki językowej",
+            "skrótu"
+      ],
+      "correct": 0,
+      "explanation": "Przypisanie czynności ludzkiej przedmiotowi nieożywionemu to uosobienie."
+},
+    {
+      "id": "polish-13",
+      "prompt": "«Pan Tadeusz» Adama Mickiewicza to:",
+      "choices": [
+            "epopeja",
+            "komedia",
+            "nowela",
+            "bajka"
+      ],
+      "correct": 0,
+      "explanation": "«Pan Tadeusz» to epopeja: obszerny utwór epicki o losach całej społeczności."
+},
+    {
+      "id": "polish-14",
+      "prompt": "«Dziady» cz. II A. Mickiewicza to utwór:",
+      "choices": [
+            "dramatyczny",
+            "epicki",
+            "wyłącznie liryczny",
+            "publicystyczny"
+      ],
+      "correct": 0,
+      "explanation": "«Dziady» to dramat romantyczny — utwór z podziałem na sceny i role."
+},
+    {
+      "id": "polish-15",
+      "prompt": "«Zemsta» A. Fredry to gatunek:",
+      "choices": [
+            "komedia",
+            "tragédia",
+            "ballada",
+            "powieść"
+      ],
+      "correct": 0,
+      "explanation": "«Zemsta» to komedia: konflikt i nieporozumienia rozwiązane happy endem, z humorem."
+},
+    {
+      "id": "polish-16",
+      "prompt": "Zdanie «Ona powiedziała, że jest zmęczona» to:",
+      "choices": [
+            "mowa niezależna",
+            "mowa zależna",
+            "pytanie retoryczne",
+            "apostrofa"
+      ],
+      "correct": 1,
+      "explanation": "Przekaz cudzych słów za pomocą zdania podrzędnego («że...») to mowa zależna."
+},
+    {
+      "id": "polish-17",
+      "prompt": "W rozprawce teza to:",
+      "choices": [
+            "przykład z lektury",
+            "zdanie stawiające główny sąd, który udowadniamy",
+            "ostatnie zdanie pracy",
+            "pytanie do czytelnika"
+      ],
+      "correct": 1,
+      "explanation": "Teza formułuje główny sąd rozprawki; argumenty i przykłady go uzasadniają."
+},
+    {
+      "id": "polish-18",
+      "prompt": "Utwór, w którym bohaterowie występują w scenach i rolach, to:",
+      "choices": [
+            "liryka",
+            "epika",
+            "dramat",
+            "reportaż"
+      ],
+      "correct": 2,
+      "explanation": "Podział na sceny i role wskazuje dramat — utwór przeznaczony do inscenizacji."
+},
+    {
+      "id": "polish-19",
+      "prompt": "W zdaniu «Księga leżała na biurku» wyraz «leżała» pełni funkcję:",
+      "choices": [
+            "podmiotu",
+            "orzeczenia",
+            "przydawki",
+            "okolicznika"
+      ],
+      "correct": 1,
+      "explanation": "Orzeczenie oznacza czynność lub stan podmiotu i odpowiada na pytanie «co robi?»."
+},
+    {
+      "id": "polish-20",
+      "prompt": "Streszczenie różni się od interpretacji tym, że:",
+      "choices": [
+            "interpretacja powtarza treść w tej samej kolejności",
+            "streszczenie oddaje wydarzenia, interpretacja objaśnia sens i przekaz",
+            "streszczenie zawiera opinię autora streszczenia",
+            "interpretacja pomija tekst"
+      ],
+      "correct": 1,
+      "explanation": "Streszczenie relacjonuje fakty; interpretacja wyjaśnia, co znaczy utwór i jak jest zbudowany."
+}
   ],
   "portuguese": [
     {

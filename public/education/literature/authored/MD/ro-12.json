@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "medium",
+ "grade": "12",
+ "sourceLanguage": "ro",
+ "source": "https://mecc.gov.md/ro/curriculum",
+ "sourceTitle": "Curriculum național (MECC) — limba și literatura română, liceu (clasa a XII-a)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Teste originale · Republica Moldova · pregătire pentru examen",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verifică-te",
+  "Exerciții originale, nu o evaluare oficială și nici text din manual. Citește-le cu un adult, dacă e nevoie.",
+  "Dacă nu ai înțeles: pe înțelesul tău, pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "chapters": {
+  "eu-year-md-medium-12-parcurs": {
+   "ro": {
+    "title": "Parcursul probei de bacalaureat — limba și literatura română",
+    "theory": "Proba de limba și literatura română din bacalaureat verifică competențele curriculumului liceal: înțelegerea unui text literar sau nonliterar, analiza limbii și redactarea eseului. Ordinea de lucru: lectură integrală, răspunsuri cu referințe la text, analiza limbii cu regulă aplicată, eseu schițat înainte de redactare, revizuire.",
+    "sample": "Exemplu de parcurs: lectură și prima schiță (10 minute), răspunsurile la cerințele de înțelegere (25 de minute), cerințele de limbă (20 de minute), eseu: schiță + redactare (55 de minute), revizuire finală (15 minute).",
+    "worked": "Pas 1: citește textul de două ori. Pas 2: răspunde cu referințe exacte. Pas 3: aplică regula la fiecare cerință de limbă. Pas 4: schițează eseul (idee, argumente, concluzie). Pas 5: recitește totul cu criterii.",
+    "exercises": [
+     "Scrie propriul tău derulaj de probă în cinci pași, cu timpi reali.",
+     "Explică diferența dintre răspunsul la text și comentariul liber.",
+     "Listează patru criterii pe care le verifici la revizuire.",
+     "Schițează o introducere de eseu pe tema textului dat.",
+     "Explică unui coleg ce evaluează proba de română a bacalaureatului."
+    ],
+    "test": [
+     "Ce competențe verifică proba de română?",
+     "De ce se citește textul de două ori?",
+     "Ce conține secțiunea de limbă?",
+     "Cum se organizează eseul?",
+     "Cât timp merită revizuirea?"
+    ],
+    "steps": [
+     "Citește teoria și exemplul de parcurs, apoi adaptează-ți timpii.",
+     "Exersează o singură secțiune înainte de proba completă.",
+     "Compară derulajul tău cu exemplul și ajustează schița."
+    ],
+    "answers": [
+     "Înțelegerea textului, analiza limbii și redactarea eseului.",
+     "Prima lectură arată sensul; a doua fixează detaliile pentru citare.",
+     "Cerințe de morfologie, sintaxă, ortografie și punctuație.",
+     "Cu o idee centrală, argumente susținute și o concluzie.",
+     "Un sfert de oră: ortografie, acorduri, claritate, referințe."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-intelegere": {
+   "ro": {
+    "title": "Înțelegerea textului literar și nonliterar",
+    "theory": "La bacalaureat, înțelegerea cer-e mai întâi tipul de text: literar (narativ, poetic, dramatic) sau nonliterar (articol, eseu, discurs). Textul nonliterar argumentează; cel literar construiește sens prin imagini și personaje. Răspunsurile citează și disting afirmațiile textului de interpretarea proprie.",
+    "sample": "Exemplu: într-un articol, teza apare în prima frază și susținerea prin date; într-un fragment narativ, sensul se construiește prin conflictele personajelor. Cerințele diferă: prima cere argumentul, a doua analiza.",
+    "worked": "Întrebare: „Care este teza textului nonliterar?” Răspuns dezvoltat: teza apare în prima frază („...”); textul o susține prin două argumente și un exemplu; restul paragrafelor dezvoltă, nu schimbă teza. Răspunsul citează teza și marchează structura argumentativă.",
+    "exercises": [
+     "Identifică tipul a două texte și cerințele specifice de analiză.",
+     "Relevă teza și argumentele unui text nonliterar scurt.",
+     "Relevă tema și conflictul unui fragment literar.",
+     "Distinge într-un răspuns ce spune textul și ce deduci tu.",
+     "Formulează trei întrebări de înțelegere și răspunde-le cu citări."
+    ],
+    "test": [
+     "Ce diferență e între textul literar și cel nonliterar?",
+     "Cum se identifică teza?",
+     "Cum citezi corect?",
+     "Ce caută o cerință de înțelegere?",
+     "Cum se distinge interpretarea de citare?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: determină mai întâi tipul textului.",
+     "Ia un articol scurt: marchează teza, argumentele, exemplul.",
+     "Compară răspunsul tău cu exemplul și adaugă structura."
+    ],
+    "answers": [
+     "Literarul construiește sens prin imagini; nonliterarul argumentează teze.",
+     "În prima frază sau după o formulă introductivă; susținerea urmează.",
+     "Cu fragmente scurte între ghilimele și referința exactă.",
+     "Elementul din text pe care răspunsul îl citează și explică.",
+     "Citarea repetă textul; interpretarea explică sensul lui."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-narativ": {
+   "ro": {
+    "title": "Proza: analiza narativă la liceu",
+    "theory": "Analiza narativă liceală merge dincolo de schemă: naratorul și focalizarea (ceea ce vede și ce ascunde), timpul narativ (retrospecții, elipse), conflictele personajelor și construcția sensului. Fiecare observație se leagă de interpretare.",
+    "sample": "Exemplu: „Ani de zile nu i-au părut lungi până când, într-o toamnă, a revenit.” Elipsa concentră anii; revenirea pornește conflictul; narratorul exterior face schimbarea mai obiectivă.",
+    "worked": "Întrebare: „Ce rol are elipsa narativă?” Răspuns dezvoltat: elipsa sărură anii într-o singură frază; ea arată că timpul contează doar prin schimbarea pe care o aduce; revenirea capătă, prin contrast, greutatea unui punct de cotitură. Răspunsul numește mijlocul și îl leagă de interpretare.",
+    "exercises": [
+     "Analizează naratorul și focalizarea unui fragment dat.",
+     "Determină ordinea narativă a evenimentelor dintr-un fragment.",
+     "Interpretează conflictul central al unui text dat.",
+     "Leagă două observații stilistice la interpretarea fragmentului.",
+     "Rescrie un pasaj schimbând focalizarea și compară efectele."
+    ],
+    "test": [
+     "Ce este focalizarea?",
+     "Ce face elipsa narativă?",
+     "Cum se interpretează un conflict?",
+     "Ce leagă observația de interpretare?",
+     "Cum se citează un fragment proză?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: fixează mai întâi naratorul și timpul.",
+     "Trasează ordinea evenimentelor înainte de interpretare.",
+     "Compară răspunsul tău cu exemplul și adaugă legătura la sens."
+    ],
+    "answers": [
+     "Punctul de vedere de la care naratorul relatează și limitează informarea.",
+     "Concentrează timpul și evidențiază schimbarea.",
+     "Prin interesele opuse ale personajelor și mizele lor.",
+     "Secvența: observație → explicație → efect asupra sensului.",
+     "Cu fragmente scurte, exacte, între ghilimele."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-poezie": {
+   "ro": {
+    "title": "Poezia la bacalaureat",
+    "theory": "Analiza poeziei la liceu observă forma (versuri, strofe, rime), imaginile și figurile, ritmul și sonoritățile, apoi le leagă de tema și mesajul poemului. Cerințele tipice cer demonstrarea pe versuri citate și evitarea generalităților.",
+    "sample": "Exemplu: o poezie în care imaginea „rădăcinii” revine în fiecare strofă: observație — motivul rădăcinii; explicație — își arată legătura cu originea; efect — tema identității devine mesaj central.",
+    "worked": "Întrebare: „Comentează motivul care revine.” Răspuns dezvoltat: motivul revine în fiecare strofă (observație, cu citare); el construiește identitatea ca legătură imposibil de rupt (explicație); cititorul simte în final mesajul de continuitate (efect). Răspunsul urmează secvența și citează la fiecare pas.",
+    "exercises": [
+     "Comentează motivul dominant al unei poezii cu citare per strofă.",
+     "Analizează rima și ritmul unei strofe și efectul lor.",
+     "Explică o metaforă dezvoltată dintr-un poem dat.",
+     "Compară două poezii pe aceeași temă: forme și mesaje.",
+     "Numără silabele a patru versuri și interpretează ritmul."
+    ],
+    "test": [
+     "Ce este motivul literar?",
+     "Cum se comentează un motiv?",
+     "Ce aduce rima?",
+     "Cum se compară două poezii?",
+     "De ce se citează versurile?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: fixează motivul și strofele lui.",
+     "Analizează o strofă odată, cu citare, apoi construiește legătura.",
+     "Compară secvența ta cu exemplul și adaugă citarea lipsă."
+    ],
+    "answers": [
+     "Imaginea centrală care revine și organizează sensul poemului.",
+     "Cu citare per strofă: observație, explicație, efect.",
+     "Accentuează și închide sensurile versurilor.",
+     "Prin formă, registru și tratamentul temei comune.",
+     "Pentru că analiza se dovedește din text, nu din impresii."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-dialog": {
+   "ro": {
+    "title": "Textul dramatic: convenții și conflict",
+    "theory": "În textul dramatic recunoști convențiile (acte, scene, didascalii), dubla destinată a replicilor (personajelor și publicului), conflictul și registrele. Analiza arată cum cuvintele și didascalele construiesc tensiunea care se joacă pe scenă.",
+    "sample": "Exemplu: o scenă în care personajul minte, dar publicul, avertizat de o replică anterioară, știe adevărul: ironia dramatică naște tensiune din acest decalaj.",
+    "worked": "Întrebare: „Ce efect are ironia dramatică?” Răspuns dezvoltat: publicul știe mai mult decât personajul înșelat; fiecare replică dublă devine amenințătoare pentru cititorul care vede ce nu vede personajul. Răspunsul leagă replică, cunoașterea publicului și efectul.",
+    "exercises": [
+     "Identifică dubla destinată a replicilor într-o scenă dată.",
+     "Clasă o scenă după registru (comit, dramatic) cu dovezi.",
+     "Analizează conflictul unei scene: cine, de ce, cu ce miză.",
+     "Scrie o mini-scenă unde publicul singur știe un secret.",
+     "Compară o replică citită cu efectul ei jucat."
+    ],
+    "test": [
+     "Ce sunt didascalele?",
+     "Ce este dubla destinată?",
+     "Cum se recunoaște registul dramatic?",
+     "Ce mizează conflictul?",
+     "De ce citează didascalele?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: separă ce se spune personajelor și publicului.",
+     "Ia o scenă scurtă: marchează mai întâi cine știe ce.",
+     "Compară răspunsul cu exemplul și adaugă efectul asupra publicului."
+    ],
+    "answers": [
+     "Notele care arată jocul, decorul și tonul scenei.",
+     "Personajul vorbește personajelor și publicului deodată.",
+     "Prin miză, sortarele personajelor și deznodământ.",
+     "Interesele opuse ale personajelor, văzute de public.",
+     "Pentru că ele orientează jocul și fac parte din analiza textului."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-vocabular": {
+   "ro": {
+    "title": "Limba la liceu: registre, valori, conectori",
+    "theory": "Analiza limbii la bacalaureat portează pe registre, valorile timpurilor și modurilor, modalizarea (indicele de judecată) și conectorii logici. Răspunsul citează și explică valoarea în context, nu regula de manual.",
+    "sample": "Exemplu: „desigur că venise” — „desigur” moderaază afirmarea; trecutul mai mult ca perfect arată anterioritatea în raport cu alt eveniment narat.",
+    "worked": "Întrebare: „Analizați valoarea timpului.” Răspuns dezvoltat: mai mult ca perfectul „venise” arată anterioritate față de momentul narat; valoarea e temporal-relativă, nu doar de trecut; contextul fixează raportul. Răspunsul numește timpul, valoarea și raportul.",
+    "exercises": [
+     "Analizează valoarea a patru timpuri dintr-un fragment narativ.",
+     "Relevă trei indici de modalizare și explica judementul pe care îl poartă.",
+     "Clasă conectorii unui text argumentativ după funcție.",
+     "Explică registrul a trei expresii și propune echivalente neutre.",
+     "Rescrie trei enunțuri pentru a trece de la familiar la neutru."
+    ],
+    "test": [
+     "Ce este modalizarea?",
+     "Ce valoare are mai mult ca perfectul?",
+     "Cum se clasă conectorii?",
+     "Cum se recunoaște registru neutru?",
+     "De ce se analizează limbă la examen?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: separă instrumentul lingvistic, citarea și valoarea.",
+     "Ia o frază simplă: identifică mai întâi timpul, apoi valoarea.",
+     "Compară răspunsul cu exemplul și precizează valoarea în context."
+    ],
+    "answers": [
+     "Exprimarea unui judement sau a unui grad de certitudine de către emitator.",
+     "Anterioritate față de alt moment narat; raport, nu doar trecut.",
+     "După funcția lor: adăugare, opoziție, cauză, consecință, concluzie.",
+     "Prin vocabular preciz, fără expresii familiare.",
+     "Pentru că valorile construiesc sensul argumentat al textului."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-redactare": {
+   "ro": {
+    "title": "Eseul de bacalaureat",
+    "theory": "Eseul de la proba de română se construiește după o structură: introducere cu tema și ipoteza, dezvoltare în două-trei paragrafe argumentate (cu citate din text, dacă cerința cere), concluzie care revine la ipoteză. Fiecare paragraf argumentează: observație, citare, analiză, legătura la temă.",
+    "sample": "Exemplu de introducere în trei timpi: tema (ce spune textul în zona dată), ipoteza (ce vei susține), anunțul celor două linii de demonstrație.",
+    "worked": "Întrebare: „Cum integrezi o citare în eseu?” Răspuns dezvoltat: citarea scurtă se inserează în fraza de analiză între ghilimele și se urmează de explicație: „verbul «săsură» arată că...”. Citarea nu se alătură niciodată: ea dovedește observația în curs. Răspunsul arată mecanica citare-analiză.",
+    "exercises": [
+     "Schițează o introducere completă pentru o temă dată.",
+     "Scrie un paragraf de argument: observație, citare, analiză, legătura.",
+     "Formulează ipoteza pentru două teme diferite.",
+     "Scrie tranzițiile dintre două linii de argument.",
+     "Scrie concluzia cu bilanț, fără introducere de teme noi."
+    ],
+    "test": [
+     "Ce conține introducerea eseului?",
+     "Cum integrezi citarea?",
+     "Ce structură are un paragraf de argument?",
+     "La ce folosesc tranzițiile?",
+     "Ce face concluzia?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul de introducere: scrie cei trei timpi.",
+     "Redactează un singur paragraf înainte de eseu complet.",
+     "Compară paragraful tău cu mecanica din exemplu și corectează ordinea."
+    ],
+    "answers": [
+     "Tema, ipoteza și anunțul linilor de demonstrație.",
+     "În fraza de analiză, între ghilimele, urmată de explicație.",
+     "Observație, citare, analiză, legătura la ipoteză.",
+     "Ele leagă argumentele și arată progresul raționamentului.",
+     "Face bilanțul argumentării demonstrate."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-interpretare": {
+   "ro": {
+    "title": "Interpretarea textului literar",
+    "theory": "Interpretarea liceală leagă analiza de sens: fiecare element stilistic trebuie să devină argument pentru o ipoteză despre mesajul textului. Interpretarea rămâne prudentă: se susține din text, se nuantează cu alternative, nu se impune ca unica.",
+    "sample": "Exemplu: dacă repetiția unui motiv arată atașamentul personajului la origine, o interpretare concurentă — teama de schimbare — poate explica la fel bine același text; cele două se compară pe dovezi.",
+    "worked": "Întrebare: „Cum susții o interpretare?” Răspuns dezvoltat: formulezi ipoteza, o dovedești cu două-trei elemente citate, apoi o nuantezi cu interpretarea alternativă și arăți de ce ipoteza ta explică mai multe detalii. Răspunsul arată regula: dovezi, nu impresii.",
+    "exercises": [
+     "Formulează o ipoteză interpretativă și dovedește-o cu trei citări.",
+     "Compară două interpretări posibile ale aceleiași scene.",
+     "Nuantează interpretarea ta cu o alternativă legitimă.",
+     "Explică diferența dintre interpretare și impresie personală.",
+     "Leagă o observație stilistică la mesajul textului."
+    ],
+    "test": [
+     "Ce este ipoteza interpretativă?",
+     "Cum se dovedește o interpretare?",
+     "De ce se nuantează cu alternative?",
+     "Ce distinge interpretarea de impresie?",
+     "Ce face legătura la mesaj?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: fixează ipoteza și dovezile.",
+     "Adună citările înainte de a formula ipoteza finală.",
+     "Compară răspunsul tău cu regula și păstrează alternativa."
+    ],
+    "answers": [
+     "Propunerea explicativă pe care eseul o dovedește din text.",
+     "Cu două-trei citări care o susțin direct.",
+     "Pentru că textul acceptă lecturi multiple legitime.",
+     "Interpretarea se susține din dovezi; impresia din simțiri.",
+     "Secvența observație → explicație → sens general."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-verificare": {
+   "ro": {
+    "title": "Verificarea copiei la bacalaureat",
+    "theory": "Revizuirea finală controlează: răspunsul la cerința formulată, ordinea anunțată, citările corecte, tranzițiile, limba (acorduri, punctuație). O simulare în condiții reale măsoară metoda, nu o notă oficială.",
+    "sample": "Exemplu de control în cinci puncte: (1) răspundeți la fiecare cerință? (2) fiecare citare este urmată de analiză? (3) ipoteza este tratată în fiecare paragraf? (4) tranzițiile leagă argumentele? (5) limba: acorduri, punctuație.",
+    "worked": "Întrebare: „Cum verifici copia în ultimele minute?” Răspuns dezvoltat: verifici mai întâi citările (o citare greșită slăbește toată demonstrația), apoi recitești prima frază din fiecare paragraf pentru a confirma schema, apoi scanezi erorile evidente. Ordinea după impact păstrează utilitatea verificării.",
+    "exercises": [
+     "Construiește lista ta de verificare în cinci puncte și aplic-o unei copii.",
+     "Verifică trei citări cuvânt cu cuvânt față de text.",
+     "Recitește deschiderile de paragrafe și confirmă schema.",
+     "Corectează două utilizări incorecte ale termenilor.",
+     "Ține un jurnal al timpi pe trei simulări și ajustează."
+    ],
+    "test": [
+     "Ce verifici mai întâi sub presiunea timpului?",
+     "De ce citările trebuie să fie exacte?",
+     "Cum ajută recitarea deschiderilor?",
+     "Ce erori contează cel mai mult?",
+     "Ce dă jurnalul timpi?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul de control: ordonează verificările după impact.",
+     "Exersează verificarea pe o simulare, un punct odată.",
+     "Compară ordinea ta cu exemplul și justifică-i."
+    ],
+    "answers": [
+     "Citările — ele susțin cele mai multe puncte și se verifică repede.",
+     "O citare inexactă slăbește analiza construită pe ea.",
+     "Confirmă schema fără a recita totul.",
+     "Utilizarea greșită a termenilor și rupturile de timp.",
+     "Dovezi pentru ajustarea distribuției timpului."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-exprimare": {
+   "ro": {
+    "title": "Stilul academic al eseului",
+    "theory": "Eseul de bacalaureat cere stil academic fara goluri: termeni precisi folositi corect, afirmatii calibrate pe dovezi, fraze a caror subordonare oglindeste logica argumentului. Stilul este verificabil: fiecare fraza dovedeste, argumenteaza sau anunta.",
+    "sample": "Slab: «Autorul foloseste multe mijloace sa arate ceva despre destin.» Bun: «Repetitia verbelor de miscare — «a plecat», «a revenit», «a plecat iar» — face destinul sa para ciclu care se inchide, nu alegere.»",
+    "worked": "Metoda de reparare: inlocuieste sintagma vaga cu mijlocul numit, ataseaza citarea, apoi formuleaza efectul ca afirmatie despre perceptia cititorului.",
+    "exercises": [
+     "Rescrie cinci fraze de analiza vagi, cu mijloace numite si citare.",
+     "Calibreaza cinci afirmatii cu verbe gradate (demonstreaza, sugereaza, poate implica).",
+     "Transforma trei fraze nominalizate inapoi in constructii verbale si compara.",
+     "Corecteaza subordonarea a patru fraze pentru ca gramatica sa oglindeasca logica.",
+     "Marcheaza fiecare fraza a unui paragraf ca dovedind, argumentand sau anuntand."
+    ],
+    "test": [
+     "Ce face stilul academic verificabil?",
+     "De ce preferam constructiile verbale?",
+     "Cum se calibreaza afirmatiile pe dovezi?",
+     "Ce trebuie sa faca fiecare fraza a eseului?",
+     "Cum oglindeste subordonarea logica?"
+    ],
+    "steps": [
+     "Reciteste teoria si exemplul slab-bun: numeste pasii repararii.",
+     "Rescrie o fraza odata, pastrand citarea fixa.",
+     "Compara rescrierea ta cu exemplul bun si verifica gradul afirmatiei."
+    ],
+    "answers": [
+     "Fiecare fraza dovedeste, argumenteaza sau anunta — nicio fraza nu e goala.",
+     "Verbele poarta actiunea; nominalizarea ascunde cine actioneaza.",
+     "Alegand verbe de analiza a caror forta se potriveste cu citarea.",
+     "Formuleaza tema, ipoteza, anuntul; dovedeste; concluzie.",
+     "Propozitiile subordonate aseaza cauza si rezultatul unde argumentul cere."
+    ]
+   }
+  }
+ },
+ "version": "8b9650d9e76641c838dfeea372d09f521e518b1fa5594850f92d68f3825fa5cb"
+}
