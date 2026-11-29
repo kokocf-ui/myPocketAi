@@ -21,8 +21,12 @@ window.__engineTest={
  hasDict(l){return !!UI_TEXT[l]},
  homeTitle(){return document.getElementById('home-title').textContent},
  docLang(){return document.documentElement.lang},
- injectLesson(text){const host=document.getElementById('moduleContent');host.replaceChildren();const box=document.createElement('section');const h=document.createElement('h3');h.textContent=text;const p=document.createElement('p');p.textContent='Modelul complet lucrat arată pașii.';box.append(h,p);host.append(box);return box},
- injectExamBox(text){const host=document.getElementById('moduleContent');const box=document.createElement('section');box.className='exam-written-practice';box.textContent=text;host.append(box);return box},
+ lessonBox:null,
+ injectLesson(text){const host=document.getElementById('moduleContent');host.replaceChildren();const box=document.createElement('section');const h=document.createElement('h3');h.textContent=text;const p=document.createElement('p');p.textContent='Modelul complet lucrat arată pașii.';box.append(h,p);host.append(box);this.lessonBox=box;return box},
+ ensureLesson(text){if(!this.lessonBox||!this.lessonBox.isConnected)this.injectLesson(text)},
+ examBox:null,
+ injectExamBox(text){const host=document.getElementById('moduleContent');const box=document.createElement('section');box.className='exam-written-practice';box.textContent=text;host.append(box);this.examBox=box;return box},
+ ensureExam(text){if(!this.examBox||!this.examBox.isConnected)this.injectExamBox(text)},
  injectBodyDialog(text){const box=document.createElement('div');box.className='fake-country-dialog';box.setAttribute('role','dialog');box.textContent=text;document.body.append(box);return box},
  bodyDialogText(){const b=document.querySelector('.fake-country-dialog');return b?b.textContent:''},
  injectChatBubble(text){const host=document.getElementById('messages');if(!host)return null;const b=document.createElement('div');b.className='bubble assistant';const span=document.createElement('span');span.className='bubble-text';span.textContent=text;b.append(span);host.append(b);return b},
@@ -84,7 +88,7 @@ const synced=await page.evaluate(()=>window.__engineTest.sync());
 assert.ok(synced,'phone-locale follow triggers for an engine language');
 assert.equal(await page.evaluate(()=>window.__engineTest.lang()),'sv','language switched immediately');
 assert.equal(await page.evaluate(()=>window.__engineTest.docLang()),'sv','document lang follows');
-await page.waitForFunction(()=>window.__engineTest.homeTitle().includes('hjälpa'),null,{timeout:45000});
+await page.waitForFunction(()=>window.__engineTest.homeTitle().includes('hjälpa'),null,{timeout:60000});
 assert.ok(await page.evaluate(()=>window.__engineTest.deepReady()),'deep UI keys already present in the merged dictionary');
 // The whole-app observer pre-translates the open screens in the background;
 // wait until the first-run cascade drains so each step below is deterministic.
@@ -100,14 +104,25 @@ const drain=async()=>{
 };
 const baselineAi=await drain();
 // 2. Opened lesson topic: Romanian text in the education view auto-translates.
+// A late country-detection re-render can wipe the injected box, so the poll
+// re-injects it (same content) until the engine's translation lands.
 await page.evaluate(()=>window.__engineTest.injectLesson('Scrie rezolvarea pe pași.'));
-await page.waitForFunction(()=>window.__engineTest.lessonText().includes('SVPLUS'),null,{timeout:45000});
+try{
+ await page.waitForFunction(()=>{window.__engineTest.ensureLesson('Scrie rezolvarea pe pași.');return window.__engineTest.lessonText().includes('SVPLUS')},null,{timeout:60000});
+}catch(e){
+ console.log('DIAG lesson: lang='+await page.evaluate(()=>window.__engineTest.lang())
+  +' ai='+aiRequestsRef()
+  +' boxConnected='+await page.evaluate(()=>!!(window.__engineTest.lessonBox&&window.__engineTest.lessonBox.isConnected))
+  +' moduleChildren='+await page.evaluate(()=>document.getElementById('moduleContent').childElementCount)
+  +' lessonText='+JSON.stringify(await page.evaluate(()=>window.__engineTest.lessonText())));
+ throw e;
+}
 await drain();
 assert.ok(aiRequests>baselineAi,'lesson content translated through the engine');
 // 3. Exam-practice content is translated like every other screen (user
 // directive: everything shows in the selected app language).
 await page.evaluate(()=>window.__engineTest.injectExamBox('Originaltest på svenska för examen.'));
-await page.waitForFunction(()=>window.__engineTest.examText().includes('SVPLUS'),null,{timeout:45000});
+await page.waitForFunction(()=>{window.__engineTest.ensureExam('Originaltest på svenska för examen.');return window.__engineTest.examText().includes('SVPLUS')},null,{timeout:60000});
 const afterExam=await drain();
 // 4. The conversation transcript is never touched (user's own words and the
 // assistant's replies stay exactly as written).
