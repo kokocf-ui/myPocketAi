@@ -184,6 +184,8 @@ jobs:
           run_checked node scripts/check_bundled_browser_names.mjs .bundle-check/signed-walking/index.js
           export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
           export POCKET_BUNDLE=./.bundle-check/signed-walking/index.check.mjs
+          run_checked node tests_translation_engine.mjs
+          run_checked node tests_translation_engine_browser.mjs
           run_checked node tests_transit_walking_parity_browser.mjs
           run_checked node tests_education_input_browser.mjs
           run_checked node tests_transit_viewport_browser.mjs
