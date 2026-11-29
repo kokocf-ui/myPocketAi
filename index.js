@@ -7270,7 +7270,7 @@ function shopInput(placeholder='',maxLength=180){
    phrase per recognizer session; restart it after natural pauses until Stop. */
 let shoppingVoiceSession=null;
 function shopVoiceLanguage(){
- return ({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL'})[state.language]||'ro-RO';
+ return pocketSpeechLocale(state.language);
 }
 function shopVoiceFold(text){
  return String(text||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase().trim();
@@ -7999,7 +7999,7 @@ function pocketExitChoice(value){
  return null;
 }
 
-function pocketExitLanguage(){return ({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL'})[state.language]||'ro-RO'}
+function pocketExitLanguage(){return pocketSpeechLocale(state.language)}
 function pocketExitQuestion(){
  const questions={ro:'Închizi?',en:'Close the app?',fr:'Fermer l’application ?',de:'App schließen?',it:'Chiudi l’app?',es:'¿Cerrar la aplicación?',pt:'Fechar a aplicação?',nl:'App sluiten?',ru:'Закрыть приложение?',pl:'Zamknąć aplikację?'};
  return questions[state.language]||questions.ro;
