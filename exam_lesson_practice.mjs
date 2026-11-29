@@ -2,7 +2,7 @@
 // university course examinations are deliberately separate contexts.
 // Native-language exam subjects map onto the national Literature pack lane;
 // every other subject keeps its own national pack catalogue when one exists.
-const EXAM_NATIVE_LANES={romanian:'literature',italian:'literature',english:'literature',french:'literature',polish:'literature'};
+const EXAM_NATIVE_LANES={romanian:'literature',italian:'literature',english:'literature',french:'literature',polish:'literature',german:'literature'};
 const EXAM_CORE_SUBJECTS=['literature','math','history','geography','computing','physics','chemistry','biology','astronomy'];
 // Written practice routes per country and examination: the pack stage, the
 // pack grade and the pack language. Exams spanning several course years use
@@ -12,7 +12,8 @@ const EXAM_WRITTEN_ROUTES={
  FR:{dnb:{stage:'lower',grade:'3e',lang:'fr'},'bac-fr-early':{stage:'medium',grade:'1re',lang:'fr'}},
  'GB-ENG':{ks2:{stage:'beginner',grade:'Y6',lang:'en'},gcse:{stage:'medium',grade:'Y11',lang:'en'},alevel:{stage:'medium',grade:'Y13',lang:'en'}},
  MD:{en9:{stage:'lower',grade:'9',lang:'ro'},bac12:{stage:'medium',grade:'12',lang:'ro'}},
- PL:{osmoklasisty:{stage:'lower',grade:'VIII',lang:'pl'},matura:{stage:'medium',grade:'L4',lang:'pl'}}
+ PL:{osmoklasisty:{stage:'lower',grade:'VIII',lang:'pl'},matura:{stage:'medium',grade:'L4',lang:'pl'}},
+ DE:{msa:{stage:'lower',grade:'10',lang:'de'},abitur:{stage:'medium',grade:'13',lang:'de'}}
 };
 export function examLessonPractice(host){
  const j={...examJourney},subject=EXAM_NATIVE_LANES[j.subject]||j.subject;

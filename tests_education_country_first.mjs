@@ -106,6 +106,21 @@ assert.equal(hgSchoolChapters('PL','history','beginner','I').status,'general-lea
 assert.equal(hgSchoolChapters('PL','history','beginner','IV').status,'official-framework','PL klasa IV propedeutyka is framework-covered');
 assert.ok(examByGrade('PL','VIII').some(x=>x.id==='osmoklasisty'),'PL exam keys use real school-year ids: VIII');
 assert.ok(examByGrade('PL','L4').some(x=>x.id==='matura'),'PL exam keys use real school-year ids: L4');
+// Germany (Hessen as the representative Land — the regional requirement is
+// honest): Kerncurricula Sek I Gymnasium + KCGO, real year ids for exams.
+const deH6=hgSchoolChapters('DE','history','lower','6');
+assert.equal(deH6.status,'official-framework','DE Geschichte starts in Jgst 6 (KC Hessen Gymnasium)');
+assert.ok(deH6.source.includes('kultus.hessen.de'),'DE history cites the Hessische Kerncurricula');
+const deH10=hgSchoolChapters('DE','history','lower','10');
+assert.ok(deH10.chapters.some(x=>/Weltkriegsepoche|Ost-West/.test(x.ro)),'DE Jgst 10 keeps the kurze 20. Jahrhundert arc');
+const deG5=hgSchoolChapters('DE','geography','beginner','5');
+assert.equal(deG5.status,'official-framework','DE Erdkunde runs from Jgst 5 (DGfG-based KC)');
+const deH13=hgSchoolChapters('DE','history','medium','13');
+assert.ok(deH13.chapters.some(x=>/Erinnerungskultur|Q4/.test(x.ro)),'DE KCGO Q4 keeps the Erinnerungskultur Themenfeld');
+assert.equal(hgSchoolChapters('DE','history','beginner','1').status,'general-learning','Geschichte starts in Jgst 6 - Jgst 1-5 stay honest');
+assert.ok(examByGrade('DE','10').some(x=>x.id==='msa'),'DE exam keys use real school-year ids: 10');
+assert.ok(examByGrade('DE','13').some(x=>x.id==='abitur'),'DE exam keys use real school-year ids: 13');
+assert.ok(!EXAM_LESSON_PRACTICE_SCRIPT.includes('italyPractice')&&EXAM_LESSON_PRACTICE_SCRIPT.includes('"DE":{"msa"'),'DE written-practice route registered in the generic table');
 // Exam preparation parity: EVERY finished country's school exams get original
 // local practice — a diagnostic bank in the exam language and, where an exam
 // lane exists, written practice from an authored national pack.
@@ -121,7 +136,8 @@ const EXAM_PACK_EXPECTATIONS=[
  ['IT','esame-primo','lower','M3','it'],['FR','dnb','lower','3e','fr'],['FR','bac-fr-early','medium','1re','fr'],
  ['GB-ENG','ks2','beginner','Y6','en'],['GB-ENG','gcse','medium','Y11','en'],['GB-ENG','alevel','medium','Y13','en'],
  ['MD','en9','lower','9','ro'],['MD','bac12','medium','12','ro'],
- ['PL','osmoklasisty','lower','VIII','pl'],['PL','matura','medium','L4','pl']];
+ ['PL','osmoklasisty','lower','VIII','pl'],['PL','matura','medium','L4','pl'],
+ ['DE','msa','lower','10','de'],['DE','abitur','medium','13','de']];
 for(const [cc,exam,stage,grade,lang] of EXAM_PACK_EXPECTATIONS){
  const entry=examCatalogData.years.find(y=>y.country===cc&&y.stage===stage&&y.grade===grade);
  assert.ok(entry,cc+' '+exam+' ('+grade+') authored pack listed in the catalog');
@@ -137,6 +153,7 @@ assert.ok(EXAM_LOCAL_BANK.english.length>=20,'english diagnostic bank expanded f
 assert.ok(EXAM_LOCAL_BANK.french.length>=20&&EXAM_LOCAL_BANK.french.every(q=>!/[ăîâșț]/.test(q.prompt)),'french diagnostic bank written in French');
 assert.ok(EXAM_LOCAL_BANK.polish.length>=20&&EXAM_LOCAL_BANK.polish.filter(q=>/[ąćęłńóśźż]/.test(q.prompt)).length>=10,'polish diagnostic bank written in Polish');
 assert.ok(EXAM_LOCAL_BANK.romanian.length>=20,'romanian diagnostic bank serves RO and MD native lanes');
+assert.ok(EXAM_LOCAL_BANK.german.length>=20&&EXAM_LOCAL_BANK.german.filter(q=>/[äöüß]/.test(q.prompt)).length>=5,'german diagnostic bank written in German for the DE native lane');
 // University (Bologna first cycle) year ladders for the finished countries:
 // universities own annual plans, so the mark stays official-framework only as a
 // cycle/field reference, with the source citing the national authority.
@@ -154,7 +171,7 @@ const frUni=hgSchoolChapters('FR','geography','advanced','higher-education-year-
 assert.ok(frUni.source.includes('enseignementsup-recherche.gouv.fr'),'FR university cites the higher-education ministry');
 const mdUni=hgSchoolChapters('MD','history','advanced','higher-education-year-2');
 assert.ok(mdUni.source.includes('mecc.gov.md'),'MD university cites MECC');
-for(const ucode of ['RO','GB-ENG','MD','FR','IT','PL']){
+for(const ucode of ['RO','GB-ENG','MD','FR','IT','PL','DE']){
  const uniYears=educationCountrySchoolYears(ucode,'advanced').years;
  assert.equal(uniYears.length,3,ucode+' exposes a three-year Bologna university ladder');
  assert.ok(hgSchoolChapters(ucode,'geography','advanced',uniYears[2].id).status==='official-framework',
@@ -163,6 +180,9 @@ for(const ucode of ['RO','GB-ENG','MD','FR','IT','PL']){
 const plUni=hgSchoolChapters('PL','history','advanced','higher-education-year-1');
 assert.ok(plUni.source.includes('gov.pl'),'PL university cites the national higher-education authority');
 assert.ok(plUni.chapters.some(x=>/Metoda badań/.test(x.ro)),'PL university year 1 opens with the historical method');
+const deUni=hgSchoolChapters('DE','geography','advanced','higher-education-year-2');
+assert.ok(deUni.source.includes('kmk.org'),'DE university cites KMK (accredited Bologna cycles)');
+assert.ok(deUni.chapters.some(x=>/Stadtgeographie/.test(x.ro)),'DE university geography year 2 keeps urban geography');
 for(const [country,subjects] of Object.entries(HG_SCHOOL_PLANS))for(const [subject,grades] of Object.entries(subjects))for(const [grade,chapters] of Object.entries(grades)){
  assert.ok(chapters.length>=1,country+'/'+subject+'/'+grade+': no chapters');
  assert.ok(chapters.every(x=>x.length>=4&&x[3].length>45),country+'/'+subject+'/'+grade+': missing detail');

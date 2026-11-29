@@ -40,6 +40,11 @@ export const UNIVERSITY_HG_YEARS={
   {id:'higher-education-year-1',ro:'Uniwersytet · Licencjat rok I',en:'University · Bachelor year 1'},
   {id:'higher-education-year-2',ro:'Uniwersytet · Licencjat rok II',en:'University · Bachelor year 2'},
   {id:'higher-education-year-3',ro:'Uniwersytet · Licencjat rok III',en:'University · Bachelor year 3'}
+ ],
+ 'DE':[
+  {id:'higher-education-year-1',ro:'Universität · Bachelor Jahr 1',en:'University · Bachelor year 1'},
+  {id:'higher-education-year-2',ro:'Universität · Bachelor Jahr 2',en:'University · Bachelor year 2'},
+  {id:'higher-education-year-3',ro:'Universität · Bachelor Jahr 3',en:'University · Bachelor year 3'}
  ]
 };
 export const UNIVERSITY_HG_LESSONS={
@@ -474,5 +479,77 @@ export const UNIVERSITY_HG_LESSONS={
    ['Bilans cyklu','Bilans cyklu','Studia magisterskie pozostają następnym etapem ścieżki bolońskiej.']
   ]
  }
-}
+ },
+ 'DE':{
+  history:{
+   'higher-education-year-1':[
+    ['Method of historical research','Methodik des historischen Forschens','Bachelor (KMK accreditation, Bologna cycle): Quellenkritik, Bibliographieren, Fragestellung.'],
+    ['Ancient history: Greece and Rome','Alte Geschichte: Griechen und Römer','Jahr 1: Polis, Republik, Prinzipat — epigraphische und literarische Quellen.'],
+    ['Medieval history I','Mittelalterliche Geschichte I','Früh- und Hochmittelalter: Herrschaftsordnungen, Kirche, Lebenswelten.'],
+    ['Auxiliary sciences of history','Historische Hilfswissenschaften','Epigraphik, Numismatik, Paläographie, Archivkunde.'],
+    ['Historiography from antiquity to now','Historiographie von der Antike bis zur Gegenwart','Geschichtsschreibung als Spiegel ihres jeweiligen Kontexts.'],
+    ['Workshop: archives and citation','Übung: Archive und Zitieren','Archivrecherche, Belegapparate, wissenschaftlicher Essay.'],
+    ['German history to 1648','Deutsche Geschichte bis 1648','Germania, Reich und Fürsten — nationaler Arc, hochschulseitig geordnet.'],
+    ['Historical cartography and GIS','Historische Kartographie und GIS','Karten als Quellen und Werkzeuge — Einführung in den digitalen Atlas.'],
+    ['Year review','Jahresbilanz','Studienpläne beschließt die Universität — Reihenfolge orientierend.']
+   ],
+   'higher-education-year-2':[
+    ['Early modern history','Neuere Geschichte (Frühe Neuzeit)','Reformation, Staatenbildung, atlantische Ökonomie, Aufklärung.'],
+    ['East European history','Osteuropäische Geschichte','Reich und Slawen, Rzeczpospolita, Zarenreich — Grenzräume.'],
+    ['Economic and social history','Wirtschafts- und Sozialgeschichte','Serien, Preise, Bevölkerung — quantitative Zugänge.'],
+    ['German history 1648–1815','Deutsche Geschichte 1648–1815','Altes Reich, Napoleon, Reformen — nationaler Arc Jahr 2.'],
+    ['Paleography workshop','Paläographie-Übung','Schriftkunde: Kurrent, Antiqua, Kanzleischriften praktisch lesen.'],
+    ['Reading early modern sources','Frühneuzeitliche Quellen lesen','Diplomatik, Aktenkunde, Editionswissenschaft.'],
+    ['Global history I','Globalgeschichte I','Vernetzungen seit dem 16. Jahrhundert: Handel, Mission, Migration.'],
+    ['Research lab: question and corpus','Forschungslabor: Frage und Korpus','Projektseminar: Fragestellung, Quellenauswahl, Methode.'],
+    ['Year review','Jahresbilanz','Reihenfolge orientierend; jedes Institut definiert sein Curriculum.']
+   ],
+   'higher-education-year-3':[
+    ['Contemporary history','Zeitgeschichte','1945 bis Gegenwart: Bundesrepublik, DDR, Einheit, Europa.'],
+    ['History of the twentieth century','Geschichte des 20. Jahrhunderts','Weltkriege, Totalitarismen, Kalter Krieg, Dekolonisation.'],
+    ['Public history and memory cultures','Public History und Erinnerungskulturen','Denkmäler, Museen, Medien — öffentliche Vergegenwärtigung.'],
+    ['History of science and technology','Wissenschafts- und Technikgeschichte','Wissensordnungen und ihr gesellschaftlicher Wandel.'],
+    ['Digital history','Digitale Geschichtswissenschaft','Datenbanken, GIS, Fernerkundung historischer Quellen.'],
+    ['Global history II','Globalgeschichte II','Nach 1945: Dekolonisation, Blockkonflikt, Globalisierung.'],
+    ['Bachelor seminar','Bachelor-Seminar','Abschlussarbeit: Frage, Forschungsstand, Methode.'],
+    ['Bachelor thesis','Bachelorarbeit','Schreiben und Verteidigung der Abschlussarbeit.'],
+    ['Cycle review','Bilanz des Zyklus','Der Master bleibt die nächste Stufe der Bologna-Architektur.']
+   ]
+  },
+  geography:{
+   'higher-education-year-1':[
+    ['Physical geography I: geomorphology','Physische Geographie I: Geomorphologie','Bachelor (KMK accreditation, Bologna): Formenschatz, Prozesse, Kartierung.'],
+    ['Climatology','Klimatologie','Strahlungsbilanz, Zirkulation, Klimaklassifikation.'],
+    ['Hydrogeography','Hydrogeographie','Flusssysteme, Wasserkreislauf, Wasserkonflikte.'],
+    ['Cartography and topography','Kartographie und Topographie','Projektionen, Maßstab, Kartensemiotik.'],
+    ['Introduction to GIS','Einführung in GIS','Vektor- und Rasterdaten, Geometrie, Attributierung.'],
+    ['Geography of Germany','Geographie Deutschlands','Naturräume und Wirtschaftsregionen Deutschlands.'],
+    ['Field practice I','Geländepraktikum I','Exkursionen: Beobachten, Messen, Feldtagebuch.'],
+    ['Statistics for geographers','Statistik für Geographen','Indikatoren, Reihen, grafische Darstellungen.'],
+    ['Year review','Jahresbilanz','Studienpläne beschließt die Universität — Reihenfolge orientierend.']
+   ],
+   'higher-education-year-2':[
+    ['Population geography','Bevölkerungsgeographie','Jahr 2: Demographie, Migration, Urbanisierung.'],
+    ['Urban geography','Stadtgeographie','Stadtsysteme, Metropolisierung, Suburbanisierung.'],
+    ['Economic geography','Wirtschaftsgeographie','Sektoren, Standorte, globale Wertschöpfungsketten.'],
+    ['Regional geography of Germany','Regionalgeographie Deutschlands','Nationaler Arc: Regionen im Vergleich und Wandel.'],
+    ['Regional geography of the world','Regionale Geographie der Welt','Kontinentale Raumstrukturen im Vergleich.'],
+    ['Remote sensing','Fernerkundung','Satellitenbilder und Umweltmonitoring.'],
+    ['Field practice II','Geländepraktikum II','Regionalstudien, Feldkartierung.'],
+    ['Landscape ecology','Landschaftsökologie','Struktur und Dynamik von Landschaften.'],
+    ['Year review','Jahresbilanz','Reihenfolge orientierend; die Universität beschließt den Plan.']
+   ],
+   'higher-education-year-3':[
+    ['Spatial planning','Raumplanung','Jahr 3: Bauleitplanung, Umweltprüfung.'],
+    ['Environmental geography','Umweltgeographie','Risiken, Schutz, Nachhaltigkeit.'],
+    ['Tourism geography','Tourismusgeographie','Ressourcen, Steuerung, Regionalentwicklung.'],
+    ['Political geography','Politische Geographie','Grenzen, Regionen, Geopolitik.'],
+    ['GIS project','GIS-Projekt','Integriertes Raumanalyseprojekt.'],
+    ['Quantitative methods','Quantitative Methoden','Räumliche Analyse und Modellierung.'],
+    ['Didactics of geography','Didaktik der Geographie','Lehramtsvorbereitung (Fachdidaktik).'],
+    ['Bachelor thesis','Bachelorarbeit','Schreiben und Verteidigung der Abschlussarbeit.'],
+    ['Cycle review','Bilanz des Zyklus','Der Master bleibt die nächste Stufe der Bologna-Architektur.']
+   ]
+  }
+ }
 };

@@ -628,6 +628,23 @@ export const EXAM_SPECS=[
   },
   {
     "country": "DE",
+    "id": "msa",
+    "ro": "Zentrale Abschlussprüfung Klasse 10 (MSA/HSA)",
+    "en": "Central completion exam, year 10 (MSA/HSA)",
+    "grades": [
+      "10"
+    ],
+    "subjects": [
+      "german",
+      "math",
+      "foreign"
+    ],
+    "source": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/realschule/realschulabschluss",
+    "requiresRegion": true,
+    "notice": "Hessen: zentrale Abschlussarbeiten in Deutsch, Mathematik und Englisch plus Präsentationsprüfung; Niveau HSA/MSA nach Bildungsgang. Termine und Aufgaben veröffentlicht das Kultusministerium jährlich."
+  },
+  {
+    "country": "DE",
     "id": "abitur",
     "ro": "Abitur – Gymnasium / Oberstufe",
     "en": "German Abitur",
@@ -648,7 +665,7 @@ export const EXAM_SPECS=[
     ],
     "source": "https://www.kmk.org/bildungsministerkonferenz/vertiefende-bildungsinhalte/bildungswege-und-schulabschluesse/gymnasiale-oberstufe-und-abitur.html",
     "requiresRegion": true,
-    "notice": "Land-ul stabilește detaliile probelor; nu există o listă națională unică de subiecte Abitur pentru toate landurile."
+    "notice": "Land-ul stabilește detaliile probelor; nu există o listă națională unică de subiecte Abitur pentru toate landurile. Hessen: 5 Prüfungsfächer — 3 scrise centrale (2 Leistungskurse + al 3-lea la nivel Grundkurs) și 2 orale (una poate fi prezentare sau BLL); Deutsch și Mathematik obligatorii plus o limbă străină, știință sau informatică."
   },
   {
     "country": "ES",

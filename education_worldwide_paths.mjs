@@ -110,7 +110,7 @@ export const EDUCATION_WORLDWIDE_SCHEMES={
  UA:scheme(grades(1,4),grades(5,9),grades(10,12),'Tranziția către noile structuri poate diferi după cohortă; verifică programa actuală.'),
  IL:scheme(grades(1,6),grades(7,9),grades(10,12),'Diferite sisteme și limbi de predare; configurație orientativă.')
 };
-for(const uniCode of ['MD','FR','IT','PL']){
+for(const uniCode of ['MD','FR','IT','PL','DE']){
  if(EDUCATION_WORLDWIDE_SCHEMES[uniCode])EDUCATION_WORLDWIDE_SCHEMES[uniCode].advanced=UNIVERSITY_HG_YEARS[uniCode];
 }
 export const EDUCATION_WORLDWIDE_FALLBACK=fallback;

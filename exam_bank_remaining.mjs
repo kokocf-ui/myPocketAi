@@ -244,65 +244,145 @@ export const EXAM_REMAINING_BANK={
 }
   ],
   "german": [
-    {
-      "id": "german-local-1",
-      "prompt": "Ce înseamnă expresia sau cuvântul «Guten Morgen» în contextul uzual?",
-      "choices": [
-        "bună dimineața",
-        "bună ziua",
-        "mulțumesc",
-        "la revedere"
-      ],
+      {
+      "id": "de-nativ-1",
+      "prompt": "Welche Wortart ist das Wort \u00ab schnell \u00bb in: \u00ab Der schnelle Zug \u00bb?",
+      "choices": ["Adjektiv","Verb","Substantiv","Pr\u00e4position"],
       "correct": 0,
-      "explanation": "În uzul introductiv, «Guten Morgen» se traduce prin «bună dimineața». Exercițiu de vocabular orientativ, nu probă oficială."
+      "explanation": "Vor einem Substantiv dekliniert \u00ab schnell \u00bb als Adjektiv (schnelle Zug)."
     },
     {
-      "id": "german-local-2",
-      "prompt": "Ce înseamnă expresia sau cuvântul «Danke» în contextul uzual?",
-      "choices": [
-        "la revedere",
-        "mulțumesc",
-        "da",
-        "nu"
-      ],
+      "id": "de-nativ-2",
+      "prompt": "Setze richtig ein: \u00ab Der Z\u00fcgler ___ das Dach. \u00bb",
+      "choices": ["deckt","dekt","teckt","d\u00e4ckt"],
+      "correct": 0,
+      "explanation": "\u00ab decken \u00bb ist stark: er deckt \u2014 keine Umlautform."
+    },
+    {
+      "id": "de-nativ-3",
+      "prompt": "Wie lautet der Plural von \u00ab das Haus \u00bb?",
+      "choices": ["die H\u00e4user","die Hauser","die Hausen","die H\u00e4use"],
+      "correct": 0,
+      "explanation": "Plural mit Umlaut und -er: die H\u00e4user."
+    },
+    {
+      "id": "de-nativ-4",
+      "prompt": "Welcher Satz ist korrekt geschrieben?",
+      "choices": ["Seid 2015 wohne ich hier.","Seit 2015 wohne ich hier.","Sied 2015 wohne ich hier.","Seit 2015 wohne ich her."],
       "correct": 1,
-      "explanation": "În uzul introductiv, «Danke» se traduce prin «mulțumesc». Exercițiu de vocabular orientativ, nu probă oficială."
+      "explanation": "Temporal = \u00ab seit \u00bb; \u00ab seid \u00bb ist die Form von \u00ab sein \u00bb."
     },
     {
-      "id": "german-local-3",
-      "prompt": "Ce înseamnă expresia sau cuvântul «ja» în contextul uzual?",
-      "choices": [
-        "nu",
-        "carte",
-        "da",
-        "pe mâine"
-      ],
-      "correct": 2,
-      "explanation": "În uzul introductiv, «ja» se traduce prin «da». Exercițiu de vocabular orientativ, nu probă oficială."
+      "id": "de-nativ-5",
+      "prompt": "Welches Komma ist richtig? \u00ab Er sagte( ) dass er kommt. \u00bb",
+      "choices": ["kein Komma","Er sagte, dass er kommt.","Er sagte dass, er kommt.","Er sagte, dass, er kommt."],
+      "correct": 1,
+      "explanation": "Nebensatz mit \u00ab dass \u00bb: Komma vor der Konjunktion."
     },
     {
-      "id": "german-local-4",
-      "prompt": "Ce înseamnă expresia sau cuvântul «nein» în contextul uzual?",
-      "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "nu"
-      ],
-      "correct": 3,
-      "explanation": "În uzul introductiv, «nein» se traduce prin «nu». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "german-local-5",
-      "prompt": "Ce înseamnă expresia sau cuvântul «Buch» în contextul uzual?",
-      "choices": [
-        "carte",
-        "mulțumesc",
-        "la revedere",
-        "da"
-      ],
+      "id": "de-nativ-6",
+      "prompt": "Berechne: 25 % von 480?",
+      "choices": ["120","96","125","110"],
       "correct": 0,
-      "explanation": "În uzul introductiv, «Buch» se traduce prin «carte». Exercițiu de vocabular orientativ, nu probă oficială."
+      "explanation": "480 \u00b7 0,25 = 120 \u2014 Grundwert mal Prozentsatz als Dezimalzahl."
+    },
+    {
+      "id": "de-nativ-7",
+      "prompt": "L\u00f6se: 3x + 7 = 22. Wie gro\u00df ist x?",
+      "choices": ["5","6","7","4"],
+      "correct": 0,
+      "explanation": "3x = 15, also x = 5 \u2014 \u00c4quivalenzumformungen der Reihe nach."
+    },
+    {
+      "id": "de-nativ-8",
+      "prompt": "Ein Rechteck hat a = 8 cm und b = 5 cm. Fl\u00e4cheninhalt?",
+      "choices": ["40 cm\u00b2","26 cm\u00b2","13 cm\u00b2","45 cm\u00b2"],
+      "correct": 0,
+      "explanation": "A = a \u00b7 b = 8 \u00b7 5 = 40 cm\u00b2; der Umfang w\u00e4re 26 cm."
+    },
+    {
+      "id": "de-nativ-9",
+      "prompt": "Wandle in einen Bruch um: 0,375?",
+      "choices": ["3/8","3/4","5/8","7/20"],
+      "correct": 0,
+      "explanation": "0,375 = 375/1000 = 3/8 (gek\u00fcrzt mit 125)."
+    },
+    {
+      "id": "de-nativ-10",
+      "prompt": "Pythagoras: a = 6, b = 8. Wie lang ist die Hypotenuse c?",
+      "choices": ["10","12","14","9"],
+      "correct": 0,
+      "explanation": "c\u00b2 = 36 + 64 = 100, also c = 10."
+    },
+    {
+      "id": "de-nativ-11",
+      "prompt": "Was ist ein Spezifikum? Etwas, das ...",
+      "choices": ["ein Objekt besonders auszeichnet","ein Tier fern h\u00e4lt","eine Zahl rundet","ein Messer sch\u00e4rft"],
+      "correct": 0,
+      "explanation": "\u00ab spezifisch \u00bb kommt von lat. species \u2014 Art; ein Spezifikum zeichnet etwas besonders aus."
+    },
+    {
+      "id": "de-nativ-12",
+      "prompt": "Synonym zu \u00ab significant \u00bb im Sinne von \u00ab bedeutsam \u00bb?",
+      "choices": ["erheblich","zuf\u00e4llig","fl\u00fcchtig","sp\u00e4tlich"],
+      "correct": 0,
+      "explanation": "erheblich = erhebend bedeutsam; falsche Freunde sind \u00ab zuf\u00e4llig \u00bb und \u00ab fl\u00fcchtig \u00bb."
+    },
+    {
+      "id": "de-nativ-13",
+      "prompt": "Welche Zeitform ist: \u00ab Er hatte gelesen \u00bb?",
+      "choices": ["Plusquamperfekt","Perfekt","Pr\u00e4teritum","Futur II"],
+      "correct": 0,
+      "explanation": "hatte + Partizip II = Plusquamperfekt (Vorvergangenheit)."
+    },
+    {
+      "id": "de-nativ-14",
+      "prompt": "Welches Wort geh\u00f6rt nicht in die Reihe: Miene, Mine, Meine, Bohne?",
+      "choices": ["Bohne","Miene","Mine","Meine"],
+      "correct": 0,
+      "explanation": "Miene/Mine/Meine sind Homophone-Aufgaben; \u00ab Bohne \u00bb reitet anders \u2014 hier geh\u00f6rt es semantisch nicht zur Gesichtsausdruck-Familie."
+    },
+    {
+      "id": "de-nativ-15",
+      "prompt": "Grad des Adjektivs in \u00ab am sch\u00f6nsten \u00bb?",
+      "choices": ["Superlativ","Komparativ","Positiv","Elativ"],
+      "correct": 0,
+      "explanation": "am + -sten = Superlativ."
+    },
+    {
+      "id": "de-nativ-16",
+      "prompt": "Wie viele Minuten hat der Pr\u00fcfungsteil Deutsch (MSA Hessen, ohne Auswahl- und Bonuszeit)?",
+      "choices": ["150","120","90","180"],
+      "correct": 0,
+      "explanation": "MSA Deutsch: 150 Minuten Bearbeitungszeit (+10 Auswahl, +10 Bonus)."
+    },
+    {
+      "id": "de-nativ-17",
+      "prompt": "Der Reichstag brennt 1933 \u2014 welche Ma\u00dfnahme folgte unmittelbar?",
+      "choices": ["Reichstagsbrandverordnung","Enabling Act","Anschluss","Putsch in M\u00fcnchen"],
+      "correct": 0,
+      "explanation": "Die Reichstagsbrandverordnung (28.2.1933) hob Grundrechte auf \u2014 Schritt zur Diktatur."
+    },
+    {
+      "id": "de-nativ-18",
+      "prompt": "Kondensation ist \u00dcbergang von ...",
+      "choices": ["gasf\u00f6rmig zu fl\u00fcssig","fl\u00fcssig zu gasf\u00f6rmig","fest zu gasf\u00f6rmig","fl\u00fcssig zu fest"],
+      "correct": 0,
+      "explanation": "Kondensation: Gas \u2192 Fl\u00fcssigkeit; das Gegenteil (Verdampfung) braucht Energie."
+    },
+    {
+      "id": "de-nativ-19",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "choices": ["1989","1990","1961","1987"],
+      "correct": 0,
+      "explanation": "9. November 1989; die Wiedervereinigung folgte am 3. Oktober 1990."
+    },
+    {
+      "id": "de-nativ-20",
+      "prompt": "Welche Pr\u00e4position passt: \u00ab Ich gehe ___ Arzt. \u00bb",
+      "choices": ["zum","zur","dem","des"],
+      "correct": 0,
+      "explanation": "der Arzt (m.) + zu = zum; \u00ab zur \u00bb geh\u00f6rt zu femininen Nomen."
     }
   ],
   "polish": [

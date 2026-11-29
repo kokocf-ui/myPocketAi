@@ -4,9 +4,9 @@ Acest raport descrie registrele existente, nu certifică manuale complete, compe
 
 ## Imagine de ansamblu
 
-- Matematică: 780 pachete în 50 sisteme; auditul enumeră 813 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
+- Matematică: 776 pachete în 50 sisteme; auditul enumeră 812 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
 - Fizică, Chimie, Biologie, Astronomie: 2697 pachete în total. Indicatorul fullyApproved=0 este stabilit implicit în cod, nu o măsurătoare a lipsei conținutului sau un audit al tuturor anilor. Materialele și notele comune rămân parțial în HTML și Worker.
-- Matricea generală: 50 sisteme, 11 materii, 7550 selecții valide: 220 încadrări de tip cadru verificat, 661 cu conținut pe clasă neverificat și 6669 generale; 690 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
+- Matricea generală: 50 sisteme, 11 materii, 7572 selecții valide: 243 încadrări de tip cadru verificat, 664 cu conținut pe clasă neverificat și 6665 generale; 691 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
 - Literatura: 624 rute școlare. Auditul marchează implicit toate țările reviewed=false; aceasta nu dovedește că ele nu au fost revizuite, ci că auditul nu conține evidența unei aprobări individuale. Eticheta de material exact este un rezultat tehnic de rutare, nu o aprobare curriculară.
 
 | Materie Științe | Sisteme cu pachet | Pachete școlare | Pachete universitare | Lecții în pachete | Flag implicit fullyApproved |
@@ -32,7 +32,7 @@ Istorie/Geografie/Informatică: `C/N/G` înseamnă număr de selecții în matri
 | CH | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | CY | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | CZ | 0/0/14 | 0/0/14 | 0/0/14 | 13 | 0/0/130/0/0 |
-| DE | 0/0/14 | 0/0/14 | 0/0/14 | 13 | 0/0/130/0/0 |
+| DE | 11/0/5 | 12/0/4 | 0/0/16 | 13 | 0/0/130/0/0 |
 | DK | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | EE | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | ES | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
