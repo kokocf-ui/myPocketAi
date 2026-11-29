@@ -16,7 +16,7 @@ assert.ok(index.includes("typeof window.pocketEngineAfterLanguageChange==='funct
 assert.ok(index.includes("pocketEngineHandleLanguageSelection(picked)"),'language select accepts all 44 engine languages');
 assert.ok(!readFileSync('exam_lesson_practice.mjs','utf8').includes('data-ptr-skip'),'exam practice is translated like every other screen');
 assert.ok(TRANSLATION_ENGINE_SCRIPT.includes('#messages,#chatStatus,#notice,#avatarOverlay'),'conversation transcript, status line, toasts and avatar overlay are never translated');
-assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("observe(document.body,{childList:true,subtree:true,characterData:true}"),'the observer watches the whole app document');
+assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true"),'the observer watches the whole app document, including visibility switches');
 assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("pocketEngineScheduleRoot(document.body,'lang-change')"),'a language change rescans the entire app');
 assert.ok(TRANSLATION_ENGINE_SCRIPT.includes('education-paged-translate-status'),'stale unavailable-notices are hidden after a successful translation');
 assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("'mixed',{targetLanguage:lang}"),'engine batches declare mixed source languages');

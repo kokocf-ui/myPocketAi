@@ -23,16 +23,22 @@ window.__engineTest={
  docLang(){return document.documentElement.lang},
  lessonBox:null,
  injectLesson(text){const host=document.getElementById('moduleContent');host.replaceChildren();const box=document.createElement('section');const h=document.createElement('h3');h.textContent=text;const p=document.createElement('p');p.textContent='Modelul complet lucrat arată pașii.';box.append(h,p);host.append(box);this.lessonBox=box;return box},
- ensureLesson(text){if(!this.lessonBox||!this.lessonBox.isConnected)this.injectLesson(text)},
+ // Re-inject only when the box was wiped (late country re-render); calling
+ // openModule on every poll tick would wipe the box faster than the engine's
+ // 320ms scan debounce can run.
+ ensureLesson(text){if(!this.lessonBox||!this.lessonBox.isConnected){this.openLearning();this.injectLesson(text)}},
  examBox:null,
  injectExamBox(text){const host=document.getElementById('moduleContent');const box=document.createElement('section');box.className='exam-written-practice';box.textContent=text;host.append(box);this.examBox=box;return box},
- ensureExam(text){if(!this.examBox||!this.examBox.isConnected)this.injectExamBox(text)},
+ ensureExam(text){if(!this.examBox||!this.examBox.isConnected){this.openLearning();this.injectExamBox(text)}},
  injectBodyDialog(text){const box=document.createElement('div');box.className='fake-country-dialog';box.setAttribute('role','dialog');box.textContent=text;document.body.append(box);return box},
  bodyDialogText(){const b=document.querySelector('.fake-country-dialog');return b?b.textContent:''},
  injectChatBubble(text){const host=document.getElementById('messages');if(!host)return null;const b=document.createElement('div');b.className='bubble assistant';const span=document.createElement('span');span.className='bubble-text';span.textContent=text;b.append(span);host.append(b);return b},
  lessonText(){return (document.getElementById('moduleContent')||{innerText:''}).innerText},
  examText(){const b=document.querySelector('.exam-written-practice');return b?b.textContent:''},
  sync(){return pocketEngineSyncPhoneLocale()},
+ // The real user path: open the learning module (renders the education gate
+ // and shows the view), so injected content lives in a visible container.
+ openLearning(){try{openModule('learning')}catch{}},
  aiCount(){return aiRequestsRef()},
  deepReady(){const d=UI_TEXT.sv;return !!(d&&typeof d.send==='string'&&d.send.length>3)},
  manual(){try{localStorage.setItem('mypocketai.language.source','manual')}catch{}}
@@ -106,6 +112,8 @@ const baselineAi=await drain();
 // 2. Opened lesson topic: Romanian text in the education view auto-translates.
 // A late country-detection re-render can wipe the injected box, so the poll
 // re-injects it (same content) until the engine's translation lands.
+await page.evaluate(()=>window.__engineTest.openLearning());
+await page.waitForFunction(()=>{const c=document.getElementById('moduleContent');return c&&c.getClientRects().length>0},null,{timeout:15000});
 await page.evaluate(()=>window.__engineTest.injectLesson('Scrie rezolvarea pe pași.'));
 try{
  await page.waitForFunction(()=>{window.__engineTest.ensureLesson('Scrie rezolvarea pe pași.');return window.__engineTest.lessonText().includes('SVPLUS')},null,{timeout:60000});

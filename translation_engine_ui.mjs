@@ -256,13 +256,20 @@ function pocketEngineObserve(){
    const target=mutation.target;
    if(!target||!target.closest||target.closest(POCKET_ENGINE_SKIP))continue;
    if(mutation.type==='characterData'){if(target.parentElement)pocketEngineScheduleRoot(target.parentElement,'live');continue}
+   if(mutation.type==='attributes'){
+    // Screen switches toggle classes/attributes on containers (display:none
+    // <-> block); a scan at debounce time sees the text only if the container
+    // became visible, so newly shown screens translate on navigation.
+    if(typeof target.matches==='function'&&target.matches('.view,dialog,[hidden],section,div'))pocketEngineScheduleRoot(target,'show');
+    continue;
+   }
    for(const node of mutation.addedNodes||[]){
     if(node.nodeType!==1||!node.closest||node.closest(POCKET_ENGINE_SKIP))continue;
     pocketEngineScheduleRoot(node,'live');
    }
   }
  });
- POCKET_ENGINE_MEMORY.observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+ POCKET_ENGINE_MEMORY.observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','open','hidden','style']});
 }
 function pocketEngineAfterLanguageChange(){
  POCKET_ENGINE_MEMORY.seen=new WeakSet();
