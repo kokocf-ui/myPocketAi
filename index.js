@@ -20747,13 +20747,16 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
     const walking=walkMode(leg.mode);
     const icon=walking?'🚶':/rail|train|tube|metro|subway/i.test(String(leg.mode))?'🚆':
      /bus|coach|tram/i.test(String(leg.mode))?'🚌':/ferry|boat/i.test(String(leg.mode))?'⛴️':'🚍';
-    const heading=(walking?dialogText('Mers pe jos: ','Walk: '):transitModeName(leg.mode)+': ')+
+    const lineRef=!walking&&leg.lineNames?.length?leg.lineNames.join(', '):'';
+    // The line number belongs in the heading ("Autobuz 24: A → B") so the user
+    // immediately knows which bus/tram/train to take; details keep the rest.
+    const heading=(walking?dialogText('Mers pe jos: ','Walk: '):
+     (transitModeName(leg.mode)+(lineRef?' '+lineRef:''))+': ')+
      String(leg.from||from)+' → '+String(leg.to||to);
     const startAt=timeLabel(leg.departureTime,leg.departureZone||journey.timeZone);
     const finishAt=timeLabel(leg.arrivalTime,leg.arrivalZone||journey.timeZone);
     const details=[walking?distance(leg.distanceMeters):'',
      minutes(leg.durationMinutes),startAt&&finishAt?startAt+' → '+finishAt:'',
-     !walking&&leg.lineNames?.length?leg.lineNames.join(', '):'',
      !walking&&leg.towards?dialogText('Direcția: ','Towards: ')+leg.towards:'',
      !walking&&leg.platform?dialogText('Peron: ','Platform: ')+leg.platform:''].filter(Boolean).join(' · ');
     const item=section(icon,heading,details,walking?'walk':'vehicle');
@@ -20855,6 +20858,15 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
    dialogText('Etapele marcate cu ⚠️ nu sunt încă verificate. Nu sunt inventate distanțe, mers pe jos, stații sau ore.',
     'Stages marked ⚠️ remain unverified. Walking distances, stops and times are not invented.');
   host.append(note);
+  // Informational only: ride-hailing is a suggestion for the unverified or
+  // long segments, never an integrated booking and never replacing verified
+  // public transport alternatives already shown.
+  const rideHint=document.createElement('p');
+  rideHint.style.cssText='font-size:12px;line-height:1.5;color:#bfdce8;margin:2px 0 0';
+  rideHint.textContent=dialogText(
+   '💡 Sugestie: pentru porțiunile lungi sau fără transport public verificat (de exemplu până la aeroport sau de la sosire), poți folosi taxi sau ridesharing (Bolt, Uber, Yango). Doar recomandare informativă — aplicația nu rezervă și nu afișează prețuri.',
+   '💡 Suggestion: for long or unverified segments (for example to the airport or after arrival), consider taxi or ridesharing (Bolt, Uber, Yango). Informational only — the app does not book or quote prices.');
+  host.append(rideHint);
 }
 
 function mixedOperatorWebsite(name){return transportOperatorTicketSite(name)}
@@ -22255,6 +22267,12 @@ function renderMixedUnifiedResults(data,choice){
     '🚆 🚌 Surface search access was denied or its quota limit was reached. Search is incomplete; this does not mean no trains/coaches operate. No paid service is enabled.');
   }
   host.append(groundNote);
+  const optionsRideHint=document.createElement('p');
+  optionsRideHint.style.cssText='font-size:12px;line-height:1.5;color:#bfdce8;margin:2px 0 0';
+  optionsRideHint.textContent=dialogText(
+   '💡 Sugestie: pentru segmentele fără variante verificate poți folosi taxi sau ridesharing (Bolt, Uber, Yango) pe lângă transportul public. Doar recomandare informativă.',
+   '💡 Suggestion: for segments without verified options, consider taxi or ridesharing (Bolt, Uber, Yango) alongside public transport. Informational only.');
+  host.append(optionsRideHint);
  }
  if(surfaceOptions.length)appendMixedScheduledSurfaceCards(host,surfaceOptions,choice);
  // Passenger-requested presentation: flight alternatives sit in the SAME options

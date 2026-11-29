@@ -541,6 +541,7 @@ function materializeLocalJourneyLegs(journey,fromPt,toPt,maxRadiusM=350){
 }
 
 const osmUrbanCache=new Map();
+const osmStaleElements=new Map();
 
 const RO_AIRPORT_TERMINALS=Object.freeze([
   {iata:'OTP',latitude:44.5712,longitude:26.0770,label:'Aeroportul Internațional Henri Coandă București'},
@@ -636,8 +637,19 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
           }
         }catch{}
       }
+      // Stale-while-revalidate: if every public endpoint is saturated or
+      // rate-limited, reuse the last good census for this grid instead of
+      // returning "no recommendations" for a temporarily unreachable source.
+      let staleElements=null;
+      try{
+        const stale=osmStaleElements.get(gridKey);
+        if(stale&&stale.until>Date.now()&&Array.isArray(stale.elements))staleElements=stale.elements;
+      }catch{}
+      if(!elements&&staleElements){
+        elements=staleElements;
+      }
       if(!elements){
-        for(const endpoint of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
+        for(const endpoint of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass-api.de/api/interpreter']){
           try{
             const res=await fetchImpl(endpoint,{
               method:'POST',
@@ -653,6 +665,7 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
             const json=await res.json();
             if(Array.isArray(json?.elements)){
               elements=json.elements;
+              try{osmStaleElements.set(gridKey,{elements,until:Date.now()+3600e3})}catch{}
               if(sharedCache){
                 try{
                   await sharedCache.put(cacheUrl,new Response(JSON.stringify({elements}),{

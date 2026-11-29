@@ -147,9 +147,20 @@ async function autoPlayNextReceivedVoiceRow(row,peer,rate){
 }
 let deliverySyncBusy=false,deliverySyncLast=0,receiptDiagnostic='';
 const deliveredSessionIds=new Set(),deliveryInFlight=new Set();
+const threadUnread=new Map(),threadSeenIds=new Set();
 async function confirmFetchedDelivery(messages){
  const groups=new Map();
  for(const m of messages||[])if(m?.sender&&m.sender!==identity.id&&m.id&&!m.delivered_at&&!m.read_at&&!m.played_at&&!deliveredSessionIds.has(m.id)&&!deliveryInFlight.has(m.id)){const ids=groups.get(m.sender)||[];ids.push(m.id);groups.set(m.sender,ids)}
+ // Thread badges count incoming envelopes that have not been opened in their
+ // chat yet; the badge clears only when that conversation is actually opened.
+ let badgeDirty=false;
+ for(const [friend,all]of groups){
+  let added=0;
+  for(const mid of all)if(!threadSeenIds.has(mid)){threadSeenIds.add(mid);added++}
+  if(added){threadUnread.set(friend,(threadUnread.get(friend)||0)+added);badgeDirty=true}
+ }
+ if(threadSeenIds.size>3000)threadSeenIds.clear();
+ if(badgeDirty)renderContacts();
  for(const [friend,all]of groups)for(let i=0;i<all.length;i+=80){
   const ids=all.slice(i,i+80);ids.forEach(id=>deliveryInFlight.add(id));
   try{const ack=await send({action:'receipt',friend,receiptType:'delivered',messageIds:ids});if(ack.acknowledged===0)throw Error(tr('Serviciul nu a confirmat niciun mesaj.','Service acknowledged no messages.'));for(const id of ids)deliveredSessionIds.add(id);if(deliveredSessionIds.size>2000)deliveredSessionIds.clear();receiptDiagnostic=''}

@@ -1333,6 +1333,21 @@ public final class MainActivity extends ComponentActivity {
                     runOnUiThread(()->handlePocketAccount(view,payload));
                 });
         }
+        // Communication contact names stay ON the device: the frontend sends a
+        // small {deviceId:displayName} map so private-message notifications can
+        // show the sender's name instead of the app name. The FCM payload still
+        // carries only opaque IDs; nothing is sent back to any server.
+        if(WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)){
+            WebViewCompat.addWebMessageListener(web,"PocketAndroidCommContacts",
+                Collections.singleton("https://"+APP_HOST),
+                (view,message,origin,isMainFrame,replyProxy)->{
+                    if(!isMainFrame||!"https".equals(origin.getScheme())||!APP_HOST.equals(origin.getHost()))return;
+                    final String payload=message.getData();
+                    if(payload==null||payload.length()>24000||!payload.trim().startsWith("{"))return;
+                    runOnUiThread(()->getSharedPreferences("pocket_comm_contacts",MODE_PRIVATE)
+                        .edit().putString("contact_names",payload.trim()).apply());
+                });
+        }
         if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
             WebViewCompat.addWebMessageListener(web, "PocketAndroidOCR",
                 Collections.singleton("https://" + APP_HOST),

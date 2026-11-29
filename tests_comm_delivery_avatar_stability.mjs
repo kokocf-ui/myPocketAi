@@ -34,6 +34,9 @@ const pending=[
 const requests=[];
 const context={
  identity:{id:'my-device'},document:{visibilityState:'visible'},
+ // renderContacts lives in the main communication section; the delivery
+ // cluster only refreshes badges through it.
+ renderContacts:()=>{},
  send:async payload=>{
   requests.push(payload);
   return payload.action==='pending_messages'?{messages:pending}:{ok:true,acknowledged:payload.messageIds?.length||0}

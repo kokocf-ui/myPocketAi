@@ -25,6 +25,25 @@ try{
   assert.match(system,/RĂSPUNDE MESAJULUI TRIMIS ACTUAL/,'base prompt carries the answer-the-actual-message rule');
   assert.doesNotMatch(system,/primary sources|geocoding/,'forbidden topics are never named as prompt examples (no self-seeding)');
  }
+ // Broader robustness (2026-11-29 retest): combined check-in + improvement ask
+ // reaches the conversational path; car repair consultations stay substantive
+ // knowledge questions and are never swallowed by conversational-only routing.
+ {
+  const data=await ask('Eu sunt bine, mulțumesc de întrebare. Vreau sa lucrez la îmbunătățirea ta');
+  const system=String(prompts[0].messages.find(m=>m.role==='system')?.content||'');
+  assert.match(system,/SELF-IMPROVEMENT REQUEST/,'combined wellbeing + improvement ask routes to the conversational instructions');
+  assert.ok(data.reply&&data.reply.length<300);
+ }
+ for(const message of ['Mașina nu pornește de dimineață, bateria pare descărcată. Ce să verific?','Ce înseamnă codul OBD P0420?','Cum verific alternatorul cu multimetrul?','Ce ulei trebuie pentru Dacia Logan 1.5 dCi și ce viscozitate?']){
+  const data=await ask(message);
+  assert.ok(data.reply&&data.reply.length>10,message+' must get a substantive reply');
+  assert.equal(data.journey_handoff,undefined,message+' is not a journey');
+  assert.ok(!data.places?.length,message+' is not a place lookup');
+  const system=String(prompts[0].messages.find(m=>m.role==='system')?.content||'');
+  assert.doesNotMatch(system,/SELF-IMPROVEMENT REQUEST|CURRENT MESSAGE IS SOCIAL/,message+' must not be treated as conversational-only feedback');
+  assert.deepEqual(network.filter(u=>/geoapify|nominatim|photon|tomtom/i.test(u)),[],message+' must not geocode');
+ }
+
  // "Fii mai inteligentă te rog" is intercepted earlier by the Eva chat path
  // (speech act feedback); that path must carry the same anti-lecture guard.
  {

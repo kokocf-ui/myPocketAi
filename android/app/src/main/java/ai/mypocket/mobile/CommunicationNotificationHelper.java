@@ -23,6 +23,21 @@ public final class CommunicationNotificationHelper {
 
     private CommunicationNotificationHelper(){}
 
+    /** Cached sender name for notification titles; null when unknown. */
+    static String contactDisplayName(Context context,String deviceId){
+        if(context==null||deviceId==null)return null;
+        try{
+            final String raw=context.getSharedPreferences("pocket_comm_contacts",Context.MODE_PRIVATE)
+                .getString("contact_names","");
+            if(raw==null||raw.length()<4||raw.length()>24000)return null;
+            final org.json.JSONObject map=new org.json.JSONObject(raw);
+            if(!map.has(deviceId))return null;
+            final String name=String.valueOf(map.get(deviceId)).trim();
+            if(name.length()<1||name.length()>45||!name.matches("[\\p{L}\\p{M}\\p{N} ,.\\-']{1,45}"))return null;
+            return name;
+        }catch(Exception _){return null}
+    }
+
     public static void show(Context context,String kind,String targetId){
         if(context==null)return;
         if(!"message".equals(kind)&&!"list".equals(kind)&&!"invite".equals(kind))return;
@@ -46,7 +61,14 @@ public final class CommunicationNotificationHelper {
         int notificationId=(kind+"|"+targetId).hashCode()&0x7fffffff;
         PendingIntent pending=PendingIntent.getActivity(context,notificationId,intent,
             PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);
+        // The sender's display name is resolved locally from the cached contact
+        // map written by the frontend via PocketAndroidCommContacts. The push
+        // payload itself contains only IDs, so nothing private transits Firebase.
         String title="myPocketAI · Comunicare";
+        if("message".equals(kind)){
+            final String senderName=contactDisplayName(context,targetId);
+            if(senderName!=null)title=senderName;
+        }
         String body="message".equals(kind)?"Ai primit un mesaj privat.":
             "list".equals(kind)?"Ai primit o listă de cumpărături partajată.":
                 "Ai primit o invitație de conectare.";

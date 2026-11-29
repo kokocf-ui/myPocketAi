@@ -20,16 +20,19 @@ const sentenceCount=t=>{
 const appControl=/^(?:(?:(?:te rog sa|please)\s+)?(?:inchide|redeschide|reporneste|testeaza|verifica|schimba|seteaza|activeaza|dezactiveaza|porneste|opreste|deschide|close|reopen|restart|test|change|set|enable|disable|open)\b[\s\S]{0,150}\b(?:aplicati\w*|app|voce\w*|voice|microfon\w*|microphone|limba|language|setari\w*|settings)\b|(?:cum|how)\s+(?:schimb|setez|activez|opresc|testez|change|set|enable|test)\b[\s\S]{0,100}\b(?:limba|language|voce\w*|voice|microfon\w*|microphone|aplicati\w*|app))/;
 // Requests that Eva herself become smarter/better are conversational meta
 // feedback, never research or lesson material. "Fii mai concis" stays reformat.
-const selfImprovement=/\b(?:sa\s+(?:fi\b|fii\b|devii\b|ajungi\b)\s+(?:(?:mult|foarte|cu\s+mult|ceva)\s+)?mai\s+(?:istea\w*|desteapt\w*|inteligent\w*|smart\w*|smarter|buna?\b|rapida\b|rapid\b)|(?:fi\b|fii\b)\s+(?:(?:mult|foarte|ceva)\s+)?mai\s+(?:istea\w*|desteapt\w*|inteligent\w*)\b|sa\s+te\s+(?:poate\s+)?imbunatat\w*\b|imbunatateste-te\b|sa\s+(?:inveti|learn)\s+mai\s+(?:mult|bine)\b|(?:be|become|get)\s+(?:a\s+lot\s+|much\s+|way\s+)?(?:smarter|better|brighter)\b|improve\s+yourself\b|learn\s+to\s+be\s+smarter\b)/;
+const selfImprovement=/\b(?:sa\s+(?:fi\b|fii\b|devii\b|ajungi\b)\s+(?:(?:mult|foarte|cu\s+mult|ceva)\s+)?mai\s+(?:istea\w*|desteapt\w*|inteligent\w*|smart\w*|smarter|buna?\b|utila\b|util\b|rapida\b|rapid\b|receptiva\b|atenta\b|atent\b|punctuala\b|amuzanta\b)|(?:fi\b|fii\b)\s+(?:(?:mult|foarte|ceva)\s+)?mai\s+(?:istea\w*|desteapt\w*|inteligent\w*|punctual\w*|rapida\b|rapid\b|atent\w*|receptiv\w*|calm\w*|amuzant\w*|utila?\b)\b|(?:lucrez|lucrezi|lucreaza|munceste|muncesti|sa\s+lucram)\s+la\s+(?:im)?[bp]unatat\w*\s+(?:ta|mea)\b|(?:im)?[bp]unatatirea\s+ta\b|perfectionarea\s+ta\b|sa\s+te\s+(?:poate\s+)?imbunatat\w*\b|imbunatateste-te\b|sa\s+te\s+fac(?:i)?\s+mai\s+\w+|make\s+you\s+(?:smarter|better|faster)|sa\s+(?:inveti|learn)\s+mai\s+(?:mult|bine)\b|(?:be|become|get)\s+(?:a\s+lot\s+|much\s+|way\s+)?(?:smarter|better|brighter)\b|improve\s+yourself\b|learn\s+to\s+be\s+smarter\b)/;
 export function classifyDialogueIntent(message){
  const text=n(message);
  if(!text||text.length>350||trip.test(text)||explicitPlace.test(text))return {kind:"none",sentence_count:null};
  if(appControl.test(text))return {kind:"app_control",sentence_count:null};
  const socialText=plainSocial(text);
+ // Combined turns such as "Eu sunt bine, mulțumesc. Vreau să lucrez la
+ // îmbunătățirea ta" must reach the model (conversational reply that addresses
+ // BOTH parts), so improvement asks are classified before static check-ins.
+ if(selfImprovement.test(socialText))return {kind:"self_improvement",sentence_count:null};
  if(checkinPositive.test(socialText))return {kind:"social_checkin",sentence_count:null,sentiment:"positive"};
  if(checkinConcern.test(socialText))return {kind:"social_checkin",sentence_count:null,sentiment:"concern"};
  if(social.test(text))return {kind:"social_feedback",sentence_count:null};
- if(selfImprovement.test(socialText))return {kind:"self_improvement",sentence_count:null};
  if(reformat.test(text))return {kind:"reformat_previous",sentence_count:sentenceCount(text)};
  if(explanatory.test(text))return {kind:"explanation",sentence_count:sentenceCount(text)};
  return {kind:"none",sentence_count:null};

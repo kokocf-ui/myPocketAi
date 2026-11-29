@@ -120,8 +120,10 @@
   if(finished||!ctx)return;
   ctx.clearRect(0,0,width,height);
   const t=ready?Math.max(0,(now-readyAt)/1000):0;
-  const spread=ready?Math.min(1,t/1.9):.05;
-  const cloud=ready?Math.max(0,1-t/2.8):.9;
+  const spread=ready?Math.min(1,t/1.6):.05;
+  // Sequenced entrance: the mist alone fills the area first, the avatar
+  // materializes FROM inside the mist after ~0.9s, then the vapor dissipates.
+  const cloud=ready?(t<1.1?1:Math.max(0,1-(t-1.1)/2.4)):.9;
   // Move the mist ring to the face/neck center, not the lower chest.
   // The original 59% center sat noticeably below the head on portrait phones.
   const cx=width*.5,cy=height*.47;
@@ -146,15 +148,20 @@
   if(ready||!configureRenderer()||!window.PocketAvatarAPI)return false;
   ready=true;readyAt=performance.now();
   try{window.PocketAvatarAPI.setVisible(true)}catch(_){}
-  requestAnimationFrame(()=>{
+  // The renderer stays hidden while the mist plays alone; it then fades in
+  // from inside the vapor (blur + rise) while the mist dissipates.
+  setTimeout(()=>{
+   if(finished)return;
    requestAnimationFrame(()=>{
-    if(surface){
-     surface.style.setProperty('opacity','1','important');
-     surface.style.setProperty('filter','blur(0) brightness(1)','important');
-     surface.style.setProperty('transform','translateY(0) scale(1)','important');
-    }
+    requestAnimationFrame(()=>{
+     if(surface){
+      surface.style.setProperty('opacity','1','important');
+      surface.style.setProperty('filter','blur(0) brightness(1)','important');
+      surface.style.setProperty('transform','translateY(0) scale(1)','important');
+     }
+    });
    });
-  });
+  },900);
   message('ready');
   return true;
  }

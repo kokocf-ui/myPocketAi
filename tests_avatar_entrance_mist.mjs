@@ -31,6 +31,12 @@ assert.match(enter, /a:\(\.13\+\.22\*rand\(\)\)\*dispersion/, 'base sprite alpha
 assert.doesNotMatch(enter, /size:1\.4\+rand\(\)\*4\.7/, 'old tiny bubble sizing removed');
 assert.match(enter, /\(4\+rand\(\)\*9\):\(13\+rand\(\)\*15\)/, 'v4 mist radius bands preserved');
 
+// 4b. Sequenced entrance: mist alone first, avatar emerges from inside the
+// mist after ~0.9s while the vapor dissipates.
+assert.match(enter,/setTimeout\(\(\)=>\{[^]*?surface\.style\.setProperty\('opacity','1','important'\)/s,'renderer reveal is delayed until the mist has played');
+assert.match(enter,/},900\);/,'mist plays ~0.9s alone before the avatar fades in');
+assert.match(enter,/const cloud=ready\?\(t<1\.1\?1:Math\.max\(0,1-\(t-1\.1\)\/2\.4\)\):\.9/,'mist stays full, then dissipates after the avatar appears');
+
 // 5. Lifecycle and centering kept: face-centered ring, reveal + visibility + finish.
 assert.match(enter, /const cx=width\*\.5,cy=height\*\.47/, 'Mist is centered on face, not chest');
 assert.match(enter, /PocketAvatarAPI\.setVisible\(true\)/, 'renderer visibility kept');
