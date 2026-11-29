@@ -43,7 +43,7 @@ public final class CommunicationNotificationHelper {
             }
             if(!safe)return null;
             return name;
-        }catch(Exception error){return null}
+        }catch(Exception error){return null;}
     }
 
     public static void show(Context context,String kind,String targetId){
