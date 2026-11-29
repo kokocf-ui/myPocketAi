@@ -238,7 +238,16 @@ jobs:
           POCKET_FIREBASE_APP_ID: ${{ vars.POCKET_FIREBASE_APP_ID }}
           POCKET_FIREBASE_PROJECT_ID: ${{ vars.POCKET_FIREBASE_PROJECT_ID }}
           POCKET_FIREBASE_SENDER_ID: ${{ vars.POCKET_FIREBASE_SENDER_ID }}
-        run: gradle -p android --no-daemon assembleRelease
+        # Log downloads are unreachable in the coding workspace, so surface the
+        # failure root through bounded ::error:: annotations (cap 10/step).
+        run: |
+          if gradle -p android --no-daemon assembleRelease > "$RUNNER_TEMP/apk-build.log" 2>&1; then
+            echo 'Gradle build succeeded.'
+            exit 0
+          fi
+          grep -E "error:|What went wrong|FAILURE:|Caused by|\.java:[0-9]+|Execution failed" "$RUNNER_TEMP/apk-build.log" | tail -8 | sed 's/^/::error::/'
+          tail -2 "$RUNNER_TEMP/apk-build.log" | sed 's/^/::error::/'
+          exit 1
       - name: Verify signing certificate, identity, version and snapshots
         run: |
           set -euo pipefail
