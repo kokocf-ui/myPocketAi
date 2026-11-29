@@ -172,7 +172,7 @@ const specialPlans={
   '6':['units','measurement','kinematics','heat','electric','optics'],
   '7':['kinematics','dynamics','fluids','energy'],
   '8':['waves','heat','thermodynamics','electric','circuits','electromagnetism'],
-  '9':['optics','electromagnetism','dynamics']
+  '9':['optics','electromagnetism','waves','dynamics']
  }},
  PT:{lower:{
   '7':['units','energy','heat','solar','kinematics'],
