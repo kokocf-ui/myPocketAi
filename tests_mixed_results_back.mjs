@@ -15,9 +15,9 @@ const root={style:{},children:[],querySelector(){return null;},replaceChildren(.
 let destinationChoice=null, transitRendered=false;
 const sheet={classList:{remove(){} }};
 const body=new Function('state','$','document','createTransportDepartureStep',
- 'dialogText','showOneFieldJourney','runModuleSearch','renderTransitChoices',
- 'let oneFieldJourneyIncoming=null,cancelMixedProgressSearch=()=>{};\n'+snippet+
- '\nreturn {back:returnFromMixedJourneyResults,incoming:()=>oneFieldJourneyIncoming};')(
+ 'dialogText','showTwoFieldJourney','runModuleSearch','renderTransitChoices',
+ 'let twoFieldJourneyIncoming=null,cancelMixedProgressSearch=()=>{};\n'+snippet+
+ '\nreturn {back:returnFromMixedJourneyResults,incoming:()=>twoFieldJourneyIncoming};')(
  state,id=>id==='moduleLayerBody'?root:{textContent:''},
  {querySelector:()=>sheet},
  config=>({type:'calendar',...config}),
@@ -36,6 +36,8 @@ assert.deepEqual(body.incoming().selected_origin,origin);
 assert.ok(destinationChoice?.mixedJourney);
 assert.equal(state.moduleSearchCategory,null);
 assert.equal(transitRendered,false);
-assert.ok(ui.slice(end,end+150).includes('if(returnFromMixedJourneyResults())return;'),
+// The back hierarchy grew with the two-field/one-field session layers
+// (round 4), so the shared-hierarchy check reads a wider window.
+assert.ok(ui.slice(end,end+400).includes('if(returnFromMixedJourneyResults())return;'),
  'The top and physical Back button should share the mixed back hierarchy');
 console.log('PASS mixed results Back: flight results → calendar → same confirmed origin and destination');
