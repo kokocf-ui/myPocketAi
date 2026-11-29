@@ -662,3 +662,64 @@ import {parseBiloStopLabel,resolveRomanianIntercityStop,enrichRomanianDoorToDoor
 }
 
 console.log('PASS Romanian intercity door-to-door composition, Bilo deduplication, and verified station coordinates');
+
+// 14. When no urban planner and no verified walk exists, the itinerary must
+// still reach the chosen address through an explicitly unverified stage
+// instead of dropping the traveler at the boarding or alighting station.
+{
+  const fails=async()=>({ok:false,status:404,json:async()=>({})});
+  const walkFails=async(url)=>{
+    const u=String(url);
+    if(u.includes('overpass'))return {ok:true,status:200,json:async()=>({elements:[]})};
+    return fails();
+  };
+  const farJourney={
+    source:'Bilo (date transport România)',
+    time_zone:'Europe/Bucharest',
+    startDateTime:'2026-11-30T10:30:00+02:00',
+    arrivalDateTime:'2026-11-30T13:50:00+02:00',
+    durationMinutes:200,
+    transferCount:0,
+    legs:[{
+      mode:'coach',
+      lineNames:['Fany'],
+      from:'Oradea · Gara Centrală',
+      to:'Cluj-Napoca · Autogara Beta',
+      fromSourceStopRef:{id:'oradea-gara',latitude:47.0697,longitude:21.9349},
+      toSourceStopRef:{id:'cluj-beta',latitude:46.7848,longitude:23.5865},
+      departureTime:'2026-11-30T10:30:00+02:00',
+      arrivalTime:'2026-11-30T13:50:00+02:00',
+      durationMinutes:200,
+      operator:'Fany',
+      stops:[]
+    }]
+  };
+  const stranded=await enrichRomanianDoorToDoorJourneys(
+    {
+      GEOAPIFY_API_KEY:'test-geo-key',
+      RO_OSM_URBAN_FALLBACK:'true',
+      RO_URBAN_API_TOKEN:'x'.repeat(40),
+      RO_URBAN_VPC:{fetch:async()=>new Response(JSON.stringify({error:'feed_not_loaded'}),{status:503})}
+    },
+    [farJourney],
+    {
+      // Distinct coordinates from the earlier blocks: the module-level OSM
+      // grid cache must not satisfy this intentionally all-failing probe.
+      originPoint:{latitude:47.0455,longitude:21.9188,label:'Strada Sfântul Mare Mucenic Trifan, Oradea',city:'Oradea',country_code:'RO'},
+      destinationPoint:{latitude:46.7701,longitude:23.5970,label:'Strada Dorobanților 30, Cluj-Napoca',city:'Cluj-Napoca',country_code:'RO'},
+      originCity:'Oradea',destinationCity:'Cluj-Napoca',
+      fetchImpl:walkFails
+    }
+  );
+  assert.equal(stranded.length,1);
+  const legs=stranded[0].legs;
+  assert.equal(legs[0].unverifiedConnection===true,true,'access end must carry an explicit unverified stage');
+  assert.equal(legs.at(-1).unverifiedConnection===true,true,'arrival end must carry an explicit unverified stage');
+  assert.equal(legs[0].to,'Oradea · Gara Centrală','unverified access stage ends at the boarding stop');
+  assert.equal(legs.at(-1).from,'Cluj-Napoca · Autogara Beta','unverified egress stage starts at the alighting stop');
+  assert.equal(legs.at(-1).to,'Strada Dorobanților 30, Cluj-Napoca','the itinerary reaches the chosen address');
+  assert.equal(legs.at(-1).departureTime===undefined&&legs.at(-1).arrivalTime===undefined,true,
+    'no invented departure or arrival clock on the unverified stage');
+  assert.equal(legs.at(-1).distanceMeters===undefined,true,'no invented distance');
+  assert.equal(stranded[0].legs.filter(l=>/coach/.test(l.mode)).length,1,'the verified coach leg stays untouched');
+}

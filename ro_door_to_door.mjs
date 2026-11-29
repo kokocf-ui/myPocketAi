@@ -543,6 +543,32 @@ function materializeLocalJourneyLegs(journey,fromPt,toPt,maxRadiusM=350){
 const osmUrbanCache=new Map();
 const osmStaleElements=new Map();
 
+// A long door-to-door leg that no planner could verify must still appear as
+// an explicitly unverified stage, otherwise the itinerary drops the traveler
+// at the station/airport instead of reaching the chosen address. The leg
+// carries no invented times, distances, stops or fares: no departure/arrival
+// clock (renders as — → —), no distanceMeters, geometry marked unverified.
+function unverifiedAnchorLeg(fromPt,toPt,lang){
+  const a=toLatLon(fromPt),b=toLatLon(toPt);
+  if(!a||!b)return [];
+  const dist=pointDistanceMeters(a,b);
+  if(!Number.isFinite(dist)||dist<=400)return [];
+  const fromLabel=String(fromPt?.label||'Plecare').slice(0,120);
+  const toLabel=String(toPt?.label||'Destinație').slice(0,120);
+  return [{
+    mode:'transit',
+    from:fromLabel,to:toLabel,
+    departurePoint:{lat:a.latitude,lon:a.longitude,latitude:a.latitude,longitude:a.longitude,label:fromLabel},
+    arrivalPoint:{lat:b.latitude,lon:b.longitude,latitude:b.latitude,longitude:b.longitude,label:toLabel},
+    arrivalLatLon:{lat:b.latitude,lon:b.longitude},
+    operator:lang==='en'?'Local transport · not yet verified':'Transport local · încă neverificat',
+    unverifiedConnection:true,
+    stops:[],
+    coordinates:[[a.longitude,a.latitude],[b.longitude,b.latitude]],
+    geometryAvailable:false
+  }];
+}
+
 const RO_AIRPORT_TERMINALS=Object.freeze([
   {iata:'OTP',latitude:44.5712,longitude:26.0770,label:'Aeroportul Internațional Henri Coandă București'},
   {iata:'BBU',latitude:44.4961,longitude:26.0825,label:'Aeroportul Internațional București Băneasa'},
@@ -1282,7 +1308,10 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
       const walkLeg=await buildVerifiedWalkingLeg(env,orig,boardingTarget,{
         arrivalTime:new Date(latestArrMs).toISOString(),lang,fetchImpl:budgetedFetch,inflight
       });
-      return walkLeg?[walkLeg]:[];
+      if(walkLeg)return [walkLeg];
+      // No verified walk either: the boarding stop stays far from the door,
+      // so the honest completion is an unverified local-transport stage.
+      return unverifiedAnchorLeg(orig,boardingTarget,lang);
     })();
 
     const egressPromise=(async()=>{
@@ -1326,7 +1355,9 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
       const walkLeg=await buildVerifiedWalkingLeg(env,alightingSource,dest,{
         departureTime:new Date(lastArrMs+5*60000).toISOString(),lang,fetchImpl:budgetedFetch,inflight
       });
-      return walkLeg?[walkLeg]:[];
+      if(walkLeg)return [walkLeg];
+      // Same rule on arrival: never strand the traveler at the station.
+      return unverifiedAnchorLeg(alightingSource,dest,lang);
     })();
 
     const [accessLegs,egressLegs]=await Promise.all([accessPromise,egressPromise]);

@@ -6,13 +6,15 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {ORACLE_COMMUNICATION_SCRIPT} from './oracle_communication_ui.mjs';
-import {COMMUNICATION_LIVE_STYLE} from './communication_live_style.mjs';
+import {ORACLE_COMMUNICATION_STYLE as COMMUNICATION_LIVE_STYLE} from './oracle_communication_ui.mjs';
 
 new vm.Script(ORACLE_COMMUNICATION_SCRIPT);
 new vm.Script(readFileSync('index.js','utf8').length?ORACLE_COMMUNICATION_SCRIPT:'');
 
 // 1. Thread row: standard petrol border (no burgundy ring), narrower padding.
 assert.match(COMMUNICATION_LIVE_STYLE,/\.comm-contact-list>button\{[^}]*border:1px solid #42677d/s,'contact rows use the standard petrol border');
+assert.match(COMMUNICATION_LIVE_STYLE,/\.comm-contact-list>button\{[^}]*align-self:flex-start[^}]*max-width:78%/s,'contact rows are compact pills, not full-width');
+assert.match(COMMUNICATION_LIVE_STYLE,/\.comm-contact-list>button\{[^}]*min-height:0/s,'the 66px tall row override is defeated');
 assert.doesNotMatch(COMMUNICATION_LIVE_STYLE,/comm-contact-list>button\{[^}]*#cc8799/,'no burgundy outline on contact rows');
 assert.match(COMMUNICATION_LIVE_STYLE,/\.comm-contact-list>button\{[^}]*padding:8px 11px/s,'contact rows are narrower');
 assert.match(COMMUNICATION_LIVE_STYLE,/\.comm-contact-list>button\{[^}]*display:flex![^}]*align-items:center/s,'row is a flex line so the badge can sit at the end');

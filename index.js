@@ -20866,6 +20866,14 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
   rideHint.textContent=dialogText(
    '💡 Sugestie: pentru porțiunile lungi sau fără transport public verificat (de exemplu până la aeroport sau de la sosire), poți folosi taxi sau ridesharing (Bolt, Uber, Yango). Doar recomandare informativă — aplicația nu rezervă și nu afișează prețuri.',
    '💡 Suggestion: for long or unverified segments (for example to the airport or after arrival), consider taxi or ridesharing (Bolt, Uber, Yango). Informational only — the app does not book or quote prices.');
+  const arrivalName=String(data.airportTo?.name||'');
+  if(/(?:HENRI|OTP)/i.test(arrivalName+' '+(last.to||''))){
+   const otpTrain=document.createElement('p');
+   otpTrain.style.cssText='font-size:12px;line-height:1.45;opacity:.95';
+   otpTrain.textContent=dialogText('🚆 Din aeroportul Henri Coandă (OTP) există tren direct către Gara de Nord din București: circulă nonstop, la interval de ~40 de minute, călătoria durează cca. 20 minute (sursa oficială: bucharestairports.ro, verificat 29.11.2026). Verifică mersul trenurilor la operator înainte de plecare.',
+    '🚆 From Henri Coandă Airport (OTP) a direct train runs to Bucharest North Station: it operates around the clock, roughly every 40 minutes, with a journey time of about 20 minutes (official source: bucharestairports.ro, checked 29 Nov 2026). Check the timetable with the operator before travelling.');
+   host.append(otpTrain);
+  }
   host.append(rideHint);
 }
 
@@ -22587,10 +22595,14 @@ function appendMixedAirCandidateCards(host,flights,choice){
  mixedResultsSectionTitle(host,dialogText('Zboruri · etapele disponibile',
   'Flights · available journey legs'));
  const seen=new Set();
- for(const flight of flights.slice(0,7)){
+ // Same displayed itinerary (first departure + first flight number) must not
+ // repeat for every connection behind it: keep the cheapest fare of each.
+ const fareOf=f=>{const v=Number(f?.fareObserved?.amount);return Number.isFinite(v)&&v>0?v:Infinity};
+ const flightsRanked=[...flights].sort((a,b)=>fareOf(a)-fareOf(b));
+ for(const flight of flightsRanked){
   const legs=Array.isArray(flight?.legs)?flight.legs:[];
   if(!legs.length)continue;
-  const sig=legs.map(l=>[l.from,l.to,l.startLocal,l.flightNumber||l.airline].join('|')).join('>');
+  const sig=String(legs[0].from||'')+'>'+String(legs.at(-1).to||'')+'|'+String(legs[0].startLocal||'')+'|'+String(legs[0].flightNumber||legs[0].airline||'');
   if(seen.has(sig))continue;
   seen.add(sig);
   const start=String(legs[0].from||''),end=String(legs.at(-1).to||'');
@@ -22605,7 +22617,7 @@ function appendMixedAirCandidateCards(host,flights,choice){
   const summary=[
    startClock&&endClock?startClock+' → '+endClock:(startClock?startClock+' →':''),
    duration,
-   [carrier,flightNo].filter(Boolean).join(' '),
+   [carrier,flightNo].filter(Boolean).join(' ')+(legs.length>1?dialogText(' · cu escală',' · connecting'):''),
    mixedFarePresentation(flight,true)||dialogText('Preț de verificat','Check fare')
   ].filter(Boolean).join(' · ');
   mixedCandidateCard(host,{
@@ -22641,7 +22653,7 @@ function renderTransitChoices(options,selectedIndex=null){
     if(chosen&&Number.isFinite(Date.parse(chosen))){
       const request=document.createElement('p');request.className='transit-selected-departure';
       request.style.cssText='font-size:14px;color:#d4eef4;margin:2px 0 6px';
-      request.textContent=dialogText('Plecare solicitată: ','Requested departure: ')+
+      request.textContent=dialogText('Plecări de la ora cerută: ','Departures from the requested time: ')+
        transitDateLabel(chosen,options?.[0]?.time_zone)+' '+
        transitClock(chosen,options?.[0]?.time_zone)+
        dialogText(' (ora locală)',' (local time)');
@@ -23036,6 +23048,7 @@ async function openTransitJourneyMap(selected,resume=null){
   row.append(label,place,clock);appendTransitStopCount(row,leg);appendTransportTicketAction(row,leg);
   if(leg.operator){const operator=document.createElement('div');operator.append(mixedOperatorName(leg.operator,leg.operatorUrl||leg.bookingUrl));row.append(operator)}
   if(leg.localScheduleEstimated===true){const est=document.createElement('p');est.style.cssText='font-size:12px;opacity:.9';est.textContent=dialogText('Linie urbană documentată; orele intermediare sunt orientative — verifică frecvența la stație.','Documented local line; intermediate times are indicative — check local headway at the stop.');row.append(est)}
+  if(leg.unverifiedConnection===true){const unv=document.createElement('p');unv.style.cssText='font-size:12px;color:#e4bfcb';unv.textContent=dialogText('⚠ Transportul pe acest segment nu este încă verificat. Nu sunt inventate distanțe, stații, ore sau prețuri — verifică opțiunile locale la operator.','⚠ Transport on this segment is not verified yet. No distances, stops, times or fares are invented — check local options with the operator.');row.append(unv)}
   if(isRomanianRailJourney(journey)&&/^(train|rail)$/i.test(String(leg.mode||''))&&!transitLineLabel(leg)){
    const missing=document.createElement('p');missing.textContent=dialogText('Număr tren: neprecizat de furnizor.','Train number: not supplied by provider.');row.append(missing);
   }

@@ -19,7 +19,7 @@ const localTime = value => {
 };
 const safeText = (v, cap = 100) => String(v ?? '').trim().slice(0, cap);
 
-export function normalizeFlightSearchResults(payload, {currency = 'GBP', date, max = 20} = {}) {
+export function normalizeFlightSearchResults(payload, {currency = 'RON', date, max = 20} = {}) {
   if (!payload || typeof payload !== 'object' || !datePattern.test(String(date || '')))
     return [];
   const items = [
@@ -64,7 +64,7 @@ export function normalizeFlightSearchResults(payload, {currency = 'GBP', date, m
   return normalized;
 }
 
-export function prepareSerpApiFlightSearch({departureAirports,arrivalAirports,outboundDate,currency='GBP',stops=0}={}) {
+export function prepareSerpApiFlightSearch({departureAirports,arrivalAirports,outboundDate,currency='RON',stops=0}={}) {
   const origin = codes(departureAirports),dest = codes(arrivalAirports);
   if (!origin.length || !dest.length || !datePattern.test(String(outboundDate||'')) ||
       !Number.isFinite(Date.parse(`${outboundDate}T00:00:00Z`)) ||
@@ -127,7 +127,7 @@ export async function searchSerpApiFreeFlights(env,params,{fetcher=fetch}={}) {
     }
     if(!response.ok)return {status:'search_http_'+response.status,candidates:[]};
     return {status:'candidate_results_only',
-      candidates:normalizeFlightSearchResults(payload,{currency:params.currency||'GBP',date:params.outboundDate}),
+      candidates:normalizeFlightSearchResults(payload,{currency:params.currency||'RON',date:params.outboundDate}),
       searchedAirports:{departure:codes(params.departureAirports),arrival:codes(params.arrivalAirports)},
       // The provider has not given unambiguous airport-local UTC offsets.
       requiresTimezoneAndTransferVerification:true,

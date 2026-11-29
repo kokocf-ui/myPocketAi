@@ -1435,12 +1435,16 @@ globalThis.fetch = origFetch;
     'Selecting a promoted card opens the precomputed details branch');
   assert.ok(indexSrc.includes('resolveMixedFlightGroundOptions(state.lastTransitChoice,journey.mixedAirGroundCandidate,details);'),
     'Promoted detail opener reuses the precomputed resolver without network calls');
-  assert.ok(indexSrc.includes('const sig=legs.map(l=>[l.from,l.to,l.startLocal,l.flightNumber||l.airline].join(\'|\')).join(\'>\');'),
-    'Air candidate cards deduplicate by route signature');
+  assert.ok(indexSrc.includes('const sig=String(legs[0].from||\'\')+\'>\'+String(legs.at(-1).to||\'\')+\'|\'+String(legs[0].startLocal||\'\')+\'|\'+String(legs[0].flightNumber||legs[0].airline||\'\');'),
+    'Air candidate cards deduplicate by displayed route signature (first departure + first flight)');
+  assert.ok(indexSrc.includes('const flightsRanked=[...flights].sort((a,b)=>fareOf(a)-fareOf(b));'),
+    'Duplicate displayed itineraries keep the cheapest fare');
   assert.ok(indexSrc.includes('const durationMin=Number(flight?.totalFlightDurationMinutes);'),
     'Air candidate cards show total flight duration');
   assert.ok(indexSrc.includes('const carrier=String(legs[0].airline||\'\').trim();'),
     'Air candidate cards show the carrier');
+  assert.ok(indexSrc.includes("dialogText(' · cu escală',' · connecting')"),
+    'Connecting itineraries are labeled, never shown as direct');
   // The locked rendering contracts survive: ground operator + air candidate
   // sections are still appended for incomplete evidence.
   assert.ok(indexSrc.includes('if(providers.length)appendMixedGroundOperatorCards(host,providers,choice);'));

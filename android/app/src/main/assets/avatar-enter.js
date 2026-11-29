@@ -110,6 +110,7 @@
    surface.style.setProperty('filter','blur(15px) brightness(.7)','important');
    surface.style.setProperty('transform','translateY(20px) scale(.94)','important');
    surface.style.setProperty('transition','opacity 1.75s ease,filter 1.9s ease,transform 2s ease','important');
+   surface.style.setProperty('will-change','opacity,filter,transform','important');
    surface.style.setProperty('transform-origin','center center','important');
    surface.style.setProperty('background','transparent','important');
   }
@@ -150,11 +151,16 @@
   try{window.PocketAvatarAPI.setVisible(true)}catch(_){}
   // The renderer stays hidden while the mist plays alone; it then fades in
   // from inside the vapor (blur + rise) while the mist dissipates.
-  setTimeout(()=>{
+  // Reveal exactly once: stacked timeouts or a re-run of begin() must never
+  // replay the fade (the user saw the avatar appear twice during launch).
+  if(revealed||revealPending)return;
+  revealPending=setTimeout(()=>{
+   revealPending=null;
    if(finished)return;
    requestAnimationFrame(()=>{
     requestAnimationFrame(()=>{
-     if(surface){
+     if(surface&&!revealed){
+      revealed=true;
       surface.style.setProperty('opacity','1','important');
       surface.style.setProperty('filter','blur(0) brightness(1)','important');
       surface.style.setProperty('transform','translateY(0) scale(1)','important');
@@ -171,6 +177,7 @@
   if(finished||begin()||++attempts>65)clearInterval(poll);
  },100);
  let spokenSequence=0;
+ let revealPending=null,revealed=false;
  let lipLimitTimer=null;
  window.pocketLaunchSpeak=(speaking,text)=>{
   if(finished)return;
@@ -197,13 +204,15 @@
  // This event is sent only when the FINAL TTS sentence has completed.
  // Let the closed-mouth morph settle, then freeze the lip animation so
  // late audio/boundary callbacks cannot restart articulation.
+ // The model must stay VISIBLE here: hiding it while the launch activity is
+ // still on screen read as a second entrance/glitch (off then on again).
  window.pocketLaunchEndGreeting=()=>{
   clearTimeout(lipLimitTimer);lipLimitTimer=null;
   const version=++spokenSequence;
   try{window.PocketAvatarAPI?.stop?.()}catch(_){}
   setTimeout(()=>{
    if(version!==spokenSequence||finished)return;
-   try{window.PocketAvatarAPI?.stop?.();window.PocketAvatarAPI?.setVisible?.(false)}catch(_){}
+   try{window.PocketAvatarAPI?.stop?.()}catch(_){}
   },240);
  };
  window.pocketLaunchBoundary=(charIndex)=>{
@@ -212,6 +221,7 @@
  window.pocketLaunchFinish=()=>{
   finished=true;spokenSequence++;clearTimeout(lipLimitTimer);lipLimitTimer=null;clearInterval(poll);
   try{window.PocketAvatarAPI?.stop?.();window.PocketAvatarAPI?.setVisible?.(false)}catch(_){}
+  if(revealPending){clearTimeout(revealPending);revealPending=null}
   if(surface){surface.style.setProperty('opacity','0','important')}
   mist.style.opacity='0';
  };

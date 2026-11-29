@@ -264,7 +264,7 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
    let result;
    try{
     result=await untilAborted(()=>cachedMixedFlightSearch(env,{
-      ...request,outboundDate,currency:'GBP',userInitiated:true,signal:controller.signal
+      ...request,outboundDate,currency:'RON',userInitiated:true,signal:controller.signal
      },{search,cache,cacheBaseUrl}),controller.signal,{status:'search_timeout',candidates:[]});
    }catch{result={status:'provider_unavailable',candidates:[]};}
    lastStatus=result?.status||'provider_unavailable';
