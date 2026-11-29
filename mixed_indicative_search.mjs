@@ -25,6 +25,15 @@ export async function searchMixedIndicativeOptions(env,{
    new Promise(resolve=>{timer=setTimeout(()=>resolve(typeof fallback==='function'?fallback():fallback),ms)})]);}
   catch{return typeof fallback==='function'?fallback():fallback;}finally{clearTimeout(timer)}
  };
+ // Strict door-connection policy (2026-11-29 retest): an air variant without
+ // a verified ground connection at BOTH ends — door→airport arrival by the
+ // check-in deadline and a verified landing→door egress — is never displayed.
+ // The filter applies to EVERY publication (progressive stream included), so
+ // unverified variants cannot flash into the UI and linger there.
+ const strictAir=strictAirDoorConnection===true;
+ const doorVisible=flight=>!strictAir||flight?.itinerary?.completeDoorToDoor===true;
+ const visibleFlights=list=>strictAir?list.filter(doorVisible):list;
+
  let partialGround=null;
  const groundAbort=new AbortController();
  const cancel=()=>groundAbort.abort();signal?.addEventListener('abort',cancel,{once:true});
@@ -59,7 +68,8 @@ export async function searchMixedIndicativeOptions(env,{
    const publishPrepared=(prepared,index)=>{
     if(enrichAbort.signal.aborted)return;
     flights[index]=prepared;
-    onProgress?.({flight_candidates:[...flights],flight_details_prepared:false,
+    onProgress?.({flight_candidates:visibleFlights([...flights]),flight_details_prepared:false,
+     strict_air_door_connection:strictAir,
      flight_search_status:air?.status||'provider_unavailable',flight_search_incomplete:air?.searchIncomplete===true});
    };
    try{
@@ -84,17 +94,11 @@ export async function searchMixedIndicativeOptions(env,{
     }
    }catch{}finally{clearTimeout(timeout);enrichAbort.abort();signal?.removeEventListener('abort',cancelEnrichment)}
   }
-  if(!signal?.aborted)onProgress?.({flight_candidates:flights,flight_details_prepared:ready,
+  if(!signal?.aborted)onProgress?.({flight_candidates:visibleFlights(flights),flight_details_prepared:ready,
+   strict_air_door_connection:strictAir,
    flight_search_status:air?.status||'provider_unavailable',flight_search_incomplete:air?.searchIncomplete===true});
   return {air,flights,ready};
  })();
- // Strict door-connection policy (2026-11-29 retest): an air variant without
- // a verified ground connection at BOTH ends — door→airport arrival by the
- // check-in deadline and a verified landing→door egress — is not displayed.
- const applyDoorConnectionPolicy=flights=>{
-  const kept=flights.filter(f=>f?.itinerary?.completeDoorToDoor===true);
-  return {kept,dropped:flights.length-kept.length};
- };
  const [{air,flights,ready},groundResult,surfaceResult]=await Promise.all([
   airWork,
   includeGroundDiscovery&&km>=30?bounded(groundWork,20000,groundFallback):Promise.resolve({status:'disabled',operators:[]}),
@@ -103,13 +107,12 @@ export async function searchMixedIndicativeOptions(env,{
  clearTimeout(groundTimer);groundAbort.abort();
  signal?.removeEventListener('abort',cancel);
  const ground=groundResult||groundFallback();
- const strictAir=strictAirDoorConnection===true;
- const airPresentation=strictAir?applyDoorConnectionPolicy(flights):{kept:flights,dropped:0};
- const shownFlights=airPresentation.kept;
+ const shownFlights=visibleFlights(flights);
  return {
   planning_scope:'indicative_multimodal',seat_confirmation_required:false,
   ...(strictAir?{strict_air_door_connection:true,
-   flights_without_door_connection:airPresentation.dropped}:{}),
+   flights_without_door_connection:flights.length-shownFlights.length}:{}),
+  flight_candidates:shownFlights,flight_details_prepared:ready,
   flight_search_status:air?.status||'provider_unavailable',
   flight_dates_checked:Array.isArray(air?.datesChecked)?air.datesChecked:[],
   flight_airport_candidates:air?.airportCandidates||null,
@@ -118,7 +121,7 @@ export async function searchMixedIndicativeOptions(env,{
   flight_source_cache_used:air?.fromCachedProviderResults===true,
   flight_provider_queries:Number(air?.providerSearchCount)||0,
   flight_candidates_received:Array.isArray(air?.candidates)?air.candidates.length:0,
-  ...(shownFlights.length?{flight_candidates:shownFlights,flight_details_prepared:ready}:{}),
+
   ...groundFields(ground),...surfaceResult
  };
 }

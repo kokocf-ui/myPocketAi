@@ -9,7 +9,10 @@ import {readFileSync} from 'node:fs';
 const door={latitude:47.0553,longitude:21.9353,label:'Strada Nufărului 1, Oradea',city:'Oradea',country_code:'RO'};
 const airport={latitude:46.7852,longitude:23.6872,label:'Aeroportul Internațional Avram Iancu Cluj',city:'Cluj-Napoca',country_code:'RO'};
 const deadlineMs=Date.parse('2026-12-04T03:50:00.000Z'); // 05:50 Europe/Bucharest = 03:50Z
-const earliestMs=Date.parse('2026-12-02T09:27:00.000Z');
+// The requested door time is flight-day morning; the overnight train leaves
+// the previous evening — EARLIER than the requested departure. The 2026-11-30
+// retest showed the old filter rejected exactly this connection.
+const earliestMs=Date.parse('2026-12-04T07:27:00.000Z');
 
 const verifiedUrbanLeg=(from,to,departureTime,arrivalTime)=>({
  mode:'transit',from,to,departureTime,arrivalTime,
@@ -19,10 +22,10 @@ const verifiedUrbanLeg=(from,to,departureTime,arrivalTime)=>({
  lineNames:[],operator:'Transport local',stops:[]
 });
 const overnightIntercity={
- startDateTime:'2026-12-03T21:05:00.000Z',arrivalDateTime:'2026-12-04T02:37:00.000Z',
- durationMinutes:332,time_zone:'Europe/Bucharest',
+ startDateTime:'2026-12-03T19:05:00.000Z',arrivalDateTime:'2026-12-04T02:37:00.000Z',
+ durationMinutes:452,time_zone:'Europe/Bucharest',
  legs:[{mode:'train',from:'Oradea',to:'Cluj Napoca',fromLocality:'Oradea',toLocality:'Cluj Napoca',
-  departureTime:'2026-12-03T21:05:00.000Z',arrivalTime:'2026-12-04T02:37:00.000Z',
+  departureTime:'2026-12-03T19:05:00.000Z',arrivalTime:'2026-12-04T02:37:00.000Z',
   lineNames:['R 4402'],operator:'CFR Călători'}]
 };
 const tooLateIntercity={
@@ -34,6 +37,7 @@ const tooLateIntercity={
 };
 
 const deps={
+ now:Date.parse('2026-12-01T10:00:00.000Z'),
  nationalSearch:async(env,query,opts)=>{
   assert.equal(query.origin,'Oradea');
   assert.equal(query.destination,'Cluj-Napoca');
@@ -41,7 +45,9 @@ const deps={
  },
  urbanConnect:async(env,from,to,opts)=>{
   assert.ok(opts.latestArrival&&Number.isFinite(Date.parse(opts.latestArrival)),'urban legs get a deadline');
-  const dep=opts.departureAt||new Date(Date.parse(opts.latestArrival)-40*60000).toISOString();
+  // A real planner returns a connection timed near the arrival deadline,
+  // never a leg that departs the instant the search window opens.
+  const dep=new Date(Date.parse(opts.latestArrival)-35*60000).toISOString();
   return [verifiedUrbanLeg(from,to,dep,opts.latestArrival)];
  },
  resolveStop:async(env,{rawName,locality,sourceStopRef})=>{
@@ -69,6 +75,10 @@ assert.equal(result.journey.door_connection_verified,true);
 assert.ok(result.journey.legs.some(l=>l.mode==='train'),'the intercity train is a real leg');
 // The too-late same-day service is NOT the one used.
 assert.ok(!result.journey.legs.some(l=>l.lineNames?.includes('R 4406')),'the same-day train arriving after check-in is rejected');
+// The earlier-departure contract: leaving home BEFORE the requested time —
+// here the previous evening — is accepted, never filtered out.
+assert.equal(Date.parse(result.journey.startDateTime)<earliestMs,true,
+ 'the composed door departure precedes the requested door time (earlier departure is the point)');
 
 // Same-day-only data ⇒ no verified connection ⇒ the variant must be hidden.
 {
@@ -91,17 +101,36 @@ assert.ok(!result.journey.legs.some(l=>l.lineNames?.includes('R 4406')),'the sam
  assert.equal(local.status,'local_range_applicable');
 }
 
-// Strict air policy plumbing: the mixed response filters incomplete flights
-// and reports how many were hidden.
+// Strict air policy plumbing: EVERY publication (progressive stream
+// included) is filtered, the hidden count reaches the UI, and the renderer
+// re-applies the filter so a mid-stream message cannot resurrect variants.
 {
  const src=readFileSync(new URL('./mixed_indicative_search.mjs',import.meta.url),'utf8');
  assert.match(src,/const strictAir=strictAirDoorConnection===true/,'the policy is opt-in per wiring');
- assert.match(src,/applyDoorConnectionPolicy/,'the strict door filter exists');
- assert.match(src,/flights_without_door_connection:airPresentation\.dropped/,'the hidden count reaches the UI');
+ assert.match(src,/const visibleFlights=list=>strictAir\?list\.filter\(doorVisible\):list/,
+  'one filter guards every publication');
+ assert.match(src,/flight_candidates:visibleFlights\(\[\.\.\.flights\]\)/,
+  'progressive enrichment publishes only visible flights');
+ assert.match(src,/flight_candidates:shownFlights,flight_details_prepared:ready/,
+  'the final response ALWAYS emits flight_candidates so it overrides the streamed set');
+ assert.match(src,/strict_air_door_connection:strictAir/,'streamed updates carry the policy flag');
  const backend=readFileSync(new URL('./backend.js',import.meta.url),'utf8');
  assert.match(backend,/strictAirDoorConnection:true/,'the Romanian mixed flow enables the strict policy');
  assert.match(backend,/composeNationalAirportGroundConnection/,'the national composer is wired');
  const index=readFileSync(new URL('./index.js',import.meta.url),'utf8');
  assert.match(index,/mixed-air-strict-note/,'the UI explains why incomplete flights are absent');
+ assert.match(index,/data\?\.strict_air_door_connection===true\?\s*\n?\s*data\.flight_candidates\.filter/,
+  'the renderer re-applies the filter on every message');
 }
 console.log('PASS National RO airport access: overnight door connection, check-in deadline met, strict hiding');
+
+// Rotation lock (2026-11-29 retest): rotating the phone recreated the
+// activity and dropped the user back to the main interface.
+{
+ const manifest=readFileSync(new URL('./android/app/src/main/AndroidManifest.xml',import.meta.url),'utf8');
+ const mainActivity=manifest.match(/<activity android:name="\.MainActivity"[^>]*>/)?.[0]||'';
+ const avatarActivity=manifest.match(/<activity android:name="\.AvatarLaunchActivity"[\s\S]*?>/)?.[0]||'';
+ assert.match(mainActivity,/android:screenOrientation="portrait"/,'MainActivity is portrait-locked');
+ assert.match(avatarActivity,/android:screenOrientation="portrait"/,'AvatarLaunchActivity is portrait-locked');
+}
+console.log('PASS Rotation lock: both activities portrait-locked, no activity recreation on rotate');

@@ -22267,7 +22267,15 @@ function renderMixedUnifiedResults(data,choice){
  const surfaceOptions=Array.isArray(data?.scheduled_surface_options)?data.scheduled_surface_options:[];
  const supplied=Array.isArray(data?.transit)?data.transit:[];
  const seenSurface=new Set(supplied.map(j=>j.openSurfaceCandidateId).filter(Boolean));
- const flights=Array.isArray(data?.flight_candidates)?data.flight_candidates:[];
+ // The strict door-connection policy is enforced in the backend response AND
+ // here at render time: a progressive stream message sent before the final
+ // filtered response must never resurrect unverified air variants (2026-11-29
+ // retest: the flight cards still appeared). The flag arrives on every
+ // streamed update, so the filter holds from the very first message.
+ const flights=Array.isArray(data?.flight_candidates)?
+  (data?.strict_air_door_connection===true?
+   data.flight_candidates.filter(f=>f?.itinerary?.completeDoorToDoor===true):
+   data.flight_candidates):[];
  // Complete door-to-door air+ground itineraries join the unified top options;
  // the remaining incomplete candidates stay in the flights section below.
  const promotedAir=promoteCompleteMixedAirOptions(flights);

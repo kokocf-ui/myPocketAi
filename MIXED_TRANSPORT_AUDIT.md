@@ -71,3 +71,16 @@ backend (branch RO național `planRomanianNationalJourney`/Bilo + `enrichRomania
 - `tests_assistant_file_export.mjs` (nou): butoane .txt/.pdf doar la cereri de fișiere; PDF
   generat on-device valid (xref exact, transliterare ă/ș/ț, paginare).
 - Matrice: backend gate + APK gate complet verzi.
+
+## Supliment 30.11.2026 (retest education-test-46264793766 — „la avioane nu s-a rezolvat")
+Cauze găsite în compozitorul național și în fluxul progresiv:
+1. Filtrul compozitorului respingea plecările de cu o seară înainte (`departure<earliestMs`,
+   `arrival<earliestMs`) — exact varianta cerută de contractul „plecare mai devreme de acasă".
+   Acum singurele constrângeri sunt „nu în trecut" (departure ≥ now) și „sosire ≤ deadline check-in".
+2. Ziua precedentă se căuta doar când fereastra >10 h — acum se caută întotdeauna ambele zile.
+3. Legătura de la ușă spre stație era ancorată la ora cerută — acum ancorată la „acum".
+4. Fluxul progresiv publica `flight_candidates` NEFILTRATE (varianta finală filtrată nu le putea
+   elimina din UI). Acum filtrul strict se aplică la FIECARE publicație + flag-ul
+   `strict_air_door_connection` călătorește pe fiecare mesaj + randarea re-aplică filtrul.
+Blocare rotire: MainActivity + AvatarLaunchActivity → `screenOrientation="portrait"`
+(rotirea recrea activitatea și arunca utilizatorul în interfața principală).

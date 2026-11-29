@@ -68,7 +68,10 @@ export async function composeNationalAirportGroundConnection(env,{
  door,airport,earliestMs,deadlineMs,lang='ro',maxCandidates=4
 }={},deps={}){
  if(!point(door)||!point(airport))return {status:'points_unavailable',journey:null};
- if(!Number.isFinite(earliestMs)||!Number.isFinite(deadlineMs)||deadlineMs<=earliestMs)
+ // The requested door time no longer bounds the window: an earlier — even
+ // previous-evening — departure is the contract. Only a check-in deadline
+ // already in the past is genuinely unsearchable.
+ if(!Number.isFinite(deadlineMs)||deadlineMs<=(Number.isFinite(deps.now)?deps.now:Date.now()))
   return {status:'window_invalid',journey:null};
  const fetchImpl=deps.fetchImpl||fetch;
  const nationalSearch=deps.nationalSearch||planRomanianNationalJourney;
@@ -81,21 +84,26 @@ export async function composeNationalAirportGroundConnection(env,{
  if(!doorCity||!airportCity)return {status:'city_unavailable',journey:null,doorCity,airportCity};
  if(fold(doorCity)===fold(airportCity))
   return {status:'local_range_applicable',journey:null,doorCity,airportCity};
- // The deadline day and, for the overnight reach, the previous day.
+ // The deadline day AND always the previous day: a real overnight departure
+ // (train/coach the evening before) is the connection the 2026-11-29 retest
+ // demands for early flights, regardless of how far ahead the request is.
  const deadlineDate=bucharestTravelDate(new Date(deadlineMs).toISOString());
  const previousDate=bucharestTravelDate(new Date(deadlineMs-24*3600000).toISOString());
- const dates=deadlineMs-earliestMs>=10*3600000&&previousDate!==deadlineDate?
-  [deadlineDate,previousDate]:[deadlineDate];
+ const dates=previousDate!==deadlineDate?[deadlineDate,previousDate]:[deadlineDate];
  const searches=await Promise.allSettled(dates.map(date=>
   nationalSearch(env,{origin:doorCity,destination:airportCity},{date,vehicle:'all',limit:12})));
  const candidates=[];
  const seen=new Set();
+ // The earlier-departure contract: the traveler explicitly accepts leaving
+ // home EARLIER than requested — even the previous evening — so the only
+ // hard constraints are "not in the past" and "at the airport by check-in".
+ const nowMs=Number.isFinite(deps.now)?deps.now:Date.now();
  for(const result of searches){
   if(result.status!=='fulfilled')continue;
   for(const journey of Array.isArray(result.value?.journeys)?result.value.journeys:[]){
    const arrival=Date.parse(journey?.arrivalDateTime),departure=Date.parse(journey?.startDateTime);
    if(!Number.isFinite(arrival)||!Number.isFinite(departure))continue;
-   if(arrival>deadlineMs||arrival<earliestMs||departure<earliestMs-2*60000)continue;
+   if(arrival>deadlineMs||departure<nowMs-2*60000)continue;
    const key=fold(journey.startDateTime)+'|'+fold(journey.arrivalDateTime);
    if(seen.has(key))continue;
    seen.add(key);candidates.push(journey);
@@ -114,9 +122,11 @@ export async function composeNationalAirportGroundConnection(env,{
   const intercityDeparture=Date.parse(firstLeg.departureTime);
   const intercityArrival=Date.parse(lastLeg.arrivalTime);
   if(!Number.isFinite(intercityDeparture)||!Number.isFinite(intercityArrival))continue;
-  // Door → departure stop, verified urban planning only.
+  // Door → departure stop, verified urban planning only. The door leg may
+  // start as early as "now" — the earlier-departure contract never anchors
+  // it to the requested door time.
   const pre=await urbanConnect(env,door,boardingPt,{
-   departureAt:new Date(earliestMs).toISOString(),
+   departureAt:new Date(nowMs).toISOString(),
    latestArrival:new Date(intercityDeparture-5*60000).toISOString(),lang,fetchImpl});
   if(!strictlyVerified(verifiedLegs(pre)))continue;
   // Arrival stop → airport, verified urban planning only.
