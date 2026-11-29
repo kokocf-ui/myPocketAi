@@ -9,9 +9,9 @@ assert.ok(HG_THEME_DATA.length>=30,'Enough subject-specific theory anchors');
 const draft={...HG_LOCAL_GUIDES};
 const originals=Object.fromEntries(Object.entries(HG_LOCAL_GUIDES).map(([k,v])=>[k,JSON.stringify(v)]));
 const coverage=expandHgLessonGuides(HG_SCHOOL_PLANS,draft);
-assert.equal(coverage.generated,804,'Only the 804 chapters without existing original guides are expanded (incl. Moldova V-XII and France CM1-terminale)');
+assert.equal(coverage.generated,975,'Only the 975 chapters without existing original guides are expanded (incl. Moldova V-XII, France CM1-terminale, Italy P3-S5)');
 let total=0;
-for(const country of ['RO','GB-ENG','MD','FR'])for(const subject of ['history','geography']){
+for(const country of ['RO','GB-ENG','MD','FR','IT'])for(const subject of ['history','geography']){
  for(const [year,rows] of Object.entries(HG_SCHOOL_PLANS[country][subject])){
   assert.ok(rows.length>=9,country+' '+subject+' '+year+' should have at least nine chapters');
   for(const row of rows){
@@ -24,7 +24,7 @@ for(const country of ['RO','GB-ENG','MD','FR'])for(const subject of ['history','
   }
  }
 }
-assert.equal(total,819,'All 819 school-year topics tested');
+assert.equal(total,990,'All 990 school-year topics tested');
 for(const [id,raw] of Object.entries(originals))assert.equal(JSON.stringify(draft[id]),raw,id+' original guide retained');
 const roman=buildHgThemeGuide(['ro5-romans','Roma antică, geto-dacii și romanizarea','Rome, Dacians and romanisation',''], 'history','5','RO');
 assert.match(roman.map(x=>x[2]).join(' '),/Traian|Dacia/);
@@ -40,4 +40,4 @@ assert.match(source,/const HG_THEME_DATA=/);
 // Full approved Physics lesson banks add authored offline texts to the HTML.
 // Keep an explicit size budget rather than incorrectly treating the richer curriculum as missing.
 assert.ok(html.length<8000000,'Offline Education HTML exceeds 8 MB curriculum payload budget: '+html.length);
-console.log('PASS: 819 history/geography study topics; 804 newly expanded offline lessons, no title duplicates, lightweight UI');
+console.log('PASS: 990 history/geography study topics; 975 newly expanded offline lessons, no title duplicates, lightweight UI');

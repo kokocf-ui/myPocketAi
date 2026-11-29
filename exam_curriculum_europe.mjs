@@ -680,7 +680,7 @@ export const EXAM_SPECS=[
     "ro": "Esame di Stato – fine primo ciclo",
     "en": "Italian first-cycle State exam",
     "grades": [
-      "3 Secondaria I"
+      "M3"
     ],
     "subjects": [
       "italian",
@@ -697,7 +697,7 @@ export const EXAM_SPECS=[
     "ro": "Esame di maturità – secondo ciclo",
     "en": "Italian second-cycle State exam",
     "grades": [
-      "5 Superiore"
+      "S5"
     ],
     "subjects": [
       "italian",

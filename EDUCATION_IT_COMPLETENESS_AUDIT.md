@@ -1,0 +1,83 @@
+# Audit completitudine educație — Italia (IT)
+
+Dată: 29.11.2026. Obiectiv: materia pentru Italia, completă la același standard
+cu România, Anglia, Republica Moldova și Franța — „după programă, manuale, clase specifice țării”.
+
+## Inventar înainte de intervenție
+
+| Materie | Stare înainte | Verdict |
+|---|---|---|
+| Matematică | track complet Primaria 1–5, Secondaria I 1–3, Secondaria II 1–5 + Laurea (Batch 3, 2026-11-23), surse Indicazioni Nazionali | completă |
+| Examene | esame-primo + maturita + universitate existau, dar cu chei-literal „3 Secondaria I”/„5 Superiore” care nu se potriveau niciodată cu ID-urile reale de an (M3/S5) | chei reparate |
+| Literatură | verificată Primaria 1–5 + Secondaria I 1–3 (sursă D.M. 221/2025 normattiva); Secondaria II neverificată onest | păstrată + gol documentat |
+| Istorie/Geografie | doar capitolul general (13 unități generice), zero clase specifice, fără sursă | gol → construit |
+
+## Surse oficiale verificate (extrase din documente, nu presupuse)
+
+- **Primul ciclu** — Indicazioni nazionali per il curricolo, **D.M. 9 dicembre 2025 n. 221**
+  (G.U. Serie generale n. 21 del 27.01.2026, normattiva 26G00021):
+  - Primaria: „l'insegnamento della storia vera e propria inizia il III anno”; P1–P2 =
+    familiarizare cu dimensiunea timpului (succesiune, contemporaneitate, durată).
+    Obiective „al termine della classe terza” (profunditatea timpului, primele culturi,
+    civilizațiile mediteraneene și Vicinul Orient). Obiective „al termine della classe
+    quinta” (fapte istorice italiene/europene, **codificarea lui Giustiniano**,
+    **expansiunea islamică**, hărți geostorice cu date).
+    Geografie: clasa III — lectură hărți cu legendă la scară locală/italiană, geografia
+    fizică italiană, peisaj/teritoriu, Italia în Europa/Mediterana; clasa V — cartografie
+    pe planisfere/hărți regionale, geografia fizică europeană și mondială, puncte
+    forte/de slăbiciune ale teritoriului.
+  - Secondaria I: competențe + obiective „al termine della classe terza” (nexuri interne,
+    specificitate vs actualitate, hărți geostorice; orientare cu hărți digitale/busole/
+    coordinare; transcalaritate; cartografie istorică și tematică; organizare teritorială).
+  - Fazele de aplicare (circolare 2026): clasa I primar + primul an de secondaria I urmează
+    IN 2025 din 2026/27; celelalte cohorte rămân pe IN 2012 (D.M. 254/2012) până la
+    schimbarea treptată — nota onestă păstrată în module.
+- **Licee** — **D.M. 7 ottobre 2010 n. 211**, profilo unico „Storia e Geografia”
+  (indire.it, PDF integral verificat):
+  - Storia primo biennio (S1–S2): civiltà antiche e altomedievale — Vicinul Orient,
+    civiltà giudaica, Grecia, Roma, Cristianesimo, Europa romano-barbarică, societate/
+    economie altomedievală, Biserica, nașterea Islamului, Impero e regni, particolarismo
+    signorile e feudale + reflecția asupra fontelor (arheologie, epigrafie, paleografie).
+  - Storia secondo biennio (S3–S4): formarea Europei, XI secol → pragurile 1900 (rinascita
+    XI, puteri universale, comuni/monarchie, scoperte geografice, criza unității religioase,
+    state moderne și absolutism, revoluțiile Sei-Settecento, Napoleone, Risorgimento,
+    state-națiune, chestiunea socială, imperialism, dezvoltarea statului italian).
+  - Storia quinto anno (S5): epoca contemporană — societatea de masă, era Giolitti, WWI,
+    revoluțiile ruse, fascism, criza '29, nazism, Shoah și genocidurile secolului XX, WWII,
+    războiul rece/ONU/SUA/URSS, Italia fascism→Rezistență→democrație republicană, UE,
+    decolonizare, ascensiunea Chinei și Indiei, informatizare și globalizare.
+  - Geografia: **doar primo biennio** (pianeta contemporaneo tematic+regional; paesaggio,
+    urbanizzazione, globalizzazione, diversità culturali, migrazioni, demografia,
+    economie-teritoriu; cartografie→GPS, indicatori statistici) — în trienniul liceal
+    geografia nu e disciplină → S3–S5 rămân onest general-learning.
+  - Notă de fazare: noile Indicazioni pentru licee sunt doar schemă de decret (CSPI
+    iulie 2026, Cons. Stato n. 2070 din 20.11.2026) — **în 2026/27 rămâne în vigoare
+    D.M. 211/2010**; nu atribuim reforma nefinalizată.
+
+## Construit
+
+1. `education_grade_lessons_it.mjs` — 171 capitole bilingve EN/RO (9 per clasă):
+   Istorie P3,P4,P5,M1,M2,M3,S1,S2,S3,S4,S5 (11 clase) + Geografie P3,P4,P5,M1,M2,M3,S1,S2
+   (8 clase), fiecare cu focus didactic; înregistrate în HG_SCHOOL_PLANS['IT'] + surse
+   per clasă în HG_SCHOOL_SOURCES (normattiva D.M. 221/2025 pentru primul ciclu; indire
+   D.M. 211/2010 pentru licee).
+2. Istorie/geografie IT: `official-framework` pentru clasele acoperite; P1–P2 (istoria
+   propriu-zisă începe în clasa a III-a per IN 2025) și geografia S3–S5 rămân onest
+   `general-learning`.
+3. Examene IT: cheile reparate la ID-urile reale de an — esame-primo pe „M3”,
+   maturita pe „S5” (înainte nu se potriveau niciodată în picker).
+4. Ghiduri de studiu offline: regenerate (975 generate, 0 nepotrivite, fără duplicate).
+5. Raportul de acoperire regenerat; matricea: 169 verified-framework / 648
+   grade-content unverified / 6603 general (creșterea de la IT istorie+geografie).
+
+## Ce NU s-a atins (onestitate, la fel ca la celelalte țări)
+
+- Literatura IT pentru Secondaria II 1–5 rămâne neverificată explicit (marcajele oneste
+  rămân; verifcarea ar cere D.M. 211/2010 allegato „Italiano” + traseele per liceo).
+- Științele IT rămân la standardul global all-50 (advisory onest; IN 2025 citează deja
+  competențele integrate de științe; fizica ca disciplină separată în liceu depinde de
+  traseu) — nu se pretinde altceva.
+- Ordinea anuală (manuali): unde programa națională nu impune distribuția pe ani
+  (triennii, biennii), notele precizează că distribuția e decisă de școală și că secvența
+  cronologică e convențională de manuale.
+- Fără APK până la finalizarea țării, la cererea utilizatorului.

@@ -3,6 +3,7 @@ import {RO_GRADE_LESSONS} from './education_grade_lessons_ro.mjs';
 import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
 import {MD_GRADE_LESSONS} from './education_grade_lessons_md.mjs';
 import {FR_GRADE_LESSONS} from './education_grade_lessons_fr.mjs';
+import {IT_GRADE_LESSONS} from './education_grade_lessons_it.mjs';
 // Explicit country and grade mapping; only marked official where curriculum source is verified.
 export const EDUCATION_SCHOOL_YEARS={
  RO:{
@@ -819,6 +820,14 @@ export const HG_SCHOOL_SOURCES={
     '1re':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
     'terminale':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf'}}
  },
+ 'IT':{
+  history:{grades:['P3','P4','P5','M1','M2','M3','S1','S2','S3','S4','S5'],
+   source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto',
+   gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S3':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S4':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S5':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}},
+  geography:{grades:['P3','P4','P5','M1','M2','M3','S1','S2'],
+   source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto',
+   gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}}
+ },
  'GB-ENG':{
   history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
    source:'https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study',
@@ -961,7 +970,7 @@ for(const [subject,years] of Object.entries(ENGLAND_YEAR_STUDY_MODULES)){
 // Add grade-specific subject lessons while retaining established chapter IDs and
 // manually authored core lessons. The mapping is a pedagogical sequence and is
 // never represented as the official mandated order for each year.
-for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LESSONS],['MD',MD_GRADE_LESSONS],['FR',FR_GRADE_LESSONS]]){
+for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LESSONS],['MD',MD_GRADE_LESSONS],['FR',FR_GRADE_LESSONS],['IT',IT_GRADE_LESSONS]]){
  for(const [subject,years] of Object.entries(packs)){
   for(const [grade,rows] of Object.entries(years)){
    HG_SCHOOL_PLANS[country]=HG_SCHOOL_PLANS[country]||{};
@@ -970,7 +979,7 @@ for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LE
    rows.forEach((entry,i)=>{
     const [one,two,focus]=entry;
     const ro=country==='RO'?one:two,en=country==='RO'?two:one;
-    const id=(country==='RO'?'ro':country==='MD'?'md':country==='FR'?'fr':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
+    const id=(country==='RO'?'ro':country==='MD'?'md':country==='FR'?'fr':country==='IT'?'it':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
     if(list.some(e=>e[0]===id||e[1]===ro||e[2]===en))return;
     const query=focus.trim()+' '+(subject==='history'?
       'Învățare: cronologie, terminologie, izvoare autentice, exemplu datat și exercițiu de argumentare.':

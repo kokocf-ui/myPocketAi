@@ -67,6 +67,31 @@ assert.equal(fr2nde.status,'official-framework');
 assert.ok(fr2nde.chapters.some(x=>/popularea Pământului/i.test(x.ro)),'FR 2nde history anchors on the peuplement theme');
 assert.ok(hgSchoolChapters('FR','history','beginner','CP').status==='general-learning',
  'FR CP has no separate history discipline (questionner le monde) - honesty kept');
+// Italy: first cycle per Indicazioni nazionali D.M. 221/2025 (G.U. 27.01.2026),
+// licei per D.M. 211/2010 profilo unico (in force 2026/27).
+const itP3=hgSchoolChapters('IT','history','lower','P3');
+assert.equal(itP3.status,'official-framework','IT class III history follows the IN (D.M. 221/2025) objectives');
+assert.ok(itP3.chapters.some(x=>/Profunditatea timpului|Omul pe Pământ|Vicinului Orient/i.test(x.ro)),
+ 'IT P3 anchors on deep time, first humans and Mediterranean civilizations');
+assert.ok(itP3.source.includes('normattiva.it'),'IT first cycle cites the D.M. 221/2025 normattiva text');
+const itP4=hgSchoolChapters('IT','history','lower','P4');
+assert.ok(itP4.chapters.some(x=>/Giustiniano/i.test(x.ro)),'IT P4 keeps the D.M. 221/2025 Justinian codification item');
+const itM1=hgSchoolChapters('IT','history','lower','M1');
+assert.equal(itM1.status,'official-framework','IT secondaria I follows the IN 2025 triennium objectives');
+const itS5=hgSchoolChapters('IT','history','medium','S5');
+assert.ok(itS5.source.includes('licei2010'),'IT liceo quinto anno cites D.M. 211/2010');
+assert.ok(itS5.chapters.some(x=>/Războiului Rece|Shoah/i.test(x.ro)),'IT S5 keeps the official contemporary-age nuclei');
+const itS1g=hgSchoolChapters('IT','geography','medium','S1');
+assert.equal(itS1g.status,'official-framework','IT liceo primo biennio geography follows D.M. 211/2010');
+assert.ok(itS1g.chapters.some(x=>/Globalizarea|Peisajul|Urbanizarea/i.test(x.ro)),'IT S1-S2 geography keeps the official biennio themes');
+assert.equal(hgSchoolChapters('IT','geography','medium','S3').status,'general-learning',
+ 'Geography is not a liceo triennio discipline - S3-S5 stay honest general-learning');
+assert.equal(hgSchoolChapters('IT','history','lower','P1').status==='general-learning',true,
+ 'Storia as a subject starts in class III per IN 2025 - P1-P2 stay honest');
+import {examByGrade} from './exam_curriculum_europe.mjs';
+assert.ok(examByGrade('IT','M3').some(x=>x.id==='esame-primo'),'IT exam keys use real school-year ids: M3');
+assert.ok(examByGrade('IT','S5').some(x=>x.id==='maturita'),'IT exam keys use real school-year ids: S5');
+assert.equal(examByGrade('IT','P5').length,0,'No invented exam for P5');
 for(const [country,subjects] of Object.entries(HG_SCHOOL_PLANS))for(const [subject,grades] of Object.entries(subjects))for(const [grade,chapters] of Object.entries(grades)){
  assert.ok(chapters.length>=1,country+'/'+subject+'/'+grade+': no chapters');
  assert.ok(chapters.every(x=>x.length>=4&&x[3].length>45),country+'/'+subject+'/'+grade+': missing detail');
