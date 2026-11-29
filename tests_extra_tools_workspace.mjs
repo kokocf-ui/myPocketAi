@@ -20,7 +20,7 @@ assert.equal(pure.stats([2,4,8,10]).sum,24);
 assert.equal(pure.stats([4,3,2]).median,3);
 
 const missing=['native','foreign','french','german','polish','portuguese','italian','spanish','dutch','art','music','oral'];
-assert.equal(EXAM_SUBJECTS.length,24,'Exam subject catalogue remains intact');
+assert.equal(EXAM_SUBJECTS.length,25,'Exam subject catalogue remains intact');
 for(const item of EXAM_SUBJECTS){
  const questions=EXAM_LOCAL_BANK[item.id];
  assert.ok(Array.isArray(questions)&&questions.length>=4,'Local practice absent for '+item.id);

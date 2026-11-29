@@ -95,7 +95,7 @@ export function evaDialogueSystem(language='ro',act='banter'){
   :act==='courtesy'
   ?(isRo?' Mulțumirea sau despărțirea cere o singură replică scurtă, variată; fără teme din discuțiile trecute.':' Thanks and farewells deserve one short, varied reply without bringing back old subjects.')
   :act==='feedback'
-  ?(isRo?' Dacă ți se cere să fii mai naturală, arată asta în răspuns în loc să explici teoria comunicării.':' If asked to sound more natural, demonstrate that rather than lecturing about rhetoric.')
+  ?(isRo?' Dacă ți se cere să fii mai naturală, mai isteață, mai inteligentă, mai bună sau altfel îmbunătățită, arată asta în răspuns în loc să explici teoria comunicării; nu inventa lecții, definiții sau subiecte noi, și pune cel mult o singură întrebare concentrată despre ce anume să îmbunătățești.':' If asked to sound more natural, smarter, better or otherwise improved, demonstrate that in the reply instead of lecturing about rhetoric; never invent lessons, definitions or new subjects, and ask at most one focused question about what to improve.')
   :'';
  return base+tone+' ' +assistantUnderstandingInstruction()+' '+assistantIdentityInstruction();
 }

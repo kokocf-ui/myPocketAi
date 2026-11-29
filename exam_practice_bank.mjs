@@ -1,6 +1,12 @@
 import {EXAM_REMAINING_BANK} from './exam_bank_remaining.mjs';
 // Original exam practice bank; NOT official test papers, official grading or copyrighted exam content.
-export const EXAM_LOCAL_BANK={
+export const EXAM_LOCAL_BANK={astronomy:[
+ {id:"astronomy-1",prompt:"Care este diferența esențială dintre o pitică albă și o stea din secvența principală?",choices:["Pitica albă nu mai produce energie prin fuziune; doar își răcește nucleul","Pitica albă fuzionează heliu, iar secvența principală hidrogen","Ambele fuzionează hidrogen în același ritm","Steaua din secvența principală nu are nucleu compact"],correct:0,explanation:"O pitică albă este reziduu stelar fără fuziune: își pierde doar căldura reziduală prin radiație, în timp ce o stea din secvența principală fuzionează hidrogen în heliu în nucleu."},
+ {id:"astronomy-2",prompt:"Ce stabilește legea lui Hubble pentru galaxiile îndepărtate?",choices:["Că galaxiile se rotesc mai repede la margine","Că luminozitatea scade cu pătratul distanței","Că viteza de recesiune crește proporțional cu distanța","Că galaxiile apropiate sunt mai albastre"],correct:2,explanation:"Legea lui Hubble: v = H₀·d; deplasarea spre roșu a spectrului crește cu distanța, evidență pentru universul în expansiune."},
+ {id:"astronomy-3",prompt:"Ce cauzează anotimpurile pe Pământ?",choices:["Distanța variabilă față de Lună","Înclinarea axei de rotație față de planul orbitei","Forma eliptică a orbitei","Schimbarea luminozității Soarelui"],correct:1,explanation:"Axa de rotație a Pământului este înclinată cu ~23,4°; de-a lungul orbitei, fiecare emisferă primește unghiuri diferite de insolație — distanța față de Soare nu este cauza principală."},
+ {id:"astronomy-4",prompt:"Ce măsoară magnitudinea aparentă a unui corp ceresc?",choices:["Masa corpului","Temperatura efectivă a fotosferei","Raza corpului","Luminozitatea observată de la Pământ"],correct:3,explanation:"Magnitudinea aparentă clasifică fluxul primit la Pământ pe o scală logaritmică, cu corpuri mai strălucitoare având valori mai mici; magnitudinea absolută normalizează distanța la 10 pc."},
+ {id:"astronomy-5",prompt:"Unde se formează în principal stelele cu masă mare?",choices:["În coroanele stelelor existente","În mediul intergalactic gol","În norii moleculari giganti din brațele spirale","În apropierea găurilor negre supermasive"],correct:2,explanation:"Stelele se formează prin colaps gravitațional al norilor moleculari giganti (H₂ și praf); ratele de formare sunt cele mai mari în brațele spirale ale galaxiilor."},
+],
   "math": [
     {
       "id": "math-1",

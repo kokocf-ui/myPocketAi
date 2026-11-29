@@ -1,0 +1,45 @@
+// The launch entrance must read as real mist/fog (ceață/fum), not bright
+// bubbles. avatar-enter.js now ports the public/avatar-v4.html vapor stamps:
+// pre-rendered soft sprites, low alpha, no radial-gradient bright cores.
+import { readFileSync } from 'node:fs';
+import assert from 'node:assert';
+
+const enter = readFileSync('android/app/src/main/assets/avatar-enter.js', 'utf8');
+const v4 = readFileSync('public/avatar-v4.html', 'utf8');
+
+// 1. Vapor stamps exist and match the v4 recipe (irregular soft blob, grain, no core).
+assert.match(enter, /function makeVaporStamp\(/, 'entrance mist must pre-render vapor stamps');
+for (const marker of ['const n=56,', 'Math.pow(cutoff,1.35)', '234*Math.max(0,grain)*falloff']) {
+  assert.ok(enter.includes(marker) && v4.includes(marker), `vapor stamp recipe shared with avatar-v4.html: ${marker}`);
+}
+for (const marker of ['38:29', '179:153', '244:224']) {
+  assert.ok(enter.includes(marker) && v4.includes(marker), `vapor tint shared with avatar-v4.html: ${marker}`);
+}
+
+// 2. No bright bubble rendering left: the old cyan cores and per-particle
+// radial gradients are gone; sprites are drawn with drawImage instead.
+assert.doesNotMatch(enter, /136,240,255/, 'no bright cyan bubble core may remain');
+assert.doesNotMatch(enter, /createRadialGradient/, 'no per-particle radial gradients (bubbles) may remain');
+assert.match(enter, /ctx\.drawImage\(vaporStamps\[p\.stamp\]/, 'particles render as soft vapor stamp sprites');
+
+// 3. Alpha stays in mist territory (never a glowing dot).
+const clamp = enter.match(/Math\.min\((\.[\d]+),p\.a\*density\*fadeLife\*cloud\)/);
+assert.ok(clamp && parseFloat(clamp[1]) <= 0.5, `sprite alpha clamped low (got ${clamp && clamp[1]})`);
+assert.match(enter, /a:\(\.13\+\.22\*rand\(\)\)\*dispersion/, 'base sprite alpha stays in the v4 mist range (.13-.35)');
+
+// 4. Mist scale: large soft sprites (up to ~28px base), not 1.4-6.1px bubbles.
+assert.doesNotMatch(enter, /size:1\.4\+rand\(\)\*4\.7/, 'old tiny bubble sizing removed');
+assert.match(enter, /\(4\+rand\(\)\*9\):\(13\+rand\(\)\*15\)/, 'v4 mist radius bands preserved');
+
+// 5. Lifecycle and centering kept: face-centered ring, reveal + visibility + finish.
+assert.match(enter, /const cx=width\*\.5,cy=height\*\.47/, 'Mist is centered on face, not chest');
+assert.match(enter, /PocketAvatarAPI\.setVisible\(true\)/, 'renderer visibility kept');
+assert.match(enter, /message\('ready'\)/, 'ready message kept');
+assert.match(enter, /window\.pocketLaunchFinish=/, 'finish hook kept');
+assert.match(enter, /mist\.style\.opacity='0'/, 'mist fades out at finish');
+
+// 6. Bounded particle budget (one canvas, cheap per frame).
+const count = enter.match(/for\(let i=0;i<(\d+);i\+\+\)\{\s*const cluster=/);
+assert.ok(count && parseInt(count[1], 10) <= 200, `particle count bounded (got ${count && count[1]})`);
+
+console.log('PASS Avatar entrance mist: v4 vapor stamps, no bright bubbles, lifecycle intact');

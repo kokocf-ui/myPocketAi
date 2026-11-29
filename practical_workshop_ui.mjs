@@ -122,7 +122,7 @@ function practicalWorkshopOpen(project=false){
   if(project)course.chapters.forEach(ch=>{const state=practicalWorkbookRead(ch.id);lines.push('','## '+ch.title,String(state.draft||practicalLabel('Lucrare lipsă','No work saved')),practicalWorkbookReviewed(ch.id)?practicalLabel('Autoevaluat','Self-reviewed'):practicalLabel('Neautoevaluat','Not self-reviewed'))});
   eduOpenPrint('save',{title:'Portofoliu_'+course.id+'_'+id,text:lines.join('\n')});
  };
- exports.append(practicalButton(practicalLabel('💾 Exportă lucrarea PDF','💾 Export work as PDF'),makeExport),practicalButton(practicalLabel('Șterge această ciornă','Delete this draft'),()=>{if(!window.confirm(practicalLabel('Ștergi numai această lucrare locală?','Delete only this local work?')))return;draft.value='';current={draft:'',seed:'',evidence:{},answer:'',reviewed:false};if(answerInput)answerInput.value='';checklist.querySelectorAll('input').forEach(x=>x.checked=false);save()}));
+ exports.append(practicalButton(practicalLabel('💾 Exportă lucrarea PDF','💾 Export work as PDF'),makeExport),practicalButton(practicalLabel('Șterge această ciornă','Delete this draft'),()=>pocketConfirm(practicalLabel('Ștergi numai această lucrare locală?','Delete only this local work?'),()=>{draft.value='';current={draft:'',seed:'',evidence:{},answer:'',reviewed:false};if(answerInput)answerInput.value='';checklist.querySelectorAll('input').forEach(x=>x.checked=false);save()})));
  paintStatus();practicalLabTranslation(root,'practical-workshop-'+course.id+'-'+id+'-'+pack.version);
  return dialog;
 }

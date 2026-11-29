@@ -300,7 +300,7 @@ const origFetch = globalThis.fetch;
         latitude: 46.7694,
         longitude: 23.5898
       },
-      transit_departure_at: '2026-11-29T07:00:00+02:00'
+      transit_departure_at: roDep(7,0)
     })
   }), {
     AI: { run: async () => ({ response: '' }) },
@@ -358,7 +358,7 @@ const origFetch = globalThis.fetch;
     {
       origin: { label: 'Biserica cu Lună, Piața Unirii 2, Oradea, Romania', city: 'Oradea', country_code: 'RO', latitude: 47.0545, longitude: 21.9289 },
       destination: { label: 'Crângași, Bucharest, Romania', city: 'București', country_code: 'RO', latitude: 44.4519, longitude: 26.0478 },
-      departureAt: '2026-11-29T03:04:00+02:00',
+      departureAt: roDep(3,4),
       includeFlights: false,
       includeGroundDiscovery: false
     },
@@ -435,7 +435,7 @@ const origFetch = globalThis.fetch;
     { label: 'Biserica cu Lună, Piața Unirii 2, Oradea', city: 'Oradea', country_code: 'RO', latitude: 47.0545, longitude: 21.9289 },
     { iata: 'OMR', label: 'Aeroportul Internațional Oradea', city: 'Oradea', country_code: 'RO', latitude: 47.0253, longitude: 21.9025 },
     4,
-    { departureAt: '2026-11-29T07:30:00+02:00' }
+    { departureAt: roDep(7,30) }
   );
   assert.ok(accessRes.journeys.length >= 1, 'Oradea -> OMR airport access must resolve a verified ground journey');
   assert.ok(accessRes.journeys[0].walkToFirstStop, 'Airport access journey must carry walkToFirstStop');
@@ -446,7 +446,7 @@ const origFetch = globalThis.fetch;
     { iata: 'OTP', label: 'Aeroportul Internațional Henri Coandă', city: 'Otopeni', country_code: 'RO', latitude: 44.5711, longitude: 26.085 },
     { label: 'Crângași, Bucharest, Romania', city: 'București', country_code: 'RO', latitude: 44.4519, longitude: 26.0478 },
     4,
-    { departureAt: '2026-11-29T11:10:00+02:00' }
+    { departureAt: roDep(11,10) }
   );
   assert.ok(egressRes.journeys.length >= 1, 'OTP -> Crângași (16.5 km) airport egress must resolve a verified ground journey');
   assert.ok(egressRes.journeys[0].legs.some(l => l.mode !== 'walking'), 'OTP -> Crângași must use transit rather than pure walking');
@@ -539,7 +539,7 @@ const origFetch = globalThis.fetch;
         latitude: 44.4519,
         longitude: 26.0478
       },
-      transit_departure_at: '2026-11-29T03:04:00+02:00'
+      transit_departure_at: roDep(3,4)
     })
   }), {
     AI: { run: async () => ({ response: '' }) },
@@ -1064,7 +1064,7 @@ const origFetch = globalThis.fetch;
         latitude: 44.4504,
         longitude: 26.0462
       },
-      transit_departure_at: '2026-11-30T05:00:00+02:00'
+      transit_departure_at: roDep(5,0)
     })
   }), {
     AI: { run: async () => ({ response: '' }) },
@@ -1231,8 +1231,8 @@ globalThis.fetch = origFetch;
 //     still walk+coach+walk (covered in tests_ro_door_to_door.mjs).
 // ---------------------------------------------------------------------------
 {
-  const depIso = '2026-11-29T07:05:00.000Z';
-  const arrIso = '2026-11-29T10:30:00.000Z';
+  const depIso = roDepUtc(7,5);
+  const arrIso = roDepUtc(10,30);
   const originPoint = { latitude: 47.0301, longitude: 21.9601, label: 'Strada Nufărului 1, Oradea', country_code: 'RO' };
   const destinationPoint = { latitude: 46.7699, longitude: 23.5876, label: 'Piața Unirii 2, Cluj-Napoca', country_code: 'RO' };
   const rawBilo = [{
@@ -1758,3 +1758,16 @@ globalThis.fetch = origFetch;
 globalThis.fetch = origFetch;
 console.log('PASS Romanian real-device screenshot regressions (Piața Unirii 1 Oradea, Strada Morii Sânmartin isolation, Cluj CTP final leg, Oradea->Bucharest rail/coach + OMR/OTP airport ground connections, Nufărului 1 Sântion isolation + apartment sub-numbers, București Nord Gr.A exonym fold, OSM way-platform urban fallback, domestic RO->RO flight budget/reachability/55-min boarding, complete air itinerary promotion, destination street fallback, two-field De la/Către editor with GPS departure, mid-tap IME change protection, country-aware address format hints)');
 
+
+// Worker-facing departures must always be future relative to the run clock:
+// hardcoded dates aged out on 2026-11-29 ("departure_time_out_of_range").
+// Hoisted function declaration; locked sections are untouched.
+function roDep(hour,minute){
+  const d=new Date(Date.now()+36*3600e3);
+  const ymd=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Bucharest',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
+  return ymd+'T'+String(hour).padStart(2,'0')+':'+String(minute).padStart(2,'0')+':00+02:00';
+}
+function roDepUtc(hour,minute){
+  const d=new Date(Date.now()+36*3600e3);
+  return d.toISOString().slice(0,10)+'T'+String(hour).padStart(2,'0')+':'+String(minute).padStart(2,'0')+':00.000Z';
+}

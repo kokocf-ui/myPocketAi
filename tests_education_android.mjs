@@ -73,6 +73,9 @@ const context={
  $:()=>null,
  state:{currentView:'module',currentModule:'learning'},
  pocketExitOpen:false,
+ // Declared once at index.js avatar bootstrap; the Back slice only needs
+ // its visibility check to answer false.
+ avatarOverlay:{classList:{contains:()=>false}},
  activeRouteMap:null,activeAnswerReader:null,
  pocketBackInsideModule:()=>{events.push('math-navigation');return true},
  pocketExitPrompt:()=>events.push('EXIT_QUESTION'),
@@ -87,7 +90,7 @@ assert.deepEqual(events,['paged','theory'],'Second Back closes theory catalogue,
 context.window.pocketAndroidBack();
 assert.deepEqual(events,['paged','theory','math-navigation'],'Third Back uses module navigation');
 const physics=fakeDialog('physics');
-context.document.querySelectorAll=()=>[physics];
+context.document.querySelectorAll=sel=>String(sel).includes('education-theory-dialog')?[physics]:[];
 context.window.pocketAndroidBack();
 assert.equal(events.at(-1),'physics','Other Education theory dialogs obey Back too');
 context.document.querySelectorAll=()=>[];
