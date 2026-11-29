@@ -1,10 +1,15 @@
 // Reuse single-source authored lessons as written practice. Admission and
 // university course examinations are deliberately separate contexts.
 export function examLessonPractice(host){
- const j={...examJourney},subject=j.subject==='romanian'?'literature':j.subject;
- if(j.country!=='RO'||!['literature','math','history','geography','computing','physics','chemistry','biology','astronomy'].includes(subject))return;
+ const j={...examJourney},subject=(j.subject==='romanian'||j.subject==='italian')?'literature':j.subject;
+ if(!['RO','IT'].includes(j.country)||!['literature','math','history','geography','computing','physics','chemistry','biology','astronomy'].includes(subject))return;
+ const italy=j.country==='IT'&&j.exam==='esame-primo'&&subject==='literature';
+ // Italy esame-primo: written practice from the authored M3 pack in Italian
+ // (Secondaria I literature year is verified in the IT framework). Maturita
+ // stays honest: no authored upper-secondary pack is claimed.
+ if(italy)return void italyPractice(host,j);
  const course=j.exam==='university-course',bac=j.exam==='bac',en8=j.exam==='en8';
- if(!course&&!bac&&!en8)return;
+ if(j.country!=='RO'||(!course&&!bac&&!en8))return;
  const stage=course?'advanced':bac?'medium':'lower';
  const grades=course?[String(j.grade)]:bac?['9','10','11','12']:['8'];
  const box=examEl('section','','exam-written-practice');box.style.cssText='margin:14px 0;padding:12px;border:1px solid #79acbd;border-radius:12px;min-width:0;';
@@ -64,4 +69,33 @@ export async function examExplainMistakes(questions,selections,host){
   const body=examEl('div',String(data.reply));body.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;';host.append(body);
  }catch{if(host.isConnected)status.textContent=examLabel('Asistentul nu este disponibil. Răspunsurile și explicațiile locale de mai sus rămân accesibile; poți reîncerca verificarea în fereastra de lucru.','Assistant unavailable. Local answers and explanations above remain accessible; retry assessment in the work area.');}
 }
-export const EXAM_LESSON_PRACTICE_SCRIPT=[['examLessonPractice',examLessonPractice],['examExplainMistakes',examExplainMistakes]].map(([n,f])=>'var '+n+'='+f.toString()+';').join('\n');
+export const EXAM_LESSON_PRACTICE_SCRIPT=[['examLessonPractice',examLessonPractice],['examExplainMistakes',examExplainMistakes],['italyPractice',italyPractice]].map(([n,f])=>'var '+n+'='+f.toString()+';').join('\n');
+
+// Italy esame-primo written practice: the authored M3 pack in Italian follows
+// the Indicazioni nazionali (D.M. 221/2025) competences for the end of the
+// first cycle. Original advisory practice, never an official paper.
+async function italyPractice(host,j){
+ const box=examEl('section','','exam-written-practice');box.style.cssText='margin:14px 0;padding:12px;border:1px solid #79acbd;border-radius:12px;min-width:0;';
+ box.append(examEl('h3',examLabel('✍️ Teste cu rezolvare scrisă','✍️ Written practice tests')),
+  examEl('p',examLabel('Teste originale în limba italiană, după competențele Indicațiilor naționale pentru finele primului ciclu (D.M. 221/2025). Scrie răspunsul tău înainte de a consulta reperul. Evaluare orientativă, nu barem oficial.','Original Italian-language tests following the Indicazioni nazionali competences for the end of the first cycle (D.M. 221/2025). Write your answer before viewing the reference. Advisory assessment, not official marking.')));
+ const status=examEl('p',examLabel('Se încarcă testele…','Loading practice…'));status.setAttribute('role','status');box.append(status);host.append(box);
+ const context=[j.country,j.exam,j.grade,j.subject,j.topic].join('|');
+ const active=()=>box.isConnected&&context===[examJourney.country,examJourney.exam,examJourney.grade,examJourney.subject,examJourney.topic].join('|');
+ try{
+  const {catalog}=await literatureLoadAuthoredCatalog({subject:'literature'});
+  const entry=(catalog?.years||[]).find(y=>y.country==='IT'&&y.stage==='lower'&&y.grade==='M3');
+  if(!entry||!entry.languages?.some(l=>l.lang==='it'))throw Error('no_it_pack');
+  const pack=await literatureLoadNationalYear(entry,'it',{subject:'literature'});
+  if(!active())return;
+  const items=[];
+  for(const [key,record] of Object.entries(pack.chapters||{})){const row=record?.it;if(row)items.push({key,row})}
+  status.textContent=items.length?examLabel('Teste originale cu referințe locale și verificare online a răspunsului scris.','Original tests with local references and online assessment of written answers.'):examLabel('Nu există încă teste scrise locale pentru acest traseu.','No local written tests for this route yet.');
+  if(!items.length)return;
+  const choose=examEl('select','','lit-input');choose.style.cssText='width:100%;min-width:0;min-height:48px;';choose.setAttribute('aria-label',examLabel('Lecția testului scris','Written practice lesson'));
+  choose.append(new Option(examLabel('— Alege secțiunea testului —','— Choose practice section —'),''));
+  items.forEach((item,i)=>choose.append(new Option(item.row.title,String(i))));
+  const output=examEl('div');
+  choose.onchange=()=>{output.replaceChildren();if(choose.value==='')return;const item=items[Number(choose.value)];eduLessonWorkspace(output,{pack:{country:'IT',stage:'lower',grade:'M3',language:'it'},row:item.row,lessonKey:item.key,subject})};
+  box.append(choose,output);
+ }catch{if(active()){status.textContent=examLabel('Testele nu sunt disponibile acum.','Practice unavailable right now.');const retry=examBtn(examLabel('Reîncearcă','Retry'),()=>{retry.remove();italyPractice(host,j)});box.append(retry)}}
+}

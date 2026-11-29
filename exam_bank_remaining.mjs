@@ -251,65 +251,245 @@ export const EXAM_REMAINING_BANK={
   ],
   "italian": [
     {
-      "id": "italian-local-1",
-      "prompt": "Ce înseamnă expresia sau cuvântul «buongiorno» în contextul uzual?",
+      "id": "italian-esame-primo-1",
+      "prompt": "In «Il vento freddo spingeva le nubi», la parte del discorso di «spingeva» è:",
       "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "la revedere"
-      ],
-      "correct": 0,
-      "explanation": "În uzul introductiv, «buongiorno» se traduce prin «bună ziua». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "italian-local-2",
-      "prompt": "Ce înseamnă expresia sau cuvântul «grazie» în contextul uzual?",
-      "choices": [
-        "la revedere",
-        "mulțumesc",
-        "da",
-        "nu"
+            "un nome",
+            "un verbo",
+            "un aggettivo",
+            "un avverbio"
       ],
       "correct": 1,
-      "explanation": "În uzul introductiv, «grazie» se traduce prin «mulțumesc». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
+      "explanation": "«Spingeva» esprime un'azione al passato (imperfetto): è il verbo della frase, il suo predicato."
+},
     {
-      "id": "italian-local-3",
-      "prompt": "Ce înseamnă expresia sau cuvântul «sì» în contextul uzual?",
+      "id": "italian-esame-primo-2",
+      "prompt": "Quale frase usa correttamente la concordanza?",
       "choices": [
-        "nu",
-        "carte",
-        "da",
-        "pe mâine"
-      ],
-      "correct": 2,
-      "explanation": "În uzul introductiv, «sì» se traduce prin «da». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "italian-local-4",
-      "prompt": "Ce înseamnă expresia sau cuvântul «no» în contextul uzual?",
-      "choices": [
-        "bună ziua",
-        "bună dimineața",
-        "mulțumesc",
-        "nu"
-      ],
-      "correct": 3,
-      "explanation": "În uzul introductiv, «no» se traduce prin «nu». Exercițiu de vocabular orientativ, nu probă oficială."
-    },
-    {
-      "id": "italian-local-5",
-      "prompt": "Ce înseamnă expresia sau cuvântul «libro» în contextul uzual?",
-      "choices": [
-        "carte",
-        "mulțumesc",
-        "la revedere",
-        "da"
+            "Le ragazze sono andate a scuola",
+            "Le ragazze è andato a scuola",
+            "Le ragazze sono andato a scuola",
+            "Le ragazze era andate a scuola"
       ],
       "correct": 0,
-      "explanation": "În uzul introductiv, «libro» se traduce prin «carte». Exercițiu de vocabular orientativ, nu probă oficială."
-    }
+      "explanation": "Il soggetto femminile plurale richiede il participio «andate»: concordanza di genere e numero."
+},
+    {
+      "id": "italian-esame-primo-3",
+      "prompt": "«Una strada difficile» dove «difficile» non significa ripida ma complessa è un esempio di:",
+      "choices": [
+            "senso proprio",
+            "senso figurato",
+            "fondata oscurità",
+            "imitazione"
+      ],
+      "correct": 1,
+      "explanation": "Nel senso figurato la parola indica un'idea collegata, non la realtà fisica abituale: la strada non è ripida, è complessa."
+},
+    {
+      "id": "italian-esame-primo-4",
+      "prompt": "La similitudine si riconosce perché:",
+      "choices": [
+            "identifica due elementi senza comparante",
+            "usa espressioni come «come» o «quale»",
+            "sostituisce una parola con un'altra",
+            "ripete lo stesso suono"
+      ],
+      "correct": 1,
+      "explanation": "La similitudine compara tramite un comparante («bianco come la neve»); la metafora invece identifica direttamente."
+},
+    {
+      "id": "italian-esame-primo-5",
+      "prompt": "In un racconto, l'elemento disturbante è:",
+      "choices": [
+            "la descrizione del paesaggio",
+            "il momento in cui l'equilibrio iniziale si rompe",
+            "il titolo del racconto",
+            "la battuta finale"
+      ],
+      "correct": 1,
+      "explanation": "La struttura narrativa parte da una situazione iniziale: l'elemento disturbante rompe l'equilibrio e avvia le vicende."
+},
+    {
+      "id": "italian-esame-primo-6",
+      "prompt": "Un narratore interno:",
+      "choices": [
+            "racconta in terza persona osservando dall'esterno",
+            "racconta in prima persona o conosce i pensieri di un personaggio",
+            "non conosce i fatti della storia",
+            "scrive solo poesie"
+      ],
+      "correct": 1,
+      "explanation": "Il narratore interno vive la storia dall'interno (prima persona o interiorità di un personaggio); quello esterno osserva."
+},
+    {
+      "id": "italian-esame-primo-7",
+      "prompt": "Quale punteggiatura introduce una battuta a capo nel dialogo narrativo?",
+      "choices": [
+            "il punto e virgola",
+            "la trattina",
+            "i due punti soltanto",
+            "la parentesi tonda"
+      ],
+      "correct": 1,
+      "explanation": "Nel dialogo in narrazione la battuta diretta si apre a capo con la trattina; dentro il discorso si usano le virgolette."
+},
+    {
+      "id": "italian-esame-primo-8",
+      "prompt": "Le informazioni implicite di un testo si ottengono:",
+      "choices": [
+            "copiando una frase del testo",
+            "collegando gli indizi del testo",
+            "consultando solo il titolo",
+            "inventando dettagli credibili"
+      ],
+      "correct": 1,
+      "explanation": "L'implicito si deduce collegando indizi precisi; la risposta resta ancorata al testo, non alla fantasia."
+},
+    {
+      "id": "italian-esame-primo-9",
+      "prompt": "Sinonimo adatto a «felice» in una frase formale è:",
+      "choices": [
+            "contento",
+            "lieto",
+            "allegro",
+            "gaio"
+      ],
+      "correct": 1,
+      "explanation": "«Lieto» appartiene al registro formale («siamo lieti di...»); la scelta del sinonimo dipende dal contesto."
+},
+    {
+      "id": "italian-esame-primo-10",
+      "prompt": "L'introduzione di un testo argomentativo contiene:",
+      "choices": [
+            "solo la conclusione",
+            "contesto, tesi e annuncio degli argomenti",
+            "una lista di rime",
+            "solo esempi numerici"
+      ],
+      "correct": 1,
+      "explanation": "Prima si presenta il tema, poi la tesi in modo esplicito, infine si annunciano gli argomenti che svilupperanno la tesi."
+},
+    {
+      "id": "italian-esame-primo-11",
+      "prompt": "Come si risponde correttamente a un'obiezione?",
+      "choices": [
+            "ignorandola",
+            "accettando ciò che è vero e mostrando perché la tesi resta valida",
+            "ripetendo la tesi identica",
+            "cambiando argomento"
+      ],
+      "correct": 1,
+      "explanation": "La risposta onesta riconosce la parte vera dell'obiezione e sostiene con argomenti perché la tesi resta valida."
+},
+    {
+      "id": "italian-esame-primo-12",
+      "prompt": "Il presente storico:",
+      "choices": [
+            "racconta fatti futuri",
+            "rende gli eventi passati come se accadessero ora",
+            "è usato solo nelle lettere",
+            "indica un ordine (desiderio)"
+      ],
+      "correct": 1,
+      "explanation": "Il presente storico racconta il passato come presente: avvicina gli eventi al lettore e dà intensità alla scena."
+},
+    {
+      "id": "italian-esame-primo-13",
+      "prompt": "Il complemento di moto a luogo risponde alla domanda:",
+      "choices": [
+            "chi?",
+            "che cosa?",
+            "dove? (verso o da un luogo)",
+            "quando?"
+      ],
+      "correct": 2,
+      "explanation": "«Verso la valle», «da Roma» indicano movimento verso o da un luogo: rispondono a «dove?» nel movimento."
+},
+    {
+      "id": "italian-esame-primo-14",
+      "prompt": "Una famiglia di parole è:",
+      "choices": [
+            "un elenco di sinonimi",
+            "l'insieme delle parole derivate dalla stessa radice",
+            "una rima",
+            "un proverbio"
+      ],
+      "correct": 1,
+      "explanation": "«Terra, terreno, terrestre» derivano dalla stessa radice: formano una famiglia di parole."
+},
+    {
+      "id": "italian-esame-primo-15",
+      "prompt": "Nella frase «Il vento freddo spingeva le nubi», la funzione di «freddo» è:",
+      "choices": [
+            "attributo del soggetto",
+            "soggetto",
+            "predicato verbale",
+            "complemento oggetto"
+      ],
+      "correct": 0,
+      "explanation": "«Freddo» si riferisce al nome «vento» e ne precisa una qualità: è attributo del soggetto."
+},
+    {
+      "id": "italian-esame-primo-16",
+      "prompt": "Il commento di un testo:",
+      "choices": [
+            "riassume tutta la trama",
+            "spiega come gli elementi del testo costruiscono il significato",
+            "elenca solo i personaggi",
+            "copia il titolo"
+      ],
+      "correct": 1,
+      "explanation": "Il commento non ripete i contenuti: collega ogni osservazione (elemento, spiegazione, effetto) al senso."
+},
+    {
+      "id": "italian-esame-primo-17",
+      "prompt": "Una personificazione è:",
+      "choices": [
+            "una ripetizione di suoni",
+            "attribuire azioni umane a oggetti o idee",
+            "una lista di sinonimi",
+            "una domanda retorica"
+      ],
+      "correct": 1,
+      "explanation": "«Il vento sussurra»: azione umana attribuita al vento — è personificazione."
+},
+    {
+      "id": "italian-esame-primo-18",
+      "prompt": "Perché la revisione finale è indispensabile?",
+      "choices": [
+            "per allungare il testo",
+            "per correggere ortografia, punteggiatura e frasi poco chiare",
+            "per aggiungere nuovi argomenti",
+            "per cambiare la tesi"
+      ],
+      "correct": 1,
+      "explanation": "La revisione rilegge il testo per correggere errori e chiarire le frasi: senza revisione gli errori restano nel testo finale."
+},
+    {
+      "id": "italian-esame-primo-19",
+      "prompt": "Il testo espositivo serve a:",
+      "choices": [
+            "informare con chiarezza e ordine",
+            "raccontare vicende inventate",
+            "convincere con la tesi",
+            "descrivere un paesaggio"
+      ],
+      "correct": 1,
+      "explanation": "Il testo espositivo informa su un argomento con ordine e chiarezza; l'argomentativo sostiene una tesi."
+},
+    {
+      "id": "italian-esame-primo-20",
+      "prompt": "Il punteggio di una simulazione di esame:",
+      "choices": [
+            "è la valutazione ufficiale",
+            "è orientativo: misura l'esercizio, non una valutazione reale",
+            "sostituisce il docente",
+            "è identico per tutti gli anni"
+      ],
+      "correct": 1,
+      "explanation": "Le simulazioni locali sono orientative: aiutano a capire cosa ripassare, non sostituiscono barem e valutazione ufficiale."
+}
   ],
   "spanish": [
     {

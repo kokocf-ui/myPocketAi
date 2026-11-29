@@ -93,6 +93,19 @@ import {educationCountrySchoolYears} from './education_all_country_subject_matri
 assert.ok(examByGrade('IT','M3').some(x=>x.id==='esame-primo'),'IT exam keys use real school-year ids: M3');
 assert.ok(examByGrade('IT','S5').some(x=>x.id==='maturita'),'IT exam keys use real school-year ids: S5');
 assert.equal(examByGrade('IT','P5').length,0,'No invented exam for P5');
+// Exam preparation parity for IT: the esame-primo Italian subject gets the
+// authored M3 pack (original Italian content, Indicazioni nazionali 221/2025).
+import {EXAM_LESSON_PRACTICE_SCRIPT} from './exam_lesson_practice.mjs';
+import {readFileSync} from 'node:fs';
+assert.ok(EXAM_LESSON_PRACTICE_SCRIPT.includes('async function italyPractice'),'IT written practice serializer present');
+assert.match(EXAM_LESSON_PRACTICE_SCRIPT,/j\.country==='IT'&&j\.exam==='esame-primo'&&subject==='literature'/,'IT esame-primo routes to the authored M3 practice');
+assert.match(EXAM_LESSON_PRACTICE_SCRIPT,/j\.subject==='romanian'\|\|j\.subject==='italian'\)\?'literature'/,'Italian exam subject maps to the literature practice lane');
+const itPackEntry=JSON.parse(readFileSync('./public/education/literature/authored/catalog.json','utf8')).years.find(y=>y.country==='IT'&&y.grade==='M3');
+assert.ok(itPackEntry&&itPackEntry.stage==='lower'&&itPackEntry.languages.some(l=>l.lang==='it'),'IT M3 authored pack is listed for the Italian language');
+const itPack=JSON.parse(readFileSync('./public/education/literature/authored/IT/it-m3.json','utf8'));
+assert.equal(Object.keys(itPack.chapters).length,10,'IT M3 pack covers the ten esame-primo sections');
+assert.ok(Object.values(itPack.chapters).every(r=>r.it&&r.it.exercises.length===5&&r.it.test.length===5&&r.it.answers.length===5),'IT M3 pack has the full tutor format');
+assert.ok(itPack.source.includes('normattiva.it'),'IT M3 pack cites the Indicazioni nazionali source');
 // University (Bologna first cycle) year ladders for the finished countries:
 // universities own annual plans, so the mark stays official-framework only as a
 // cycle/field reference, with the source citing the national authority.

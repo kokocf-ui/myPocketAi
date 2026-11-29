@@ -98,6 +98,14 @@ const reading=EXAM_LOCAL_BANK.romanian.filter(x=>x.id.startsWith('romanian-readi
 const writing=EXAM_LOCAL_BANK.romanian.filter(x=>x.id.startsWith('romanian-writing-'));
 const vocabulary=EXAM_LOCAL_BANK.romanian.filter(x=>x.id.startsWith('romanian-vocabulary-'));
 assert.equal(reading.length,5);assert.ok(reading[0].passage.length>200);assert.equal(writing.length,5);assert.equal(vocabulary.length,5);
+// Italy esame-primo: the italian subject is the native-language exam lane, so
+// the bank must be original esame-primo content in Italian, not the generic
+// foreign-language vocabulary items other countries share.
+const italianBank=EXAM_LOCAL_BANK.italian;
+assert.ok(italianBank.length>=20,'IT esame-primo needs a native-language practice pool');
+assert.ok(italianBank.every(q=>q.id.startsWith('italian-esame-primo-')),'Italian bank ids mark the esame-primo lane');
+assert.ok(italianBank.every(q=>!/[ăîâșț]/.test(q.prompt)),'Italian bank questions must be written in Italian');
+assert.ok(italianBank.some(q=>/concordanza|narratore|argomentativ/.test(q.prompt)),'Italian bank covers esame-primo grammar, narrative and writing competences');
 const onceWrong=reading.map((q,i)=>i===2?(q.correct+1)%q.choices.length:q.correct);
 assert.deepEqual(examTrainingScore(reading,onceWrong),{correct:4,total:5,percent:80,kind:'practice-only'},'One wrong answer out of five MUST be 80%, not 60%');
 

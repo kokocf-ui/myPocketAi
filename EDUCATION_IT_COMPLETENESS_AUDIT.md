@@ -67,8 +67,8 @@ cu România, Anglia, Republica Moldova și Franța — „după programă, manua
 3. Examene IT: cheile reparate la ID-urile reale de an — esame-primo pe „M3”,
    maturita pe „S5” (înainte nu se potriveau niciodată în picker).
 4. Ghiduri de studiu offline: regenerate (975 generate, 0 nepotrivite, fără duplicate).
-5. Raportul de acoperire regenerat; matricea: 169 verified-framework / 648
-   grade-content unverified / 6603 general (creșterea de la IT istorie+geografie).
+5. Raportul de acoperire regenerat; matricea actuală (după universitate): **199
+   verified-framework / 658 grade-content unverified / 6671 general** (7528 combinații).
 
 ## Universitate (ciclu Bologna, ani I–III) — adăugat la cererea utilizatorului
 
@@ -90,6 +90,34 @@ cu România, Anglia, Republica Moldova și Franța — „după programă, manua
 - Matematica, științele și literatura IT aveau deja acoperire universitară
   (Banche matematica Laurea 1–3/LM 1; module știință universitare; literatură
   higher-education neverificată onest).
+
+## Pregătirea pentru examene (esame-primo / maturita) — adăugată la cererea utilizatorului
+
+- **Paritate cu RO**: traseul RO primește „testele cu rezolvare scrisă” din pachetele authored
+  naționale; Italia primește acum același mecanism pentru **esame-primo** (subiectul „italiano”,
+  clasa M3 = fine del primo ciclo):
+  - pachet authored nou `public/education/literature/authored/IT/it-m3.json` — **10 secțiuni**
+    (parcurs, înțelegere, narativ, poezie, dialog, vocabular, gramatică, producție, interpretare,
+    verificare) în **limba italiană**, format tutor complet (9 etichete: theory/sample/worked +
+    5 exerciții + 5 teste + steps + 5 răspunsuri per secțiune = 50 itemi originali);
+  - înscris în catalogul national packs (`62 years → 63`), verificat de
+    `scripts/build_literature_national_packs.mjs` (80 packs, același contract ca toate);
+  - `exam_lesson_practice.mjs` — rută nouă `italyPractice()`: subiectul „italian” → literatură,
+    se cuplează la catalogul authored și deschide workspace-ul de lecție (eduLessonWorkspace);
+  - sursă citată: Indicazioni nazionali (normattiva D.M. 221/2025), competențele al termine
+    del primo ciclo; status onest „original-independent-review-pending”.
+- **Grilă de diagnostic „italiano”**: banca locală pentru subiectul `italian` înlocuită —
+  cele 5 itemi generici de limbă străină („Ce înseamnă «buongiorno»”) erau greșiți pentru
+  traseul de limbă maternă; acum **20 itemi originali în italiană** la nivel esame-primo
+  (concordanza, struttura narrativa, figure retoriche, tipologie testuali, ecc.).
+  Doar IT folosește subiectul `italian` (verificat în EXAM_SPECS), deci nicio altă țară
+  nu pierde conținut.
+- **Maturita**: rămâne onest fără pachet authored superior (Secondaria II nu are un program
+  național prescriptiv per an); are însă grile pentru math/history/biology/chemistry/physics
+  (băncile comune) + AI, și tracks reale în record (like FR bac).
+- Teste: `tests_education_country_first.mjs` (seria italyPractice + catalog + format tutor +
+  sursă normattiva) și `tests_exam_curriculum_europe.mjs` (banca italiană ≥20, id-uri
+  esame-primo, fără diacritice românești, acoperă concordanza/narratore/argomentativ).
 
 ## Ce NU s-a atins (onestitate, la fel ca la celelalte țări)
 
