@@ -81,6 +81,7 @@ import {explicitOriginDestinationPair} from "./route_explicit_origin.mjs";
 import {addRomanianWalkingAccess} from "./ro_urban_walking.mjs";
 import {romanianNationalQuery,romanianHistoryJourney,planRomanianNationalJourney,romanianDepartureDate,bucharestTravelDate,romanianJourneySummary,reverseRomanianOriginCity,canonicalizeRomanianCityName} from "./ro_national_transit.mjs";
 import {enrichRomanianDoorToDoorJourneys} from "./ro_door_to_door.mjs";
+import {discoverAutogariCoachJourneys} from './autogari_coach_discovery.mjs';
 import {classifyNewsRequest,requiresLiveNewsRetrieval} from "./response_intent.mjs";
 import {normalizeStorybookRequest,storybookSystemPrompt,storybookUserPrompt,parseStorybookChapters,storybookQualityIssue} from "./storybook_generation.mjs";
 import {fetchStorybookHistory} from "./storybook_history_research.mjs";
@@ -4721,13 +4722,22 @@ async function handleBackendRequest(request, env, runtime={}) {
             maxFlightQueries:3,
             flightEnrichLimit:4
           };
-          let [enrichedJourneys,extraMixed]=await Promise.all([
+          // Independent coach layer: Autogari.RO aggregates the private
+          // Romanian carriers with real listed departures. It runs in
+          // parallel with the enrichment so a thin Bilo bus inventory can
+          // never leave the coach variants missing again.
+          const coachDepartureMs=selectedAt&&Number.isFinite(Date.parse(selectedAt))?Date.parse(selectedAt):null;
+          const coachTask=discoverAutogariCoachJourneys(env,{
+            originCity:origin,destinationCity:destination,dateIso:date,departureAtMs:coachDepartureMs
+          }).catch(()=>({status:'network_error',journeys:[],pageUrl:null}));
+          let [enrichedJourneys,extraMixed,coachExtra]=await Promise.all([
             enrichRomanianDoorToDoorJourneys(env,journeys,{
               originPoint:roOriginPoint,destinationPoint:roDestPoint,
               originCity:origin,destinationCity:destination,
               lang,maxEnrich:5,maxSubrequests:26
             }).catch(()=>journeys),
-            mixedExtraFields(extraOverrides).catch(()=>({}))
+            mixedExtraFields(extraOverrides).catch(()=>({})),
+            coachTask
           ]);
           if(!Array.isArray(enrichedJourneys)||!enrichedJourneys.length)enrichedJourneys=journeys;
           let enrichedByRef=new Map(journeys.map((j,idx)=>[j,enrichedJourneys[idx]||j]));
@@ -4761,6 +4771,23 @@ async function handleBackendRequest(request, env, runtime={}) {
                 if(!Array.isArray(enrichedJourneys)||!enrichedJourneys.length)enrichedJourneys=nextList;
                 enrichedByRef=new Map(nextList.map((j,idx)=>[j,enrichedJourneys[idx]||j]));
               }
+            }
+          }
+          // Merge the Autogari.RO departures for the FINAL selected day into
+          // the unified options and the road page (dedupe against Bilo bus
+          // records by route + operator + departure hour).
+          const coachJourneys=(Array.isArray(coachExtra?.journeys)?coachExtra.journeys:[])
+            .filter(j=>Number.isFinite(Date.parse(j?.startDateTime))&&
+             Date.parse(j.startDateTime)>=Date.parse(date+'T00:00:00Z')-6*3600000);
+          const coachKey=j=>{const leg=(Array.isArray(j?.legs)?j.legs:[]).find(l=>!['walking','walk','foot'].includes(String(l.mode||'').toLowerCase()))||{};
+            return [String(leg.from||''),String(leg.to||''),String(leg.operator||''),String(leg.departureTime||'').slice(0,13)]
+             .map(v=>v.normalize('NFD').toLowerCase().replace(/[^a-z0-9]+/g,'')).join('|');};
+          {
+            const seenCoach=new Set(enrichedJourneys.map(coachKey));
+            const freshCoach=coachJourneys.filter(j=>{const k=coachKey(j);if(seenCoach.has(k))return false;seenCoach.add(k);return true;});
+            if(freshCoach.length){
+              enrichedJourneys=[...enrichedJourneys,...freshCoach];
+              activeGrouped={...activeGrouped,road:[...activeGrouped.road,...freshCoach]};
             }
           }
           enrichedJourneys=rankRomanianJourneys(enrichedJourneys);

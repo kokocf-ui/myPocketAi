@@ -25,7 +25,7 @@ assert.match(enter, /ctx\.drawImage\(vaporStamps\[p\.stamp\]/, 'particles render
 // 3. Alpha stays in mist territory (never a glowing dot).
 const clamp = enter.match(/Math\.min\((\.[\d]+),p\.a\*density\*fadeLife\*cloud\)/);
 assert.ok(clamp && parseFloat(clamp[1]) <= 0.5, `sprite alpha clamped low (got ${clamp && clamp[1]})`);
-assert.match(enter, /a:\(\.13\+\.22\*rand\(\)\)\*dispersion/, 'base sprite alpha stays in the v4 mist range (.13-.35)');
+assert.match(enter, /a:\(\.16\+\.24\*rand\(\)\)\*dispersion/, 'base sprite alpha stays in the v4 mist range (.16-.40), dense enough to cover the avatar');
 
 // 4. Mist scale: large soft sprites (up to ~28px base), not 1.4-6.1px bubbles.
 assert.doesNotMatch(enter, /size:1\.4\+rand\(\)\*4\.7/, 'old tiny bubble sizing removed');
@@ -40,13 +40,22 @@ assert.match(enter,/const cloud=ready\?\(t<1\.1\?1:Math\.max\(0,1-\(t-1\.1\)\/2\
 // 4c. Head-sized halo (2026-11-29 device retest): the vapor field wraps the
 // avatar's head, not a tiny spot; clusters spread wide and the ring starts at
 // avatar width, dissolving while the head reaches its final size.
-assert.match(enter,/mistNormal\(\)\*\.33/,'clusters spread across the avatar head width');
-assert.match(enter,/sx:\.105\+\.072\*rand\(\)/,'cluster spread is wide enough for a head-sized halo');
-assert.match(enter,/for\(let i=0;i<190;i\+\+\)/,'the wider halo keeps enough particles');
+assert.match(enter,/mistNormal\(\)\*\.30/,'clusters spread across the avatar head width');
+assert.match(enter,/sx:\.09\+\.06\*rand\(\)/,'cluster spread is wide enough for a head-sized halo');
+assert.match(enter,/for\(let i=0;i<210;i\+\+\)/,'the wider halo keeps enough particles');
 assert.match(enter,/const ringScale=1\.0\+\.55\*spread/,'the mist ring starts at avatar width, not 72%');
+// 2026-11-29 second retest: the fog must COVER the avatar, not a narrow
+// streak at the neck — vertical band symmetric around the face center,
+// side bursts on both edges, side visibility falloff widened to .62.
+assert.match(enter,/y:-\.04\+mistNormal\(\)\*\.14\+\.05\*Math\.abs\(x\)/,
+ 'the vertical band is centered on the face (top of head to chin), no longer all-below');
+assert.match(enter,/oy=\(rand\(\)-\.5\)\*\.30/,
+ 'side bursts fill both edges of the avatar, not only below');
+assert.match(enter,/Math\.abs\(ox\)\/\.62/,'side vapor stays visible far enough to cover the avatar width');
+assert.match(enter,/cy=height\*\.44/,'the ring sits on the measured face center (44%), not the neck');
 
 // 5. Lifecycle and centering kept: face-centered ring, reveal + visibility + finish.
-assert.match(enter, /const cx=width\*\.5,cy=height\*\.47/, 'Mist is centered on face, not chest');
+assert.match(enter, /const cx=width\*\.5,cy=height\*\.44/, 'Mist is centered on the measured face center (44%), not the chest');
 assert.match(enter, /PocketAvatarAPI\.setVisible\(true\)/, 'renderer visibility kept');
 assert.match(enter, /message\('ready'\)/, 'ready message kept');
 assert.match(enter, /window\.pocketLaunchFinish=/, 'finish hook kept');
@@ -54,6 +63,6 @@ assert.match(enter, /mist\.style\.opacity='0'/, 'mist fades out at finish');
 
 // 6. Bounded particle budget (one canvas, cheap per frame).
 const count = enter.match(/for\(let i=0;i<(\d+);i\+\+\)\{\s*const cluster=/);
-assert.ok(count && parseInt(count[1], 10) <= 200, `particle count bounded (got ${count && count[1]})`);
+assert.ok(count && parseInt(count[1], 10) <= 260, `particle count bounded (got ${count && count[1]})`);
 
 console.log('PASS Avatar entrance mist: v4 vapor stamps, no bright bubbles, lifecycle intact');

@@ -126,10 +126,18 @@ console.log('PASS dated surface details: source times/stops retained, missing eg
  const idxSrc=readFileSync(new URL('./index.js',import.meta.url),'utf8');
  assert.match(idxSrc,/transit-wait-pulse\{animation:route-search-breathe 1\.5s ease-in-out infinite alternate\}/,
   'the wait card breathes through the existing route-search animation');
- assert.match(idxSrc,/Searching complete door-to-door options|Cautăm variantele complete de la ușă la ușă/,
-  'an empty pending screen shows the pulsing wait card instead of dead space');
+ assert.match(idxSrc,/dialogText\('Caut…','Searching…'\)/,
+  'an empty pending screen shows only the pulsing wait word (2026-11-29 retest: the window must be completely empty except Caut…)');
+ assert.match(idxSrc,/mixed-wait-word/,
+  'the wait word gets the dedicated centered pulsing style');
  assert.ok(idxSrc.includes('if(!options.length&&!providers.length&&!connections.length&&!surfaceOptions.length&&') ,
-  'the wait card only covers a truly empty options screen');
+  'the wait word only covers a truly empty options screen');
+ {
+  const waitIdx=idxSrc.indexOf("dialogText('Caut…','Searching…')");
+  const returnIdx=idxSrc.indexOf('  return;\n }\n renderTransitChoices(options);',waitIdx);
+  assert.ok(waitIdx>0&&returnIdx>waitIdx,
+   'the minimal wait state returns before any header, button or explanatory chrome renders');
+ }
  assert.ok(idxSrc.includes('function scheduleMixedAutoRefresh(data,choice,searchGeneration'),
   'auto-refresh is scheduled from the mixed results path');
  assert.match(idxSrc,/if\(depth>=2\)return;/,

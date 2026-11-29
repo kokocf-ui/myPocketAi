@@ -44,6 +44,8 @@ const GENERIC_STATION_WORDS=new Set([
   'railway','halta','hm','hc','gr','grupa','romania','judetul','jud','municipiul',
   'orașul','orasul','centru','principala','central','de','la','din','cel','cea','ale','ai'
 ]);
+// Platform-group tokens on CFR labels: Gr.A / Grupa A / h.m. / hc / Peron 2 / Linia 1.
+const CFR_PLATFORM_TOKEN_RX=/^(?:gr(?:upa)?[a-z]?|h[cm]?[a-z]?|peron\d*|perron\d*|linia\d*|platforma\d*)$/;
 
 const stationCache=new Map();
 const cityCenterCache=new Map();
@@ -88,7 +90,14 @@ export function parseBiloStopLabel(rawName,locality='',cityHint=''){
     else if(fold(parenMatch[2])===fold(city))stop=parenMatch[1].trim();
   }
   const cityFold=fold(city);
-  const stopTokens=fold(stop).split(' ').filter(Boolean);
+  // CFR rail labels carry platform-group suffixes ("București Nord Gr.A",
+  // "Gr.A", "h.m.", "Peron 2"). Kept as tokens they poison stop matching —
+  // no Geoapify result can contain them, the station never resolves and the
+  // journey silently strands at the arrival station with no egress stage.
+  // Strip them BEFORE deriving distinctive tokens (the display label keeps
+  // the original text).
+  const stopTokens=fold(stop).split(' ').filter(Boolean)
+   .filter(w=>!CFR_PLATFORM_TOKEN_RX.test(w.replace(/\./g,'')));
   const cityWords=new Set(cityFold.split(' ').filter(Boolean));
   const distinctive=stopTokens.filter(w=>w.length>=2&&!GENERIC_STATION_WORDS.has(w)&&!cityWords.has(w));
   const isBareCity=Boolean(cityFold)&&(fold(stop)===cityFold||
@@ -1339,11 +1348,36 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
     const firstDepMs=Date.parse(firstLeg?.departureTime||'');
     const lastArrMs=Date.parse(lastLeg?.arrivalTime||'');
 
+    // An intercity endpoint that refuses to resolve to coordinates (unknown
+    // terminal name, geocoder outage) must not silently delete the door stage.
+    // Fall back to the endpoint's city center — a real, in-country location —
+    // and keep the stage explicitly unverified. If even the city is unknown,
+    // the stage survives as a label-only unverified connection.
+    const unresolvedStopFallback=async(rawLabel,cityHint,anchor)=>{
+      const parsed=parseBiloStopLabel(rawLabel,'',cityHint||'');
+      const city=parsed.city||cityHint||'';
+      if(!city)return null;
+      const center=await resolveCityCenter(env,city,anchor,budgetedFetch,inflight);
+      return center?{latitude:center.latitude,longitude:center.longitude,
+        label:parsed.displayLabel||rawLabel,country_code:'RO',unverifiedStop:true}:null;
+    };
+    const unverifiedDoorLeg=(fromLabel,toLabel)=>[{
+      mode:'transit',from:String(fromLabel||'').slice(0,120),to:String(toLabel||'').slice(0,120),
+      operator:lang==='en'?'Local transport · not yet verified':'Transport local · încă neverificat',
+      unverifiedConnection:true,stops:[],lineNames:[],localScheduleEstimated:true}];
+
     const accessPromise=(async()=>{
-      if(!orig||!boardingPt)return [];
-      const dist=pointDistanceMeters(orig,boardingPt);
+      if(!orig)return [];
+      let boardingPtRes=boardingPt;
+      // The anchor is deliberately null: the endpoint's own address must not
+      // be reused as a stand-in city center (that would collapse the access
+      // stage onto the door and silently drop it).
+      if(!boardingPtRes)boardingPtRes=await unresolvedStopFallback(
+        firstLeg.from,firstLeg.fromLocality||(firstLeg===mappedIntercity[0]?originCity:''),null);
+      if(!boardingPtRes)return unverifiedDoorLeg(orig.label,firstLeg.from);
+      const dist=pointDistanceMeters(orig,boardingPtRes);
       if(dist<=65)return [];
-      const boardingTarget={...boardingPt,label:firstLeg.from,country_code:'RO'};
+      const boardingTarget={...boardingPtRes,label:firstLeg.from,country_code:'RO'};
       if(!Number.isFinite(firstDepMs)){
         // Without a provider departure clock the time-anchored planners cannot
         // run; the access stage must still reach the boarding stop as an
@@ -1399,10 +1433,17 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
     })();
 
     const egressPromise=(async()=>{
-      if(!dest||!alightingPt)return [];
-      const dist=pointDistanceMeters(alightingPt,dest);
+      if(!dest)return [];
+      const dist=alightingPt?pointDistanceMeters(alightingPt,dest):Infinity;
       if(dist<=65)return [];
-      const alightingSource={...alightingPt,label:lastLeg.to,country_code:'RO'};
+      // No resolved arrival stop: the egress still runs from the arrival city
+      // center, and when even that fails the stage is kept as a label-only
+      // unverified connection — the itinerary never strands at the station.
+      const alightingSource=alightingPt
+        ?{...alightingPt,label:lastLeg.to,country_code:'RO'}
+        :await unresolvedStopFallback(lastLeg.to,
+          lastLeg.toLocality||(lastLeg===mappedIntercity.at(-1)?destinationCity:''),null);
+      if(!alightingSource)return unverifiedDoorLeg(lastLeg.to,dest.label);
       if(!Number.isFinite(lastArrMs)){
         // No provider arrival clock on the final intercity leg (variant-specific
         // data gaps): the door stage is still appended as an explicitly

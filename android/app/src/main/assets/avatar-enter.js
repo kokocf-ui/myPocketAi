@@ -62,24 +62,27 @@
  const vaporStamps=[makeVaporStamp(1),makeVaporStamp(2),makeVaporStamp(3),makeVaporStamp(4)];
  const particles=[];
  {
-  // The vapor halo must wrap the avatar's HEAD (about the avatar's own size),
-  // not a small spot: wide clusters around the face center, dissolving as the
-  // head reaches its final size.
+  // The vapor halo must COVER the avatar before it dissolves: a symmetric
+  // vertical band around the face center (head top to chin) and a horizontal
+  // span about as wide as the avatar itself. The 2026-11-29 build clustered
+  // all offsets BELOW the center (y .12…+.45) and scaled them by the screen
+  // HEIGHT, so on portrait phones the fog landed at the neck and drifted down
+  // as a narrow streak instead of enveloping the head.
   const clusters=[];
-  for(let c=0;c<14;c++){
-   const x=Math.max(-.46,Math.min(.46,mistNormal()*.33));
-   clusters.push({x,y:.22+mistNormal()*.05+.05*Math.abs(x),sx:.105+.072*rand(),sy:.05+.042*rand()});
+  for(let c=0;c<16;c++){
+   const x=Math.max(-.44,Math.min(.44,mistNormal()*.30));
+   clusters.push({x,y:-.04+mistNormal()*.14+.05*Math.abs(x),sx:.09+.06*rand(),sy:.055+.04*rand()});
   }
-  for(let i=0;i<190;i++){
+  for(let i=0;i<210;i++){
    const cluster=clusters[Math.floor(rand()*clusters.length)];
    let ox=cluster.x+mistNormal()*cluster.sx;
    let oy=cluster.y+mistNormal()*cluster.sy;
-   if(i%7===0){ox=(rand()<.5?-1:1)*(.22+.26*rand());oy=.09+rand()*.15;}
+   if(i%7===0){ox=(rand()<.5?-1:1)*(.26+.24*rand());oy=(rand()-.5)*.30;}
    ox=Math.max(-.53,Math.min(.53,ox));
-   const dispersion=Math.max(0,1-Math.pow(Math.abs(ox)/.54,1.7));
+   const dispersion=Math.max(0,1-Math.pow(Math.abs(ox)/.62,1.7));
    const s=rand();
    particles.push({ox,oy,r:s<.11?(.8+rand()*2):s<.64?(4+rand()*9):(13+rand()*15),
-    a:(.13+.22*rand())*dispersion,speed:.28+.83*rand(),phase:rand()*6.28,
+    a:(.16+.24*rand())*dispersion,speed:.28+.83*rand(),phase:rand()*6.28,
     cycle:rand(),drift:.5+rand()*.8,stamp:(i+Math.floor(rand()*4))%4});
   }
  }
@@ -133,15 +136,15 @@
   // Sequenced entrance: the mist alone fills the area first, the avatar
   // materializes FROM inside the mist after ~0.9s, then the vapor dissipates.
   const cloud=ready?(t<1.1?1:Math.max(0,1-(t-1.1)/2.4)):.9;
-  // Move the mist ring to the face/neck center, not the lower chest.
-  // The original 59% center sat noticeably below the head on portrait phones.
-  const cx=width*.5,cy=height*.47;
+  // Move the mist ring onto the avatar's HEAD: ~44% of the screen height
+  // matches the face center on portrait phones (measured 2026-11-29).
+  const cx=width*.5,cy=height*.44;
   const scale=width/375;
   const ringScale=1.0+.55*spread;
   for(const p of particles){
    const life=(t*p.speed*.33+p.cycle)%1;
    const fadeLife=.40+.60*Math.sin(Math.PI*life);
-   const density=Math.max(0,1-Math.abs(p.ox)/.56);
+   const density=Math.max(0,1-Math.abs(p.ox)/.62);
    const x=cx+p.ox*width*ringScale+Math.sin(t*p.drift+p.phase)*width*.008;
    const y=cy+p.oy*height*ringScale-life*.034*height+Math.cos(t*.65+p.phase)*height*.004;
    const radius=p.r*(.82+life*.48)*scale*(1+spread*.35);

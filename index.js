@@ -22262,6 +22262,23 @@ function renderMixedUnifiedResults(data,choice){
  const options=[...supplied,...surfaceOptions.filter(o=>o.completeDoorToDoor===true&&o.journey&&!seenSurface.has(o.id)).map(o=>o.journey),...promotedAir];
  data={...data,transit:options};
  state.lastTransitResponse=data;
+ const providers=Array.isArray(data?.operator_options)?data.operator_options:[];
+ const connections=Array.isArray(data?.ground_connections)?data.ground_connections:[];
+ // 2026-11-29 device retest: before any variant exists the window must be
+ // completely empty — only the pulsing wait word — instead of headers,
+ // buttons and explanatory text around blank space.
+ if(!options.length&&!providers.length&&!connections.length&&!surfaceOptions.length&&
+    (data?.mixed_search_pending===true||data?.mixed_search_incomplete===true)){
+  const host=$('moduleLayerBody');
+  if(!host)return;
+  clearTransitOptionsViewport();
+  const waitPulse=document.createElement('p');
+  waitPulse.className='mixed-search-progress transit-wait-pulse mixed-wait-word';
+  waitPulse.setAttribute('role','status');
+  waitPulse.textContent=dialogText('Caut…','Searching…');
+  host.append(waitPulse);
+  return;
+ }
  renderTransitChoices(options);
  const host=$('moduleLayerBody');if(!host)return;
  const endpoints=document.createElement('strong');endpoints.className='mixed-origin-destination';
@@ -22280,17 +22297,8 @@ function renderMixedUnifiedResults(data,choice){
  overview.textContent=dialogText('Comparăm transport local, tren, autocar și avion de la plecare la destinație; aeroportul nu este obligatoriu. Nu este necesară confirmarea locurilor pentru afișare. Orarele, prețurile și locurile se verifică la rezervarea fiecărui segment.',
   'Compare local transport, trains, coaches and flights from origin to destination; an airport is not required. Seat confirmation is not required to display options. Check schedules, fares and seats when booking each leg.');
  overview.style.cssText='font-size:13px;line-height:1.45;color:#d5e6ec';host.append(overview);
- const providers=Array.isArray(data?.operator_options)?data.operator_options:[];
- const connections=Array.isArray(data?.ground_connections)?data.ground_connections:[];
- const waitPulse=document.createElement('p');
- waitPulse.className='mixed-search-progress transit-wait-pulse';
- waitPulse.setAttribute('role','status');
- waitPulse.textContent=dialogText('Cautăm variantele complete de la ușă la ușă… se populează automat.',
-  'Searching complete door-to-door options… results fill in automatically.');
- if(!options.length&&!providers.length&&!connections.length&&!surfaceOptions.length&&
-    (data?.mixed_search_pending===true||data?.mixed_search_incomplete===true)){
-  host.append(waitPulse);
- }
+ // A still-pending empty screen returns above with only the pulsing wait
+ // word; from here on at least one variant, operator or connection exists.
  // An operator-page result must not hide a failed/empty flight search.
  // Never translate source failure into the assertion that flights do not exist.
  if(data?.international_journey===true&&(!flights.length||data.flight_search_incomplete===true)){
@@ -24904,7 +24912,123 @@ function appendHourlyWeatherVisual(host,weather){
  // Show details only when requested; preserve the main weather explanation.
  host.append(btn);
 }
-function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant')prepareAnswerReader(content,el,text,options.autoOpen===true);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
+// 2026-11-29 retest: when the user asks for a txt/PDF file, the assistant's
+// answer must come with a way to actually download that file. The reply gains
+// inline "Descarcă .txt / .pdf" actions: the Android app saves through the
+// SAF document picker (PocketAndroidAttachmentExport), browsers use a download
+// link. The PDF is generated on-device; Romanian letters missing from the
+// PDF standard encoding (ă, ș, ț) are transliterated instead of being lost.
+function pdfSafeText(text){
+ return String(text)
+  .replace(/[ăă]/g,'a').replace(/[ĂĂ]/g,'A')
+  .replace(/[şș]/g,'s').replace(/[ŞȘ]/g,'S')
+  .replace(/[ţț]/g,'t').replace(/[ŢȚ]/g,'T')
+  .replace(/[^\\x00-\\xFF]/g,'-');
+}
+function buildPdfBlob(text){
+ const clean=pdfSafeText(String(text||'').slice(0,60000));
+ const lines=[];
+ for(const paragraph of clean.split(/\\r?\\n/)){
+  if(!paragraph.trim()){lines.push('');continue}
+  let line='';
+  for(const word of paragraph.split(/\\s+/)){
+   const candidate=line?line+' '+word:word;
+   if(candidate.length>92&&line){lines.push(line);line=word}
+   else line=candidate;
+  }
+  if(line)lines.push(line);
+ }
+ if(!lines.length)lines.push('');
+ const perPage=54,pages=Math.max(1,Math.ceil(lines.length/perPage));
+ const esc=v=>String(v).replace(/\\\\/g,'\\\\\\\\').replace(/\\(/g,'\\\\(').replace(/\\)/g,'\\\\)');
+ const objects=[];
+ const pageIds=[];
+ let nextId=3;
+ for(let p=0;p<pages;p++){
+  const pageLines=lines.slice(p*perPage,(p+1)*perPage)
+   .map(l=>'('+esc(l)+') Tj T*').join('\\n');
+  const content='BT /F1 10.5 Tf 14 TL 40 790 Td\\n'+pageLines+'ET';
+  const contentId=nextId++;
+  const pageId=nextId++;
+  objects[contentId]={head:contentId,body:'<< /Length '+content.length+' >>\\nstream\\n'+content+'\\nendstream'};
+  objects[pageId]={head:pageId,body:'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R >> >> /Contents '+contentId+' 0 R'};
+  pageIds.push(pageId);
+ }
+ objects[1]={head:1,body:'<< /Type /Catalog /Pages 2 0 R >>'};
+ const kids=pageIds.map(id=>id+' 0 R').join(' ');
+ objects[2]={head:2,body:'<< /Type /Pages /Kids ['+kids+'] /Count '+pageIds.length+' >>'};
+ // The font object id comes after every page/content object id.
+ const fontId=nextId++;
+ objects[fontId]={head:fontId,body:'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>'};
+ let out='%PDF-1.4\\n';
+ const offsets=[];
+ for(let i=1;i<objects.length;i++){
+  if(!objects[i])continue;
+  offsets[i]=out.length;
+  out+=objects[i].head+' 0 obj\\n'+objects[i].body+'\\nendobj\\n';
+ }
+ const xrefStart=out.length;
+ out+='xref\\n0 '+(objects.length)+'\\n0000000000 65535 f \\n';
+ for(let i=1;i<objects.length;i++){
+  out+=String(offsets[i]||0).padStart(10,'0')+' 00000 n \\n';
+ }
+ out+='trailer\\n<< /Size '+objects.length+' /Root 1 0 R >>\\nstartxref\\n'+xrefStart+'\\n%%EOF';
+ const bytes=new Uint8Array(out.length);
+ for(let i=0;i<out.length;i++)bytes[i]=out.charCodeAt(i)&255;
+ return new Blob([bytes],{type:'application/pdf'});
+}
+async function exportAssistantFileBlob(blob,name){
+ if(window.PocketAndroidAttachmentExport?.postMessage){
+  const id='af'+Date.now().toString(36)+Math.floor(Math.random()*1e8).toString(36);
+  const encoded=await new Promise((resolve,reject)=>{
+   const reader=new FileReader();
+   reader.onload=()=>resolve(String(reader.result).split(',')[1]);
+   reader.onerror=()=>reject(new Error('file_read_failed'));
+   reader.readAsDataURL(blob);
+  });
+  return await new Promise((resolve,reject)=>{
+   const done=e=>{if(e.detail?.id!==id)return;clearTimeout(timer);window.removeEventListener('pocket-attachment-export',done);
+    if(e.detail.status==='saved'){setStatus(dialogText('Fișier salvat.','File saved.'));resolve(true)}
+    else if(e.detail.status==='cancelled'){setStatus(dialogText('Salvare anulată.','Save cancelled.'));resolve(false)}
+    else reject(new Error('save_failed'))};
+   const timer=setTimeout(()=>{window.removeEventListener('pocket-attachment-export',done);reject(new Error('save_timeout'))},180000);
+   window.addEventListener('pocket-attachment-export',done);
+   try{window.PocketAndroidAttachmentExport.postMessage(JSON.stringify({id,name,mime:blob.type||'application/octet-stream',base64:encoded}))}
+   catch(e){clearTimeout(timer);window.removeEventListener('pocket-attachment-export',done);reject(e)}
+  });
+ }
+ const url=URL.createObjectURL(blob);const a=document.createElement('a');
+ a.href=url;a.download=name;a.hidden=true;document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),30000);
+ setStatus(dialogText('Fișier pregătit pentru descărcare.','File ready to download.'));
+ return true;
+}
+function assistantFileExportRow(text){
+ const lastUser=[...(Array.isArray(state.messages)?state.messages:[])].reverse().find(m=>m?.role==='user')?.text||'';
+ const wantsFile=/\\b(?:fi[șs]ier(?:ul|ului)?|file)\\b/i.test(lastUser)&&/\\b(?:txt|pdf|text)\\b/i.test(lastUser)
+  ||/\\.(?:txt|pdf)\\b/i.test(lastUser)
+  ||(/\\b(?:salveaz|descarc|export[ăa]?|save|download)/i.test(lastUser)&&/\\b(?:txt|pdf)\\b/i.test(lastUser));
+ if(!wantsFile)return null;
+ const stamp=new Date().toISOString().slice(0,10);
+ const row=document.createElement('div');
+ row.className='assistant-file-export';row.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
+ const mk=(label,extension,mime,maker)=>{
+  const button=document.createElement('button');
+  button.type='button';button.textContent=label;
+  button.style.cssText='background:#123c4d;color:#d9ecf1;border:1px solid #4b94a0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600';
+  button.addEventListener('click',()=>{
+   const blob=maker(String(text||''));
+   void exportAssistantFileBlob(blob,'mypocketai-raspuns-'+stamp+'.'+extension)
+    .catch(()=>setStatus(dialogText('Salvarea nu a reușit. Încearcă din nou.','Save failed. Please retry.')));
+  });
+  return button;
+ };
+ row.append(
+  mk(dialogText('⬇ Descarcă .txt','⬇ Download .txt'),'txt','text/plain;charset=utf-8',t=>new Blob([t],{type:'text/plain;charset=utf-8'})),
+  mk(dialogText('⬇ Descarcă .pdf','⬇ Download .pdf'),'pdf','application/pdf',buildPdfBlob));
+ return row;
+}
+function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);if(role==='assistant'&&!isError){const fileRow=assistantFileExportRow(String(text));if(fileRow)el.append(fileRow)}messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant')prepareAnswerReader(content,el,text,options.autoOpen===true);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
 function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
 function setPressed(button,value){button.setAttribute('aria-pressed',String(Boolean(value)))}
 // 03 — On-device history. Saved conversations are always searched locally.
@@ -26371,6 +26495,7 @@ main.page:has(#view-module.module-landing.active){overflow-x:hidden!important;ov
 @keyframes route-search-spin{to{transform:rotate(360deg)}}
 @keyframes route-search-breathe{to{opacity:.42}}
 .transit-wait-pulse{animation:route-search-breathe 1.5s ease-in-out infinite alternate}
+.mixed-wait-word{font-size:21px;letter-spacing:.04em;color:#cfe8ee;text-align:center;padding:44px 0}
 @media(prefers-reduced-motion:reduce){.route-search-loading .route-search-spinner,.route-search-loading .route-search-skeleton-lines i{animation:none!important}}
 @media(max-height:640px){#view-module.route-searching.active .route-search-skeleton{min-height:48px}.route-search-loading .route-search-spinner{width:36px;height:36px;border-width:4px;margin:0}.route-search-loading .route-search-skeletons{gap:7px}.route-search-loading .route-search-skeleton-icon{width:28px;height:28px}}
 

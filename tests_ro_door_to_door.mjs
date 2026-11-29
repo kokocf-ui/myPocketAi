@@ -751,3 +751,45 @@ console.log('PASS Romanian intercity door-to-door composition, Bilo deduplicatio
   assert.equal(anchor.departureTime===undefined,true,'no invented departure clock on the unverified stage');
   assert.match(String(anchor.to||''),/Crângași/,'the unverified stage reaches the selected address');
 }
+
+// 16. CFR platform-group labels ("București Nord Gr.A") used to poison stop
+// matching: the token "gr.a" could never appear in a Geoapify name, the
+// arrival station never resolved, the egress promise returned [] and the
+// itinerary silently stranded at Gara de Nord (2026-11-29 device retest).
+{
+  const parsed=parseBiloStopLabel('București Nord Gr.A','','București');
+  assert.deepEqual(parsed.distinctive,['nord'],'platform tokens (Gr.A) are stripped from the matching tokens');
+  assert.equal(parsed.isBareCity,false,'the station is not mistaken for a bare city');
+  assert.match(parsed.displayLabel,/Gr\.A/,'the display label keeps the original provider text');
+
+  const oradea=parseBiloStopLabel('Oradea','','Oradea');
+  assert.equal(oradea.isBareCity,true,'bare city labels still resolve as bare cities');
+  const peron=parseBiloStopLabel('Timișoara Nord Peron 2','','Timișoara');
+  assert.deepEqual(peron.distinctive,['nord'],'Peron N and Linia N tokens are stripped too');
+}
+// 17. Never-strand guarantee: when the arrival stop cannot be resolved at all
+// (geocoder outage — every network call fails), the egress stage still exists
+// as an honest unverified connection instead of vanishing.
+{
+  const failing=async()=>{throw new Error('network_down')};
+  const journeys=[{
+    startDateTime:'2026-12-03T18:09:00.000Z',
+    arrivalDateTime:'2026-12-04T06:23:00.000Z',
+    durationMinutes:734,
+    legs:[{mode:'train',from:'Oradea',to:'București Nord Gr.A',
+      departureTime:'2026-12-03T18:09:00.000Z',
+      arrivalTime:'2026-12-04T06:23:00.000Z',lineNames:[],operator:'CFR Călători'}]
+  }];
+  const enriched=await enrichRomanianDoorToDoorJourneys({},journeys,{
+    originPoint:{latitude:47.05,longitude:21.93,label:'Strada Nufărului 1, Oradea',city:'Oradea',country_code:'RO'},
+    destinationPoint:{latitude:44.42,longitude:26.10,label:'Primaria Capitalei, Strada Izvorul Rece, Bucharest',city:'București',country_code:'RO'},
+    originCity:'Oradea',destinationCity:'București',lang:'ro',maxEnrich:3,maxSubrequests:4,fetchImpl:failing
+  });
+  const legs=enriched[0]?.legs||[];
+  const last=legs.at(-1);
+  assert.ok(last,'the journey keeps at least the intercity leg');
+  if(!legs.some(l=>l.mode==='walking')){
+    assert.equal(last.to||'','Primaria Capitalei, Strada Izvorul Rece, Bucharest','the last stage reaches the destination, not the station');
+    assert.equal(last.unverifiedConnection===true||last.mode!=='train',true,'the completion is an honest unverified or door stage, never a stranded train');
+  }
+}
