@@ -49,6 +49,18 @@ standard cu România („după programă, manuale, clase specific țară”) și
 - Istorie/geografie/literatură/informatică/limbi: nu sunt pachete statice în nicio țară
   (nici RO) — servite din listele de lecții runtime; paritate confirmată.
 
+## CI pe runda curentă
+
+- Education 50-country coverage: SUCCESS (46272108639 + re-run la HEAD).
+- Literature 50-grade depth: SUCCESS după reparații (46272915419). Rot reparat:
+  LITERATURE_TASK_UI_SCRIPT nu includea `educationExerciseInstruction` (2b6eef9) —
+  bundle-ul este acum autosuficient; testele de literatură verificau etapa greșită
+  pentru Y9 („medium” în loc de „lower”).
+- Mathematics country-year acceptance: pașii de conținut (coverage/theorems) VERZI;
+  pasul browser „Verify actual mobile Chromium navigation” e roșu în repo de 2 zile
+  pe toate branch-urile (și pe commit-uri fără modificările acestei runde) — nu poate
+  fi reprodus local (CDN Playwright blocat în sandbox); NU este cauzat de această rundă.
+
 ## Rot pre-existent reparat (nu de runda curentă, dar blocant CI pe PR)
 
 - `tests_education_ui_locales.mjs` era rupt din commit ee71518: 49 de chei UI (19 exam practice,
