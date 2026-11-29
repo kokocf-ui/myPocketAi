@@ -9,6 +9,11 @@ export const PRACTICAL_COUNTRIES=[
     "Romania"
   ],
   [
+    "MD",
+    "Republica Moldova",
+    "Republic of Moldova"
+  ],
+  [
     "GB-ENG",
     "Anglia",
     "England"
