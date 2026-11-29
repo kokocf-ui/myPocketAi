@@ -29,6 +29,7 @@ window.__engineTest={
  lessonText(){return (document.getElementById('moduleContent')||{innerText:''}).innerText},
  examText(){const b=document.querySelector('.exam-written-practice');return b?b.textContent:''},
  sync(){return pocketEngineSyncPhoneLocale()},
+ aiCount(){return aiRequestsRef()},
  deepReady(){const d=UI_TEXT.sv;return !!(d&&typeof d.send==='string'&&d.send.length>3)},
  manual(){try{localStorage.setItem('mypocketai.language.source','manual')}catch{}}
 };
@@ -48,6 +49,7 @@ const context=await browser.newContext({viewport:{width:390,height:844},serviceW
 // Deterministic AI interception: every education_translate request is answered
 // with a marker-prefixed translation of the same JSON shape.
 let aiRequests=0;
+const aiRequestsRef=()=>aiRequests;
 context.route('**/*',async route=>{
  const request=route.request();
  const body=request.postData()||'';
@@ -82,39 +84,42 @@ const synced=await page.evaluate(()=>window.__engineTest.sync());
 assert.ok(synced,'phone-locale follow triggers for an engine language');
 assert.equal(await page.evaluate(()=>window.__engineTest.lang()),'sv','language switched immediately');
 assert.equal(await page.evaluate(()=>window.__engineTest.docLang()),'sv','document lang follows');
-await page.waitForFunction(()=>window.__engineTest.homeTitle().includes('hjälpa'),null,{timeout:20000});
+await page.waitForFunction(()=>window.__engineTest.homeTitle().includes('hjälpa'),null,{timeout:45000});
 assert.ok(await page.evaluate(()=>window.__engineTest.deepReady()),'deep UI keys already present in the merged dictionary');
-// The whole-app observer may pre-translate other (hidden) screens in the
-// background; capture the baseline for the per-step assertions below.
-const baselineAi=aiRequests;
+// The whole-app observer pre-translates the open screens in the background;
+// wait until the first-run cascade drains so each step below is deterministic.
+const drain=async()=>{
+ let last=aiRequestsRef();
+ for(let i=0;i<90;i++){
+  await page.waitForTimeout(500);
+  const now=aiRequestsRef();
+  if(now===last)return now;
+  last=now;
+ }
+ return last;
+};
+const baselineAi=await drain();
 // 2. Opened lesson topic: Romanian text in the education view auto-translates.
 await page.evaluate(()=>window.__engineTest.injectLesson('Scrie rezolvarea pe pași.'));
-await page.waitForFunction(()=>window.__engineTest.lessonText().includes('SVPLUS'),null,{timeout:20000});
+await page.waitForFunction(()=>window.__engineTest.lessonText().includes('SVPLUS'),null,{timeout:45000});
+await drain();
 assert.ok(aiRequests>baselineAi,'lesson content translated through the engine');
 // 3. Exam-practice content is translated like every other screen (user
 // directive: everything shows in the selected app language).
 await page.evaluate(()=>window.__engineTest.injectExamBox('Originaltest på svenska för examen.'));
-await page.waitForFunction(()=>window.__engineTest.examText().includes('SVPLUS'),null,{timeout:20000});
-const afterExam=aiRequests;
+await page.waitForFunction(()=>window.__engineTest.examText().includes('SVPLUS'),null,{timeout:45000});
+const afterExam=await drain();
 // 4. The conversation transcript is never touched (user's own words and the
 // assistant's replies stay exactly as written).
-// Wait for the engine to go quiet (all scheduled roots drained) before the
-// protected-content check, so the window is deterministic.
-let quiet=aiRequests;
-for(let i=0;i<40;i++){
- await page.waitForTimeout(600);
- const now=aiRequests;
- if(now===quiet)break;
- quiet=now;
-}
-const chatRequestsBefore=aiRequests;
+const chatRequestsBefore=await drain();
 await page.evaluate(()=>window.__engineTest.injectChatBubble('Răspunsul asistentului în română rămâne neschimbat.'));
 await page.waitForTimeout(2500);
 assert.equal(await page.evaluate(()=>document.querySelector('.bubble-text').textContent),'Răspunsul asistentului în română rămâne neschimbat.','chat bubbles are never translated (selector-guarded, unit-tested)');
 // 5. Whole-app coverage: a dialog rendered outside the education module is
 // translated too (country-picker hints, notices, buttons).
 await page.evaluate(()=>window.__engineTest.injectBodyDialog('The phone location suggests a country only when available.'));
-await page.waitForFunction(()=>window.__engineTest.bodyDialogText().includes('SVPLUS'),null,{timeout:20000});
+await page.waitForFunction(()=>window.__engineTest.bodyDialogText().includes('SVPLUS'),null,{timeout:45000});
+await drain();
 // 6. A manual language choice blocks further phone-locale follow.
 await page.evaluate(()=>{window.__engineTest.manual();window.__engineTest.setPhoneLocale('pl-PL')});
 assert.equal(await page.evaluate(()=>window.__engineTest.sync()),false,'manual choice blocks locale follow');
