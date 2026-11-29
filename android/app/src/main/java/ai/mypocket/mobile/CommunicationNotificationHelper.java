@@ -35,7 +35,7 @@ public final class CommunicationNotificationHelper {
             final String name=String.valueOf(map.get(deviceId)).trim();
             if(name.length()<1||name.length()>45||!name.matches("[\\p{L}\\p{M}\\p{N} ,.\\-']{1,45}"))return null;
             return name;
-        }catch(Exception _){return null}
+        }catch(Exception error){return null}
     }
 
     public static void show(Context context,String kind,String targetId){
