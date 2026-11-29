@@ -9,7 +9,7 @@ assert.ok(HG_THEME_DATA.length>=30,'Enough subject-specific theory anchors');
 const draft={...HG_LOCAL_GUIDES};
 const originals=Object.fromEntries(Object.entries(HG_LOCAL_GUIDES).map(([k,v])=>[k,JSON.stringify(v)]));
 const coverage=expandHgLessonGuides(HG_SCHOOL_PLANS,draft);
-assert.equal(coverage.generated,497,'Only the 497 chapters without existing original guides are expanded');
+assert.equal(coverage.generated,641,'Only the 641 chapters without existing original guides are expanded (incl. Moldova V-XII)');
 let total=0;
 for(const country of ['RO','GB-ENG'])for(const subject of ['history','geography']){
  for(const [year,rows] of Object.entries(HG_SCHOOL_PLANS[country][subject])){

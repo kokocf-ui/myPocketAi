@@ -219,6 +219,70 @@ export const EXAM_SPECS=[
     "notice": "Nu este un singur examen național de admitere; probele de aptitudini depind de liceu și profil. Exercițiile sunt orientative."
   },
   {
+    "country": "MD",
+    "id": "en9",
+    "ro": "Evaluarea Națională – clasa a IX-a",
+    "en": "National graduation exam, Grade 9",
+    "grades": [
+      "9"
+    ],
+    "subjects": [
+      "romanian",
+      "math",
+      "history"
+    ],
+    "source": "https://ance.gov.md/sites/default/files/09_programa_de_examen_istoria_romanilor_si_universala_ro.pdf",
+    "notice": "Examenul național de absolvire a gimnaziului: probele și programele pe discipline sunt publicate de ANEE. Programa citată aici este cea de istoria românilor și universală; exemplele aplicate sunt originale, nu subiecte oficiale."
+  },
+  {
+    "country": "MD",
+    "id": "bac12",
+    "ro": "Bacalaureat – clasa a XII-a",
+    "en": "Baccalaureate, Grade 12",
+    "grades": [
+      "12"
+    ],
+    "subjects": [
+      "romanian",
+      "math",
+      "history",
+      "biology",
+      "chemistry",
+      "physics",
+      "geography",
+      "computing",
+      "foreign"
+    ],
+    "source": "https://ance.gov.md/sites/default/files/programa_bac_istoria_romanilor_si_universala_romana.pdf",
+    "notice": "Probele de bacalaureat diferă după planul de învățământ și profil; programele pe probe sunt publicate de ANEE. Programa citată este cea de istoria românilor și universală."
+  },
+  {
+    "country": "MD",
+    "id": "university",
+    "ro": "Admitere la universitate – licență",
+    "en": "University admission – bachelor",
+    "grades": [
+      "Universitate"
+    ],
+    "subjects": [
+      "romanian",
+      "math",
+      "biology",
+      "chemistry",
+      "physics",
+      "computing",
+      "history",
+      "geography",
+      "foreign"
+    ],
+    "source": "https://mec.gov.md/",
+    "universityAdmission": true,
+    "advisory": true,
+    "requiresInstitution": false,
+    "requiresProgramme": false,
+    "notice": "Fiecare universitate publică metodologia proprie de admitere și programele probei; nu există un examen național unic de admitere în Republica Moldova."
+  },
+  {
     "country": "GB-ENG",
     "id": "ks2",
     "ro": "KS2 – evaluări Year 6",
@@ -1063,7 +1127,7 @@ export const EXAM_SPECS=[
 // University course revision is not university admission and has no common
 // national examination syllabus or official automatic grading.
 EXAM_SPECS.push({country:'RO',id:'university-course',ro:'Examene universitare · recapitulare orientativă',en:'University course exams · advisory revision',grades:['uni-ba-1','uni-ba-2','uni-ba-3'],subjects:['romanian','math','physics','chemistry','biology','astronomy','history','geography','computing'],source:'https://www.aracis.ro/standarde-specifice-evaluare-pe-domenii-de-licenta/',advisory:true,notice:'Recapitulare pentru examenele disciplinelor de licență, nu admitere. Nu există o programă națională unică; tematica și evaluarea depind de facultate și de fișa disciplinei. Aplicații originale, acoperire parțială, nu barem oficial.'});
-export const EXAM_COUNTRY_CODES=["RO","GB-ENG","GB-SCT","GB-WLS","GB-NIR","FR","PL","PT","DE","ES","IT","NL","IE"];
+export const EXAM_COUNTRY_CODES=["RO","MD","GB-ENG","GB-SCT","GB-WLS","GB-NIR","FR","PL","PT","DE","ES","IT","NL","IE"];
 export const EXAM_SESSION_YEARS=[2026,2027,2028];
 export function examByCountry(country){return EXAM_SPECS.filter(e=>e.country===country)}
 export function examByGrade(country,grade){return examByCountry(country).filter(e=>e.grades.includes(country==='RO'&&String(grade)==='13 seral'?'12':String(grade)))}

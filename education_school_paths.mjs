@@ -1,6 +1,7 @@
 import {HG_GENERAL_GRADE_LESSONS} from './education_general_paths.mjs';
 import {RO_GRADE_LESSONS} from './education_grade_lessons_ro.mjs';
 import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
+import {MD_GRADE_LESSONS} from './education_grade_lessons_md.mjs';
 // Explicit country and grade mapping; only marked official where curriculum source is verified.
 export const EDUCATION_SCHOOL_YEARS={
  RO:{
@@ -787,6 +788,18 @@ export const HG_SCHOOL_SOURCES={
   geography:{grades:['4','5','6','7','8','9','10','11','12'],
    source:'https://www.edu.ro/manuale-scolare'}
  },
+ 'MD':{
+  history:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://mecc.gov.md/sites/default/files/istoria_rom_si_univ_gimnaziu_ro.pdf',
+   gradeSources:{'10':'https://mecc.gov.md/sites/default/files/istoria_roman_si_univ_liceu_ro.pdf',
+    '11':'https://mecc.gov.md/sites/default/files/istoria_roman_si_univ_liceu_ro.pdf',
+    '12':'https://mecc.gov.md/sites/default/files/istoria_roman_si_univ_liceu_ro.pdf'}},
+  geography:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://mecc.gov.md/sites/default/files/geografie_curriculum_gimnaziu_rom.pdf',
+   gradeSources:{'10':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf',
+    '11':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf',
+    '12':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf'}}
+ },
  'GB-ENG':{
   history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
    source:'https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study',
@@ -929,14 +942,16 @@ for(const [subject,years] of Object.entries(ENGLAND_YEAR_STUDY_MODULES)){
 // Add grade-specific subject lessons while retaining established chapter IDs and
 // manually authored core lessons. The mapping is a pedagogical sequence and is
 // never represented as the official mandated order for each year.
-for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LESSONS]]){
+for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LESSONS],['MD',MD_GRADE_LESSONS]]){
  for(const [subject,years] of Object.entries(packs)){
   for(const [grade,rows] of Object.entries(years)){
-   const list=HG_SCHOOL_PLANS[country]?.[subject]?.[grade];if(!list)continue;
+   HG_SCHOOL_PLANS[country]=HG_SCHOOL_PLANS[country]||{};
+   HG_SCHOOL_PLANS[country][subject]=HG_SCHOOL_PLANS[country][subject]||{};
+   const list=HG_SCHOOL_PLANS[country][subject][grade]=HG_SCHOOL_PLANS[country][subject][grade]||[];
    rows.forEach((entry,i)=>{
     const [one,two,focus]=entry;
     const ro=country==='RO'?one:two,en=country==='RO'?two:one;
-    const id=(country==='RO'?'ro':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
+    const id=(country==='RO'?'ro':country==='MD'?'md':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
     if(list.some(e=>e[0]===id||e[1]===ro||e[2]===en))return;
     const query=focus.trim()+' '+(subject==='history'?
       'Învățare: cronologie, terminologie, izvoare autentice, exemplu datat și exercițiu de argumentare.':

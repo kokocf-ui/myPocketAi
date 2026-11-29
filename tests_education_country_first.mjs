@@ -32,6 +32,24 @@ const en1=hgSchoolChapters('GB-ENG','history','beginner','Y1'),en8=hgSchoolChapt
 assert.equal(en1.status,'official-framework');assert.equal(en8.status,'official-framework');
 assert.ok(en1.chapters.every(x=>!en8.chapters.some(y=>y.id===x.id)));
 assert.equal(hgSchoolChapters('FR','history','medium','general-medium').status,'general-learning');
+// Republica Moldova: per-grade national curriculum (MECC 2019/2020), V-XII.
+const md5=hgSchoolChapters('MD','history','lower','5');
+const md9=hgSchoolChapters('MD','history','lower','9');
+const md12=hgSchoolChapters('MD','history','medium','12');
+assert.equal(md5.status,'official-framework','MD history V follows the adopted MECC curriculum');
+assert.equal(md9.status,'official-framework');
+assert.equal(md12.status,'official-framework','MD history XII follows the liceal curriculum');
+assert.ok(md5.chapters.length>=9&&md12.chapters.length>=9);
+assert.ok(md5.chapters.every(x=>x.ro&&x.en));
+assert.ok(md5.source.includes('mecc.gov.md')&&md12.source.includes('mecc.gov.md'));
+assert.equal(hgSchoolChapters('MD','history','beginner','4').status,'general-learning',
+ 'MD primary school has no separate history discipline; honesty kept');
+const mdg8=hgSchoolChapters('MD','geography','lower','8');
+assert.equal(mdg8.status,'official-framework');
+assert.ok(mdg8.chapters.some(x=>/Republicii Moldova|relieful/i.test(x.ro)),'MD geography VIII is the physical geography of the country');
+const mdg12=hgSchoolChapters('MD','geography','medium','12');
+assert.equal(mdg12.status,'official-framework');
+assert.ok(mdg12.source.includes('geografie_liceu_ro.pdf'));
 for(const [country,subjects] of Object.entries(HG_SCHOOL_PLANS))for(const [subject,grades] of Object.entries(subjects))for(const [grade,chapters] of Object.entries(grades)){
  assert.ok(chapters.length>=1,country+'/'+subject+'/'+grade+': no chapters');
  assert.ok(chapters.every(x=>x.length>=4&&x[3].length>45),country+'/'+subject+'/'+grade+': missing detail');

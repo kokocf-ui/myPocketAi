@@ -32,7 +32,13 @@ for(const e of EXAM_SPECS){
 assert.ok(examByCountry('RO').some(x=>x.id==='en8'&&x.grades.includes('8')));
 assert.ok(examByCountry('RO').some(x=>x.id==='bac'));
 const countries=EXAM_COUNTRY_CODES.filter(code=>examByCountry(code).length);
-assert.equal(countries.length,13);
+assert.equal(countries.length,14);
+const mdExams=examByCountry('MD');
+assert.ok(mdExams.some(x=>x.id==='en9'&&x.grades.includes('9')),'MD national graduation exam, Grade 9');
+assert.ok(mdExams.some(x=>x.id==='bac12'&&x.grades.includes('12')),'MD baccalaureate, Grade 12');
+assert.ok(mdExams.some(x=>x.id==='university'),'MD university admission entry');
+assert.ok(mdExams.filter(x=>x.id!=='university').every(x=>x.source.includes('ance.gov.md')),
+ 'MD school exam programmes cite ANEE');
 for(const code of countries){const admission=examByCountry(code).find(x=>x.id==='university');assert.ok(admission&&admission.universityAdmission&&admission.advisory&&!admission.requiresInstitution&&!admission.requiresProgramme,'University field flow must not require institution and faculty: '+code);assert.ok(admission.grades.includes('Universitate'))}
 assert.ok(examByCountry('RO').find(x=>x.id==='university').source.includes('edu.ro'));
 assert.ok(UNIVERSITY_DOMAINS.length>=10);
