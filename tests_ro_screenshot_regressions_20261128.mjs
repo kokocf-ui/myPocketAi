@@ -1650,21 +1650,30 @@ globalThis.fetch = origFetch;
   journeyState.deviceCountry = 'RO';
   ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
   const screen = host.children[0];
-  const [uiTitle, countryLine, fromWrap, toWrap] = screen.children;
+  // Compact stack: the two inputs sit directly under each other (no large
+  // labels, no full-width clear buttons), the ✕ lives inside each field and
+  // the explanatory texts come as one block below both fields.
+  const [uiTitle, fromWrap, toWrap, hintsBox] = screen.children;
   assert.match(String(uiTitle.textContent), /Delimitează plecarea/i, 'Two-field editor must be titled with departure/destination wording');
+  const countryLine = hintsBox.children[2];
   assert.match(String(countryLine.textContent), /stradă, număr, localitate, județ/i, 'Romanian device country must show the Romanian address format');
   assert.match(String(countryLine.textContent), /opțional/i, 'The Romanian hint must mark the postcode as optional');
-  const [fromLabel, fromInput] = fromWrap.children;
-  const [toLabel, toInput] = toWrap.children;
-  assert.equal(String(fromLabel.textContent), 'De la:', 'First field must be labelled De la:');
-  assert.equal(String(toLabel.textContent), 'Către:', 'Second field must be labelled Către:');
+  const fromInput = fromWrap.children[0].children[0];
+  const fromClear = fromWrap.children[0].children[1];
+  const toInput = toWrap.children[0].children[0];
+  const toClear = toWrap.children[0].children[1];
+  assert.equal(String(fromClear.textContent), '✕', 'The departure clear action is an inline ✕ inside the field');
+  assert.equal(String(toClear.textContent), '✕', 'The destination clear action is an inline ✕ inside the field');
   assert.ok(String(fromInput.placeholder).includes('GPS'), 'Empty departure must advertise the GPS fallback');
+  assert.ok(String(toInput.placeholder).includes('Nufărului'), 'Without large labels the placeholder carries the example');
+  assert.match(String(hintsBox.children[0].textContent), /GPS/, 'The departure hint sits below both fields');
+  assert.match(String(hintsBox.children[1].textContent), /prima tastă/, 'The destination hint sits below both fields');
   // Interactive from the first keystroke: a single character explains itself,
   // two or more characters immediately fetch verified suggestions.
   toInput.value = 'N';
   toInput.dispatch('input');
   await flushTimers();
-  assert.match(String(toWrap.children[4].textContent || ''), /Începe să scrii/, 'A single character must explain itself before suggestions');
+  assert.match(String(toWrap.children[1].textContent || ''), /Începe să scrii/, 'A single character must explain itself before suggestions');
   toInput.value = 'Nufărului 1, Oradea';
   toInput.dispatch('input');
   await flushTimers();
@@ -1695,8 +1704,11 @@ globalThis.fetch = origFetch;
   fromSuggestions.children[0].click();
   assert.ok(fromInput.readOnly, 'Selecting an origin must confirm the De la field');
   const gpsCallsAfterSelection = gpsCalls;
-  const actions = screen.children.find(c => String(c.className || '').includes('journey-two-field-actions'));
-  assert.ok(actions, 'Confirmed destination must reveal the travel-mode cards');
+  // The transport-type selection is its own window: it replaces the editor
+  // view and offers Back, it is never appended below the fields.
+  const actions = screen;
+  assert.ok(deepFind(actions, c => String(c.className || '').includes('journey-mode-back')),
+    'Confirmed destination must open the independent travel-mode window');
   const transitCard = deepFind(actions, c => String(c.className || '').includes('journey-two-field-mode-transit'));
   assert.ok(transitCard, 'Mixed-transport mode card must be present');
   transitCard.click();
@@ -1716,18 +1728,19 @@ globalThis.fetch = origFetch;
   journeyState.deviceCountry = 'GB';
   ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
   const screen2 = host.children[0];
-  const countryLine2 = screen2.children[1], fromWrap2 = screen2.children[2], toWrap2 = screen2.children[3];
+  const fromWrap2 = screen2.children[1], toWrap2 = screen2.children[2];
+  const countryLine2 = screen2.children[3].children[2];
   assert.match(String(countryLine2.textContent), /Marea Britanie|UK format/, 'A UK device country must show the UK address format');
   assert.match(String(countryLine2.textContent), /codul poștal|postcode/i, 'The UK hint must mention postcode search');
-  const toInput2 = toWrap2.children[1];
+  const toInput2 = toWrap2.children[0].children[0];
   toInput2.value = 'Nufărului 1, Oradea';
   toInput2.dispatch('input');
   await flushTimers();
   const toSuggestions2 = toWrap2.children.find(c => String(c.className || '').includes('journey-two-field-to-suggestions'));
   toSuggestions2.children[0].click();
-  const actions2 = screen2.children.find(c => String(c.className || '').includes('journey-two-field-actions'));
-  assert.ok(actions2, 'Destination-only confirmation must reveal the mode cards');
-  const departureNote = actions2.children[0];
+  const actions2 = screen2;
+  assert.ok(deepFind(actions2, c => String(c.className || '').includes('journey-two-field-mode-transit')), 'Destination-only confirmation must reveal the mode cards');
+  const departureNote = deepFind(actions2, c => String(c.className || '').includes('journey-origin-confirmation'));
   assert.match(String(departureNote.textContent), /Locația telefonului \(GPS\)/, 'Empty departure must advertise the GPS origin');
   const transitCard2 = deepFind(actions2, c => String(c.className || '').includes('journey-two-field-mode-transit'));
   transitCard2.click();
@@ -1748,18 +1761,18 @@ globalThis.fetch = origFetch;
   gpsMode = 'fail';
   ctx.showTwoFieldJourney({ id: 'journey', mixedJourney: true });
   const screen3 = host.children[0];
-  const fromWrap3 = screen3.children[2], toWrap3 = screen3.children[3];
-  const toInput3 = toWrap3.children[1];
+  const fromWrap3 = screen3.children[1], toWrap3 = screen3.children[2];
+  const toInput3 = toWrap3.children[0].children[0];
   toInput3.value = 'Nufărului 1, Oradea';
   toInput3.dispatch('input');
   await flushTimers();
   const toSuggestions3 = toWrap3.children.find(c => String(c.className || '').includes('journey-two-field-to-suggestions'));
   toSuggestions3.children[0].click();
-  const actions3 = screen3.children.find(c => String(c.className || '').includes('journey-two-field-actions'));
+  const actions3 = screen3;
   deepFind(actions3, c => String(c.className || '').includes('journey-two-field-mode-transit')).click();
   for (let i = 0; i < 8; i++) await new Promise(r => setImmediate(r));
   assert.ok(!screen3.children.some(c => String(c.className || '').includes('transport-departure-step')), 'No calendar may open without a resolvable departure');
-  assert.match(String(toWrap3.children[4].textContent || ''), /Completează câmpul „De la”/, 'GPS failure must instruct the user to fill the departure field');
+  assert.match(String(toWrap3.children[1].textContent || ''), /Completează câmpul „De la”/, 'GPS failure must instruct the user to fill the departure field');
 }
 
 globalThis.fetch = origFetch;

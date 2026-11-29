@@ -165,7 +165,7 @@ function showTwoFieldJourney(choice){
  const text=twoFieldJourneyCopy(),host=$('moduleLayerBody');
  setModuleLayerMode(text.planTitle);
  const root=document.createElement('section');root.className='journey-two-field national-transit-one-field';
- root.style.cssText='display:flex;flex-direction:column;gap:12px;min-width:0;width:100%;padding:4px 0 14px';
+ root.style.cssText='display:flex;flex-direction:column;gap:8px;min-width:0;width:100%;padding:4px 0 14px';
  const title=document.createElement('strong');title.textContent=text.planLabel;title.style.cssText='font-weight:800;font-size:16px';
  const foldSimple=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  const isMetropolitanCompletion=v=>/\b(?:metropolitan(?:\s+area)?|zona\s+metropolitana|area\s+metropolitana|aire\s+metropolitaine|metropolregion|communaute\s+(?:urbaine|d\s+agglomeration|de\s+communes)|urban\s+area|conurbation|greater\s+\w+)\b/i.test(foldSimple(v));
@@ -251,11 +251,15 @@ function showTwoFieldJourney(choice){
   input.autocomplete='off';input.spellcheck=false;input.maxLength=200;
   input.placeholder=role==='from'?text.fromPlaceholder:text.toPlaceholder;
   input.setAttribute('aria-label',(role==='from'?text.fromLabel:text.toLabel)+' '+(role==='from'?text.fromHint:text.toHint));
-  input.style.cssText='box-sizing:border-box;width:100%;min-height:54px;font-size:16px;color:#fff;background:#102d40;border:2px solid #62b9d0;border-radius:16px;padding:12px;outline-offset:2px;touch-action:manipulation';
+  input.style.cssText='box-sizing:border-box;width:100%;min-height:50px;font-size:16px;color:#fff;background:#102d40;border:2px solid #62b9d0;border-radius:14px;padding:10px 46px 10px 11px;outline-offset:2px;touch-action:manipulation';
   const clearBtn=document.createElement('button');clearBtn.type='button';
   clearBtn.className=role==='from'?'journey-two-field-from-clear':'journey-two-field-to-clear';
-  clearBtn.textContent=text.clear||'✕';clearBtn.setAttribute('aria-label',text.clear||'Clear');
-  clearBtn.style.cssText='box-sizing:border-box;width:100%;min-height:40px;padding:7px 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-align:center;border-radius:12px;border:1.5px solid #62b9d0;background:linear-gradient(145deg,#173a4f,#0d2434);color:#eaf9ff;font-size:13.5px;font-weight:750;touch-action:manipulation';
+  clearBtn.textContent='✕';clearBtn.setAttribute('aria-label',text.clear||'Clear');
+  clearBtn.style.cssText='box-sizing:border-box;position:absolute;right:7px;top:50%;transform:translateY(-50%);width:34px;min-height:34px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1.5px solid #62b9d0;background:#0d2434;color:#eaf9ff;font-size:15px;font-weight:750;touch-action:manipulation';
+  const inputRow=document.createElement('div');
+  inputRow.className='journey-two-field-'+role+'-row';
+  inputRow.style.cssText='position:relative;display:flex;min-width:0';
+  inputRow.append(input,clearBtn);
   const hint=document.createElement('p');
   hint.textContent=role==='from'?text.fromHint:text.toHint;
   hint.style.cssText='margin:0;color:#b7d3df;font-size:12.5px;line-height:1.45';
@@ -269,8 +273,10 @@ function showTwoFieldJourney(choice){
   confirmed.style.cssText='display:flex;flex-direction:column;gap:8px';
   const wrap=document.createElement('div');
   wrap.className='journey-two-field-'+role;
-  wrap.style.cssText='display:flex;flex-direction:column;gap:8px;min-width:0';
-  wrap.append(label,input,clearBtn,hint,status,results,confirmed);
+  wrap.style.cssText='display:flex;flex-direction:column;gap:6px;min-width:0';
+  // Compact stack: the input row (with the inline ✕) directly under the other
+  // field; the explanatory texts live below both fields, not between them.
+  wrap.append(inputRow,status,results,confirmed);
   return {role,label,input,clearBtn,hint,status,results,confirmed,wrap};
  };
  const fromField=makeField('from'),toField=makeField('to');
@@ -278,7 +284,11 @@ function showTwoFieldJourney(choice){
  countryLine.className='journey-two-field-country-hint';
  countryLine.textContent=twoFieldAddressFormatHint(twoFieldDeviceCountry());
  countryLine.style.cssText='margin:0;padding:7px 10px;border-radius:10px;border:1px dashed #4d7f97;color:#a9cadb;background:rgba(13,32,48,0.5);font-size:12.5px;line-height:1.45';
- const editorNodes=[title,countryLine,fromField.wrap,toField.wrap];
+ const hintsBox=document.createElement('div');
+ hintsBox.className='journey-two-field-hints';
+ hintsBox.style.cssText='display:flex;flex-direction:column;gap:6px;margin-top:2px';
+ hintsBox.append(fromField.hint,toField.hint,countryLine);
+ const editorNodes=[title,fromField.wrap,toField.wrap,hintsBox];
  const makeButton=(caption,click)=>{
   const button=document.createElement('button');button.type='button';
   button.className='transit-choice-action journey-suggestion';
@@ -398,9 +408,7 @@ function showTwoFieldJourney(choice){
  };
  // Mode cards reuse the illustrated mixed/drive cards of the one-field journey.
  const drawActions=()=>{
-  const actions=root.querySelector('.journey-two-field-actions');
-  if(actions)actions.remove();
-  if(!destination)return;
+  if(!destination){if(!root.querySelector('.transport-departure-datetime'))root.replaceChildren(...editorNodes);return}
   const art=[
    "<svg viewBox='0 0 300 115' width='100%' height='102' xmlns='http://www.w3.org/2000/svg' aria-hidden='true'>",
    "<g fill='none' stroke='#79bfd0' stroke-width='2' stroke-dasharray='4 5' opacity='.75'><path d='M150 102L150 30'/><path d='M150 102L66 71'/><path d='M150 102L234 71'/></g>",
@@ -446,22 +454,31 @@ function showTwoFieldJourney(choice){
    button.onclick=()=>void runMode(mode);
    return button;
   };
+  // Once the destination is confirmed the transport-type selection opens as
+  // its own window (with a Back button), replacing the editor view — it is
+  // never appended as a continuation below the address fields.
   const actionsWrap=document.createElement('div');
   actionsWrap.className='journey-two-field-actions';
   actionsWrap.style.cssText='display:flex;flex-direction:column;gap:10px;width:100%';
+  const back=document.createElement('button');back.type='button';
+  back.className='journey-mode-back';
+  back.textContent=dialogText('← Înapoi','← Back');
+  back.style.cssText='min-height:44px;width:100%;border-radius:14px;border:1.5px solid #62b9d0;background:linear-gradient(145deg,#173a4f,#0d2434);color:#eaf9ff;font-weight:750;touch-action:manipulation';
+  back.onclick=()=>{root.replaceChildren(...editorNodes)};
   const departure=document.createElement('p');
   departure.className='journey-origin-confirmation';
   departure.style.cssText='margin:0;padding:8px 10px;border-radius:10px;color:#e1edf4;background:#173043;font-size:13px;line-height:1.45;overflow-wrap:anywhere';
   departure.textContent=text.fromLabel+' '+(origin?origin.label:text.gpsOrigin)+(origin?'':' — '+text.gpsOrigin.toLowerCase());
-  actionsWrap.append(departure);
+  const destinationChip=document.createElement('p');
+  destinationChip.className='journey-destination-confirmation';
+  destinationChip.style.cssText='margin:0;padding:8px 10px;border-radius:10px;color:#e1edf4;background:#173043;font-size:13px;line-height:1.45;overflow-wrap:anywhere';
+  destinationChip.textContent=text.toConfirmed+': '+String(destination?.label||'');
   const cards=document.createElement('div');
   cards.style.cssText='display:flex;gap:9px;flex-wrap:wrap';
   cards.append(makeModeCard('transit',art),makeModeCard('drive',carArt));
-  actionsWrap.append(cards);
-  root.append(actionsWrap);
-  // Newly confirmed journeys reveal the mode cards instead of hiding them
-  // below the fold on small phone screens.
-  try{for(let element=host;element&&element!==document.body;element=element.parentElement)element.scrollTop=element.scrollHeight}catch{}
+  actionsWrap.append(back,departure,destinationChip,cards);
+  root.replaceChildren(actionsWrap);
+  try{for(let element=host;element&&element!==document.body;element=element.parentElement)element.scrollTop=0}catch{}
  };
  // An empty "De la" field is a GPS departure, resolved at submit time so the
  // permission prompt never interrupts typing.

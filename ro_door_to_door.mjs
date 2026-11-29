@@ -964,6 +964,9 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
           const isW=/^(?:walk|walking|foot|pedestrian)$/.test(rawM);
           const tMode=isW?'walking':/tram|light_rail/.test(rawM)?'tram':/trolley/.test(rawM)?'trolleybus':/subway|metro/.test(rawM)?'metro':/train|rail/.test(rawM)?'train':'bus';
           const line=String(st?.transit?.short_name||st?.transit?.name||st?.route?.short_name||st?.line||'').trim().slice(0,36);
+          // An approximated transit step with no line identity would render as
+          // a generic invented-looking bus; drop it instead of showing it.
+          if(tMode!=='walking'&&!line)continue;
           const fIdx=Math.max(0,Number(st?.from_index)||0);
           const tIdx=Math.min(allCoords.length-1,Math.max(fIdx+1,Number(st?.to_index)||fIdx+1));
           const segCoords=allCoords.slice(fIdx,tIdx+1).filter(c=>Array.isArray(c)&&Number.isFinite(c[0])&&Number.isFinite(c[1]));
@@ -1168,6 +1171,54 @@ export async function planRomanianAirportOrUrbanConnection(env,fromPoint,toPoint
   const latestArrivalMs=latestArrival&&Number.isFinite(Date.parse(latestArrival))?Date.parse(latestArrival):null;
   const departureAtMs=latestArrivalMs!==null?Math.max(earliestStartMs,latestArrivalMs-75*60000):earliestStartMs;
   const inflight=new Map();
+  // Henri Coandă (OTP) has a documented 24/7 airport train to Bucharest North
+  // (~40 min headway, ~20 min ride; official source bucharestairports.ro,
+  // checked 29 Nov 2026). When one end is OTP and the other lies near Gara de
+  // Nord, prefer that rail shuttle over approximated bus alternatives, then
+  // cover the city side with the urban planners (or an explicit unverified
+  // stage when they fail). Headway-based times stay marked indicative.
+  const BUCHAREST_NORTH={latitude:44.4465,longitude:26.0866,label:lang==='en'?'Bucharest North (Gara de Nord)':'București Nord (Gara de Nord)'};
+  const isOtpPoint=p=>String(p?.iata||'')==='OTP'||/henri\s*coand/i.test(String(p?.label||p?.name||''));
+  const nearNorth=p=>{
+    const q=toLatLon(p);
+    return q&&pointDistanceMeters(q,BUCHAREST_NORTH)<=40000;
+  };
+  const railShuttleLegs=(airportPt,cityPt,towardAirport)=>{
+    const fromPt=towardAirport?BUCHAREST_NORTH:airportPt;
+    const toPt=towardAirport?airportPt:BUCHAREST_NORTH;
+    const waitMin=12,rideMin=20;
+    const depMs=latestArrivalMs!==null&&towardAirport
+      ?latestArrivalMs-rideMin*60000-waitMin*60000
+      :Math.max(earliestStartMs,departureAtMs);
+    const arrMs=depMs+rideMin*60000;
+    const fromLabel=String(fromPt.label||'').slice(0,120);
+    const toLabel=String(toPt.label||'').slice(0,120);
+    return [{
+      mode:'train',lineNames:[],stops:[],
+      from:fromLabel,to:toLabel,
+      departurePoint:{lat:fromPt.latitude,lon:fromPt.longitude,latitude:fromPt.latitude,longitude:fromPt.longitude,label:fromLabel},
+      arrivalPoint:{lat:toPt.latitude,lon:toPt.longitude,latitude:toPt.latitude,longitude:toPt.longitude,label:toLabel},
+      arrivalLatLon:{lat:toPt.latitude,lon:toPt.longitude},
+      departureTime:new Date(depMs).toISOString(),
+      arrivalTime:new Date(arrMs).toISOString(),
+      durationMinutes:rideMin,
+      operator:(lang==='en'
+        ?'CFR Călători · airport train, nonstop ~40 min headway (indicative schedule)'
+        :'CFR Călători · tren aeroport, nonstop la ~40 min (orar orientativ)'),
+      localScheduleEstimated:true,
+      coordinates:[[fromPt.longitude,fromPt.latitude],[toPt.longitude,toPt.latitude]],
+      geometryAvailable:false
+    }];
+  };
+  const otpRailRoute=(()=>{
+    if(isOtpPoint(fromSnap)&&nearNorth(toSnap))return {airport:fromSnap,city:toSnap,towardAirport:false};
+    if(isOtpPoint(toSnap)&&nearNorth(fromSnap))return {airport:toSnap,city:fromSnap,towardAirport:true};
+    return null;
+  })();
+  // Verified scheduled data always wins: direct GTFS first, then the OSM
+  // fallback; the documented OTP rail shuttle (with its indicative headway
+  // times) is the intermediate fallback when no scheduled city connection
+  // resolves, and the final resort is an explicit unverified stage.
   let legs=await planDirectRomanianUrbanSegment(env,fromSnap,toSnap,{
     departureAtMs,latestArrivalMs,earliestStartMs,lang,fetchImpl,inflight
   }).catch(()=>null);
@@ -1177,11 +1228,37 @@ export async function planRomanianAirportOrUrbanConnection(env,fromPoint,toPoint
       latestArrivalMs,earliestStartMs,lang,fetchImpl,inflight
     }).catch(()=>null);
   }
+  if(!legs?.length&&otpRailRoute){
+    const {city,towardAirport}=otpRailRoute;
+    let citySide=await planDirectRomanianUrbanSegment(env,BUCHAREST_NORTH,city,{
+      departureAtMs:latestArrivalMs!==null&&!towardAirport
+        ?Math.max(earliestStartMs,latestArrivalMs-40*60000):Math.max(earliestStartMs,departureAtMs+30*60000),
+      latestArrivalMs:towardAirport?latestArrivalMs:null,
+      earliestStartMs,lang,fetchImpl,inflight
+    }).catch(()=>null);
+    if(!citySide?.length&&pointDistanceMeters(toLatLon(BUCHAREST_NORTH),toLatLon(city))>=1200){
+      const fallbackEnv=env?.GEOAPIFY_API_KEY?{...env,RO_OSM_URBAN_FALLBACK:'true'}:env;
+      citySide=await planOsmUrbanTransitSegment(fallbackEnv,BUCHAREST_NORTH,city,{
+        latestArrivalMs:towardAirport?latestArrivalMs:null,
+        earliestStartMs,lang,fetchImpl,inflight
+      }).catch(()=>null);
+    }
+    legs=[
+      ...(towardAirport?[...(citySide||[]),...railShuttleLegs(otpRailRoute.airport,city,true)]:
+        [...railShuttleLegs(otpRailRoute.airport,city,false),...(citySide||[])]),
+      ...((citySide?.length)?[]:unverifiedAnchorLeg(towardAirport?city:BUCHAREST_NORTH,towardAirport?BUCHAREST_NORTH:city,lang))
+    ];
+    if(!legs.length)legs=null;
+  }
   if(!legs?.length)return null;
-  const startDateTime=legs[0].departureTime;
-  const arrivalDateTime=legs.at(-1).arrivalTime;
-  const durationMinutes=Math.max(1,Math.round((Date.parse(arrivalDateTime)-Date.parse(startDateTime))/60000));
-  if(!Number.isFinite(durationMinutes))return null;
+  // Unverified anchor stages carry no clock: journey-level times come from the
+  // first/last leg that actually has one, never from an invented estimate.
+  const startDateTime=legs.map(l=>l.departureTime).find(Boolean);
+  const arrivalDateTime=[...legs].reverse().map(l=>l.arrivalTime).find(Boolean);
+  const durationMinutes=startDateTime&&arrivalDateTime&&Number.isFinite(Date.parse(startDateTime))&&
+   Number.isFinite(Date.parse(arrivalDateTime))?
+   Math.max(1,Math.round((Date.parse(arrivalDateTime)-Date.parse(startDateTime))/60000)):null;
+  if(!durationMinutes)return null;
   return {
     provider:'Romania Urban Transit',
     time_zone:'Europe/Bucharest',
@@ -1189,6 +1266,7 @@ export async function planRomanianAirportOrUrbanConnection(env,fromPoint,toPoint
     arrivalDateTime,
     durationMinutes,
     scheduled:true,
+    unverifiedStages:legs.some(l=>l.unverifiedConnection===true),
     legs
   };
 }

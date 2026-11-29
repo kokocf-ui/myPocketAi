@@ -224,8 +224,11 @@ export async function connectCandidateFlightToGround(env,{
  // Never promote a multi-flight chain to complete without terminal/connection
  // evidence for ALL its intermediate transfers (same IATA is not that proof).
  const airTransfersVerified=flight.legs.length===1;
+ // An itinerary containing an explicitly unverified stage is never 'complete'.
+ const accessUnverified=Boolean(inbound?.legs?.some(l=>l.unverifiedConnection===true));
+ const egressUnverified=Boolean(outbound?.legs?.some(l=>l.unverifiedConnection===true));
  const full=Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&airTransfersVerified&&
-  entry.status==='scheduled_connection_found');
+  entry.status==='scheduled_connection_found'&&!accessUnverified&&!egressUnverified);
  const fare=flight.fareObserved&&Number.isFinite(Number(flight.fareObserved.amount))&&
   Number(flight.fareObserved.amount)>0?{
    amount:Number(flight.fareObserved.amount),currency:String(flight.fareObserved.currency||'')
@@ -233,7 +236,7 @@ export async function connectCandidateFlightToGround(env,{
  return {status:full?'provisional_air_ground_itinerary':'ground_transfer_incomplete',
   completeDoorToDoor:full,bookingVerified:false,
   groundConnectionsVerified:Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&
-   entry.status==='scheduled_connection_found'),
+   entry.status==='scheduled_connection_found'&&!accessUnverified&&!egressUnverified),
   airTransfersVerified,airTransferStatus:airTransfersVerified?'not_required':'intermediate_air_transfer_unverified',
   fareComplete:false,flightFareOnly:fare,
   originLabel:String(origin.label||'').slice(0,140),

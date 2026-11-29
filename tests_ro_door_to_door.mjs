@@ -3,7 +3,7 @@ import worker from './backend.js';
 import {mergeOrAppendBiloJourney,planRomanianNationalJourney,romanianJourneySummary} from './ro_national_transit.mjs';
 import {rankRomanianJourneys,groupRomanianJourneys} from './ro_transport_mode_policy.mjs';
 import {annotateTransportJourneys} from './transport_availability_disclosure.mjs';
-import {parseBiloStopLabel,resolveRomanianIntercityStop,enrichRomanianDoorToDoorJourneys} from './ro_door_to_door.mjs';
+import {parseBiloStopLabel,resolveRomanianIntercityStop,enrichRomanianDoorToDoorJourneys,planRomanianAirportOrUrbanConnection} from './ro_door_to_door.mjs';
 
 // 1. Bilo duplicate removal across mode=all and mode=bus feeds
 {
@@ -722,4 +722,32 @@ console.log('PASS Romanian intercity door-to-door composition, Bilo deduplicatio
     'no invented departure or arrival clock on the unverified stage');
   assert.equal(legs.at(-1).distanceMeters===undefined,true,'no invented distance');
   assert.equal(stranded[0].legs.filter(l=>/coach/.test(l.mode)).length,1,'the verified coach leg stays untouched');
+}
+
+// 15. OTP airport rail shuttle: when neither the Oracle GTFS planner nor the
+// OSM fallback can verify a city connection, the documented Henri Coandă
+// airport train (nonstop ~40 min headway, official source) still bridges the
+// airport and the city side, and the remaining city hop is an explicit
+// unverified stage — no generic invented bus, no stranded traveler.
+{
+  const noData=async()=>({ok:false,status:404,json:async()=>({})});
+  const conn=await planRomanianAirportOrUrbanConnection(
+    {RO_URBAN_API_TOKEN:'x'.repeat(40),RO_URBAN_VPC:{fetch:async()=>new Response(JSON.stringify({error:'feed_not_loaded'}),{status:503})}},
+    {iata:'OTP',label:'Aeroportul Internațional Henri Coandă București',latitude:44.5711,longitude:26.085,country_code:'RO'},
+    {label:'Strada Crângași 2, București',latitude:44.4519,longitude:26.0478,country_code:'RO'},
+    {departureAt:new Date(Date.now()+86400000).toISOString(),lang:'ro',fetchImpl:noData}
+  );
+  assert.ok(conn,'OTP egress with no scheduled data must still resolve through the rail shuttle');
+  assert.equal(conn.unverifiedStages,true,'the city hop is explicitly unverified');
+  const rail=conn.legs.find(l=>l.mode==='train');
+  assert.ok(rail,'the documented OTP airport train is present');
+  assert.match(String(rail.operator||''),/CFR Călători/,'the rail leg names the operator');
+  assert.match(String(rail.operator||''),/orar orientativ|indicative/,'the headway-based times are marked indicative');
+  assert.equal(rail.localScheduleEstimated,true);
+  assert.equal(rail.from,'Aeroportul Internațional Henri Coandă București');
+  assert.match(String(rail.to),/București Nord/,'the rail leg ends at Bucharest North');
+  const anchor=conn.legs.at(-1);
+  assert.equal(anchor.unverifiedConnection===true,true,'the city-side hop stays an honest unverified stage');
+  assert.equal(anchor.departureTime===undefined,true,'no invented departure clock on the unverified stage');
+  assert.match(String(anchor.to||''),/Crângași/,'the unverified stage reaches the selected address');
 }
