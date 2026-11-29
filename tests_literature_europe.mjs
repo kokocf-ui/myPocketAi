@@ -14,7 +14,7 @@ assert.equal(litEuropeanPlan('RO','medium','9','FILO').verified,true);
 assert.equal(litEuropeanPlan('RO','medium','8','TC').verified,false);
 assert.ok(litEuropeanPlan('FR','medium','1ere').units.length>=10,'Expanded advisory French literature programme must expose substantive units');
 assert.equal(litEuropeanPlan('FR','medium','4e').verified,false,'French implementation is phased');
-assert.equal(litEuropeanPlan('GB-ENG','medium','Y9').verified,true);
+assert.equal(litEuropeanPlan('GB-ENG','lower','Y9').verified,true);
 assert.equal(litEuropeanPlan('DE','medium','9').requiresRegion,true);
 assert.equal(litEuropeanPlan('DE','medium','9').verified,false,'Germany needs Land curricula');
 assert.equal(litEuropeanPlan('ES','medium','1 ESO').verified,false,'Spain needs autonomous community');
