@@ -25034,10 +25034,13 @@ async function exportAssistantFileBlob(blob,name){
  return true;
 }
 function assistantFileExportRow(text){
- const lastUser=[...(Array.isArray(state.messages)?state.messages:[])].reverse().find(m=>m?.role==='user')?.text||'';
- const wantsFile=/\\b(?:fi[șs]ier(?:ul|ului)?|file)\\b/i.test(lastUser)&&/\\b(?:txt|pdf|text)\\b/i.test(lastUser)
-  ||/\\.(?:txt|pdf)\\b/i.test(lastUser)
-  ||(/\\b(?:salveaz|descarc|export[ăa]?|save|download)/i.test(lastUser)&&/\\b(?:txt|pdf)\\b/i.test(lastUser));
+ // The file request is honoured from any of the user's last three turns, so
+ // "search X and make me a PDF" keeps the export row even when the reply is
+ // long. Words are matched across the supported app languages.
+ const recentUserTexts=(Array.isArray(state.messages)?state.messages:[]).filter(m=>m?.role==='user').slice(-3).map(m=>String(m.text||''));
+ const wantsFile=recentUserTexts.some(t=>/\\b(?:pdf|txt)\\b/i.test(t)
+  ||/\\.(?:txt|pdf)\\b/i.test(t)
+  ||(/\\b(?:fi[șs]ier(?:ul|ului)?|file|documents?|fitxer|dokument|datei|archivo)\\b/i.test(t)&&/\\b(?:salveaz|descarc|export[ăa]?|save|download|genereaz|creeaz|make|create|fac[ăi]?)\\b/i.test(t)));
  if(!wantsFile)return null;
  const stamp=new Date().toISOString().slice(0,10);
  const row=document.createElement('div');
