@@ -34,7 +34,7 @@ const helper=readFileSync('android/app/src/main/java/ai/mypocket/mobile/Communic
 assert.match(helper,/contactDisplayName\(context,targetId\)/,'notification resolves the sender name on device');
 assert.match(helper,/if\(senderName!=null\)title=senderName;/,'message notifications carry the sender name as title');
 assert.match(helper,/"message"\.equals\(kind\)/,'only private messages use the sender name (lists/invites keep the app title)');
-assert.match(helper,/name\.matches\("\[\\\\p\{L\}\\\\p\{M\}\\\\p\{N\} ,\.\\\\-'\]\{1,45\}"\)/,'sender names are sanitized before display');
+assert.match(helper,/safe=Character\.isLetterOrDigit\(c\)\|\|" ,\.'-_"\.indexOf\(c\)>=0;/,'sender names are sanitized before display');
 const activity=readFileSync('android/app/src/main/java/ai/mypocket/mobile/MainActivity.java','utf8');
 assert.match(activity,/addWebMessageListener\(web,"PocketAndroidCommContacts"/,'frontend can cache contact names natively');
 assert.match(activity,/payload\.length\(\)>24000/,'contact-name cache transfer is size-bounded');
