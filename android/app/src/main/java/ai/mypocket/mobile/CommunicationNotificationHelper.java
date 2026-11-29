@@ -33,7 +33,15 @@ public final class CommunicationNotificationHelper {
             final org.json.JSONObject map=new org.json.JSONObject(raw);
             if(!map.has(deviceId))return null;
             final String name=String.valueOf(map.get(deviceId)).trim();
-            if(name.length()<1||name.length()>45||!name.matches("[\\p{L}\\p{M}\\p{N} ,.\\-']{1,45}"))return null;
+            if(name.length()<1||name.length()>45)return null;
+            // Letters/digits of any script plus a few safe punctuation marks;
+            // no regex escapes, so the Java source stays unambiguous.
+            boolean safe=true;
+            for(int i=0;i<name.length()&&safe;i++){
+                final char c=name.charAt(i);
+                safe=Character.isLetterOrDigit(c)||" ,.'-_".indexOf(c)>=0;
+            }
+            if(!safe)return null;
             return name;
         }catch(Exception error){return null}
     }
