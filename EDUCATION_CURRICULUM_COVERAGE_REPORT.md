@@ -6,7 +6,7 @@ Acest raport descrie registrele existente, nu certifică manuale complete, compe
 
 - Matematică: 799 pachete în 50 sisteme; auditul enumeră 817 trasee, 4 candidați anuali și 7 încadrări parțiale. Câmpul fullyApproved=0 este implicit în cod, nu un rezultat al verificării independente a fiecărui an și nu demonstrează că acoperirea generală lipsește.
 - Fizică, Chimie, Biologie, Astronomie: 2697 pachete în total. Indicatorul fullyApproved=0 este stabilit implicit în cod, nu o măsurătoare a lipsei conținutului sau un audit al tuturor anilor. Materialele și notele comune rămân parțial în HTML și Worker.
-- Matricea generală: 50 sisteme, 11 materii, 7420 selecții valide: 130 încadrări de tip cadru verificat, 646 cu conținut pe clasă neverificat și 6644 generale; 683 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
+- Matricea generală: 50 sisteme, 11 materii, 7420 selecții valide: 150 încadrări de tip cadru verificat, 646 cu conținut pe clasă neverificat și 6624 generale; 681 selecții fără unități. Clasificarea este cea a matricei, nu un audit complet al pachetelor sau al cititoarelor. Pentru Matematică și cele patru Științe, matricea atribuie eticheta generală prin construcție: aceste numere nu dovedesc lipsa acoperirii generale sau lipsa pachetelor.
 - Literatura: 624 rute școlare. Auditul marchează implicit toate țările reviewed=false; aceasta nu dovedește că ele nu au fost revizuite, ci că auditul nu conține evidența unei aprobări individuale. Eticheta de material exact este un rezultat tehnic de rutare, nu o aprobare curriculară.
 
 | Materie Științe | Sisteme cu pachet | Pachete școlare | Pachete universitare | Lecții în pachete | Flag implicit fullyApproved |
@@ -37,7 +37,7 @@ Istorie/Geografie/Informatică: `C/N/G` înseamnă număr de selecții în matri
 | EE | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | ES | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | FI | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
-| FR | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 10/0/110/4/0 |
+| FR | 9/0/4 | 9/0/4 | 0/0/13 | 12 | 10/0/110/8/0 |
 | GR | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/120/0/0 |
 | HR | 0/0/13 | 0/0/13 | 0/0/13 | 12 | 0/0/10/176/0 |
 | HU | 0/0/14 | 0/0/14 | 0/0/14 | 13 | 12/0/0/196/0 |

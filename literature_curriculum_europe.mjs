@@ -41,9 +41,9 @@ export const LIT_EU_PROGRAMS={
  grades:{beginner:['Step 1','Step 2','Step 3'],medium:['Step 4','Step 5']},verified:{beginner:['Step 1','Step 2','Step 3'],medium:['Step 4','Step 5']},
  byLevel:{beginner:[['listen','Understanding languages','Ascultare și înțelegere progresivă.','communication'],['create','Literature and imagination','Povești, poezii și răspuns creativ.','genres'],['express','Expressing ourselves','Citire, scriere, exprimare.','composition']],medium:[['interpret','Literature, form and context','Comparare, interpretare, lectură critică.','criticism'],['communicate','Audience, language and identity','Comunicare, registre și valori culturale.','communication'],['writing','Independent writing','Text argumentativ, creativ și reflexiv.','essay']]}},
  FR:{source:'https://eduscol.education.gouv.fr/4503/francais',sourceTitle:'Éduscol: programmes Français, cycles et lycée',note:'Cycle 4: noul program este introdus eșalonat (5e în 2026, 4e în 2027, 3e în 2028). Première 2026–2027 are un program național de opere distinct. Nu atribui noul program tuturor claselor.',
- grades:{beginner:['CP','CE1','CE2','CM1','CM2','6e'],medium:['5e','4e','3e','2nde','1ere','Terminale']},
- verified:{medium:['5e','1ere']},
- byGrade:{'1ere':[
+ grades:{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale']},
+ verified:{lower:['5e'],medium:['1re']},
+ byGrade:{'1re':[
   ['poetry','Poezie: sec. XIX–XXI','Analizează operele și obiectul de studiu al anului școlar 2026–2027, fără a inventa titlurile obligatorii.','poetry'],
   ['ideas','Literatura de idei: sec. XVI–XVIII','Argumentare, idei și texte în contextul epocii.','criticism'],
   ['novel','Roman și povestire: Evul Mediu–sec. XXI','Interpretarea narațiunii și contexte istorice.','narrative'],

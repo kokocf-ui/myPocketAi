@@ -513,7 +513,7 @@ export const EXAM_SPECS=[
     "ro": "Bac – probe anticipate Première",
     "en": "French Bac anticipated tests",
     "grades": [
-      "1ere"
+      "1re"
     ],
     "subjects": [
       "french",
@@ -528,7 +528,7 @@ export const EXAM_SPECS=[
     "ro": "Baccalauréat – Terminale",
     "en": "French Baccalauréat, Terminale",
     "grades": [
-      "Terminale"
+      "terminale"
     ],
     "subjects": [
       "philosophy",

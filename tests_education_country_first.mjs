@@ -50,6 +50,23 @@ assert.ok(mdg8.chapters.some(x=>/Republicii Moldova|relieful/i.test(x.ro)),'MD g
 const mdg12=hgSchoolChapters('MD','geography','medium','12');
 assert.equal(mdg12.status,'official-framework');
 assert.ok(mdg12.source.includes('geografie_liceu_ro.pdf'));
+// France: per-grade programmes (BOEN n°31 du 30 juillet 2020 for collège,
+// BO spécial n°8 du 25 juillet 2019 for lycée), CM1 to terminale.
+const fr3e=hgSchoolChapters('FR','history','lower','3e');
+const frTle=hgSchoolChapters('FR','history','medium','terminale');
+assert.equal(fr3e.status,'official-framework','FR 3e follows the BOEN n°31 (2020) cycle-4 programme');
+assert.equal(frTle.status,'official-framework','FR terminale follows the BO spécial n°8 (2019) lycée programme');
+assert.ok(fr3e.chapters.some(x=>/guerres totales|Vichy|Résistance/i.test(x.ro)),'FR 3e history anchors on the verified programme themes');
+assert.ok(fr3e.source.includes('eduscol.education.gouv.fr'));
+assert.ok(frTle.source.includes('education.gouv.fr'));
+const frCM1g=hgSchoolChapters('FR','geography','lower','CM1');
+assert.equal(frCM1g.status,'official-framework');
+assert.ok(frCM1g.chapters.some(x=>/locurilor|de viață/i.test(x.ro)),'FR CM1 geography starts from the place of life');
+const fr2nde=hgSchoolChapters('FR','history','lower','2nde');
+assert.equal(fr2nde.status,'official-framework');
+assert.ok(fr2nde.chapters.some(x=>/popularea Pământului/i.test(x.ro)),'FR 2nde history anchors on the peuplement theme');
+assert.ok(hgSchoolChapters('FR','history','beginner','CP').status==='general-learning',
+ 'FR CP has no separate history discipline (questionner le monde) - honesty kept');
 for(const [country,subjects] of Object.entries(HG_SCHOOL_PLANS))for(const [subject,grades] of Object.entries(subjects))for(const [grade,chapters] of Object.entries(grades)){
  assert.ok(chapters.length>=1,country+'/'+subject+'/'+grade+': no chapters');
  assert.ok(chapters.every(x=>x.length>=4&&x[3].length>45),country+'/'+subject+'/'+grade+': missing detail');
