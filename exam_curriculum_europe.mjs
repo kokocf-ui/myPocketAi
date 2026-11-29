@@ -254,6 +254,12 @@ export const EXAM_SPECS=[
     ],
     "source": "https://www.gov.uk/government/publications/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season",
     "requiresBoard": true,
+    "boards": [
+      {"board": "AQA", "spec": "History 8145 · Geography 8035 · Maths 8300 · English Lang/Lit 8700/8702 · Biology 8461 · Chemistry 8462 · Physics 8463", "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"},
+      {"board": "Pearson Edexcel", "spec": "History 1HI0 · Geography A/B 1GA0/1GB0 · Maths 1MA1 · English Lang/Lit 1EN0/1ET0 · Sciences 1BI0/1CH0/1PH0", "url": "https://qualifications.pearson.com/en/qualifications/edexcel-gcses.html"},
+      {"board": "OCR", "spec": "History A/B J410/J411 · Geography A/B J383/J384 · Maths J560 · English Lang/Lit J351/J352 · Gateway/21st Century Sciences", "url": "https://www.ocr.org.uk/qualifications/gcse/"}
+    ],
+    "season": "Sesiunea principală are loc în mai–iunie; calendarul final pe centre de examinare este publicat de JCQ (jcq.org.uk). Rezultatele: august.",
     "notice": "Fiecare materie și format depind de awarding body (AQA, Pearson Edexcel, OCR etc.). Fără board confirmat, subiectele sunt doar de antrenament."
   },
   {
@@ -278,6 +284,12 @@ export const EXAM_SPECS=[
     ],
     "source": "https://www.gov.uk/government/publications/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season",
     "requiresBoard": true,
+    "boards": [
+      {"board": "AQA", "spec": "History 7042 · Geography 7037 · Maths 7357 · Biology 7402 · Chemistry 7405 · Physics 7408 · English Lit A/B 7712/7717", "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"},
+      {"board": "Pearson Edexcel", "spec": "History 9HI0 · Geography 9GE0 · Maths 9MA0 · Biology 9BN0 · Chemistry 9CH0 · Physics 9PH0 · English Lit 9ET0", "url": "https://qualifications.pearson.com/en/qualifications/edexcel-a-levels.html"},
+      {"board": "OCR", "spec": "History A H405 (AS H105) · Geography H481 · Maths H240 · Biology H420 · Chemistry H432 · Physics H556 · English Lit H472", "url": "https://www.ocr.org.uk/qualifications/as-and-a-level/"}
+    ],
+    "season": "Sesiunea principală are loc în mai–iunie; calendarul final pe centre de examinare este publicat de JCQ (jcq.org.uk). Rezultatele: august.",
     "notice": "Alege syllabus/board pentru conținut exact; AS și A-level nu sunt același examen."
   },
   {

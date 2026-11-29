@@ -773,7 +773,34 @@ for(const [subject,levels] of Object.entries(HG_GENERAL_GRADE_LESSONS)){
  }
 }
 
-export const HG_SCHOOL_SOURCES={RO:{history:{grades:['5','6','7','8'],source:'https://www.edu.ro/Ordin_ministru_3393_2017'},geography:{grades:[],source:'https://www.edu.ro/manuale-scolare'}},'GB-ENG':{history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9'],source:'https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study'},geography:{grades:[],source:'https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study'}}};
+// Per-grade official documents. gradeSources overrides the default source for
+// specific years: Romania's liceum programmes live under the edu.ro approved
+// manuals page, England's KS4/KS5 follow the published exam-board
+// specifications (AQA GCSE 8145/8035, A-level 7042/7037) because the
+// National Curriculum is disapplied at Key Stage 4 and 5.
+export const HG_SCHOOL_SOURCES={
+ RO:{
+  history:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://www.edu.ro/Ordin_ministru_3393_2017',
+   gradeSources:{'9':'https://www.edu.ro/manuale-scolare','10':'https://www.edu.ro/manuale-scolare',
+    '11':'https://www.edu.ro/manuale-scolare','12':'https://www.edu.ro/manuale-scolare'}},
+  geography:{grades:['4','5','6','7','8','9','10','11','12'],
+   source:'https://www.edu.ro/manuale-scolare'}
+ },
+ 'GB-ENG':{
+  history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
+   source:'https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study',
+   gradeSources:{Y10:'https://www.aqa.org.uk/subjects/history/gcse/history-8145',
+    Y11:'https://www.aqa.org.uk/subjects/history/gcse/history-8145',
+    Y12:'https://www.aqa.org.uk/subjects/history/as-and-a-level/history-7042',
+    Y13:'https://www.aqa.org.uk/subjects/history/as-and-a-level/history-7042'}},
+  geography:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
+   source:'https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study',
+   gradeSources:{Y10:'https://www.aqa.org.uk/subjects/geography/gcse/geography-8035',
+    Y11:'https://www.aqa.org.uk/subjects/geography/gcse/geography-8035',
+    Y12:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037',
+    Y13:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037'}}
+ }};
 
 // Teaching modules supplement the English Key Stage framework with a usable
 // Year-by-Year study table. DfE publishes Key Stage content, not a mandatory
@@ -920,9 +947,9 @@ for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LE
  }
 }
 
-// Both History and Geography have statutory framework content at KS1–KS3.
-// This verifies the STAGE only; the year-by-year grouping above is pedagogic.
-HG_SCHOOL_SOURCES['GB-ENG'].geography.grades=['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9'];
+// KS1–KS3 statutory framework marking now lives in HG_SCHOOL_SOURCES above,
+// extended per grade (NC PoS for KS1–KS3, AQA exam-board specifications for
+// GCSE/A-level years, and the edu.ro manuals page for the Romanian liceum).
 
 export function educationYears(country,level){
  const lv=level==='intermediate'?'medium':level;
@@ -935,6 +962,7 @@ export function hgSchoolChapters(country,subject,level,grade){
  const data=specific||general;
  const source=HG_SCHOOL_SOURCES[country]?.[subject];
  const official=Boolean(specific&&source?.grades?.includes(String(grade)));
- return {status:official?'official-framework':'general-learning',source:official?source.source:null,
+ const officialSource=official?(source.gradeSources?.[String(grade)]||source.source):null;
+ return {status:official?'official-framework':'general-learning',source:officialSource,
   chapters:data.map(([id,ro,en,query])=>({id,ro,en,query,period:'',curriculumGrade:grade,status:official?'official-framework':'general-learning'}))};
 }

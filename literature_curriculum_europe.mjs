@@ -23,8 +23,8 @@ export const LIT_EU_PROGRAMS={
  ]}},
  'GB-ENG':{source:'https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study',
  sourceTitle:'Department for Education: English, Key Stages 1–4',note:'Programa națională se aplică în Anglia; în KS4, GCSE Literature are cerințe separate, iar exam boards aleg specificațiile. Nu atribui alte reguli Scoției, Țării Galilor sau Irlandei de Nord.',
- grades:{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],medium:['Y7','Y8','Y9','Y10','Y11','Y12','Y13']},
- verified:{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],medium:['Y7','Y8','Y9','Y10','Y11']},
+ grades:{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+ verified:{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11']},
  byLevel:{beginner:[
   ['phonics','Citire, fonetică și vocabular','Decodare, ortografie, fluență și înțelegerea textului.','grammar'],
   ['reading','Lectură de povești, poezii și teatru','Lecturi integrale adecvate vârstei, discuții, inferențe.','genres'],
