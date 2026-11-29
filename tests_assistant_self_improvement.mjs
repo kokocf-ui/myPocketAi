@@ -62,3 +62,54 @@ try{
  const socialDrafts=undefined;
  info('PASS Worker: self-improvement requests stay conversational, prompt never names forbidden topics');
 }finally{globalThis.fetch=originalFetch;console.info=info;console.warn=warn}
+
+// Practical assistance depth (2026-11-29 retest): how-to and specification
+// questions must trigger real research (base + targeted detail query) and the
+// system prompt must demand structured, concrete answers with clarifying
+// questions — never a vague "information is limited" stub.
+{
+ // The research env gets a Tavily key so the dual-query provider task runs.
+ env.TAVILY_API_KEY='mock-tavily';
+ const originalFetch=globalThis.fetch;
+ let tavilyQueries=[];
+ globalThis.fetch=async(input,init)=>{
+  const u=new URL(typeof input==='string'?input:input.url||input);
+  if(u.hostname==='api.tavily.com'){
+   const body=JSON.parse(String(init?.body||'{}'));
+   tavilyQueries.push(String(body.query||''));
+   return Response.json({results:[{
+    title:'Cum să zugrăvești corect o cameră',url:'https://example.org/painting-guide',
+    content:'Pregătire: acoperă mobilierul, spală pereții, chituie găurile. Materiale: amorsă, lavabil 2.5 L per strat per 10 mp, role 18 cm, bandă mascare.'
+   }]});
+  }
+  return originalFetch(input);
+ };
+ try{
+  // Painting help: research runs, prompt carries the assistance contract.
+  const painting=await ask('Ma poate ajuta să zugrăvesc o cameră de 4x3 metri? Ce materiale îmi trebuie?');
+  assert.ok(painting.reply,'painting help gets an answer');
+  assert.ok(tavilyQueries.length>=2,'painting help runs the base and the targeted detail query');
+  assert.ok(tavilyQueries.some(q=>/pa[iș]i|materiale|unelte|specific/i.test(q)),'the detail query targets materials/steps');
+  const paintSystem=String(prompts[0].messages.find(m=>m.role==='system')?.content||'');
+  assert.match(paintSystem,/PRACTICAL ASSISTANCE DEPTH/,'painting help routes to the assistance-depth instructions');
+  assert.match(paintSystem,/clarifying questions/i,'the prompt allows at most two clarifying questions');
+  assert.match(paintSystem,/Never end with a generic/,'the prompt forbids vague "limited information" endings');
+  // Vehicle specification: same systematic behavior.
+  tavilyQueries=[];
+  const car=await ask('Detalii tehnice detaliate despre Honda Civic 2.2 diesel din 2006');
+  assert.ok(car.reply,'vehicle specification gets an answer');
+  assert.ok(tavilyQueries.length>=2,'vehicle specification runs both queries');
+  const carSystem=String(prompts[0].messages.find(m=>m.role==='system')?.content||'');
+  assert.match(carSystem,/PRACTICAL ASSISTANCE DEPTH/,'vehicle specification routes to the assistance-depth instructions');
+  // Pure writing help stays conversational: no assistance prompt, single query at most.
+  tavilyQueries=[];
+  const mail=await ask('Ajută-mă să scriu un email colegului meu despre întârzierea proiectului');
+  const mailSystem=String(prompts[0].messages.find(m=>m.role==='system')?.content||'');
+  assert.doesNotMatch(mailSystem,/PRACTICAL ASSISTANCE DEPTH/,'writing tasks are not hijacked into how-to research');
+  assert.ok(tavilyQueries.length<=1,'writing tasks do not run the dual how-to research');
+ }finally{
+  globalThis.fetch=originalFetch;
+  delete env.TAVILY_API_KEY;
+ }
+}
+console.log('PASS practical assistance depth: how-to & specs run dual research, prompt demands concrete answers');

@@ -117,3 +117,26 @@ assert.ok(body.children.some(e=>e.className==='mixed-surface-dated-leg'));
 assert.match(body.children.find(e=>e.className==='mixed-surface-local-egress').textContent,/Neconfirmat/);
 assert.equal(selectedFlights,1,'Surface selection never starts air enrichment');
 console.log('PASS dated surface details: source times/stops retained, missing egress explicit, no airport dependency');
+
+// Pulsing wait + silent auto-refresh while the mixed search completes in the
+// background (2026-11-29 device retest: the user had to tap refresh 3+ times
+// on an empty screen). The screen now shows a breathing wait card and the
+// search re-queries itself up to twice, bounded per generation.
+{
+ const idxSrc=readFileSync(new URL('./index.js',import.meta.url),'utf8');
+ assert.match(idxSrc,/transit-wait-pulse\{animation:route-search-breathe 1\.5s ease-in-out infinite alternate\}/,
+  'the wait card breathes through the existing route-search animation');
+ assert.match(idxSrc,/Searching complete door-to-door options|Cautăm variantele complete de la ușă la ușă/,
+  'an empty pending screen shows the pulsing wait card instead of dead space');
+ assert.ok(idxSrc.includes('if(!options.length&&!providers.length&&!connections.length&&!surfaceOptions.length&&') ,
+  'the wait card only covers a truly empty options screen');
+ assert.ok(idxSrc.includes('function scheduleMixedAutoRefresh(data,choice,searchGeneration'),
+  'auto-refresh is scheduled from the mixed results path');
+ assert.match(idxSrc,/if\(depth>=2\)return;/,
+  'auto-refresh is bounded to two quiet follow-ups');
+ assert.match(idxSrc,/if\(state\.moduleSearchGeneration!==searchGeneration\)return;/,
+  'a later search cancels the scheduled auto-refresh');
+ assert.match(idxSrc,/if\(data\.mixed_search_pending\)progress\.classList\.add\('transit-wait-pulse'\)/,
+  'the parallel-search note pulses while results are pending');
+}
+console.log('PASS mixed wait pulse + bounded auto-refresh contracts');

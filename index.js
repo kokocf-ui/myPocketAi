@@ -22269,6 +22269,7 @@ function renderMixedUnifiedResults(data,choice){
   ' → '+String(choice?.transitDestination?.label||data?.transit_destination_point?.label||'');host.append(endpoints);
  if(data?.mixed_search_pending||data?.mixed_search_incomplete){
   const progress=document.createElement('p');progress.className='mixed-search-progress';progress.setAttribute('role','status');
+  if(data.mixed_search_pending)progress.classList.add('transit-wait-pulse');
   progress.textContent=data.mixed_search_pending?dialogText('Căutarea continuă în paralel. Poți deschide variantele deja primite.',
    'Search continues in parallel. You can open the options already received.'):
    dialogText('Căutare întreruptă: păstrez variantele primite, dar verificarea nu este completă.',
@@ -22281,6 +22282,15 @@ function renderMixedUnifiedResults(data,choice){
  overview.style.cssText='font-size:13px;line-height:1.45;color:#d5e6ec';host.append(overview);
  const providers=Array.isArray(data?.operator_options)?data.operator_options:[];
  const connections=Array.isArray(data?.ground_connections)?data.ground_connections:[];
+ const waitPulse=document.createElement('p');
+ waitPulse.className='mixed-search-progress transit-wait-pulse';
+ waitPulse.setAttribute('role','status');
+ waitPulse.textContent=dialogText('Cautăm variantele complete de la ușă la ușă… se populează automat.',
+  'Searching complete door-to-door options… results fill in automatically.');
+ if(!options.length&&!providers.length&&!connections.length&&!surfaceOptions.length&&
+    (data?.mixed_search_pending===true||data?.mixed_search_incomplete===true)){
+  host.append(waitPulse);
+ }
  // An operator-page result must not hide a failed/empty flight search.
  // Never translate source failure into the assertion that flights do not exist.
  if(data?.international_journey===true&&(!flights.length||data.flight_search_incomplete===true)){
@@ -23423,6 +23433,26 @@ async function fetchQuickPlaceResponse(body,query,signal,retryTemporary=false,on
  }
  throw new Error(dialogText('Conexiunea cu serverul nu este disponibilă.','Cannot connect to the server.'));
 }
+// While a mixed search is still completing in the background the results
+// screen re-queries itself (up to two quiet follow-ups), so the user no
+// longer has to tap refresh repeatedly; a pulsing wait card covers the gap.
+function scheduleMixedAutoRefresh(data,choice,searchGeneration,nowMs=Date.now()){
+ if(!data?.mixed_search_pending)return;
+ if(Number.isFinite(state.mixedAutoRefreshAt)&&nowMs-state.mixedAutoRefreshAt<4000)return;
+ const depth=Number(choice.mixedAutoDepth||0);
+ if(depth>=2)return;
+ state.mixedAutoRefreshAt=nowMs;
+ setTimeout(()=>{
+  if(state.moduleSearchGeneration!==searchGeneration)return;
+  const layer=document.getElementById('moduleQuickLayer');
+  if(!layer||!layer.classList.contains('open'))return;
+  if(state.moduleSearchBusy||state.busy)return;
+  void runModuleSearch({...choice,mixedAutoDepth:depth+1,
+   transitDepartureAt:choice.transitDepartureAt||null,
+   transitPreference:choice.transitPreference||'all',
+   transitDepartureOffset:choice.transitDepartureOffset||0});
+ },7000);
+}
 async function runModuleSearch(choice){if(state.moduleSearchBusy)return;state.moduleSearchScrollTop=0;state.moduleSearchBodyScrollTop=0;if(choice.kind==='transit'){cancelTransitAccess(true);state.lastTransitChoice=choice}if(choice.kind==='transit'&&!choice.transitDirect&&!choice.prompt.includes('până la ')){showTransitDestination(choice);return}if(choice.kind==='walking'){rememberNavigationSource();enterModuleRouteConversation();state.pendingRouteStart=true;inputEl.value=routeActionsText().walking;await submitMessage();return;}state.moduleSearchCategory=choice;state.moduleSearchBusy=true;const searchGeneration=++state.moduleSearchGeneration;state.mixedProgressDetail=false;let mixedProgressData={status:'success',reply:'',transit:[]};const onMixedProgress=partial=>{if(searchGeneration!==state.moduleSearchGeneration)return;mixedProgressData={...mixedProgressData,...partial,mixed_search_pending:true};state.lastTransitResponse=mixedProgressData;if(!state.mixedProgressDetail){const root=$('moduleLayerBody'),top=root?.scrollTop||0;renderMixedUnifiedResults(mixedProgressData,choice);if(root)root.scrollTop=top}};setModuleLayerMode(localizedQuickChoiceTitle(choice));moduleStatus(quickUiText().searching+' '+localizedQuickChoiceTitle(choice).toLowerCase()+' '+quickUiText().nearby);try{let coords=null;let locationError=null;try{coords=choice.journeyOrigin||await Promise.race([getCurrentCoordinates(false),new Promise((_,reject)=>setTimeout(()=>reject(new Error('GPS timeout (8s)')),8000))])}catch(error){locationError=String(error&&error.message||(dialogText('Nu am putut obține locația telefonului.','Could not access the phone location.')))}if(choice.mixedJourney===true&&(!coords||!Number.isFinite(coords.latitude)||!Number.isFinite(coords.longitude)))throw new Error('mixed_origin_unavailable');if(choice.kind==='transit'&&coords&&Number.isFinite(coords.latitude)&&Number.isFinite(coords.longitude)){state.lastTransitChoice={...state.lastTransitChoice,journeyOrigin:coords};if(choice.mixedJourney===true)state.moduleSearchCategory={...choice,journeyOrigin:coords};}const locationIntent=needsLocation(choice.prompt)||choice.kind==='places'||choice.kind==='transit';const body={message:choice.prompt,language:choice.kind==='places'?'ro':state.language,history:[],module:state.currentModule,location_requested:locationIntent,location:coords,coordinates:coords,location_error:locationError||undefined,quick_place_search:choice.kind==='places',place_category:choice.kind==='places'?(choice.placeCategory||undefined):undefined,journey_origin:choice.journeyOrigin||undefined,transit_destination:choice.transitDestination||undefined,mixed_journey:choice.mixedJourney||undefined,mixed_composition:choice.mixedComposition||undefined,transit_query:choice.transitQuery||undefined,national_public_transport:choice.nationalPublicTransport===true,transit_preference:choice.transitPreference||'all',transit_departure_offset:choice.transitDepartureOffset||0,transit_departure_at:choice.transitDepartureAt||null};const searchAbort=new AbortController();state.mixedSearchAbort=choice.mixedJourney?searchAbort:null;const searchTimeout=setTimeout(()=>searchAbort.abort(),choice.mixedJourney===true?65000:(choice.kind==='places'?35000:25000));let data;try{const queries=choice.title==='Marketuri și brutării'?[{message:'Găsește supermarketuri în apropierea mea.',place_category:'supermarket'},{message:'Găsește brutării și patiserii în apropierea mea.',place_category:'confectionery'}]:[{message:body.message,place_category:body.place_category}];const responses=await Promise.all(queries.map(query=>fetchQuickPlaceResponse(body,query,searchAbort.signal,choice.kind==='places',choice.mixedJourney?onMixedProgress:null)));data=responses[0];if(responses.length>1){const merged=responses.flatMap(item=>Array.isArray(item.places)?item.places:[]);const seen=new Set();data={...data,places:merged.filter(place=>{const key=String(place.id||place.osm_id||[place.name,place.address].join('|')).toLowerCase();if(seen.has(key))return false;seen.add(key);return true}),search_ok:responses.some(item=>item.search_ok)};}if(!Array.isArray(data.places)&&!(typeof data.reply==='string'&&data.reply.trim()))throw new Error('Serverul nu a returnat un răspuns utilizabil.')}finally{clearTimeout(searchTimeout);if(state.mixedSearchAbort===searchAbort)state.mixedSearchAbort=null};if(searchGeneration!==state.moduleSearchGeneration)return;state.placeSearchContext=data.place_context||null;state.distanceSearchContext=data.distance_context||null;state.routeSearchContext=data.route_context||null;state.weatherSearchContext=data.weather_context||null;state.moduleSearchReply=String(data.reply||'').trim();
 if(choice.mixedJourney===true&&data.international_journey===true&&data.transit_available!==true&&!(Array.isArray(data.flight_candidates)&&data.flight_candidates.length)&&!(data.scheduled_surface_options||[]).some(o=>o.completeDoorToDoor===true)){
  const unavailable=String(data.provider_status?.motis||data.reason||'');
@@ -23442,7 +23472,7 @@ state.moduleSearchResults=Array.isArray(data.places)?data.places:[];if(Array.isA
   option.onclick=()=>runModuleSearch({...choice,transitDestination:{label:String(candidate.label||''),latitude:lat,longitude:lon}});
   target.append(option);
  });
-}else if(choice.kind==='transit'&&choice.mixedJourney===true){state.lastTransitResponse=data;if(!state.mixedProgressDetail)renderMixedUnifiedResults(data,choice)}else if(choice.kind==='transit'&&Array.isArray(data.transit)&&data.transit.length){state.lastTransitResponse=data;renderTransitChoices(data.transit)}else if(choice.kind==='transit'&&Array.isArray(data.flight_candidates)&&data.flight_candidates.length){renderMixedUnifiedResults(data,{...choice,mixedJourney:true})}else if(choice.kind==='places'&&state.moduleSearchResults.length){renderModulePlaces(state.moduleSearchResults)}else{moduleStatus(state.moduleSearchReply);if(choice.kind==='transit')appendOfficialUKJourneySources(data,$('moduleLayerBody'));if(choice.kind==='transit'&&!data.transit_available)showTransitRetrySelector(choice,data);if(choice.kind==='places'&&data.search_ok&&state.moduleSearchResults.length===0){const note=document.createElement('p');note.className='muted';note.textContent=dialogText('Căutarea s-a încheiat, dar nu a returnat locații. Poți reveni și încerca din nou.','The search finished but returned no locations. Go back and try again.');$('moduleLayerBody').append(note)}}}catch(error){if(searchGeneration===state.moduleSearchGeneration){
+}else if(choice.kind==='transit'&&choice.mixedJourney===true){state.lastTransitResponse=data;if(!state.mixedProgressDetail)renderMixedUnifiedResults(data,choice);scheduleMixedAutoRefresh(data,choice,searchGeneration)}else if(choice.kind==='transit'&&Array.isArray(data.transit)&&data.transit.length){state.lastTransitResponse=data;renderTransitChoices(data.transit)}else if(choice.kind==='transit'&&Array.isArray(data.flight_candidates)&&data.flight_candidates.length){renderMixedUnifiedResults(data,{...choice,mixedJourney:true})}else if(choice.kind==='places'&&state.moduleSearchResults.length){renderModulePlaces(state.moduleSearchResults)}else{moduleStatus(state.moduleSearchReply);if(choice.kind==='transit')appendOfficialUKJourneySources(data,$('moduleLayerBody'));if(choice.kind==='transit'&&!data.transit_available)showTransitRetrySelector(choice,data);if(choice.kind==='places'&&data.search_ok&&state.moduleSearchResults.length===0){const note=document.createElement('p');note.className='muted';note.textContent=dialogText('Căutarea s-a încheiat, dar nu a returnat locații. Poți reveni și încerca din nou.','The search finished but returned no locations. Go back and try again.');$('moduleLayerBody').append(note)}}}catch(error){if(searchGeneration===state.moduleSearchGeneration){
  const detail=String(error?.message||error);
  const temporary=/failed to fetch|networkerror|network request failed|load failed|^HTTP (?:502|503|504)$/i.test(detail);
  const expired=error?.name==='AbortError';
@@ -26340,6 +26370,7 @@ main.page:has(#view-module.module-landing.active){overflow-x:hidden!important;ov
 .route-search-loading .route-search-skeleton-lines i:last-child{width:57%;height:10px}
 @keyframes route-search-spin{to{transform:rotate(360deg)}}
 @keyframes route-search-breathe{to{opacity:.42}}
+.transit-wait-pulse{animation:route-search-breathe 1.5s ease-in-out infinite alternate}
 @media(prefers-reduced-motion:reduce){.route-search-loading .route-search-spinner,.route-search-loading .route-search-skeleton-lines i{animation:none!important}}
 @media(max-height:640px){#view-module.route-searching.active .route-search-skeleton{min-height:48px}.route-search-loading .route-search-spinner{width:36px;height:36px;border-width:4px;margin:0}.route-search-loading .route-search-skeletons{gap:7px}.route-search-loading .route-search-skeleton-icon{width:28px;height:28px}}
 

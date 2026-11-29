@@ -37,6 +37,14 @@ assert.match(enter,/setTimeout\(\(\)=>\{[^]*?surface\.style\.setProperty\('opaci
 assert.match(enter,/},900\);/,'mist plays ~0.9s alone before the avatar fades in');
 assert.match(enter,/const cloud=ready\?\(t<1\.1\?1:Math\.max\(0,1-\(t-1\.1\)\/2\.4\)\):\.9/,'mist stays full, then dissipates after the avatar appears');
 
+// 4c. Head-sized halo (2026-11-29 device retest): the vapor field wraps the
+// avatar's head, not a tiny spot; clusters spread wide and the ring starts at
+// avatar width, dissolving while the head reaches its final size.
+assert.match(enter,/mistNormal\(\)\*\.33/,'clusters spread across the avatar head width');
+assert.match(enter,/sx:\.105\+\.072\*rand\(\)/,'cluster spread is wide enough for a head-sized halo');
+assert.match(enter,/for\(let i=0;i<190;i\+\+\)/,'the wider halo keeps enough particles');
+assert.match(enter,/const ringScale=1\.0\+\.55\*spread/,'the mist ring starts at avatar width, not 72%');
+
 // 5. Lifecycle and centering kept: face-centered ring, reveal + visibility + finish.
 assert.match(enter, /const cx=width\*\.5,cy=height\*\.47/, 'Mist is centered on face, not chest');
 assert.match(enter, /PocketAvatarAPI\.setVisible\(true\)/, 'renderer visibility kept');

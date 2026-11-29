@@ -62,16 +62,19 @@
  const vaporStamps=[makeVaporStamp(1),makeVaporStamp(2),makeVaporStamp(3),makeVaporStamp(4)];
  const particles=[];
  {
+  // The vapor halo must wrap the avatar's HEAD (about the avatar's own size),
+  // not a small spot: wide clusters around the face center, dissolving as the
+  // head reaches its final size.
   const clusters=[];
   for(let c=0;c<14;c++){
-   const x=Math.max(-.47,Math.min(.47,mistNormal()*.17));
-   clusters.push({x,y:.19+mistNormal()*.039+.06*Math.abs(x),sx:.034+.027*rand(),sy:.026+.023*rand()});
+   const x=Math.max(-.46,Math.min(.46,mistNormal()*.33));
+   clusters.push({x,y:.22+mistNormal()*.05+.05*Math.abs(x),sx:.105+.072*rand(),sy:.05+.042*rand()});
   }
-  for(let i=0;i<150;i++){
+  for(let i=0;i<190;i++){
    const cluster=clusters[Math.floor(rand()*clusters.length)];
    let ox=cluster.x+mistNormal()*cluster.sx;
    let oy=cluster.y+mistNormal()*cluster.sy;
-   if(i%11===0){ox=(rand()<.5?-1:1)*(.18+.21*rand());oy=.07+rand()*.135;}
+   if(i%7===0){ox=(rand()<.5?-1:1)*(.22+.26*rand());oy=.09+rand()*.15;}
    ox=Math.max(-.53,Math.min(.53,ox));
    const dispersion=Math.max(0,1-Math.pow(Math.abs(ox)/.54,1.7));
    const s=rand();
@@ -134,7 +137,7 @@
   // The original 59% center sat noticeably below the head on portrait phones.
   const cx=width*.5,cy=height*.47;
   const scale=width/375;
-  const ringScale=.72+.55*spread;
+  const ringScale=1.0+.55*spread;
   for(const p of particles){
    const life=(t*p.speed*.33+p.cycle)%1;
    const fadeLife=.40+.60*Math.sin(Math.PI*life);
