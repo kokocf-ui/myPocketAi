@@ -573,11 +573,17 @@ import {parseBiloStopLabel,resolveRomanianIntercityStop,enrichRomanianDoorToDoor
 // 6. When Oracle GTFS returns feed_not_loaded (e.g. Oradea 503), OSM Overpass urban relation composes
 //    walking -> tram -> coach -> walking so long urban transfers (>1.4 km) use real local transit instead of multi-km walks.
 {
+  // The enricher rejects transit plans whose access walk would start before
+  // now-2min, so the fixture departure must stay ahead of the wall clock:
+  // tomorrow at 10:30 Oradea time (UTC+2), built from the UTC calendar date.
+  const coachYmd=new Date(Date.now()+86400000+2*3600000).toISOString().slice(0,10);
+  const coachDep=`${coachYmd}T10:30:00+02:00`;
+  const coachArr=`${coachYmd}T13:50:00+02:00`;
   const coachJourney={
     source:'Bilo (date transport România)',
     time_zone:'Europe/Bucharest',
-    startDateTime:'2026-11-29T10:30:00+02:00',
-    arrivalDateTime:'2026-11-29T13:50:00+02:00',
+    startDateTime:coachDep,
+    arrivalDateTime:coachArr,
     durationMinutes:200,
     transferCount:0,
     legs:[{
@@ -587,8 +593,8 @@ import {parseBiloStopLabel,resolveRomanianIntercityStop,enrichRomanianDoorToDoor
       to:'Cluj-Napoca · Autogara Beta',
       fromSourceStopRef:{id:'oradea-gara',latitude:47.0697,longitude:21.9349},
       toSourceStopRef:{id:'cluj-beta',latitude:46.7848,longitude:23.5865},
-      departureTime:'2026-11-29T10:30:00+02:00',
-      arrivalTime:'2026-11-29T13:50:00+02:00',
+      departureTime:coachDep,
+      arrivalTime:coachArr,
       durationMinutes:200,
       operator:'Fany',
       stops:[]
