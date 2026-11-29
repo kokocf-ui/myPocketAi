@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
+import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 
 const index=readFileSync('index.js','utf8');
 assert.ok(index.includes("import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs'"),'engine imported by the app');
@@ -13,7 +14,12 @@ assert.ok(index.includes("typeof pocketEngineBoot==='function'&&!pocketEngineBoo
 assert.ok(index.includes("pocketEngineAvailableLanguages():Object.keys(UI_TEXT)"),'first-install availability includes engine-built dictionaries');
 assert.ok(index.includes("typeof window.pocketEngineAfterLanguageChange==='function'"),'language change triggers an engine rescan');
 assert.ok(index.includes("pocketEngineHandleLanguageSelection(picked)"),'language select accepts all 44 engine languages');
-assert.ok(readFileSync('exam_lesson_practice.mjs','utf8').includes("data-ptr-skip"),'written exam practice keeps the examination language (engine opt-out)');
+assert.ok(!readFileSync('exam_lesson_practice.mjs','utf8').includes('data-ptr-skip'),'exam practice is translated like every other screen');
+assert.ok(TRANSLATION_ENGINE_SCRIPT.includes('#messages,#chatStatus,#notice,#avatarOverlay'),'conversation transcript, status line, toasts and avatar overlay are never translated');
+assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("observe(document.body,{childList:true,subtree:true,characterData:true}"),'the observer watches the whole app document');
+assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("pocketEngineScheduleRoot(document.body,'lang-change')"),'a language change rescans the entire app');
+assert.ok(TRANSLATION_ENGINE_SCRIPT.includes('education-paged-translate-status'),'stale unavailable-notices are hidden after a successful translation');
+assert.ok(TRANSLATION_ENGINE_SCRIPT.includes("'mixed',{targetLanguage:lang}"),'engine batches declare mixed source languages');
 
 for(const fn of ['pocketEngineIsSupported','pocketEngineApplyLanguage','pocketEngineHandleLanguageSelection',
  'pocketEngineSyncPhoneLocale','pocketEngineAvailableLanguages','pocketEngineTranslateRoot','pocketEngineObserve','pocketEngineBoot','pocketEngineAfterLanguageChange'])
@@ -154,4 +160,30 @@ function makeSandbox({saved='',source='',phoneStored='ro-RO',navigatorLocale='ro
  s.pocketEngineBoot();
  assert.ok(s._store['mypocketai.phoneLocale'],'boot records the phone locale');
 }
-console.log('PASS translation engine: 44-language shell, persisted AI dictionaries, phone-locale follow with manual override, exam-language opt-out');
+// 7. Oversized payloads (>16 KB) split into parts, translate in parallel and
+// merge back — the "translation unavailable" failure for big study cards is gone.
+{
+ const store=new Map();let calls=0;const sizes=[];
+ const cfg={state:{language:'en'},CLIENT_CONFIG:{apiUrl:'/api'},
+  localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},
+  document:{createElement:()=>({textContent:''}),getElementById:()=>null},
+  AbortController,setTimeout,clearTimeout,console,
+  fetch:async(_url,opts)=>{
+   calls++;const body=JSON.parse(opts.body);sizes.push(opts.body.length);
+   const input=JSON.parse(body.message.split('Input JSON: ')[1]);
+   const walk=v=>{if(typeof v==='string')return 'ENX '+v;if(Array.isArray(v))return v.map(walk);if(v&&typeof v==='object'){const o={};for(const [k,v2] of Object.entries(v))o[k]=walk(v2);return o}return v};
+   const out={};for(const [k,v] of Object.entries(input))out[k]=walk(v);
+   return {ok:true,json:async()=>({status:'success',reply:JSON.stringify(out)})};
+  }};
+ const ui=vm.runInNewContext(EDUCATION_COUNTRY_UI_SCRIPT+'\n({translate:eduTranslateMaterial})',cfg);
+ const lines=Array.from({length:40},(_,i)=>'Fizica este știința naturii numărul '+i+' care descrie mișcarea corpurilor și forțele care acționează asupra lor în universul vast.');
+ const big={lines,explanation:'Mecanica clasică descrie mișcarea corpurilor macroscopice. '.repeat(700)};
+ assert.ok(JSON.stringify(big).length>16000,'fixture really exceeds the payload cap');
+ const out=await ui.translate(big,'big:test','ro',{targetLanguage:'en',priority:true});
+ assert.ok(out&&Array.isArray(out.lines)&&out.lines.length===40,'array shape preserved after split+merge');
+ assert.ok(out.lines.every(l=>l.startsWith('ENX ')),'every array entry translated');
+ assert.ok(out.explanation.startsWith('ENX '),'oversized single string translated');
+ assert.ok(calls>=3,'split into several requests, not one monolithic failure');
+ assert.ok(sizes.every(sz=>sz<16000),'no request exceeds the payload cap');
+}
+console.log('PASS translation engine: 44-language shell, whole-app auto-translation, chat protection, oversized payload splitting, phone-locale follow with manual override');

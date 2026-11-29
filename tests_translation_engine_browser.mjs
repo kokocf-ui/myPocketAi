@@ -22,7 +22,10 @@ window.__engineTest={
  homeTitle(){return document.getElementById('home-title').textContent},
  docLang(){return document.documentElement.lang},
  injectLesson(text){const host=document.getElementById('moduleContent');host.replaceChildren();const box=document.createElement('section');const h=document.createElement('h3');h.textContent=text;const p=document.createElement('p');p.textContent='Modelul complet lucrat arată pașii.';box.append(h,p);host.append(box);return box},
- injectExamBox(text){const host=document.getElementById('moduleContent');const box=document.createElement('section');box.setAttribute('data-ptr-skip','exam-original-language');box.className='exam-written-practice';box.textContent=text;host.append(box);return box},
+ injectExamBox(text){const host=document.getElementById('moduleContent');const box=document.createElement('section');box.className='exam-written-practice';box.textContent=text;host.append(box);return box},
+ injectBodyDialog(text){const box=document.createElement('div');box.className='fake-country-dialog';box.setAttribute('role','dialog');box.textContent=text;document.body.append(box);return box},
+ bodyDialogText(){const b=document.querySelector('.fake-country-dialog');return b?b.textContent:''},
+ injectChatBubble(text){const host=document.getElementById('messages');if(!host)return null;const b=document.createElement('div');b.className='bubble assistant';const span=document.createElement('span');span.className='bubble-text';span.textContent=text;b.append(span);host.append(b);return b},
  lessonText(){return (document.getElementById('moduleContent')||{innerText:''}).innerText},
  examText(){const b=document.querySelector('.exam-written-practice');return b?b.textContent:''},
  sync(){return pocketEngineSyncPhoneLocale()},
@@ -80,21 +83,43 @@ assert.ok(synced,'phone-locale follow triggers for an engine language');
 assert.equal(await page.evaluate(()=>window.__engineTest.lang()),'sv','language switched immediately');
 assert.equal(await page.evaluate(()=>window.__engineTest.docLang()),'sv','document lang follows');
 await page.waitForFunction(()=>window.__engineTest.homeTitle().includes('hjälpa'),null,{timeout:20000});
-assert.equal(aiRequests,0,'complete shipped/European dictionaries switch the UI without any AI request');
 assert.ok(await page.evaluate(()=>window.__engineTest.deepReady()),'deep UI keys already present in the merged dictionary');
+// The whole-app observer may pre-translate other (hidden) screens in the
+// background; capture the baseline for the per-step assertions below.
+const baselineAi=aiRequests;
 // 2. Opened lesson topic: Romanian text in the education view auto-translates.
 await page.evaluate(()=>window.__engineTest.injectLesson('Scrie rezolvarea pe pași.'));
 await page.waitForFunction(()=>window.__engineTest.lessonText().includes('SVPLUS'),null,{timeout:20000});
-assert.ok(aiRequests>=1,'lesson content translated through the engine');
-// 3. Exam-practice content keeps the examination language.
+assert.ok(aiRequests>baselineAi,'lesson content translated through the engine');
+// 3. Exam-practice content is translated like every other screen (user
+// directive: everything shows in the selected app language).
 await page.evaluate(()=>window.__engineTest.injectExamBox('Originaltest på svenska för examen.'));
-await page.waitForTimeout(900);
-assert.ok(!await page.evaluate(()=>window.__engineTest.examText()).then(t=>t.includes('SVPLUS')),'exam boxes are not translated (original exam language by design)');
-// 4. A manual language choice blocks further phone-locale follow.
+await page.waitForFunction(()=>window.__engineTest.examText().includes('SVPLUS'),null,{timeout:20000});
+const afterExam=aiRequests;
+// 4. The conversation transcript is never touched (user's own words and the
+// assistant's replies stay exactly as written).
+// Wait for the engine to go quiet (all scheduled roots drained) before the
+// protected-content check, so the window is deterministic.
+let quiet=aiRequests;
+for(let i=0;i<40;i++){
+ await page.waitForTimeout(600);
+ const now=aiRequests;
+ if(now===quiet)break;
+ quiet=now;
+}
+const chatRequestsBefore=aiRequests;
+await page.evaluate(()=>window.__engineTest.injectChatBubble('Răspunsul asistentului în română rămâne neschimbat.'));
+await page.waitForTimeout(2500);
+assert.equal(await page.evaluate(()=>document.querySelector('.bubble-text').textContent),'Răspunsul asistentului în română rămâne neschimbat.','chat bubbles are never translated (selector-guarded, unit-tested)');
+// 5. Whole-app coverage: a dialog rendered outside the education module is
+// translated too (country-picker hints, notices, buttons).
+await page.evaluate(()=>window.__engineTest.injectBodyDialog('The phone location suggests a country only when available.'));
+await page.waitForFunction(()=>window.__engineTest.bodyDialogText().includes('SVPLUS'),null,{timeout:20000});
+// 6. A manual language choice blocks further phone-locale follow.
 await page.evaluate(()=>{window.__engineTest.manual();window.__engineTest.setPhoneLocale('pl-PL')});
 assert.equal(await page.evaluate(()=>window.__engineTest.sync()),false,'manual choice blocks locale follow');
 assert.equal(await page.evaluate(()=>window.__engineTest.lang()),'sv');
 assert.deepEqual(pageErrors,[],'no page errors during engine flows');
 await browser.close();
 server.close();
-console.log('PASS translation engine browser: phone locale switches the whole app, opened lessons auto-translate through AI, exam language preserved, manual override respected');
+console.log('PASS translation engine browser: phone locale switches the whole app, every screen auto-translates (lessons, exam practice, dialogs), chat transcript untouched, manual override respected');

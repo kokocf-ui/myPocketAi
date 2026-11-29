@@ -7,18 +7,20 @@
 //    translates the whole interface. The phone locale itself is followed on
 //    every resume unless the user has explicitly chosen a language in Settings
 //    ('mypocketai.language.source'='manual').
-// 2) LESSON CONTENT: a guarded MutationObserver over the education view
-//    (#view-module) auto-translates whatever opened topic text is still in a
-//    source language, using the shared string cache (EDUCATION_UI_TRANSLATIONS
-//    + pocket-edu-str-v1-<lang>) and batched eduTranslateMaterial calls.
-//    Exam-practice boxes keep the examination language by design and are
-//    skipped via [data-ptr-skip], as are code blocks and form fields.
+// 2) WHOLE APP CONTENT: a guarded MutationObserver over the entire document
+//    auto-translates every rendered text that is not in the selected app
+//    language — lesson topics, country/subject/year screens, science cards,
+//    study cards, dialog notices — using the shared string cache and batched
+//    eduTranslateMaterial calls. The conversation transcript (#messages), the
+//    status/toast lines, the avatar overlay and code/form fields are skipped.
+//    New screens added to the app are translated automatically, with no
+//    per-language manual dictionary work.
 // Everything delegates the actual AI work to eduTranslateMaterial, so caching,
 // chunking, in-flight deduplication, validation and the background queue stay
 // in one place.
 export const TRANSLATION_ENGINE_SCRIPT=String.raw`
 const POCKET_ENGINE_LANGUAGES=Object.freeze(["ro","en","fr","de","it","es","pt","nl","ru","pl","hr","sr","hu","tr","cs","sk","sl","bg","el","fi","sv","no","da","is","et","lv","lt","uk","bs","mk","sq","be","ca","ga","cy","mt","eu","gl","lb","fo","hy","ka","az","rm"]);
-const POCKET_ENGINE_MEMORY={inflight:{},seen:new WeakSet(),pending:new Set(),observer:null,booted:false};
+const POCKET_ENGINE_MEMORY={inflight:{},seen:new WeakSet(),pending:new Set(),pendingRoots:new Set(),observer:null,booted:false};
 function pocketEngineIsSupported(lang){return POCKET_ENGINE_LANGUAGES.includes(String(lang||''))}
 function pocketEngineManualChoice(){try{return localStorage.getItem('mypocketai.language.source')==='manual'}catch{return false}}
 function pocketEngineUiDictKey(lang){return 'mypocketai.ui-text-'+String(lang||'')}
@@ -133,7 +135,10 @@ function pocketEngineSyncPhoneLocale(){
  return true;
 }
 // ---- Lesson content auto-translation -------------------------------------
-const POCKET_ENGINE_SKIP='SCRIPT,STYLE,NOSCRIPT,TEMPLATE,CODE,PRE,KBD,TEXTAREA,INPUT,SELECT,[data-ptr-skip]';
+// Conversation bubbles hold the user's own words and the assistant's
+// replies (already in the conversation language); translating them would
+// corrupt both mid-stream. The toast/status/avatar lines are transient.
+const POCKET_ENGINE_SKIP='SCRIPT,STYLE,NOSCRIPT,TEMPLATE,CODE,PRE,KBD,TEXTAREA,INPUT,SELECT,[data-ptr-skip],#messages,#chatStatus,#notice,#avatarOverlay,.education-paged-translate-status';
 const POCKET_ENGINE_SAME_KEY='pocket-engine-same-';
 function pocketEngineLoadSameCache(lang){
  try{return JSON.parse(localStorage.getItem(POCKET_ENGINE_SAME_KEY+lang)||'{}')||{}}catch{return{}}
@@ -150,6 +155,12 @@ function pocketEngineSkipped(node){
  while(el){if(el.matches&&el.matches(POCKET_ENGINE_SKIP))return true;el=el.parentElement}
  return false;
 }
+// Hidden views (display:none screens, closed dialogs, [hidden] notes) are
+// skipped: they cost requests nobody sees and are scanned when shown.
+function pocketEngineVisible(el){
+ if(!el||!el.getClientRects)return true;
+ return el.getClientRects().length>0;
+}
 function pocketEngineCollect(root,lang){
  const map=new Map();
  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode(node){
@@ -157,6 +168,7 @@ function pocketEngineCollect(root,lang){
   if(text.trim().length<2||POCKET_ENGINE_MEMORY.seen.has(node))return NodeFilter.FILTER_REJECT;
   if(pocketEngineSkipped(node))return NodeFilter.FILTER_REJECT;
   if(!/\p{L}/u.test(text))return NodeFilter.FILTER_REJECT;
+  if(!pocketEngineVisible(node.parentElement))return NodeFilter.FILTER_REJECT;
   return NodeFilter.FILTER_ACCEPT;
  }});
  const nodes=[];
@@ -178,6 +190,7 @@ function pocketEngineReplace(node,translation){
 async function pocketEngineTranslateRoot(root,identity){
  const lang=String(state.language||'ro');
  if(!root||!root.isConnected||lang==='ro'||!pocketEngineIsSupported(lang))return;
+ let applied=0;
  const map=pocketEngineCollect(root,lang);
  if(!map.size)return;
  const same=pocketEngineLoadSameCache(lang);
@@ -200,7 +213,7 @@ async function pocketEngineTranslateRoot(root,identity){
  const base=String(identity||'lesson');
  await Promise.all(chunks.map(async(chunk,idx)=>{
   const payload={};chunk.forEach((s,i)=>{payload['s'+i]=s});
-  const translated=await eduTranslateMaterial(payload,'engine:'+base+'-c'+idx+'-'+lang,'ro',{targetLanguage:lang});
+  const translated=await eduTranslateMaterial(payload,'engine:'+base+'-c'+idx+'-'+lang,'mixed',{targetLanguage:lang});
   if(!translated)return;
   const pairs=[],identical=[];
   chunk.forEach((s,i)=>{
@@ -210,40 +223,51 @@ async function pocketEngineTranslateRoot(root,identity){
    pairs.push([s,out]);
    for(const node of map.get(s)||[])pocketEngineReplace(node,out);
   });
+  if(pairs.length)applied+=pairs.length;
   if(pairs.length)eduSetCachedStrings(pairs,lang);
   if(identical.length)pocketEngineMarkSame(lang,identical);
  }));
+ if(applied&&typeof root.querySelectorAll==='function'){
+  // The in-card "translation unavailable, original shown" notice is stale
+  // once this engine has actually translated the content around it.
+  for(const note of root.querySelectorAll('.education-paged-translate-status'))note.hidden=true;
+ }
 }
 function pocketEngineScheduleRoot(root,identity){
- const key=(root&&root.id)||'view';
- if(POCKET_ENGINE_MEMORY.pending.has(key))return;
- POCKET_ENGINE_MEMORY.pending.add(key);
+ if(!root)return;
+ POCKET_ENGINE_MEMORY.pendingRoots.add(root);
+ if(POCKET_ENGINE_MEMORY.pending.has('tick'))return;
+ POCKET_ENGINE_MEMORY.pending.add('tick');
  setTimeout(()=>{
-  POCKET_ENGINE_MEMORY.pending.delete(key);
-  void pocketEngineTranslateRoot(document.getElementById(key)||root,identity||key).catch(()=>{});
+  POCKET_ENGINE_MEMORY.pending.delete('tick');
+  const roots=[...POCKET_ENGINE_MEMORY.pendingRoots];
+  POCKET_ENGINE_MEMORY.pendingRoots.clear();
+  roots.forEach((r,i)=>void pocketEngineTranslateRoot(r,(identity||'live')+'-r'+i).catch(()=>{}));
  },320);
 }
+// Whole-app observer: every screen the app renders (education views, science
+// cards, dialogs, settings sub-screens) is scanned as soon as it appears, so
+// new features are translated automatically without per-language dict work.
 function pocketEngineObserve(){
  if(POCKET_ENGINE_MEMORY.observer||typeof MutationObserver!=='function')return;
  POCKET_ENGINE_MEMORY.observer=new MutationObserver(mutations=>{
   if(String(state.language||'ro')==='ro')return;
   for(const mutation of mutations){
    const target=mutation.target;
-   if(!target||!target.closest)continue;
-   const host=target.closest('#view-module,#moduleQuickLayer');
-   if(!host)continue;
-   const root=host.querySelector('#moduleContent')||host;
-   pocketEngineScheduleRoot(root,'module');
-   return;
+   if(!target||!target.closest||target.closest(POCKET_ENGINE_SKIP))continue;
+   if(mutation.type==='characterData'){if(target.parentElement)pocketEngineScheduleRoot(target.parentElement,'live');continue}
+   for(const node of mutation.addedNodes||[]){
+    if(node.nodeType!==1||!node.closest||node.closest(POCKET_ENGINE_SKIP))continue;
+    pocketEngineScheduleRoot(node,'live');
+   }
   }
  });
- POCKET_ENGINE_MEMORY.observer.observe(document.body,{childList:true,subtree:true});
+ POCKET_ENGINE_MEMORY.observer.observe(document.body,{childList:true,subtree:true,characterData:true});
 }
 function pocketEngineAfterLanguageChange(){
  POCKET_ENGINE_MEMORY.seen=new WeakSet();
  if(String(state.language||'ro')==='ro')return;
- const root=document.getElementById('moduleContent')||document.getElementById('view-module');
- if(root)pocketEngineScheduleRoot(root,'module-lang');
+ pocketEngineScheduleRoot(document.body,'lang-change');
 }
 function pocketEngineBoot(){
  if(POCKET_ENGINE_MEMORY.booted)return;
@@ -254,5 +278,8 @@ function pocketEngineBoot(){
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')void pocketEngineSyncPhoneLocale()});
  }
  pocketEngineObserve();
+ // The initial screen is server-rendered (no mutation): scan it once when the
+ // app opens with a saved non-Romanian language.
+ setTimeout(()=>{if(String(state.language||'ro')!=='ro')pocketEngineScheduleRoot(document.body,'boot')},600);
 }
 `;

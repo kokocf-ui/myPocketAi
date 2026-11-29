@@ -31,7 +31,6 @@ export function examLessonPractice(host){
 }
 async function romanianPractice(host,j,subject,stage,grades,course,bac){
  const box=examEl('section','','exam-written-practice');box.style.cssText='margin:14px 0;padding:12px;border:1px solid #79acbd;border-radius:12px;min-width:0;';
- box.setAttribute('data-ptr-skip','exam-original-language');
  box.append(examEl('h3',examLabel('✍️ Teste cu rezolvare scrisă','✍️ Written practice tests')),
   examEl('p',examLabel('Alege o lecție, apoi cerința. Scrie pașii tăi înainte de a consulta reperul. Asistentul verifică rezolvarea și, dacă este greșită, explică metoda și rezolvarea pas cu pas. Evaluare orientativă, nu barem oficial.','Choose a lesson and a task. Write your working before viewing the reference. The assistant checks it and explains the method and a step-by-step solution when it is wrong. Advisory assessment, not official marking.')));
  if(bac)box.append(examEl('p',examLabel('Recapitulare din lecțiile IX–XII existente. La matematică: traseul M1; la științe: profil real. Nu se presupune că toate temele sunt cerute de orice profil sau probă; verifică programa examenului ales.','Revision from existing grades 9–12 lessons. Mathematics uses M1 and sciences the science track; not every topic is required by every examination. Check the specification.')));
@@ -94,7 +93,6 @@ export const EXAM_LESSON_PRACTICE_SCRIPT='var EXAM_NATIVE_LANES='+JSON.stringify
 // year and language. Original advisory content, never an official paper.
 async function examWrittenPractice(host,j,route,subject){
  const box=examEl('section','','exam-written-practice');box.style.cssText='margin:14px 0;padding:12px;border:1px solid #79acbd;border-radius:12px;min-width:0;';
- box.setAttribute('data-ptr-skip','exam-original-language');
  box.append(examEl('h3',examLabel('✍️ Teste cu rezolvare scrisă','✍️ Written practice tests')),
   examEl('p',examLabel('Teste originale în limba examenului, după programa națională a clasei respective. Scrie răspunsul tău înainte de a consulta reperul. Evaluare orientativă, nu barem oficial.','Original tests in the examination language, following that year\'s national programme. Write your answer before viewing the reference. Advisory assessment, not official marking.')));
  if(j.grade&&j.grade!==route.grade)box.append(examEl('p',examLabel('Materialul scris acoperă anul examenului ('+route.grade+'); cerințele rămân valabile pentru clasa selectată.','The written material covers the examination year ('+route.grade+'); the tasks remain valid for the selected year.')));

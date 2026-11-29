@@ -596,6 +596,59 @@ function eduTranslationContainsEcho(original,translated,target,sourceLanguage){
    eduObviousUntranslatedRomanian(a,b,target);
  });
 }
+// Oversized payloads (>16 KB) are split into shape-preserving parts,
+// translated through the same pathway in parallel and merged back, so large
+// study cards translate instead of failing with "translation unavailable".
+function eduSplitTranslationPayload(original){
+ if(!original||typeof original!=='object'||Array.isArray(original))return null;
+ const LIMIT=15000;
+ const size=value=>JSON.stringify(value===undefined?null:value).length;
+ const splitString=(key,text,out)=>{
+  let rest=String(text);
+  while(size(rest)>12000){
+   let cut=rest.lastIndexOf('\n\n',12000);
+   if(cut<4000)cut=rest.lastIndexOf('. ',12000);
+   if(cut<4000)cut=rest.lastIndexOf(' ',12000);
+   if(cut<4000)cut=12000;
+   out.push({[key]:rest.slice(0,cut+1)});
+   rest=rest.slice(cut+1);
+  }
+  if(rest)out.push({[key]:rest});
+ };
+ const splitValue=(key,value,out)=>{
+  if(Array.isArray(value)){
+   if(size(value)<=LIMIT){out.push({[key]:value});return}
+   const mid=Math.max(1,Math.floor(value.length/2));
+   splitValue(key,value.slice(0,mid),out);splitValue(key,value.slice(mid),out);return;
+  }
+  if(value&&typeof value==='object'){
+   if(size(value)<=LIMIT){out.push({[key]:value});return}
+   const entries=Object.entries(value);
+   const mid=Math.max(1,Math.floor(entries.length/2));
+   splitValue(key,Object.fromEntries(entries.slice(0,mid)),out);
+   splitValue(key,Object.fromEntries(entries.slice(mid)),out);return;
+  }
+  const text=String(value??'');
+  if(size(text)<=12000){out.push({[key]:value===undefined?'':value});return}
+  splitString(key,text,out);
+ };
+ const out=[];
+ for(const [k,v] of Object.entries(original))splitValue(k,v,out);
+ return out.some(Boolean)&&out.length?out:null;
+}
+function eduMergeTranslationParts(parts){
+ const merged={};
+ for(const part of parts){
+  for(const [k,v] of Object.entries(part||{})){
+   const cur=merged[k];
+   if(cur===undefined)merged[k]=v;
+   else if(Array.isArray(cur)&&Array.isArray(v))merged[k]=cur.concat(v);
+   else if(cur&&typeof cur==='object'&&v&&typeof v==='object')merged[k]={...cur,...v};
+   else merged[k]=String(cur)+'\n\n'+String(v);
+  }
+ }
+ return merged;
+}
 function eduTranslationCacheKey(original,identity,sourceLanguage='ro',targetLang){
  const lang=targetLang||state.language||'ro';
  const serialized=JSON.stringify(original);
@@ -661,7 +714,14 @@ async function eduTranslateMaterial(original,identity,sourceLanguage='ro',opts){
   }
  }
  const serialized=JSON.stringify(original);
- if(serialized.length>16000)return null;
+ if(serialized.length>16000){
+  const parts=eduSplitTranslationPayload(original);
+  if(!parts)return null;
+  const translatedParts=await Promise.all(parts.map((part,idx)=>eduTranslateMaterial(part,String(identity||'lesson')+'-p'+idx,sourceLanguage,{priority,targetLanguage:lang})));
+  if(!translatedParts.every(Boolean))return null;
+  const merged=eduMergeTranslationParts(translatedParts);
+  return eduValidateTranslation(original,merged)?merged:null;
+ }
  const key=eduTranslationCacheKey(original,identity,sourceLanguage,lang);
  if(!key)return null;
  try{
