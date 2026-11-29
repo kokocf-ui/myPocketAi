@@ -10,7 +10,7 @@ const point=p=>p&&p.latitude!=null&&p.longitude!=null&&Number.isFinite(+p.latitu
 export async function searchMixedIndicativeOptions(env,{
  origin,destination,departureAt=null,language='ro',international=false,cache=null,cacheBaseUrl=null,
  signal=null,onProgress=null,includeFlights=true,includeGroundDiscovery=true,
- maxFlightQueries=4,flightEnrichLimit=6
+ maxFlightQueries=4,flightEnrichLimit=6,strictAirDoorConnection=false
 }={},dependencies={}){
  if(!point(origin)||!point(destination))return {};
  const rad=Math.PI/180,lat=(destination.latitude-origin.latitude)*rad,lon=(destination.longitude-origin.longitude)*rad;
@@ -65,6 +65,7 @@ export async function searchMixedIndicativeOptions(env,{
    try{
     const enriched=await beforeTransitAbort(()=>prepare(env,{candidates:flights,origin,destination,requestedAt:departureAt||new Date().toISOString(),language,limit:enrichCap,airportCandidates:air?.airportCandidates},
       {planAccess:dependencies.planAccess,planEgress:dependencies.planEgress,planRegional:dependencies.planRegional,
+       planNationalAccess:dependencies.planNationalAccess,planNationalEgress:dependencies.planNationalEgress,
        budgetMs:20000,signal:enrichAbort.signal,onPrepared:publishPrepared}),enrichAbort.signal,null);
     if(Array.isArray(enriched)&&enriched.length){
      const merged=[...enriched,...flights.slice(enriched.length)];
@@ -87,6 +88,13 @@ export async function searchMixedIndicativeOptions(env,{
    flight_search_status:air?.status||'provider_unavailable',flight_search_incomplete:air?.searchIncomplete===true});
   return {air,flights,ready};
  })();
+ // Strict door-connection policy (2026-11-29 retest): an air variant without
+ // a verified ground connection at BOTH ends — door→airport arrival by the
+ // check-in deadline and a verified landing→door egress — is not displayed.
+ const applyDoorConnectionPolicy=flights=>{
+  const kept=flights.filter(f=>f?.itinerary?.completeDoorToDoor===true);
+  return {kept,dropped:flights.length-kept.length};
+ };
  const [{air,flights,ready},groundResult,surfaceResult]=await Promise.all([
   airWork,
   includeGroundDiscovery&&km>=30?bounded(groundWork,20000,groundFallback):Promise.resolve({status:'disabled',operators:[]}),
@@ -95,8 +103,13 @@ export async function searchMixedIndicativeOptions(env,{
  clearTimeout(groundTimer);groundAbort.abort();
  signal?.removeEventListener('abort',cancel);
  const ground=groundResult||groundFallback();
+ const strictAir=strictAirDoorConnection===true;
+ const airPresentation=strictAir?applyDoorConnectionPolicy(flights):{kept:flights,dropped:0};
+ const shownFlights=airPresentation.kept;
  return {
   planning_scope:'indicative_multimodal',seat_confirmation_required:false,
+  ...(strictAir?{strict_air_door_connection:true,
+   flights_without_door_connection:airPresentation.dropped}:{}),
   flight_search_status:air?.status||'provider_unavailable',
   flight_dates_checked:Array.isArray(air?.datesChecked)?air.datesChecked:[],
   flight_airport_candidates:air?.airportCandidates||null,
@@ -105,7 +118,7 @@ export async function searchMixedIndicativeOptions(env,{
   flight_source_cache_used:air?.fromCachedProviderResults===true,
   flight_provider_queries:Number(air?.providerSearchCount)||0,
   flight_candidates_received:Array.isArray(air?.candidates)?air.candidates.length:0,
-  ...(flights.length?{flight_candidates:flights,flight_details_prepared:ready}:{}),
+  ...(shownFlights.length?{flight_candidates:shownFlights,flight_details_prepared:ready}:{}),
   ...groundFields(ground),...surfaceResult
  };
 }

@@ -73,7 +73,7 @@
    const x=Math.max(-.44,Math.min(.44,mistNormal()*.30));
    clusters.push({x,y:-.04+mistNormal()*.14+.05*Math.abs(x),sx:.09+.06*rand(),sy:.055+.04*rand()});
   }
-  for(let i=0;i<210;i++){
+  for(let i=0;i<240;i++){
    const cluster=clusters[Math.floor(rand()*clusters.length)];
    let ox=cluster.x+mistNormal()*cluster.sx;
    let oy=cluster.y+mistNormal()*cluster.sy;
@@ -82,7 +82,7 @@
    const dispersion=Math.max(0,1-Math.pow(Math.abs(ox)/.62,1.7));
    const s=rand();
    particles.push({ox,oy,r:s<.11?(.8+rand()*2):s<.64?(4+rand()*9):(13+rand()*15),
-    a:(.16+.24*rand())*dispersion,speed:.28+.83*rand(),phase:rand()*6.28,
+    a:(.22+.26*rand())*dispersion,speed:.28+.83*rand(),phase:rand()*6.28,
     cycle:rand(),drift:.5+rand()*.8,stamp:(i+Math.floor(rand()*4))%4});
   }
  }
@@ -149,7 +149,7 @@
    const y=cy+p.oy*height*ringScale-life*.034*height+Math.cos(t*.65+p.phase)*height*.004;
    const radius=p.r*(.82+life*.48)*scale*(1+spread*.35);
    if(radius<.35)continue;
-   ctx.globalAlpha=Math.min(.5,p.a*density*fadeLife*cloud);
+   ctx.globalAlpha=Math.min(.72,p.a*density*fadeLife*cloud);
    ctx.drawImage(vaporStamps[p.stamp],x-radius,y-radius,radius*2,radius*2);
   }
   ctx.globalAlpha=1;

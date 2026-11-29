@@ -82,6 +82,7 @@ import {addRomanianWalkingAccess} from "./ro_urban_walking.mjs";
 import {romanianNationalQuery,romanianHistoryJourney,planRomanianNationalJourney,romanianDepartureDate,bucharestTravelDate,romanianJourneySummary,reverseRomanianOriginCity,canonicalizeRomanianCityName} from "./ro_national_transit.mjs";
 import {enrichRomanianDoorToDoorJourneys} from "./ro_door_to_door.mjs";
 import {discoverAutogariCoachJourneys} from './autogari_coach_discovery.mjs';
+import {composeNationalAirportGroundConnection} from './mixed_ro_national_access.mjs';
 import {classifyNewsRequest,requiresLiveNewsRetrieval} from "./response_intent.mjs";
 import {normalizeStorybookRequest,storybookSystemPrompt,storybookUserPrompt,parseStorybookChapters,storybookQualityIssue} from "./storybook_generation.mjs";
 import {fetchStorybookHistory} from "./storybook_history_research.mjs";
@@ -4565,7 +4566,9 @@ async function handleBackendRequest(request, env, runtime={}) {
             reply:lang==='ro'?'Variante primite; căutarea continuă.':'Options received; search continues.',
             transit_destination_point:overrides.destination||data.transit_destination,...fields}),
           cacheBaseUrl:new URL(request.url).origin,...overrides
-        },{planAccess:localPointPlanner,planEgress:localEgress,planRegional:searchRomanianAirportOnward});
+        },{planAccess:localPointPlanner,planEgress:localEgress,planRegional:searchRomanianAirportOnward,
+         planNationalAccess:(e,req)=>composeNationalAirportGroundConnection(e,req),
+         planNationalEgress:(e,req)=>composeNationalAirportGroundConnection(e,req)});
         return indicativePromise;
       };
 
@@ -4720,7 +4723,12 @@ async function handleBackendRequest(request, env, runtime={}) {
             // (bounded 20 s in parallel; honest links, no invented schedules).
             includeGroundDiscovery:true,
             maxFlightQueries:3,
-            flightEnrichLimit:4
+            flightEnrichLimit:4,
+            // 2026-11-29 retest: air variants without a verified door
+            // connection (check-in time included, overnight departure allowed)
+            // are not displayed at all; the national RO ground composer plans
+            // the real earlier departure before the variant is dropped.
+            strictAirDoorConnection:true
           };
           // Independent coach layer: Autogari.RO aggregates the private
           // Romanian carriers with real listed departures. It runs in

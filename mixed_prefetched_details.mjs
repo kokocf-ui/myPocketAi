@@ -35,7 +35,9 @@ export async function prepareMixedFlightOptions(env,{
 }={},{
  connect=connectCandidateFlightToGround,
  discover=discoverAirportCandidates,resolveZone=resolveAirportZone,
- planAccess,planEgress=null,planRegional=null,now=Date.now(),budgetMs=20000,signal=null,onPrepared=null
+ planAccess,planEgress=null,planRegional=null,
+ planNationalAccess=null,planNationalEgress=null,
+ now=Date.now(),budgetMs=20000,signal=null,onPrepared=null
 }={}){
  const selected=Array.isArray(candidates)?candidates.slice(0,Math.max(0,Math.min(6,limit))):[];
  if(!point(origin)||!point(destination))return selected.map(flight=>({
@@ -64,7 +66,10 @@ export async function prepareMixedFlightOptions(env,{
     origin,destination,flight,requestedAt,language
    },{discover:cachedDiscover,resolveZone:cachedZone,
     ...(typeof planAccess==='function'?{planAccess}:{}),
-    planEgress,planRegional,now,budgetMs,signal});
+    planEgress,planRegional,
+    ...(typeof planNationalAccess==='function'?{planNationalAccess}:{}),
+    ...(typeof planNationalEgress==='function'?{planNationalEgress}:{}),
+    now,budgetMs,signal});
    const prepared={...flight,itinerary:{
     ...incomplete(flight,origin,destination,details?.status||'provider_unavailable'),
     ...(details&&typeof details==='object'?details:{})

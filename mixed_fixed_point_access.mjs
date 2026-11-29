@@ -52,7 +52,12 @@ export async function planFixedPointBoardingAccess(env,{
  const rad=Math.PI/180,dLat=(+boardingPoint.latitude-+origin.latitude)*rad,dLon=(+boardingPoint.longitude-+origin.longitude)*rad;
  const h=Math.sin(dLat/2)**2+Math.cos(+origin.latitude*rad)*Math.cos(+boardingPoint.latitude*rad)*Math.sin(dLon/2)**2;
  const distKm=12742*Math.atan2(Math.sqrt(h),Math.sqrt(Math.max(0,1-h)));
- const offsets=distKm>=85&&deadline-earliest>=6*3600000
+ // Long corridors (≥150 km) reach the boarding deadline with a previous-day
+ // departure: probe up to 14 hours before the deadline so overnight trains
+ // and coaches are searched, not just same-day hops (2026-11-29 retest).
+ const offsets=distKm>=150&&deadline-earliest>=12*3600000
+  ?[deadline-14*3600000,deadline-10*3600000,deadline-6.5*3600000,deadline-4*3600000,deadline-2*3600000]
+  :distKm>=85&&deadline-earliest>=6*3600000
   ?[deadline-6.5*3600000,deadline-4*3600000,deadline-2*3600000]
   :[deadline-4*3600000,deadline-2*3600000];
  let candidates=offsets

@@ -24,8 +24,8 @@ assert.match(enter, /ctx\.drawImage\(vaporStamps\[p\.stamp\]/, 'particles render
 
 // 3. Alpha stays in mist territory (never a glowing dot).
 const clamp = enter.match(/Math\.min\((\.[\d]+),p\.a\*density\*fadeLife\*cloud\)/);
-assert.ok(clamp && parseFloat(clamp[1]) <= 0.5, `sprite alpha clamped low (got ${clamp && clamp[1]})`);
-assert.match(enter, /a:\(\.16\+\.24\*rand\(\)\)\*dispersion/, 'base sprite alpha stays in the v4 mist range (.16-.40), dense enough to cover the avatar');
+assert.ok(clamp && parseFloat(clamp[1]) <= 0.75, `sprite alpha clamped low (got ${clamp && clamp[1]})`);
+assert.match(enter, /a:\(\.22\+\.26\*rand\(\)\)\*dispersion/, 'base sprite alpha stays dense enough to actually cover the avatar (.22-.48; 2026-11-29 second retest: still too transparent)');
 
 // 4. Mist scale: large soft sprites (up to ~28px base), not 1.4-6.1px bubbles.
 assert.doesNotMatch(enter, /size:1\.4\+rand\(\)\*4\.7/, 'old tiny bubble sizing removed');
@@ -42,7 +42,7 @@ assert.match(enter,/const cloud=ready\?\(t<1\.1\?1:Math\.max\(0,1-\(t-1\.1\)\/2\
 // avatar width, dissolving while the head reaches its final size.
 assert.match(enter,/mistNormal\(\)\*\.30/,'clusters spread across the avatar head width');
 assert.match(enter,/sx:\.09\+\.06\*rand\(\)/,'cluster spread is wide enough for a head-sized halo');
-assert.match(enter,/for\(let i=0;i<210;i\+\+\)/,'the wider halo keeps enough particles');
+assert.match(enter,/for\(let i=0;i<240;i\+\+\)/,'the wider halo keeps enough particles');
 assert.match(enter,/const ringScale=1\.0\+\.55\*spread/,'the mist ring starts at avatar width, not 72%');
 // 2026-11-29 second retest: the fog must COVER the avatar, not a narrow
 // streak at the neck — vertical band symmetric around the face center,

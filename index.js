@@ -16218,6 +16218,16 @@ function eduOpenPrint(mode='save'){
  const title=String(material.title||'Material educațional').trim().slice(0,120)||'Material educațional';
  const closeReaderAfterExport=typeof arguments[2]==='function'?arguments[2]:null;
  if(window.PocketAndroidPrint?.postMessage){
+  // Honest connectivity declaration (2026-11-29 retest): the Android print
+  // sheet discovers Wi-Fi (network) printers automatically through the
+  // system print service, but Bluetooth printers are NOT visible to the
+  // Android print framework — those need the manufacturer app.
+  if(!window.__pocketEduPrintConnectivityShown){
+   window.__pocketEduPrintConnectivityShown=true;
+   pocketInfo(learningLabel('Căutarea imprimantei','Printer search'),
+    learningLabel('Căutarea folosește serviciul de printare Android: imprimantele Wi-Fi din aceeași rețea sunt descoperite automat în foaia de printare. Imprimantele Bluetooth nu sunt vizibile pentru serviciul de printare Android — pentru ele folosește aplicația producătorului sau printează PDF-ul salvat din aplicația respectivă. Salvarea ca PDF rămâne disponibilă oricând.',
+     'Printer search uses the Android print service: Wi-Fi printers on the same network are discovered automatically in the print sheet. Bluetooth printers are not visible to the Android print service — use the manufacturer app for them, or print the saved PDF from that app. Save as PDF stays available at any time.'));
+  }
   eduPdfExportPending=true;
   window.pocketEduPrintResult=state=>{
    eduPdfExportPending=false;
@@ -16254,7 +16264,9 @@ function eduOpenPrint(mode='save'){
   return;
  }
  if(mode==='print'){
-  pocketInfo(learningLabel('Imprimare PDF','PDF printing'),learningLabel('Imprimarea cu salvare automată PDF necesită aplicația Android actualizată.','Printing with mandatory PDF saving requires the updated Android app.'));return;
+  pocketInfo(learningLabel('Imprimare PDF','PDF printing'),
+   learningLabel('Imprimarea folosește serviciul de printare al browserului: imprimantele Wi-Fi din rețea sunt listate automat. Imprimantele Bluetooth nu sunt vizibile pentru serviciul de printare — folosește aplicația producătorului. Imprimarea cu salvare automată PDF necesită aplicația Android actualizată.',
+    'Printing uses the browser print service: network Wi-Fi printers are listed automatically. Bluetooth printers are not visible to the print service — use the manufacturer app. Printing with mandatory PDF saving requires the updated Android app.'));return;
  }
  // Browser fallback: use the system Print > Save as PDF workflow.
  const win=window.open('','_blank');
@@ -22297,6 +22309,14 @@ function renderMixedUnifiedResults(data,choice){
  overview.textContent=dialogText('Comparăm transport local, tren, autocar și avion de la plecare la destinație; aeroportul nu este obligatoriu. Nu este necesară confirmarea locurilor pentru afișare. Orarele, prețurile și locurile se verifică la rezervarea fiecărui segment.',
   'Compare local transport, trains, coaches and flights from origin to destination; an airport is not required. Seat confirmation is not required to display options. Check schedules, fares and seats when booking each leg.');
  overview.style.cssText='font-size:13px;line-height:1.45;color:#d5e6ec';host.append(overview);
+ if(data?.flights_without_door_connection>0){
+  const strictNote=document.createElement('p');
+  strictNote.className='mixed-air-strict-note';
+  strictNote.setAttribute('role','status');
+  strictNote.textContent=dialogText('Nu afișăm zborurile fără legătură verificată de la ușă (cu timpul de check-in inclus). Plecarea mai devreme de acasă — inclusiv cu o zi înainte, peste noapte — se planifică automat atunci când există o legătură reală.',
+   'Flights without a verified door connection (check-in time included) are not shown. An earlier departure from home — including the previous day, overnight — is planned automatically when a real connection exists.');
+  host.append(strictNote);
+ }
  // A still-pending empty screen returns above with only the pulsing wait
  // word; from here on at least one variant, operator or connection exists.
  // An operator-page result must not hide a failed/empty flight search.

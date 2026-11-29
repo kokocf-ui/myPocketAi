@@ -125,6 +125,8 @@ export async function connectCandidateFlightToGround(env,{
  planAccess=planTransCAPIJourney,
  planEgress=null,
  planRegional=null,
+ planNationalAccess=null,
+ planNationalEgress=null,
  now=Date.now(),budgetMs=20000,signal:parentSignal=null
 }={}){
  if(!validPoint(origin)||!validPoint(destination)||
@@ -195,16 +197,46 @@ export async function connectCandidateFlightToGround(env,{
     bounded(()=>planEgress(env,to,destination,language,new Date(egressAfter).toISOString(),{signal}),{status:'search_timeout',journeys:[]}):
     Promise.resolve({status:'not_configured',journeys:[]})
  ]);
- const entry=entryResult.status==='fulfilled'?entryResult.value:
+ let entry=entryResult.status==='fulfilled'?entryResult.value:
    {status:'local_transport_unavailable',journey:null};
- const egress=exitResult.status==='fulfilled'&&exitResult.value?
+ let egress=exitResult.status==='fulfilled'&&exitResult.value?
    exitResult.value:{status:'unavailable',journeys:[]};
+ // National RO ground fallback: the urban planner range stops at ~48 km, so
+ // a distant departure city (Oradea → CLJ) never yielded a door connection.
+ // The national composition searches the boarding-cutoff day AND the previous
+ // day (overnight departure), check-in time already inside the deadline.
+ if((!entry.journey||entry.status!=='scheduled_connection_found')&&
+    typeof planNationalAccess==='function'){
+  try{
+   const national=await bounded(()=>planNationalAccess(env,{
+    door:origin,airport:from,
+    earliestMs:accessEarliestMs,deadlineMs:boardingCutoff,language:lang
+   }),{status:'search_timeout',journey:null});
+   if(national?.status==='scheduled_connection_found'&&national.journey){
+    entry={status:'scheduled_connection_found',journey:national.journey,
+     attemptedAt:entry.attemptedAt||[],providerStatuses:['national_ro_ground_verified']};
+   }
+  }catch{}
+ }
  const inbound=entry.journey||null;
- const outbound=(egress.journeys||[]).filter(j=>validIso(j?.startDateTime)&&
+ let outbound=(egress.journeys||[]).filter(j=>validIso(j?.startDateTime)&&
   validIso(j?.arrivalDateTime)&&Date.parse(j.startDateTime)>=egressAfter&&
   Date.parse(j.arrivalDateTime)>=Date.parse(j.startDateTime)&&
   Date.parse(j.startDateTime)<egressAfter+36*3600000)
  .sort((j,k)=>Date.parse(j.arrivalDateTime)-Date.parse(k.arrivalDateTime))[0]||null;
+ if(!outbound&&typeof planNationalEgress==='function'){
+  try{
+   const national=await bounded(()=>planNationalEgress(env,{
+    door:destination,airport:to,
+    earliestMs:egressAfter,deadlineMs:egressAfter+36*3600000,language:lang
+   }),{status:'search_timeout',journey:null});
+   if(national?.status==='scheduled_connection_found'&&national.journey&&
+      validIso(national.journey?.startDateTime)&&validIso(national.journey?.arrivalDateTime)){
+    outbound=national.journey;
+    egress={status:'scheduled_connection_found',journeys:[national.journey],provider:'national_ro_ground_verified'};
+   }
+  }catch{}
+ }
  // A geographically resolved Romanian domestic provider can sometimes
  // confirm the intercity portion after an airport landing, even if the
  // international door-to-door MOTIS planner is not connected. Never splice
