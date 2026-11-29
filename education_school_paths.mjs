@@ -4,19 +4,20 @@ import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
 import {MD_GRADE_LESSONS} from './education_grade_lessons_md.mjs';
 import {FR_GRADE_LESSONS} from './education_grade_lessons_fr.mjs';
 import {IT_GRADE_LESSONS} from './education_grade_lessons_it.mjs';
+import {UNIVERSITY_HG_LESSONS,UNIVERSITY_HG_YEARS} from './education_university_hg_europe.mjs';
 // Explicit country and grade mapping; only marked official where curriculum source is verified.
 export const EDUCATION_SCHOOL_YEARS={
  RO:{
   beginner:Array.from({length:4},(_,i)=>({id:String(i+1),ro:'Clasa a '+(i+1)+'-a',en:'Grade '+(i+1)})),
   lower:Array.from({length:4},(_,i)=>({id:String(i+5),ro:'Clasa a '+(i+5)+'-a',en:'Grade '+(i+5)})),
   medium:Array.from({length:4},(_,i)=>({id:String(i+9),ro:'Clasa a '+(i+9)+'-a',en:'Grade '+(i+9)})),
-  advanced:[{id:'universitate',ro:'Universitate',en:'University'}]
+  advanced:UNIVERSITY_HG_YEARS['RO']
  },
  'GB-ENG':{
   beginner:Array.from({length:6},(_,i)=>({id:'Y'+(i+1),ro:'Year '+(i+1),en:'Year '+(i+1)})),
   lower:Array.from({length:3},(_,i)=>({id:'Y'+(i+7),ro:'Year '+(i+7),en:'Year '+(i+7)})),
   medium:Array.from({length:4},(_,i)=>({id:'Y'+(i+10),ro:'Year '+(i+10),en:'Year '+(i+10)})),
-  advanced:[{id:'university',ro:'Universitate',en:'University'}]
+  advanced:UNIVERSITY_HG_YEARS['GB-ENG']
  }
 };
 export const HG_SCHOOL_PLANS={
@@ -990,10 +991,62 @@ for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LE
  }
 }
 
+// University (Bologna first cycle) year-paths for the finished countries.
+// These packs are uniformly [en, ro, focus]; universities own the annual
+// study plans, so rows are advisory over the official disciplinary fields.
+for(const [country,packs] of Object.entries(UNIVERSITY_HG_LESSONS)){
+ for(const [subject,years] of Object.entries(packs)){
+  for(const [grade,rows] of Object.entries(years)){
+   HG_SCHOOL_PLANS[country]=HG_SCHOOL_PLANS[country]||{};
+   HG_SCHOOL_PLANS[country][subject]=HG_SCHOOL_PLANS[country][subject]||{};
+   const list=HG_SCHOOL_PLANS[country][subject][grade]=HG_SCHOOL_PLANS[country][subject][grade]||[];
+   rows.forEach((entry,i)=>{
+    const [one,two,focus]=entry;
+    const en=one,ro=two;
+    const id=(country==='RO'?'ro':country==='MD'?'md':country==='FR'?'fr':country==='IT'?'it':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
+    if(list.some(e=>e[0]===id||e[1]===ro||e[2]===en))return;
+    const query=focus.trim()+' '+(subject==='history'?
+      'Învățare: cronologie, terminologie, izvoare autentice, exemplu datat și exercițiu de argumentare.':
+      'Învățare: localizare pe hartă, concepte geografice, date și comparație între două locuri.');
+    list.push([id,ro,en,query,'university']);
+   });
+  }
+ }
+}
+
 // KS1–KS3 statutory framework marking now lives in HG_SCHOOL_SOURCES above,
 // extended per grade (NC PoS for KS1–KS3, AQA exam-board specifications for
 // GCSE/A-level years, and the edu.ro manuals page for the Romanian liceum).
 
+
+// University (Bologna first cycle) sources: the national framework/cycle
+// authority per country; universities own the annual study plans.
+const UNIVERSITY_SOURCES={
+ 'RO':'https://www.aracis.ro/',
+ 'GB-ENG':'https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements',
+ 'MD':'https://mecc.gov.md/',
+ 'FR':'https://www.enseignementsup-recherche.gouv.fr/',
+ 'IT':'https://www.mur.gov.it/'
+};
+const UNIVERSITY_GRADE_IDS={
+ 'RO':['universitate-anul-1','universitate-anul-2','universitate-anul-3'],
+ 'GB-ENG':['university-year-1','university-year-2','university-year-3'],
+ 'MD':['higher-education-year-1','higher-education-year-2','higher-education-year-3'],
+ 'FR':['higher-education-year-1','higher-education-year-2','higher-education-year-3'],
+ 'IT':['higher-education-year-1','higher-education-year-2','higher-education-year-3']
+};
+for(const [ucountry,ugrades] of Object.entries(UNIVERSITY_GRADE_IDS)){
+ for(const usubject of ['history','geography']){
+  HG_SCHOOL_SOURCES[ucountry]=HG_SCHOOL_SOURCES[ucountry]||{};
+  if(!HG_SCHOOL_SOURCES[ucountry][usubject])HG_SCHOOL_SOURCES[ucountry][usubject]={grades:[],source:UNIVERSITY_SOURCES[ucountry],gradeSources:{}};
+  if(!Array.isArray(HG_SCHOOL_SOURCES[ucountry][usubject].grades))HG_SCHOOL_SOURCES[ucountry][usubject].grades=[];
+  if(!HG_SCHOOL_SOURCES[ucountry][usubject].gradeSources)HG_SCHOOL_SOURCES[ucountry][usubject].gradeSources={};
+  for(const ugrade of ugrades){
+   HG_SCHOOL_SOURCES[ucountry][usubject].grades.push(ugrade);
+   HG_SCHOOL_SOURCES[ucountry][usubject].gradeSources[ugrade]=UNIVERSITY_SOURCES[ucountry];
+  }
+ }
+}
 export function educationYears(country,level){
  const lv=level==='intermediate'?'medium':level;
  return EDUCATION_SCHOOL_YEARS[country]?.[lv]||[{id:'general-'+lv,ro:lv==='beginner'?'Învățare generală — primar':lv==='medium'?'Învățare generală — secundar':'Învățare generală — universitar',en:lv==='beginner'?'General primary learning':lv==='medium'?'General secondary learning':'General university learning'}];

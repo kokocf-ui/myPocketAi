@@ -70,6 +70,27 @@ cu România, Anglia, Republica Moldova și Franța — „după programă, manua
 5. Raportul de acoperire regenerat; matricea: 169 verified-framework / 648
    grade-content unverified / 6603 general (creșterea de la IT istorie+geografie).
 
+## Universitate (ciclu Bologna, ani I–III) — adăugat la cererea utilizatorului
+
+- Scara „din clasele primare până la studii universitare” este acum completă: cele 5 țări
+  finalizate (RO, GB-ENG, MD, FR, IT) au scări universitare per an în etapa advanced
+  (Licență Anul I–III / BA-BSc Year 1–3 / Licence L1–L3 / Laurea anul I–III).
+- **Italia**: `education_university_hg_europe.mjs` — Istorie și Geografie pe clasele de
+  laurea **L-06** (D.M. 270/2004), cu domeniile disciplinare oficiale (SSD): L-ANT/02-03
+  (storia greca/romana), M-STO/01-04 (medievale/moderna/Europa orientale/contemporanea),
+  M-GGR/01-02 (geografia/geografia economico-politica); master-ul indicat spre LM-84
+  Scienze storiche (D.M. 16.03.2007). Sursă: mur.gov.it.
+- **RO/MD**: ARACIS / MECC (Bologna) — istorie (metodă/istoriografie → antichitate-medieval →
+  modern-contemporan + disertație) și geografie (fizică/cartografie/SIG → umană/regională →
+  aplicată + disertație); **GB-ENG**: QAA Subject Benchmark Statements (History/Geography);
+  **FR**: cadrul ministerial de licence (enseignementsup-recherche.gouv.fr).
+- Onestitate: planurile anuale aparțin universităților; marcajul `official-framework` se
+  referă la cadrul național de ciclu/discipline, iar notele precizează că ordinea anuală
+  e orientativă („ordine indicativo”/„planurile de învățământ sunt instituționale”).
+- Matematica, științele și literatura IT aveau deja acoperire universitară
+  (Banche matematica Laurea 1–3/LM 1; module știință universitare; literatură
+  higher-education neverificată onest).
+
 ## Ce NU s-a atins (onestitate, la fel ca la celelalte țări)
 
 - Literatura IT pentru Secondaria II 1–5 rămâne neverificată explicit (marcajele oneste

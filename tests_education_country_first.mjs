@@ -89,9 +89,33 @@ assert.equal(hgSchoolChapters('IT','geography','medium','S3').status,'general-le
 assert.equal(hgSchoolChapters('IT','history','lower','P1').status==='general-learning',true,
  'Storia as a subject starts in class III per IN 2025 - P1-P2 stay honest');
 import {examByGrade} from './exam_curriculum_europe.mjs';
+import {educationCountrySchoolYears} from './education_all_country_subject_matrix.mjs';
 assert.ok(examByGrade('IT','M3').some(x=>x.id==='esame-primo'),'IT exam keys use real school-year ids: M3');
 assert.ok(examByGrade('IT','S5').some(x=>x.id==='maturita'),'IT exam keys use real school-year ids: S5');
 assert.equal(examByGrade('IT','P5').length,0,'No invented exam for P5');
+// University (Bologna first cycle) year ladders for the finished countries:
+// universities own annual plans, so the mark stays official-framework only as a
+// cycle/field reference, with the source citing the national authority.
+const roUni=hgSchoolChapters('RO','history','advanced','universitate-anul-1');
+assert.equal(roUni.status,'official-framework','RO university year 1 resolves against the ARACIS/Bologna cycle');
+assert.ok(roUni.source.includes('aracis.ro'),'RO university cites ARACIS');
+assert.ok(roUni.chapters.some(x=>/Istoriografie/i.test(x.ro)),'RO university year 1 opens with historiography and method');
+const itUni=hgSchoolChapters('IT','geography','advanced','higher-education-year-3');
+assert.ok(itUni.source.includes('mur.gov.it'),'IT university cites MUR (D.M. 270/2004 classes)');
+assert.ok(itUni.chapters.some(x=>/Pianificazione/i.test(x.ro)),'IT university geography year 3 keeps territorial planning');
+const gbUni=hgSchoolChapters('GB-ENG','history','advanced','university-year-3');
+assert.ok(gbUni.source.includes('qaa.ac.uk'),'GB-ENG university cites the QAA subject benchmark statements');
+assert.ok(gbUni.chapters.some(x=>/Dissertation/i.test(x.ro)),'GB-ENG university year 3 keeps the dissertation');
+const frUni=hgSchoolChapters('FR','geography','advanced','higher-education-year-2');
+assert.ok(frUni.source.includes('enseignementsup-recherche.gouv.fr'),'FR university cites the higher-education ministry');
+const mdUni=hgSchoolChapters('MD','history','advanced','higher-education-year-2');
+assert.ok(mdUni.source.includes('mecc.gov.md'),'MD university cites MECC');
+for(const ucode of ['RO','GB-ENG','MD','FR','IT']){
+ const uniYears=educationCountrySchoolYears(ucode,'advanced').years;
+ assert.equal(uniYears.length,3,ucode+' exposes a three-year Bologna university ladder');
+ assert.ok(hgSchoolChapters(ucode,'geography','advanced',uniYears[2].id).status==='official-framework',
+  ucode+' university year 3 geography resolves with its university source');
+}
 for(const [country,subjects] of Object.entries(HG_SCHOOL_PLANS))for(const [subject,grades] of Object.entries(subjects))for(const [grade,chapters] of Object.entries(grades)){
  assert.ok(chapters.length>=1,country+'/'+subject+'/'+grade+': no chapters');
  assert.ok(chapters.every(x=>x.length>=4&&x[3].length>45),country+'/'+subject+'/'+grade+': missing detail');
