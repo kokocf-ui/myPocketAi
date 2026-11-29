@@ -11,7 +11,7 @@ const refs=Object.freeze({
  'GB-WLS':{source:'https://hwb.gov.wales/curriculum-for-wales/areas-of-learning-and-experience/science-and-technology/principles-of-progression/',scope:'national-stage',name:'Curriculum for Wales: Science and Technology',integrated:['primary','lower'],optionalUpper:['Y12','Y13'],note:'Science and Technology follows progression steps, not mandatory lesson lists per Year 7, 8 or 9.'},
  'GB-NIR':{source:'https://ccea.org.uk/key-stage-3/curriculum/science-and-technology',scope:'national-stage',name:'Science and Technology, KS3',integrated:['primary','lower'],optionalUpper:['Y13','Y14'],note:'Northern Ireland has integrated Science in Key Stage 3; exam-board syllabuses determine GCSE and post-16 Physics options.'},
  IE:{source:'https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/expectations-for-students-learning-outcomes/',scope:'national-stage',name:'Junior Cycle Science — Physical World',integrated:['primary','lower'],optionalUpper:['TY','5Y','6Y'],note:'Learning outcomes cover the entire three-year Junior Cycle, so a fixed J1/J2/J3 chapter distribution would be a false official attribution.'},
- FR:{source:'https://www.education.gouv.fr/l-enseignement-des-sciences-7076',scope:'national-stage',name:'Physique-chimie · collège',integrated:['primary'],noLower:['6e'],mixed:['lower'],note:'Selon le ministère, les enseignements de physique-chimie commencent dès la 6e (depuis 2016), en articulation possible avec les sciences intégrées. 5e–3e suivent le cycle 4; la séquence par classe reste indicative.'},
+ FR:{source:'https://www.education.gouv.fr/l-enseignement-des-sciences-7076',scope:'national-stage-and-lycee',name:'Physique-chimie · collège (programmes de cycle) et lycée (BO spécial n°8)',integrated:['primary'],noLower:['6e'],mixed:['lower'],note:'Collège: physique-chimie commence dès la 6e; cycle 4 (5e–3e) suit le programme ajusté BOEN n°31 du 30 juillet 2020, organisé par cycle — l\u2019ordre annuel reste à la décision de l\u2019établissement. Lycée (BO spécial n°8 du 25 juillet 2019): les programmes de 2nde, 1re et terminale sont officiellement structurés autour des thèmes « Constitution et transformations de la matière », « Mouvement et interactions », « L\u2019énergie : conversions et transferts », « Ondes et signaux »; le thème matière relève de la partie chimie.'},
  MD:{source:'https://edu.gov.md/sites/default/files/plan_cadru_2026-27.pdf',scope:'national-year',name:'Fizica · gimnaziu VI–IX',noLower:['5'],lowerEntry:'6',note:'Plan-cadru MEC nr. 888/2026, învățământ general: Fizica începe în clasa VI și continuă până în IX. Distribuția exactă a temelor poate depinde de curriculum și filieră.'},
  HU:{source:'https://www.oktatas.hu/kozneveles/kerettantervek/2020_nat',scope:'national-stage',name:'Fizika · NAT 2020',noLower:['5','6'],lowerEntry:'7',note:'Grade 7–8 Física/Fizika foundation, revised in grades 9–10; specialised school tracks may vary.'},
  PL:{source:'https://zpe.gov.pl/podstawa-programowa/szkola-podstawowa/fizyka',scope:'national-stage',name:'Fizyka · klasy VII–VIII',lowerEntry:'VII',noLower:['V','VI'],note:'Separate Physics in classes VII and VIII; 2026 curriculum transition may be cohort-sensitive.'},
@@ -161,11 +161,18 @@ const specialPlans={
   '8':['units','heat','waves','optics','energy'],
   '9':['kinematics','dynamics','electric','circuits','electromagnetism']
  }},
+ // Verified against the national Physics curriculum VI-IX (Chişinău 2019/2020,
+ // MECC order 906/17.07.2019): mecc.gov.md/sites/default/files/fizica_gimnaziu_ro.pdf
+ // VI: Introducere/Mărimi fizice. Măsurări/Fenomene mecanice/termice/electrice şi magnetice/optice;
+ // VII: Mişcarea şi repausul, Interacţiuni, hidrostatică (Pascal, Arhimede), mecanisme simple/energie;
+ // VIII: Oscilaţii şi unde mecanice (sunet), Fenomene termice, Fenomene electrice (Ohm, Joule), electromagneti;
+ // IX: Fenomene optice (reflexie, refracţie, lentile), Interacţiuni prin câmpuri (atracţia universală,
+ // Coulomb, unde electromagnetice), Elemente de fizică ale nucleului.
  MD:{lower:{
-  '6':['units','kinematics','heat','energy','measurement'],
-  '7':['dynamics','kinematics','fluids','energy','units'],
-  '8':['electric','circuits','electromagnetism','measurement','energy'],
-  '9':['waves','optics','thermodynamics','electric','measurement']
+  '6':['units','measurement','kinematics','heat','electric','optics'],
+  '7':['kinematics','dynamics','fluids','energy'],
+  '8':['waves','heat','thermodynamics','electric','circuits','electromagnetism'],
+  '9':['optics','electromagnetism','dynamics']
  }},
  PT:{lower:{
   '7':['units','energy','heat','solar','kinematics'],
@@ -190,11 +197,20 @@ const specialPlans={
   VII:['units','kinematics','dynamics','fluids','energy','heat'],
   VIII:['electric','circuits','electromagnetism','waves','optics']
  }},
+ // Lycée themes verified from BO spécial n°8 du 25 juillet 2019: the
+ // physique-chimie programmes (2nde commun; 1re/terminale spécialité) are each
+ // organised around four official themes. Physics keeps Mouvement et
+ // interactions, L'énergie: conversions et transferts, Ondes et signaux
+ // (Constitution et transformations de la matière belongs to Chemistry).
  FR:{lower:{
   '6e':['units','energy','heat','optics'],
   '5e':['units','kinematics','energy','electric'],
   '4e':['dynamics','electric','waves','optics'],
   '3e':['kinematics','energy','electric','optics','measurement']
+ }, upper:{
+  '2nde':['kinematics','dynamics','energy','waves','optics'],
+  '1re':['dynamics','energy','thermodynamics','waves','circuits'],
+  'terminale':['dynamics','thermodynamics','electromagnetism','waves','circuits']
  }}
 };
 export const PHYSICS_ADVISORY_TOPIC_SEQUENCES=Object.freeze(countryGroups);
@@ -240,12 +256,21 @@ export function physicsCountryGradePlan({country='',stage='lower',grade='',years
  // X-XII remain on their applicable transitional cohort plans. An old
  // 2017 lower-secondary order must not be misattributed to Grade IX.
  const roUpper=code==='RO'&&phase==='upper';
+ const frUpper=code==='FR'&&phase==='upper'&&['2nde','1re','terminale'].includes(yr);
+ const frUpperSource=yr==='2nde'
+  ?'https://www.education.gouv.fr/sites/default/files/document/SP8_MENJ_1159506.pdf-232677.pdf'
+  :yr==='1re'
+   ?'https://cache.media.education.gouv.fr/file/CSP/52/6/1e_Physique-chimie_Specialite_Voie_generale_1022526.pdf'
+   :'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/92/9/spe249_annexe_1158929.pdf';
+ const frUpperNote='Programa oficială de fizică-chimie pentru '+yr+' (BO spécial n°8 du 25 juillet 2019) este organizată pe cele patru teme oficiale; pentru fizică se rețin «Mouvement et interactions», «L\u2019énergie : conversions et transferts» și «Ondes et signaux». Ordinea lecțiilor în cadrul temelor rămâne a profesorului, deci marcajul anual onest se păstrează.';
  const roNew=roUpper&&yr==='9';
  const roOlder=roUpper&&['10','11','12'].includes(yr);
- const selectedSource=roNew?'https://www.edu.ro/press_rel_02_2026':
+ const selectedSource=frUpper?frUpperSource:
+  roNew?'https://www.edu.ro/press_rel_02_2026':
   roOlder?'https://sbisj.ro/curriculum-si-inspectie-scolara/fizica/documente-actuale/':
   ref?.source||PHYSICS_EUROPE_REFERENCE;
- const transition=roNew?'Clasa a IX-a urmează noua programă introdusă în anul școlar 2026–2027 (OME 6930/2025); diferențierea TC/CS și profilul liceal sunt obligatorii pentru potrivirea exactă.':
+ const transition=frUpper?frUpperNote:
+  roNew?'Clasa a IX-a urmează noua programă introdusă în anul școlar 2026–2027 (OME 6930/2025); diferențierea TC/CS și profilul liceal sunt obligatorii pentru potrivirea exactă.':
   roOlder?'Clasele X–XII urmează programe de tranziție/cotortă diferite de clasa IX 2026/27; confirmă profilul și programa aplicabilă.':null;
  return {country:code,stage:phase,grade:yr,yearIndex:idx,
   subjectYearIndex:coursePosition,subjectYearCount:courseYears.length,
@@ -256,7 +281,7 @@ export function physicsCountryGradePlan({country='',stage='lower',grade='',years
   // but they must not be offered as standalone Physics school years.
   topics:blocked?[]:[...new Set(yearly)].filter(x=>x!=='solar'),
   source:selectedSource,
-  sourceScope:roUpper?'national-cohort-framework':ref?.scope||'cross-national-comparative',
+  sourceScope:frUpper?'official-lycee-themes-bo-2019':roUpper?'national-cohort-framework':ref?.scope||'cross-national-comparative',
   curriculumVersion:roNew?'2026-grade-9':roOlder?'transitional-pre-2026-cohort':null,
   programmeName:ref?.name||'Advisory Physics strand',
   verifiedAnnual:false,
