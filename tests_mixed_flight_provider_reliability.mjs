@@ -46,7 +46,10 @@ assert.ok(fields.includes('setTimeout(cancelEnrichment,'),
  'Ground enrichment has a cancellation deadline');
 assert.ok(fields.includes('enrichAbort.signal,onPrepared:publishPrepared'),
  'Keep completed legs while other flight details wait');
-assert.ok(fields.includes('flight_candidates:flights'));
+// Round 8: the final response always emits flight_candidates (the strict
+// door-connection filter overrides the progressive stream), so the emitted
+// field is the visible-flights list.
+assert.ok(fields.includes('flight_candidates:shownFlights'),'the final response always emits the visible flight list');
 assert.ok(backend.includes('cacheBaseUrl:new URL(request.url).origin'));
 const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 const start=frontend.indexOf('function renderMixedUnifiedResults(');
