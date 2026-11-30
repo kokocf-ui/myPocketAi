@@ -141,7 +141,10 @@ export function vehicleDiscoveryQuery(request,{yearOverride=null}={}){
  if(!brand)return text(request)+' used cars for sale classified advertisements';
  const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
  const years=yearOverride?[String(yearOverride)]:[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]).slice(0,2);
- const market=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/.test(q)?'UK':'';
+ const uk=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/.test(q);
+ // The previous vehicle query discarded every non-UK location. Preserve the
+ // user's wording for non-UK searches rather than inventing a country or city.
+ const market=uk?'UK':text(request);
  return [brand,series?(series[1]||series[2])+' Series':'',...years,'used car for sale classified advertisement',market].filter(Boolean).join(' ');
 }
 // A hyphenated span (2012-2015) and explicit from/to are ranges;
@@ -160,7 +163,7 @@ export function vehicleDiscoveryQueries(request,originalQuery){
  if(years.length===2)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
  return [vehicleDiscoveryQuery(request),originalQuery];
 }
-export function matchingVehicleListings(request,sources){
+export function matchingVehicleListings(request,sources,{requestedCountry='',countryCodeForName=null}={}){
  const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));
  const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
@@ -181,12 +184,15 @@ export function matchingVehicleListings(request,sources){
    const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
    const n=series&&(series[1]||series[2]);if(n&&!new RegExp('\\b'+n+'(?:\\s*(?:series|seria|serie)\\b|\\d{2}[a-z]?\\b|\\b)').test(hay))continue;
   }
-  // A UK domain or a GBP price is not proof of seller location. Exclude
-  // explicitly different countries; missing country is shown as unconfirmed.
+  // Currency and domains do not establish seller location. Compare explicit
+  // structured country where recognizable; mark missing/unknown as unconfirmed.
   const country=String(row.country||'').trim();
-  const isUk=/^(?:gb|uk|united kingdom|great britain|england|scotland|wales|northern ireland)$/i.test(country);
-  if(uk&&country&&!isUk)continue;
-  const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push({...row,countryUnconfirmed:uk&&!isUk});
+  const countryCode=countryCodeForName?.(country)||(/^(?:gb|uk|united kingdom|great britain|england|scotland|wales|northern ireland)$/i.test(country)?'GB':'');
+  const target=String(requestedCountry|| (uk?'GB':'')).toUpperCase();
+  if(target&&countryCode&&countryCode!==target)continue;
+  // Preserve the old UK fail-closed behaviour for an explicit, unknown country.
+  if(target==='GB'&&country&&!countryCode)continue;
+  const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push({...row,countryUnconfirmed:!!target&&!countryCode,requestedCountry:target});
  }
  return result.sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)||a.currency.localeCompare(b.currency)||a.price-b.price).slice(0,30);
 }
@@ -196,7 +202,9 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  ca:{empty:'No he pogut verificar anuncis individuals que coincideixin amb la sol·licitud a les pàgines accessibles. No inventaré vehicles, preus ni dades de contacte.',intro:'Aquests anuncis individuals provenen de pàgines accessibles. Les dades poden canviar; comprova tots els criteris, la disponibilitat i el contacte a l’anunci. Les monedes no es converteixen.',unknown:'No indicat',headers:['Any','Model','Preu','Quilometratge','Combustible','Canvi','Venedor','Adreça','Telèfon','Correu','Anunci']}}[language]||translatedLabels;
  if(!labels)return null;
  if(!rows.length)return labels.empty;
- const unconfirmed=rows.some(r=>r.countryUnconfirmed)?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):' ';
+ const hasUnknownUk=rows.some(r=>r.countryUnconfirmed&&r.requestedCountry==='GB');
+ const hasUnknownOther=rows.some(r=>r.countryUnconfirmed&&r.requestedCountry!=='GB');
+ const unconfirmed=(hasUnknownUk?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):'')+(hasUnknownOther?(language==='ro'?' Pentru unele anunțuri țara cerută nu este confirmată.':language==='ca'?' En alguns anuncis el país sol·licitat no està confirmat.':' For some listings the requested country is not confirmed.'):'');
  const indexed=rows.some(r=>r.evidenceProvider==='PistonTraders')?(language==='ro'?' Unele oferte provin din PistonTraders, motor independent care indexează stocurile dealerilor UK; prețul, disponibilitatea și anul afișat trebuie confirmate la dealer. Anul afișat nu confirmă fabricația.':language==='ca'?' Algunes ofertes provenen de PistonTraders, un índex independent de concessionaris del Regne Unit; confirma preu, disponibilitat i any al concessionari.':' Some listings come from PistonTraders, an independent index of UK dealers; confirm price, availability and year with the dealer. The advertised year does not confirm manufacture.') : '';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
  const lines=[labels.intro+unconfirmed+indexed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];

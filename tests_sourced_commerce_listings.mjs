@@ -16,6 +16,8 @@ const aggregate=structuredClone(item);aggregate.offers['@type']='AggregateOffer'
 const noContact=structuredClone(item);noContact.offers.seller={name:'Seller only'};
 assert.match(sourcedCommerceReply(extractSourcedCommerceOffers(html(noContact),url),'ro'),/Nespecificat/);
 assert.equal(sourcedCommerceRows(q,[{commerceOffers:rows}]).length,1);
+assert.equal(sourcedCommerceRows('Caută bicicletă electrică în Germania sub €1000',[{commerceOffers:[{...rows[0],currency:'EUR'}]}]).length,1,'a country after the product is not part of its title');
+assert.equal(sourcedCommerceRows('Caută trotinetă electrică în Germania sub €1000',[{commerceOffers:[{...rows[0],currency:'EUR'}]}]).length,0,'object relevance must still apply');
 assert.match(sourcedCommerceReply(rows,'ro'),/Cycle seller.*12 Test Road, Leeds, GB.*\+44 123456.*shop@example.test/);
 let searches=0,reads=0,ai=0;const old=globalThis.fetch;
 globalThis.fetch=async input=>{const u=typeof input==='string'?input:input.url;

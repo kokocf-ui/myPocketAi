@@ -29,6 +29,13 @@ export function propertyDiscoveryQuery(message){
  const q=propertyRequest(message);if(!q)return clean(message);
  return [(q.kind==='flat'?'flats apartments':q.kind==='house'?'houses':'homes properties'),q.mode==='rent'?'to rent':'for sale',q.location].filter(Boolean).join(' ');
 }
+// Discovery leads are not offers. Recognize local-language property labels so
+// a relevant foreign-language page can be checked under the existing host and
+// robots policy; the structured offer and request filters still decide rows.
+export function propertyLeadRelevant(source){
+ const s=fold([source?.title,source?.url,...(source?.snippets||[])].filter(Boolean).join(' '));
+ return /\b(?:apartment|apartments|flat|flats|house|houses|property|properties|wohnung|wohnungen|haus|immobilien|appartement|appartements|maison|piso|pisos|vivienda|appartamento|immobili|apartamento|apartamentos|woning|huizen)\b/.test(s);
+}
 export function extractPropertyOffers(html,url){
  const result=[];if(!key(url,url))return result;
  for(const m of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
@@ -47,22 +54,35 @@ export function extractPropertyOffers(html,url){
    const rawPeriod=fold(spec.unitText||spec.unitCode||offer.unitText||'');
    const period=/^(?:month|monthly|mo|mon|pcm)$/.test(rawPeriod)?'month':/^(?:week|weekly|wk|wwe|pw)$/.test(rawPeriod)?'week':'';
    const functionText=fold(offer.businessFunction||'')+' '+fold(title)+' '+fold(item.description||'');
-   const mode=/\b(?:leaseout|rent|rental|to let|letting)\b/.test(functionText)?'rent':/\b(?:sell|for sale|sale)\b/.test(functionText)?'sale':'';
-   const objType=type(object['@type']).join(' ')+' '+fold(title),kind=/\b(?:apartment|flat|maisonette|studio)\b/.test(objType)?'flat':/\b(?:house|residence|terraced|detached)\b/.test(objType)?'house':'';
+   const forRent=/\b(?:leaseout|rent|rental|to let|letting|mieten|vermietung|vermieten|louer|alquiler|alquilar|affitto|arrendamento|arrendar|huren)\b/.test(functionText)||/\b(?:location\s+(?:appartement|maison)|(?:appartement|maison)\s+location)\b/.test(fold(title));
+   const forSale=/\b(?:sell|for sale|sale|kaufen|verkauf|vente|vendre|venta|vender|vendita|venda|koop|kopen)\b/.test(functionText);
+   // Ambiguous pages mentioning both sale and rent do not establish the mode.
+   const mode=forRent===forSale?'':forRent?'rent':'sale';
+   const objType=type(object['@type']).join(' ')+' '+fold(title),kind=/\b(?:apartment|flat|maisonette|studio|wohnung|appartement|piso|appartamento|apartamento)\b/.test(objType)?'flat':/\b(?:house|residence|terraced|detached|haus|maison|casa)\b/.test(objType)?'house':'';
    const addr=one(object.address)||one(item.address),address=typeof addr==='string'?clean(addr):addr&&typeof addr==='object'?[addr.streetAddress,addr.addressLocality,addr.addressRegion,addr.postalCode,typeof addr.addressCountry==='object'?addr.addressCountry.name:addr.addressCountry].map(clean).filter(Boolean).join(', '):'';
    const seller=one(offer.seller)||one(item.seller)||one(item.provider)||null;
    const beds=object.numberOfBedrooms==null?null:Number(object.numberOfBedrooms),baths=object.numberOfBathroomsTotal==null?null:Number(object.numberOfBathroomsTotal);
-   result.push({url,title,kind,mode,price:value,currency,period,address,locality:clean(addr?.addressLocality),bedrooms:Number.isInteger(beds)&&beds>=0&&beds<=30?beds:null,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email)});
+   const country=clean(typeof addr?.addressCountry==='object'?addr.addressCountry?.name:addr?.addressCountry);
+   result.push({url,title,kind,mode,price:value,currency,period,address,country,locality:clean(addr?.addressLocality),bedrooms:Number.isInteger(beds)&&beds>=0&&beds<=30?beds:null,bathrooms:Number.isInteger(baths)&&baths>=0&&baths<=30?baths:null,seller:clean(seller?.name),phone:clean(seller?.telephone),email:clean(seller?.email)});
   }
  }
  return result;
 }
-export function propertyRows(message,sources){
+export function propertyRows(message,sources,{countryCodeForName=null,requestedCountry=''}={}){
  const q=propertyRequest(message);if(!q||q.unsupported||q.budget&&q.budget.value===null)return [];
+ const locationCountry=countryCodeForName?.(q.location)||'';
  const seen=new Set(),rows=[];
  for(const source of sources||[])for(const r of source.propertyOffers||[]){
   if(q.mode!==r.mode||q.kind&&q.kind!==r.kind)continue;
-  if(q.location&&!new RegExp('(?:^|[^\\p{L}\\p{N}])'+q.location.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:$|[^\\p{L}\\p{N}])','u').test(fold(r.address)))continue;
+  // An explicitly requested country is separate from a city constraint.
+  // Missing structured country is not evidence of a matching country.
+  if(requestedCountry&&(countryCodeForName?.(r.country)||'')!==requestedCountry)continue;
+  if(q.location){
+   // A country name in the request can be in another language than schema's
+   // addressCountry. For city/region text keep the existing exact address check.
+   if(locationCountry){if((countryCodeForName?.(r.country)||'')!==locationCountry)continue;}
+   else if(!new RegExp('(?:^|[^\\p{L}\\p{N}])'+q.location.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:$|[^\\p{L}\\p{N}])','u').test(fold(r.address)))continue;
+  }
   if(q.bedrooms!==null&&(r.bedrooms===null||(q.minimum?r.bedrooms<q.bedrooms:r.bedrooms!==q.bedrooms)))continue;
   if(q.budget&&(!q.budget.currency||r.currency!==q.budget.currency||q.mode==='rent'&&(!r.period||r.period!==q.budget.period)||r.price>q.budget.value))continue;
   const k=key(r.url,r.url);if(!k||seen.has(k))continue;seen.add(k);rows.push(r);

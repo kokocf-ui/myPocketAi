@@ -18,6 +18,14 @@ const budget='Apartament de închiriat în zona Grays cu buget maxim £1500 pe l
 assert.deepEqual(propertyRows(budget,sources).map(x=>x.bedrooms),[1,2]);
 assert.equal(propertyRows('Apartament de închiriat în zona Grays cu buget 1500',sources).length,0,'unknown currency cannot become assumed GBP');
 assert.match(propertyReply(propertyRows(noFilter,sources),'ro'),/Agent 1.*01234567890/);
+// Country names in the request and schema may be in different languages.
+const de=listing(6,2,1200);de.name='Wohnung mieten Berlin';de.itemOffered.address={addressLocality:'Berlin',addressCountry:'DE'};
+const fr=listing(7,2,1200);fr.name='Appartement à louer Paris';fr.itemOffered.address={addressLocality:'Paris',addressCountry:'France'};
+const noCountry=listing(8,2,1200);noCountry.name='Wohnung mieten Berlin';noCountry.itemOffered.address={addressLocality:'Berlin'};
+const euSources=[de,fr,noCountry].map(p=>({propertyOffers:extractPropertyOffers(html(p),p.url)}));
+const resolve=s=>({germania:'DE',de:'DE',france:'FR',franta:'FR'}[String(s||'').toLowerCase()]||'');
+assert.deepEqual(propertyRows('Apartament de închiriat în Germania',euSources,{countryCodeForName:resolve}).map(r=>r.url),[url(6)]);
+assert.deepEqual(propertyRows('Apartament de închiriat în Franța',euSources,{countryCodeForName:resolve}).map(r=>r.url),[url(7)]);
 assert.equal(extractPropertyOffers(html(pages[0]),'https://homes.example/category').length,0);
 const sold=structuredClone(pages[0]);sold.offers.availability='https://schema.org/SoldOut';assert.equal(extractPropertyOffers(html(sold),url(1)).length,0);
 console.log('PASS synthetic property evidence and matching');
@@ -58,3 +66,26 @@ console.log('PASS Worker property routing, approved host policy, optional bedroo
  try{const data=await ask(noFilter,{EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'});assert.equal(data.commerce_listing_count,0);assert.equal(pageReads,0);}finally{globalThis.fetch=prior}
 }
 console.log('PASS approved hostname still respects robots');
+
+// Exercise the real Worker with approved synthetic sources in two countries;
+// an explicit ISO schema country must work with the Romanian country name.
+{
+ const prior=globalThis.fetch, queries=[];
+ globalThis.fetch=async(input,opts)=>{const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search'){queries.push(JSON.parse(opts.body).query);return Response.json({results:[de,fr,noCountry].map(x=>({url:x.url,title:x.name,highlights:[x.name]}))});}
+  if(u==='https://homes.example/robots.txt')return new Response('User-agent: *\nAllow: /');
+  const p=[de,fr,noCountry].find(x=>x.url===u);if(p)return new Response(html(p),{headers:{'content-type':'text/html'}});
+  throw Error('unexpected '+u);
+ };
+ try{
+  const env={EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'};
+  const germany=await ask('Apartament de închiriat în Germania',env);
+  assert.equal(germany.web_search_diagnostics.searchCountry,'DE');assert.equal(germany.commerce_listing_count,1,JSON.stringify(germany));assert.equal(germany.sources[0].url,url(6));
+  const france=await ask('Apartament de închiriat în Franța',env);
+  assert.equal(france.web_search_diagnostics.searchCountry,'FR');assert.equal(france.commerce_listing_count,1,JSON.stringify(france));assert.equal(france.sources[0].url,url(7));
+  const city=await ask('Apartament de închiriat în Berlin, Germania',env);
+  assert.equal(city.web_search_diagnostics.searchCountry,'DE');assert.equal(city.commerce_listing_count,1,JSON.stringify(city));assert.equal(city.sources[0].url,url(6));
+  assert.ok(queries.some(q=>q.includes('Wohnung mieten')));assert.ok(queries.some(q=>q.includes('appartement location')));
+ }finally{globalThis.fetch=prior}
+}
+console.log('PASS synthetic Worker property country mapping DE/FR; unknown country excluded');

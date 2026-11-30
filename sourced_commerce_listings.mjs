@@ -54,7 +54,7 @@ export function sourcedCommerceRelevant(request,source){
 // This only validates simple explicit noun phrases; translated synonyms and
 // complex specifications remain unverified and must be confirmed at source.
 function requestObjectTerms(request){
- const q=fold(request),m=q.match(/\b(?:cauta|caut|gaseste|arata|afiseaza|prezinta|find|search for|show|buy)\s+(?:mi\s+|o\s+|un\s+|some\s+|a\s+|an\s+)?(.+?)(?=\s+(?:de vanzare|in vanzare|for sale|cu buget|cu pret|cu pretul|sub|pana la|under|up to|in zona|in uk|in romania|si afiseaza|and show)\b|[,.;]|$)/);
+ const q=fold(request),m=q.match(/\b(?:cauta|caut|gaseste|arata|afiseaza|prezinta|find|search for|show|buy)\s+(?:mi\s+|o\s+|un\s+|some\s+|a\s+|an\s+)?(.+?)(?=\s+(?:de vanzare|in vanzare|for sale|cu buget|cu pret|cu pretul|sub|pana la|under|up to|in|near|si afiseaza|and show)\b|[,.;]|$)/);
  if(!m)return [];
  return m[1].split(/[^\p{L}\p{N}]+/u).filter(t=>t.length>=3&&!stop.has(t));
 }
