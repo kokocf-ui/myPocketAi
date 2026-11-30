@@ -1,3 +1,10 @@
+## Frontend 1.0.152 — motor UI, etapă parțială nepublicată — 2026-11-30
+
+- Snapshot-ul pornește de la `main` 1e54022; versiunea afișată și configurația clientului sunt 1.0.152. Motorul scanează periodic etichete UI cunoscute, folosește ruta existentă `/api/chat`, cache-ul Educație și protejează mesajele și datele personale împotriva scanării globale. Starea activă indică pornirea observatorului, nu confirmă conectivitatea serviciului.
+- Asistentul primește politica limbii selectate inclusiv pe traseul separat Eva, inclusiv pe retry. Backendul din preview-ul APK rămâne serverul public: modificările locale de backend nu sunt live până la deploy.
+- Validat local: sintaxă, suită localizare 44, traseul Educație și teste simulate motor/asistent. NU s-au validat WebView, serviciul live, răspunsul real al modelului sau actualizarea APK pe dispozitiv.
+- Nu este o remediere completă: lista UI acoperită este limitată; rămân implicitări RO/EN, conținutul și payloadurile mari necesită verificare/soluție, precum și verificarea end-to-end pe dispozitiv și deploy-ul backend. Nu publica un APK drept soluție completă înainte de aceste verificări. Austria urmează după remediere.
+
 ## Pocket AI — backend v177 (corecție culinară) / frontend 1.0.130 — 2026-11-03
 
 - **Cauză identificată în capturile cu ciorbă de perișoare:** modelul producea introduceri lungi, traduceri nefirești (de tip „bulion tangajos”), blocuri repetate și ingrediente duplicate („3 linguri orez” / „3 linguri de orez”). Nu este o eroare a listei sau a ferestrei „Răspuns complet”.
