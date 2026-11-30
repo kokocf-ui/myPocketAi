@@ -150,6 +150,14 @@ function requestedYearRange(q){
  return /\b(?:19|20)\d{2}\s*[-–—]\s*(?:19|20)\d{2}\b/.test(q)||
   /\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
 }
+// A search engine often treats both ends of a range as mandatory keywords,
+// producing comparison/category pages instead of individual vehicles. Use an
+// interior year as a discovery hint, not a replacement for inclusive matching.
+export function vehicleTavilyQuery(request){
+ const q=normalize(request),years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0])))];
+ if(years.length===2&&requestedYearRange(q))return vehicleDiscoveryQuery(request,{yearOverride:Math.floor((Math.min(...years)+Math.max(...years))/2)});
+ return vehicleDiscoveryQuery(request);
+}
 // Use the existing two Exa calls more effectively for two distinct years.
 // Two endpoints are discovery hints only: matching still accepts every year in a range. No extra requests.
 export function vehicleDiscoveryQueries(request,originalQuery){

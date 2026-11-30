@@ -2,7 +2,7 @@ import {propertyRequest,propertyDiscoveryQuery,extractPropertyOffers,propertyRow
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
@@ -1364,7 +1364,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v200";
+    const API_VERSION = "v201";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9052,7 +9052,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(!merged.length&&rejected)throw rejected.reason;
           return {provider:"Tavily",elapsedMs:Date.now()-started,results:merged};
         }
-        const response=await tavilyFetch(individualVehicleSearch?vehicleDiscoveryQuery(message):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:commerceQuery);
+        const response=await tavilyFetch(individualVehicleSearch?vehicleTavilyQuery(message):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:commerceQuery);
         const results=await tavilyParse(response);
         return {provider:"Tavily",elapsedMs:Date.now()-started,results};
       })().then(value=>({status:"fulfilled",value,provider:"Tavily"})).catch(error=>({status:"rejected",provider:"Tavily",error:String(error&&error.message||error).slice(0,140)})));

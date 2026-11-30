@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
 const source=(id,year,price,overrides={})=>{
  const url=`https://classified.example/cars/${id}`;
  const data={'@type':'Car',name:`BMW 5 Series 520d ${year}`,brand:{name:'BMW'},model:'520d',url,productionDate:String(year),mileageFromOdometer:{value:85000,unitText:'miles'},fuelType:'Diesel',vehicleTransmission:'Automatic',offers:{'@type':'Offer',price,priceCurrency:'GBP',seller:{name:'Example seller',telephone:'+44 1234 567890',email:'sales@example.test',address:{streetAddress:'12 Test Road',addressLocality:'Leeds',postalCode:'LS1 1AA',addressCountry:'GB'}}},...overrides};
@@ -188,8 +188,8 @@ console.log('PASS one-hop vehicle discovery: distinct source-backed detail page,
  try{
   const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:hyphen})}),{TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
   const data=await response.json();assert.equal(data.vehicle_listing_count,0);
-  assert.deepEqual(queries,[vehicleDiscoveryQuery(hyphen)]);
-  assert.match(queries[0],/bmw 5 Series 2012 2015 used car for sale.*UK/i);
+  assert.deepEqual(queries,[vehicleTavilyQuery(hyphen)]);
+  assert.match(queries[0],/bmw 5 Series 2013 used car for sale.*UK/i);
  }finally{globalThis.fetch=old}
 }
 console.log('PASS Tavily-only search uses one targeted market-language query');
@@ -248,3 +248,13 @@ console.log('PASS visible individual vehicle specifications with duplicate and p
 
 // Caption is read only from this publisher's matched individual page.
 {const url='https://www.pistonheads.com/buy/listing/999';const obj={'@type':'Product',name:'Used 2013 BMW 520 for sale',brand:{name:'BMW'},url,offers:{'@type':'Offer',price:4000,priceCurrency:'GBP'}};const html=`<script type="application/ld+json">${JSON.stringify(obj)}</script><div class="VehicleDetailsPage_headingsAndPriceWrapper__a"><h2 class="VehicleDetailsPage_headlineCaption__x">BMW 5 Series 2.0 520d SE Saloon</h2><div>£4000</div></div>`;assert.equal(extractVehicleListings(html,url)[0].title,'2013 BMW 5 Series 2.0 520d SE Saloon');assert.equal(extractVehicleListings(html.replace('BMW 5 Series 2.0','Audi 5 Series 2.0'),url)[0].title,obj.name);}
+
+{
+ const q='Caută BMW seria 5, fabricație 2012-2017, de vânzare în UK, prezintă-le într-un tabel pdf';
+ assert.equal(vehicleTavilyQuery(q),'bmw 5 Series 2014 used car for sale classified advertisement UK');
+ const all=[2012,2013,2014,2015,2016,2017].map(y=>source('range'+y,y,10000));
+ assert.deepEqual(matchingVehicleListings(q,all.map(x=>({vehicleListings:extractVehicleListings(x.html,x.url)}))).map(x=>x.year),[2012,2013,2014,2015,2016,2017]);
+ const discrete='BMW seria 5 de vânzare în UK 2012 și 2017';
+ assert.match(vehicleTavilyQuery(discrete),/2012 2017/);
+}
+console.log('PASS exact user range: targeted interior-year discovery, inclusive matching and discrete-year preservation');
