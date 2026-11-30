@@ -27,6 +27,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - name: Check transport syntax
         run: node --check backend.js && node --check uk_national_transit.mjs && node --check one_field_journey_ui.mjs && node --check national_public_transport_ui.mjs && node --check tests_mixed_uk_fallback.mjs && node --check tests_uk_national_transit.mjs && node --check index.js && node --check tests_transit_calendar.mjs
       - name: Test mocked national provider and backend routing

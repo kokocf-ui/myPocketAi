@@ -82,6 +82,9 @@ jobs:
         if: inputs.prove_surface_runtime == true || inputs.surface_replay_run != ''
         with:
           node-version: '22'
+      - name: Install application dependencies
+        if: inputs.prove_surface_runtime == true || inputs.surface_replay_run != ''
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - uses: actions/download-artifact@v4
         if: inputs.surface_replay_run != ''
         with:
