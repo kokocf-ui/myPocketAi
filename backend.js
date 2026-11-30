@@ -1,4 +1,5 @@
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleEmptySearchDetails} from './vehicle_listing_evidence.mjs';
+import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleEmptySearchDetails,vehicleLeadScore} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
@@ -9123,6 +9124,7 @@ async function handleBackendRequest(request, env, runtime={}) {
          ?requestedSourceLanguages.flatMap(code=>rankedWebSources.filter(x=>detectActualNewsLanguage(x.title,x.snippets?.[0])===code).slice(0,8)):[];
         const prioritized=[...new Map([...languageSeed,...rankedWebSources].map(x=>[x.url,x])).values()];
         const remainingRanked=prioritized.filter(x=>!gdeltLeads.includes(x));
+        if(individualVehicleSearch)remainingRanked.sort((a,b)=>vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
         const recipeRanked=recipeInstruction
           ?[...remainingRanked.filter(x=>recipeSourceMatchesDish(message,x)),
             ...remainingRanked.filter(x=>!recipeSourceMatchesDish(message,x))]
@@ -9144,9 +9146,11 @@ async function handleBackendRequest(request, env, runtime={}) {
             .slice(0,eventResearchIntent?40:recipeInstruction?20:individualVehicleSearch?24:10);
         // Fetch a small number of original pages for additional evidence. Redirects are not followed;
         // non-HTML pages and unavailable pages remain explicitly unverified.
+        const vehicleRobots=individualVehicleSearch?createVehicleRobotsChecker():null;
         await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):individualVehicleSearch?12:2).map(async source=>{
           try{
-            const opts={headers:{"Accept":"text/html,application/xhtml+xml,text/plain;q=0.9"},
+            if(individualVehicleSearch&&(vehicleLeadScore(originalMessage,source)<0||!await vehicleRobots(source.url))){source.pageFetchStatus="robots_or_irrelevant";return;}
+            const opts={headers:{"Accept":"text/html,application/xhtml+xml,text/plain;q=0.9",...(individualVehicleSearch?{"User-Agent":"PocketAIBot"}:{})},
               redirect:"manual",signal:AbortSignal.timeout(eventResearchIntent?2000:3000)};
             let response=await fetch(source.url,opts);
             if(recipeInstruction&&[301,302,303,307,308].includes(response.status)){
@@ -9219,7 +9223,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     // rendered. Other locales retain the existing assistant route.
     if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const listings=matchingVehicleListings(originalMessage,webSources);
-      const reply=vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources));
+      const reply=vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,

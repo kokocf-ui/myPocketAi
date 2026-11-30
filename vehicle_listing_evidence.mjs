@@ -92,9 +92,27 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  return lines.join('\n');
 }
 
+// Only prioritize or expose plausible leads. Search metadata is never evidence
+// of a live offer; fetched individual schema remains mandatory for a row.
+export function vehicleLeadScore(request,source){
+ const q=normalize(request),title=normalize(source?.title||''),url=normalize(source?.url||'');
+ const hay=title+' '+url+' '+normalize((source?.snippets||[]).join(' '));
+ if(/\b(?:manual|handbook|brochure|technical specifications|specifications|review|repair|workshop)\b/.test(title+' '+url))return -1;
+ const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
+ const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
+ if(brand&&!new RegExp('\\b'+brand+'\\b').test(hay))return -1;
+ const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
+ if(brand==='bmw'&&series){const n=series[1]||series[2];if(!new RegExp('\\b'+n+'(?:[ -]*(?:series|seria|serie)\\b|\\d{2}[a-z]?\\b|\\b)').test(hay))return -1;}
+ let score=0;
+ if(/\b(?:for sale|used car|used cars|vehicle|listing|classified|de vanzare)\b/.test(hay))score+=3;
+ if(/\b(?:201\d|202\d)\b/.test(title+' '+url))score+=2;
+ if(/(?:£|\bgbp\b|\beur\b|\$)\s*\d/i.test(title+' '+(source?.snippets||[]).join(' ')))score+=2;
+ return score;
+}
+
 // Honest empty-search diagnostics; never elevate discovery links to verified
 // vehicles or claim a source is empty just because access/schema failed.
-export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[]){
+export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[],request=''){
  const d=diagnostics||{},sources=Number(d.sourceCount)||0,pages=Number(d.pagesFetched)||0;
  const failed=status==='error'||status==='not_configured';
  const messages={
@@ -103,6 +121,6 @@ export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[]){
   ca:failed?'Les fonts de cerca no estan disponibles o han denegat l’accés; això no significa que no hi hagi anuncis.':`La cerca ha retornat ${sources} fonts; s’han pogut llegir ${pages} pàgines. Una pàgina llegible no garanteix l’extracció d’un anunci individual.`
  };
  const labels={ro:'Linkuri de căutare neverificate, nu oferte confirmate:',en:'Unverified search links, not confirmed offers:',ca:'Enllaços de cerca no verificats, no ofertes confirmades:'};
- const urls=[...new Set(leads.map(x=>x?.url).filter(x=>typeof x==='string'&&/^https:\/\//i.test(x)))].slice(0,5);
+ const urls=[...new Set(leads.filter(x=>!request||vehicleLeadScore(request,x)>=0).map(x=>x?.url).filter(x=>typeof x==='string'&&/^https:\/\//i.test(x)))].slice(0,5);
  return messages[language]+(urls.length?'\n\n'+labels[language]+'\n'+urls.map(u=>'- '+u).join('\n'):'');
 }

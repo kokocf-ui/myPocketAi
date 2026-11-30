@@ -39,6 +39,7 @@ const {webcrypto}=await import('node:crypto');globalThis.crypto??=webcrypto;
 let modelCalls=0,searchCalls=0,searchQueries=[];const original=globalThis.fetch;
 globalThis.fetch=async (input,opts)=>{
  const url=typeof input==='string'?input:input.url;
+ if(url==='https://classified.example/robots.txt')return new Response('User-agent: *\nAllow: /');
  if(url==='https://api.exa.ai/search'){searchCalls++;searchQueries.push(JSON.parse(opts.body).query);return Response.json({results:[s1,s2,s3].map(s=>({url:s.url,title:'Individual BMW vehicle for sale',highlights:['BMW 5 Series UK']}))})}
  const page=[s1,s2,s3].find(s=>s.url===url);if(page)return new Response(page.html,{headers:{'content-type':'text/html'}});
  throw Error('Unexpected external call');
@@ -57,6 +58,7 @@ console.log('PASS actual Worker uses classified discovery and directly sourced i
  let count=0;const old=globalThis.fetch;
  globalThis.fetch=async (input)=>{
   const url=typeof input==='string'?input:input.url;
+  if(url==='https://classified.example/robots.txt')return new Response('User-agent: *\nAllow: /');
   if(url==='https://api.exa.ai/search'){count++;return Response.json({results:[{url:'https://classified.example/cars/123',title:'BMW listing',highlights:['BMW 5 Series']}]})}
   if(url==='https://classified.example/cars/123')return new Response('Rate limited',{status:429,headers:{'content-type':'text/html'}});
   throw Error('unexpected call');
@@ -72,3 +74,22 @@ console.log('PASS actual Worker uses classified discovery and directly sourced i
  }finally{globalThis.fetch=old}
 }
 console.log('PASS vehicle failure path: blocked page is disclosed with unverified leads, not invented results');
+
+// Irrelevant results are not fetched or shown; blocked robots never crawled.
+{
+ let badPageReads=0,robotsReads=0;const old=globalThis.fetch;
+ globalThis.fetch=async input=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search')return Response.json({results:[
+   {url:'https://classified.example/bmw-manual',title:'BMW 5 Series manual',highlights:['BMW 5 Series 2015']},
+   {url:'https://classified.example/bmw-2015-5-series',title:'2015 BMW 5 Series for sale',highlights:['BMW 5 Series']}]});
+  if(u==='https://classified.example/robots.txt'){robotsReads++;return new Response('User-agent: *\nDisallow: /bmw-2015-5-series')}
+  badPageReads++;throw Error('Prohibited or irrelevant page was fetched');
+ };
+ try{
+  const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model needed')}}});
+  const body=await r.json();assert.equal(body.vehicle_listing_count,0,JSON.stringify(body));assert.equal(robotsReads,1);assert.equal(badPageReads,0);
+  assert.doesNotMatch(body.reply,/bmw-manual/);assert.match(body.reply,/bmw-2015-5-series/);
+ }finally{globalThis.fetch=old}
+}
+console.log('PASS Worker does not read disallowed/irrelevant vehicle pages and does not surface manuals');
