@@ -1,0 +1,73 @@
+// EXPERIMENTAL: not connected to the app. Matching does not yet enforce all
+// request criteria; do not use this prototype to assert a listing matches.
+// Source-grounded public vehicle listings. Never turn search snippets, category
+// pages, brochures, or a seller's generic site footer into individual offers.
+const text=x=>typeof x==='string'?x.replace(/\s+/g,' ').trim().slice(0,240):'';
+const normalize=x=>text(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const safe=x=>text(x).replace(/[|\r\n]/g,' ');
+const one=x=>Array.isArray(x)?(x.length===1?x[0]:null):x;
+function urlKey(value,base){try{const u=new URL(value,base);if(!['https:','http:'].includes(u.protocol))return '';u.hash='';for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.origin+u.pathname.replace(/\/$/,'')+u.search}catch{return ''}}
+function nodes(value,out=[]){if(!value||typeof value!=='object')return out;if(Array.isArray(value)){for(const x of value)nodes(x,out);return out}out.push(value);if(value['@graph'])nodes(value['@graph'],out);if(value.mainEntity)nodes(value.mainEntity,out);return out}
+export function extractVehicleListings(html,sourceUrl){
+ const found=[];
+ for(const match of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
+  let parsed;try{parsed=JSON.parse(match[1])}catch{continue}
+  for(const item of nodes(parsed)){
+   const types=(Array.isArray(item['@type'])?item['@type']:[item['@type']]).map(v=>String(v||'').toLowerCase());
+   if(!types.some(t=>['car','vehicle'].includes(t)))continue;
+   const offer=one(item.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
+   if(/outofstock|soldout|discontinued/i.test(String(offer.availability||'')))continue;
+   const itemUrl=text(item.url)||text(offer.url)||text(item.mainEntityOfPage?.['@id']);
+   // A search-results page must not become the source link for every car.
+   if(!itemUrl||urlKey(itemUrl,sourceUrl)!==urlKey(sourceUrl,sourceUrl))continue;
+   const price=Number(offer.price??offer.priceSpecification?.price),currency=text(offer.priceCurrency||offer.priceSpecification?.priceCurrency).toUpperCase();
+   const year=Number(String(item.vehicleModelDate||item.productionDate||item.modelDate||'').slice(0,4));
+   const title=text(item.name),brand=text(typeof item.brand==='object'?item.brand.name:item.brand),model=text(item.model);
+   if(!title||!Number.isInteger(year)||year<1900||year>2100||!Number.isFinite(price)||price<=0||!/^([A-Z]{3})$/.test(currency))continue;
+   const seller=one(offer.seller)||one(item.seller)||null;
+   const address=seller&&typeof seller==='object'?seller.address:null;
+   const addressText=typeof address==='string'?text(address):address&&typeof address==='object'?
+    [address.streetAddress,address.addressLocality,address.addressRegion,address.postalCode,typeof address.addressCountry==='object'?address.addressCountry.name:address.addressCountry].map(text).filter(Boolean).join(', '):'';
+   const country=address&&typeof address==='object'?text(typeof address.addressCountry==='object'?address.addressCountry.name:address.addressCountry):'';
+   const distance=item.mileageFromOdometer;
+   const mileage=distance&&typeof distance==='object'&&Number.isFinite(Number(distance.value))?String(distance.value)+' '+text(distance.unitText||distance.unitCode):text(distance);
+   found.push({url:sourceUrl,title,brand,model,year,price,currency,mileage,
+    fuel:text(item.fuelType),transmission:text(item.vehicleTransmission),
+    seller:seller&&typeof seller==='object'?text(seller.name):'',address:addressText,country,
+    phone:seller&&typeof seller==='object'?text(seller.telephone):'',email:seller&&typeof seller==='object'?text(seller.email):''});
+  }
+ }
+ return found;
+}
+export function matchingVehicleListings(request,sources){
+ const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));
+ const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
+ const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
+ const uk=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/i.test(q);
+ const result=[],seen=new Set();
+ for(const source of sources||[])for(const row of source.vehicleListings||[]){
+  const hay=normalize([row.title,row.brand,row.model].filter(Boolean).join(' '));
+  if(brand&&!hay.includes(brand))continue;
+  if(years.length>=2&&(row.year<Math.min(...years)||row.year>Math.max(...years)))continue;
+  if(years.length===1&&row.year!==years[0])continue;
+  if(brand==='bmw'){
+   const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
+   const n=series&&(series[1]||series[2]);if(n&&!new RegExp('\\b'+n+'(?:\\s*(?:series|seria|serie)\\b|\\d{2}[a-z]?\\b|\\b)').test(hay))continue;
+  }
+  // A UK domain or a GBP price is not proof of the seller's location.
+  if(uk&&!/^(?:gb|uk|united kingdom|great britain|england|scotland|wales|northern ireland)$/i.test(row.country))continue;
+  const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push(row);
+ }
+ return result.sort((a,b)=>a.year-b.year||a.price-b.price).slice(0,30);
+}
+export function vehicleListingsReply(rows,language='en',translatedLabels=null){
+ const labels={ro:{empty:'Nu am putut verifica anunțuri individuale care corespund cererii în paginile accesibile. Nu voi inventa mașini, prețuri sau date de contact. Poți încerca din nou ori extinde căutarea.',intro:'Am găsit anunțurile individuale de mai jos în paginile accesibile, ordonate după anul de fabricație și preț. Datele sunt cele publicate de vânzători și se pot schimba; verifică disponibilitatea și contactul direct în anunț.',unknown:'Nespecificat',headers:['An','Model','Preț','Kilometraj','Combustibil','Cutie','Vânzător','Adresă','Telefon','Email','Anunț']},
+ en:{empty:'I could not verify individual listings matching your request on the accessible pages. I will not invent cars, prices or contact details. Please retry or broaden the search.',intro:'Here are the individual listings found on accessible pages, sorted by year and price. These are seller-published details and may change; check availability and contact details in the listing.',unknown:'Not stated',headers:['Year','Model','Price','Mileage','Fuel','Transmission','Seller','Address','Phone','Email','Listing']},
+ ca:{empty:'No he pogut verificar anuncis individuals que coincideixin amb la sol·licitud a les pàgines accessibles. No inventaré vehicles, preus ni dades de contacte.',intro:'Aquests anuncis individuals provenen de pàgines accessibles i estan ordenats per any i preu. Les dades poden canviar; comprova la disponibilitat i el contacte a l’anunci.',unknown:'No indicat',headers:['Any','Model','Preu','Quilometratge','Combustible','Canvi','Venedor','Adreça','Telèfon','Correu','Anunci']}}[language]||translatedLabels;
+ if(!labels)return null;
+ if(!rows.length)return labels.empty;
+ const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
+ const lines=[labels.intro,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
+ for(const r of rows)lines.push(line([String(r.year),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address,r.phone,r.email,r.url]));
+ return lines.join('\n');
+}

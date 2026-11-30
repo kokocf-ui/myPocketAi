@@ -1438,6 +1438,20 @@ body.long-choice-active{overflow:hidden}
 }
 
 
+/* A multi-column assistant listing remains one horizontally scrollable table
+   on mobile. Other structured news/event results keep their card layout. */
+@media(max-width:600px){
+ .assistant-table-scroller{overflow-x:auto!important;overscroll-behavior-x:contain}
+ .answer-reader-body .assistant-table-scroller{overflow-x:auto!important}
+ .structured-results-table.assistant-list-table{display:table!important;width:max-content!important;min-width:100%!important;max-width:none!important;table-layout:auto!important;border-collapse:collapse!important}
+ .structured-results-table.assistant-list-table thead{display:table-header-group!important;position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip-path:none!important;white-space:normal!important}
+ .structured-results-table.assistant-list-table tbody{display:table-row-group!important;width:auto!important}
+ .structured-results-table.assistant-list-table tbody tr{display:table-row!important;width:auto!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important}
+ .structured-results-table.assistant-list-table tbody td{display:table-cell!important;width:auto!important;border:1px solid #34566e!important;padding:8px!important;vertical-align:top!important;min-width:110px}
+ .structured-results-table.assistant-list-table tbody td:first-child{background:transparent!important;border:1px solid #34566e!important}
+}
+
+
 /* Shared Pocket AI modal for confirmation, editing and information. */
 .pocket-unified-modal{position:fixed;inset:0;box-sizing:border-box;margin:auto;padding:0;width:min(92vw,490px);max-height:min(80dvh,620px);border:2px solid #5eafc6;border-radius:19px;background:linear-gradient(155deg,#173e59,#0a2437);color:#edfaff;box-shadow:0 16px 55px #000b;overflow:hidden}
 .pocket-unified-modal:not([open]){display:none}
@@ -24330,9 +24344,9 @@ function appendAnswerText(host,text){
  const cells=line=>line.trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(v=>v.trim());
  for(let i=0;i<lines.length;i++){
   if(i+1<lines.length&&lines[i].includes('|')&&/^\\s*\\|?\\s*:?-{3,}:?\\s*(?:\\|\\s*:?-{3,}:?\\s*)+\\|?\\s*$/.test(lines[i+1])){
-   const headers=cells(lines[i]);if(headers.length<2||headers.length>10){plain.push(lines[i]);continue;}
-   flush();const wrap=document.createElement('div');wrap.className='structured-results-scroller';wrap.style.cssText='max-width:100%;overflow-x:auto;margin:10px 0';
-   const table=document.createElement('table');table.className='structured-results-table';table.style.cssText='border-collapse:collapse;min-width:100%';
+   const headers=cells(lines[i]);if(headers.length<2||headers.length>16){plain.push(lines[i]);continue;}
+   flush();const wrap=document.createElement('div');wrap.className='structured-results-scroller assistant-table-scroller';wrap.style.cssText='max-width:100%;overflow-x:auto;margin:10px 0';
+   const table=document.createElement('table');table.className='structured-results-table assistant-list-table';table.style.cssText='border-collapse:collapse;min-width:100%';
    const head=document.createElement('thead'),tr=document.createElement('tr');
    for(const title of headers){const th=document.createElement('th');th.scope='col';th.style.cssText='border:1px solid #43758a;padding:8px;text-align:left';appendAnswerInline(th,title);tr.append(th)}head.append(tr);table.append(head);
    const body=document.createElement('tbody');i++;
