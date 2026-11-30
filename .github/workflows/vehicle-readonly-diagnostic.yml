@@ -1,0 +1,27 @@
+name: Vehicle page public read-only diagnostic
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-page-structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Inspect public listing structure without search credentials
+        run: |
+          node --input-type=module <<'JS'
+          const urls=['https://www.cazoo.co.uk/cars-for-sale/80758152/','https://www.cazoo.co.uk/cars/bmw/5-series/2012/'];
+          for(const url of urls){
+           try{
+            const r=await fetch(url,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'Mozilla/5.0'}});
+            const html=(await r.text()).slice(0,3000000), schemas=[];
+            for(const m of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+             try{const parsed=JSON.parse(m[1]);const nodes=Array.isArray(parsed)?parsed:[parsed];for(const n of nodes){if(n&&typeof n==='object')schemas.push({type:n['@type'],keys:Object.keys(n).slice(0,35),offer:n.offers&&Object.keys(n.offers).slice(0,20)})}}catch{}
+            }
+            const itemprops=[...new Set([...html.matchAll(/\bitemprop=["']([^"']+)["']/gi)].map(m=>m[1]))].slice(0,40);
+            const result={path:new URL(url).pathname,status:r.status,finalPath:new URL(r.url).pathname,length:html.length,schemas,itemprops,nextData:html.includes('__NEXT_DATA__'),nextFlight:html.includes('self.__next_f.push'),productLinks:(html.match(/href=["'][^"']*\/cars-for-sale\/\d+/g)||[]).length};
+            console.log('::notice title=Public vehicle page structure::'+JSON.stringify(result));
+           }catch(e){console.log('::notice title=Public vehicle page structure::'+JSON.stringify({path:new URL(url).pathname,error:e.name}))}
+          }
+          JS
