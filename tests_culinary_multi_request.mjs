@@ -38,7 +38,7 @@ assert.match(backend,/const recipeRequestCount=culinaryRequest\.count/);
 assert.match(backend,/const recipeCount=culinaryRequest\.count/);
 assert.match(backend,/const localNameQuery=!nonPlaceFeedback&&!culinaryRequest\.isRecipe/);
 assert.match(backend,/recipeInstruction\?culinarySearchQuery\(message,searchLanguage\)/);
-assert.match(backend,/recipeInstruction\?Math\.min\(12,Math\.max\(5,culinaryRequest\.count\*3\)\):individualVehicleSearch\?12:2/);
+assert.match(backend,/recipeInstruction\?Math\.min\(12,Math\.max\(5,culinaryRequest\.count\*3\)\):\(individualVehicleSearch\|\|individualCommerceSearch\)\?12:2/);
 
 // The publisher matcher should ignore "more"/"mai multe", not reject
 // genuine recipe pages merely because their titles omit search instructions.
