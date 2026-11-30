@@ -279,6 +279,10 @@ function pocketEngineAfterLanguageChange(){
 function pocketEngineBoot(){
  if(POCKET_ENGINE_MEMORY.booted)return;
  POCKET_ENGINE_MEMORY.booted=true;
+ // Bridge used by legacy render helpers (learningLabel & co): every string
+ // the engine has translated is served from the per-language cache, so old
+ // code paths display the app language without their own dictionaries.
+ try{window.pocketEngineString=(src,lang)=>{try{return eduGetCachedString(String(src||''),String(lang||state.language||'ro'))||''}catch{return ''}}}catch{}
  void pocketEngineSyncPhoneLocale();
  if(!pocketEngineManualChoice()){
   window.addEventListener('pageshow',()=>{void pocketEngineSyncPhoneLocale()});
@@ -288,5 +292,9 @@ function pocketEngineBoot(){
  // The initial screen is server-rendered (no mutation): scan it once when the
  // app opens with a saved non-Romanian language.
  setTimeout(()=>{if(String(state.language||'ro')!=='ro')pocketEngineScheduleRoot(document.body,'boot')},600);
+ // Boot watchdog: the engine must be alive even if an init path skipped the
+ // first boot call (native first-install flows, late language restore).
+ setTimeout(()=>{if(!POCKET_ENGINE_MEMORY.booted)pocketEngineBoot()},2500);
+ setTimeout(()=>{if(!POCKET_ENGINE_MEMORY.booted)pocketEngineBoot()},9000);
 }
 `;

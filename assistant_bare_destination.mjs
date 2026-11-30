@@ -4,6 +4,15 @@ import {assistantUnderstandRequest} from './assistant_understanding.mjs';
 export function assistantBareDestinationQuery(raw){
  const text=String(raw??'').trim().replace(/[.!]+$/u,'').trim();
  if(text.length<6||text.length>200||/[?\r\n]/u.test(text))return null;
+ // Research, document and product-listing requests are never navigation, no
+ // matter what address-like fragments they contain ("...de vanzare in Anglia",
+ // "...din 2012 pana in 2016").
+ const fold0=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ if(/\b(?:pdf|fisier(?:ului)?|file|document(?:e|s)?|fitxer(?:s)?|dokument(?:e)?|datei(?:n)?|archivo(?:s)?|registru|registre|catalog)\b/.test(fold0))return null;
+ if(/\b(?:for sale|for rent|to buy|de vanzare|in vanzare|vanzare|se vinde|de segunda|en venta|en venda|te koop|zu verkaufen|annonces?|begagnad|till salu|listing|listings|olanhirdetes)\b/.test(fold0))return null;
+ if(/\b(?:caut\w*|gasest\w*|arata[- ]?mi|show|find|list\w*|resear\w*|compar\w*)\b.{0,60}\b(?:masin\w*|auto|vehicul\w*|car\w*|cars|vehicle\w*|van\w*|brand|marca|marci|model\w*)\b/.test(fold0))return null;
+ if(/\b(?:19|20)\d{2}\b[\s\S]{0,40}\b(?:19|20)\d{2}\b/.test(fold0))return null;
+ if(/^(?:salveaz\w*|save|descarc\w*|download|export\w*|genereaz\w*|creeaz\w*|make|create|fa[- ]?mi|fac(?:ut)?|trimite[- ]?mi|send)\b/.test(fold0))return null;
  const fold=value=>String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
  const query=fold(text);
  if(/^(?:ce|care|cat|cati|cate|cum|cand|unde|de ce|what|where|why|how|find|cauta|gaseste|arata|spune|explica|descrie|vreau|am nevoie|recomanda)\b/u.test(query))return null;
@@ -71,6 +80,13 @@ export function parseJourneyExpression(raw){
 export function assistantJourneyHandoff(raw){
  const text=String(raw||'').trim();
  if(!text||text.length>240)return null;
+ // Research and document requests never open the journey planner, even when
+ // they mention a place ("...de vanzare in Anglia").
+ const foldGuard=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ if(/\b(?:pdf|fisier(?:ului)?|file|document(?:e|s)?|fitxer(?:s)?|dokument(?:e)?|datei(?:n)?|archivo(?:s)?)\b/.test(foldGuard))return null;
+ if(/\b(?:for sale|de vanzare|in vanzare|vanzare|en venta|en venda|te koop|zu verkaufen|begagnad|till salu)\b/.test(foldGuard))return null;
+ if(/^(?:salveaz\w*|save|descarc\w*|download|export\w*|genereaz\w*|creeaz\w*|make|create|fa[- ]?mi|trimite[- ]?mi|send)\b/.test(foldGuard))return null;
+ if(/\b(?:19|20)\d{2}\b[\s\S]{0,40}\b(?:19|20)\d{2}\b/.test(foldGuard))return null;
  const understood=typeof assistantUnderstandRequest==='function'?assistantUnderstandRequest(text):null;
  if(understood?.mode==='general'&&['correction_not_location','concept_not_destination','knowledge_or_composition','information_not_place','conversation_or_followup'].includes(understood.reason))return null;
  if(assistantBareDestinationQuery(text))return parseJourneyExpression(text);

@@ -148,6 +148,7 @@ jobs:
           node tests_44_language_localization_2026.mjs
           node tests_assistant_language_policy.mjs
           node tests_assistant_pdf_vehicle.mjs
+          node tests_assistant_intent_guards.mjs
           node tests_news_contextual_translation.mjs
           node tests_avatar_lipsync_stop.mjs
           node tests_mixed_selector_ui.mjs
