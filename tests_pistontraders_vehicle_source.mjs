@@ -7,7 +7,8 @@ for(const request of ['BMW seria 5 2012-2017 de vânzare', 'BMW seria 5 2012 și
 const car={year:2014,make:'BMW',model:'5 SERIES 520D',price:7500,mileage:85000,fuel_type:'diesel',transmission:'automatic',dealer:'exampledealer.co.uk',loc:'Leeds',url:'https://www.pistontraders.co.uk/cars/detail/12345/bmw-5',sold:false};
 const payload={ok:true,results:{cars:[car,{...car,url:'https://www.pistontraders.co.uk/cars/detail/23456/sold',sold:true},{...car,url:'https://www.pistontraders.co.uk/cars/search/'},{...car,url:'http://unsafe.test/car/123'},{...car,url:'https://127.0.0.1/cars/123'}]}};
 const rows=pistonTradersRows(payload);assert.equal(rows.length,1);assert.equal(rows[0].year,null);assert.equal(rows[0].advertisedYear,2014);assert.equal(rows[0].currency,'GBP');assert.equal(rows[0].phone,'');
-assert.equal(matchingVehicleListings(q,[{vehicleListings:rows}]).length,1);
+assert.equal(matchingVehicleListings(q,[{vehicleListings:rows}]).length,0);
+assert.equal(matchingVehicleListings(q.replace('fabricație ',' '),[{vehicleListings:rows}]).length,1);
 assert.match(vehicleListingsReply(rows,'ro'),/PistonTraders/);assert.match(vehicleListingsReply(rows,'ro'),/an în anunț, fabricație neconfirmată/);
 const old=globalThis.fetch;
 try{
@@ -37,9 +38,11 @@ globalThis.fetch=async (input,opts={})=>{
  throw Error('Unexpected network '+url);
 };
 try{
- const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:q})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('model must not be called')}}});
+ const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:q.replace('fabricație ',' ')})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('model must not be called')}}});
  const body=await res.json();assert.equal(res.status,200);assert.equal(body.vehicle_listing_count,13,JSON.stringify(body));assert.equal(apiReads,1);assert.equal(pageReads,1,'indexed rows must not exhaust the independent page-fetch budget');
  assert.equal(body.vehicle_listing_evidence,'mixed_index_and_individual_pages');assert.match(body.reply,/PistonTraders/);assert.match(body.reply,/Other dealer/);assert.match(body.reply,/exampledealer.co.uk/);assert.equal(body.sources.length,13);
  assert.equal(body.reply.split('\n').filter(x=>x.startsWith('| ---')).length,1,'one shared table');
+ const strict=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:q})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('model must not be called')}}});
+ const strictBody=await strict.json();assert.equal(strictBody.vehicle_listing_count,0,JSON.stringify(strictBody));assert.doesNotMatch(strictBody.reply,/GBP 7500|GBP 6000/);assert.equal(strictBody.sources.length,0);assert.match(strictBody.reply,/prima înmatriculare nu confirmă anul fabricației/);
 }finally{globalThis.fetch=old}
 console.log('PASS Worker mixed API and original page offers in one table');

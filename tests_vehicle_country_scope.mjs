@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict';
 import {vehicleDiscoveryQuery,matchingVehicleListings} from './vehicle_listing_evidence.mjs';
 import {pistonTradersQuery} from './pistontraders_vehicle_source.mjs';
-const request='Caută BMW seria 5, fabricație 2012-2017, de vânzare în Germania, prezintă-le într-un tabel pdf';
+const request='Caută BMW seria 5, 2012-2017, de vânzare în Germania, prezintă-le într-un tabel pdf';
 assert.match(vehicleDiscoveryQuery(request),/germania/i,'non-UK country must reach the search provider');
 assert.equal(pistonTradersQuery(request),null,'UK-only source must not be used for Germany');
 const row=(id,country)=>({url:'https://dealer.example/cars/'+id,title:'BMW 5 Series 520d',brand:'BMW',model:'520d',year:null,modelYear:2014,price:7000,currency:'EUR',country});
 const codes={germany:'DE',de:'DE',gb:'GB','united kingdom':'GB'};
 const filtered=matchingVehicleListings(request,[{vehicleListings:[row('germany','Germany'),row('britain','GB'),row('unknown','')]}],{requestedCountry:'DE',countryCodeForName:s=>codes[String(s).toLowerCase()]||''});
 assert.deepEqual(filtered.map(x=>[x.url.split('/').at(-1),x.countryUnconfirmed]),[['germany',false],['unknown',true]]);
+assert.equal(matchingVehicleListings(request.replace('2012-2017','fabricație 2012-2017'),[{vehicleListings:[row('germany','Germany')]}],{requestedCountry:'DE'}).length,0);
 const globalRows=matchingVehicleListings('BMW seria 5 2012-2017 de vânzare',[{vehicleListings:[row('germany','Germany'),row('britain','GB'),row('unknown','')]}],{countryCodeForName:s=>codes[String(s).toLowerCase()]||''});
 assert.equal(globalRows.length,3,'a request with no country must not default to UK');
 assert.ok(globalRows.every(x=>!x.countryUnconfirmed));

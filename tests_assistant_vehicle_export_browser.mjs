@@ -11,7 +11,7 @@ window.__vehicleExportTest={
  parse(text){return {data:assistantListingData(text),exported:assistantListingText(text)}},
  start(){
   state.language='ro';pocketRevealMainApp();showView('assistant');
-  state.messages=[{role:'user',text:'Caută BMW seria 5, fabricație 2012-2015 vîndute în UK și afișează-mi o listă pdf'}];
+  state.messages=[{role:'user',text:'Caută BMW seria 5, 2012-2015 vîndute în UK și afișează-mi o listă pdf'}];
   addBubble('| An | Model | Preț | Kilometraj | Vânzător | Telefon | Email | Anunț |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Nespecificat (an în anunț, fabricație neconfirmată 2012) | Used 2012 BMW 5 Series for sale | GBP 4000 | 120,000 mi | Example Motors | 01234567890 | Nespecificat | https://classified.example/one |\n| Nespecificat | Used 2014 BMW 5 Series for sale | GBP 5000 | Nespecificat | Dealer Two | Nespecificat | Nespecificat | https://classified.example/two |','assistant');
  }
 };`;
@@ -58,6 +58,8 @@ try{
  assert.ok(saved.text.includes('https://classified.example/one'));assert.doesNotMatch(saved.text,/fabricație neconfirmată/);assert.match(saved.text,/An în anunț: 2012/);
  await page.locator('.answer-reader-close').tap();
  const generic=await page.evaluate(()=>window.__vehicleExportTest.parse('| Obiect | Preț | Sursă |\n| --- | --- | --- |\n| Ceas | GBP 40 | https://shop.example/watch |'));
+ const registration=await page.evaluate(()=>window.__vehicleExportTest.parse('| An | Model | Sursă |\n| --- | --- | --- |\n| Nespecificat (prima înmatriculare 2015) | BMW 5 | https://example.com/car |'));
+ assert.match(registration.data.items[0].fields[0].value,/prima înmatriculare 2015/);assert.match(registration.exported,/prima înmatriculare 2015/);
  assert.equal(generic.data.items[0].title,'Ceas');assert.match(generic.exported,/GBP 40/);assert.match(generic.exported,/https:\/\/shop.example\/watch/);
  await page.evaluate(()=>window.__vehicleExportTest.openDocs());
  await page.locator('.my-documents-open').getByText('Raspuns_Eva.pdf').waitFor();

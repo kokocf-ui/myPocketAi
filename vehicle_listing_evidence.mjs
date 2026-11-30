@@ -75,7 +75,12 @@ export function extractVehicleListings(html,sourceUrl){
    const price=Number(offer.price??offer.priceSpecification?.price),currency=text(offer.priceCurrency||offer.priceSpecification?.priceCurrency).toUpperCase();
    // Model/registration year is not proof of the manufacturing year.
    const parseYear=v=>{const n=Number(String(v||'').slice(0,4));return Number.isInteger(n)&&n>=1900&&n<=2100?n:null};
-   const year=parseYear(item.productionDate),modelYear=parseYear(item.vehicleModelDate||item.modelDate);
+   const production=String(item.productionDate??'').trim();
+   const pm=production.match(/^((?:19|20)\d{2})(?:-(\d{2})(?:-(\d{2}))?)?$/);
+   let year=null;
+   if(pm){const y=Number(pm[1]),m=pm[2]?Number(pm[2]):1,d=pm[3]?Number(pm[3]):1,dt=new Date(Date.UTC(y,m-1,d));
+    if(dt.getUTCFullYear()===y&&dt.getUTCMonth()===m-1&&dt.getUTCDate()===d)year=parseYear(pm[1]);}
+   const modelYear=parseYear(item.vehicleModelDate||item.modelDate);
    // dateVehicleFirstRegistered is not the manufacture year. Accept only a
    // year, ISO date, or explicit month/year; never guess ambiguous dates.
    const registration=String(item.dateVehicleFirstRegistered??'').trim();
@@ -178,8 +183,14 @@ export function vehicleDiscoveryQueries(request,originalQuery){
  if(years.length===2)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
  return [vehicleDiscoveryQuery(request),originalQuery];
 }
+// Explicit manufacture requests cannot be satisfied by model, registration or
+// advertised years. Other year requests retain the labelled, qualified fallback.
+export function asksManufacturingYear(request){
+ const q=normalize(request);
+ return /\b(?:fabricatie|fabricacion|fabricat[aei]?|fabricat(?:ion)?|manufactur(?:e|ed|ing)|production|produ[cs][a-z]*|herstellungsjahr|baujahr|costruzione|construccion|construccio)\b/.test(q);
+}
 export function matchingVehicleListings(request,sources,{requestedCountry='',countryCodeForName=null}={}){
- const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));
+ const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0])),manufactureRequired=asksManufacturingYear(q);
  const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
  const uk=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/i.test(q);
@@ -191,7 +202,7 @@ export function matchingVehicleListings(request,sources,{requestedCountry='',cou
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;
   if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:auto|automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
-  const availableYear=row.year??row.modelYear??row.advertisedYear??row.registrationYear;
+  const availableYear=manufactureRequired?row.year:(row.year??row.modelYear??row.advertisedYear??row.registrationYear);
   const yearRange=requestedYearRange(q);
   if(years.length>=2&&(!availableYear||(yearRange?(availableYear<Math.min(...years)||availableYear>Math.max(...years)):!years.includes(availableYear))))continue;
   if(years.length===1&&availableYear!==years[0])continue;

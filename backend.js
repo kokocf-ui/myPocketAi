@@ -4,7 +4,7 @@ import {europeanListingDiscovery} from './european_listing_discovery.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks,asksManufacturingYear} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
@@ -1366,7 +1366,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v208";
+    const API_VERSION = "v209";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9311,7 +9311,8 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const listings=matchingVehicleListings(originalMessage,webSources,{requestedCountry:searchCountry,countryCodeForName:value=>countryNameCodes.get(normalizeGeoName(value))||''});
       const interpretation=/\bv[ai]ndut(?:e|a|i)?\b/.test(messageFold)?(lang==='ro'?'Am interpretat cererea ca anunțuri de vânzare actuale, nu ca istoric al vânzărilor.\n\n':lang==='ca'?'He interpretat la sol·licitud com a anuncis actuals, no com a historial de vendes.\n\n':'I interpreted the request as current offers, not historical sales.\n\n'):'';
-      const reply=listingPriceConstraint(originalMessage).kind==='unsupported'?(lang==='ro'?'Nu pot interpreta sigur bugetul; precizează limita maximă și moneda.':lang==='ca'?'Indica el pressupost màxim i la moneda.':'Please clarify the maximum budget and currency.'):interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
+      const manufactureNote=asksManufacturingYear(originalMessage)&&/\b(?:19|20)\d{2}\b/.test(originalMessage)?'\n\n'+(lang==='ro'?'Anul modelului, anul din anunț sau prima înmatriculare nu confirmă anul fabricației.':lang==='ca'?'L’any del model, l’any anunciat o la primera matriculació no confirmen l’any de fabricació.':'Model year, advertised year or first registration do not confirm the year of manufacture.'):'';
+      const reply=listingPriceConstraint(originalMessage).kind==='unsupported'?(lang==='ro'?'Nu pot interpreta sigur bugetul; precizează limita maximă și moneda.':lang==='ca'?'Indica el pressupost màxim i la moneda.':'Please clarify the maximum budget and currency.'):interpretation+vehicleListingsReply(listings,lang)+manufactureNote+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:listings.some(r=>r.evidenceProvider==='PistonTraders')?(listings.some(r=>!r.evidenceProvider)?'mixed_index_and_individual_pages':'provider_index'):'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url,...(r.evidenceProvider?{provider:r.evidenceProvider}:{})})),web_search_status:webSearchStatus,

@@ -12,6 +12,8 @@ assert.ok(data.items[0].fields.some(x=>x.label==='An în anunț'&&x.value==='201
 assert.doesNotMatch(exportText(reply),/fabricație neconfirmată/);
 const modelOnly=parse('| An | Model | Sursă |\n| --- | --- | --- |\n| Nespecificat (an model 2015) | BMW 5 | https://example.com/car |');
 assert.deepEqual(modelOnly.items[0].fields,[{label:'An model',value:'2015'}]);
+const registration='| An | Model | Sursă |\n| --- | --- | --- |\n| Nespecificat (prima înmatriculare 2015) | BMW 5 | https://example.com/car |';
+assert.match(parse(registration).items[0].fields[0].value,/prima înmatriculare 2015/);assert.match(exportText(registration),/prima înmatriculare 2015/);
 const made=parse('| An | Model | Sursă |\n| --- | --- | --- |\n| 2014 | BMW 5 | https://example.com/car |');
 assert.deepEqual(made.items[0].fields,[{label:'An',value:'2014'}]);
 assert.ok(data.items[0].fields.some(x=>x.value==='120,000 mi'));

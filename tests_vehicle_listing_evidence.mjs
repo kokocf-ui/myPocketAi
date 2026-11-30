@@ -144,12 +144,11 @@ console.log('PASS Worker does not read disallowed/irrelevant vehicle pages and d
  };
  try{
   const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model needed')}}});
-  const data=await r.json();assert.equal(data.vehicle_listing_count,2,JSON.stringify(data));
+  const data=await r.json();assert.equal(data.vehicle_listing_count,1,JSON.stringify(data));
   assert.equal(queries.length,2);assert.ok(queries.some(q=>q.includes('2012')&&!q.includes('2015')));
   assert.ok(queries.some(q=>q.includes('2015')&&!q.includes('2012')));
-  assert.match(data.reply,/GBP 4000/);assert.match(data.reply,/GBP 7000/);
-  assert.match(data.reply,/Nespecificat \(an model 2015\)/);
-  assert.ok(data.reply.includes(a.url)&&data.reply.includes(b.url));
+  assert.match(data.reply,/GBP 4000/);assert.doesNotMatch(data.reply,/GBP 7000/);
+  assert.ok(data.reply.includes(a.url)&&!data.reply.includes(b.url));
  }finally{globalThis.fetch=old}
 }
 console.log('PASS exact two-year Worker search: two bounded discovery calls, source-page rows and model-year caveat');
@@ -177,7 +176,7 @@ console.log('PASS exact reported vîndute wording: evidence gate, no generative 
  const blocked='https://classified.example/used-cars/bmw/5-series/2015-bmw-5-series-520d-blocked';
  const unrelated='https://elsewhere.example/2014-bmw-5-series-520d';
  const html=`<a href="${child}">BMW</a><a href="${child}">again</a><a href="${blocked}">blocked</a><a href="${unrelated}">external</a><a href="/used-cars/bmw/5-series/2018-bmw-5-series-520d-xyz">outside range</a><a href="/used-cars/bmw/5-series/2014-bmw-5-series-manual">manual</a>`;
- const request='Caută BMW seria 5, fabricație 2012-2015 vîndute în UK, și afiseaza-mi o lista pdf';
+ const request='Caută BMW seria 5, 2012-2015 vîndute în UK, și afiseaza-mi o lista pdf';
  const links=vehicleDetailLinks(html,category,request);
  assert.deepEqual(links.map(x=>x.url),[child,blocked]);
  const old=globalThis.fetch;let reads=0,searches=0;
@@ -230,9 +229,10 @@ console.log('PASS Tavily-only search uses one targeted market-language query');
  const obj={'@type':'Product',name:'Used 2013 BMW 5 SERIES for sale',brand:{name:'BMW'},offers:{'@type':'Offer',url:child,price:4195,priceCurrency:'GBP',seller:{name:'Example seller'}}};
  const html=`<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
  const rows=extractVehicleListings(html,child);assert.equal(rows.length,1);assert.equal(rows[0].year,null);assert.equal(rows[0].advertisedYear,2013);
- const matches=matchingVehicleListings(request,[{vehicleListings:rows}]);assert.equal(matches.length,1);
- assert.match(vehicleListingsReply(matches,'ro'),/an în anunț, fabricație neconfirmată 2013/);
- assert.match(vehicleListingsReply(matches,'ro'),/Example seller/);
+ const matches=matchingVehicleListings(request,[{vehicleListings:rows}]);assert.equal(matches.length,0);
+ const generic=matchingVehicleListings('BMW seria 5 2012-2015 de vânzare în UK',[{vehicleListings:rows}]);
+ assert.equal(generic.length,1);assert.match(vehicleListingsReply(generic,'ro'),/an în anunț, fabricație neconfirmată 2013/);
+ assert.match(vehicleListingsReply(generic,'ro'),/Example seller/);
  assert.equal(extractVehicleListings(html,'https://classified.example/buy/cars/bmw-5-series').length,0,'listing URL must match source');
  const book={...obj,name:'BMW 5 Series 2013 workshop manual'};
  assert.equal(extractVehicleListings(`<script type="application/ld+json">${JSON.stringify(book)}</script>`,child).length,0);
@@ -282,3 +282,14 @@ console.log('PASS visible individual vehicle specifications with duplicate and p
  assert.match(vehicleTavilyQuery(discrete),/2012 2017/);
 }
 console.log('PASS exact user range: restored v198 discovery, inclusive matching and discrete-year preservation');
+
+// Explicit manufacture requires an actual production date, never another year.
+{
+ const variants=['fabricație','fabricat','manufactured','year of manufacture','manufacturing year','production year','Baujahr','année de fabrication','anno di costruzione','año de fabricación'];
+ const sample=[{vehicleListings:[{url:'https://dealer.example/a',title:'BMW 5 Series',brand:'BMW',year:2014,price:1,currency:'GBP'},{url:'https://dealer.example/b',title:'BMW 5 Series',brand:'BMW',year:null,modelYear:2014,advertisedYear:2014,registrationYear:2014,price:2,currency:'GBP'}]}];
+ for(const term of variants){const rows=matchingVehicleListings(`BMW seria 5 ${term} 2012-2017 UK`,sample);assert.deepEqual(rows.map(r=>r.url),['https://dealer.example/a'],term)}
+ assert.equal(matchingVehicleListings('BMW seria 5 2012-2017 UK',sample).length,2);
+}
+console.log('PASS explicit manufacture never uses registration, model or advertised year');
+
+for(const v of ['2014bad','2014-13-01','2014-02-30','01/2014']){const p=source('bad-prod',2014,1000,{productionDate:v});assert.equal(extractVehicleListings(p.html,p.url)[0].year,null,v)}

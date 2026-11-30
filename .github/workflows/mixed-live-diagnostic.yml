@@ -4,6 +4,11 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      test_listing_browser:
+        description: 'Offline mobile listing/PDF browser test; no live probes'
+        required: false
+        default: false
+        type: boolean
       inspect_dealermax:
         description: 'One read-only Italian vehicle MCP search; no transport'
         required: false
@@ -107,7 +112,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true
+    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -346,3 +351,24 @@ jobs:
           node-version: '22'
       - name: One read-only public Italian vehicle search
         run: node scripts/diagnose_dealermax.mjs --allow-network
+
+  listing-browser-test:
+    if: inputs.test_listing_browser == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install test browser
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Test local mobile cards and PDF bridge
+        run: |
+          export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
+          node tests_assistant_listing_cards.mjs
+          node tests_assistant_vehicle_export_browser.mjs
