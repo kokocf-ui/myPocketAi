@@ -66,7 +66,7 @@ async function systemFor(data){
 {
  const html=await(await app.fetch(new Request('https://pocket.example/'))).text();
  assert.ok(html.includes('recentUserTexts'),'export row scans the recent user turns');
- assert.ok(/recentUserTexts\.some\(t=>\/\\b\(\?:pdf\|txt\)\\b\//.test(html),'a PDF token in any recent turn shows the export row');
+ assert.ok(html.includes('const wantsFile=recentUserTexts.some'),'file detection checks recent user turns');
  assert.ok(html.includes('function buildPdfBlob'),'PDF writer shipped');
  // The PDF writer keeps the target-market currency symbol and language
  // diacritics that fit the PDF font encoding.

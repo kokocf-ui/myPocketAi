@@ -49,6 +49,35 @@ assert.equal(full.accessJourney.legs[0].mode,'train');
 assert.equal(full.egressJourney.legs[0].mode,'coach');
 assert.equal(full.fareComplete,false,'Only the flight fare is observed');
 assert.equal(full.bookingVerified,false,'A proposal is not a paid/confirmed booking');
+// Air+ground must reject unverified/estimated or discontinuous legs even if
+// provider summaries and first/last endpoint labels superficially match.
+for(const mutate of [
+ j=>j.legs[0].localScheduleEstimated=true,
+ j=>j.legs[0].cancelled=true,
+ j=>j.legs[0].arrivalTime='2026-11-20T04:20:00Z',
+ j=>j.legs[0].arrivalPoint={lat:51.885,lon:-0.368},
+ j=>j.legs[0].departureTime=null
+]){
+ const bad=structuredClone(access);mutate(bad.journeys[0]);
+ const result=await connectCandidateFlightToGround(...args,{...mocks,planAccess:async()=>bad});
+ assert.equal(result.completeDoorToDoor,false,'A summary or airport radius is not proof of a complete connection');
+}
+// Invalid first choices must not hide a later valid option from the same
+// provider response. Selection still obeys the original boarding window.
+{
+ const invalidAccess=structuredClone(access.journeys[0]);
+ invalidAccess.legs[0].localScheduleEstimated=true;
+ invalidAccess.arrivalDateTime='2026-11-20T04:10:00Z';invalidAccess.legs[0].arrivalTime=invalidAccess.arrivalDateTime;
+ const invalidEgress=structuredClone(egress.journeys[0]);
+ invalidEgress.legs[0].localScheduleEstimated=true;
+ invalidEgress.arrivalDateTime='2026-11-20T12:00:00Z';invalidEgress.legs[0].arrivalTime=invalidEgress.arrivalDateTime;
+ const selected=await connectCandidateFlightToGround(...args,{...mocks,
+  planAccess:async()=>({status:'success',journeys:[invalidAccess,access.journeys[0]]}),
+  planEgress:async()=>({status:'success',journeys:[invalidEgress,egress.journeys[0]]})});
+ assert.equal(selected.completeDoorToDoor,true);
+ assert.equal(selected.accessJourney.arrivalDateTime,access.journeys[0].arrivalDateTime);
+ assert.equal(selected.egressJourney.arrivalDateTime,egress.journeys[0].arrivalDateTime);
+}
 const noEgress=await connectCandidateFlightToGround(...args,
  {...mocks,planEgress:async()=>({status:'not_configured',journeys:[]})});
 assert.equal(noEgress.completeDoorToDoor,false);
@@ -56,7 +85,8 @@ assert.equal(noEgress.accessJourney.legs.length,1);
 assert.equal(noEgress.egressStatus,'not_configured');
 const tooLate=await connectCandidateFlightToGround(...args,{
  ...mocks,planAccess:async()=>({status:'success',journeys:[{
-  ...access.journeys[0],arrivalDateTime:'2026-11-20T05:45:00.000Z'}]})
+  ...access.journeys[0],arrivalDateTime:'2026-11-20T05:45:00.000Z',
+  legs:[{...access.journeys[0].legs[0],arrivalTime:'2026-11-20T05:45:00.000Z'}]}]})
 });
 assert.equal(tooLate.completeDoorToDoor,false,'A connection missing the boarding window never completes the itinerary');
 assert.equal(tooLate.accessStatus,'informational_connection_outside_deadline');

@@ -41,14 +41,22 @@ export function extractVehicleListings(html,sourceUrl){
 }
 // Keep the original provider query as a second path; this targeted query uses
 // the market's language and never claims the search covers the whole market.
-export function vehicleDiscoveryQuery(request){
+export function vehicleDiscoveryQuery(request,{yearOverride=null}={}){
  const q=normalize(request),brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
  if(!brand)return text(request)+' used cars for sale classified advertisements';
  const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
- const years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]).slice(0,2);
+ const years=yearOverride?[String(yearOverride)]:[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]).slice(0,2);
  const market=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/.test(q)?'UK':'';
  return [brand,series?(series[1]||series[2])+' Series':'',...years,'used car for sale classified advertisement',market].filter(Boolean).join(' ');
+}
+// Use the existing two Exa calls more effectively for two distinct years.
+// A range stays a range; no extra search request or paid retry is added.
+export function vehicleDiscoveryQueries(request,originalQuery){
+ const q=normalize(request),years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]))];
+ const range=/\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
+ if(years.length===2&&!range)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
+ return [vehicleDiscoveryQuery(request),originalQuery];
 }
 export function matchingVehicleListings(request,sources){
  const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));

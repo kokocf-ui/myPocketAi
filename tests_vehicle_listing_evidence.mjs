@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleEmptySearchDetails} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleEmptySearchDetails} from './vehicle_listing_evidence.mjs';
 const source=(id,year,price,overrides={})=>{
  const url=`https://classified.example/cars/${id}`;
  const data={'@type':'Car',name:`BMW 5 Series 520d ${year}`,brand:{name:'BMW'},model:'520d',url,productionDate:String(year),mileageFromOdometer:{value:85000,unitText:'miles'},fuelType:'Diesel',vehicleTransmission:'Automatic',offers:{'@type':'Offer',price,priceCurrency:'GBP',seller:{name:'Example seller',telephone:'+44 1234 567890',email:'sales@example.test',address:{streetAddress:'12 Test Road',addressLocality:'Leeds',postalCode:'LS1 1AA',addressCountry:'GB'}}},...overrides};
@@ -25,6 +25,10 @@ assert.match(vehicleListingsReply(unconfirmed,'ro'),/locația UK nu este confirm
 const foreign=source('foreign',2013,8000,{offers:{'@type':'Offer',price:8000,priceCurrency:'GBP',seller:{address:{addressCountry:'FR'}}}});
 assert.equal(matchingVehicleListings('BMW seria 5 de vânzare în UK între 2012 și 2015',[{vehicleListings:extractVehicleListings(foreign.html,foreign.url)}]).length,0);
 assert.equal(vehicleDiscoveryQuery('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'),'bmw 5 Series 2012 2015 used car for sale classified advertisement UK');
+const split=vehicleDiscoveryQueries('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK','original');
+assert.equal(split.length,2);assert.match(split[0],/2012/);assert.doesNotMatch(split[0],/2015/);
+assert.match(split[1],/2015/);assert.doesNotMatch(split[1],/2012/);
+assert.deepEqual(vehicleDiscoveryQueries('BMW seria 5 între 2012 și 2015','original'),[vehicleDiscoveryQuery('BMW seria 5 între 2012 și 2015'),'original']);
 const exactYears=matchingVehicleListings('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK',listings);
 assert.deepEqual(exactYears.map(r=>r.year),[2012,2012],'A list of years is not silently broadened to a range');
 assert.match(vehicleEmptySearchDetails('ro','error',null,[]),/nu pot deduce că nu există/);
@@ -93,3 +97,33 @@ console.log('PASS vehicle failure path: blocked page is disclosed with unverifie
  }finally{globalThis.fetch=old}
 }
 console.log('PASS Worker does not read disallowed/irrelevant vehicle pages and does not surface manuals');
+
+// Two distinct years use the same two calls as before but one query per year.
+// Only directly fetched per-page structured records may populate the table.
+{
+ const old=globalThis.fetch,queries=[];
+ const a=source('one-2012',2012,4000);
+ const b=source('one-2015',2015,7000,{productionDate:undefined,vehicleModelDate:'2015'});
+ globalThis.fetch=async (input,opts)=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search'){
+   const q=JSON.parse(opts.body).query;queries.push(q);
+   const item=q.includes('2012')?a:b;
+   return Response.json({results:[{url:item.url,title:`BMW 5 Series ${q.includes('2012')?'2012':'2015'} used car for sale`,highlights:['BMW 5 Series UK']} ]});
+  }
+  if(u==='https://classified.example/robots.txt')return new Response('User-agent: *\nAllow: /');
+  const item=[a,b].find(x=>x.url===u);
+  if(item)return new Response(item.html,{headers:{'content-type':'text/html'}});
+  throw Error('Unexpected network request '+u);
+ };
+ try{
+  const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model needed')}}});
+  const data=await r.json();assert.equal(data.vehicle_listing_count,2,JSON.stringify(data));
+  assert.equal(queries.length,2);assert.ok(queries.some(q=>q.includes('2012')&&!q.includes('2015')));
+  assert.ok(queries.some(q=>q.includes('2015')&&!q.includes('2012')));
+  assert.match(data.reply,/GBP 4000/);assert.match(data.reply,/GBP 7000/);
+  assert.match(data.reply,/Nespecificat \(an model 2015\)/);
+  assert.ok(data.reply.includes(a.url)&&data.reply.includes(b.url));
+ }finally{globalThis.fetch=old}
+}
+console.log('PASS exact two-year Worker search: two bounded discovery calls, source-page rows and model-year caveat');

@@ -8,7 +8,7 @@ const point=p=>p&&p.latitude!=null&&p.longitude!=null&&
 const stamp=s=>typeof s==='string'&&Number.isFinite(Date.parse(s))?Date.parse(s):null;
 
 export function selectFixedPointConnection(journeys,{
- earliestDeparture,latestArrival
+ earliestDeparture,latestArrival,preferJourney=null
 }={}){
  const early=stamp(earliestDeparture),late=stamp(latestArrival);
  if(early===null||late===null||late<=early)return null;
@@ -16,7 +16,7 @@ export function selectFixedPointConnection(journeys,{
   const a=stamp(j?.startDateTime),b=stamp(j?.arrivalDateTime);
   return a!==null&&b!==null&&a>=early-120000&&b<=late&&b>=a&&
    Array.isArray(j.legs)&&j.legs.length>0;
- }).sort((a,b)=>Date.parse(b.arrivalDateTime)-Date.parse(a.arrivalDateTime)||
+ }).sort((a,b)=>(typeof preferJourney==='function'?Number(Boolean(preferJourney(b)))-Number(Boolean(preferJourney(a))):0)||Date.parse(b.arrivalDateTime)-Date.parse(a.arrivalDateTime)||
    Date.parse(b.startDateTime)-Date.parse(a.startDateTime))[0]||null;
 }
 
@@ -31,7 +31,7 @@ export function selectFixedPointConnection(journeys,{
 export async function planFixedPointBoardingAccess(env,{
  origin,boardingPoint,earliestDeparture,latestArrival,limit=4
 }={},{
- planner,now=Date.now(),signal=null
+ planner,now=Date.now(),signal=null,preferJourney=null
 }={}){
  if(!point(origin)||!point(boardingPoint))return {
   status:'fixed_point_unverified',journey:null,attemptedAt:[]
@@ -74,7 +74,7 @@ export async function planFixedPointBoardingAccess(env,{
   r.value.journeys:[]);
  const chosen=selectFixedPointConnection(journeys,{
   earliestDeparture:new Date(earliest).toISOString(),
-  latestArrival:new Date(deadline).toISOString()
+  latestArrival:new Date(deadline).toISOString(),preferJourney
  });
  const statuses=samples.map(r=>r.status==='fulfilled'?r.value?.status:'provider_unavailable');
  const checkedSchedule=journeys.length>0||statuses.every(s=>['success','no_usable_journeys','no_journeys_returned'].includes(s));

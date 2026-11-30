@@ -1,5 +1,5 @@
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleEmptySearchDetails,vehicleLeadScore} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleLeadScore} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
@@ -1361,7 +1361,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v189";
+    const API_VERSION = "v190";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -8868,10 +8868,11 @@ async function handleBackendRequest(request, env, runtime={}) {
             .catch(error=>({status:"rejected",provider:"GDELT",error:String(error?.message||error).slice(0,140)})));
         }
       }
+      const vehicleQueries=individualVehicleSearch?vehicleDiscoveryQueries(message,searchQuery):null;
       if(individualVehicleSearch&&env.EXA_API_KEY)providerTasks.push((async()=>{
         const started=Date.now();
         const response=await fetch("https://api.exa.ai/search",{method:'POST',headers:{'Content-Type':'application/json','x-api-key':env.EXA_API_KEY},
-          body:JSON.stringify({query:vehicleDiscoveryQuery(message),type:'auto',numResults:15,contents:{highlights:true}}),signal:AbortSignal.timeout(8500)});
+          body:JSON.stringify({query:vehicleQueries[0],type:'auto',numResults:15,contents:{highlights:true}}),signal:AbortSignal.timeout(8500)});
         if(!response.ok)throw Error('HTTP '+response.status);
         const payload=await response.json();return {provider:'Exa:VehicleClassifieds',elapsedMs:Date.now()-started,results:(Array.isArray(payload.results)?payload.results:[]).map(x=>({title:x.title||x.url,url:x.url,publishedDate:x.publishedDate||null,snippets:Array.isArray(x.highlights)?x.highlights.slice(0,3):[]}))};
       })().then(value=>({status:'fulfilled',value,provider:value.provider})).catch(error=>({status:'rejected',provider:'Exa:VehicleClassifieds',error:String(error?.message||error).slice(0,140)})));
@@ -8879,7 +8880,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const started = Date.now();
         const response = await fetch("https://api.exa.ai/search", {
           method:"POST", headers:{"Content-Type":"application/json","x-api-key":env.EXA_API_KEY},
-          body:JSON.stringify({query:newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.exaQuery:searchQuery,type:"auto",numResults:eventResearchIntent?15:newsIntent?12:recipeInstruction?10:individualVehicleSearch?15:6,
+          body:JSON.stringify({query:newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.exaQuery:individualVehicleSearch?vehicleQueries[1]:searchQuery,type:"auto",numResults:eventResearchIntent?15:newsIntent?12:recipeInstruction?10:individualVehicleSearch?15:6,
             ...(newsIntent?{category:"news"}:{}),
             ...(newsIntent&&discoveryPublicationDay?{startPublishedDate:discoveryPublicationDay+"T00:00:00.000Z",endPublishedDate:discoveryPublicationDay+"T23:59:59.999Z"}:{}),
             contents:recipeInstruction?{highlights:true,text:{maxCharacters:12000}}:{highlights:true}}),

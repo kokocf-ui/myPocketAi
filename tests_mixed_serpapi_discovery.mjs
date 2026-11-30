@@ -146,7 +146,7 @@ assert.equal(new Set(attemptedGateways.map(q=>JSON.stringify([q.departureAirport
 for(const status of ['free_quota_not_confirmed','search_http_401','search_http_403','search_http_429','provider_error']){
  let stops=0;
  await discoverMixedFlightCandidates(env,{origin:nearBorderOrigin,destination:nearBorderDestination,
-  departureAt:'2026-11-20T02:00:00Z',discover:airportList,maxProviderQueries:9,
+  departureAt:'2026-11-20T02:00:00Z',now:Date.parse('2026-11-18T10:00:00Z'),discover:airportList,maxProviderQueries:9,
   search:async()=>{stops++;return {status,candidates:[]}}
  });
  assert.equal(stops,1,status+' must stop immediately, not expand into retries');
@@ -170,3 +170,18 @@ for(const status of ['free_quota_not_confirmed','search_http_401','search_http_4
  assert.ok(observed.length<=3);
  assert.ok(observed.some(q=>q.outboundDate==='2026-12-01'),'Previous day remains in budget');
 }
+
+// A Romanian midnight departure is on the local calendar day, not the
+// preceding UTC date. Preserve the day-before search without guessing flights.
+{
+ const from={latitude:47.06,longitude:21.95,country_code:'RO'},to={latitude:44.44,longitude:26.10,country_code:'RO'};
+ const seen=[];
+ const result=await discoverMixedFlightCandidates(env,{origin:from,destination:to,
+  departureAt:'2026-12-01T22:30:00Z',now:Date.parse('2026-11-30T12:00:00Z'),maxProviderQueries:2,
+  discover:async(_,p)=>({airports:(p===from?['OMR']:['OTP']).map(iata=>({iata,country_code:'RO'}))}),
+  search:async(_,q)=>{seen.push(q.outboundDate);return {status:'candidate_results_only',candidates:[]}}
+ });
+ assert.deepEqual(seen,['2026-12-02','2026-12-01']);
+ assert.equal(result.providerSearchCount,2);
+}
+console.log('PASS selected Romanian local calendar date and stop after provider errors across multiple days');

@@ -1,3 +1,4 @@
+import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {beforeTransitAbort} from './transit_deadline.mjs';
 import {transportTicketUrl} from './transport_ticket_links.mjs';
 import {transitStopCount} from './transit_stop_counts.mjs';
@@ -43,6 +44,16 @@ export const journeyAnchoredToPoints=(journey,from,to,{fromRadius=350,toRadius=3
 // Allow the station to fall within its grounds but never assert a specific
 // terminal/platform as verified from this test alone.
  return start!==null&&finish!==null&&start<=fromRadius&&finish<=toRadius;
+};
+// Endpoint proximity alone cannot validate a connection: every leg must be
+// timed, joined geographically, and free of cancelled/estimated schedules.
+// Summaries must agree with the first/last legs before boarding checks apply.
+const completeGroundConnection=(journey,from,to)=>{
+ if(!mixedCompleteGroundJourney(journey,from,to,{allowWalkOnly:true,fromRadius:120,toRadius:120}))return false;
+ const legs=journey.legs,start=Date.parse(journey.startDateTime||''),end=Date.parse(journey.arrivalDateTime||'');
+ return Number.isFinite(start)&&Number.isFinite(end)&&
+  Math.abs(start-Date.parse(legs[0].departureTime||''))<=1000&&
+  Math.abs(end-Date.parse(legs.at(-1).arrivalTime||''))<=1000;
 };
 // Keep the source's walking duration and distance on the wire. Previously
 // these were discarded, leaving the selected journey with only station names.
@@ -192,7 +203,7 @@ export async function connectCandidateFlightToGround(env,{
    origin,boardingPoint:from,
    earliestDeparture:new Date(accessEarliestMs).toISOString(),
    latestArrival:new Date(boardingCutoff).toISOString()
-  },{planner:planAccess,now,signal}),
+  },{planner:planAccess,now,signal,preferJourney:j=>completeGroundConnection(j,origin,from)}),
   typeof planEgress==='function'?
     bounded(()=>planEgress(env,to,destination,language,new Date(egressAfter).toISOString(),{signal}),{status:'search_timeout',journeys:[]}):
     Promise.resolve({status:'not_configured',journeys:[]})
@@ -223,7 +234,7 @@ export async function connectCandidateFlightToGround(env,{
   validIso(j?.arrivalDateTime)&&Date.parse(j.startDateTime)>=egressAfter&&
   Date.parse(j.arrivalDateTime)>=Date.parse(j.startDateTime)&&
   Date.parse(j.startDateTime)<egressAfter+36*3600000)
- .sort((j,k)=>Date.parse(j.arrivalDateTime)-Date.parse(k.arrivalDateTime))[0]||null;
+ .sort((j,k)=>Number(completeGroundConnection(k,to,destination))-Number(completeGroundConnection(j,to,destination))||Date.parse(j.arrivalDateTime)-Date.parse(k.arrivalDateTime))[0]||null;
  if(!outbound&&typeof planNationalEgress==='function'){
   try{
    const national=await bounded(()=>planNationalEgress(env,{
@@ -257,8 +268,8 @@ export async function connectCandidateFlightToGround(env,{
  // evidence for ALL its intermediate transfers (same IATA is not that proof).
  const airTransfersVerified=flight.legs.length===1;
  // An itinerary containing an explicitly unverified stage is never 'complete'.
- const accessUnverified=Boolean(inbound?.legs?.some(l=>l.unverifiedConnection===true));
- const egressUnverified=Boolean(outbound?.legs?.some(l=>l.unverifiedConnection===true));
+ const accessUnverified=!inbound||!completeGroundConnection(inbound,origin,from);
+ const egressUnverified=!outbound||!completeGroundConnection(outbound,to,destination);
  const accessWithinWindow=Boolean(inbound&&validIso(inbound.startDateTime)&&validIso(inbound.arrivalDateTime)&&
   Date.parse(inbound.startDateTime)>=accessEarliestMs-120000&&Date.parse(inbound.arrivalDateTime)<=boardingCutoff&&
   Date.parse(inbound.arrivalDateTime)>=Date.parse(inbound.startDateTime));

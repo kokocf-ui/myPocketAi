@@ -138,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.156 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.157 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -147,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.156",
+  version: "1.0.157",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3876,7 +3876,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.156'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.157'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -25026,6 +25026,7 @@ function buildPdfBlob(text){
  const esc=v=>String(v).replace(/\\\\/g,'\\\\\\\\').replace(/\\(/g,'\\\\(').replace(/\\)/g,'\\\\)');
  const objects=[];
  const pageIds=[];
+ const fontId=3+pages*2;
  let nextId=3;
  for(let p=0;p<pages;p++){
   const pageLines=lines.slice(p*perPage,(p+1)*perPage)
@@ -25034,14 +25035,14 @@ function buildPdfBlob(text){
   const contentId=nextId++;
   const pageId=nextId++;
   objects[contentId]={head:contentId,body:'<< /Length '+content.length+' >>\\nstream\\n'+content+'\\nendstream'};
-  objects[pageId]={head:pageId,body:'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R >> >> /Contents '+contentId+' 0 R'};
+  objects[pageId]={head:pageId,body:'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 '+fontId+' 0 R >> >> /Contents '+contentId+' 0 R >>'};
   pageIds.push(pageId);
  }
  objects[1]={head:1,body:'<< /Type /Catalog /Pages 2 0 R >>'};
  const kids=pageIds.map(id=>id+' 0 R').join(' ');
  objects[2]={head:2,body:'<< /Type /Pages /Kids ['+kids+'] /Count '+pageIds.length+' >>'};
  // The font object id comes after every page/content object id.
- const fontId=nextId++;
+ nextId++;
  objects[fontId]={head:fontId,body:'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>'};
  let out='%PDF-1.4\\n';
  const offsets=[];
@@ -25091,9 +25092,12 @@ function assistantFileExportRow(text){
  // "search X and make me a PDF" keeps the export row even when the reply is
  // long. Words are matched across the supported app languages.
  const recentUserTexts=(Array.isArray(state.messages)?state.messages:[]).filter(m=>m?.role==='user').slice(-3).map(m=>String(m.text||''));
- const wantsFile=recentUserTexts.some(t=>/\\b(?:pdf|txt)\\b/i.test(t)
-  ||/\\.(?:txt|pdf)\\b/i.test(t)
-  ||(/\\b(?:fi[șs]ier(?:ul|ului)?|file|documents?|fitxer|dokument|datei|archivo)\\b/i.test(t)&&/\\b(?:salveaz|descarc|export[ăa]?|save|download|genereaz|creeaz|make|create|fac[ăi]?)\\b/i.test(t)));
+ const wantsFile=recentUserTexts.some(t=>{
+  const folded=t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
+  return /\\b(?:pdf|txt)\\b/i.test(t)||/\\.(?:txt|pdf)\\b/i.test(t)
+   ||(/\\b(?:fisier\\w*|files?|documents?|fitxer\\w*|dokument\\w*|datei\\w*|archivo\\w*)\\b/.test(folded)&&/\\b(?:salveaz\\w*|descarc\\w*|export\\w*|save|download\\w*|genereaz\\w*|creeaz\\w*|make|create|fac\\w*)\\b/.test(folded))
+   ||(/\\b(?:lista|liste|list|llista|listado)\\b/.test(folded)&&/\\b(?:descarc\\w*|download\\w*|descarregar|descargar)\\b/.test(folded));
+ });
  if(!wantsFile)return null;
  const stamp=new Date().toISOString().slice(0,10);
  const row=document.createElement('div');

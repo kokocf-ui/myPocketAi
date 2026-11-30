@@ -157,6 +157,8 @@ jobs:
           node tests_android_ui_preview.mjs
           node tests_frontend_boot_syntax.mjs
           node tests_vehicle_listing_evidence.mjs
+          node tests_vehicle_crawl_policy.mjs
+          node tests_assistant_file_export.mjs
           node tests_journey_search_refinements.mjs
           node tests_education_exercise_tutor.mjs
           node tests_education_review_2026.mjs
@@ -198,6 +200,7 @@ jobs:
           run_checked node tests_assistant_language_gate.mjs
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs
+          run_checked node tests_assistant_vehicle_export_browser.mjs
           run_checked node tests_translation_engine.mjs
           run_checked node tests_translation_engine_browser.mjs
           run_checked node tests_mixed_indicative_browser.mjs

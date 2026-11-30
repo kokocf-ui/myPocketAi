@@ -214,8 +214,14 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
   Number.isFinite(start)?localClockInZone(start,'Europe/Bucharest'):null;
  // Search the preferred date first, and reserve a query for the preceding
  // date when it is not in the past. The existing provider quota remains fixed.
- const dates=departureAt?[day(start),...(day(start-86400000)>=day(now)?[day(start-86400000)]:[])]:
-  Array.from({length:Math.max(1,Math.min(7,maxDays))},(_,i)=>day(start+i*86400000));
+ const dateInOrigin=ms=>domesticSameCountry&&originCountryCode==='RO'
+  ?(localClockInZone(ms,'Europe/Bucharest')?.slice(0,10)||day(ms)):day(ms);
+ const selectedDay=dateInOrigin(start),todayAtOrigin=dateInOrigin(now);
+ // Step calendar dates, not 24-hour UTC instants: daylight-saving changes
+ // and midnight offsets otherwise produce the wrong departure calendar day.
+ const priorDay=day(Date.parse(selectedDay+'T12:00:00Z')-86400000);
+ const dates=departureAt?[selectedDay,...(priorDay>=todayAtOrigin?[priorDay]:[])]:
+  Array.from({length:Math.max(1,Math.min(7,maxDays))},(_,i)=>day(Date.parse(selectedDay+'T12:00:00Z')+i*86400000));
  const days=dates.length;
  const maxQueries=Math.max(1,Math.min(12,Number(maxProviderQueries)||9));
  const datesChecked=[],all=[],seen=new Set();
@@ -283,7 +289,7 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
    if(['provider_error','invalid_airport_query'].includes(lastStatus))providerDiagnostic=String(result?.diagnostic||'provider_error').slice(0,120);
    for(const candidate of result?.candidates||[]){
     if(!departureAt&&candidate.legs?.[0]?.startLocal &&
-       candidate.legs[0].startLocal.slice(0,10)<day(now))continue;
+       candidate.legs[0].startLocal.slice(0,10)<todayAtOrigin)continue;
     const key=signature(candidate);
     if(!key||seen.has(key))continue;
     seen.add(key);all.push(candidate);foundThisDay++;
@@ -314,7 +320,7 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
   // Undated searches stop on the first day with candidates; a selected date
   // also checks the previous day within the same total free-query budget.
   if(!foundThisDay&&offset+1<days&&queries>=maxQueries)queryBudgetExhausted=true;
-  if((!departureAt&&foundThisDay)||!['candidate_results_only','provider_error'].includes(lastStatus))break;
+  if((!departureAt&&foundThisDay)||lastStatus!=='candidate_results_only')break;
  }
  return {status:all.length?'candidate_results_only':lastStatus,
   candidates:rankMixedFlightCandidates(all,{max:20,airportCandidates,
