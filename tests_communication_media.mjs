@@ -5,7 +5,7 @@ import {COMMUNICATION_MEDIA_SCRIPT as js} from './communication_media_ui.mjs';
 import {ORACLE_COMMUNICATION_SCRIPT as chat} from './oracle_communication_ui.mjs';
 import {FUN_ASTRO_CORE_SCRIPT} from './extra_fun_core.mjs';
 new vm.Script(chat);new vm.Script(js);
-const api=new Function('identity','send','tr',js.slice(js.indexOf('let deliverySyncBusy='))+';return {confirmFetchedDelivery,deliveredSessionIds,deliveryInFlight,diagnostic:()=>receiptDiagnostic}')({id:'me'},send,x=>x);
+const api=new Function('identity','send','tr','renderContacts',js.slice(js.indexOf('let deliverySyncBusy='))+';return {confirmFetchedDelivery,deliveredSessionIds,deliveryInFlight,diagnostic:()=>receiptDiagnostic}')({id:'me'},send,x=>x,()=>{});
 let requests=[],fail=false,zero=false;
 async function send(data){requests.push(data);if(fail)throw Error('offline');return {acknowledged:zero?0:data.messageIds.length}}
 const own={id:'own',sender:'me'},read={id:'read',sender:'peer',read_at:'now'},incoming=Array.from({length:181},(_,i)=>({id:'incoming-'+i,sender:'peer'}));

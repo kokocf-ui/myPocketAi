@@ -40,7 +40,9 @@ export function contextualResearchQuery(message,history){
  while(prior.length&&prior.at(-1)===current)prior.pop();
  let topic="";
  for(const t of prior.slice(-5).reverse()){
-  if(polite.test(normal(t)))break;
+  // A conversational turn is a topic boundary: a later "why?" must not
+  // resurrect an old research subject from before the small talk.
+  if(polite.test(normal(t))||isConversationOnlyTurn(t)||/^(?:salut|buna|hello|hi|hey)[,! ]+(?:ce (?:mai )?faci|how are you)\b|^(?:ce (?:mai )?faci|cum (?:mai )?esti|cum te simti|dar tu|si tu|how are you|how about you|and you)\b/.test(normal(t)))break;
   if(!dependent(t)&&normal(t).split(/\s+/).length>=4&&t.length<340){topic=t;break;}
  }
  if(!topic)return {...unchanged,reason:"no_recent_topic"};

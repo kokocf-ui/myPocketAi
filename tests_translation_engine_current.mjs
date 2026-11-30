@@ -7,7 +7,7 @@ import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 
 globalThis.crypto ??= webcrypto;
 const html=await (await frontend.fetch(new Request('https://example.test/'))).text();
-assert.ok(html.includes('Versiunea interfeței 1.0.153'));
+assert.ok(html.includes('Versiunea interfeței 1.0.154'));
 const script=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(s=>s.includes('function pocketEngineBoot'));
 assert.ok(script);new vm.Script(script);
 
@@ -33,7 +33,7 @@ pending=engine.scan();await new Promise(r=>setImmediate(r));context.state.langua
 pending=engine.scan();await new Promise(r=>setImmediate(r));label.nodeValue='Changed by app';resolveTranslation({s0:'Choisir le niveau'});await pending;assert.equal(label.nodeValue,'Changed by app','late response must not overwrite updated content');
 let modelMessages;
 const response=await backend.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:'Ce faci?',language:'ca',module:'assistant',history:[]})}),{AI:{run:async(_model,opts)=>{modelMessages=opts.messages;return {response:'Estic bé. Pots canviar l’idioma a Configuració.'}}}});
-assert.equal(response.status,200);assert.match(modelMessages[0].content,/LANGUAGE POLICY/);assert.match(modelMessages[0].content,/Catalan \(ca\)/);assert.match(modelMessages[0].content,/Settings/);
+assert.equal(response.status,200);const mismatch=await response.json();assert.equal(mismatch.language_mismatch,true);assert.match(mismatch.reply,/romanès.*Configuració/i);assert.equal(modelMessages,undefined);
 console.log('PASS current engine wiring, privacy, status, heartbeat, stale replies and Catalan Eva policy');
 
 // The catalogue is generated from app source literals, not a manually

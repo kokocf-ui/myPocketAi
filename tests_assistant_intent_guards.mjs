@@ -30,6 +30,10 @@ const stale=contextualResearchQuery('With nothing',[
  {role:'user',content:'Ce sunt sursele primare în istorie?'},
  {role:'assistant',content:'Sursele primare sunt documente contemporane.'}]);
 assert.equal(stale.context_applied,false,'a content-free reply never inherits a stale research topic');
+const older=[{role:'user',content:'Ce sunt sursele primare în istorie?'},{role:'assistant',content:'Sunt documente contemporane.'},{role:'user',content:'Salut! Ce faci?'},{role:'assistant',content:'Sunt aici. Cum te pot ajuta?'}];
+assert.equal(contextualResearchQuery('De ce?',older).context_applied,false,'small talk prevents stale history from resurfacing');
+assert.equal(contextualResearchQuery('De ce?',older.slice(0,2)).context_applied,true,'a direct factual follow-up retains context');
+
 
 // learningLabel bridge: legacy code pulls engine-translated strings from the
 // per-language cache exposed on window.pocketEngineString.
@@ -37,7 +41,8 @@ assert.equal(stale.context_applied,false,'a content-free reply never inherits a 
  const store={'pocket-edu-str-v1-ca':JSON.stringify({'Alege capitolul':'Tria el capítol'})};
  const sandbox={window:{},state:{language:'ca'},
   localStorage:{getItem:k=>store[k]||null,setItem:(k,v)=>{store[k]=String(v)},removeItem:k=>{delete store[k]}},
-  navigator:{language:'ca-ES',userAgent:'Mozilla/5.0 (Linux; Android 13; SM-S901B) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120.0.0.0 Mobile Safari/537.36'},document:{addEventListener(){},getElementById:()=>null,createElement:()=>({})},
+  navigator:{language:'ca-ES',userAgent:'Mozilla/5.0 (Linux; Android 13; SM-S901B) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120.0.0.0 Mobile Safari/537.36'},document:{body:{},addEventListener(){},getElementById:()=>null,createElement:()=>({})},
+  MutationObserver:class{observe(){} disconnect(){}},setInterval:()=>1,clearInterval(){},
   UI_TEXT:{en:{homeTitle:'How can I help?',settings:'Settings',cards:[['a','b'],['c','d'],['e','f'],['g','h'],['i','j'],['k','l']],send:'Send message',settingsLanguage:'x',chooseDomain:'x',quickTitle:'x',clearHistory:'x'}},
   pocketFirstInstallAutoLanguage:true,pocketLanguageFromLocale:l=>String(l||'').split('-')[0],
   eduTranslateMaterial:async()=>null,eduGetCachedString:(src,lang)=>lang==='ca'&&src==='Alege capitolul'?'Tria el capítol':'',

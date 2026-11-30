@@ -79,6 +79,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -133,6 +135,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -143,6 +147,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+      - name: Verify candidate contains latest signed test source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
       - name: Validate and bundle branch snapshot
         run: |
           node --check index.js
@@ -186,6 +194,9 @@ jobs:
           run_checked node scripts/check_bundled_browser_names.mjs .bundle-check/signed-walking/index.js
           export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
           export POCKET_BUNDLE=./.bundle-check/signed-walking/index.check.mjs
+          run_checked node tests_assistant_language_gate.mjs
+          run_checked node tests_assistant_preflight.mjs
+          run_checked node tests_assistant_table_render.mjs
           run_checked node tests_translation_engine.mjs
           run_checked node tests_translation_engine_browser.mjs
           run_checked node tests_transit_walking_parity_browser.mjs
@@ -282,6 +293,24 @@ jobs:
           path: myPocketAI-signed-education-test.apk
           if-no-files-found: error
           retention-days: 7
+      - name: Create build provenance report
+        run: |
+          set -euo pipefail
+          UI_VERSION=$(sed -n 's/.*version: "\([0-9][0-9.]*\)".*/\1/p' index.js | head -1)
+          test -n "$UI_VERSION"
+          {
+            echo "myPocketAI signed test APK — build provenance"
+            echo "Source commit: $GITHUB_SHA"
+            echo "Branch: $GITHUB_REF_NAME"
+            echo "Previous signed test: $POCKET_PREVIOUS_TEST_TAG ($POCKET_PREVIOUS_TEST_SHA)"
+            echo "Interface version: $UI_VERSION"
+            echo "Android versionCode: $POCKET_VERSION_CODE"
+            echo "Build run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "APK SHA-256: $(sha256sum myPocketAI-signed-education-test.apk | cut -d' ' -f1)"
+            echo "Package and signing certificate were verified against the published stable APK."
+            echo "The build does not deploy or independently verify the live backend."
+            echo "Physical-device behavior and printer compatibility remain unverified."
+          } > myPocketAI-build-info.txt
       - name: Publish requested signed test APK for direct mobile download
         # Branch dispatches publish the prerelease directly: the registered
         # default-branch schema no longer carries the publish input.
@@ -290,7 +319,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk \
+          if gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
             --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
             --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release." > "$RUNNER_TEMP/release-publish.log" 2>&1; then

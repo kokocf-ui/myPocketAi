@@ -15,7 +15,7 @@ const info=console.info,warn=console.warn;console.info=()=>{};console.warn=()=>{
 
 async function systemFor(data){
  const seen=[];
- const env={AI:{run:async(model,args)=>{seen.push(args);return {response:'OK'}}},
+ const env={AI:{run:async(model,args)=>{seen.push(args);return {response:data.education_translate?'{"q":"Un exemple breu"}':'OK'}}},
   POCKET_EVA_SMART_ROUTER_ENABLED:'0',POCKET_EVA_CREATIVE_QUALITY_ENABLED:'0'};
  const response=await worker.fetch(new Request('https://unit.test/api/chat',{
   method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)}),env);
@@ -27,11 +27,11 @@ async function systemFor(data){
 // 1. Catalan app language: the policy names Catalan, never Romanian or English.
 {
  const {body,system}=await systemFor({module:'assistant',language:'ca',
-  message:'Ce pasaje celebrates există în istoria României? Răspunde pe scurt.'});
+  message:'Explica breument un fet important de la història de Catalunya.'});
  assert.equal(body.status,'success',JSON.stringify(body).slice(0,300));
  assert.ok(system.includes('Catalan'),'system prompt names the app language');
  assert.ok(system.includes('LANGUAGE POLICY'),'universal language policy present');
- assert.ok(system.includes("app's Settings"),'foreign-language input asks the user to change the app language in Settings');
+ assert.ok(system.includes("Settings"),'foreign-language input asks the user to change the app language in Settings');
  assert.ok(system.includes('explicit translation requests'),'translation-request exception present');
  assert.ok(system.includes('keep the entire answer in Catalan.'),'lock sentence parameterized to the app language');
  assert.ok(!system.includes('keep the entire answer in English.'),'no hardcoded English lock for Catalan');

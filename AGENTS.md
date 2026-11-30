@@ -1,5 +1,16 @@
 # AGENTS.md — Evidența Proiectului & Continuitate între Sesiuni (`kokocf-ui/myPocketAi`)
 
+## REGULĂ PRIORITARĂ — proveniență și jurnal după fiecare lucrare
+
+La începutul fiecărei lucrări citește `VERSION_JOB_AUDIT.md`, verifică ramura curentă și modificările locale (`git status`, `git log`) și compară cea mai recentă versiune APK de test publicată pe GitHub cu sursa curentă. `main` sau numele unei ramuri istorice din acest fișier nu este automat cea mai recentă versiune folosită de utilizator. Respectă ramura sesiunii, nu schimba ramura și nu suprascrie munca existentă. Dacă sursele diverg sau proveniența nu poate fi demonstrată, oprește publicarea și verifică diferențele; nu presupune că un `versionCode` mai mare dovedește cod mai nou.
+
+La sfârșitul **fiecărei lucrări**, adaugă în `VERSION_JOB_AUDIT.md` o înregistrare datată: cererea, ramura, commitul de bază, sursa exactă a buildului/deployului (dacă există), versiunea UI și versionCode, linkurile run/release, teste trecute/eșuate/nerulate, limitele reale și ce urmează. Menționează separat starea codului local, a backendului publicat și a APK-ului; nu numi o lucrare finalizată dacă un build/deploy a eșuat. Publică jurnalul pe ramura sesiunii atunci când utilizatorul cere rezultat pe GitHub; nu stoca chei, mesaje private sau date ale utilizatorilor. Nu pretinde că instrucțiunile garantează automat actualizarea de către toate sesiunile viitoare.
+
+Pentru buildurile APK de test, `scripts/check_latest_test_base.mjs` verifică prin GitHub că sursa candidatului conține commitul celui mai recent test semnat și oprește buildul când nu se poate demonstra. Același control este aplicat deployului manual backend-only; **nu este aplicat automat deployului de pe `main`**, care poate avea o linie de release diferită. Fiecare APK publicat de workflow include separat `myPocketAI-build-info.txt` în release, cu commit, versiune, hash și run. Aceste controale ajută, dar nu certifică funcționarea live sau pe telefon. Pentru integrare pe altă linie de istoric, comparația și rezolvarea trebuie făcute explicit, nu ocolite prin simpla mărire a versiunii.
+
+Textele de mai jos sunt **istorice**; orice „branch activ” vechi nu înlocuiește nota de ramură a sesiunii curente și nici auditul actual.
+
+
 > **CITEȘTE ACEST FIȘIER LA ÎNCEPUTUL ORICĂREI SESIUNI NOI.**
 > Istoricul conversațiilor dintr-un chat anterior NU se transferă automat într-un chat nou, dar acest fișier + fișierele de audit din repository + `git log` pe `main` păstrează evidența exactă a ceea ce este gata și a ceea ce urmează. **Actualizează acest fișier la finalul fiecărei etape majore înainte de merge în `main`.**
 

@@ -137,7 +137,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.153 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.154 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -146,7 +146,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.153",
+  version: "1.0.154",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3861,7 +3861,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.153'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.154'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -16232,8 +16232,8 @@ function eduOpenPrint(mode='save'){
   if(!window.__pocketEduPrintConnectivityShown){
    window.__pocketEduPrintConnectivityShown=true;
    pocketInfo(learningLabel('Căutarea imprimantei','Printer search'),
-    learningLabel('Căutarea folosește serviciul de printare Android: imprimantele Wi-Fi din aceeași rețea sunt descoperite automat în foaia de printare. Imprimantele Bluetooth nu sunt vizibile pentru serviciul de printare Android — pentru ele folosește aplicația producătorului sau printează PDF-ul salvat din aplicația respectivă. Salvarea ca PDF rămâne disponibilă oricând.',
-     'Printer search uses the Android print service: Wi-Fi printers on the same network are discovered automatically in the print sheet. Bluetooth printers are not visible to the Android print service — use the manufacturer app for them, or print the saved PDF from that app. Save as PDF stays available at any time.'));
+    learningLabel('Imprimarea folosește serviciile Android instalate. Descoperirea imprimantelor Wi-Fi sau Bluetooth depinde de serviciul de imprimare și de dispozitiv; această aplicație nu împerechează imprimante. Configurează imprimanta în Android sau în aplicația producătorului. Poți salva documentul ca PDF.',
+     'Printing uses installed Android print services. Wi-Fi or Bluetooth printer discovery depends on the service and device; this app does not pair printers. Set up the printer in Android or its manufacturer app. You can save the document as a PDF.'));
   }
   eduPdfExportPending=true;
   window.pocketEduPrintResult=state=>{
@@ -16272,8 +16272,8 @@ function eduOpenPrint(mode='save'){
  }
  if(mode==='print'){
   pocketInfo(learningLabel('Imprimare PDF','PDF printing'),
-   learningLabel('Imprimarea folosește serviciul de printare al browserului: imprimantele Wi-Fi din rețea sunt listate automat. Imprimantele Bluetooth nu sunt vizibile pentru serviciul de printare — folosește aplicația producătorului. Imprimarea cu salvare automată PDF necesită aplicația Android actualizată.',
-    'Printing uses the browser print service: network Wi-Fi printers are listed automatically. Bluetooth printers are not visible to the print service — use the manufacturer app. Printing with mandatory PDF saving requires the updated Android app.'));return;
+   learningLabel('Imprimarea folosește serviciul browserului și serviciile de imprimare instalate. Descoperirea imprimantelor depinde de dispozitiv și de serviciu; această aplicație nu împerechează imprimante. Configurează imprimanta în sistem sau în aplicația producătorului. Salvarea automată PDF necesită aplicația Android actualizată.',
+    'Printing uses the browser and installed print services. Discovery depends on the service and device; this app does not pair printers. Set up the printer in the system or manufacturer app. Automatic PDF saving requires the updated Android app.'));return;
  }
  // Browser fallback: use the system Print > Save as PDF workflow.
  const win=window.open('','_blank');
@@ -24325,6 +24325,29 @@ function appendStructuredCollectionTable(host,record){
 // Presentation-only safe inline Markdown: bold text and HTTPS links, never HTML.
 function appendAnswerText(host,text){
  const source=String(text||'');
+ const lines=source.split('\\n');let plain=[];
+ const flush=()=>{if(plain.length){appendAnswerInline(host,plain.join('\\n'));plain=[];}};
+ const cells=line=>line.trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(v=>v.trim());
+ for(let i=0;i<lines.length;i++){
+  if(i+1<lines.length&&lines[i].includes('|')&&/^\\s*\\|?\\s*:?-{3,}:?\\s*(?:\\|\\s*:?-{3,}:?\\s*)+\\|?\\s*$/.test(lines[i+1])){
+   const headers=cells(lines[i]);if(headers.length<2||headers.length>10){plain.push(lines[i]);continue;}
+   flush();const wrap=document.createElement('div');wrap.className='structured-results-scroller';wrap.style.cssText='max-width:100%;overflow-x:auto;margin:10px 0';
+   const table=document.createElement('table');table.className='structured-results-table';table.style.cssText='border-collapse:collapse;min-width:100%';
+   const head=document.createElement('thead'),tr=document.createElement('tr');
+   for(const title of headers){const th=document.createElement('th');th.scope='col';th.style.cssText='border:1px solid #43758a;padding:8px;text-align:left';appendAnswerInline(th,title);tr.append(th)}head.append(tr);table.append(head);
+   const body=document.createElement('tbody');i++;
+   while(i+1<lines.length&&lines[i+1].includes('|')&&lines[i+1].trim()){
+    const values=cells(lines[++i]);if(values.length!==headers.length){i--;break;}
+    const row=document.createElement('tr');for(const value of values){const td=document.createElement('td');td.style.cssText='border:1px solid #34566e;padding:8px;vertical-align:top';appendAnswerInline(td,value);row.append(td)}body.append(row);
+   }
+   table.append(body);wrap.append(table);host.append(wrap);continue;
+  }
+  plain.push(lines[i]);
+ }
+ flush();
+}
+function appendAnswerInline(host,text){
+ const source=String(text||'');
  const pieces=source.split(/(\\*\\*[^*\\n]+?\\*\\*)/g);
  for(const piece of pieces){
   if(!piece)continue;
@@ -25585,6 +25608,25 @@ function requestedTransitCountInMessage(value){
  return Number(found[1])||words[found[1]]||null;
 }
 async function submitMessage({fromVoice=false}={}){if(state.busy)return;let message=inputEl.value.trim();if(!message)return;
+// Check before every client-side assistant shortcut (history, routes and exit).
+// Do not silently fall through if the policy service is unavailable.
+if(state.currentView==='assistant'){
+ state.busy=true;sendBtn.disabled=true;inputEl.disabled=true;
+ try{
+  const check=await fetch(CLIENT_CONFIG.apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({module:'assistant',message,language:state.language,language_check_only:true})});
+  const result=await check.json();
+  if(!check.ok||result.status!=='success'||typeof result.language_mismatch!=='boolean')throw Error('language_check_unavailable');
+  if(result.language_mismatch){
+   if(typeof result.reply!=='string'||!result.reply.trim())throw Error('language_check_unavailable');
+   addBubble(message,'user');state.messages.push({role:'user',text:message});inputEl.value='';
+   addBubble(result.reply,'assistant');state.messages.push({role:'assistant',text:result.reply});
+   state.messages=state.messages.slice(-40);state.lastReply=result.reply;saveActiveHistory();
+   if(state.voiceMode||fromVoice)speakText(result.reply,{continuous:state.voiceMode});
+   return;
+  }
+ }catch(error){setStatus(dialogText('Verificarea limbii nu este disponibilă. Încearcă din nou.','Language check unavailable. Please try again.'));return;}
+ finally{state.busy=false;sendBtn.disabled=false;inputEl.disabled=false;}
+}
 if(state.currentView==='assistant'){const route=assistantJourneyHandoff(message);if(route&&twoFieldJourneyHandoffFromAssistant(route))return;}
 if(state.currentView==='module'&&state.currentModule==='learning'&&activeLearningSubject){const topic=learningLabel(activeLearningSubject[2],activeLearningSubject[3]);message=(state.language==='ro'?'Materia: ':'Subject: ')+topic+'. '+message;}if(state.currentView==='assistant'&&isEvaExitCommandClient(message)){addBubble(message,'user');state.messages.push({role:'user',text:message});state.messages=state.messages.slice(-40);saveActiveHistory();inputEl.value='';setStatus(dialogText('Confirmă închiderea aplicației.','Confirm closing the app.'));pocketExitPrompt();return;}if(isEvaConversationClient(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isRecipeQuestion(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;state.requestedTransitCount=null;}if(isCasualConversationReply(message)){state.pendingEncyclopediaDestination=null;state.pendingTravelMode=null;state.pendingTravelConfirmationData=null;state.pendingRouteDestination=null;state.routeSearchContext=null;}if(state.pendingEncyclopediaDestination){const country=state.pendingEncyclopediaDestination;state.pendingEncyclopediaDestination=null;const chosenRegion=state.lastEncyclopediaArticle?.is_region===true&&state.lastEncyclopediaArticle.title===country;const searchArea=chosenRegion?country+', '+(state.lastEncyclopediaArticle.parent_country||''):country;state.tripCountryOnChoice=searchArea;message=(dialogText("Vreau să ajung la ","I want to get to "))+message+', '+searchArea;state.travelAccommodationIntent=false;state.lastEncyclopediaTripQuery=message;}if(message.length>CLIENT_CONFIG.maxMessageLength){notify('Mesajul este prea lung.');return}
 // Search actual saved conversations locally before the general AI/geography

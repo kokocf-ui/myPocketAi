@@ -36,6 +36,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
+
       - name: Verify generated app boot script before deployment
         run: |
           node --check index.js
@@ -125,6 +128,9 @@ jobs:
           node --check scripts/patch-avatar-lipsync.mjs
           node tests_eva_dialogue.mjs
           node tests_translation_engine_current.mjs
+          node tests_assistant_language_gate.mjs
+          node tests_assistant_preflight.mjs
+          node tests_assistant_table_render.mjs
           node tests_eva_history_recall.mjs
           node tests_remote_street_nearby.mjs
           node tests_local_multisource_shops.mjs
@@ -241,6 +247,12 @@ jobs:
         run: |
           npm install --ignore-scripts --no-audit --no-fund
           npm install --no-save --ignore-scripts --no-audit --no-fund wrangler@4.168.0
+
+      - name: Verify backend candidate contains latest signed test source
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
 
       - name: Verify backend news-search routing before deploy
         run: |

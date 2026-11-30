@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {latestTestRelease,assertReleaseAncestor,checkLatestTestBase} from './scripts/check_latest_test_base.mjs';
+const a='a'.repeat(40),b='b'.repeat(40),c='c'.repeat(40);
+const release=(sha,day,tag)=>({prerelease:true,draft:false,tag_name:tag,body:`Signed branch-test APK from ${sha}; versionCode 12345.`,target_commitish:sha,published_at:day,assets:[{name:'myPocketAI-signed-education-test.apk'}]});
+const rows=[release(a,'2026-01-01','education-test-1'),release(b,'2026-02-01','education-test-2')];
+assert.equal(latestTestRelease(rows).sha,b);
+assert.throws(()=>latestTestRelease([]),/No published/);
+assert.throws(()=>latestTestRelease([{...rows[1],target_commitish:a}]),/Conflicting/);
+assert.throws(()=>latestTestRelease([{...rows[1],body:'no SHA'}]),/Cannot prove/);
+assertReleaseAncestor({tag:'education-test-2',sha:b},c,{status:'ahead',behind_by:0});
+assert.throws(()=>assertReleaseAncestor({tag:'education-test-2',sha:b},c,{status:'diverged',behind_by:3}),/does not include/);
+const paths=[];assert.equal(checkLatestTestBase({repo:'owner/repo',head:c,api:p=>{paths.push(p);return p.includes('/compare/')?{status:'ahead',behind_by:0}:rows}}).sha,b);
+assert.ok(paths[1].includes(`${b}...${c}`));
+console.log('PASS release provenance: latest signed test selection, stale/diverged and missing source rejected');

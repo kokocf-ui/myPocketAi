@@ -56,6 +56,14 @@ try{
   }),{AI:{run:async()=>{throw Error('Address question must not call AI')}}});
   const result=await response.json();
   assert.equal(response.status,200,message);
+  if(result.language_mismatch){
+   assert.equal(result.detected_language,'en');
+   const english=await worker.fetch(new Request('https://test.invalid/api/chat',{
+    method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({message,language:'en',module:'assistant',history:[],location_requested:true,
+     location:{latitude:51.479,longitude:0.29,accuracy:5,updatedAt:Date.now()}})
+   }),{AI:{run:async()=>{throw Error('Address must not call AI')}}});
+   const location=await english.json();assert.equal(location.current_location,true,message);assert.equal(location.address_is_estimate,true);assert.equal(location.nearby_addresses.length,2);continue;
+  }
   assert.equal(result.current_location,true,JSON.stringify({message,result}));
   assert.equal(result.address_is_estimate,true);
   assert.equal(result.house_number,null);

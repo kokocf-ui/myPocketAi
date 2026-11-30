@@ -1,3 +1,4 @@
+import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
 import {KEYLESS_GTFS_SOURCES} from './keyless_transport_sources.mjs';
@@ -2765,6 +2766,27 @@ async function handleBackendRequest(request, env, runtime={}) {
           error:isWorkersAiQuotaExceeded(error)?'ai_quota_exceeded':'education_translation_unavailable'},503);
       }
     }
+    // Intercept before handoffs, creative generation, dialogue or research. The
+    // separate check lets clients protect their local-only paths as well.
+    if((data?.module||'assistant')==='assistant'&&typeof data.message==='string'&&data.message.trim()&&data.message.length<=4000){
+      const requested=String(data.language||'').toLowerCase().split(/[-_]/)[0];
+      const selected=POCKET_LANGUAGE_NAMES[requested]?requested:null;
+      const detected=selected?detectAssistantLanguage(data.message):null;
+      if(selected&&detected&&detected!==selected){
+        let reply=languageGateReply(selected,detected);
+        const localizedByModel=!reply;
+        // No user text is sent for localizing this fixed notice.
+        if(!reply&&env.AI?.run){
+          try{
+            const result=await env.AI.run(selectedAiModel,{messages:[{role:'system',content:'Translate the following fixed notice into '+POCKET_LANGUAGE_NAMES[selected]+'. Return only the translated notice, nothing else.'},{role:'user',content:'Your message is in '+POCKET_LANGUAGE_NAMES[detected]+'. Go to Settings and select '+POCKET_LANGUAGE_NAMES[detected]+' as the conversation language.'}],max_tokens:180,temperature:0});
+            reply=typeof result?.response==='string'?result.response.trim():'';
+          }catch{}
+        }
+        if(!reply)return json({status:'unavailable',error:'language_notice_unavailable'},503);
+        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:selected,reply,language_mismatch:true,detected_language:detected,ai_generated:localizedByModel,web_search_status:'not_needed'});
+      }
+      if(data.language_check_only===true)return json({status:'success',language_mismatch:false,detected_language:detected});
+    }
     // The personal assistant must not calculate routes; a legacy client that
     // misses frontend interception is given a handoff, never an AI itinerary.
     if(data?.module==='assistant'&&typeof data.message==='string'){
@@ -3513,7 +3535,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     const supportedLanguages = Object.keys(POCKET_LANGUAGE_NAMES);
     const requestedLanguage = typeof data.language === "string" ? data.language.trim().toLowerCase().split(/[-_]/)[0] : "ro";
     const lang = supportedLanguages.includes(requestedLanguage) ? requestedLanguage : "ro";
-    const evaLanguagePolicy="\n\nLANGUAGE POLICY: The selected app language is "+POCKET_LANGUAGE_NAMES[lang]+" ("+lang+"). Reply entirely in this language even when the user writes in another language. When the user writes substantially in another language, briefly explain in the selected language that they can change the conversation language in Settings, then answer their request. For explicit translation requests, only the translated content may use the requested language; explanations stay in the app language.";
+    const evaLanguagePolicy="\n\nLANGUAGE POLICY: The selected app language is "+POCKET_LANGUAGE_NAMES[lang]+" ("+lang+"). Reply entirely in this language even when the user writes in another language. If a different input language is clearly identified, do not answer the request; identify that language and direct the user to Settings. For explicit translation requests, only the translated content may use the requested language; explanations stay in the app language.";
     // Native profile contains no email. The supplied values are treated as data, never instructions.
     const nativeConversationProfile=normalizeConversationProfile(data.user_profile);
     const userAddressInstruction=conversationProfileInstruction(nativeConversationProfile,lang);
@@ -8783,7 +8805,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       ? {mode:"format_constrained",max_tokens:220}
       : creativeIntent.requested?{mode:"standard",max_tokens:creativeIntent.long?3000:1750}
       : planAnswerFocus(message,{contextApplied:contextualSearch.context_applied||Boolean(correctedTopic),dialogueOnly:dialogueOnlyIntent,recipeInstruction,eventResearchIntent});
-    const searchQuery = (telegramExternalResearchQuery(voluntaryTelegramLink)|| (sourceBackedNewsRequested?newsSearchQuery(message,searchLanguage):(eventResearchIntent?(eventSearchText.replace(/\s*(?:[,.;:]?\s*(?:prezint[aă]|afișează|afiseaza|listează|listeaza|ordonează|ordoneaza)\b[^?.]*)[?.]?\s*$/iu,'').trim()||eventSearchText):recipeInstruction?culinarySearchQuery(message,searchLanguage):((correctedTopic||contextualSearch.query)+(legalResearch?" Prefer current official government or regulator sources for the stated jurisdiction.":" Prefer primary sources and exact dates; do not infer missing facts."))))).slice(0,550);
+    const searchQuery = (telegramExternalResearchQuery(voluntaryTelegramLink)|| (sourceBackedNewsRequested?newsSearchQuery(message,searchLanguage):(eventResearchIntent?(eventSearchText.replace(/\s*(?:[,.;:]?\s*(?:prezint[aă]|afișează|afiseaza|listează|listeaza|ordonează|ordoneaza)\b[^?.]*)[?.]?\s*$/iu,'').trim()||eventSearchText):recipeInstruction?culinarySearchQuery(message,searchLanguage):((correctedTopic||contextualSearch.query)+(legalResearch?" Prefer current official government or regulator sources for the stated jurisdiction.":""))))).slice(0,550);
     // Practical assistance runs a SECOND targeted query (materials/tools/steps
     // or detailed specifications) so the answer has concrete evidence to draw
     // on instead of collapsing into a vague "information is limited" reply.
@@ -9477,9 +9499,9 @@ Răspunde firesc și concis în mod implicit, dar oferă detaliile necesare sarc
     // invent a dialect expansion or change the user's original words.
     
     // Language lock: the assistant converses only in the selected app language.
-    systemMessage+="\n\nLANGUAGE POLICY (highest priority; overrides any earlier language statement): The selected app language for this request is "+appLangName+" (code "+lang+"). Write the ENTIRE reply - every sentence, explanation, label, question and formatting word - ONLY in "+appLangName+", even when the user writes in another language. Never mirror the user's language and never mix languages in one sentence. The reply may be read aloud with a "+appLangName+" voice, so it must be fully natural spoken "+appLangName+". EXCEPTION - explicit translation requests: when the user asks to translate something, provide the requested translation; the translated material itself may be in the requested target language, but every other word of the reply (introductions, explanations, notes) stays in "+appLangName+". FOREIGN-LANGUAGE INPUT: when the user's message is substantially in a language other than "+appLangName+" and it is not an explicit translation request, do not answer in that language: reply entirely in "+appLangName+", include one clear sentence informing the user that the conversation stays in the app language and that they can change the app language in the app's Settings to use their preferred language, and only then answer the request itself in "+appLangName+".";
+    systemMessage+="\n\nLANGUAGE POLICY (highest priority; overrides any earlier language statement): The selected app language for this request is "+appLangName+" (code "+lang+"). Write the ENTIRE reply - every sentence, explanation, label, question and formatting word - ONLY in "+appLangName+", even when the user writes in another language. Never mirror the user's language and never mix languages in one sentence. The reply may be read aloud with a "+appLangName+" voice, so it must be fully natural spoken "+appLangName+". EXCEPTION - explicit translation requests: when the user asks to translate something, provide the requested translation; the translated material itself may be in the requested target language, but every other word of the reply (introductions, explanations, notes) stays in "+appLangName+". FOREIGN-LANGUAGE INPUT: when the user's message is substantially in a language other than "+appLangName+" do not answer the request: reply entirely in "+appLangName+", identify the language and tell the user to select it in Settings. A translation request is permitted only when its instruction is in the selected language.";
     systemMessage+="\n\nPDF AND FILE DELIVERY: The app can export any of your replies as .txt or .pdf - a download row with a 'Download .pdf' button appears under your reply when the user asked for a file. When the user asks for a PDF, a file or a document, NEVER say you cannot create or send files: instead deliver the complete document content directly in the reply - clear title, structured sections or numbered entries with every field the user requested, and a final Sources section with links and the date the document was prepared - then add one short sentence in the app language telling the user to tap the 'Download .pdf' button under the reply to save it as a PDF.";
-    systemMessage+="\n\nVEHICLE AND PRODUCT LISTINGS: When the user asks for vehicles or other products for sale in a market, gather and present as many distinct listings as the retrieved evidence supports - never stop at a few when the sources show more. For every vehicle include, whenever the evidence shows it: year of manufacture or first registration, model and variant, mileage, condition, and the asking price in the market's LOCAL currency (United Kingdom listings are GBP £ - never silently convert prices into another currency unless the user asks for a conversion). Give the listing source link for every entry and mark every missing field as unknown instead of inventing it. If the evidence supports fewer listings than the user asked for, state exactly how many verified listings were found.";
+    systemMessage+="\n\nVEHICLE AND PRODUCT LISTINGS: When the user asks for vehicles or other products for sale in a market, gather and present as many distinct listings as the retrieved evidence supports - never stop at a few when the sources show more. For every vehicle include, whenever the evidence shows it: year of manufacture or first registration, model and variant, mileage, condition, and the asking price in the market's LOCAL currency (United Kingdom listings are GBP £ - never silently convert prices into another currency unless the user asks for a conversion). Give a substantive conversational explanation alongside the requested export. Format the individual listings as a Markdown table when appropriate, with a source link for each row. Give the listing source link for every entry and mark every missing field as unknown instead of inventing it. If the evidence supports fewer listings than the user asked for, state exactly how many verified listings were found.";
 
 
 systemMessage += lang==='ro'

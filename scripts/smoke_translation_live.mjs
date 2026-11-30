@@ -13,5 +13,6 @@ const text=translated.reply.replace(/^```(?:json)?\s*|\s*```$/gi,'');const json=
 assert.equal(typeof json.label,'string');assert.ok(json.label.trim()&&json.label!=='Place details','UI translation must not be an echo');
 console.log('Translation API through frontend OK:',JSON.stringify(json));
 const chat=await post({module:'assistant',language:'ca',history:[],message:'Ce faci?'});
-assert.ok(chat.reply.trim());console.log('Catalan assistant live reply:',chat.reply.slice(0,500));
-console.log('Live reply requires human language/Settings review; this probe cannot prove language quality.');
+assert.equal(chat.language_mismatch,true);assert.equal(chat.detected_language,'ro');assert.match(chat.reply,/romanès.*Configuració/i);
+const second=await post({module:'assistant',language:'ro',message:'How are you?'});assert.equal(second.language_mismatch,true);assert.equal(second.detected_language,'en');assert.match(second.reply,/engleză.*Setări/i);
+console.log('Live screenshot language gates OK:',chat.reply,second.reply);
