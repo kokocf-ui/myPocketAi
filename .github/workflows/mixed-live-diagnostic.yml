@@ -267,6 +267,11 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Worker dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - name: Offline vehicle API adapter and mixed-table tests
         run: node tests_pistontraders_vehicle_source.mjs
       - name: Four BMW variants using only the public inventory API
