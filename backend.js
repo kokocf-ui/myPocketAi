@@ -2710,7 +2710,11 @@ async function handleBackendRequest(request, env, runtime={}) {
           max_tokens:dynMaxTokens,temperature:0.05
         };
         const parseLooseEducationalJson=res=>{
-          let txt=String(res?.response||res?.result?.response||res?.choices?.[0]?.message?.content||'').trim();
+          const value=res?.response??res?.result?.response??res?.choices?.[0]?.message?.content;
+          // Workers AI may return already-parsed JSON instead of a string.
+          // String(object) produces '[object Object]', which is not a usable lesson.
+          if(value&&typeof value==='object'&&!Array.isArray(value))return value;
+          let txt=String(value||'').trim();
           txt=txt.replace(/^```(?:json)?\s*|\s*```$/gi,'').trim();
           const a=txt.indexOf('{'),b=txt.lastIndexOf('}');
           if(a<0||b<=a)return null;
@@ -2752,8 +2756,8 @@ async function handleBackendRequest(request, env, runtime={}) {
           rawResult=await env.AI.run(fallbackModel,translateOpts);
           parsed=parseLooseEducationalJson(rawResult);
         }
-        const reply=parsed?JSON.stringify(parsed):String(rawResult?.response||rawResult?.result?.response||'').trim();
-        if(!reply)return json({status:'unavailable',error:'education_translation_empty'},503);
+        if(!parsed)return json({status:'unavailable',error:'education_translation_invalid_json'},503);
+        const reply=JSON.stringify(parsed);
         return json({app:'Pocket AI',version:API_VERSION,status:'success',
           language:targetLang,reply,ai_generated:true,ai_connected:true});
       }catch(error){

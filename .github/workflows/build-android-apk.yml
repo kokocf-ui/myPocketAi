@@ -290,10 +290,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk \
+          if gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk \
             --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
-            --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release."
+            --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release." > "$RUNNER_TEMP/release-publish.log" 2>&1; then
+            cat "$RUNNER_TEMP/release-publish.log"
+          else
+            tail -10 "$RUNNER_TEMP/release-publish.log" | sed 's/^/::error::/'
+            exit 1
+          fi
 
       - name: Remove temporary key and reference APK
         if: always()
