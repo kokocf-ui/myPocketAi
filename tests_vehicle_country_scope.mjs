@@ -15,18 +15,20 @@ const {default:worker}=await import('./backend.js');
 const {webcrypto}=await import('node:crypto');globalThis.crypto??=webcrypto;
 const good='https://dealer.example/cars/germany',wrong='https://dealer.example/cars/britain';
 const data=country=>({'@type':'Car',name:'BMW 5 Series 520d',brand:{name:'BMW'},model:'520d',url:country==='Germany'?good:wrong,vehicleModelDate:'2014',offers:{'@type':'Offer',price:7000,priceCurrency:'EUR',seller:{name:'Dealer',address:{addressCountry:country}}}});
-let queries=[],ukApiCalls=0;
+let queries=[],tavilyQueries=[],ukApiCalls=0;
 const old=globalThis.fetch;
 globalThis.fetch=async(input,opts={})=>{
  const url=typeof input==='string'?input:input.url;
  if(url.startsWith('https://www.pistontraders.co.uk/')){ukApiCalls++;throw Error('UK source used for Germany')}
  if(url==='https://api.exa.ai/search'){queries.push(JSON.parse(opts.body).query);return Response.json({results:[good,wrong].map(url=>({url,title:'BMW 5 Series 2014 for sale',highlights:['BMW 5 Series']}))})}
+ if(url==='https://api.tavily.com/search'){tavilyQueries.push(JSON.parse(opts.body).query);return Response.json({results:[]})}
  if(url==='https://dealer.example/robots.txt')return new Response('User-agent: *\nAllow: /');
  if(url===good||url===wrong)return new Response(`<script type="application/ld+json">${JSON.stringify(data(url===good?'Germany':'United Kingdom'))}</script>`,{headers:{'content-type':'text/html'}});
  throw Error('Unexpected request: '+url);
 };
 try{
- const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
+ const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'fixture',TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
  const body=await res.json();assert.equal(res.status,200);assert.equal(body.vehicle_listing_count,1,JSON.stringify(body));assert.equal(ukApiCalls,0);assert.equal(queries.length,2);assert.ok(queries.every(q=>/germania/i.test(q)));assert.ok(queries.some(q=>/Gebrauchtwagen kaufen/.test(q)));assert.ok(queries.some(q=>!/Gebrauchtwagen kaufen/.test(q)),'keep a separate original discovery path');assert.equal(body.sources[0].url,good);assert.equal(body.web_search_diagnostics.searchCountry,'DE');
+ assert.equal(tavilyQueries.length,1);assert.match(tavilyQueries[0],/Gebrauchtwagen kaufen/);assert.match(tavilyQueries[0],/2012/);assert.match(tavilyQueries[0],/2017/);
 }finally{globalThis.fetch=old}
 console.log('PASS non-UK vehicle search: explicit country preserved, UK-only source not used, structured foreign country excluded');

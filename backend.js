@@ -1366,7 +1366,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v206";
+    const API_VERSION = "v207";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -8890,6 +8890,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       // Additional local-language hints affect discovery only. Keep the
       // existing original/English path and never infer a market from UI locale.
       const localVehicleQuery=individualVehicleSearch?europeanListingDiscovery(vehicleQueries[0],{country:searchCountry,kind:'vehicle'}):'';
+      const localVehicleTavilyQuery=individualVehicleSearch?europeanListingDiscovery(vehicleTavilyQuery(message),{country:searchCountry,kind:'vehicle'}):'';
       const localPropertyQuery=propertySearch?europeanListingDiscovery(commerceQuery,{country:searchCountry,kind:'property',mode:propertyConstraints?.mode}):'';
       // Public read-only inventory API, alongside (not instead of) web search.
       // Only activate for the adapter's explicitly supported request shape.
@@ -9075,7 +9076,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(!merged.length&&rejected)throw rejected.reason;
           return {provider:"Tavily",elapsedMs:Date.now()-started,results:merged};
         }
-        const response=await tavilyFetch(individualVehicleSearch?vehicleTavilyQuery(message):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:commerceQuery);
+        const response=await tavilyFetch(individualVehicleSearch?(localVehicleTavilyQuery||vehicleTavilyQuery(message)):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:propertySearch?(localPropertyQuery||commerceQuery):commerceQuery);
         const results=await tavilyParse(response);
         return {provider:"Tavily",elapsedMs:Date.now()-started,results};
       })().then(value=>({status:"fulfilled",value,provider:"Tavily"})).catch(error=>({status:"rejected",provider:"Tavily",error:String(error&&error.message||error).slice(0,140)})));

@@ -70,15 +70,16 @@ console.log('PASS approved hostname still respects robots');
 // Exercise the real Worker with approved synthetic sources in two countries;
 // an explicit ISO schema country must work with the Romanian country name.
 {
- const prior=globalThis.fetch, queries=[];
+ const prior=globalThis.fetch, queries=[],tavilyQueries=[];
  globalThis.fetch=async(input,opts)=>{const u=typeof input==='string'?input:input.url;
   if(u==='https://api.exa.ai/search'){queries.push(JSON.parse(opts.body).query);return Response.json({results:[de,fr,noCountry].map(x=>({url:x.url,title:x.name,highlights:[x.name]}))});}
+  if(u==='https://api.tavily.com/search'){tavilyQueries.push(JSON.parse(opts.body).query);return Response.json({results:[]});}
   if(u==='https://homes.example/robots.txt')return new Response('User-agent: *\nAllow: /');
   const p=[de,fr,noCountry].find(x=>x.url===u);if(p)return new Response(html(p),{headers:{'content-type':'text/html'}});
   throw Error('unexpected '+u);
  };
  try{
-  const env={EXA_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'};
+  const env={EXA_API_KEY:'test',TAVILY_API_KEY:'test',PROPERTY_APPROVED_HOSTS:'homes.example'};
   const germany=await ask('Apartament de închiriat în Germania',env);
   assert.equal(germany.web_search_diagnostics.searchCountry,'DE');assert.equal(germany.commerce_listing_count,1,JSON.stringify(germany));assert.equal(germany.sources[0].url,url(6));
   const france=await ask('Apartament de închiriat în Franța',env);
@@ -86,6 +87,7 @@ console.log('PASS approved hostname still respects robots');
   const city=await ask('Apartament de închiriat în Berlin, Germania',env);
   assert.equal(city.web_search_diagnostics.searchCountry,'DE');assert.equal(city.commerce_listing_count,1,JSON.stringify(city));assert.equal(city.sources[0].url,url(6));
   assert.ok(queries.some(q=>q.includes('Wohnung mieten')));assert.ok(queries.some(q=>q.includes('appartement location')));
+  assert.ok(tavilyQueries.some(q=>q.includes('Wohnung mieten')));assert.ok(tavilyQueries.some(q=>q.includes('appartement location')));
  }finally{globalThis.fetch=prior}
 }
 console.log('PASS synthetic Worker property country mapping DE/FR; unknown country excluded');
