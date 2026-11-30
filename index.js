@@ -138,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.158 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.159 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -147,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.158",
+  version: "1.0.159",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3876,7 +3876,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.158'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.159'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -25087,19 +25087,19 @@ async function exportAssistantFileBlob(blob,name){
  setStatus(dialogText('Fișier pregătit pentru descărcare.','File ready to download.'));
  return true;
 }
-function assistantFileExportRow(text){
- // The file request is honoured from any of the user's last three turns, so
- // "search X and make me a PDF" keeps the export row even when the reply is
- // long. Words are matched across the supported app languages.
- const recentUserTexts=(Array.isArray(state.messages)?state.messages:[]).filter(m=>m?.role==='user').slice(-3).map(m=>String(m.text||''));
- const wantsFile=recentUserTexts.some(t=>{
-  const folded=t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
-  return /\\b(?:pdf|txt)\\b/i.test(t)||/\\.(?:txt|pdf)\\b/i.test(t)
-   ||(/\\b(?:fisier\\w*|files?|documents?|fitxer\\w*|dokument\\w*|datei\\w*|archivo\\w*)\\b/.test(folded)&&/\\b(?:salveaz\\w*|descarc\\w*|export\\w*|save|download\\w*|genereaz\\w*|creeaz\\w*|make|create|fac\\w*)\\b/.test(folded))
-   ||(/\\b(?:lista|liste|list|llista|listado)\\b/.test(folded)&&/\\b(?:descarc\\w*|download\\w*|descarregar|descargar)\\b/.test(folded));
- });
- const listRequest=recentUserTexts.length&&/\\b(?:lista|liste|list|llista|listado|tabel|table)\\b/.test(recentUserTexts.at(-1).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase());
- if(!wantsFile&&!listRequest)return null;
+function assistantFileExportRow(text,request){
+ // Tie the action to this exchange, not an earlier request in the conversation.
+ const prompt=String(request??(Array.isArray(state.messages)?[...state.messages].reverse().find(m=>m?.role==='user')?.text:'')??'');
+ const formats=[...new Set((prompt.match(/\\b(?:pdf|txt)\\b/gi)||[]).map(x=>x.toLowerCase()))];
+ if(!formats.length)return null;
+ // A table must contain at least one data row; link-only search results and
+ // explanations are not deliverables. Numbered/bulleted lists must contain
+ // substantive items, not URLs alone. This deliberately errs on the safe side.
+ const lines=String(text||'').split(/\\r?\\n/);
+ const table=lines.some((line,i)=>/^\\s*\\|(?:\\s*:?-{3,}:?\\s*\\|)+\\s*$/.test(line)&&i>0&&lines.slice(i+1).some(x=>/^\\s*\\|.+\\|\\s*$/.test(x)));
+ const items=lines.filter(x=>/^\\s*(?:[-*•]|\\d+[.)])\\s+/.test(x)).map(x=>x.replace(/^\\s*(?:[-*•]|\\d+[.)])\\s+/, '').trim());
+ const substantive=items.filter(x=>! /^(?:https?:\\/\\/|\\[?https?:\\/\\/)/i.test(x)&&x.replace(/https?:\\/\\/\\S+/g,'').trim().length>=3);
+ if(!table&&!substantive.length)return null;
  const stamp=new Date().toISOString().slice(0,10);
  const row=document.createElement('div');
  row.className='assistant-file-export';row.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
@@ -25107,9 +25107,10 @@ function assistantFileExportRow(text){
   const button=document.createElement('button');
   button.type='button';button.textContent=label;
   button.style.cssText='background:#123c4d;color:#d9ecf1;border:1px solid #4b94a0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600';
+  const tooLong=extension==='pdf'&&String(text||'').length>60000;
+  const blob=tooLong?null:maker(String(text||''));
   button.addEventListener('click',()=>{
-   if(extension==='pdf'&&String(text||'').length>60000){setStatus(dialogText('Răspunsul este prea lung pentru export PDF integral.','The answer is too long for complete PDF export.'));return}
-   const blob=maker(String(text||''));
+   if(tooLong){setStatus(dialogText('Răspunsul este prea lung pentru export PDF integral.','The answer is too long for complete PDF export.'));return}
    void exportAssistantFileBlob(blob,'mypocketai-raspuns-'+stamp+'.'+extension)
     .then(saved=>{if(saved&&extension==='pdf'&&window.PocketAndroidPrint?.postMessage&&window.PocketAndroidDocuments?.postMessage)
      eduOpenPrint('save',{title:dialogText('Răspuns Eva','Eva answer')+' '+stamp,text:String(text||''),figures:[]});})
@@ -25117,23 +25118,11 @@ function assistantFileExportRow(text){
   });
   return button;
  };
- row.append(
-  mk(dialogText('⬇ Descarcă .txt','⬇ Download .txt'),'txt','text/plain;charset=utf-8',t=>new Blob([t],{type:'text/plain;charset=utf-8'})),
-  mk(dialogText('⬇ Descarcă .pdf','⬇ Download .pdf'),'pdf','application/pdf',buildPdfBlob));
- if(window.PocketAndroidPrint?.postMessage&&window.PocketAndroidDocuments?.postMessage){
-  const library=document.createElement('button');library.type='button';
-  library.className='assistant-save-my-documents';
-  library.textContent=dialogText('💾 Salvează în Documentele mele','💾 Save to My Documents');
-  library.style.cssText='background:#123c4d;color:#d9ecf1;border:1px solid #4b94a0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600';
-  library.addEventListener('click',()=>{
-   if(String(text||'').length>160000){notify(dialogText('Răspunsul este prea lung pentru salvare integrală în Documentele mele.','The answer is too long to save completely to My Documents.'));return}
-   eduOpenPrint('save',{title:dialogText('Răspuns Eva','Eva answer')+' '+stamp,text:String(text||''),figures:[]});
-  });
-  row.append(library);
- }
+ if(formats.includes('txt'))row.append(mk(dialogText('⬇ Descarcă .txt','⬇ Download .txt'),'txt','text/plain;charset=utf-8',t=>new Blob([t],{type:'text/plain;charset=utf-8'})));
+ if(formats.includes('pdf'))row.append(mk(dialogText('⬇ Descarcă .pdf','⬇ Download .pdf'),'pdf','application/pdf',buildPdfBlob));
  return row;
 }
-function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);if(role==='assistant'&&!isError){const fileRow=assistantFileExportRow(String(text));if(fileRow)el.append(fileRow)}messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant')prepareAnswerReader(content,el,text,options.autoOpen===true);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
+function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);if(role==='assistant'&&!isError){const fileRow=assistantFileExportRow(String(text),options.fileRequest);if(fileRow)el.append(fileRow)}messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant')prepareAnswerReader(content,el,text,options.autoOpen===true);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
 function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
 function setPressed(button,value){button.setAttribute('aria-pressed',String(Boolean(value)))}
 // 03 — On-device history. Saved conversations are always searched locally.
@@ -25291,7 +25280,7 @@ function pocketLocalHistoryReply(matches){
   +'\\n\\n'+lines.join('\\n');
 }
 function archiveCurrentConversation(){if(!state.messages.length)return;state.history.unshift({id:Date.now(),title:(state.messages.find(m=>m.role==='user')?.text||dialogText('Conversație nouă','New conversation')).slice(0,72),date:new Date().toLocaleString(),messages:state.messages.slice(-40),placeContext:state.placeSearchContext||null,placeResults:state.lastPlaceResults||[],distanceContext:state.distanceSearchContext||null,routeContext:state.routeSearchContext||null,weatherContext:state.weatherSearchContext||null,newsContext:state.newsConversationContext||null});state.history=state.history.slice(0,POCKET_HISTORY_MAX);saveHistory()}
-function renderHistory(){const list=$('historyList');list.innerHTML='';if(!state.history.length){const p=document.createElement('p');p.className='muted';p.textContent=dialogText('Nu există conversații salvate încă.','No saved conversations yet.');list.append(p);return}state.history.forEach(item=>{const row=document.createElement('div');row.className='list-row';const span=document.createElement('span');span.textContent=item.title+' · '+item.date;const btn=document.createElement('button');btn.textContent=dialogText('Deschide','Open');btn.addEventListener('click',()=>{state.messages=Array.isArray(item.messages)?item.messages.slice():[];state.placeSearchContext=item.placeContext||null;state.lastPlaceResults=Array.isArray(item.placeResults)?item.placeResults:[];state.distanceSearchContext=item.distanceContext||null;state.routeSearchContext=item.routeContext||null;state.weatherSearchContext=item.weatherContext||null;state.newsConversationContext=item.newsContext||null;state.lastRoute=null;state.lastRouteOptions=[];messagesEl.innerHTML='';if(!state.messages.length)messagesEl.innerHTML='<div class="empty-state">Conversație goală.</div>';state.messages.forEach(m=>addBubble(m.text,m.role));state.lastReply=[...state.messages].reverse().find(m=>m.role==='assistant')?.text||'';showView('assistant')});row.append(span,btn);list.append(row)})}
+function renderHistory(){const list=$('historyList');list.innerHTML='';if(!state.history.length){const p=document.createElement('p');p.className='muted';p.textContent=dialogText('Nu există conversații salvate încă.','No saved conversations yet.');list.append(p);return}state.history.forEach(item=>{const row=document.createElement('div');row.className='list-row';const span=document.createElement('span');span.textContent=item.title+' · '+item.date;const btn=document.createElement('button');btn.textContent=dialogText('Deschide','Open');btn.addEventListener('click',()=>{state.messages=Array.isArray(item.messages)?item.messages.slice():[];state.placeSearchContext=item.placeContext||null;state.lastPlaceResults=Array.isArray(item.placeResults)?item.placeResults:[];state.distanceSearchContext=item.distanceContext||null;state.routeSearchContext=item.routeContext||null;state.weatherSearchContext=item.weatherContext||null;state.newsConversationContext=item.newsContext||null;state.lastRoute=null;state.lastRouteOptions=[];messagesEl.innerHTML='';if(!state.messages.length)messagesEl.innerHTML='<div class="empty-state">Conversație goală.</div>';let historyRequest='';state.messages.forEach(m=>{if(m.role==='user')historyRequest=m.text;addBubble(m.text,m.role,false,{fileRequest:historyRequest})});state.lastReply=[...state.messages].reverse().find(m=>m.role==='assistant')?.text||'';showView('assistant')});row.append(span,btn);list.append(row)})}
 // Pocket AI floating 3D avatar
 const avatar3dFrame=$('avatar3dFrame');
 let avatar3dReady=false,avatar3dStarted=false,avatar3dPending=null,avatarWelcomeQueued=false;

@@ -4,11 +4,11 @@ import {readFileSync} from 'node:fs';
 const src=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 
 // The reply bubble gains file actions only when the user asked for a file.
-assert.match(src,/function assistantFileExportRow\(text\)/,'the file export row builder exists');
+assert.match(src,/function assistantFileExportRow\(text,request\)/,'the file export row builder exists');
 assert.match(src,/PocketAndroidAttachmentExport\?\.postMessage/,'Android saves through the SAF document-picker bridge');
 assert.match(src,/pocket-attachment-export/,'the bridge result event is awaited');
 assert.match(src,/URL\.createObjectURL\(blob\)/,'browsers fall back to a plain download link');
-assert.match(src,/if\(role==='assistant'&&!isError\)\{const fileRow=assistantFileExportRow\(String\(text\)\);if\(fileRow\)el\.append\(fileRow\)\}/,
+assert.match(src,/if\(role==='assistant'&&!isError\)\{const fileRow=assistantFileExportRow\(String\(text\),options\.fileRequest\);if\(fileRow\)el\.append\(fileRow\)\}/,
  'assistant bubbles receive the download row automatically');
 assert.match(src,/mypocketai-raspuns-'\+stamp/,'download names are dated and user-facing');
 assert.match(src,/⬇ Descarcă \.txt/,'a .txt action is offered (keeps Romanian diacritics)');
@@ -68,20 +68,19 @@ assert.match(src,/⬇ Descarcă \.pdf/,'a .pdf action is offered');
  const pdfStub=t=>new class{constructor(){this.type='application/pdf';this.parts=['%PDF-1.4\nstub']}}();
  const body=new Function('document','dialogText','setStatus','state','buildPdfBlob','window',code+'\nreturn assistantFileExportRow;')(document,dialogText,()=>{},state,pdfStub,window);
  state.messages=[{role:'user',text:'Poți să-mi faci un fișier txt cu lista de materiale?'}];
- const row=body('Materiale: amorsă, lavabil, role.');
- assert.ok(row&&row.children.length===2,'a file request gets both .txt and .pdf actions');
- state.messages=[{role:'user',text:'Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'}];
- assert.ok(body('| 2015 | BMW |')?.children.length===2,'the reported Romanian download-list request offers both actions');
+ const row=body('- amorsă\n- lavabil');
+ assert.equal(row?.children.length,1);assert.match(row.children[0].textContent,/txt/);
+ state.messages=[{role:'user',text:'Caută BMW seria 5, fabricație 2012-2015 vîndute în UK și afișează o listă pdf'}];
+ assert.equal(body('Nu am putut verifica anunțuri.\n- https://example.test/search'),null,'No file for empty search and links');
+ const table='| An | Model |\n| --- | --- |\n| 2014 | BMW |';
+ assert.equal(body(table)?.children.length,1);assert.match(body(table).children[0].textContent,/pdf/);
+ assert.equal(body('| An | Model |\n| --- | --- |'),null,'No empty table');
  window.PocketAndroidPrint={postMessage(){}};window.PocketAndroidDocuments={postMessage(){}};
- assert.equal(body('Lista')?.children.length,3,'Android also exposes save to My Documents');
- delete window.PocketAndroidPrint;delete window.PocketAndroidDocuments;
- state.messages=[{role:'user',text:'Find cars and prepare a list for download'}];
- assert.ok(body('| BMW |')?.children.length===2,'English list-for-download request');
- state.messages=[{role:'user',text:'Fă o listă cu automobile'}];
- assert.ok(body('BMW')?.children.length===2,'an explicit list request can also be saved without saying PDF');
- state.messages=[{role:'user',text:'Cât durează cu trenul până la București?'}];
- assert.equal(body('Trenurile circulă zilnic.'),null,'an ordinary answer gets no download row');
- state.messages=[{role:'user',text:'Salvează răspunsul ca pdf te rog'}];
- assert.ok(body('Pașii sunt…')!==null,'explicit pdf save verbs are detected');
+ assert.equal(body(table)?.children.length,1,'no extra My Documents action');
+ state.messages=[{role:'user',text:'Fă o listă cu automobile'}];assert.equal(body(table),null,'no unsolicited format');
+ state.messages=[{role:'user',text:'Listă pdf și txt'}];assert.equal(body('- Element real')?.children.length,2,'both only when requested');
+ state.messages=[{role:'user',text:'pdf'}, {role:'user',text:'Cât durează?'}];assert.equal(body('- Element real'),null,'do not inherit old formats');
+ assert.equal(body(table,'listă txt')?.children[0].textContent,'⬇ Descarcă .txt','history uses the associated user message');
+
 }
 console.log('PASS Assistant file export: inline .txt/.pdf actions, valid on-device PDF, request-gated');

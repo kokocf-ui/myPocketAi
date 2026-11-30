@@ -57,11 +57,10 @@ function requestedYearRange(q){
   /\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
 }
 // Use the existing two Exa calls more effectively for two distinct years.
-// A range stays a range; no extra search request or paid retry is added.
+// Two endpoints are discovery hints only: matching still accepts every year in a range. No extra requests.
 export function vehicleDiscoveryQueries(request,originalQuery){
  const q=normalize(request),years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]))];
- const range=requestedYearRange(q);
- if(years.length===2&&!range)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
+ if(years.length===2)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
  return [vehicleDiscoveryQuery(request),originalQuery];
 }
 export function matchingVehicleListings(request,sources){
@@ -134,7 +133,5 @@ export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[],r
   en:failed?'Search sources are unavailable or denied access; this does not mean listings do not exist.':`Search returned ${sources} sources; ${pages} pages were readable. A readable page does not guarantee an individual listing could be extracted.`,
   ca:failed?'Les fonts de cerca no estan disponibles o han denegat l’accés; això no significa que no hi hagi anuncis.':`La cerca ha retornat ${sources} fonts; s’han pogut llegir ${pages} pàgines. Una pàgina llegible no garanteix l’extracció d’un anunci individual.`
  };
- const labels={ro:'Linkuri de căutare neverificate, nu oferte confirmate:',en:'Unverified search links, not confirmed offers:',ca:'Enllaços de cerca no verificats, no ofertes confirmades:'};
- const urls=[...new Set(leads.filter(x=>!request||vehicleLeadScore(request,x)>=0).map(x=>x?.url).filter(x=>typeof x==='string'&&/^https:\/\//i.test(x)))].slice(0,5);
- return messages[language]+(urls.length?'\n\n'+labels[language]+'\n'+urls.map(u=>'- '+u).join('\n'):'');
+ return messages[language];
 }

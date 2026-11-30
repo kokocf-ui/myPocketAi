@@ -61,12 +61,11 @@ async function systemFor(data){
  assert.ok(backend.includes('const documentIntent=/\\bpdf\\b'),'document intent detector present');
  assert.ok(backend.includes('const vehicleIntent=/\\b(?:for sale|used'),'vehicle intent detector present');
 }
-// 4. The client export row honours a PDF request from any of the last three
-// user turns, in any app language.
+// 4. The client only offers explicitly requested file formats for list content.
 {
  const html=await(await app.fetch(new Request('https://pocket.example/'))).text();
- assert.ok(html.includes('recentUserTexts'),'export row scans the recent user turns');
- assert.ok(html.includes('const wantsFile=recentUserTexts.some'),'file detection checks recent user turns');
+ assert.ok(html.includes('function assistantFileExportRow(text,request)'),'export is associated with the user turn');
+ assert.ok(html.includes("formats.includes('pdf')"),'PDF format is explicitly requested');
  assert.ok(html.includes('function buildPdfBlob'),'PDF writer shipped');
  // The PDF writer keeps the target-market currency symbol and language
  // diacritics that fit the PDF font encoding.
