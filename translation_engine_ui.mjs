@@ -1,9 +1,26 @@
 // UI translation engine. Only known application labels are sent for translation:
 // never sweep arbitrary DOM text (messages, addresses and user documents can be private).
 export const TRANSLATION_ENGINE_SCRIPT=String.raw`
-const POCKET_ENGINE_MEMORY={observer:null,booted:false,timer:null,scheduled:false,inflight:new Map(),rendered:new Map(),labels:new Set([
- 'Choose level','Alege nivelul','What would you like to study?','Ce dorești să studiezi?','Theory','Teorie','Examples','Exemple','Exercises','Exerciții','Tests','Teste','Workspace','Spațiu de lucru','Place details','Detalii despre loc','Address','Adresă','Category','Categorie','Distance','Distanță','Hotels','Hoteluri','Pharmacies','Farmacii','Searching...','Searching…','Căutare…','nearby','în apropiere','Translating the original lesson…','Translating the lesson…','Se traduce lecția…'
-])};
+const POCKET_ENGINE_MEMORY={observer:null,booted:false,timer:null,scheduled:false,inflight:new Map(),rendered:new Map(),labels:new Set(),catalogReady:false,catalogJob:null,catalogRetryAt:0,same:new Set()};
+async function pocketEngineLoadCatalog(){
+ if(POCKET_ENGINE_MEMORY.catalogReady)return true;
+ if(POCKET_ENGINE_MEMORY.catalogJob)return POCKET_ENGINE_MEMORY.catalogJob;
+ if(Date.now()<POCKET_ENGINE_MEMORY.catalogRetryAt)return false;
+ POCKET_ENGINE_MEMORY.catalogJob=(async()=>{
+  try{
+   const response=await fetch('/education/ui-label-catalog-v1.json',{cache:'force-cache'});
+   if(!response.ok)return false;
+   const catalog=await response.json();
+   if(catalog?.version!==1||!Array.isArray(catalog.labels)||catalog.labels.length>50000)return false;
+   POCKET_ENGINE_MEMORY.labels=new Set(catalog.labels.filter(x=>typeof x==='string'&&x.length<=180));
+   POCKET_ENGINE_MEMORY.catalogReady=true;return true;
+  }catch{return false}
+ })();
+ try{return await POCKET_ENGINE_MEMORY.catalogJob}finally{
+  if(!POCKET_ENGINE_MEMORY.catalogReady)POCKET_ENGINE_MEMORY.catalogRetryAt=Date.now()+15000;
+  POCKET_ENGINE_MEMORY.catalogJob=null;
+ }
+}
 function pocketEngineStatus(){
  const el=document.getElementById('pocketEngineStatus');if(!el)return;
  const active=POCKET_ENGINE_MEMORY.booted;
@@ -30,6 +47,7 @@ function pocketEngineApply(node,source,value,lang){
 }
 async function pocketEngineTranslateRoot(){
  const lang=String(state.language||'');if(!lang||!document.body)return;
+ if(!await pocketEngineLoadCatalog()||state.language!==lang)return;
  for(const node of POCKET_ENGINE_MEMORY.rendered.keys())if(!node.isConnected)POCKET_ENGINE_MEMORY.rendered.delete(node);
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const entries=new Map();
  while(walker.nextNode()){
@@ -43,7 +61,7 @@ async function pocketEngineTranslateRoot(){
  for(const [text,nodes] of entries){
   const cached=eduGetCachedString(text,lang);
   if(cached){for(const {node,source} of nodes)pocketEngineApply(node,source,cached,lang);continue}
-  pending.push(text);
+  if(!POCKET_ENGINE_MEMORY.same.has(lang+'|'+text))pending.push(text);
  }
  for(let i=0;i<pending.length;i+=8){
   const chunk=pending.slice(i,i+8),key=lang+'|'+JSON.stringify(chunk);
@@ -57,6 +75,7 @@ async function pocketEngineTranslateRoot(){
   if(!result)continue;
   for(let n=0;n<chunk.length;n++){
    const text=chunk[n],value=result['s'+n];if(typeof value!=='string'||!value.trim())continue;
+   if(value.trim()===text){POCKET_ENGINE_MEMORY.same.add(lang+'|'+text);continue}
    for(const {node,source} of entries.get(text))pocketEngineApply(node,source,value,lang);
   }
  }

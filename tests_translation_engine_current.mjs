@@ -16,21 +16,46 @@ const status={textContent:''};
 const makeNode=(text,options={})=>({nodeValue:text,isConnected:true,parentElement:{isConnected:true,getClientRects:()=>options.hidden?[]:[1],closest:()=>options.private?{}:null}});
 const label=makeNode('Choose level'),privateText=makeNode('Choose level',{private:true}),personal=makeNode('John Smith, 12 Oxford Street'),hidden=makeNode('Place details',{hidden:true});
 nodes=[label,privateText,personal,hidden];
-const requests=[];
+const requests=[];let catalogRequests=0;
 const context={window:{},state:{language:'ca'},console,NodeFilter:{SHOW_TEXT:4},
  document:{body:{},visibilityState:'visible',getElementById:()=>status,createTreeWalker:()=>{let i=-1;return {nextNode(){return ++i<nodes.length},get currentNode(){return nodes[i]}}}},
  MutationObserver:class{constructor(cb){observerCallback=cb}observe(){}disconnect(){}},
  setTimeout:()=>1,clearTimeout(){},setInterval:(fn,ms)=>{assert.equal(ms,15000);interval=fn;return 1},clearInterval(){},
+ fetch:async(url)=>{assert.equal(url,'/education/ui-label-catalog-v1.json');catalogRequests++;return {ok:true,json:async()=>({version:1,labels:['Choose level','Place details']})}},
  learningLabel:(ro,en)=>en,eduGetCachedString:()=>'',
  eduTranslateMaterial:async(payload,identity,source,opts)=>{requestCount++;requests.push({payload,identity,source,opts});return await new Promise(r=>{resolveTranslation=r})}};
 const engine=vm.runInNewContext(TRANSLATION_ENGINE_SCRIPT+';({boot:pocketEngineBoot,scan:pocketEngineTranslateRoot,changed:pocketEngineAfterLanguageChange,memory:POCKET_ENGINE_MEMORY})',context);
 assert.equal(engine.boot(),true);assert.equal(status.textContent,'Motor de traducció actiu');assert.equal(typeof interval,'function');assert.equal(typeof observerCallback,'function');assert.equal(engine.boot(),true);
-let pending=engine.scan();await Promise.resolve();assert.equal(requestCount,1);assert.deepEqual(Object.values(requests[0].payload),['Choose level']);assert.equal(requests[0].opts.targetLanguage,'ca');
+let pending=engine.scan();await new Promise(r=>setImmediate(r));assert.equal(catalogRequests,1);assert.equal(requestCount,1);assert.deepEqual(Object.values(requests[0].payload),['Choose level']);assert.equal(requests[0].opts.targetLanguage,'ca');
 resolveTranslation({s0:'Tria el nivell'});await pending;assert.equal(label.nodeValue,'Tria el nivell');assert.equal(privateText.nodeValue,'Choose level');assert.equal(personal.nodeValue,'John Smith, 12 Oxford Street');assert.equal(hidden.nodeValue,'Place details');
 context.state.language='de';engine.changed();assert.equal(label.nodeValue,'Choose level','language change restores original before retranslation');
-pending=engine.scan();await Promise.resolve();context.state.language='fr';resolveTranslation({s0:'Stufe wählen'});await pending;assert.equal(label.nodeValue,'Choose level','late response must not replace a different language');
-pending=engine.scan();await Promise.resolve();label.nodeValue='Changed by app';resolveTranslation({s0:'Choisir le niveau'});await pending;assert.equal(label.nodeValue,'Changed by app','late response must not overwrite updated content');
+pending=engine.scan();await new Promise(r=>setImmediate(r));context.state.language='fr';resolveTranslation({s0:'Stufe wählen'});await pending;assert.equal(label.nodeValue,'Choose level','late response must not replace a different language');
+pending=engine.scan();await new Promise(r=>setImmediate(r));label.nodeValue='Changed by app';resolveTranslation({s0:'Choisir le niveau'});await pending;assert.equal(label.nodeValue,'Changed by app','late response must not overwrite updated content');
 let modelMessages;
 const response=await backend.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:'Ce faci?',language:'ca',module:'assistant',history:[]})}),{AI:{run:async(_model,opts)=>{modelMessages=opts.messages;return {response:'Estic bé. Pots canviar l’idioma a Configuració.'}}}});
 assert.equal(response.status,200);assert.match(modelMessages[0].content,/LANGUAGE POLICY/);assert.match(modelMessages[0].content,/Catalan \(ca\)/);assert.match(modelMessages[0].content,/Settings/);
 console.log('PASS current engine wiring, privacy, status, heartbeat, stale replies and Catalan Eva policy');
+
+// The catalogue is generated from app source literals, not a manually
+// translated list; unrelated personal text cannot be sent to the service.
+const {readFileSync}=await import('node:fs');
+const catalogue=JSON.parse(readFileSync('public/education/ui-label-catalog-v1.json','utf8'));
+assert.equal(catalogue.version,1);
+for(const source of ['Choose level','Place details','Hoteluri','Farmacii','Workspace'])assert.ok(catalogue.labels.includes(source),source);
+assert.ok(!catalogue.labels.includes('Private address 12 Oxford Street'));
+
+// Oversized single-array entries must fail closed instead of recursing forever;
+// supported string splits keep their separators and protected placeholders.
+const {EDUCATION_COUNTRY_UI_SCRIPT}=await import('./education_country_ui.mjs');
+const split=vm.runInNewContext(EDUCATION_COUNTRY_UI_SCRIPT+';({split:eduSplitTranslationPayload,merge:eduMergeTranslationParts})',{state:{language:'ca'},window:{},document:{},localStorage:{getItem:()=>null,setItem:()=>{}},console});
+const big='A sentence. '.repeat(1700)+'__EDU_KEEP_ABC__';
+const pieces=split.split({text:big});assert.ok(pieces.length>1);assert.equal(split.merge(pieces).text,big);
+assert.equal(split.split({items:['x'.repeat(17000)]}),null);
+assert.equal(split.split({nested:{one:'x'.repeat(17000)}}),null);
+console.log('PASS generated catalogue and bounded oversized payload handling');
+const staticResponse=await frontend.fetch(new Request('https://example.test/education/ui-label-catalog-v1.json'),{
+ ASSETS:{fetch:()=>new Response('catalogue-from-frontend')},
+ EDUCATION_PACKS:{fetch:()=>{throw Error('catalogue must not be served by the education service')}}
+});
+assert.equal(await staticResponse.text(),'catalogue-from-frontend');
+assert.equal((await frontend.fetch(new Request('https://example.test/education/ui-label-catalog-v1.json',{method:'POST'}),{})).status,405);

@@ -159,6 +159,7 @@ jobs:
           npm run test:mixed-orientation
           node tests_divertisment_frontend_presence.mjs
           node tests_education_source_translation.mjs
+          node scripts/build_ui_literal_catalog.mjs --check
           node tests_translation_engine_current.mjs
           node tests_science_container_translation.mjs
           node tests_practical_courses.mjs
@@ -283,14 +284,15 @@ jobs:
       - name: Publish requested signed test APK for direct mobile download
         # Branch dispatches publish the prerelease directly: the registered
         # default-branch schema no longer carries the publish input.
-        if: ${{ github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main' }}
+        # Disabled until the translation and backend have been verified end-to-end.
+        if: ${{ false }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk \
             --target "$GITHUB_SHA" --prerelease --latest=false \
-            --title "myPocketAI — test căutare adrese, POI și de la A la B (${GITHUB_RUN_ID})" \
-            --notes "User-requested signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Focus: journey search refinements in Maps -> Deplasare spre... (exact geocoded addresses and named POIs with/without explicit locality such as Muzeul Țării Crișurilor, Oradea; metropolitan area wrappers removed; single deduplicated option per street+house_number+locality without conflicting postcodes; confirmed destinations ordered and styled distinctly before partial locality completions; full 'de la A la B' origin-destination preservation and verified coordinates including with UK GPS). Paired with user-authorized backend_only Worker deploy from ${GITHUB_SHA} (OPEN_SURFACE/PUBLIC_GTFS/IRAIL/HERE remain OFF; no main merge, no production frontend deployment, no Oracle changes). Same permanent signing certificate as production, verified during build; installs as an update without uninstalling. Test prerelease, not the latest production release."
+            --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
+            --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release."
 
       - name: Remove temporary key and reference APK
         if: always()

@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'translation_engine_ui.mjs'
+      - 'scripts/build_ui_literal_catalog.mjs'
+      - 'public/education/ui-label-catalog-v1.json'
       - 'tests_translation_engine.mjs'
       - 'tests_translation_engine_browser.mjs'
       - 'exam_lesson_practice.mjs'
@@ -23,9 +25,10 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.56.1 wrangler@4.168.0
       - run: npx playwright install --with-deps chromium
-      - name: Engine contracts (44-language shell, manual override, exam opt-out)
+      - name: Engine contracts and generated UI catalogue
         run: |
           node --check translation_engine_ui.mjs || node --input-type=module -e "await import('./translation_engine_ui.mjs');console.log('engine module OK')"
+          node scripts/build_ui_literal_catalog.mjs --check
           node tests_translation_engine.mjs
       - name: Real browser against the production dry-run bundle
         env:

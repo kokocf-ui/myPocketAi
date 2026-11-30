@@ -27758,6 +27758,11 @@ export default {
    try{return await fetch(makeRequest())}
    catch(error){console.warn('Pocket auxiliary endpoint unavailable:',url.pathname,String(error?.name||'error'));return Response.json({status:'error',error:'auxiliary_api_unavailable'},{status:502})}
   }
+  // UI catalogue is versioned with the frontend, never with an independent education service.
+  if(url.pathname==='/education/ui-label-catalog-v1.json'){
+   if(request.method!=='GET'&&request.method!=='HEAD')return new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}});
+   return env?.ASSETS?env.ASSETS.fetch(request):new Response('Not found',{status:404});
+  }
   // Education assets can be served by a separately deployed content Worker.
   // If no service is configured yet, retain the existing same-origin assets.
   if(url.pathname.startsWith('/education/')){
