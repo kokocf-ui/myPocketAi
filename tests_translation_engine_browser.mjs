@@ -11,7 +11,8 @@ const hook=String.raw`
 window.__translationTest={
  init(){state.language='ca';applyUiLanguage();
   const panel=document.createElement('div');panel.id='test-ui-translation';panel.style.cssText='position:fixed;top:20px;left:10px;z-index:99999;display:block';
-  const label=document.createElement('span');label.id='test-ui-label';label.textContent='Place details';panel.append(label);document.body.append(panel);
+  const label=document.createElement('span');label.id='test-ui-label';label.textContent='Place details';panel.append(label);
+  const field=document.createElement('input');field.id='test-ui-field';field.placeholder='Place details';field.value='Private address 12 Oxford Street';panel.append(field);document.body.append(panel);
   const privateNode=document.createElement('div');privateNode.textContent='Private address 12 Oxford Street';document.getElementById('messages').append(privateNode);
   pocketEngineSchedule();
  },status(){return document.getElementById('pocketEngineStatus').textContent}
@@ -42,7 +43,8 @@ try{
  try{await page.waitForFunction(()=>window.__translationTest,null,{timeout:10000})}
  catch(e){console.error('Startup diagnostics:',JSON.stringify({errors,readyState:await page.evaluate(()=>document.readyState),hook:await page.evaluate(()=>typeof window.__translationTest),engine:await page.evaluate(()=>typeof pocketEngineBoot)}));throw e}
  await page.evaluate(()=>window.__translationTest.init());
- await page.waitForFunction(()=>document.getElementById('test-ui-label')?.textContent==='Traduït Place details',null,{timeout:45000});
+ await page.waitForFunction(()=>document.getElementById('test-ui-label')?.textContent==='Traduït Place details'&&document.getElementById('test-ui-field')?.getAttribute('placeholder')==='Traduït Place details',null,{timeout:45000});
+ assert.equal(await page.inputValue('#test-ui-field'),'Private address 12 Oxford Street');
  assert.equal(await page.evaluate(()=>window.__translationTest.status()),'Motor de traducció actiu');
  assert.ok(payloads.some(p=>Object.values(p).includes('Place details')));
  assert.ok(!JSON.stringify(payloads).includes('Private address 12 Oxford Street'));

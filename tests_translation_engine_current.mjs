@@ -7,7 +7,7 @@ import {TRANSLATION_ENGINE_SCRIPT} from './translation_engine_ui.mjs';
 
 globalThis.crypto ??= webcrypto;
 const html=await (await frontend.fetch(new Request('https://example.test/'))).text();
-assert.ok(html.includes('Versiunea interfeței 1.0.152'));
+assert.ok(html.includes('Versiunea interfeței 1.0.153'));
 const script=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(s=>s.includes('function pocketEngineBoot'));
 assert.ok(script);new vm.Script(script);
 
@@ -18,7 +18,7 @@ const label=makeNode('Choose level'),privateText=makeNode('Choose level',{privat
 nodes=[label,privateText,personal,hidden];
 const requests=[];let catalogRequests=0;
 const context={window:{},state:{language:'ca'},console,NodeFilter:{SHOW_TEXT:4},
- document:{body:{},visibilityState:'visible',getElementById:()=>status,createTreeWalker:()=>{let i=-1;return {nextNode(){return ++i<nodes.length},get currentNode(){return nodes[i]}}}},
+ document:{body:{},visibilityState:'visible',getElementById:()=>status,querySelectorAll:()=>[],createTreeWalker:()=>{let i=-1;return {nextNode(){return ++i<nodes.length},get currentNode(){return nodes[i]}}}},
  MutationObserver:class{constructor(cb){observerCallback=cb}observe(){}disconnect(){}},
  setTimeout:()=>1,clearTimeout(){},setInterval:(fn,ms)=>{assert.equal(ms,15000);interval=fn;return 1},clearInterval(){},
  fetch:async(url)=>{assert.equal(url,'/education/ui-label-catalog-v1.json');catalogRequests++;return {ok:true,json:async()=>({version:1,labels:['Choose level','Place details']})}},
@@ -59,3 +59,6 @@ const staticResponse=await frontend.fetch(new Request('https://example.test/educ
 });
 assert.equal(await staticResponse.text(),'catalogue-from-frontend');
 assert.equal((await frontend.fetch(new Request('https://example.test/education/ui-label-catalog-v1.json',{method:'POST'}),{})).status,405);
+let translationPrompt='';
+const material=await backend.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({module:'assistant',education_translate:true,language:'ca',history:[],message:'Translate this educational JSON accurately from English into natural, fluent Catalan. Input JSON: {"label":"Place details"}'})}),{AI:{run:async(_model,opts)=>{translationPrompt=opts.messages[0].content;return {response:'{"label":"Detalls del lloc"}'}}}});
+assert.equal(material.status,200);assert.match(translationPrompt,/grammatically correct Catalan/);assert.doesNotMatch(translationPrompt,/\+targetName\+/);

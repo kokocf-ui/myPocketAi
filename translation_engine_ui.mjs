@@ -1,7 +1,7 @@
 // UI translation engine. Only known application labels are sent for translation:
 // never sweep arbitrary DOM text (messages, addresses and user documents can be private).
 export const TRANSLATION_ENGINE_SCRIPT=String.raw`
-const POCKET_ENGINE_MEMORY={observer:null,booted:false,timer:null,scheduled:false,inflight:new Map(),rendered:new Map(),labels:new Set(),catalogReady:false,catalogJob:null,catalogRetryAt:0,same:new Set()};
+const POCKET_ENGINE_MEMORY={observer:null,booted:false,timer:null,scheduled:false,inflight:new Map(),rendered:new Map(),attributes:new Map(),labels:new Set(),catalogReady:false,catalogJob:null,catalogRetryAt:0,same:new Set()};
 async function pocketEngineLoadCatalog(){
  if(POCKET_ENGINE_MEMORY.catalogReady)return true;
  if(POCKET_ENGINE_MEMORY.catalogJob)return POCKET_ENGINE_MEMORY.catalogJob;
@@ -33,11 +33,27 @@ function pocketEngineSafeNode(node){
  if(!el||!el.isConnected||!el.getClientRects().length)return false;
  return !el.closest('script,style,noscript,template,code,pre,kbd,input,textarea,select,[contenteditable],[data-ptr-skip],#messages,#notice,#avatarOverlay,#pocketEngineStatus');
 }
+function pocketEngineSafeAttribute(el){
+ if(!el||!el.isConnected||!el.getClientRects().length)return false;
+ return !el.closest('script,style,noscript,template,[contenteditable],[data-ptr-skip],#messages,#notice,#avatarOverlay,#pocketEngineStatus');
+}
 function pocketEngineRestore(){
  for(const [node,record] of POCKET_ENGINE_MEMORY.rendered){
   if(node.isConnected&&node.nodeValue===record.value)node.nodeValue=record.original;
  }
  POCKET_ENGINE_MEMORY.rendered.clear();
+ for(const [el,records] of POCKET_ENGINE_MEMORY.attributes){
+  if(el.isConnected)for(const [attr,record] of records)if(el.getAttribute(attr)===record.value)el.setAttribute(attr,record.original);
+ }
+ POCKET_ENGINE_MEMORY.attributes.clear();
+}
+function pocketEngineApplyAttribute(el,attr,source,value,lang){
+ if(state.language!==lang||el.getAttribute(attr)!==source||!pocketEngineSafeAttribute(el))return;
+ const trimmed=source.trim();if(!trimmed||value===trimmed)return;
+ const result=source.replace(trimmed,value);el.setAttribute(attr,result);
+ let records=POCKET_ENGINE_MEMORY.attributes.get(el);
+ if(!records){records=new Map();POCKET_ENGINE_MEMORY.attributes.set(el,records)}
+ records.set(attr,{original:source,value:result});
 }
 function pocketEngineApply(node,source,value,lang){
  if(state.language!==lang||!node.isConnected||node.nodeValue!==source||!pocketEngineSafeNode(node))return;
@@ -49,6 +65,7 @@ async function pocketEngineTranslateRoot(){
  const lang=String(state.language||'');if(!lang||!document.body)return;
  if(!await pocketEngineLoadCatalog()||state.language!==lang)return;
  for(const node of POCKET_ENGINE_MEMORY.rendered.keys())if(!node.isConnected)POCKET_ENGINE_MEMORY.rendered.delete(node);
+ for(const el of POCKET_ENGINE_MEMORY.attributes.keys())if(!el.isConnected)POCKET_ENGINE_MEMORY.attributes.delete(el);
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const entries=new Map();
  while(walker.nextNode()){
   const node=walker.currentNode,source=String(node.nodeValue||''),text=source.trim();
@@ -57,10 +74,24 @@ async function pocketEngineTranslateRoot(){
   if(!POCKET_ENGINE_MEMORY.labels.has(text)||!pocketEngineSafeNode(node)||POCKET_ENGINE_MEMORY.rendered.has(node))continue;
   if(!entries.has(text))entries.set(text,[]);entries.get(text).push({node,source});
  }
+ // Only known static accessibility labels, placeholders and titles are sent;
+ // never read an input value or arbitrary user-provided attributes.
+ for(const el of document.querySelectorAll('[placeholder],[title],[aria-label]')){
+  if(!pocketEngineSafeAttribute(el))continue;
+  for(const attr of ['placeholder','title','aria-label']){
+   const source=el.getAttribute(attr);if(!source)continue;
+   const record=POCKET_ENGINE_MEMORY.attributes.get(el)?.get(attr);
+   if(record&&record.value===source)continue;
+   if(record)POCKET_ENGINE_MEMORY.attributes.get(el).delete(attr);
+   const text=source.trim();if(!POCKET_ENGINE_MEMORY.labels.has(text))continue;
+   if(!entries.has(text))entries.set(text,[]);entries.get(text).push({el,attr,source});
+  }
+ }
+ const apply=(item,value)=>item.node?pocketEngineApply(item.node,item.source,value,lang):pocketEngineApplyAttribute(item.el,item.attr,item.source,value,lang);
  const pending=[];
  for(const [text,nodes] of entries){
   const cached=eduGetCachedString(text,lang);
-  if(cached){for(const {node,source} of nodes)pocketEngineApply(node,source,cached,lang);continue}
+  if(cached){for(const item of nodes)apply(item,cached);continue}
   if(!POCKET_ENGINE_MEMORY.same.has(lang+'|'+text))pending.push(text);
  }
  for(let i=0;i<pending.length;i+=8){
@@ -76,7 +107,7 @@ async function pocketEngineTranslateRoot(){
   for(let n=0;n<chunk.length;n++){
    const text=chunk[n],value=result['s'+n];if(typeof value!=='string'||!value.trim())continue;
    if(value.trim()===text){POCKET_ENGINE_MEMORY.same.add(lang+'|'+text);continue}
-   for(const {node,source} of entries.get(text))pocketEngineApply(node,source,value,lang);
+   for(const item of entries.get(text))apply(item,value);
   }
  }
 }
@@ -90,7 +121,7 @@ function pocketEngineBoot(){
  try{
   if(!document.body||typeof MutationObserver!=='function')return false;
   const observer=new MutationObserver(()=>pocketEngineSchedule());
-  observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','open','hidden','style']});
+  observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','open','hidden','style','placeholder','title','aria-label']});
   POCKET_ENGINE_MEMORY.observer=observer;
   window.pocketEngineString=(src,lang)=>eduGetCachedString(String(src||''),String(lang||state.language||''))||'';
   window.pocketEngineAfterLanguageChange=pocketEngineAfterLanguageChange;
