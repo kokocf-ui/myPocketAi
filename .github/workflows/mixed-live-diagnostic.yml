@@ -4,6 +4,11 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      inspect_vehicle_example:
+        description: Read-only public listing structure, no flight or search API
+        required: false
+        default: false
+        type: boolean
       probe_oradea_readonly:
         description: 'Read-only Oradea: two public local probes and bounded public GTFS calendar inspection; no deploy, secrets or paid search'
         required: false
@@ -72,7 +77,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true
+    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -212,3 +217,14 @@ jobs:
           except Exception as exc:
               print('Mixed request failed:',str(exc)[:260])
           PY
+
+  public-vehicle-example:
+    if: inputs.inspect_vehicle_example == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect one public listing without search credentials
+        run: node scripts/diagnose_vehicle_example.mjs --allow-network
