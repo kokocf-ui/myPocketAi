@@ -43,7 +43,9 @@ export function pistonTradersRows(payload){
 }
 export async function searchPistonTraders(request){
  const url=pistonTradersQuery(request);if(!url)return [];
- const r=await fetch(url,{headers:{Accept:'application/json','User-Agent':'PocketAIBot'},redirect:'error',signal:AbortSignal.timeout(7500)});
+ // Cloudflare Workers without fetch_redirect_error support reject `error`.
+ // Manual redirects plus the status check below still fail closed on 3xx.
+ const r=await fetch(url,{headers:{Accept:'application/json','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(7500)});
  if(!r.ok)throw Error('HTTP '+r.status);
  // Bound response size even when a provider accidentally returns an enormous body.
  const reader=r.body?.getReader();if(!reader)throw Error('No response body');

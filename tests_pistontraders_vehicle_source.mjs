@@ -12,8 +12,10 @@ assert.match(vehicleListingsReply(rows,'ro'),/PistonTraders/);assert.match(vehic
 const old=globalThis.fetch;
 try{
  let calls=0;
- globalThis.fetch=async (url,opts)=>{assert.equal(String(url),pistonTradersQuery(q));assert.equal(opts.redirect,'error');calls++;return Response.json(payload)};
+ globalThis.fetch=async (url,opts)=>{assert.equal(String(url),pistonTradersQuery(q));assert.equal(opts.redirect,'manual');calls++;return Response.json(payload)};
  assert.equal((await searchPistonTraders(q)).length,1);assert.equal(calls,1);
+ globalThis.fetch=async()=>new Response(null,{status:302,headers:{location:'https://untrusted.example/'}});
+ await assert.rejects(searchPistonTraders(q),/HTTP 302/);
  globalThis.fetch=async()=>new Response('x'.repeat(5000001));
  await assert.rejects(searchPistonTraders(q),/too large/);
 }finally{globalThis.fetch=old}
