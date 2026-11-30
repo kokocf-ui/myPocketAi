@@ -1,0 +1,23 @@
+name: Diagnose public property listing API
+on:
+  workflow_dispatch:
+    inputs:
+      inspect:
+        description: 'Three bounded read-only property searches, no transport or secrets'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+jobs:
+  inspect-property-api:
+    if: inputs.inspect == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Inspect public API in three markets
+        run: node scripts/diagnose_trellistate.mjs --allow-network
