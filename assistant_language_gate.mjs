@@ -4,7 +4,7 @@ import {francAll} from 'franc';
 const codes={ron:'ro',eng:'en',fra:'fr',deu:'de',ita:'it',spa:'es',por:'pt',nld:'nl',rus:'ru',pol:'pl',hrv:'hr',srp:'sr',hun:'hu',tur:'tr',ces:'cs',slk:'sk',slv:'sl',bul:'bg',ell:'el',fin:'fi',swe:'sv',nob:'no',dan:'da',isl:'is',est:'et',lav:'lv',lit:'lt',ukr:'uk',bos:'bs',mkd:'mk',sqi:'sq',bel:'be',cat:'ca',gle:'ga',cym:'cy',mlt:'mt',eus:'eu',glg:'gl',ltz:'lb',fao:'fo',hye:'hy',kat:'ka',aze:'az',roh:'rm'};
 const markers={
  en:/\b(?:translate (?:to|into|this|the|from)|how are you|how are things|how do you|what are you|what is|who are you|good morning|thank you|please (?:find|search|help|explain)|can you|i would like)\b/i,
- ro:/\b(?:tradu (?:în|in|acest|aceasta)|ce (?:mai )?faci|cum (?:mai )?esti|cum te simti|multumesc|buna dimineata|te rog sa|poti sa|as vrea sa|care este|ce sunt)\b/i,
+ ro:/\b(?:tradu (?:în|in|acest|aceasta)|ce (?:mai )?faci|cum (?:mai )?esti|cum te simti|multumesc|buna dimineata|te rog sa|poti sa|as vrea sa|care este|ce sunt|dormitoare|vânzare|prezintă-le)\b|(?:^|[^\p{L}])închiri(?:at|ere)(?=$|[^\p{L}])/iu,
  ca:/\b(?:com estàs|com estas|bon dia|moltes gràcies|moltes gracies|si us plau|què és|que es|cotxes en venda)\b/i,
  fr:/\b(?:comment allez.vous|comment vas.tu|bonjour|merci beaucoup|s'il vous plaît)\b/i,
  de:/\b(?:wie geht es dir|guten morgen|vielen dank|bitte suchen)\b/i,

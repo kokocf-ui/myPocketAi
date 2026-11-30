@@ -20,6 +20,8 @@ assert.equal(data.items[0].url,'https://classified.example/one');
 const text=exportText(reply);assert.match(text,/2012 BMW 5 Series/);assert.match(text,/120,000 mi/);assert.match(text,/https:\/\/classified.example\/one/);assert.doesNotMatch(text,/\| --- \||Nespecificat|for sale/);
 const product='Context.\n| Product | Price | Source |\n| --- | --- | --- |\n| Blue kettle | £20 | [Product](https://shop.example/kettle) |\nAfter.\n| Name | Detail | Link |\n| --- | --- | --- |\n| City museum | Open weekdays | https://museum.example/exhibit |\nFinal.';
 assert.equal(parse(product).items.length,2);assert.equal(parse('| Produs sau serviciu | Preț | Sursă |\n| --- | --- | --- |\n| Bicicletă | GBP 50 | https://shop.example/bike |').items[0].title,'Bicicletă');assert.match(exportText(product),/Context\.[\s\S]*Blue kettle[\s\S]*After\.[\s\S]*City museum[\s\S]*Final\./);
+const property='| Proprietate | Adresă | Dormitoare | Preț | Agent | Telefon | Sursă |\n| --- | --- | --- | --- | --- | --- | --- |\n| Apartament | Grays | 2 | GBP 1400/month | Agent | 0123 | https://homes.example/listing/1 |';
+assert.equal(parse(property).items[0].title,'Apartament');assert.match(exportText(property),/Dormitoare: 2/);assert.match(exportText(property),/https:\/\/homes.example\/listing\/1/);
 assert.equal(parse('| Name | Source |\n| --- | --- |\n| One | https://ok.example |\n| Two | http://unsafe.example |'),null,'mixed unsafe sources remain unmodified');
 assert.equal(parse('| A | B |\n| --- | --- |\n| 1 | 2 |'),null,'ordinary tables keep existing rendering');
 assert.equal(parse('Nu am putut verifica.\n- https://example.com'),null,'empty result is not an offer');

@@ -3,7 +3,7 @@ import {webcrypto} from 'node:crypto';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import worker from './backend.js';
 globalThis.crypto??=webcrypto;
-for(const [text,language] of [['Salut! Ce faci?','ro'],['How are you?','en'],['Hola com estàs?','ca'],['please search for cars in London','en'],['BMW 2012 London',null],['ok',null],['Ce faci?','ro'],['Translate to English: Ce faci?','en']])assert.equal(detectAssistantLanguage(text),language,text);
+for(const [text,language] of [['Salut! Ce faci?','ro'],['How are you?','en'],['Hola com estàs?','ca'],['please search for cars in London','en'],['BMW 2012 London',null],['ok',null],['Ce faci?','ro'],['Apartament de închiriat','ro'],['Apartament sau flat de închiriat în zona Grays, prezintă-le într-un tabel pdf','ro'],['Case de vânzare în zona Grays, prezintă-le într-un tabel pdf','ro'],['Translate to English: Ce faci?','en']])assert.equal(detectAssistantLanguage(text),language,text);
 assert.match(languageGateReply('ca','ro'),/romanès.*Configuració.*romanès/i);
 assert.match(languageGateReply('ro','en'),/engleză.*Setări.*engleză/i);
 let calls=0;const env={AI:{run:async()=>{calls++;return {response:'Substantive test response'}}}};
