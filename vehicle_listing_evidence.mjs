@@ -12,7 +12,10 @@ export function extractVehicleListings(html,sourceUrl){
   let parsed;try{parsed=JSON.parse(match[1])}catch{continue}
   for(const item of nodes(parsed)){
    const types=(Array.isArray(item['@type'])?item['@type']:[item['@type']]).map(v=>String(v||'').toLowerCase());
-   if(!types.some(t=>['car','vehicle'].includes(t))&&!(types.includes('product')&&(item.mileageFromOdometer||item.vehicleIdentificationNumber||item.vehicleModelDate)))continue;
+   const itemBrand=text(typeof item.brand==='object'?item.brand.name:item.brand);
+   const namedVehicleProduct=types.includes('product')&&/^(?:bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)$/i.test(itemBrand)
+     &&/\b(?:used|for sale)\b/i.test(text(item.name))&&/\b(?:19|20)\d{2}\b/.test(text(item.name));
+   if(!types.some(t=>['car','vehicle'].includes(t))&&!(types.includes('product')&&(item.mileageFromOdometer||item.vehicleIdentificationNumber||item.vehicleModelDate))&&!namedVehicleProduct)continue;
    const offer=one(item.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
    if(/outofstock|soldout|discontinued/i.test(String(offer.availability||'')))continue;
    const itemUrl=text(item.url)||text(offer.url)||text(item.mainEntityOfPage?.['@id']);
@@ -22,6 +25,7 @@ export function extractVehicleListings(html,sourceUrl){
    // Model/registration year is not proof of the manufacturing year.
    const parseYear=v=>{const n=Number(String(v||'').slice(0,4));return Number.isInteger(n)&&n>=1900&&n<=2100?n:null};
    const year=parseYear(item.productionDate),modelYear=parseYear(item.vehicleModelDate||item.modelDate);
+   const advertisedYear=namedVehicleProduct?parseYear(text(item.name).match(/\b(?:19|20)\d{2}\b/)?.[0]):null;
    const title=text(item.name),brand=text(typeof item.brand==='object'?item.brand.name:item.brand),model=text(item.model);
    if(!title||!Number.isFinite(price)||price<=0||!/^([A-Z]{3})$/.test(currency))continue;
    const seller=one(offer.seller)||one(item.seller)||null;
@@ -31,7 +35,7 @@ export function extractVehicleListings(html,sourceUrl){
    const country=address&&typeof address==='object'?text(typeof address.addressCountry==='object'?address.addressCountry.name:address.addressCountry):'';
    const distance=item.mileageFromOdometer;
    const mileage=distance&&typeof distance==='object'&&Number.isFinite(Number(distance.value))?String(distance.value)+' '+text(distance.unitText||distance.unitCode):text(distance);
-   found.push({url:sourceUrl,title,brand,model,year,modelYear,price,currency,mileage,
+   found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,price,currency,mileage,
     fuel:text(item.fuelType),transmission:text(item.vehicleTransmission),
     seller:seller&&typeof seller==='object'?text(seller.name):'',address:addressText,country,
     phone:seller&&typeof seller==='object'?text(seller.telephone):'',email:seller&&typeof seller==='object'?text(seller.email):''});
@@ -49,20 +53,30 @@ export function vehicleDetailLinks(html,sourceUrl,request){
  const brand=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'].find(b=>new RegExp('\\b'+b+'\\b').test(q));
  if(!brand||!years.length)return [];
  const found=new Map();
- for(const m of String(html||'').slice(0,350000).matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>/gi)){
+ const htmlPrefix=String(html||'').slice(0,350000);
+ for(const m of htmlPrefix.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>/gi)){
   let u;try{u=new URL(m[1].replace(/&amp;/g,'&'),base)}catch{continue}
   if(u.protocol!=='https:'||u.origin!==base.origin||u.username||u.password||u.hash||u.search)continue;
   const leaf=u.pathname.split('/').filter(Boolean).at(-1)||'';
-  if(leaf.length<12||!/[a-z]/i.test(leaf))continue;
-  const y=leaf.match(/(?:^|[-_])((?:19|20)\d{2})(?:[-_]|$)/);if(!y)continue;
+  let context=leaf.replace(/[-_]/g,' ');
+  let y=leaf.match(/(?:^|[-_])((?:19|20)\d{2})(?:[-_]|$)/);
+  const numericListing=/\/(?:listing|advert|vehicle)\/\d{5,}\/?$/i.test(u.pathname);
+  if(numericListing){
+   const start=m.index+m[0].length,end=htmlPrefix.indexOf('</a>',start);
+   if(end<0||end-start>20000)continue;
+   context=htmlPrefix.slice(start,end).replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/\s+/g,' ').trim();
+   const match=context.match(/\b((?:19|20)\d{2})\b/);y=match;
+  }else if(leaf.length<12||!/[a-z]/i.test(leaf))continue;
+  if(!y)continue;
   const n=Number(y[1]),range=requestedYearRange(q);
   if(years.length>=2&&(range?(n<Math.min(...years)||n>Math.max(...years)):!years.includes(n)))continue;
   if(years.length===1&&n!==years[0])continue;
-  const path=normalize(u.pathname.replace(/[-_]/g,' '));
+  const path=normalize(u.pathname.replace(/[-_]/g,' ')+' '+context);
   if(!new RegExp('\\b'+brand+'\\b').test(path)||u.href===base.href)continue;
-  const score=vehicleLeadScore(request,{url:u.href,title:leaf.replace(/[-_]/g,' '),snippets:[]});
+  if(numericListing&&/\b(?:sold|reserved|out of stock)\b/i.test(context))continue;
+  const score=vehicleLeadScore(request,{url:u.href,title:context,snippets:[]});
   if(score<0)continue;
-  found.set(u.href,{url:u.href,title:leaf.replace(/[-_]/g,' '),snippets:[],providers:['publisher-link'],score});
+  found.set(u.href,{url:u.href,title:context.slice(0,220),snippets:[],providers:['publisher-link'],score});
   if(found.size>=40)break;
  }
  return [...found.values()].sort((a,b)=>b.score-a.score);
@@ -104,7 +118,7 @@ export function matchingVehicleListings(request,sources){
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;
   if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
-  const availableYear=row.year??row.modelYear;
+  const availableYear=row.year??row.modelYear??row.advertisedYear;
   const yearRange=requestedYearRange(q);
   if(years.length>=2&&(!availableYear||(yearRange?(availableYear<Math.min(...years)||availableYear>Math.max(...years)):!years.includes(availableYear))))continue;
   if(years.length===1&&availableYear!==years[0])continue;
@@ -130,7 +144,7 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  const unconfirmed=rows.some(r=>r.countryUnconfirmed)?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):' ';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
  const lines=[labels.intro+unconfirmed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
- for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address,r.phone,r.email,r.url]));
+ for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address,r.phone,r.email,r.url]));
  return lines.join('\n');
 }
 

@@ -193,3 +193,24 @@ console.log('PASS one-hop vehicle discovery: distinct source-backed detail page,
  }finally{globalThis.fetch=old}
 }
 console.log('PASS Tavily-only search uses one targeted market-language query');
+
+// Numeric URL cards with year in their own anchor, and a JSON-LD Product
+// describing an individual used vehicle rather than a Vehicle schema.
+{
+ const category='https://classified.example/buy/cars/bmw-5-series';
+ const child='https://classified.example/buy/listing/12345678';
+ const card='<a href="/buy/listing/12345678"><div>£4,195 BMW 5 Series 520d</div><span>2013</span></a>';
+ const request='BMW seria 5 fabricație 2012-2015, de vânzare în UK, livrează o listă pdf';
+ assert.equal(vehicleDetailLinks(card,category,request)[0]?.url,child);
+ assert.equal(vehicleDetailLinks('<a href="/buy/listing/12345678">BMW 5 Series 2013 Sold</a>',category,request).length,0);
+ const obj={'@type':'Product',name:'Used 2013 BMW 5 SERIES for sale',brand:{name:'BMW'},offers:{'@type':'Offer',url:child,price:4195,priceCurrency:'GBP',seller:{name:'Example seller'}}};
+ const html=`<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
+ const rows=extractVehicleListings(html,child);assert.equal(rows.length,1);assert.equal(rows[0].year,null);assert.equal(rows[0].advertisedYear,2013);
+ const matches=matchingVehicleListings(request,[{vehicleListings:rows}]);assert.equal(matches.length,1);
+ assert.match(vehicleListingsReply(matches,'ro'),/an în anunț, fabricație neconfirmată 2013/);
+ assert.match(vehicleListingsReply(matches,'ro'),/Example seller/);
+ assert.equal(extractVehicleListings(html,'https://classified.example/buy/cars/bmw-5-series').length,0,'listing URL must match source');
+ const book={...obj,name:'BMW 5 Series 2013 workshop manual'};
+ assert.equal(extractVehicleListings(`<script type="application/ld+json">${JSON.stringify(book)}</script>`,child).length,0);
+}
+console.log('PASS numeric listing cards and individual Product offers; advertised year remains unconfirmed');
