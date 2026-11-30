@@ -4,6 +4,11 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      inspect_trellistate:
+        description: 'Three read-only public property API searches; no transport'
+        required: false
+        default: false
+        type: boolean
       inspect_dealer_schema:
         description: 'One public dealer page schema and robots; no transport or search'
         required: false
@@ -97,7 +102,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true
+    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -308,3 +313,17 @@ jobs:
       - uses: actions/checkout@v4
       - name: Inspect one dealer page with robots check
         run: node scripts/diagnose_vehicle_dealer_schema.mjs --allow-network
+
+  trellistate-diagnostic:
+    if: inputs.inspect_trellistate == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Three bounded read-only property API searches
+        run: node scripts/diagnose_trellistate.mjs --allow-network
