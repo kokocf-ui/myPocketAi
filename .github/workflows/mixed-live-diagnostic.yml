@@ -228,5 +228,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Inspect one public listing without search credentials
         run: node scripts/diagnose_vehicle_example.mjs --allow-network
-      - name: Inspect public classified page structure with robots check (no search API)
-        run: node scripts/diagnose_vehicle_publisher.mjs --allow-network
+      - name: Test one vehicle request against live backend (may use search quota)
+        run: node scripts/diagnose_vehicle_live.mjs --allow-network
