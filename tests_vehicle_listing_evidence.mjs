@@ -214,3 +214,17 @@ console.log('PASS Tavily-only search uses one targeted market-language query');
  assert.equal(extractVehicleListings(`<script type="application/ld+json">${JSON.stringify(book)}</script>`,child).length,0);
 }
 console.log('PASS numeric listing cards and individual Product offers; advertised year remains unconfirmed');
+
+// Seller phone/locality must be in the individual seller section, bound to
+// the schema seller, never taken from the site footer or a mismatched seller.
+{
+ const url='https://www.pistonheads.com/buy/listing/12345678';
+ const obj={'@type':'Product',name:'Used 2013 BMW 5 SERIES for sale',brand:{name:'BMW'},offers:{'@type':'Offer',url,price:4195,priceCurrency:'GBP',seller:{name:'Example Cars'}}};
+ const section='<section class="VehicleDetailsPage_sellerDetails__abc"><h2>About the seller</h2><h3>Example Cars</h3><ul><li><svg data-icon="location-dot"></svg><span>Leeds, United Kingdom</span></li><li><a href="tel:01925937546">call</a></li></ul></section>';
+ const schema=`<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
+ const got=extractVehicleListings(schema+section+'<footer><a href="tel:99999999999">footer</a></footer>',url)[0];
+ assert.equal(got.phone,'01925937546');assert.equal(got.address,'Leeds, United Kingdom');assert.equal(got.country,'GB');
+ const mismatch=extractVehicleListings(schema+section.replace('Example Cars','Other Seller'),url)[0];assert.equal(mismatch.phone,'');assert.equal(mismatch.address,'');
+ const multi=extractVehicleListings(schema+section.replace('</section>','<a href="tel:01234567890">other</a></section>'),url)[0];assert.equal(multi.phone,'');
+}
+console.log('PASS seller section contact is tied to the individual seller and excludes ambiguous numbers');

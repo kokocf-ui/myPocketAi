@@ -6,6 +6,21 @@ const safe=x=>text(x).replace(/[|\r\n]/g,' ');
 const one=x=>Array.isArray(x)?(x.length===1?x[0]:null):x;
 function urlKey(value,base){try{const u=new URL(value,base);if(!['https:','http:'].includes(u.protocol))return '';u.hash='';for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.origin+u.pathname.replace(/\/$/,'')+u.search}catch{return ''}}
 function nodes(value,out=[]){if(!value||typeof value!=='object')return out;if(Array.isArray(value)){for(const x of value)nodes(x,out);return out}out.push(value);if(value['@graph'])nodes(value['@graph'],out);if(value.mainEntity)nodes(value.mainEntity,out);return out}
+// PistonHeads publishes seller contact in the individual listing's seller
+// section rather than JSON-LD. Bind it to the same schema seller, never a
+// general site footer or a different listing. Locality is not a street address.
+function pistonHeadsSellerContact(html,url,sellerName){
+ let u;try{u=new URL(url)}catch{return {}}
+ if(u.hostname!=='www.pistonheads.com'||!/^\/buy\/listing\/\d+\/?$/.test(u.pathname)||!sellerName)return {};
+ const section=String(html||'').slice(0,350000).match(/<section\b[^>]*class=["'][^"']*VehicleDetailsPage_sellerDetails__[^"']*["'][^>]*>([\s\S]{0,20000}?)<\/section>/i)?.[1];
+ if(!section)return {};
+ const name=section.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i)?.[1]?.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()||'';
+ if(normalize(name)!==normalize(sellerName))return {};
+ const phones=[...new Set([...section.matchAll(/href=["']tel:([+0-9(). -]{6,25})["']/gi)].map(m=>m[1].trim()))];
+ const locationItem=[...section.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map(m=>m[1]).find(x=>/data-icon=["']location-dot["']/i.test(x));
+ const location=locationItem?.match(/<span\b[^>]*>([^<]{2,160})<\/span>/i)?.[1]?.trim()||'';
+ return {phone:phones.length===1?phones[0]:'',location,country:/,\s*(?:United Kingdom|UK)$/i.test(location)?'GB':''};
+}
 export function extractVehicleListings(html,sourceUrl){
  const found=[];
  for(const match of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
@@ -35,10 +50,12 @@ export function extractVehicleListings(html,sourceUrl){
    const country=address&&typeof address==='object'?text(typeof address.addressCountry==='object'?address.addressCountry.name:address.addressCountry):'';
    const distance=item.mileageFromOdometer;
    const mileage=distance&&typeof distance==='object'&&Number.isFinite(Number(distance.value))?String(distance.value)+' '+text(distance.unitText||distance.unitCode):text(distance);
+   const sellerName=seller&&typeof seller==='object'?text(seller.name):'';
+   const contact=pistonHeadsSellerContact(html,sourceUrl,sellerName);
    found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,price,currency,mileage,
     fuel:text(item.fuelType),transmission:text(item.vehicleTransmission),
-    seller:seller&&typeof seller==='object'?text(seller.name):'',address:addressText,country,
-    phone:seller&&typeof seller==='object'?text(seller.telephone):'',email:seller&&typeof seller==='object'?text(seller.email):''});
+    seller:sellerName,address:addressText||contact.location||'',addressIsLocalityOnly:!addressText&&!!contact.location,country:country||contact.country||'',
+    phone:(seller&&typeof seller==='object'?text(seller.telephone):'')||contact.phone||'',email:seller&&typeof seller==='object'?text(seller.email):''});
   }
  }
  return found;
@@ -144,7 +161,7 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  const unconfirmed=rows.some(r=>r.countryUnconfirmed)?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):' ';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
  const lines=[labels.intro+unconfirmed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
- for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address,r.phone,r.email,r.url]));
+ for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,r.url]));
  return lines.join('\n');
 }
 
