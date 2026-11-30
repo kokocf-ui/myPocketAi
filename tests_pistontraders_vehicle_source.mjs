@@ -30,7 +30,7 @@ const schema={'@type':'Car',name:'BMW 5 Series 520d',brand:{name:'BMW'},model:'5
 let pageReads=0,apiReads=0;
 globalThis.fetch=async (input,opts={})=>{
  const url=typeof input==='string'?input:input.url;
- if(url.startsWith('https://www.pistontraders.co.uk/api/v1/vehicles/')){apiReads++;return Response.json(payload)}
+ if(url.startsWith('https://www.pistontraders.co.uk/api/v1/vehicles/')){apiReads++;return Response.json({ok:true,results:{cars:Array.from({length:12},(_,i)=>({...car,url:`https://www.pistontraders.co.uk/cars/detail/${12345+i}/bmw-5`}))}})}
  if(url==='https://api.exa.ai/search')return Response.json({results:[{url:dealerUrl,title:'BMW 5 Series 2015 for sale',highlights:['BMW 5 Series UK']} ]});
  if(url==='https://dealer.example/robots.txt')return new Response('User-agent: *\nAllow: /');
  if(url===dealerUrl){pageReads++;return new Response(`<script type="application/ld+json">${JSON.stringify(schema)}</script>`,{headers:{'content-type':'text/html'}})}
@@ -38,8 +38,8 @@ globalThis.fetch=async (input,opts={})=>{
 };
 try{
  const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:q})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('model must not be called')}}});
- const body=await res.json();assert.equal(res.status,200);assert.equal(body.vehicle_listing_count,2,JSON.stringify(body));assert.equal(apiReads,1);assert.equal(pageReads,1);
- assert.equal(body.vehicle_listing_evidence,'mixed_index_and_individual_pages');assert.match(body.reply,/PistonTraders/);assert.match(body.reply,/Other dealer/);assert.match(body.reply,/exampledealer.co.uk/);assert.equal(body.sources.length,2);
+ const body=await res.json();assert.equal(res.status,200);assert.equal(body.vehicle_listing_count,13,JSON.stringify(body));assert.equal(apiReads,1);assert.equal(pageReads,1,'indexed rows must not exhaust the independent page-fetch budget');
+ assert.equal(body.vehicle_listing_evidence,'mixed_index_and_individual_pages');assert.match(body.reply,/PistonTraders/);assert.match(body.reply,/Other dealer/);assert.match(body.reply,/exampledealer.co.uk/);assert.equal(body.sources.length,13);
  assert.equal(body.reply.split('\n').filter(x=>x.startsWith('| ---')).length,1,'one shared table');
 }finally{globalThis.fetch=old}
 console.log('PASS Worker mixed API and original page offers in one table');

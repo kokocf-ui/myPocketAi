@@ -1365,7 +1365,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v204";
+    const API_VERSION = "v205";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9173,7 +9173,10 @@ async function handleBackendRequest(request, env, runtime={}) {
         // Fetch a small number of original pages for additional evidence. Redirects are not followed;
         // non-HTML pages and unavailable pages remain explicitly unverified.
         const vehicleRobots=(individualVehicleSearch||individualCommerceSearch)?createVehicleRobotsChecker():null;
-        await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):(individualVehicleSearch||individualCommerceSearch)?12:2).map(async source=>{
+        // Indexed offers do not need page reads and must not consume the
+        // separate budget reserved for other publishers in a mixed search.
+        const sourcesToFetch=webSources.filter(source=>source.pageFetchStatus!=='provider_index').slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):(individualVehicleSearch||individualCommerceSearch)?12:2);
+        await Promise.all(sourcesToFetch.map(async source=>{
           try{
             if(source.pageFetchStatus==='provider_index')return;
             if(individualVehicleSearch||individualCommerceSearch){
