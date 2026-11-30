@@ -119,10 +119,10 @@ assert.ok(borderRequests.some(q=>
  'A pooled flight search must not suppress independently requested direct regional services');
 assert.equal(borderResult.candidates.length,1);
 assert.equal(borderResult.candidates[0].legs[0].airline,'Wizz Air UK');
-assert.ok(borderRequests.every(q=>q.outboundDate==='2026-11-20'),
- 'Selected calendar day is never silently replaced');
+assert.deepEqual([...new Set(borderRequests.map(q=>q.outboundDate))],['2026-11-20','2026-11-19'],
+ 'The preferred day and the previous day are both explicitly checked');
 assert.ok(borderRequests.length<=9,'Flight coverage must respect the free search budget');
-assert.equal(borderResult.datesChecked[0].airportQueries.length,borderRequests.length,
+assert.equal(borderResult.datesChecked.reduce((n,d)=>n+d.airportQueries.length,0),borderRequests.length,
  'Diagnostics show exactly which pairs were checked rather than claiming full coverage');
 
 console.log('PASS: progressive earliest-day flight discovery, deduplication, optional date and opt-in');

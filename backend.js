@@ -1,3 +1,4 @@
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
@@ -1359,7 +1360,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v187";
+    const API_VERSION = "v188";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -3532,6 +3533,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     const messageFold=message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const documentIntent=/\bpdf\b|\bdocuments?\b|\bfile\b|\bfisier\b|\bfitxer\b|\bdokument\b|\bdatei\b|\barchivo\b/.test(messageFold);
     const vehicleIntent=/\b(?:for sale|used (?:car|cars|vehicle|vehicles|van|vans)|second[- ]?hand|car sales|dealership|autoturisme|dezmembrari|de vanzare|in vanzare|vanzare (?:masini|auto)|coches? (?:de segunda|en venta)|cotxes? (?:de segona|en venda)|te koop|zu verkaufen|annonces?|bilar|begagnad)/.test(messageFold);
+    const individualVehicleSearch=(vehicleIntent||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)\b/.test(messageFold);
     const supportedLanguages = Object.keys(POCKET_LANGUAGE_NAMES);
     const requestedLanguage = typeof data.language === "string" ? data.language.trim().toLowerCase().split(/[-_]/)[0] : "ro";
     const lang = supportedLanguages.includes(requestedLanguage) ? requestedLanguage : "ro";
@@ -8782,7 +8784,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       evaCreativeIntent({module:data.module||'assistant',message}):{requested:false};
     const creativeWithoutResearch=creativeIntent.requested&&!creativeIntent.factual;
     const sourceBackedNewsRequested=!voluntaryTelegramLink&&!recipeInstruction&&!eventResearchIntent&&requiresLiveNewsRetrieval(message);
-    const shouldSearchWebRaw = sourceBackedNewsRequested || voluntaryTelegramLink?.mode==="verify_user_claim" || data.search_web === true || (!dialogueOnlyIntent && dialogueIntent.kind!=="reformat_previous" && !stableCapitalNoSearch && !evergreenSalaryExplanation && !obviouslyNonResearch && !capabilityQuestion && (substantiveRequest || recipeInstruction || practicalAssistanceIntent) && (recipeInstruction || practicalAssistanceIntent || explicitLookup || ["article_collection","briefing","analysis"].includes(classifyNewsRequest(message).mode) || (!taskInsteadOfResearch && !recipeInstruction)));
+    const shouldSearchWebRaw = individualVehicleSearch || sourceBackedNewsRequested || voluntaryTelegramLink?.mode==="verify_user_claim" || data.search_web === true || (!dialogueOnlyIntent && dialogueIntent.kind!=="reformat_previous" && !stableCapitalNoSearch && !evergreenSalaryExplanation && !obviouslyNonResearch && !capabilityQuestion && (substantiveRequest || recipeInstruction || practicalAssistanceIntent) && (recipeInstruction || practicalAssistanceIntent || explicitLookup || ["article_collection","briefing","analysis"].includes(classifyNewsRequest(message).mode) || (!taskInsteadOfResearch && !recipeInstruction)));
     const shouldSearchWeb = data.search_web===true || (!creativeWithoutResearch && shouldSearchWebRaw);
     const priceResearch = /\b(?:price|prices|cost|costs|how much|£|€|\$|pret\w*|preturi|preț|prețuri|cat costa|cât costă|costa|costă|oferta|oferte)\b/i.test(normalizedResearchRequest);
     const legalResearch = /\b(?:law\w*|legal\w*|legislation|regulat\w*|statut\w*|tax\w*|fine|penalt\w*|codul\s+(?:muncii|rutier|civil|penal)|lege\w*|legi|legislati\w*|regulament\w*|impozit\w*|taxa|taxe|amend\w*|sanctiun\w*|drepturi|obligatii|licente|visa|viz\w*|immigration|imigra\w*)\b/i.test(normalizedResearchRequest);
@@ -8865,11 +8867,18 @@ async function handleBackendRequest(request, env, runtime={}) {
             .catch(error=>({status:"rejected",provider:"GDELT",error:String(error?.message||error).slice(0,140)})));
         }
       }
+      if(individualVehicleSearch&&env.EXA_API_KEY)providerTasks.push((async()=>{
+        const started=Date.now();
+        const response=await fetch("https://api.exa.ai/search",{method:'POST',headers:{'Content-Type':'application/json','x-api-key':env.EXA_API_KEY},
+          body:JSON.stringify({query:searchQuery+' used cars for sale classified advertisements seller',type:'auto',numResults:15,contents:{highlights:true}}),signal:AbortSignal.timeout(8500)});
+        if(!response.ok)throw Error('HTTP '+response.status);
+        const payload=await response.json();return {provider:'Exa:VehicleClassifieds',elapsedMs:Date.now()-started,results:(Array.isArray(payload.results)?payload.results:[]).map(x=>({title:x.title||x.url,url:x.url,publishedDate:x.publishedDate||null,snippets:Array.isArray(x.highlights)?x.highlights.slice(0,3):[]}))};
+      })().then(value=>({status:'fulfilled',value,provider:value.provider})).catch(error=>({status:'rejected',provider:'Exa:VehicleClassifieds',error:String(error?.message||error).slice(0,140)})));
       if (env.EXA_API_KEY) providerTasks.push((async () => {
         const started = Date.now();
         const response = await fetch("https://api.exa.ai/search", {
           method:"POST", headers:{"Content-Type":"application/json","x-api-key":env.EXA_API_KEY},
-          body:JSON.stringify({query:newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.exaQuery:searchQuery,type:"auto",numResults:eventResearchIntent?15:newsIntent?12:recipeInstruction?10:6,
+          body:JSON.stringify({query:newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.exaQuery:searchQuery,type:"auto",numResults:eventResearchIntent?15:newsIntent?12:recipeInstruction?10:individualVehicleSearch?15:6,
             ...(newsIntent?{category:"news"}:{}),
             ...(newsIntent&&discoveryPublicationDay?{startPublishedDate:discoveryPublicationDay+"T00:00:00.000Z",endPublishedDate:discoveryPublicationDay+"T23:59:59.999Z"}:{}),
             contents:recipeInstruction?{highlights:true,text:{maxCharacters:12000}}:{highlights:true}}),
@@ -8951,9 +8960,9 @@ async function handleBackendRequest(request, env, runtime={}) {
           const started = Date.now();
           const u = new URL("https://api.search.brave.com/res/v1/web/search");
           u.searchParams.set("q",newsIntent?newsSearchQuery(message,languageHint):searchQuery);
-          u.searchParams.set("count",eventResearchIntent?15:newsIntent?12:recipeInstruction?Math.min(15,Math.max(8,culinaryRequest.count*4)):6);
+          u.searchParams.set("count",eventResearchIntent?15:newsIntent?12:recipeInstruction?Math.min(15,Math.max(8,culinaryRequest.count*4)):individualVehicleSearch?15:6);
           // Do not force the user's UI language on sources written in other languages.
-          if(!newsIntent||requestedSourceLanguages.length)u.searchParams.set("search_lang",languageHint);
+          if(!newsIntent||requestedSourceLanguages.length)u.searchParams.set("search_lang",individualVehicleSearch&&searchCountry==='GB'?'en':languageHint);
           u.searchParams.set("country",newsIntent?"ALL":searchCountry||"ALL");
           u.searchParams.set("safesearch","moderate");
           const response = await fetch(u.toString(),{headers:{"Accept":"application/json","X-Subscription-Token":env.BRAVE_API_KEY},signal:AbortSignal.timeout(eventResearchIntent?7000:8500)});
@@ -9001,7 +9010,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         .catch(error=>({status:"rejected",provider:"Brave:ReutersLinks",error:String(error?.message||error).slice(0,140)})));
       if (env.TAVILY_API_KEY) providerTasks.push((async () => {
         const started=Date.now();
-        const tavilyFetch=async query=>fetch("https://api.tavily.com/search",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+env.TAVILY_API_KEY},body:JSON.stringify({query,topic:"general",search_depth:eventResearchIntent?"basic":"advanced",max_results:eventResearchIntent?15:newsIntent?12:recipeInstruction?Math.min(15,Math.max(8,culinaryRequest.count*4)):6,include_answer:false,include_raw_content:false}),signal:AbortSignal.timeout(eventResearchIntent?7500:9000)});
+        const tavilyFetch=async query=>fetch("https://api.tavily.com/search",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+env.TAVILY_API_KEY},body:JSON.stringify({query,topic:"general",search_depth:eventResearchIntent?"basic":"advanced",max_results:eventResearchIntent?15:newsIntent?12:recipeInstruction?Math.min(15,Math.max(8,culinaryRequest.count*4)):individualVehicleSearch?15:6,include_answer:false,include_raw_content:false}),signal:AbortSignal.timeout(eventResearchIntent?7500:9000)});
         const tavilyParse=async response=>{
           if(!response.ok) throw new Error("HTTP "+response.status);
           const payload=await response.json(); const results=Array.isArray(payload.results)?payload.results:[];
@@ -9046,7 +9055,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           const queryLanguages=new Set(useful.map(x=>String(x.provider||"").match(/^Brave:(ar|fa|uk|ru|fr|de|en)$/)?.[1]).filter(Boolean));
           const multilingualPending=newsIntent&&requestedSourceLanguages.length>1&&requestedSourceLanguages.some(x=>!queryLanguages.has(x));
           const broadNewsReady=newsIntent&&newsDiscoveryPlan.broadWorld;
-          const enoughCoverage=recipeInstruction
+          const enoughCoverage=individualVehicleSearch?false:recipeInstruction
             ?resultCount>=Math.max(8,culinaryRequest.count*4)&&(publisherSearchEngines.size>=2||providerTasks.length===1)
             :!multilingualPending&&(broadNewsReady
             ? publisherSearchEngines.size>=2&&resultCount>=12
@@ -9057,7 +9066,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           }
           return value;
         }));
-        const maxSearchWaitMs=eventResearchIntent?7000:newsIntent?newsDiscoveryPlan.broadWorld?7200:6300:6000;
+        const maxSearchWaitMs=individualVehicleSearch?8500:eventResearchIntent?7000:newsIntent?newsDiscoveryPlan.broadWorld?7200:6300:6000;
         try{
           await Promise.race([Promise.all(tracked),ready,new Promise(resolve=>{deadlineTimer=setTimeout(resolve,maxSearchWaitMs)})]);
         }finally{
@@ -9131,11 +9140,11 @@ async function handleBackendRequest(request, env, runtime={}) {
           :remainingRanked;
         webSources=newsIntent
           ?selectNewsPublisherDiverseSources([...remainingRanked.slice(0,24),...gdeltLeads],{max:35,firstPassPerPublisher:3})
-           :[...recipeBalanced.slice(0,eventResearchIntent?40:recipeInstruction?20:10),...gdeltLeads]
-            .slice(0,eventResearchIntent?40:recipeInstruction?20:10);
+           :[...recipeBalanced.slice(0,eventResearchIntent?40:recipeInstruction?20:individualVehicleSearch?24:10),...gdeltLeads]
+            .slice(0,eventResearchIntent?40:recipeInstruction?20:individualVehicleSearch?24:10);
         // Fetch a small number of original pages for additional evidence. Redirects are not followed;
         // non-HTML pages and unavailable pages remain explicitly unverified.
-        await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):2).map(async source=>{
+        await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):individualVehicleSearch?12:2).map(async source=>{
           try{
             const opts={headers:{"Accept":"text/html,application/xhtml+xml,text/plain;q=0.9"},
               redirect:"manual",signal:AbortSignal.timeout(eventResearchIntent?2000:3000)};
@@ -9154,6 +9163,7 @@ async function handleBackendRequest(request, env, runtime={}) {
             const type=response.headers.get("content-type")||"";
             if(!response.ok||response.status>=300||!/(?:text\/html|application\/xhtml\+xml|text\/plain)/i.test(type)){source.pageFetchStatus="not_fetched";return;}
             let body=(await response.text()).slice(0,350000);
+            if(individualVehicleSearch&&/text\/html|xhtml/i.test(type))source.vehicleListings=extractVehicleListings(body,source.url);
             if(recipeInstruction&&/text\/html|xhtml/i.test(type)){
               source.publishedRecipes=extractPublishedRecipeSchema(body);
               source.recipeCoverage=inspectPublisherRecipeEvidence(body,{html:true});
@@ -9204,6 +9214,16 @@ async function handleBackendRequest(request, env, runtime={}) {
           freshnessSensitive,searchCountry:searchCountry||"ALL",searchLanguage};
         console.info("Pocket AI v98 web research",JSON.stringify({stage:"web_research_completed",status:webSearchStatus,...webSearchDiagnostics}));
       }
+    }
+    // Only directly fetched, individually attributable vehicle facts are
+    // rendered. Other locales retain the existing assistant route.
+    if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
+      const listings=matchingVehicleListings(originalMessage,webSources);
+      const reply=vehicleListingsReply(listings,lang);
+      return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
+        reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:'individual_page_schema',
+        sources:listings.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
+        web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
     }
     // News is presented as attributed article leads, never AI-invented headlines.
     // The list and its detail panel are deterministic; publication != claim verification.

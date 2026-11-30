@@ -31,26 +31,27 @@ async function systemFor(data){
  }finally{globalThis.fetch=originalFetch}
 }
 
-// 1. The PDF + vehicle request carries both instruction blocks, in every app
-// language (English sample).
+// Vehicle listings are now source-grounded and deterministic. With providers
+// off, the assistant must report that no individual offers could be verified;
+// the client still exposes its ordinary PDF export controls below.
 {
  const {body,system}=await systemFor({module:'assistant',language:'en',
   message:'Find BMW cars for sale in the UK with exact years and make me a PDF document.'});
- assert.equal(body.status,'success',JSON.stringify(body).slice(0,300));
- assert.ok(system.includes('PDF AND FILE DELIVERY'),'PDF delivery block present');
- assert.ok(system.includes("'Download .pdf' button"),'points to the export row button');
- assert.ok(system.includes('NEVER say you cannot create or send files'),'refusal explicitly forbidden');
- assert.ok(system.includes('VEHICLE AND PRODUCT LISTINGS'),'vehicle listings block present');
- assert.ok(system.includes('year of manufacture'),'year of manufacture required');
- assert.ok(system.includes('GBP'),'UK market currency is GBP');
- assert.ok(system.includes('never silently convert'),'no silent currency conversion');
- assert.ok(system.includes('mark every missing field as unknown'),'no invented listing data');
+ assert.equal(body.status,'success');
+ assert.match(body.reply,/could not verify individual listings/i);
+ assert.equal(body.vehicle_listing_count,0);
+ assert.equal(system,'','No generative model invents cars when evidence is absent');
 }
-// 2. Same blocks in a non-English/Romanian app language (Catalan sample).
 {
- const {system}=await systemFor({module:'assistant',language:'ca',
-  message:'Cerca cotxes BMW en venda al Regne Unit i fes-m\'en un fitxer PDF.'});
- assert.ok(system.includes('PDF AND FILE DELIVERY')&&system.includes('VEHICLE AND PRODUCT LISTINGS'),'delivery + listing blocks are language-independent');
+ const {body}=await systemFor({module:'assistant',language:'ca',
+  message:"Cerca cotxes BMW en venda al Regne Unit i fes-m'en un fitxer PDF."});
+ assert.match(body.reply,/No he pogut verificar/);
+}
+// Other PDF/document requests retain the model delivery policy.
+{
+ const {system}=await systemFor({module:'assistant',language:'en',message:'Write a short report about the history of mathematics and make me a PDF document.'});
+ assert.ok(system.includes('PDF AND FILE DELIVERY'));
+ assert.ok(system.includes("'Download .pdf' button"));
 }
 // 3. Document/vehicle requests widen the web evidence set (15/12 sources
 // instead of the default 8).

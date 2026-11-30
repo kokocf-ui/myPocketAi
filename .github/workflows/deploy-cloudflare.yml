@@ -155,6 +155,7 @@ jobs:
           node tests_44_language_localization_2026.mjs
           node tests_assistant_language_policy.mjs
           node tests_assistant_pdf_vehicle.mjs
+          node tests_vehicle_listing_evidence.mjs
           node tests_assistant_intent_guards.mjs
           node tests_news_contextual_translation.mjs
           node tests_avatar_lipsync_stop.mjs
@@ -258,6 +259,7 @@ jobs:
         run: |
           node --check backend.js
           node tests_assistant_understanding.mjs
+          node tests_vehicle_listing_evidence.mjs
           node tests_assistant_understanding_backend.mjs
           node tests_eva_identity_weather.mjs
           node tests_eva_weather_backend.mjs
@@ -283,6 +285,7 @@ jobs:
           node tests_serpapi_account_status.mjs
           node --check mixed_serpapi_discovery.mjs
           node tests_mixed_serpapi_discovery.mjs
+          node tests_mixed_ro_national_access.mjs
           node tests_mixed_air_ground_coexist.mjs
           node tests_serpapi_flight_pilot.mjs
           node tests_cloudflare_model_retirement.mjs

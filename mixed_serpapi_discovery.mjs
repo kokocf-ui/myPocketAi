@@ -212,12 +212,17 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
  // requested door time so an unreachable early service ranks last.
  const requestedDepartureLocal=domesticSameCountry&&originCountryCode==='RO'&&
   Number.isFinite(start)?localClockInZone(start,'Europe/Bucharest'):null;
- const days=departureAt?1:Math.max(1,Math.min(7,maxDays));
+ // Search the preferred date first, and reserve a query for the preceding
+ // date when it is not in the past. The existing provider quota remains fixed.
+ const dates=departureAt?[day(start),...(day(start-86400000)>=day(now)?[day(start-86400000)]:[])]:
+  Array.from({length:Math.max(1,Math.min(7,maxDays))},(_,i)=>day(start+i*86400000));
+ const days=dates.length;
  const maxQueries=Math.max(1,Math.min(12,Number(maxProviderQueries)||9));
  const datesChecked=[],all=[],seen=new Set();
  let lastStatus='no_candidates',queries=0,cachedProviderResponses=0,queryBudgetExhausted=false,airportQueryRejected=false;
  for(let offset=0;offset<days&&queries<maxQueries;offset++){
-  const outboundDate=day(start+offset*86400000);
+  const outboundDate=dates[offset];
+  const dayQueryLimit=departureAt&&offset===0&&days>1&&maxQueries>1?maxQueries-1:maxQueries;
   // One pooled query, then independently scan airports which the pooled
   // results may have suppressed. Direct flights from farther London airports
   // must have a fair chance without assuming an airport name in the source.
@@ -259,7 +264,7 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
   }
   let attempted=0,foundThisDay=0,providerDiagnostic=null;
   for(const request of requests){
-   if(queries>=maxQueries||controller.signal.aborted){queryBudgetExhausted=queries>=maxQueries;lastStatus=controller.signal.aborted?'search_timeout':lastStatus;break;}
+   if(queries>=dayQueryLimit||controller.signal.aborted){if(queries>=maxQueries)queryBudgetExhausted=true;lastStatus=controller.signal.aborted?'search_timeout':lastStatus;break;}
    queries++;attempted++;
    let result;
    try{
@@ -300,10 +305,10 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
     nonstop:q.stops===1
    })),
    ...(providerDiagnostic?{diagnostic:providerDiagnostic}:{})});
-  // The selected date is fixed; an undated request shows the first day with
-  // results, but compares all checked airport sources for that day.
+  // Undated searches stop on the first day with candidates; a selected date
+  // also checks the previous day within the same total free-query budget.
   if(!foundThisDay&&offset+1<days&&queries>=maxQueries)queryBudgetExhausted=true;
-  if(foundThisDay||!['candidate_results_only','provider_error'].includes(lastStatus))break;
+  if((!departureAt&&foundThisDay)||!['candidate_results_only','provider_error'].includes(lastStatus))break;
  }
  return {status:all.length?'candidate_results_only':lastStatus,
   candidates:rankMixedFlightCandidates(all,{max:20,airportCandidates,

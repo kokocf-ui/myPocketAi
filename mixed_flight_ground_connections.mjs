@@ -59,6 +59,8 @@ export const compactJourney=j=>{
    departureTime:l.departureTime,arrivalTime:l.arrivalTime,
    durationMinutes:metric(l.durationMinutes,10080),timingEstimated:l.timingEstimated===true,
    distanceMeters:metric(l.distanceMeters,2000000),
+   verified:l.verified===true,geometryAvailable:l.geometryAvailable===true&&Array.isArray(l.coordinates)&&l.coordinates.length>=2,
+   unverifiedConnection:l.unverifiedConnection===true,localScheduleEstimated:l.localScheduleEstimated===true,
    stopCount:transitStopCount(l),
    departurePoint:pointCoords(l.departurePoint),
    arrivalPoint:pointCoords(l.arrivalPoint??l.arrivalLatLon),
@@ -139,6 +141,7 @@ export async function connectCandidateFlightToGround(env,{
  const leg=flight.legs[0],lastLeg=flight.legs.at(-1),start=requestedAt&&validIso(requestedAt)?Date.parse(requestedAt):now;
  if(start<now-2*60000||start>now+60*86400000)
   return {status:'invalid_departure_date',completeDoorToDoor:false};
+ const earliestRequested=Math.max(now,start-(requestedAt?24*3600000:0));
  const controller=new AbortController(),signal=controller.signal;
  const cancel=()=>controller.abort();parentSignal?.addEventListener('abort',cancel,{once:true});
  if(parentSignal?.aborted)cancel();
@@ -166,7 +169,7 @@ export async function connectCandidateFlightToGround(env,{
  const flightArrival=localAirportInstant(lastLeg.endLocal,toZone.name,toZone.offsetSeconds);
  if(!flightDeparture||!flightArrival||Date.parse(flightArrival)<=Date.parse(flightDeparture)||
     Date.parse(flightArrival)-Date.parse(flightDeparture)>72*3600000||
-    Date.parse(flightDeparture)<start-120000){
+    Date.parse(flightDeparture)<earliestRequested-120000){
   return {status:'flight_time_incompatible',completeDoorToDoor:false};
  }
  // Boarding 90 minutes before an international flight, 55 before a domestic
@@ -178,14 +181,9 @@ export async function connectCandidateFlightToGround(env,{
  const departureMs=Date.parse(flightDeparture);
  const boardingCutoff=departureMs-checkInMinutes*60000;
  const egressAfter=Date.parse(flightArrival)+45*60000;
- // Pre-requested grace window: when the boarding deadline falls before the
- // requested door time (early-morning domestic service), ground access may
- // begin up to the check-in buffer earlier than requested instead of
- // discarding the flight outright; at least a 25-minute routing window must
- // remain, otherwise the flight stays genuinely unreachable.
- const accessEarliestMs=domesticRoTrip
-  ?Math.min(start,Math.max(now-120000,boardingCutoff-25*60000))
-  :start;
+ // The selected time is a preference: allow up to one day earlier at the
+ // door, never in the past, then enforce the actual boarding deadline.
+ const accessEarliestMs=earliestRequested;
  // The airport is an ordinary, geographically identified point. Use the
  // same domestic public-transport planner as a street-address search, at
  // departure times that can actually reach the pre-boarding deadline.
@@ -261,7 +259,10 @@ export async function connectCandidateFlightToGround(env,{
  // An itinerary containing an explicitly unverified stage is never 'complete'.
  const accessUnverified=Boolean(inbound?.legs?.some(l=>l.unverifiedConnection===true));
  const egressUnverified=Boolean(outbound?.legs?.some(l=>l.unverifiedConnection===true));
- const full=Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&airTransfersVerified&&
+ const accessWithinWindow=Boolean(inbound&&validIso(inbound.startDateTime)&&validIso(inbound.arrivalDateTime)&&
+  Date.parse(inbound.startDateTime)>=accessEarliestMs-120000&&Date.parse(inbound.arrivalDateTime)<=boardingCutoff&&
+  Date.parse(inbound.arrivalDateTime)>=Date.parse(inbound.startDateTime));
+ const full=Boolean(inbound&&outbound&&accessAnchored&&egressAnchored&&airTransfersVerified&&accessWithinWindow&&
   entry.status==='scheduled_connection_found'&&!accessUnverified&&!egressUnverified);
  const fare=flight.fareObserved&&Number.isFinite(Number(flight.fareObserved.amount))&&
   Number(flight.fareObserved.amount)>0?{

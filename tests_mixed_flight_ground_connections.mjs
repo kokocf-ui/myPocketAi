@@ -131,3 +131,15 @@ assert.equal(multi.egressSearch.status,'success');
 console.log('PASS connecting flights still search exact first/last airports; intermediate air transfer stays explicitly unverified');
 
 assert.deepEqual(compactJourney({legs:[{mode:'bus',stopCount:4},{mode:'bus',stopCount:'4'},{mode:'walking',stopCount:2}]}).legs.map(l=>l.stopCount),[4,null,null],'Keep only already validated stop counts in mixed journey details');
+// Preferred door time may be relaxed by up to one day, but the actual access
+// and check-in window still have to fit and may not start in the past.
+const overnightAccess={...access.journeys[0],startDateTime:'2026-11-19T22:00:00Z',arrivalDateTime:'2026-11-20T04:00:00Z',legs:[{...access.journeys[0].legs[0],departureTime:'2026-11-19T22:00:00Z'}]};
+let accessQueries=[];
+const overnight=await connectCandidateFlightToGround({}, {origin,destination,flight,requestedAt:'2026-11-20T08:00:00Z'},
+ {...mocks,planAccess:async(_e,_o,_t,_n,options)=>{accessQueries.push(options.departureAt);return {status:'success',journeys:[overnightAccess]}}});
+assert.equal(overnight.completeDoorToDoor,true,'A real previous-day connection before the preferred time is accepted');
+assert.ok(accessQueries.every(t=>Date.parse(t)>=Date.parse('2026-11-19T08:00:00Z')));
+const tooEarly={...overnightAccess,startDateTime:'2026-11-19T07:00:00Z'};
+const rejectedEarly=await connectCandidateFlightToGround({}, {origin,destination,flight,requestedAt:'2026-11-20T08:00:00Z'},
+ {...mocks,planAccess:async()=>({status:'success',journeys:[tooEarly]})});
+assert.equal(rejectedEarly.completeDoorToDoor,false,'Do not accept a route before the relaxed bound');

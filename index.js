@@ -1,3 +1,4 @@
+import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
 import {ROUTE_NAVIGATION_SCRIPT,ROUTE_NAVIGATION_STYLE} from './route_navigation_ui.mjs';
 import {TRANSIT_VIEWPORT_SCRIPT,TRANSIT_VIEWPORT_STYLE} from './transit_viewport_ui.mjs';
 import {MIXED_PROGRESS_CLIENT_SCRIPT} from './mixed_progress_stream.mjs';
@@ -137,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.154 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.155 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -146,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.154",
+  version: "1.0.155",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3875,7 +3876,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.154'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.155'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -21935,6 +21936,9 @@ function appendCompactMixedTransitCards(host,options){
   meta.textContent=clockSpan+'⏱ '+duration+' · '+fare;
   card.append(route,line,meta);
   const notes=[];
+  const preferred=Date.parse(state.lastTransitChoice?.transitDepartureAt||'');
+  if(Number.isFinite(preferred)&&Date.parse(journey.startDateTime||'')<preferred-120000)
+   notes.push(dialogText('Plecare mai devreme: ','Earlier departure: ')+transitDateLabel(journey.startDateTime,journey.time_zone)+' '+transitClock(journey.startDateTime,journey.time_zone));
   if(rank.fastestIndex===i)notes.push(ro?'⚡ Cea mai rapidă':'⚡ Fastest');
   if(rank.cheapestIndex===i)notes.push(ro?'💰 Cel mai mic tarif cunoscut':'💰 Lowest known fare');
   if(rank.cheapestKnownIndex===i)notes.push(ro?'💰 Cel mai mic dintre tarifele cunoscute':'💰 Lowest of priced options');
@@ -22184,6 +22188,11 @@ function feasibleTransitChoices(options){
  const requestedAt=state.lastTransitChoice?.transitDepartureAt||state.lastTransitResponse?.transit_departure_at;
  const requestedMs=requestedAt?Date.parse(requestedAt):null;
  return (Array.isArray(options)?options:[]).filter(journey=>{
+  if(journey.mixedAirGroundCandidate){
+   const start=Date.parse(journey.startDateTime||'');
+   const earliest=Number.isFinite(requestedMs)?Math.max(now,requestedMs-24*3600000):now;
+   return Number.isFinite(start)&&start>=earliest-120000;
+  }
   if(transitScheduleUncertain(journey))return true;
   const buffer=transitBoardingBuffer(journey);
   if(buffer){
@@ -22284,43 +22293,44 @@ function appendMixedTransitComparison(host,options){
 // One consistent Results screen for all Mixed Transport outcomes. Incomplete
 // flight/coach evidence is shown as a compact operator segment, NEVER as a
 // complete door-to-door itinerary or as the old separate flight screen.
+${mixedCompleteGroundJourney.toString()}
 function renderMixedUnifiedResults(data,choice){
  clearTransitOptionsViewport();
  state.mixedProgressDetail=false;
- const surfaceOptions=Array.isArray(data?.scheduled_surface_options)?data.scheduled_surface_options:[];
- const supplied=Array.isArray(data?.transit)?data.transit:[];
+ const origin=choice?.journeyOrigin||state.lastTransitChoice?.journeyOrigin;
+ const destination=choice?.transitDestination||state.lastTransitChoice?.transitDestination||data?.transit_destination_point;
+ const eligible=j=>mixedCompleteGroundJourney(j,origin,destination);
+ const surfaceOptions=(Array.isArray(data?.scheduled_surface_options)?data.scheduled_surface_options:[])
+  .filter(o=>o.completeDoorToDoor===true&&o.journey&&eligible(o.journey));
+ const supplied=(Array.isArray(data?.transit)?data.transit:[]).filter(eligible);
  const seenSurface=new Set(supplied.map(j=>j.openSurfaceCandidateId).filter(Boolean));
- // The strict door-connection policy is enforced in the backend response AND
- // here at render time: a progressive stream message sent before the final
- // filtered response must never resurrect unverified air variants (2026-11-29
- // retest: the flight cards still appeared). The flag arrives on every
- // streamed update, so the filter holds from the very first message.
- const flights=Array.isArray(data?.flight_candidates)?
-  (data?.strict_air_door_connection===true?
-   data.flight_candidates.filter(f=>f?.itinerary?.completeDoorToDoor===true):
-   data.flight_candidates):[];
- // Complete door-to-door air+ground itineraries join the unified top options;
- // the remaining incomplete candidates stay in the flights section below.
+ // The backend verifies both airport connections and timing. An airport POI
+ // still does not prove a particular terminal or an actual reservation.
+ const flights=(Array.isArray(data?.flight_candidates)?data.flight_candidates:[]).filter(f=>{
+  const it=f?.itinerary;if(it?.completeDoorToDoor!==true||!it.flight)return false;
+  const access=it.accessJourney,egress=it.egressJourney,departure=Date.parse(it.flight.departureTime||''),arrival=Date.parse(it.flight.arrivalTime||'');
+  return mixedCompleteGroundJourney(access,origin,it.airportFrom,{allowWalkOnly:true,toRadius:3800})&&
+   mixedCompleteGroundJourney(egress,it.airportTo,destination,{allowWalkOnly:true,fromRadius:3800})&&
+   Number.isFinite(departure)&&Number.isFinite(arrival)&&arrival>departure&&
+   Date.parse(access.legs.at(-1).arrivalTime)<=departure&&Date.parse(egress.legs[0].departureTime)>=arrival;
+ });
  const promotedAir=promoteCompleteMixedAirOptions(flights);
- const options=[...supplied,...surfaceOptions.filter(o=>o.completeDoorToDoor===true&&o.journey&&!seenSurface.has(o.id)).map(o=>o.journey),...promotedAir];
+ const options=[...supplied,...surfaceOptions.filter(o=>!seenSurface.has(o.id)).map(o=>o.journey),...promotedAir];
  data={...data,transit:options};
  state.lastTransitResponse=data;
- const providers=Array.isArray(data?.operator_options)?data.operator_options:[];
- const connections=Array.isArray(data?.ground_connections)?data.ground_connections:[];
- // 2026-11-29 device retest: before any variant exists the window must be
- // completely empty — only the pulsing wait word — instead of headers,
- // buttons and explanatory text around blank space.
- if(!options.length&&!providers.length&&!connections.length&&!surfaceOptions.length&&
-    (data?.mixed_search_pending===true||data?.mixed_search_incomplete===true)){
-  const host=$('moduleLayerBody');
-  if(!host)return;
-  clearTransitOptionsViewport();
-  const waitPulse=document.createElement('p');
-  waitPulse.className='mixed-search-progress transit-wait-pulse mixed-wait-word';
-  waitPulse.setAttribute('role','status');
-  waitPulse.textContent=dialogText('Caut…','Searching…');
-  host.append(waitPulse);
-  return;
+ // Operator pages, route-only legs and incomplete options are evidence, not a
+ // whole journey, so never put them in the options list.
+ const providers=[];
+ const connections=[];
+ // Never expose any interim options, even when this renderer is called by
+ // another entrypoint rather than the streaming search callback.
+ if(data?.mixed_search_pending===true||data?.mixed_search_incomplete===true){
+  const host=$('moduleLayerBody');if(!host)return;
+  clearTransitOptionsViewport();host.replaceChildren();
+  const status=document.createElement('p');status.className='mixed-search-progress';status.setAttribute('role','status');
+  if(data.mixed_search_pending===true){status.classList.add('transit-wait-pulse','mixed-wait-word');status.textContent=dialogText('Caut…','Searching…');}
+  else status.textContent=dialogText('Căutarea a fost întreruptă înainte de finalizare. Nu afișăm variante parțiale; încearcă din nou.','The search was interrupted before completion. Partial options are not shown; please try again.');
+  host.append(status);return;
  }
  renderTransitChoices(options);
  const host=$('moduleLayerBody');if(!host)return;
@@ -22344,15 +22354,15 @@ function renderMixedUnifiedResults(data,choice){
   const strictNote=document.createElement('p');
   strictNote.className='mixed-air-strict-note';
   strictNote.setAttribute('role','status');
-  strictNote.textContent=dialogText('Nu afișăm zborurile fără legătură verificată de la ușă (cu timpul de check-in inclus). Plecarea mai devreme de acasă — inclusiv cu o zi înainte, peste noapte — se planifică automat atunci când există o legătură reală.',
-   'Flights without a verified door connection (check-in time included) are not shown. An earlier departure from home — including the previous day, overnight — is planned automatically when a real connection exists.');
+  strictNote.textContent=dialogText('Nu afișăm zborurile fără legătură verificată de la ușă (cu timpul de check-in inclus). Căutarea poate include plecări mai devreme, chiar din ziua anterioară; acoperirea depinde de datele și limitele furnizorilor.',
+   'Flights without a verified door connection (check-in time included) are not shown. Search may include earlier departures, including the previous day; coverage depends on supplier data and limits.');
   host.append(strictNote);
  }
  // A still-pending empty screen returns above with only the pulsing wait
  // word; from here on at least one variant, operator or connection exists.
  // An operator-page result must not hide a failed/empty flight search.
  // Never translate source failure into the assertion that flights do not exist.
- if(data?.international_journey===true&&(!flights.length||data.flight_search_incomplete===true)){
+ if(data?.flight_search_status&&(!flights.length||data.flight_search_incomplete===true)){
   const status=String(data?.flight_search_status||'not_reported');
   const airNote=document.createElement('p');
   airNote.className='mixed-flight-search-disclosure';
@@ -22407,10 +22417,10 @@ function renderMixedUnifiedResults(data,choice){
    '💡 Suggestion: for segments without verified options, consider taxi or ridesharing (Bolt, Uber, Yango) alongside public transport. Informational only.');
   host.append(optionsRideHint);
  }
- if(surfaceOptions.length)appendMixedScheduledSurfaceCards(host,surfaceOptions,choice);
+ // Complete scheduled-surface journeys are already in options.
  // Passenger-requested presentation: flight alternatives sit in the SAME options
  // field, directly under the train/coach cards, not in a detached section below.
- if(flights.length)appendMixedAirCandidateCards(host,flights,choice);
+ // Complete air journeys are already in options.
  if(connections.length)appendMixedGroundConnectionCards(host,connections,choice);
  if(providers.length)appendMixedGroundOperatorCards(host,providers,choice);
  const nearby=data?.flight_airport_candidates;
@@ -22423,8 +22433,8 @@ function renderMixedUnifiedResults(data,choice){
    const row=document.createElement('p');row.style.cssText='font-size:13px;overflow-wrap:anywhere';
    row.textContent=label+': '+airports.map(a=>a.iata+(a.name?' — '+String(a.name).slice(0,100):'')).join('; ');group.append(row);
   }
-  const disclaimer=document.createElement('p');disclaimer.textContent=dialogText('Acestea sunt puncte de legătură, nu zboruri sau transferuri confirmate. Variantele aeriene primite sunt păstrate chiar dacă un transfer terestru nu poate fi verificat.',
-   'These are connection points, not confirmed flights or transfers. Returned flight options are retained even if a ground transfer cannot be verified.');group.append(disclaimer);host.append(group);
+  const disclaimer=document.createElement('p');disclaimer.textContent=dialogText('Acestea sunt puncte de legătură, nu zboruri sau transferuri confirmate. Terminalul și rezervarea trebuie verificate la operator.',
+   'These are connection points, not confirmed flights or transfers. Check the terminal and booking with the operator.');group.append(disclaimer);host.append(group);
  }
  if(!options.length&&!providers.length&&!connections.length&&!flights.length&&!surfaceOptions.length){
   const note=document.createElement('p');note.className='mixed-no-routes-note';
@@ -22693,7 +22703,7 @@ function promoteCompleteMixedAirOptions(flights){
    completeDoorToDoor:true,
    fareComplete:false,
    schedule_status:'provider_observed',
-   firstVehicleDepartureTime:flightLeg.departureTime,
+   firstVehicleDepartureTime:(it.accessJourney?.legs||[]).find(l=>!/^(?:walking|walk|foot|pedestrian)$/i.test(String(l.mode||'')))?.departureTime||flightLeg.departureTime,
    time_zone:it.accessJourney?.timeZone||it.egressJourney?.timeZone||null,
    provider:dialogText('Avion + transport local · etape precalculate',
     'Flight + local transport · precomputed legs'),
@@ -22779,7 +22789,7 @@ function renderTransitChoices(options,selectedIndex=null){
     if(chosen&&Number.isFinite(Date.parse(chosen))){
       const request=document.createElement('p');request.className='transit-selected-departure';
       request.style.cssText='font-size:14px;color:#d4eef4;margin:2px 0 6px';
-      request.textContent=dialogText('Plecări de la ora cerută: ','Departures from the requested time: ')+
+      request.textContent=dialogText('Ora preferată de plecare: ','Preferred departure time: ')+
        transitDateLabel(chosen,options?.[0]?.time_zone)+' '+
        transitClock(chosen,options?.[0]?.time_zone)+
        dialogText(' (ora locală)',' (local time)');

@@ -12,7 +12,8 @@ const deadlineMs=Date.parse('2026-12-04T03:50:00.000Z'); // 05:50 Europe/Buchare
 // The requested door time is flight-day morning; the overnight train leaves
 // the previous evening — EARLIER than the requested departure. The 2026-11-30
 // retest showed the old filter rejected exactly this connection.
-const earliestMs=Date.parse('2026-12-04T07:27:00.000Z');
+const preferredMs=Date.parse('2026-12-04T07:27:00.000Z');
+const earliestMs=preferredMs-24*3600000;
 
 const verifiedUrbanLeg=(from,to,departureTime,arrivalTime)=>({
  mode:'transit',from,to,departureTime,arrivalTime,
@@ -77,8 +78,15 @@ assert.ok(result.journey.legs.some(l=>l.mode==='train'),'the intercity train is 
 assert.ok(!result.journey.legs.some(l=>l.lineNames?.includes('R 4406')),'the same-day train arriving after check-in is rejected');
 // The earlier-departure contract: leaving home BEFORE the requested time —
 // here the previous evening — is accepted, never filtered out.
-assert.equal(Date.parse(result.journey.startDateTime)<earliestMs,true,
+assert.equal(Date.parse(result.journey.startDateTime)<preferredMs,true,
  'the composed door departure precedes the requested door time (earlier departure is the point)');
+
+// An access route before the caller's already relaxed bound is never accepted.
+{
+ const tooEarly=await composeNationalAirportGroundConnection({}, {door,airport,
+  earliestMs:Date.parse('2026-12-03T20:00:00Z'),deadlineMs,lang:'ro'},deps);
+ assert.equal(tooEarly.journey,null);
+}
 
 // Same-day-only data ⇒ no verified connection ⇒ the variant must be hidden.
 {
@@ -119,8 +127,7 @@ assert.equal(Date.parse(result.journey.startDateTime)<earliestMs,true,
  assert.match(backend,/composeNationalAirportGroundConnection/,'the national composer is wired');
  const index=readFileSync(new URL('./index.js',import.meta.url),'utf8');
  assert.match(index,/mixed-air-strict-note/,'the UI explains why incomplete flights are absent');
- assert.match(index,/data\?\.strict_air_door_connection===true\?\s*\n?\s*data\.flight_candidates\.filter/,
-  'the renderer re-applies the filter on every message');
+ assert.match(index,/it\?\.completeDoorToDoor!==true/,'renderer independently checks complete air connections');
 }
 console.log('PASS National RO airport access: overnight door connection, check-in deadline met, strict hiding');
 

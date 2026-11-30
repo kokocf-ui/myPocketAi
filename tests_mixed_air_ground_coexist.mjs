@@ -17,8 +17,8 @@ const start=frontend.indexOf('function renderMixedUnifiedResults(');
 const end=frontend.indexOf('function renderTransitChoices(',start);
 assert.ok(start>=0&&end>start);
 const unified=frontend.slice(start,end);
-assert.match(unified,/appendMixedGroundOperatorCards\(host,providers,choice\)/);
-assert.match(unified,/appendMixedAirCandidateCards\(host,flights,choice\)/);
+assert.match(unified,/const providers=\[\]/,'Operator-only options are not complete journeys');
+assert.match(unified,/promoteCompleteMixedAirOptions\(flights\)/,'Only complete air journeys join the results');
 assert.ok(!unified.includes('moduleStatus('),
  'Never switch back to the old status/flight-only modal');
 assert.ok(frontend.includes('function appendCompactMixedTransitCards('),

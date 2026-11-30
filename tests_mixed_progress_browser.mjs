@@ -45,7 +45,8 @@ try{
   await body.locator('.module-search-status').waitFor();
   assert.equal(await body.locator('.mixed-unverified-candidate').count(),0,'No intermediate cards while HTTP search is running');
   finish();await page.evaluate(()=>window.__progress.task);
-  assert.equal(await body.locator('.mixed-unverified-candidate').count(),2,'Results appear only after the final event');
+  assert.equal(await body.locator('.mixed-unverified-candidate').count(),0,'Operator-only evidence is not a complete journey');
+  assert.equal(await body.locator('.mixed-no-routes-note').count(),1,'The final empty search is disclosed');
 
   await page.evaluate(()=>window.__progress.start());
   const finishLate=await nextPending();

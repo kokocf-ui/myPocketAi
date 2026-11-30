@@ -68,9 +68,8 @@ export async function composeNationalAirportGroundConnection(env,{
  door,airport,earliestMs,deadlineMs,lang='ro',maxCandidates=4
 }={},deps={}){
  if(!point(door)||!point(airport))return {status:'points_unavailable',journey:null};
- // The requested door time no longer bounds the window: an earlier — even
- // previous-evening — departure is the contract. Only a check-in deadline
- // already in the past is genuinely unsearchable.
+ // The caller supplies the already relaxed earliest time. Never begin
+ // before that bound, or before now, and always respect the check-in deadline.
  if(!Number.isFinite(deadlineMs)||deadlineMs<=(Number.isFinite(deps.now)?deps.now:Date.now()))
   return {status:'window_invalid',journey:null};
  const fetchImpl=deps.fetchImpl||fetch;
@@ -98,12 +97,13 @@ export async function composeNationalAirportGroundConnection(env,{
  // home EARLIER than requested — even the previous evening — so the only
  // hard constraints are "not in the past" and "at the airport by check-in".
  const nowMs=Number.isFinite(deps.now)?deps.now:Date.now();
+ const earliest=Math.max(nowMs-120000,Number.isFinite(earliestMs)?earliestMs:nowMs-120000);
  for(const result of searches){
   if(result.status!=='fulfilled')continue;
   for(const journey of Array.isArray(result.value?.journeys)?result.value.journeys:[]){
    const arrival=Date.parse(journey?.arrivalDateTime),departure=Date.parse(journey?.startDateTime);
    if(!Number.isFinite(arrival)||!Number.isFinite(departure))continue;
-   if(arrival>deadlineMs||departure<nowMs-2*60000)continue;
+   if(arrival>deadlineMs||departure<earliest)continue;
    const key=fold(journey.startDateTime)+'|'+fold(journey.arrivalDateTime);
    if(seen.has(key))continue;
    seen.add(key);candidates.push(journey);
@@ -126,7 +126,7 @@ export async function composeNationalAirportGroundConnection(env,{
   // start as early as "now" — the earlier-departure contract never anchors
   // it to the requested door time.
   const pre=await urbanConnect(env,door,boardingPt,{
-   departureAt:new Date(nowMs).toISOString(),
+   departureAt:new Date(earliest).toISOString(),
    latestArrival:new Date(intercityDeparture-5*60000).toISOString(),lang,fetchImpl});
   if(!strictlyVerified(verifiedLegs(pre)))continue;
   // Arrival stop → airport, verified urban planning only.
@@ -148,7 +148,7 @@ export async function composeNationalAirportGroundConnection(env,{
   const startDateTime=legs[0]?.departureTime||journey.startDateTime;
   const arrivalDateTime=legs.at(-1)?.arrivalTime||journey.arrivalDateTime;
   const durationMinutes=Math.round((Date.parse(arrivalDateTime)-Date.parse(startDateTime))/60000);
-  if(!(durationMinutes>=15&&durationMinutes<=48*60))continue;
+  if(!(durationMinutes>=15&&durationMinutes<=48*60)||Date.parse(startDateTime)<earliest||Date.parse(arrivalDateTime)>deadlineMs)continue;
   return {status:'scheduled_connection_found',journey:{
    startDateTime,arrivalDateTime,durationMinutes,legs,
    time_zone:'Europe/Bucharest',
