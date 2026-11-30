@@ -39,7 +39,8 @@ try{
  });
  const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'domcontentloaded'});
- await page.waitForFunction(()=>window.__translationTest&&typeof pocketEngineBoot==='function');
+ try{await page.waitForFunction(()=>window.__translationTest&&typeof pocketEngineBoot==='function',null,{timeout:10000})}
+ catch(e){console.error('Startup diagnostics:',JSON.stringify({errors,readyState:await page.evaluate(()=>document.readyState),hook:await page.evaluate(()=>typeof window.__translationTest),engine:await page.evaluate(()=>typeof pocketEngineBoot)}));throw e}
  await page.evaluate(()=>window.__translationTest.init());
  await page.waitForFunction(()=>document.getElementById('test-ui-label')?.textContent==='Traduït Place details',null,{timeout:45000});
  assert.equal(await page.evaluate(()=>window.__translationTest.status()),'Motor de traducció actiu');
