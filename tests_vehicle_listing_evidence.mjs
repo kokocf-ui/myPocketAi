@@ -175,3 +175,21 @@ console.log('PASS exact reported vîndute wording: evidence gate, no generative 
  }finally{globalThis.fetch=old}
 }
 console.log('PASS one-hop vehicle discovery: distinct source-backed detail page, inclusive range and robots');
+
+// When other providers are unavailable the existing single Tavily request
+// uses the targeted English vehicle query; no extra provider call is made.
+{
+ const old=globalThis.fetch,queries=[];
+ globalThis.fetch=async(input,opts)=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.tavily.com/search'){queries.push(JSON.parse(opts.body).query);return Response.json({results:[]})}
+  throw Error('Unexpected call '+u);
+ };
+ try{
+  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:hyphen})}),{TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
+  const data=await response.json();assert.equal(data.vehicle_listing_count,0);
+  assert.deepEqual(queries,[vehicleDiscoveryQuery(hyphen)]);
+  assert.match(queries[0],/bmw 5 Series 2012 2015 used car for sale.*UK/i);
+ }finally{globalThis.fetch=old}
+}
+console.log('PASS Tavily-only search uses one targeted market-language query');
