@@ -155,7 +155,7 @@ function requestedYearRange(q){
 // interior year as a discovery hint, not a replacement for inclusive matching.
 export function vehicleTavilyQuery(request){
  const q=normalize(request),years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0])))];
- if(years.length===2&&requestedYearRange(q))return vehicleDiscoveryQuery(request,{yearOverride:Math.floor((Math.min(...years)+Math.max(...years))/2)});
+ if(years.length===2&&requestedYearRange(q))return vehicleDiscoveryQuery(request,{yearOverride:Math.floor((Math.min(...years)+Math.max(...years))/2)}).replace('used car for sale classified advertisement','used car for sale dealer');
  return vehicleDiscoveryQuery(request);
 }
 // Use the existing two Exa calls more effectively for two distinct years.

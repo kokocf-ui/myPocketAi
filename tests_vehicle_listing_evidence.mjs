@@ -189,7 +189,7 @@ console.log('PASS one-hop vehicle discovery: distinct source-backed detail page,
   const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:hyphen})}),{TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
   const data=await response.json();assert.equal(data.vehicle_listing_count,0);
   assert.deepEqual(queries,[vehicleTavilyQuery(hyphen)]);
-  assert.match(queries[0],/bmw 5 Series 2013 used car for sale.*UK/i);
+  assert.match(queries[0],/bmw 5 Series 2013 used car for sale dealer.*UK/i);
  }finally{globalThis.fetch=old}
 }
 console.log('PASS Tavily-only search uses one targeted market-language query');
@@ -251,7 +251,7 @@ console.log('PASS visible individual vehicle specifications with duplicate and p
 
 {
  const q='Caută BMW seria 5, fabricație 2012-2017, de vânzare în UK, prezintă-le într-un tabel pdf';
- assert.equal(vehicleTavilyQuery(q),'bmw 5 Series 2014 used car for sale classified advertisement UK');
+ assert.equal(vehicleTavilyQuery(q),'bmw 5 Series 2014 used car for sale dealer UK');
  const all=[2012,2013,2014,2015,2016,2017].map(y=>source('range'+y,y,10000));
  assert.deepEqual(matchingVehicleListings(q,all.map(x=>({vehicleListings:extractVehicleListings(x.html,x.url)}))).map(x=>x.year),[2012,2013,2014,2015,2016,2017]);
  const discrete='BMW seria 5 de vânzare în UK 2012 și 2017';
