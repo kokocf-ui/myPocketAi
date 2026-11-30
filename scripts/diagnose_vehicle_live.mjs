@@ -6,5 +6,7 @@ const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/chat',{
  body:JSON.stringify({module:'assistant',language:'ro',history:[],message:'BMW seria 5 fabricație 2012-2015, de vânzare în UK, livrează o listă pdf'})
 });
 const d=await r.json();
-console.log(JSON.stringify({status:r.status,version:d.version,count:d.vehicle_listing_count,search:d.web_search_status,diagnostics:d.web_search_diagnostics,reply:d.reply},null,2));
+const summary={status:r.status,version:d.version,count:d.vehicle_listing_count,search:d.web_search_status,diagnostics:d.web_search_diagnostics};
+console.log('::notice title=Vehicle backend diagnostic::'+JSON.stringify(summary).replace(/%/g,'%25').replace(/\r/g,'%0D').replace(/\n/g,'%0A'));
+console.log(JSON.stringify(summary,null,2));
 if(!r.ok||typeof d.vehicle_listing_count!=='number')process.exitCode=1;

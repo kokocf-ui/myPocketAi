@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleEmptySearchDetails} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
 const source=(id,year,price,overrides={})=>{
  const url=`https://classified.example/cars/${id}`;
  const data={'@type':'Car',name:`BMW 5 Series 520d ${year}`,brand:{name:'BMW'},model:'520d',url,productionDate:String(year),mileageFromOdometer:{value:85000,unitText:'miles'},fuelType:'Diesel',vehicleTransmission:'Automatic',offers:{'@type':'Offer',price,priceCurrency:'GBP',seller:{name:'Example seller',telephone:'+44 1234 567890',email:'sales@example.test',address:{streetAddress:'12 Test Road',addressLocality:'Leeds',postalCode:'LS1 1AA',addressCountry:'GB'}}},...overrides};
@@ -144,3 +144,34 @@ console.log('PASS exact two-year Worker search: two bounded discovery calls, sou
  }finally{globalThis.fetch=old}
 }
 console.log('PASS exact reported vîndute wording: evidence gate, no generative approximation');
+
+// Search engines often return category pages. Follow at most one same-origin
+// link level and require fresh individual structured evidence, never snippets.
+{
+ const category='https://classified.example/used-cars/bmw/5-series';
+ const child='https://classified.example/used-cars/bmw/5-series/2014-bmw-5-series-520d-abc';
+ const blocked='https://classified.example/used-cars/bmw/5-series/2015-bmw-5-series-520d-blocked';
+ const unrelated='https://elsewhere.example/2014-bmw-5-series-520d';
+ const html=`<a href="${child}">BMW</a><a href="${child}">again</a><a href="${blocked}">blocked</a><a href="${unrelated}">external</a><a href="/used-cars/bmw/5-series/2018-bmw-5-series-520d-xyz">outside range</a><a href="/used-cars/bmw/5-series/2014-bmw-5-series-manual">manual</a>`;
+ const request='Caută BMW seria 5, fabricație 2012-2015 vîndute în UK, și afiseaza-mi o lista pdf';
+ const links=vehicleDetailLinks(html,category,request);
+ assert.deepEqual(links.map(x=>x.url),[child,blocked]);
+ const old=globalThis.fetch;let reads=0,searches=0;
+ const record={'@type':'Vehicle',url:child,name:'2014 BMW 5 Series 520d',vehicleModelDate:'2014',offers:{'@type':'Offer',url:child,price:7995,priceCurrency:'GBP',seller:{name:'Example Cars',address:{addressCountry:'GB'}}}};
+ globalThis.fetch=async(input)=>{
+  const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search'){searches++;return Response.json({results:[{url:category,title:'BMW 5 Series cars for sale',highlights:['BMW 5 Series']} ]})}
+  if(u==='https://classified.example/robots.txt')return new Response('User-agent: *\nDisallow: /used-cars/bmw/5-series/2015-bmw-5-series-520d-blocked');
+  if(u===category)return new Response(html,{headers:{'content-type':'text/html'}});
+  if(u===child){reads++;return new Response(`<script type="application/ld+json">${JSON.stringify(record)}</script>`,{headers:{'content-type':'text/html'}})}
+  throw Error('Must not crawl disallowed, cross-origin, out-of-range or manual page: '+u);
+ };
+ try{
+  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
+  const data=await response.json();assert.equal(data.vehicle_listing_count,1,JSON.stringify(data));
+  assert.equal(searches,2);assert.equal(reads,1);assert.equal(data.web_search_diagnostics.vehicleDetailAttempted,1);
+  assert.match(data.reply,/GBP 7995/);assert.match(data.reply,/Nespecificat \(an model 2014\)/);assert.match(data.reply,/Example Cars/);
+  assert.ok(data.reply.includes(child));assert.ok(!data.reply.includes(blocked));
+ }finally{globalThis.fetch=old}
+}
+console.log('PASS one-hop vehicle discovery: distinct source-backed detail page, inclusive range and robots');

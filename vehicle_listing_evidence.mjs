@@ -39,6 +39,35 @@ export function extractVehicleListings(html,sourceUrl){
  }
  return found;
 }
+// Discover candidate detail pages from a fetched publisher page. Links are
+// hints only, never offer evidence. Only same-origin HTTPS links with a
+// year-bearing descriptive leaf are considered; every child is rechecked
+// against robots and parsed independently. No recursive crawling.
+export function vehicleDetailLinks(html,sourceUrl,request){
+ let base;try{base=new URL(sourceUrl);if(base.protocol!=='https:')return []}catch{return []}
+ const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));
+ const brand=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'].find(b=>new RegExp('\\b'+b+'\\b').test(q));
+ if(!brand||!years.length)return [];
+ const found=new Map();
+ for(const m of String(html||'').slice(0,350000).matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>/gi)){
+  let u;try{u=new URL(m[1].replace(/&amp;/g,'&'),base)}catch{continue}
+  if(u.protocol!=='https:'||u.origin!==base.origin||u.username||u.password||u.hash||u.search)continue;
+  const leaf=u.pathname.split('/').filter(Boolean).at(-1)||'';
+  if(leaf.length<12||!/[a-z]/i.test(leaf))continue;
+  const y=leaf.match(/(?:^|[-_])((?:19|20)\d{2})(?:[-_]|$)/);if(!y)continue;
+  const n=Number(y[1]),range=requestedYearRange(q);
+  if(years.length>=2&&(range?(n<Math.min(...years)||n>Math.max(...years)):!years.includes(n)))continue;
+  if(years.length===1&&n!==years[0])continue;
+  const path=normalize(u.pathname.replace(/[-_]/g,' '));
+  if(!new RegExp('\\b'+brand+'\\b').test(path)||u.href===base.href)continue;
+  const score=vehicleLeadScore(request,{url:u.href,title:leaf.replace(/[-_]/g,' '),snippets:[]});
+  if(score<0)continue;
+  found.set(u.href,{url:u.href,title:leaf.replace(/[-_]/g,' '),snippets:[],providers:['publisher-link'],score});
+  if(found.size>=40)break;
+ }
+ return [...found.values()].sort((a,b)=>b.score-a.score);
+}
+
 // Keep the original provider query as a second path; this targeted query uses
 // the market's language and never claims the search covers the whole market.
 export function vehicleDiscoveryQuery(request,{yearOverride=null}={}){

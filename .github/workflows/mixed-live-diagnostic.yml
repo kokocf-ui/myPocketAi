@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       inspect_vehicle_example:
-        description: Read-only public listing structure, no flight or search API
+        description: One public listing structure and one live vehicle search; no transport
         required: false
         default: false
         type: boolean

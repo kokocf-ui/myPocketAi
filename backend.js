@@ -1,6 +1,6 @@
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleLeadScore} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
@@ -1362,7 +1362,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v192";
+    const API_VERSION = "v193";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9171,7 +9171,10 @@ async function handleBackendRequest(request, env, runtime={}) {
             const type=response.headers.get("content-type")||"";
             if(!response.ok||response.status>=300||!/(?:text\/html|application\/xhtml\+xml|text\/plain)/i.test(type)){source.pageFetchStatus="not_fetched";return;}
             let body=(await response.text()).slice(0,350000);
-            if(individualVehicleSearch&&/text\/html|xhtml/i.test(type))source.vehicleListings=extractVehicleListings(body,source.url);
+            if(individualVehicleSearch&&/text\/html|xhtml/i.test(type)){
+              source.vehicleListings=extractVehicleListings(body,source.url);
+              if(!source.vehicleListings.length)source.detailCandidates=vehicleDetailLinks(body,source.url,originalMessage);
+            }
             if(individualCommerceSearch&&/text\/html|xhtml/i.test(type))source.commerceOffers=extractSourcedCommerceOffers(body,source.url);
             if(recipeInstruction&&/text\/html|xhtml/i.test(type)){
               source.publishedRecipes=extractPublishedRecipeSchema(body);
@@ -9186,6 +9189,27 @@ async function handleBackendRequest(request, env, runtime={}) {
             source.pageEvidence=source.recipeCoverage?.excerpt||body.slice(excerptStart,excerptStart+(recipeInstruction?9000:6500));
           }catch{source.pageFetchStatus="fetch_failed";}
         }));
+        // One bounded level from accessible category pages to individual
+        // listings. Only same-origin links are eligible, with robots checked
+        // independently and redirects refused. A link is never evidence itself.
+        let vehicleDetailAttempted=0,vehicleDetailFetched=0;
+        if(individualVehicleSearch){
+          const known=new Set(webSources.map(x=>x.url));
+          const candidates=webSources.flatMap(x=>x.detailCandidates||[]).sort((a,b)=>b.score-a.score)
+            .filter(x=>{if(known.has(x.url))return false;known.add(x.url);return true}).slice(0,8);
+          const childResults=await Promise.all(candidates.map(async source=>{
+            if(!safeSourceUrl(source.url)||!await vehicleRobots(source.url))return null;
+            vehicleDetailAttempted++;
+            try{
+              const response=await fetch(source.url,{headers:{'Accept':'text/html,application/xhtml+xml','User-Agent':'PocketAIBot'},redirect:'manual',signal:AbortSignal.timeout(3000)});
+              if(!response.ok||response.status>=300||!/text\/html|xhtml/i.test(response.headers.get('content-type')||''))return null;
+              const body=(await response.text()).slice(0,350000);vehicleDetailFetched++;
+              const listings=extractVehicleListings(body,source.url);
+              return {url:source.url,title:source.title,snippets:[],providers:source.providers,pageFetchStatus:'fetched',vehicleListings:listings};
+            }catch{return null}
+          }));
+          webSources.push(...childResults.filter(Boolean));
+        }
         // Exa may extract a recipe publisher's page even when a site blocks
         // direct HTML fetch. Keep this source provenance distinct from "fetched".
         if(recipeInstruction)for(const source of webSources){
@@ -9218,7 +9242,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           const published=webSources.filter(x=>x.publishedRecipes?.length).slice(0,4).map(x=>'Publisher '+x.title+' ('+x.url+')\\n'+JSON.stringify(x.publishedRecipes.slice(0,3))).join('\\n\\n');
           webSearchContext+='\\n\\nPUBLISHER RECIPE INGREDIENTS AND STEP-BY-STEP INSTRUCTIONS (source factual data; rephrase naturally without changing their meaning):\\n'+published;
         }
-        webSearchDiagnostics={research_elapsed_ms:Date.now()-researchStartedAt,max_search_wait_ms:maxSearchWaitMs,pendingProviderCount,providers:providerDiagnostics,rawResultCount:candidates.length,uniqueUrlCount:byUrl.size,duplicateCount:candidates.length-byUrl.size,sourceCount:webSources.length,pagesFetched:webSources.filter(x=>x.pageFetchStatus==="fetched").length,providerExtractedRecipePages:webSources.filter(x=>x.pageFetchStatus==="provider_extracted").length,corroboratedSourceCount:webSources.filter(x=>x.providers.length>1).length,
+        webSearchDiagnostics={research_elapsed_ms:Date.now()-researchStartedAt,max_search_wait_ms:maxSearchWaitMs,pendingProviderCount,providers:providerDiagnostics,rawResultCount:candidates.length,uniqueUrlCount:byUrl.size,duplicateCount:candidates.length-byUrl.size,sourceCount:webSources.length,pagesFetched:webSources.filter(x=>x.pageFetchStatus==="fetched").length,providerExtractedRecipePages:webSources.filter(x=>x.pageFetchStatus==="provider_extracted").length,corroboratedSourceCount:webSources.filter(x=>x.providers.length>1).length,...(individualVehicleSearch?{vehicleDetailAttempted,vehicleDetailFetched}:{}),
           ...(newsIntent?{...describeNewsPublishers(webSources),broad_news_query:newsDiscoveryPlan.broadWorld,licensed_wire_access:false}:{}),
           freshnessSensitive,searchCountry:searchCountry||"ALL",searchLanguage};
         console.info("Pocket AI v98 web research",JSON.stringify({stage:"web_research_completed",status:webSearchStatus,...webSearchDiagnostics}));
