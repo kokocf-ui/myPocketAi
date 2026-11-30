@@ -3,7 +3,7 @@
 if(!process.argv.includes('--allow-network')){console.log('Not run without --allow-network');process.exit(0)}
 const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/chat',{
  method:'POST',headers:{'content-type':'application/json'},signal:AbortSignal.timeout(60000),
- body:JSON.stringify({module:'assistant',language:'ro',history:[],vehicle_diagnostic:true,message:'BMW seria 5 de vânzare în UK, cu an de fabricație între 2012 și 2017, prezintă-le într-un tabel pdf'})
+ body:JSON.stringify({module:'assistant',language:'ro',history:[],vehicle_diagnostic:true,message:'Caută BMW seria 5, fabricație 2012-2017, de vânzare în UK, prezintă-le într-un tabel pdf'})
 });
 const d=await r.json();
 const rows=String(d.reply||'').split('\n').filter(x=>/^\|/.test(x)).map(x=>x.split('|'));

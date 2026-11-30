@@ -4,6 +4,11 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      inspect_exact_vehicle:
+        description: 'One exact reported vehicle search; no property or transport probes'
+        required: false
+        default: false
+        type: boolean
       inspect_property_and_vehicle:
         description: 'One vehicle search and two public property pages; no transport'
         required: false
@@ -82,7 +87,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true
+    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -247,4 +252,15 @@ jobs:
       - name: Inspect public property pages with robots checks
         run: node scripts/diagnose_property_publisher.mjs --allow-network
       - name: One explicit reported vehicle search only
+        run: node scripts/diagnose_vehicle_live.mjs --allow-network
+
+  exact-vehicle-diagnostic:
+    if: inputs.inspect_exact_vehicle == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: One exact reported vehicle search (no transport probes)
         run: node scripts/diagnose_vehicle_live.mjs --allow-network
