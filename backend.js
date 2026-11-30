@@ -1362,7 +1362,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v194";
+    const API_VERSION = "v195";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -9153,7 +9153,10 @@ async function handleBackendRequest(request, env, runtime={}) {
         const vehicleRobots=(individualVehicleSearch||individualCommerceSearch)?createVehicleRobotsChecker():null;
         await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):(individualVehicleSearch||individualCommerceSearch)?12:2).map(async source=>{
           try{
-            if((individualVehicleSearch||individualCommerceSearch)&&((individualVehicleSearch?vehicleLeadScore(originalMessage,source)<0:!sourcedCommerceRelevant(originalMessage,source))||!await vehicleRobots(source.url))){source.pageFetchStatus="robots_or_irrelevant";return;}
+            if(individualVehicleSearch||individualCommerceSearch){
+              if(individualVehicleSearch?vehicleLeadScore(originalMessage,source)<0:!sourcedCommerceRelevant(originalMessage,source)){source.pageFetchStatus="irrelevant";return;}
+              if(!await vehicleRobots(source.url)){source.pageFetchStatus="robots_denied_or_unavailable";return;}
+            }
             const opts={headers:{"Accept":"text/html,application/xhtml+xml,text/plain;q=0.9",...((individualVehicleSearch||individualCommerceSearch)?{"User-Agent":"PocketAIBot"}:{})},
               redirect:"manual",signal:AbortSignal.timeout(eventResearchIntent?2000:3000)};
             let response=await fetch(source.url,opts);
@@ -9257,6 +9260,7 @@ async function handleBackendRequest(request, env, runtime={}) {
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
+        ...(data.vehicle_diagnostic===true?{vehicle_diagnostic:webSources.slice(0,24).map(x=>({host:(()=>{try{return new URL(x.url).hostname}catch{return ''}})(),status:x.pageFetchStatus||'not_attempted',structured:(x.vehicleListings||[]).length,candidates:(x.detailCandidates||[]).length}))}:{}),
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
     }
     if(individualCommerceSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){

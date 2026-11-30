@@ -3,10 +3,10 @@
 if(!process.argv.includes('--allow-network')){console.log('Not run without --allow-network');process.exit(0)}
 const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/chat',{
  method:'POST',headers:{'content-type':'application/json'},signal:AbortSignal.timeout(60000),
- body:JSON.stringify({module:'assistant',language:'ro',history:[],message:'BMW seria 5 fabricație 2012-2015, de vânzare în UK, livrează o listă pdf'})
+ body:JSON.stringify({module:'assistant',language:'ro',history:[],vehicle_diagnostic:true,message:'BMW seria 5 fabricație 2012-2015, de vânzare în UK, livrează o listă pdf'})
 });
 const d=await r.json();
-const summary={status:r.status,version:d.version,count:d.vehicle_listing_count,search:d.web_search_status,diagnostics:d.web_search_diagnostics};
+const summary={status:r.status,version:d.version,count:d.vehicle_listing_count,search:d.web_search_status,diagnostics:d.web_search_diagnostics,leads:d.vehicle_diagnostic};
 console.log('::notice title=Vehicle backend diagnostic::'+JSON.stringify(summary).replace(/%/g,'%25').replace(/\r/g,'%0D').replace(/\n/g,'%0A'));
 console.log(JSON.stringify(summary,null,2));
 if(!r.ok||typeof d.vehicle_listing_count!=='number')process.exitCode=1;

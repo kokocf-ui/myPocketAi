@@ -167,9 +167,9 @@ console.log('PASS exact reported vîndute wording: evidence gate, no generative 
   throw Error('Must not crawl disallowed, cross-origin, out-of-range or manual page: '+u);
  };
  try{
-  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
+  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request,vehicle_diagnostic:true})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
   const data=await response.json();assert.equal(data.vehicle_listing_count,1,JSON.stringify(data));
-  assert.equal(searches,2);assert.equal(reads,1);assert.equal(data.web_search_diagnostics.vehicleDetailAttempted,1);
+  assert.equal(searches,2);assert.equal(reads,1);assert.equal(data.web_search_diagnostics.vehicleDetailAttempted,1);assert.ok(data.vehicle_diagnostic.some(x=>x.host==='classified.example'&&x.candidates===2));
   assert.match(data.reply,/GBP 7995/);assert.match(data.reply,/Nespecificat \(an model 2014\)/);assert.match(data.reply,/Example Cars/);
   assert.ok(data.reply.includes(child));assert.ok(!data.reply.includes(blocked));
  }finally{globalThis.fetch=old}
