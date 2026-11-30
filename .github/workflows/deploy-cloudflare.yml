@@ -345,6 +345,14 @@ jobs:
             fi
             if [ "$attempt" -eq 1 ]; then sleep 15; else sleep 45; fi
           done
+      - name: Verify same-origin UI translation and Catalan Eva LIVE
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        run: |
+          if ! node scripts/smoke_translation_live.mjs > "$RUNNER_TEMP/translation-live.log" 2>&1; then
+            tail -15 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::error::/'
+            exit 1
+          fi
+          tail -3 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::notice::/'
       - name: Verify progressive mixed protocol through existing frontend (no provider query)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
         run: node scripts/smoke_mixed_progress_protocol.mjs --allow-network
