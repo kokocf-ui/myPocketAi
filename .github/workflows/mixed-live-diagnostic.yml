@@ -14,6 +14,11 @@ on:
         required: false
         default: false
         type: boolean
+      inspect_germany_vehicle:
+        description: 'One German vehicle search against deployed backend; no transport probes'
+        required: false
+        default: false
+        type: boolean
       inspect_property_and_vehicle:
         description: 'One vehicle search and two public property pages; no transport'
         required: false
@@ -92,7 +97,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true
+    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -278,6 +283,20 @@ jobs:
         run: node scripts/diagnose_pistontraders_live.mjs --allow-network
       - name: Four reported BMW variants against deployed backend (may use search quota, no transport)
         run: node scripts/diagnose_vehicle_live.mjs --allow-network --four-variants
+
+  germany-vehicle-diagnostic:
+    if: inputs.inspect_germany_vehicle == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: One German BMW query against deployed backend (no transport)
+        run: node scripts/diagnose_vehicle_germany.mjs --allow-network
 
   dealer-schema-diagnostic:
     if: inputs.inspect_dealer_schema == true
