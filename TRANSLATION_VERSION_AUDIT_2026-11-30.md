@@ -25,3 +25,9 @@ Catalogul de texte statice pentru scanare este generat automat din sursele UI (`
 Aceasta este o etapă, nu dovada traducerii întregii aplicații: texte asamblate dinamic, atribute, conținut extern și încrederea în contextul exercițiilor necesită acoperire și teste suplimentare; disponibilitatea AI și a rețelei rămâne necesară pentru traducerile necached. Catalogul static este o măsură de confidențialitate, dar nu acoperă arbitrar orice text. Testul de browser real este inclus în CI și nu a fost rulat încă local; pe dispozitiv și pe backendul live nu a fost verificat. Publicarea automată a previzualizării APK este dezactivată până la verificarea cap-coadă.
 
 Test suplimentar: `tests_education_study_packs.mjs` eșuează la limita istorică de 7.100.000 bytes pentru HTML; același test eșuează identic pe snapshot-ul nealterat `8cde4a9`. HTML-ul curent are 7.590.449 bytes, sub limita preview de 8.000.000 bytes, dar reducerea cerută de test rămâne nerezolvată.
+
+## Verificare CI — snapshot 2e7c9af
+
+- [Build Android și browser #46399814130](https://github.com/kokocf-ui/myPocketAi/actions/runs/46399814130) a trecut: teste de UI în Chromium, inclusiv o etichetă tradusă prin răspuns AI simulat și excluderea conversației, teste mobile de transport/Educație, build și verificare certificat APK semnat. Testul de browser simulează API-ul, nu verifică serviciul live.
+- Artefactul CI semnat a fost creat; publicarea automată este dezactivată, deci nu s-a lansat un APK drept remediere finală. Backendul nu a fost deployat de acest workflow; testul pe WebView/dispozitiv și răspunsul real la conversație rămân neefectuate.
+- Catalogul automat protejează datele prin filtrarea după surse statice și nu acoperă încă toate construcțiile dinamice, atributele și datele externe. Nu se revendică localizare completă a aplicației.
