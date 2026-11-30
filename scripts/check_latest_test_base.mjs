@@ -5,6 +5,10 @@ import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {appendFileSync} from 'node:fs';
 
+// Minimum backend source known to have been published. This is a floor, not
+// live discovery: update it after every later deploy and recheck the remote.
+export const PUBLISHED_BACKEND_FLOOR='4adc1349cb61cf0a79f14ee2f4d2e0135bc3985b';
+
 export function latestTestRelease(releases){
  const eligible=releases.filter(r=>r.prerelease&&!r.draft&&/^education-test-\d+$/.test(r.tag_name||'')&&
    Array.isArray(r.assets)&&r.assets.some(a=>a.name==='myPocketAI-signed-education-test.apk'));
@@ -26,6 +30,9 @@ export function checkLatestTestBase({repo,head,api}){
  const release=latestTestRelease(api(`repos/${repo}/releases?per_page=100`));
  const comparison=api(`repos/${repo}/compare/${release.sha}...${head}`);
  assertReleaseAncestor(release,head,comparison);
+ const backend=api(`repos/${repo}/compare/${PUBLISHED_BACKEND_FLOOR}...${head}`);
+ if(!['ahead','identical'].includes(backend?.status)||backend.behind_by!==0)
+  throw Error(`Candidate ${head} does not include the recorded published backend floor ${PUBLISHED_BACKEND_FLOOR}; compare current deployments before publishing.`);
  return release;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
@@ -33,6 +40,6 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const release=checkLatestTestBase({repo:process.env.GITHUB_REPOSITORY,head:process.env.GITHUB_SHA,
    api:path=>JSON.parse(execFileSync('gh',['api',path],{encoding:'utf8'}))});
   if(process.env.GITHUB_ENV)appendFileSync(process.env.GITHUB_ENV,`POCKET_PREVIOUS_TEST_TAG=${release.tag}\nPOCKET_PREVIOUS_TEST_SHA=${release.sha}\n`);
-  console.log(`Provenance OK: ${process.env.GITHUB_SHA} includes ${release.tag} source ${release.sha}`);
+  console.log(`Provenance OK: ${process.env.GITHUB_SHA} includes ${release.tag} source ${release.sha} and recorded backend floor ${PUBLISHED_BACKEND_FLOOR}. Compare this floor with the latest live deployment; it is not automatically updated.`);
  }catch(e){console.error('Provenance check failed:',e.message);process.exitCode=1;}
 }
