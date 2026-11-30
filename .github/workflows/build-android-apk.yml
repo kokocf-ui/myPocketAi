@@ -157,6 +157,7 @@ jobs:
           node tests_android_ui_preview.mjs
           node tests_frontend_boot_syntax.mjs
           node tests_vehicle_listing_evidence.mjs
+          node tests_pistontraders_vehicle_source.mjs
           node tests_sourced_commerce_listings.mjs
           node tests_listing_price_constraint.mjs
           node tests_property_listing_evidence.mjs
