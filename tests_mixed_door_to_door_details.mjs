@@ -11,7 +11,7 @@ const walk=compactJourney({time_zone:'Europe/London',durationMinutes:90,
   departurePoint:{lat:51.48,lon:0.31},
   arrivalPoint:{lat:51.875,lon:-0.368},
   durationMinutes:45,distanceMeters:null,lineNames:['c2c'],
-  operator:'c2c',towards:'London'}]});
+  operator:'c2c',towards:'London',stopCount:4}]});
 assert.equal(walk.timeZone,'Europe/London');
 assert.equal(walk.legs[0].durationMinutes,8);
 assert.equal(walk.legs[0].distanceMeters,620);
@@ -19,6 +19,7 @@ assert.equal(walk.legs[0].departureZone,'Europe/London');
 assert.equal(walk.legs[1].distanceMeters,null);
 assert.equal(walk.legs[1].lineNames[0],'c2c');
 assert.equal(walk.legs[1].towards,'London');
+assert.equal(walk.legs[1].stopCount,4);
 assert.equal(compactJourney({legs:[{mode:'walking',distanceMeters:-10}]}).legs[0].distanceMeters,null);
 
 const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
@@ -46,8 +47,8 @@ let requests=0;
 const forbiddenFetch=async()=>{requests++;throw Error('Selection must not make a request')};
 const mkName=name=>{const a=new Element('a');a.textContent=name;return a};
 const resolve=new Function('document','state','fetch','dialogText',
- 'mixedOperatorName','transitModeName','appendTransportTicketAction',snippet+';return resolveMixedFlightGroundOptions;')(
- document,state,forbiddenFetch,(ro,en)=>ro,mkName,x=>x,()=>{});
+ 'mixedOperatorName','transitModeName','appendTransportTicketAction','appendTransitStopCount',snippet+';return resolveMixedFlightGroundOptions;')(
+ document,state,forbiddenFetch,(ro,en)=>ro,mkName,x=>x,()=>{},(el,leg)=>{const n=new Element('div');n.textContent=leg.stopCount==null?'Număr necunoscut':leg.stopCount+' opriri';el.append(n)});
 const source={label:'Mill Lane, Grays',latitude:51.48,longitude:0.30};
 const target={label:'Strada Nufărului 1, Oradea',latitude:47.06,longitude:21.95};
 const choice={journeyOrigin:source,transitDestination:target,
@@ -83,6 +84,7 @@ assert.ok(stages.some(e=>e.className.includes('mixed-stage-walk')&&
 assert.ok(stages.some(e=>e.className.includes('mixed-stage-walk')&&
  e.children.some(c=>String(c.textContent).includes('500 m'))),
  'Last walking distance must appear on the next screen');
+assert.ok(stages.some(e=>e.children.some(c=>c.textContent==='4 opriri')),'Known count survives in the air+ground detail timeline');
 assert.ok(stages.some(e=>e.className.includes('mixed-stage-flight')),
  'Flight must appear between ground legs');
 assert.ok(!stages.some(e=>e.children.some(c=>String(c.textContent).includes('UTC'))),

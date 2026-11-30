@@ -17,7 +17,8 @@ window.__progress={
 html=html.replace('function extraFunGames(){',hook+'\nfunction extraFunGames(){');
 const coach={operator:'FlixBus',mode:'coach',from:'London',to:'Oradea',url:'https://www.flixbus.co.uk/bus-routes/london-oradea'};
 const rail={operator:'Fixture Rail',mode:'train',from:'London',to:'Oradea',url:'https://www.bahn.de/fixture'};
-const pending=[];let requests=0;
+const pending=[];let requests=0,readyWaiter=null;
+const nextPending=()=>pending.length?Promise.resolve(pending.shift()):new Promise(resolve=>{readyWaiter=resolve});
 const server=createServer((req,res)=>{
  if(req.method!=='POST'){res.setHeader('Content-Type','text/html;charset=utf-8');res.end(html);return}
  requests++;let text='';req.on('data',chunk=>text+=chunk);req.on('end',()=>{
@@ -26,7 +27,8 @@ const server=createServer((req,res)=>{
   res.flushHeaders();
   const first={status:'success',reply:'Partial',operator_options:[coach],flight_search_status:'disabled'};
   res.write(JSON.stringify({type:'progress',data:first})+'\n');
-  pending.push(()=>res.end(JSON.stringify({type:'result',status:200,data:{...first,reply:'Complete',operator_options:[coach,rail]}})+'\n'));
+  const finish=()=>res.end(JSON.stringify({type:'result',status:200,data:{...first,reply:'Complete',operator_options:[coach,rail]}})+'\n');
+  if(readyWaiter){const resolve=readyWaiter;readyWaiter=null;resolve(finish)}else pending.push(finish);
  });
 });
 await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
@@ -39,27 +41,22 @@ try{
   await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');
   await page.evaluate(()=>window.__progress.start());
   const body=page.locator('#moduleLayerBody');
-  await body.locator('.mixed-unverified-candidate').waitFor();
-  assert.match(await body.locator('.mixed-search-progress').innerText(),/Căutarea continuă/);
-  assert.equal(await body.locator('.mixed-unverified-candidate').count(),1,'First card is usable while the HTTP response is unfinished');
-  await body.locator('.mixed-unverified-candidate').tap();
-  assert.equal(await body.locator('.mixed-operator-changes-disclosure').count(),1);
-  pending.shift()();
-  await page.evaluate(()=>window.__progress.task);
-  assert.equal(await body.locator('.mixed-operator-changes-disclosure').count(),1,'Final response must not close a selected detail');
-  await body.getByRole('button',{name:'← Înapoi la variante',exact:true}).tap();
-  assert.equal(await body.locator('.mixed-unverified-candidate').count(),2,'Back opens the newest complete alternatives');
-  assert.equal(await body.locator('.mixed-search-progress').count(),0);
+  const finish=await nextPending();
+  await body.locator('.module-search-status').waitFor();
+  assert.equal(await body.locator('.mixed-unverified-candidate').count(),0,'No intermediate cards while HTTP search is running');
+  finish();await page.evaluate(()=>window.__progress.task);
+  assert.equal(await body.locator('.mixed-unverified-candidate').count(),2,'Results appear only after the final event');
 
   await page.evaluate(()=>window.__progress.start());
-  await body.locator('.mixed-unverified-candidate').waitFor();
+  const finishLate=await nextPending();
+  await body.locator('.module-search-status').waitFor();
   await page.evaluate(()=>window.__progress.back());
   await body.locator('.transport-departure-datetime').waitFor();
-  pending.shift()();await page.evaluate(()=>window.__progress.task);
+  finishLate();await page.evaluate(()=>window.__progress.task);
   assert.equal(await body.locator('.transport-departure-datetime').count(),1,'Late final chunks cannot replace the calendar after Back');
   assert.equal(await body.locator('.mixed-unverified-candidate').count(),0);
   assert.deepEqual(errors,[]);await page.close();
  }
  assert.equal(requests,6,'Exactly one POST per search; no polling/retries');
- console.log('PASS real streamed HTTP browser 360/393/430: early selectable options, detail preserved, Back gets new options, cancellation ignores late chunks, no query replay');
+ console.log('PASS real streamed HTTP browser 360/393/430: wait until final, cancellation ignores late chunks, no query replay');
 }finally{for(const end of pending)end();await browser.close();await new Promise(ok=>server.close(ok))}

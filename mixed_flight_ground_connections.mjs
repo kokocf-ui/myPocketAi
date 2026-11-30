@@ -1,5 +1,6 @@
 import {beforeTransitAbort} from './transit_deadline.mjs';
 import {transportTicketUrl} from './transport_ticket_links.mjs';
+import {transitStopCount} from './transit_stop_counts.mjs';
 // Initial-search air+ground connector for a provider-observed flight option.
 // It re-discovers airports from real geography, resolves IANA time zones,
 // then asks already-authorized ground timetable planners on BOTH sides.
@@ -58,6 +59,7 @@ export const compactJourney=j=>{
    departureTime:l.departureTime,arrivalTime:l.arrivalTime,
    durationMinutes:metric(l.durationMinutes,10080),timingEstimated:l.timingEstimated===true,
    distanceMeters:metric(l.distanceMeters,2000000),
+   stopCount:transitStopCount(l),
    departurePoint:pointCoords(l.departurePoint),
    arrivalPoint:pointCoords(l.arrivalPoint??l.arrivalLatLon),
    departureZone:String(l.departureZone||timeZone||'').slice(0,80)||null,

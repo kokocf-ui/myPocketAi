@@ -71,3 +71,14 @@ test('local GTFS retains a bus-only alternative alongside faster trams',()=>{
  assert.ok(journeys.some(j=>j.legs.every(l=>l.mode==='bus')));
  assert.ok(journeys.some(j=>j.legs.some(l=>l.mode==='tram')));
 });
+test('GTFS counts actual ordered calls including alighting, not sequence arithmetic',()=>{
+ const trip={...feed,trips:[{trip_id:'T',route_id:'T1',service_id:'WEEK'}],stop_times:[
+  {trip_id:'T',stop_id:'A',stop_sequence:10,arrival_time:'10:10:00',departure_time:'10:10:00'},
+  {trip_id:'T',stop_id:'B',stop_sequence:30,arrival_time:'10:18:00',departure_time:'10:19:00'},
+  {trip_id:'T',stop_id:'C',stop_sequence:70,arrival_time:'10:27:00',departure_time:'10:27:00'}]};
+ const r=plan(trip,a,c,{date:'2026-11-12',afterHHMM:'10:00',maxStraightLineMeters:150});
+ assert.equal(r.journeys[0].legs[0].stopCount,2,'30 and 70 are order values; there are two calls, not 60');
+ const broken=structuredClone(trip);broken.stop_times[1].arrival_time='';
+ const incomplete=plan(broken,a,c,{date:'2026-11-12',afterHHMM:'10:00',maxStraightLineMeters:150});
+ assert.equal(incomplete.journeys[0].legs[0].stopCount,null,'Never claim an exact count when an intermediate record cannot be parsed');
+});

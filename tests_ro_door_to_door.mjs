@@ -658,6 +658,7 @@ import {parseBiloStopLabel,resolveRomanianIntercityStop,enrichRomanianDoorToDoor
     'Oradea long urban transfer uses OTL Tram 3R instead of a 5+ km walk');
   assert.deepEqual(enrichedOsm[0].legs[1].lineNames,['3R']);
   assert.equal(enrichedOsm[0].legs[1].localScheduleEstimated,true);
+  assert.equal(enrichedOsm[0].legs[1].stopCount,null,'OSM topology is not a complete dated trip stop list');
   assert.notEqual(enrichedOsm[0].route_only,true,'Scheduled intercity journey must keep Navigare enabled');
 }
 
@@ -714,6 +715,7 @@ console.log('PASS Romanian intercity door-to-door composition, Bilo deduplicatio
   assert.equal(stranded.length,1);
   const legs=stranded[0].legs;
   assert.equal(legs[0].unverifiedConnection===true,true,'access end must carry an explicit unverified stage');
+  assert.equal(stranded[0].boarding_stop?.label,'Oradea · Gara Centrală','Unverified origin placeholder is not a boarding stop');
   assert.equal(legs.at(-1).unverifiedConnection===true,true,'arrival end must carry an explicit unverified stage');
   assert.equal(legs[0].to,'Oradea · Gara Centrală','unverified access stage ends at the boarding stop');
   assert.equal(legs.at(-1).from,'Cluj-Napoca · Autogara Beta','unverified egress stage starts at the alighting stop');

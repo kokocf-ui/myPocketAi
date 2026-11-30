@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {connectCandidateFlightToGround,localAirportInstant} from './mixed_flight_ground_connections.mjs';
+import {connectCandidateFlightToGround,localAirportInstant,compactJourney} from './mixed_flight_ground_connections.mjs';
 const now=Date.parse('2026-11-18T00:10:00Z');
 const origin={latitude:51.48,longitude:0.30,label:'Mill Lane, Grays'};
 const destination={latitude:47.06,longitude:21.95,label:'Strada Nufărului 1, Oradea'};
@@ -129,3 +129,5 @@ assert.equal(multi.airTransferStatus,'intermediate_air_transfer_unverified');
 assert.ok(multi.accessSearch.attemptedAt.length>0);
 assert.equal(multi.egressSearch.status,'success');
 console.log('PASS connecting flights still search exact first/last airports; intermediate air transfer stays explicitly unverified');
+
+assert.deepEqual(compactJourney({legs:[{mode:'bus',stopCount:4},{mode:'bus',stopCount:'4'},{mode:'walking',stopCount:2}]}).legs.map(l=>l.stopCount),[4,null,null],'Keep only already validated stop counts in mixed journey details');

@@ -21,6 +21,7 @@ const selection=between('async function selectTransitJourney(options,index){','f
 assert.match(selection,/if\(directMap\)\{[\s\S]*void openTransitJourneyMap\(selected\)/,'Public selection immediately opens the map/details shell');
 assert.match(selection,/openTransitJourneyMap\(selected\);[\s\S]*const verifyAccess=async/,'The map shell precedes walking/GPS verification');
 assert.match(selection,/selected\.error=message;selected\.timeUnverified=true;journey\.accessWalkVerified=walkVerified;updateDetails\(\)/,'Walking failure preserves selected itinerary and its details');
+assert.match(selection,/journey\.legs\?\.\[0\]\?\.unverifiedConnection===true[\s\S]*?selected\.timeUnverified=true;updateDetails\(\);return/,'An unverified door stage must not trigger a synthetic zero-distance walk to itself');
 const map=between('async function openTransitJourneyMap(selected,resume=null){','async function selectTransitJourney(options,index){');
 for(const str of ['transitCoordinate','transitStreetPath','loadRouteMapLibrary','transit-full-journey-map',
  'walkRoutes','📌','fitBounds','transit-full-journey-details']){

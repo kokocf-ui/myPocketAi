@@ -895,7 +895,9 @@ async function planOsmUrbanTransitSegment(env,fromPt,toPt,{
           mode:s.mode,
           lineNames:[s.ref],
           stops:[],
-          stopCount:s.stopCount,
+          // The OSM relation may omit, duplicate or interleave stop/platform
+          // members; it is not a dated complete trip stop list.
+          stopCount:null,
           from:s.aPt.label,
           to:s.bPt.label,
           departurePoint:{lat:s.aPt.latitude,lon:s.aPt.longitude,latitude:s.aPt.latitude,longitude:s.aPt.longitude,label:s.aPt.label},
@@ -1496,7 +1498,7 @@ export async function enrichRomanianDoorToDoorJourneys(env,journeys,{
     const hasCoords=allLegs.some(l=>validPoint(l.departurePoint)||validPoint(l.arrivalPoint||l.arrivalLatLon));
     if(!hasCoords)return journey;
 
-    const firstVehicle=allLegs.find(l=>!/^(?:walking|walk|foot|pedestrian)$/i.test(String(l.mode||'')))||firstLeg;
+    const firstVehicle=allLegs.find(l=>l.unverifiedConnection!==true&&!/^(?:walking|walk|foot|pedestrian)$/i.test(String(l.mode||'')))||firstLeg;
     const fvPt=toLatLon(firstVehicle?.departurePoint);
     const startDateTime=allLegs[0]?.departureTime||journey.startDateTime;
     const arrivalDateTime=allLegs.at(-1)?.arrivalTime||journey.arrivalDateTime;
