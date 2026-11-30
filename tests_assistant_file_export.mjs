@@ -8,8 +8,8 @@ assert.match(src,/function assistantFileExportRow\(text,request\)/,'the file exp
 assert.match(src,/PocketAndroidAttachmentExport\?\.postMessage/,'Android saves through the SAF document-picker bridge');
 assert.match(src,/pocket-attachment-export/,'the bridge result event is awaited');
 assert.match(src,/URL\.createObjectURL\(blob\)/,'browsers fall back to a plain download link');
-assert.match(src,/if\(role==='assistant'&&!isError\)\{const fileRow=assistantFileExportRow\(String\(text\),options\.fileRequest\);if\(fileRow\)el\.append\(fileRow\)\}/,
- 'assistant bubbles receive the download row automatically');
+assert.match(src,/const fileActions=assistantFileExportRow\(String\(text\),fileRequest\);if\(fileActions\)/,
+ 'file actions are created inside the full-answer reader');
 assert.match(src,/mypocketai-raspuns-'\+stamp/,'download names are dated and user-facing');
 assert.match(src,/⬇ Descarcă \.txt/,'a .txt action is offered (keeps Romanian diacritics)');
 assert.match(src,/⬇ Descarcă \.pdf/,'a .pdf action is offered');
@@ -66,7 +66,7 @@ assert.match(src,/⬇ Descarcă \.pdf/,'a .pdf action is offered');
  const window={};
  const document={createElement(){return {style:{},children:[],append(...n){this.children.push(...n)},addEventListener(){},setAttribute(){}}}};
  const pdfStub=t=>new class{constructor(){this.type='application/pdf';this.parts=['%PDF-1.4\nstub']}}();
- const body=new Function('document','dialogText','setStatus','state','buildPdfBlob','window',code+'\nreturn assistantFileExportRow;')(document,dialogText,()=>{},state,pdfStub,window);
+ const body=new Function('document','dialogText','setStatus','state','buildPdfBlob','window','assistantListingText',code+'\nreturn assistantFileExportRow;')(document,dialogText,()=>{},state,pdfStub,window,t=>t);
  state.messages=[{role:'user',text:'Poți să-mi faci un fișier txt cu lista de materiale?'}];
  const row=body('- amorsă\n- lavabil');
  assert.equal(row?.children.length,1);assert.match(row.children[0].textContent,/txt/);

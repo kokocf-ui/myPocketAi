@@ -11,7 +11,7 @@ window.__vehicleExportTest={
  start(){
   state.language='ro';pocketRevealMainApp();showView('assistant');
   state.messages=[{role:'user',text:'Caută BMW seria 5, fabricație 2012-2015 vîndute în UK și afișează-mi o listă pdf'}];
-  addBubble('| An | Model | Preț | Anunț |\n| --- | --- | --- | --- |\n| 2012 | BMW 5 Series | GBP 4000 | https://classified.example/one |','assistant');
+  addBubble('| An | Model | Preț | Kilometraj | Vânzător | Telefon | Email | Anunț |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Nespecificat (an în anunț, fabricație neconfirmată 2012) | Used 2012 BMW 5 Series for sale | GBP 4000 | 120,000 mi | Example Motors | 01234567890 | Nespecificat | https://classified.example/one |\n| Nespecificat | Used 2014 BMW 5 Series for sale | GBP 5000 | Nespecificat | Dealer Two | Nespecificat | Nespecificat | https://classified.example/two |','assistant');
  }
 };`;
 html=html.replace('function extraFunGames(){',hook+'\nfunction extraFunGames(){');
@@ -33,7 +33,17 @@ try{
   }};
   window.__vehicleExportTest.start();
  });
- const row=page.locator('.assistant-file-export').last();
+ await page.locator('.answer-reader-open').last().waitFor();
+ assert.equal(await page.locator('.bubble .assistant-file-export').count(),0,'download is not in chat');
+ assert.match(await page.locator('.bubble.assistant .bubble-text').last().innerText(),/2 rezultate/);
+ await page.locator('.answer-reader-open').last().tap();
+ assert.equal(await page.locator('.answer-reader .assistant-listing-card').count(),2);
+ assert.equal(await page.locator('.answer-reader .assistant-listing-card').first().locator('h3').innerText(),'2012 BMW 5 Series');
+ assert.match(await page.locator('.assistant-listing-card').first().innerText(),/120,000 mi/);
+ assert.doesNotMatch(await page.locator('.assistant-listing-card').first().innerText(),/Nespecificat|for sale/);
+ assert.equal(await page.locator('.assistant-listing-card').first().locator('a').getAttribute('href'),'https://classified.example/one');
+ assert.ok(await page.locator('.answer-reader-body').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'cards fit without horizontal scrolling');
+ const row=page.locator('.answer-reader .assistant-file-export');
  assert.equal(await row.locator('button').count(),1);
  await row.getByText('⬇ Descarcă .pdf').tap();await page.waitForFunction(()=>window.__exported.length===1&&window.__library.length===1);
  await page.waitForFunction(()=>window.pocketEduPrintResult===null);
@@ -41,11 +51,12 @@ try{
  assert.equal(files[0].mime,'application/pdf');
  const pdf=Buffer.from(files[0].base64,'base64').toString('latin1');
  assert.ok(pdf.startsWith('%PDF-1.4'));assert.match(pdf,/\/Type \/Page \/Parent 2 0 R[^\n]*\/F1 5 0 R[^\n]*\/Contents 3 0 R >>/);
- assert.ok(pdf.includes('https://classified.example/one'));
+ assert.ok(pdf.includes('https://classified.example/one'));assert.ok(pdf.includes('120,000 mi'));assert.ok(!pdf.includes('| --- |'));
  const saved=await page.evaluate(()=>window.__library[0]);assert.equal(saved.mode,'save');assert.deepEqual(saved.figures,[]);
  assert.ok(saved.text.includes('https://classified.example/one'));
+ await page.locator('.answer-reader-close').tap();
  await page.evaluate(()=>window.__vehicleExportTest.openDocs());
  await page.locator('.my-documents-open').getByText('Raspuns_Eva.pdf').waitFor();
  assert.deepEqual(errors,[]);
- await page.close();console.log('PASS real mobile browser: exact vehicle request displays TXT/PDF and sends source-backed content to simulated Android export and My Documents bridges');
+ await page.close();console.log('PASS real mobile browser: exact vehicle request displays compact cards and requested PDF and sends source-backed content to simulated Android export and My Documents bridges');
 }finally{await browser.close();await new Promise(ok=>server.close(ok))}

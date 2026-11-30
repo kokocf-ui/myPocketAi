@@ -21,6 +21,37 @@ function pistonHeadsSellerContact(html,url,sellerName){
  const location=locationItem?.match(/<span\b[^>]*>([^<]{2,160})<\/span>/i)?.[1]?.trim()||'';
  return {phone:phones.length===1?phones[0]:'',location,country:/,\s*(?:United Kingdom|UK)$/i.test(location)?'GB':''};
 }
+// Enrich the schema title with the visible caption on the same individual advert.
+function pistonHeadsCaption(html,url,brand,advertisedYear){
+ let u;try{u=new URL(url)}catch{return ''}
+ if(u.hostname!=='www.pistonheads.com'||!/^\/buy\/listing\/\d+\/?$/.test(u.pathname)||!brand)return '';
+ const prefix=String(html||'').slice(0,350000);
+ const blocks=[...prefix.matchAll(/<div\b[^>]*class=["'][^"']*VehicleDetailsPage_headingsAndPriceWrapper__[^"']*["'][^>]*>([\s\S]{0,5000}?)<\/div>/gi)];
+ if(blocks.length!==1)return '';
+ const captions=[...blocks[0][1].matchAll(/<h2\b[^>]*class=["'][^"']*VehicleDetailsPage_headlineCaption__[^"']*["'][^>]*>([^<]{3,200})<\/h2>/gi)];
+ if(captions.length!==1)return '';
+ const caption=text(captions[0][1]);
+ if(!normalize(caption).startsWith(normalize(brand)+' ')||/[&<>]/.test(caption))return '';
+ return (advertisedYear?advertisedYear+' ':'')+caption;
+}
+// Facts from the individual advertisement's visible specification overview.
+// Constrained to known fields and this publisher's listing path; no snippets.
+function pistonHeadsSpecs(html,url){
+ let u;try{u=new URL(url)}catch{return {}}
+ if(u.hostname!=='www.pistonheads.com'||!/^\/buy\/listing\/\d+\/?$/.test(u.pathname))return {};
+ const dl=String(html||'').slice(0,350000).match(/<dl\b[^>]*class=["'][^"']*SpecOverview_root__[^"']*["'][^>]*>([\s\S]{0,30000}?)<\/dl>/i)?.[1];
+ if(!dl)return {};
+ const fields={},duplicates=new Set();
+ for(const m of dl.matchAll(/<dt\b[^>]*>([\s\S]*?)<\/dt>\s*<dd\b[^>]*>([\s\S]*?)<\/dd>/gi)){
+  const clean=v=>v.replace(/<!--[^]*?-->/g,' ').replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/\s+/g,' ').trim();
+  const key=clean(m[1]).toLowerCase(),value=clean(m[2]);
+  if(['mileage','fuel','gearbox'].includes(key)){if(Object.hasOwn(fields,key))duplicates.add(key);else fields[key]=value;}
+ }
+ for(const key of duplicates)fields[key]='';
+ return {mileage:/^[\d,]+\s*(?:mi|miles|km)$/i.test(fields.mileage||'')?fields.mileage:'',
+  fuel:/^(?:diesel|petrol|electric|hybrid|hybrid electric|petrol hybrid|diesel hybrid|lpg|hydrogen)$/i.test(fields.fuel||'')?fields.fuel:'',
+  transmission:/^(?:auto|automatic|manual|semi-auto|semi-automatic)$/i.test(fields.gearbox||'')?fields.gearbox:''};
+}
 export function extractVehicleListings(html,sourceUrl){
  const found=[];
  for(const match of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
@@ -41,7 +72,8 @@ export function extractVehicleListings(html,sourceUrl){
    const parseYear=v=>{const n=Number(String(v||'').slice(0,4));return Number.isInteger(n)&&n>=1900&&n<=2100?n:null};
    const year=parseYear(item.productionDate),modelYear=parseYear(item.vehicleModelDate||item.modelDate);
    const advertisedYear=namedVehicleProduct?parseYear(text(item.name).match(/\b(?:19|20)\d{2}\b/)?.[0]):null;
-   const title=text(item.name),brand=text(typeof item.brand==='object'?item.brand.name:item.brand),model=text(item.model);
+   const brand=text(typeof item.brand==='object'?item.brand.name:item.brand),model=text(item.model);
+   const title=pistonHeadsCaption(html,sourceUrl,brand,advertisedYear)||text(item.name);
    if(!title||!Number.isFinite(price)||price<=0||!/^([A-Z]{3})$/.test(currency))continue;
    const seller=one(offer.seller)||one(item.seller)||null;
    const address=seller&&typeof seller==='object'?seller.address:null;
@@ -52,8 +84,9 @@ export function extractVehicleListings(html,sourceUrl){
    const mileage=distance&&typeof distance==='object'&&Number.isFinite(Number(distance.value))?String(distance.value)+' '+text(distance.unitText||distance.unitCode):text(distance);
    const sellerName=seller&&typeof seller==='object'?text(seller.name):'';
    const contact=pistonHeadsSellerContact(html,sourceUrl,sellerName);
-   found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,price,currency,mileage,
-    fuel:text(item.fuelType),transmission:text(item.vehicleTransmission),
+   const specs=pistonHeadsSpecs(html,sourceUrl);
+   found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,price,currency,mileage:mileage||specs.mileage||'',
+    fuel:text(item.fuelType)||specs.fuel||'',transmission:text(item.vehicleTransmission)||specs.transmission||'',
     seller:sellerName,address:addressText||contact.location||'',addressIsLocalityOnly:!addressText&&!!contact.location,country:country||contact.country||'',
     phone:(seller&&typeof seller==='object'?text(seller.telephone):'')||contact.phone||'',email:seller&&typeof seller==='object'?text(seller.email):''});
   }
@@ -133,7 +166,7 @@ export function matchingVehicleListings(request,sources){
   const hay=normalize([row.title,row.brand,row.model].filter(Boolean).join(' '));
   if(brand&&!hay.includes(brand))continue;
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;
-  if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
+  if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:auto|automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
   const availableYear=row.year??row.modelYear??row.advertisedYear;
   const yearRange=requestedYearRange(q);
@@ -153,9 +186,9 @@ export function matchingVehicleListings(request,sources){
  return result.sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)||a.currency.localeCompare(b.currency)||a.price-b.price).slice(0,30);
 }
 export function vehicleListingsReply(rows,language='en',translatedLabels=null){
- const labels={ro:{empty:'Nu am putut verifica anunțuri individuale care corespund cererii în paginile accesibile. Nu voi inventa mașini, prețuri sau date de contact. Poți încerca din nou ori extinde căutarea.',intro:'Am găsit anunțurile individuale de mai jos în paginile accesibile, ordonate după anul de fabricație și preț. Datele sunt cele publicate de vânzători și se pot schimba. Verifică în fiecare anunț toate criteriile cerute, disponibilitatea și contactul; monedele nu sunt convertite.',unknown:'Nespecificat',headers:['An','Model','Preț','Kilometraj','Combustibil','Cutie','Vânzător','Adresă','Telefon','Email','Anunț']},
- en:{empty:'I could not verify individual listings matching your request on the accessible pages. I will not invent cars, prices or contact details. Please retry or broaden the search.',intro:'Here are the individual listings found on accessible pages, sorted by year and price. These are seller-published details and may change; check every requested criterion, availability and contact details in the listing. Currencies are not converted.',unknown:'Not stated',headers:['Year','Model','Price','Mileage','Fuel','Transmission','Seller','Address','Phone','Email','Listing']},
- ca:{empty:'No he pogut verificar anuncis individuals que coincideixin amb la sol·licitud a les pàgines accessibles. No inventaré vehicles, preus ni dades de contacte.',intro:'Aquests anuncis individuals provenen de pàgines accessibles i estan ordenats per any i preu. Les dades poden canviar; comprova tots els criteris, la disponibilitat i el contacte a l’anunci. Les monedes no es converteixen.',unknown:'No indicat',headers:['Any','Model','Preu','Quilometratge','Combustible','Canvi','Venedor','Adreça','Telèfon','Correu','Anunci']}}[language]||translatedLabels;
+ const labels={ro:{empty:'Nu am putut verifica anunțuri individuale care corespund cererii în paginile accesibile. Nu voi inventa mașini, prețuri sau date de contact. Poți încerca din nou ori extinde căutarea.',intro:'Am găsit anunțurile individuale de mai jos în paginile accesibile. Datele sunt cele publicate de vânzători și se pot schimba. Verifică în fiecare anunț toate criteriile cerute, disponibilitatea și contactul; monedele nu sunt convertite.',unknown:'Nespecificat',headers:['An','Model','Preț','Kilometraj','Combustibil','Cutie','Vânzător','Adresă','Telefon','Email','Anunț']},
+ en:{empty:'I could not verify individual listings matching your request on the accessible pages. I will not invent cars, prices or contact details. Please retry or broaden the search.',intro:'Here are the individual listings found on accessible pages. These are seller-published details and may change; check every requested criterion, availability and contact details in the listing. Currencies are not converted.',unknown:'Not stated',headers:['Year','Model','Price','Mileage','Fuel','Transmission','Seller','Address','Phone','Email','Listing']},
+ ca:{empty:'No he pogut verificar anuncis individuals que coincideixin amb la sol·licitud a les pàgines accessibles. No inventaré vehicles, preus ni dades de contacte.',intro:'Aquests anuncis individuals provenen de pàgines accessibles. Les dades poden canviar; comprova tots els criteris, la disponibilitat i el contacte a l’anunci. Les monedes no es converteixen.',unknown:'No indicat',headers:['Any','Model','Preu','Quilometratge','Combustible','Canvi','Venedor','Adreça','Telèfon','Correu','Anunci']}}[language]||translatedLabels;
  if(!labels)return null;
  if(!rows.length)return labels.empty;
  const unconfirmed=rows.some(r=>r.countryUnconfirmed)?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):' ';

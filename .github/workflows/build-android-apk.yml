@@ -160,6 +160,7 @@ jobs:
           node tests_sourced_commerce_listings.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_assistant_file_export.mjs
+          node tests_assistant_listing_cards.mjs
           node tests_journey_search_refinements.mjs
           node tests_education_exercise_tutor.mjs
           node tests_education_review_2026.mjs

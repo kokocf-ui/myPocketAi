@@ -228,3 +228,23 @@ console.log('PASS numeric listing cards and individual Product offers; advertise
  const multi=extractVehicleListings(schema+section.replace('</section>','<a href="tel:01234567890">other</a></section>'),url)[0];assert.equal(multi.phone,'');
 }
 console.log('PASS seller section contact is tied to the individual seller and excludes ambiguous numbers');
+
+// Individual PistonHeads spec overview, not a card, generic footer or snippets.
+{
+ const url='https://www.pistonheads.com/buy/listing/12345678';
+ const obj={'@type':'Product',name:'Used 2013 BMW 5 SERIES for sale',brand:{name:'BMW'},offers:{'@type':'Offer',url,price:4195,priceCurrency:'GBP'}};
+ const schema=`<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
+ const overview='<dl class="SpecOverview_root__abc"><div><dt>Mileage</dt><dd>123,000<!-- --> <abbr title="Miles">mi</abbr></dd></div><div><dt>Fuel</dt><dd>Diesel</dd></div><div><dt>Gearbox</dt><dd>Auto</dd></div></dl>';
+ const row=extractVehicleListings(schema+overview,url)[0];
+ assert.equal(row.mileage,'123,000 mi');assert.equal(row.fuel,'Diesel');assert.equal(row.transmission,'Auto');
+ assert.equal(matchingVehicleListings('BMW seria 5 2013 diesel automatic', [{vehicleListings:[row]}]).length,1);
+ const duplicate=extractVehicleListings(schema+overview.replace('</dl>','<dt>Fuel</dt><dd>Petrol</dd></dl>'),url)[0];assert.equal(duplicate.fuel,'');
+ const unrelated=extractVehicleListings(schema+overview.replace('SpecOverview_root__abc','other'),url)[0];assert.equal(unrelated.mileage,'');
+}
+console.log('PASS visible individual vehicle specifications with duplicate and provenance guards');
+
+// Three duplicate labels are just as ambiguous as two.
+{const page=`<script type="application/ld+json">${JSON.stringify({'@type':'Product',name:'Used 2013 BMW 520 for sale',brand:{name:'BMW'},url:'https://www.pistonheads.com/buy/listing/99',offers:{'@type':'Offer',price:4000,priceCurrency:'GBP'}})}</script><dl class="SpecOverview_root__a"><dt>Fuel</dt><dd>Diesel</dd><dt>Fuel</dt><dd>Petrol</dd><dt>Fuel</dt><dd>Diesel</dd></dl>`;assert.equal(extractVehicleListings(page,'https://www.pistonheads.com/buy/listing/99')[0].fuel,'');}
+
+// Caption is read only from this publisher's matched individual page.
+{const url='https://www.pistonheads.com/buy/listing/999';const obj={'@type':'Product',name:'Used 2013 BMW 520 for sale',brand:{name:'BMW'},url,offers:{'@type':'Offer',price:4000,priceCurrency:'GBP'}};const html=`<script type="application/ld+json">${JSON.stringify(obj)}</script><div class="VehicleDetailsPage_headingsAndPriceWrapper__a"><h2 class="VehicleDetailsPage_headlineCaption__x">BMW 5 Series 2.0 520d SE Saloon</h2><div>£4000</div></div>`;assert.equal(extractVehicleListings(html,url)[0].title,'2013 BMW 5 Series 2.0 520d SE Saloon');assert.equal(extractVehicleListings(html.replace('BMW 5 Series 2.0','Audi 5 Series 2.0'),url)[0].title,obj.name);}

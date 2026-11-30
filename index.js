@@ -138,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.159 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.160 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -147,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.159",
+  version: "1.0.160",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -1343,6 +1343,12 @@ main.page:has(#view-tools.active){overflow:hidden!important;padding-bottom:calc(
 .answer-reader-controls button,.answer-reader-controls select{border:1px solid #5597ac;border-radius:10px;background:#0c2e45;color:#e4ffff;min-height:40px;padding:6px 10px;font:inherit;font-size:14px}
 .answer-reader-controls label{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:14px}
 .answer-reader-body{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;padding:16px;font-size:17px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;scroll-behavior:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+.assistant-listing-note{font-size:13px;line-height:1.45;color:#c6dce7;margin:12px 2px 14px}
+.assistant-listing-card{box-sizing:border-box;width:100%;min-width:0;background:linear-gradient(145deg,#173c50,#102b3d);border:1px solid #4b8193;border-radius:15px;padding:14px;margin:0 0 12px;box-shadow:0 3px 8px #03101b55;overflow-wrap:anywhere}
+.assistant-listing-card h3{margin:0 0 9px;color:#e9fbff;font-size:17px;line-height:1.35}
+.assistant-listing-field{font-size:14px;line-height:1.5;margin:4px 0;color:#dcebf0}
+.assistant-listing-field strong{color:#a4d9e2}
+.assistant-listing-link{display:inline-block;margin-top:10px;font-size:14px;font-weight:700}
 .answer-reader :focus-visible{outline:2px solid #6de7e6;outline-offset:2px}
 @media(max-width:400px){.transit-steps{font-size:14px!important}.transit-steps th,.transit-steps td{padding:8px 4px!important}}.travel-mode-table{width:100%;border-collapse:collapse;margin-top:12px}.travel-mode-table caption{text-align:left;font-weight:700}.travel-mode-table td{padding:3px 0}.travel-mode-table button{margin:3px 0}.transit-steps{width:100%;table-layout:fixed;border-collapse:collapse;margin:12px 0 20px;font-size:16px;line-height:1.4}.transit-steps caption{text-align:left;font-weight:700;margin-bottom:8px}.transit-steps th,.transit-steps td{padding:10px 7px;border-bottom:1px solid #35566a;text-align:left;vertical-align:top;overflow-wrap:anywhere}.transit-steps th:first-child{width:13%}.transit-steps th:last-child{width:26%}.transit-steps td:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}.transit-steps td div{margin-top:4px}
 /* Transit is a document, not a shrinking place-results flex list. Keep the
@@ -3876,7 +3882,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.159'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.160'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -24490,6 +24496,64 @@ function appendRecipeReaderText(host,rawText){
  return true;
 }
 
+// Convert source-backed Markdown tables to compact, independent result cards.
+// Only tables with a real source URL qualify; other answers retain their renderer.
+function assistantListingData(raw){
+ const lines=String(raw||'').split(/\\r?\\n/),cells=line=>line.trim().replace(/^\\|/,'').replace(/\\|$/,'').split('|').map(x=>x.trim());
+ const safeUrl=value=>{const m=String(value).match(/^(?:\\[[^\\]]+\\]\\()?\\s*(https:\\/\\/[^\\s)]+)\\)?$/i);if(!m)return '';try{const u=new URL(m[1]);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}};
+ const segments=[],items=[];let prose=[],found=false;
+ const flush=()=>{const value=prose.join('\\n').trim();if(value)segments.push({text:value});prose=[]};
+ for(let i=0;i<lines.length;){
+  if(i+2>=lines.length||!/^\\s*\\|(?:\\s*:?-{3,}:?\\s*\\|)+\\s*$/.test(lines[i+1])){prose.push(lines[i++]);continue}
+  const headers=cells(lines[i]),rows=[];let j=i+2;
+  if(headers.length<2||headers.length>16){prose.push(lines[i++]);continue}
+  while(j<lines.length&&/^\\s*\\|/.test(lines[j])){const values=cells(lines[j]);if(values.length!==headers.length)break;rows.push(values);j++}
+  // Every row must have its own safe source. Otherwise keep the whole table intact.
+  if(!rows.length){prose.push(lines[i++]);continue}
+  const titleIndex=headers.findIndex(h=>/^(?:model|produs|product|service|serviciu|produs sau serviciu|product or service|producte o servei|name|nume|denumire|title|títol|item|articol)$/i.test(h));
+  if(titleIndex<0||!rows.every(row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value)))){prose.push(lines[i++]);continue}
+  flush();const group=rows.map((values,index)=>{
+   let title=values[titleIndex].replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();
+   const fields=[];let url='';
+   values.forEach((value,n)=>{
+    if(n===titleIndex||!value)return;
+    const link=safeUrl(value);if(link){if(!url)url=link;else fields.push({label:headers[n],value:link});return}
+    const y=value.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an în anunț, fabricație neconfirmată|advertised year, manufacture unconfirmed|any anunciat, fabricació no confirmada)\\s+(\\d{4})\\)$/i);
+    if(y){fields.push({label:dialogText('An în anunț','Advertised year'),value:y[1]+' '+dialogText('(fabricație neconfirmată)','(manufacture unconfirmed)')});return}
+    const modelYear=value.match(/^(?:Nespecificat|Not stated|No indicat)\\s*\\((?:an model|model year|any model)\\s+(\\d{4})\\)$/i);
+    if(modelYear){fields.push({label:dialogText('An model','Model year'),value:modelYear[1]+' '+dialogText('(fabricație neconfirmată)','(manufacture unconfirmed)')});return}
+    if(/^(?:nespecificat|not stated|no indicat|unknown|n\\/a|—|-)$/i.test(value))return;
+    fields.push({label:headers[n],value});
+   });
+   return {title:title||dialogText('Articol','Item')+' '+(index+1),fields,url};
+  });
+  found=true;items.push(...group);segments.push({items:group});i=j;
+ }
+ flush();return found?{items,segments}:null;
+}
+function assistantListingText(raw){
+ const list=assistantListingData(raw);if(!list)return String(raw||'');
+ return list.segments.map(segment=>segment.text||segment.items.map(item=>[item.title,...item.fields.map(f=>f.label+': '+f.value),item.url?dialogText('Sursă: ','Source: ')+item.url:''].filter(Boolean).join('\\n')).join('\\n\\n')).join('\\n\\n');
+}
+function appendAssistantListingCards(host,list){
+ if(!list)return false;
+ host.style.whiteSpace='normal';
+ for(const segment of list.segments){
+  if(segment.text){const note=document.createElement('div');note.className='assistant-listing-note';note.style.whiteSpace='pre-wrap';appendAnswerText(note,segment.text);host.append(note);continue}
+  for(const item of segment.items){
+   const card=document.createElement('article');card.className='assistant-listing-card';
+   const title=document.createElement('h3');title.textContent=item.title;card.append(title);
+   for(const field of item.fields){
+    const line=document.createElement('div');line.className='assistant-listing-field';
+    const label=document.createElement('strong');label.textContent=field.label+': ';
+    const value=document.createElement('span');value.textContent=field.value;line.append(label,value);card.append(line);
+   }
+   if(item.url){const link=document.createElement('a');link.className='assistant-listing-link';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=dialogText('Vezi sursa ↗','View source ↗');card.append(link)}
+   host.append(card);
+  }
+ }
+ return true;
+}
 function answerExceedsFourLines(content){
  const style=getComputedStyle(content);const height=content.getBoundingClientRect().height;
  const lineHeight=parseFloat(style.lineHeight)||parseFloat(style.fontSize)*1.45;
@@ -24502,7 +24566,7 @@ function closeAnswerReader(restoreFocus=true){
 }
 ${RECIPE_READER_PAGES_UI_SCRIPT}
 ${ASSISTANT_CURRENT_LOCATION_UI_SCRIPT}
-function openAnswerReader(text,origin){
+function openAnswerReader(text,origin,fileRequest){
  dismissSelectionKeyboard();
  if(state.lastTransitResponse?.reply===String(text).trim()&&Array.isArray(state.lastTransitResponse.transit)&&state.lastTransitResponse.transit.length){showTransitChoices(state.lastTransitResponse.transit);return}
  if(state.lastRouteReply===String(text).trim()&&validMapRoute(state.lastRoute)){const choices=(state.lastRouteOptions||[]).filter(validMapRoute);openWalkingRouteChoices(state.lastRoute,choices);return}
@@ -24512,7 +24576,8 @@ function openAnswerReader(text,origin){
  const header=document.createElement('div');header.className='answer-reader-header';
  const title=document.createElement('h2');title.id='answerReaderTitle';
  const displayingNews=Boolean((state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.source_type==='news')||(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'));
- const readerTitle=displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
+ const listingData=assistantListingData(text);
+ const readerTitle=listingData?dialogText('Lista de rezultate','Results list'):displayingNews?({ro:"Știri și detalii",en:"News and details",fr:"Actualités et détails",de:"Nachrichten und Details",it:"Notizie e dettagli",es:"Noticias y detalles",pt:"Notícias e detalhes",nl:"Nieuws en details",ru:"Новости и подробности",pl:"Wiadomości i szczegóły"}[state.language]||"News and details"):t.title;
  title.textContent=readerTitle;
  const close=document.createElement('button');close.type='button';close.className='answer-reader-close';close.textContent=dialogText("Revenire","Return");close.setAttribute('aria-label',close.textContent);close.onclick=()=>closeAnswerReader();header.append(title,close);
  const controls=document.createElement('div');controls.className='answer-reader-controls';
@@ -24521,7 +24586,7 @@ function openAnswerReader(text,origin){
  const speedLabel=document.createElement('label');speedLabel.textContent=t.speed+' ';
  const speed=document.createElement('select');speed.setAttribute('aria-label',t.speed);
  for(const value of [.5,1,1.5]){const option=document.createElement('option');option.value=String(value);option.textContent=String(value)+'×';speed.append(option)}speed.value='1';speedLabel.append(speed);controls.append(pause,restart,speedLabel);
- const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls,body);let recipePaged=false;if(!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));}
+ const body=document.createElement('div');body.className='answer-reader-body';body.tabIndex=0;body.setAttribute('aria-label',readerTitle);layer.append(header,controls);const fileActions=assistantFileExportRow(String(text),fileRequest);if(fileActions){fileActions.style.padding='0 14px 10px';layer.append(fileActions)}layer.append(body);if(listingData)controls.style.display='none';let recipePaged=false;if(!appendAssistantListingCards(body,listingData)&&!(state.lastPresentationResponse?.reply===String(text).trim()&&appendAdaptivePresentation(body,state.lastPresentationResponse))&&!(state.lastStructuredResponse?.reply===String(text).trim()&&appendStructuredCollectionTable(body,state.lastStructuredResponse))&&!(typeof appendTravelModeOverview==='function'&&appendTravelModeOverview(body,String(text)))&&!(typeof appendTransitOverview==='function'&&appendTransitOverview(body,String(text)))){if(typeof appendRouteReaderActions==='function')appendRouteReaderActions(body,String(text));recipePaged=renderRecipePages(layer,body,String(text),appendRecipeReaderText,appendAnswerText);if(!recipePaged&&!appendRecipeReaderText(body,String(text))&&!appendAnswerCodeBlocks(body,String(text)))appendAnswerText(body,String(text));}
  const geoRecord=state.lastLocationAnswer?.reply===String(text).trim()?state.lastLocationAnswer:null;
  if(geoRecord){
   // A location result is an address and a map, not a scrolling article.
@@ -24539,7 +24604,7 @@ function openAnswerReader(text,origin){
  const geoCleanup=geoRecord?appendCurrentLocationMap(body,geoRecord):null;
  document.body.append(layer);
  const reader={layer,origin,frame:0,cleanup:()=>{geoCleanup?.()}};activeAnswerReader=reader;
- let running=!geoRecord&&!recipePaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
+ let running=!listingData&&!geoRecord&&!recipePaged&&!(state.lastPresentationResponse?.reply===String(text).trim()&&state.lastPresentationResponse.plan?.blocks?.[0]?.kind==='interactive_article_table')&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news'),lastTime=null,startAt=performance.now()+800,position=0;
  const update=()=>{pause.textContent=running?t.pause:t.play;pause.setAttribute('aria-pressed',String(running))};
  const stop=()=>{running=false;update()};
  const play=()=>{if(body.scrollTop>=body.scrollHeight-body.clientHeight-1)body.scrollTop=0;position=body.scrollTop;running=true;lastTime=null;startAt=performance.now()+900;update()};
@@ -24549,7 +24614,7 @@ function openAnswerReader(text,origin){
  const keydown=e=>{
   if(e.key==='Escape'){e.preventDefault();closeAnswerReader();return}
   if(e.key==='Tab'){
-   const focusable=[close,pause,restart,speed,body,...body.querySelectorAll('a')];const i=focusable.indexOf(document.activeElement);
+   const focusable=[close,...(controls.style.display==='none'?[]:[pause,restart,speed]),...(fileActions?[...fileActions.querySelectorAll('button')]:[]),body,...body.querySelectorAll('a')];const i=focusable.indexOf(document.activeElement);
    if(e.shiftKey&&(i<=0)){e.preventDefault();focusable.at(-1).focus()}else if(!e.shiftKey&&(i===focusable.length-1||i<0)){e.preventDefault();close.focus()}
   }
  };
@@ -24568,14 +24633,16 @@ function openAnswerReader(text,origin){
  reader.cleanup=()=>{geoCleanup?.();document.removeEventListener('keydown',keydown);document.removeEventListener('visibilitychange',visibility);window.removeEventListener('resize',resize);window.visualViewport?.removeEventListener('resize',resize)};
  resize();update();close.focus({preventScroll:true});reader.frame=requestAnimationFrame(tick);
 }
-function prepareAnswerReader(content,bubble,text,autoOpen){
+function prepareAnswerReader(content,bubble,text,autoOpen,fileRequest){
  // Math teaching answers remain fully readable in the same subject, never a second popup.
  if(state.currentModule==='learning'&&activeLearningSubject?.[0]==='math'&&state.currentView==='module')return;
  const currentLocationReply=state.lastLocationAnswer?.reply===String(text).trim();
- if(!content.isConnected||(!answerExceedsFourLines(content)&&!currentLocationReply&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news')))return;
- content.textContent=String(text);content.className+=' answer-preview';
- const button=document.createElement('button');button.type='button';button.className='answer-reader-open';button.textContent=readerLabels().open;button.onclick=()=>openAnswerReader(text,button);bubble.append(button);
- if((autoOpen||currentLocationReply)&&(state.currentView==='assistant'||state.currentView==='module'))openAnswerReader(text,button);
+ const listing=assistantListingData(text);
+ const hasFileAction=Boolean(assistantFileExportRow(String(text),fileRequest));
+ if(!content.isConnected||(!listing&&!hasFileAction&&!answerExceedsFourLines(content)&&!currentLocationReply&&!(state.lastStructuredResponse?.reply===String(text).trim()&&state.lastStructuredResponse.list?.type==='news')))return;
+ content.textContent=listing?dialogText('Am găsit '+listing.items.length+' rezultate. Deschide lista pentru detalii.','Found '+listing.items.length+' results. Open the list for details.'):String(text);content.className+=' answer-preview';
+ const button=document.createElement('button');button.type='button';button.className='answer-reader-open';button.textContent=readerLabels().open;button.onclick=()=>openAnswerReader(text,button,fileRequest);bubble.append(button);
+ if((autoOpen||currentLocationReply)&&(state.currentView==='assistant'||state.currentView==='module'))openAnswerReader(text,button,fileRequest);
 }
 function offerTripAccommodation(destination){
  if(!state.travelAccommodationIntent)return;
@@ -25100,6 +25167,7 @@ function assistantFileExportRow(text,request){
  const items=lines.filter(x=>/^\\s*(?:[-*•]|\\d+[.)])\\s+/.test(x)).map(x=>x.replace(/^\\s*(?:[-*•]|\\d+[.)])\\s+/, '').trim());
  const substantive=items.filter(x=>! /^(?:https?:\\/\\/|\\[?https?:\\/\\/)/i.test(x)&&x.replace(/https?:\\/\\/\\S+/g,'').trim().length>=3);
  if(!table&&!substantive.length)return null;
+ const exportText=assistantListingText(text);
  const stamp=new Date().toISOString().slice(0,10);
  const row=document.createElement('div');
  row.className='assistant-file-export';row.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
@@ -25107,13 +25175,13 @@ function assistantFileExportRow(text,request){
   const button=document.createElement('button');
   button.type='button';button.textContent=label;
   button.style.cssText='background:#123c4d;color:#d9ecf1;border:1px solid #4b94a0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600';
-  const tooLong=extension==='pdf'&&String(text||'').length>60000;
-  const blob=tooLong?null:maker(String(text||''));
+  const tooLong=extension==='pdf'&&exportText.length>60000;
+  const blob=tooLong?null:maker(exportText);
   button.addEventListener('click',()=>{
    if(tooLong){setStatus(dialogText('Răspunsul este prea lung pentru export PDF integral.','The answer is too long for complete PDF export.'));return}
    void exportAssistantFileBlob(blob,'mypocketai-raspuns-'+stamp+'.'+extension)
     .then(saved=>{if(saved&&extension==='pdf'&&window.PocketAndroidPrint?.postMessage&&window.PocketAndroidDocuments?.postMessage)
-     eduOpenPrint('save',{title:dialogText('Răspuns Eva','Eva answer')+' '+stamp,text:String(text||''),figures:[]});})
+     eduOpenPrint('save',{title:dialogText('Răspuns Eva','Eva answer')+' '+stamp,text:exportText,figures:[]});})
     .catch(()=>setStatus(dialogText('Salvarea nu a reușit. Încearcă din nou.','Save failed. Please retry.')));
   });
   return button;
@@ -25122,7 +25190,7 @@ function assistantFileExportRow(text,request){
  if(formats.includes('pdf'))row.append(mk(dialogText('⬇ Descarcă .pdf','⬇ Download .pdf'),'pdf','application/pdf',buildPdfBlob));
  return row;
 }
-function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);if(role==='assistant'&&!isError){const fileRow=assistantFileExportRow(String(text),options.fileRequest);if(fileRow)el.append(fileRow)}messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant')prepareAnswerReader(content,el,text,options.autoOpen===true);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
+function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);const fileRequest=options.fileRequest??(Array.isArray(state.messages)?[...state.messages].reverse().find(m=>m?.role==='user')?.text:'');messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant'&&!isError)prepareAnswerReader(content,el,text,options.autoOpen===true,fileRequest);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
 function resetChat(){try{localStorage.removeItem('mypocketai.history.active.v1')}catch{};state.newsConversationContext=null;state.assistantStructuredDestination=false;cancelTransitAccess(true);state.transitRefreshGeneration=(state.transitRefreshGeneration||0)+1;state.transitRefreshAbort?.abort();state.transitRefreshAbort=null;state.transitRefreshBusy=false;state.lastTransitChoice=null;state.lastTransitResponse=null;state.lastTravelModeResponse=null;state.pendingTravelMode=null;closeRouteMap(false);closeAnswerReader(false);state.lastRoute=null;state.lastRouteOptions=[];state.routeSearchContext=null;state.weatherSearchContext=null;state.placeSearchContext=null;state.distanceSearchContext=null;state.lastPlaceResults=[];state.pendingRouteDestination=null;state.pendingTravelConfirmationData=null;state.travelConfirmationPanel=null;state.pendingRouteStart=false;state.pendingRouteViaQuery=null;state.pendingRouteCompare=false;state.conversationGeneration++;state.messages=[];state.requestedTransitCount=null;const ui=UI_TEXT[state.language]||UI_TEXT.en;messagesEl.innerHTML='<div class="empty-state"></div>';const empty=messagesEl.querySelector('.empty-state');empty.append(document.createTextNode(ui.empty));const hint=document.createElement('span');hint.className='small';hint.textContent=ui.emptyHint;empty.append(document.createElement('br'),hint);state.lastReply='';inputEl.value='';setStatus(ui.ready);stopSpeech();stopRecognition();state.voiceMode=false;state.dictationMode=false;setPressed($('voiceBtn'),false);setPressed($('dictationBtn'),false);hideAvatar();}
 function setPressed(button,value){button.setAttribute('aria-pressed',String(Boolean(value)))}
 // 03 — On-device history. Saved conversations are always searched locally.
@@ -25132,7 +25200,7 @@ const POCKET_HISTORY_MAX=60;
 function pocketStoredTurns(messages){
  return (Array.isArray(messages)?messages:[]).filter(m=>
   m&&['user','assistant'].includes(m.role)&&typeof (m.text??m.content)==='string')
-  .map(m=>({role:m.role,text:String(m.text??m.content).slice(0,1800)})).slice(-40);
+  .map(m=>{const value=String(m.text??m.content);return {role:m.role,text:m.role==='assistant'&&assistantListingData(value)?value:value.slice(0,1800)}}).slice(-40);
 }
 function loadHistory(){
  try{
