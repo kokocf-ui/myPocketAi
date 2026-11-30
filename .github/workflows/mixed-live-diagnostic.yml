@@ -4,6 +4,11 @@ on:
   # No transport provider probes on unrelated deployments.
   workflow_dispatch:
     inputs:
+      inspect_manufacture:
+        description: 'Two UK vehicle year searches against deployed backend; no transport'
+        required: false
+        default: false
+        type: boolean
       test_listing_browser:
         description: 'Offline mobile listing/PDF browser test; no live probes'
         required: false
@@ -112,7 +117,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   live-mixed:
-    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true
+    if: inputs.probe_oradea_readonly != true && inputs.inspect_vehicle_example != true && inputs.inspect_property_and_vehicle != true && inputs.inspect_exact_vehicle != true && inputs.inspect_dealer_schema != true && inputs.inspect_germany_vehicle != true && inputs.inspect_trellistate != true && inputs.inspect_dealermax != true && inputs.test_listing_browser != true && inputs.inspect_manufacture != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -372,3 +377,17 @@ jobs:
           export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
           node tests_assistant_listing_cards.mjs
           node tests_assistant_vehicle_export_browser.mjs
+
+  manufacture-live-test:
+    if: inputs.inspect_manufacture == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare explicit and generic year searches
+        run: node scripts/diagnose_manufacture_live.mjs --allow-network
