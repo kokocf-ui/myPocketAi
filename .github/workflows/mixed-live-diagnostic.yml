@@ -267,7 +267,11 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
-      - name: One exact reported vehicle search (no transport probes)
+      - name: Offline vehicle API adapter and mixed-table tests
+        run: node tests_pistontraders_vehicle_source.mjs
+      - name: Four BMW variants using only the public inventory API
+        run: node scripts/diagnose_pistontraders_live.mjs --allow-network
+      - name: One exact reported vehicle search against deployed backend (no transport probes)
         run: node scripts/diagnose_vehicle_live.mjs --allow-network
 
   dealer-schema-diagnostic:

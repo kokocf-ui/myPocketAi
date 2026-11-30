@@ -1,3 +1,4 @@
+import {pistonTradersQuery,searchPistonTraders} from './pistontraders_vehicle_source.mjs';
 import {propertyRequest,propertyDiscoveryQuery,extractPropertyOffers,propertyRows,propertyReply,propertySourceAuthorized} from './property_listing_evidence.mjs';
 import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
@@ -1364,7 +1365,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v202";
+    const API_VERSION = "v203";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -8885,6 +8886,13 @@ async function handleBackendRequest(request, env, runtime={}) {
       }
       const vehicleQueries=individualVehicleSearch?vehicleDiscoveryQueries(message,searchQuery):null;
       const commerceQuery=propertySearch?propertyDiscoveryQuery(message):searchQuery;
+      // Public read-only inventory API, alongside (not instead of) web search.
+      // Only activate for the adapter's explicitly supported request shape.
+      if(individualVehicleSearch&&pistonTradersQuery(originalMessage))providerTasks.push((async()=>{
+        const started=Date.now(),rows=await searchPistonTraders(originalMessage);
+        const relevant=matchingVehicleListings(originalMessage,[{vehicleListings:rows}]);
+        return {provider:'PistonTraders',elapsedMs:Date.now()-started,results:relevant.slice(0,12).map(row=>({title:row.title,url:row.url,snippets:[],vehicleListings:[row]}))};
+      })().then(value=>({status:'fulfilled',value,provider:'PistonTraders'})).catch(error=>({status:'rejected',provider:'PistonTraders',error:String(error?.message||error).slice(0,140)})));
       if(individualVehicleSearch&&env.EXA_API_KEY)providerTasks.push((async()=>{
         const started=Date.now();
         const response=await fetch("https://api.exa.ai/search",{method:'POST',headers:{'Content-Type':'application/json','x-api-key':env.EXA_API_KEY},
@@ -9098,13 +9106,13 @@ async function handleBackendRequest(request, env, runtime={}) {
         for(const item of settled) if(item.status==="fulfilled") for(const source of item.value.results){
           const url=safeSourceUrl(source.url); if(!url) continue;
           const snippets=(Array.isArray(source.snippets)?source.snippets:[]).map(v=>String(v||"").replace(/\s+/g," ").trim()).filter(Boolean).map(v=>v.slice(0,1800));
-          candidates.push({title:String(source.title||url).slice(0,220),url,publishedDate:source.publishedDate||null,author:source.author||null,snippets,provider:item.provider,sourceLanguage:source.sourceLanguage||null,pageText:recipeInstruction&&typeof source.pageText==="string"?source.pageText.slice(0,14000):""});
+          candidates.push({title:String(source.title||url).slice(0,220),url,publishedDate:source.publishedDate||null,author:source.author||null,snippets,provider:item.provider,sourceLanguage:source.sourceLanguage||null,pageText:recipeInstruction&&typeof source.pageText==="string"?source.pageText.slice(0,14000):"",...(item.provider==='PistonTraders'?{vehicleListings:source.vehicleListings||[],pageFetchStatus:'provider_index'}:{})});
         }
         const byUrl=new Map();
         for(const candidate of candidates){
           const existing=byUrl.get(candidate.url);
           if(!existing) byUrl.set(candidate.url,{...candidate,providers:[candidate.provider]});
-          else { if(!existing.providers.includes(candidate.provider)) existing.providers.push(candidate.provider); for(const snippet of candidate.snippets) if(!existing.snippets.includes(snippet)&&existing.snippets.length<5) existing.snippets.push(snippet); if(!existing.publishedDate&&candidate.publishedDate)existing.publishedDate=candidate.publishedDate; if(!existing.pageText&&candidate.pageText)existing.pageText=candidate.pageText; }
+          else { if(!existing.providers.includes(candidate.provider)) existing.providers.push(candidate.provider); for(const snippet of candidate.snippets) if(!existing.snippets.includes(snippet)&&existing.snippets.length<5) existing.snippets.push(snippet); if(!existing.publishedDate&&candidate.publishedDate)existing.publishedDate=candidate.publishedDate; if(!existing.pageText&&candidate.pageText)existing.pageText=candidate.pageText; if(candidate.vehicleListings?.length){existing.vehicleListings=candidate.vehicleListings;existing.pageFetchStatus='provider_index';} }
         }
         const freshnessSensitive = /\b(?:latest|current|today|tonight|this week|this month|recent|now|actual|azi|astăzi|acum|ultimele|recent|saptamana aceasta|luna aceasta|pret|preț|price|prices|cost|costă|costa)\b/i.test(normalizedResearchRequest);
         const sourceEvidenceScore = source => {
@@ -9141,7 +9149,7 @@ async function handleBackendRequest(request, env, runtime={}) {
          ?requestedSourceLanguages.flatMap(code=>rankedWebSources.filter(x=>detectActualNewsLanguage(x.title,x.snippets?.[0])===code).slice(0,8)):[];
         const prioritized=[...new Map([...languageSeed,...rankedWebSources].map(x=>[x.url,x])).values()];
         const remainingRanked=prioritized.filter(x=>!gdeltLeads.includes(x));
-        if(individualVehicleSearch)remainingRanked.sort((a,b)=>vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
+        if(individualVehicleSearch)remainingRanked.sort((a,b)=>Number(Boolean(b.vehicleListings?.length))-Number(Boolean(a.vehicleListings?.length))||vehicleLeadScore(originalMessage,b)-vehicleLeadScore(originalMessage,a));
         else if(individualCommerceSearch)remainingRanked.sort((a,b)=>Number(sourcedCommerceRelevant(originalMessage,b))-Number(sourcedCommerceRelevant(originalMessage,a)));
         const recipeRanked=recipeInstruction
           ?[...remainingRanked.filter(x=>recipeSourceMatchesDish(message,x)),
@@ -9167,6 +9175,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const vehicleRobots=(individualVehicleSearch||individualCommerceSearch)?createVehicleRobotsChecker():null;
         await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):(individualVehicleSearch||individualCommerceSearch)?12:2).map(async source=>{
           try{
+            if(source.pageFetchStatus==='provider_index')return;
             if(individualVehicleSearch||individualCommerceSearch){
               if(propertySearch&&!propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)){source.pageFetchStatus="source_not_authorized";return;}
               if(individualVehicleSearch?vehicleLeadScore(originalMessage,source)<0:!sourcedCommerceRelevant(originalMessage,source)){source.pageFetchStatus="irrelevant";return;}
@@ -9251,7 +9260,7 @@ async function handleBackendRequest(request, env, runtime={}) {
             source.recipeEvidenceProvider="Exa";
           }
         }
-        const usable=webSources.filter(x=>x.snippets.length||x.pageEvidence);
+        const usable=webSources.filter(x=>x.snippets.length||x.pageEvidence||x.vehicleListings?.length);
         webSearchStatus=usable.length?((pendingProviderCount>0||settled.some(x=>x.status==="rejected"))?"partial_success":"success"):(candidates.length?"weak_results":(settled.some(x=>x.status==="fulfilled")?"no_results":"error"));
         const contextSources=usable.slice(0,eventResearchIntent||documentIntent?15:(vehicleIntent?12:8)).map((x,i)=>`[${i+1}] ${x.title}\nURL: ${x.url}\nPublished: ${x.publishedDate||"date not supplied"}${Number.isFinite(x.ageDays)?" (about "+x.ageDays+" days old)":""}\nProviders: ${x.providers.join(", ")}\nSearch snippets (not independently verified): ${(x.snippets.join(" | ")||"none").slice(0,eventResearchIntent?600:10000)}\nOriginal page: ${x.pageFetchStatus||"not fetched"}\nPage excerpt: ${(x.pageEvidence||"not available").slice(0,eventResearchIntent?1000:6500)}`).join("\n\n");
         if(contextSources) webSearchContext="\n\nSearch run time: "+new Date().toISOString()+"\nRETRIEVED WEB EVIDENCE (search snippets are leads, not proof; page excerpts are fetched source text, not automatically authoritative):\n"+contextSources;
@@ -9273,8 +9282,8 @@ async function handleBackendRequest(request, env, runtime={}) {
       const interpretation=/\bv[ai]ndut(?:e|a|i)?\b/.test(messageFold)?(lang==='ro'?'Am interpretat cererea ca anunțuri de vânzare actuale, nu ca istoric al vânzărilor.\n\n':lang==='ca'?'He interpretat la sol·licitud com a anuncis actuals, no com a historial de vendes.\n\n':'I interpreted the request as current offers, not historical sales.\n\n'):'';
       const reply=listingPriceConstraint(originalMessage).kind==='unsupported'?(lang==='ro'?'Nu pot interpreta sigur bugetul; precizează limita maximă și moneda.':lang==='ca'?'Indica el pressupost màxim i la moneda.':'Please clarify the maximum budget and currency.'):interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:'individual_page_schema',
-        sources:listings.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
+        reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:listings.some(r=>r.evidenceProvider==='PistonTraders')?'mixed_index_and_individual_pages':'individual_page_schema',
+        sources:listings.map(r=>({title:r.title,url:r.url,...(r.evidenceProvider?{provider:r.evidenceProvider}:{})})),web_search_status:webSearchStatus,
         ...(data.vehicle_diagnostic===true?{vehicle_diagnostic:webSources.slice(0,24).map(x=>({host:(()=>{try{return new URL(x.url).hostname}catch{return ''}})(),status:x.pageFetchStatus||'not_attempted',structured:(x.vehicleListings||[]).length,candidates:(x.detailCandidates||[]).length}))}:{}),
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
     }

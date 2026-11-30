@@ -150,14 +150,9 @@ function requestedYearRange(q){
  return /\b(?:19|20)\d{2}\s*[-–—]\s*(?:19|20)\d{2}\b/.test(q)||
   /\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
 }
-// A search engine often treats both ends of a range as mandatory keywords,
-// producing comparison/category pages instead of individual vehicles. Use an
-// interior year as a discovery hint, not a replacement for inclusive matching.
-export function vehicleTavilyQuery(request){
- const q=normalize(request),years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0])))];
- if(years.length===2&&requestedYearRange(q))return vehicleDiscoveryQuery(request,{yearOverride:Math.floor((Math.min(...years)+Math.max(...years))/2)}).replace('used car for sale classified advertisement','used car for sale dealer');
- return vehicleDiscoveryQuery(request);
-}
+// Restore the discovery query used by the v198 backend. The two subsequent
+// midpoint/dealer experiments did not return offers in the reported live test.
+export function vehicleTavilyQuery(request){return vehicleDiscoveryQuery(request)}
 // Use the existing two Exa calls more effectively for two distinct years.
 // Two endpoints are discovery hints only: matching still accepts every year in a range. No extra requests.
 export function vehicleDiscoveryQueries(request,originalQuery){
@@ -202,8 +197,9 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  if(!labels)return null;
  if(!rows.length)return labels.empty;
  const unconfirmed=rows.some(r=>r.countryUnconfirmed)?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):' ';
+ const indexed=rows.some(r=>r.evidenceProvider==='PistonTraders')?(language==='ro'?' Unele oferte provin din PistonTraders, motor independent care indexează stocurile dealerilor UK; prețul, disponibilitatea și anul afișat trebuie confirmate la dealer. Anul afișat nu confirmă fabricația.':language==='ca'?' Algunes ofertes provenen de PistonTraders, un índex independent de concessionaris del Regne Unit; confirma preu, disponibilitat i any al concessionari.':' Some listings come from PistonTraders, an independent index of UK dealers; confirm price, availability and year with the dealer. The advertised year does not confirm manufacture.') : '';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
- const lines=[labels.intro+unconfirmed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
+ const lines=[labels.intro+unconfirmed+indexed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
  for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,r.url]));
  return lines.join('\n');
 }
