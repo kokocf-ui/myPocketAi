@@ -40,7 +40,8 @@ try{
  assert.equal(await page.locator('.answer-reader .assistant-listing-card').count(),2);
  assert.equal(await page.locator('.answer-reader .assistant-listing-card').first().locator('h3').innerText(),'2012 BMW 5 Series');
  assert.match(await page.locator('.assistant-listing-card').first().innerText(),/120,000 mi/);
- assert.doesNotMatch(await page.locator('.assistant-listing-card').first().innerText(),/Nespecificat|for sale/);
+ assert.match(await page.locator('.assistant-listing-card').first().innerText(),/An în anunț: 2012/);
+ assert.doesNotMatch(await page.locator('.assistant-listing-card').first().innerText(),/Nespecificat|for sale|fabricație neconfirmată/);
  assert.equal(await page.locator('.assistant-listing-card').first().locator('a').getAttribute('href'),'https://classified.example/one');
  assert.ok(await page.locator('.answer-reader-body').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'cards fit without horizontal scrolling');
  const row=page.locator('.answer-reader .assistant-file-export');
@@ -53,7 +54,7 @@ try{
  assert.ok(pdf.startsWith('%PDF-1.4'));assert.match(pdf,/\/Type \/Page \/Parent 2 0 R[^\n]*\/F1 5 0 R[^\n]*\/Contents 3 0 R >>/);
  assert.ok(pdf.includes('https://classified.example/one'));assert.ok(pdf.includes('120,000 mi'));assert.ok(!pdf.includes('| --- |'));
  const saved=await page.evaluate(()=>window.__library[0]);assert.equal(saved.mode,'save');assert.deepEqual(saved.figures,[]);
- assert.ok(saved.text.includes('https://classified.example/one'));
+ assert.ok(saved.text.includes('https://classified.example/one'));assert.doesNotMatch(saved.text,/fabricație neconfirmată/);assert.match(saved.text,/An în anunț: 2012/);
  await page.locator('.answer-reader-close').tap();
  await page.evaluate(()=>window.__vehicleExportTest.openDocs());
  await page.locator('.my-documents-open').getByText('Raspuns_Eva.pdf').waitFor();
