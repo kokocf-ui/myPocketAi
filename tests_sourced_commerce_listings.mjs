@@ -49,3 +49,17 @@ console.log('PASS generic source-backed purchase lists: individual Product/Servi
  }finally{globalThis.fetch=prior}
 }
 console.log('PASS commerce denied page: no crawl, snippets or invented contact');
+// The actual Worker never renders over-budget, other-currency or nonmatching
+// offers for a simple object-plus-price request.
+{
+ const previous=globalThis.fetch;let aiCalls=0;
+ const products=[{...item,url:'https://shop.example/bike/123',name:'Bicicleta electrica',offers:{...item.offers,url:'https://shop.example/bike/123',price:'600'}},{...item,url:'https://shop.example/bike/456',name:'Bicicleta electrica',offers:{...item.offers,url:'https://shop.example/bike/456',price:'1600'}},{...item,url:'https://shop.example/bike/789',name:'Trotineta electrica',offers:{...item.offers,url:'https://shop.example/bike/789',price:'500'}}];
+ globalThis.fetch=async(input)=>{const u=typeof input==='string'?input:input.url;
+  if(u==='https://api.exa.ai/search')return Response.json({results:products.map(p=>({url:p.url,title:p.name,highlights:['bicicleta electrica for sale']}))});
+  if(u==='https://shop.example/robots.txt')return new Response('User-agent: *\nAllow: /');
+  const p=products.find(x=>x.url===u);if(p)return new Response(html(p),{headers:{'content-type':'text/html'}});
+  throw Error('unexpected '+u);
+ };
+ try{const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută bicicleta electrica sub £1000 și afișează o listă pdf'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{aiCalls++;return {response:'invented'}}}});const result=await res.json();assert.equal(result.commerce_listing_count,1,JSON.stringify(result));assert.match(result.reply,/GBP 600/);assert.doesNotMatch(result.reply,/1600|Trotineta/);assert.equal(aiCalls,0);}finally{globalThis.fetch=previous}
+}
+console.log('PASS Worker object and price constraints');

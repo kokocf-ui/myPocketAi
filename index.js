@@ -138,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.162 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.163 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -147,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.162",
+  version: "1.0.163",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3883,7 +3883,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.162'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.163'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -24511,7 +24511,9 @@ function assistantListingData(raw){
   while(j<lines.length&&/^\\s*\\|/.test(lines[j])){const values=cells(lines[j]);if(values.length!==headers.length)break;rows.push(values);j++}
   // Every row must have its own safe source. Otherwise keep the whole table intact.
   if(!rows.length){prose.push(lines[i++]);continue}
-  const titleIndex=headers.findIndex(h=>/^(?:model|produs|product|service|serviciu|produs sau serviciu|product or service|producte o servei|name|nume|denumire|title|títol|item|articol|proprietate|property|propietat)$/i.test(h));
+  let titleIndex=headers.findIndex(h=>/^(?:model|produs|product|service|serviciu|produs sau serviciu|product or service|producte o servei|name|nume|denumire|title|títol|item|articol|proprietate|property|propietat)$/i.test(h));
+  const sourceIndex=headers.findIndex(h=>/^(?:sursă|sursa|source|font|anunț|anunt|anunci|listing|link|url)$/i.test(h));
+  if(titleIndex<0&&sourceIndex>=0)titleIndex=headers.findIndex((h,n)=>n!==sourceIndex&&rows.every(row=>row[n]&&!safeUrl(row[n])&&!/^[\\d.,£€$% -]+$/.test(row[n])));
   if(titleIndex<0||!rows.every(row=>row.some((value,n)=>n!==titleIndex&&safeUrl(value)))){prose.push(lines[i++]);continue}
   flush();const group=rows.map((values,index)=>{
    let title=values[titleIndex].replace(/^used\\s+/i,'').replace(/\\s+for sale$/i,'').trim();

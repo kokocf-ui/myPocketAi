@@ -8,6 +8,7 @@ let html=await(await app.fetch(new Request('https://test.example/'))).text();
 const hook=String.raw`
 window.__vehicleExportTest={
  openDocs(){openModule('tools');renderMyDocuments()},
+ parse(text){return {data:assistantListingData(text),exported:assistantListingText(text)}},
  start(){
   state.language='ro';pocketRevealMainApp();showView('assistant');
   state.messages=[{role:'user',text:'Caută BMW seria 5, fabricație 2012-2015 vîndute în UK și afișează-mi o listă pdf'}];
@@ -56,6 +57,8 @@ try{
  const saved=await page.evaluate(()=>window.__library[0]);assert.equal(saved.mode,'save');assert.deepEqual(saved.figures,[]);
  assert.ok(saved.text.includes('https://classified.example/one'));assert.doesNotMatch(saved.text,/fabricație neconfirmată/);assert.match(saved.text,/An în anunț: 2012/);
  await page.locator('.answer-reader-close').tap();
+ const generic=await page.evaluate(()=>window.__vehicleExportTest.parse('| Obiect | Preț | Sursă |\n| --- | --- | --- |\n| Ceas | GBP 40 | https://shop.example/watch |'));
+ assert.equal(generic.data.items[0].title,'Ceas');assert.match(generic.exported,/GBP 40/);assert.match(generic.exported,/https:\/\/shop.example\/watch/);
  await page.evaluate(()=>window.__vehicleExportTest.openDocs());
  await page.locator('.my-documents-open').getByText('Raspuns_Eva.pdf').waitFor();
  assert.deepEqual(errors,[]);

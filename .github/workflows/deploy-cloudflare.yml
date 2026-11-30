@@ -162,6 +162,8 @@ jobs:
           node tests_assistant_pdf_vehicle.mjs
           node tests_vehicle_listing_evidence.mjs
           node tests_sourced_commerce_listings.mjs
+          node tests_listing_price_constraint.mjs
+          node tests_property_listing_evidence.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_assistant_intent_guards.mjs
           node tests_news_contextual_translation.mjs
@@ -268,6 +270,8 @@ jobs:
           node tests_assistant_understanding.mjs
           node tests_vehicle_listing_evidence.mjs
           node tests_sourced_commerce_listings.mjs
+          node tests_listing_price_constraint.mjs
+          node tests_property_listing_evidence.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_assistant_understanding_backend.mjs
           node tests_eva_identity_weather.mjs

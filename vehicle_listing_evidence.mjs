@@ -1,3 +1,4 @@
+import {listingPriceConstraint} from './listing_price_constraint.mjs';
 // Source-grounded public vehicle listings. Never turn search snippets, category
 // pages, brochures, or a seller's generic site footer into individual offers.
 const text=x=>typeof x==='string'?x.replace(/\s+/g,' ').trim().slice(0,240):'';
@@ -161,8 +162,9 @@ export function matchingVehicleListings(request,sources){
  const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
  const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
  const uk=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/i.test(q);
- const result=[],seen=new Set();
+ const result=[],seen=new Set(),cap=listingPriceConstraint(request);
  for(const source of sources||[])for(const row of source.vehicleListings||[]){
+  if(cap.kind==='unsupported'||cap.kind==='max'&&(row.currency!==cap.currency||!Number.isFinite(row.price)||row.price>cap.value))continue;
   const hay=normalize([row.title,row.brand,row.model].filter(Boolean).join(' '));
   if(brand&&!hay.includes(brand))continue;
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;

@@ -23,6 +23,8 @@ assert.equal(parse(product).items.length,2);assert.equal(parse('| Produs sau ser
 const property='| Proprietate | Adresă | Dormitoare | Preț | Agent | Telefon | Sursă |\n| --- | --- | --- | --- | --- | --- | --- |\n| Apartament | Grays | 2 | GBP 1400/month | Agent | 0123 | https://homes.example/listing/1 |';
 assert.equal(parse(property).items[0].title,'Apartament');assert.match(exportText(property),/Dormitoare: 2/);assert.match(exportText(property),/https:\/\/homes.example\/listing\/1/);
 assert.equal(parse('| Name | Source |\n| --- | --- |\n| One | https://ok.example |\n| Two | http://unsafe.example |'),null,'mixed unsafe sources remain unmodified');
+assert.equal(parse('| Obiect | Preț | Sursă |\n| --- | --- | --- |\n| Ceas | £40 | https://shop.example/watch |').items[0].title,'Ceas');
+assert.equal(parse('| Value | Price | Other |\n| --- | --- | --- |\n| One | 20 | https://shop.example/watch |'),null,'unknown title requires a source-labelled column');
 assert.equal(parse('| A | B |\n| --- | --- |\n| 1 | 2 |'),null,'ordinary tables keep existing rendering');
 assert.equal(parse('Nu am putut verifica.\n- https://example.com'),null,'empty result is not an offer');
 console.log('PASS source-backed listing cards and readable complete export, with missing fields omitted');

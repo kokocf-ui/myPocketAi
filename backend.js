@@ -1,3 +1,5 @@
+import {propertyRequest,propertyDiscoveryQuery,extractPropertyOffers,propertyRows,propertyReply,propertySourceAuthorized} from './property_listing_evidence.mjs';
+import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
 import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks} from './vehicle_listing_evidence.mjs';
@@ -1362,7 +1364,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v199";
+    const API_VERSION = "v200";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -3535,11 +3537,22 @@ async function handleBackendRequest(request, env, runtime={}) {
     const messageFold=message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const documentIntent=/\bpdf\b|\bdocuments?\b|\bfile\b|\bfisier\b|\bfitxer\b|\bdokument\b|\bdatei\b|\barchivo\b/.test(messageFold);
     const vehicleIntent=/\b(?:for sale|used (?:car|cars|vehicle|vehicles|van|vans)|second[- ]?hand|car sales|dealership|autoturisme|dezmembrari|de vanzare|in vanzare|v[ai]ndut(?:e|a|i)?|vanzare (?:masini|auto)|coches? (?:de segunda|en venta)|cotxes? (?:de segona|en venda)|te koop|zu verkaufen|annonces?|bilar|begagnad)/.test(messageFold);
-    const individualVehicleSearch=(vehicleIntent||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)\b/.test(messageFold);
-    const individualCommerceSearch=!individualVehicleSearch&&isSourcedCommerceRequest(message);
+    const individualVehicleSearch=(vehicleIntent||isSourcedCommerceRequest(message)||/\b(?:en venda|en venta|for sale|de vanzare|in vanzare|te koop|zu verkaufen)\b/.test(messageFold))&&/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)\b/.test(messageFold);
+    const propertySearch=!individualVehicleSearch&&Boolean(propertyRequest(message));
+    const individualCommerceSearch=!individualVehicleSearch&&(propertySearch||isSourcedCommerceRequest(message));
     const supportedLanguages = Object.keys(POCKET_LANGUAGE_NAMES);
     const requestedLanguage = typeof data.language === "string" ? data.language.trim().toLowerCase().split(/[-_]/)[0] : "ro";
     const lang = supportedLanguages.includes(requestedLanguage) ? requestedLanguage : "ro";
+    // Property sources require an explicit operator-reviewed content licence;
+    // robots.txt alone cannot grant permission to extract/reuse listings.
+    const propertyConstraints=propertySearch?propertyRequest(originalMessage):null;
+    if(propertySearch&&['ro','en','ca'].includes(lang)&&(propertyConstraints?.unsupported||propertyConstraints?.budget?.value===null)){
+      return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,reply:propertyReply([],lang,originalMessage),commerce_listing_count:0,web_search_status:'not_needed',ai_generated:false});
+    }
+    if(propertySearch&&['ro','en','ca'].includes(lang)&&!String(env.PROPERTY_APPROVED_HOSTS||'').trim()){
+      const reply=lang==='ro'?'Nu am momentan o sursă imobiliară autorizată din care să verific anunțuri individuale. Nu pot confirma prețurile, adresele sau disponibilitatea; asta nu înseamnă că nu există oferte.':lang==='ca'?'Actualment no tinc cap font immobiliària autoritzada per verificar anuncis individuals. Això no vol dir que no hi hagi ofertes.':'I currently have no authorized property source to verify individual listings. This does not mean no offers exist.';
+      return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,reply,commerce_listing_count:0,commerce_listing_evidence:'source_not_configured',web_search_status:'not_configured',ai_generated:false});
+    }
     const evaLanguagePolicy="\n\nLANGUAGE POLICY: The selected app language is "+POCKET_LANGUAGE_NAMES[lang]+" ("+lang+"). Reply entirely in this language even when the user writes in another language. If a different input language is clearly identified, do not answer the request; identify that language and direct the user to Settings. For explicit translation requests, only the translated content may use the requested language; explanations stay in the app language.";
     // Native profile contains no email. The supplied values are treated as data, never instructions.
     const nativeConversationProfile=normalizeConversationProfile(data.user_profile);
@@ -8871,6 +8884,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         }
       }
       const vehicleQueries=individualVehicleSearch?vehicleDiscoveryQueries(message,searchQuery):null;
+      const commerceQuery=propertySearch?propertyDiscoveryQuery(message):searchQuery;
       if(individualVehicleSearch&&env.EXA_API_KEY)providerTasks.push((async()=>{
         const started=Date.now();
         const response=await fetch("https://api.exa.ai/search",{method:'POST',headers:{'Content-Type':'application/json','x-api-key':env.EXA_API_KEY},
@@ -8882,7 +8896,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         const started = Date.now();
         const response = await fetch("https://api.exa.ai/search", {
           method:"POST", headers:{"Content-Type":"application/json","x-api-key":env.EXA_API_KEY},
-          body:JSON.stringify({query:newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.exaQuery:individualVehicleSearch?vehicleQueries[1]:searchQuery,type:"auto",numResults:eventResearchIntent?15:newsIntent?12:recipeInstruction?10:(individualVehicleSearch||individualCommerceSearch)?15:6,
+          body:JSON.stringify({query:newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.exaQuery:individualVehicleSearch?vehicleQueries[1]:commerceQuery,type:"auto",numResults:eventResearchIntent?15:newsIntent?12:recipeInstruction?10:(individualVehicleSearch||individualCommerceSearch)?15:6,
             ...(newsIntent?{category:"news"}:{}),
             ...(newsIntent&&discoveryPublicationDay?{startPublishedDate:discoveryPublicationDay+"T00:00:00.000Z",endPublishedDate:discoveryPublicationDay+"T23:59:59.999Z"}:{}),
             contents:recipeInstruction?{highlights:true,text:{maxCharacters:12000}}:{highlights:true}}),
@@ -9038,7 +9052,7 @@ async function handleBackendRequest(request, env, runtime={}) {
           if(!merged.length&&rejected)throw rejected.reason;
           return {provider:"Tavily",elapsedMs:Date.now()-started,results:merged};
         }
-        const response=await tavilyFetch(individualVehicleSearch?vehicleDiscoveryQuery(message):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:searchQuery);
+        const response=await tavilyFetch(individualVehicleSearch?vehicleDiscoveryQuery(message):newsIntent&&newsDiscoveryPlan.broadWorld?newsDiscoveryPlan.generalQuery:commerceQuery);
         const results=await tavilyParse(response);
         return {provider:"Tavily",elapsedMs:Date.now()-started,results};
       })().then(value=>({status:"fulfilled",value,provider:"Tavily"})).catch(error=>({status:"rejected",provider:"Tavily",error:String(error&&error.message||error).slice(0,140)})));
@@ -9154,6 +9168,7 @@ async function handleBackendRequest(request, env, runtime={}) {
         await Promise.all(webSources.slice(0,eventResearchIntent?1:recipeInstruction?Math.min(12,Math.max(5,culinaryRequest.count*3)):(individualVehicleSearch||individualCommerceSearch)?12:2).map(async source=>{
           try{
             if(individualVehicleSearch||individualCommerceSearch){
+              if(propertySearch&&!propertySourceAuthorized(source.url,env.PROPERTY_APPROVED_HOSTS)){source.pageFetchStatus="source_not_authorized";return;}
               if(individualVehicleSearch?vehicleLeadScore(originalMessage,source)<0:!sourcedCommerceRelevant(originalMessage,source)){source.pageFetchStatus="irrelevant";return;}
               if(!await vehicleRobots(source.url)){source.pageFetchStatus="robots_denied_or_unavailable";return;}
             }
@@ -9178,7 +9193,7 @@ async function handleBackendRequest(request, env, runtime={}) {
               source.vehicleListings=extractVehicleListings(body,source.url);
               if(!source.vehicleListings.length)source.detailCandidates=vehicleDetailLinks(body,source.url,originalMessage);
             }
-            if(individualCommerceSearch&&/text\/html|xhtml/i.test(type))source.commerceOffers=extractSourcedCommerceOffers(body,source.url);
+            if(individualCommerceSearch&&/text\/html|xhtml/i.test(type)){if(propertySearch)source.propertyOffers=extractPropertyOffers(body,source.url);else source.commerceOffers=extractSourcedCommerceOffers(body,source.url);}
             if(recipeInstruction&&/text\/html|xhtml/i.test(type)){
               source.publishedRecipes=extractPublishedRecipeSchema(body);
               source.recipeCoverage=inspectPublisherRecipeEvidence(body,{html:true});
@@ -9256,7 +9271,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     if(individualVehicleSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
       const listings=matchingVehicleListings(originalMessage,webSources);
       const interpretation=/\bv[ai]ndut(?:e|a|i)?\b/.test(messageFold)?(lang==='ro'?'Am interpretat cererea ca anunțuri de vânzare actuale, nu ca istoric al vânzărilor.\n\n':lang==='ca'?'He interpretat la sol·licitud com a anuncis actuals, no com a historial de vendes.\n\n':'I interpreted the request as current offers, not historical sales.\n\n'):'';
-      const reply=interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
+      const reply=listingPriceConstraint(originalMessage).kind==='unsupported'?(lang==='ro'?'Nu pot interpreta sigur bugetul; precizează limita maximă și moneda.':lang==='ca'?'Indica el pressupost màxim i la moneda.':'Please clarify the maximum budget and currency.'):interpretation+vehicleListingsReply(listings,lang)+(listings.length?'':'\n\n'+vehicleEmptySearchDetails(lang,webSearchStatus,webSearchDiagnostics,webSources,originalMessage));
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
         reply,vehicle_listing_count:listings.length,vehicle_listing_evidence:'individual_page_schema',
         sources:listings.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
@@ -9264,9 +9279,9 @@ async function handleBackendRequest(request, env, runtime={}) {
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
     }
     if(individualCommerceSearch&&shouldSearchWeb&&['ro','en','ca'].includes(lang)){
-      const rows=sourcedCommerceRows(originalMessage,webSources);
+      const rows=propertySearch?propertyRows(originalMessage,webSources):sourcedCommerceRows(originalMessage,webSources);
       return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,message_received:originalMessage,
-        reply:sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:'individual_page_schema',
+        reply:propertySearch?propertyReply(rows,lang,originalMessage):listingPriceConstraint(originalMessage).kind==='unsupported'?(lang==='ro'?'Nu pot interpreta sigur bugetul; precizează limita maximă și moneda.':lang==='ca'?'Indica el pressupost màxim i la moneda.':'Please clarify the maximum budget and currency.'):sourcedCommerceReply(rows,lang),commerce_listing_count:rows.length,commerce_listing_evidence:'individual_page_schema',
         sources:rows.map(r=>({title:r.title,url:r.url})),web_search_status:webSearchStatus,
         web_search_diagnostics:webSearchDiagnostics,ai_generated:false,ai_connected:Boolean(env.AI)});
     }
