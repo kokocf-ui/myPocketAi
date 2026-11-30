@@ -356,7 +356,7 @@ jobs:
     if: inputs.test_listing_browser == true
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
