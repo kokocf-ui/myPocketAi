@@ -11,11 +11,35 @@ let rows=matchingVehicleListings('BMW seria 5 de vânzare în Anglia din 2012 p�
 assert.deepEqual(rows.map(r=>[r.year,r.price]),[[2012,6000],[2012,9000],[2014,7000]]);
 assert.match(vehicleListingsReply(rows,'ro'),/Example seller.*12 Test Road.*\+44 1234 567890.*sales@example.test/);
 assert.equal(extractVehicleListings(s1.html,'https://classified.example/search').length,0,'A category page is not an individual listing');
+{
+ const url='https://kfz-wolfram.qualitaetshaendler.de/fahrzeugdetail/?fahrzeug_id=1';
+ const item={'@type':'Car',url,name:'BMW 520',dateVehicleFirstRegistered:'2015-04-01',offers:{'@type':'Offer',price:11.69,priceCurrency:'EUR'}};
+ assert.equal(extractVehicleListings(`<script type="application/ld+json">${JSON.stringify(item)}</script>`,url).length,0,'known unreliable structured price must not be published');
+}
 assert.equal(extractVehicleListings(source('sold',2013,5000,{offers:{'@type':'Offer',price:5000,priceCurrency:'GBP',availability:'https://schema.org/OutOfStock'}}).html,'https://classified.example/cars/sold').length,0);
 assert.equal(matchingVehicleListings('BMW seria 5 de vânzare în Anglia 2012 2015',[{vehicleListings:extractVehicleListings(source('other',2013,4000,{name:'BMW 3 Series 330d',model:'330d'}).html,'https://classified.example/cars/other')}]).length,0);
 const modelOnly=extractVehicleListings(source('model-year',2014,7000,{productionDate:undefined,vehicleModelDate:'2014'}).html,'https://classified.example/cars/model-year');
 assert.equal(modelOnly[0].year,null,'Model year alone is not a manufacturing date');
 assert.match(vehicleListingsReply(modelOnly,'ro'),/Nespecificat \(an model 2014\)/);
+// Registration data is useful in many European ads, but never proves manufacture.
+{
+ const make=value=>source('registration',2015,11000,{productionDate:undefined,vehicleModelDate:undefined,dateVehicleFirstRegistered:value,offers:{'@type':'Offer',price:11000,priceCurrency:'EUR',seller:{address:{addressCountry:'DE'}}}});
+ for(const date of ['2015','2015-04','2015-04-30','04/2015']){
+  const page=make(date),record=extractVehicleListings(page.html,page.url)[0];
+  assert.equal(record.year,null);assert.equal(record.registrationYear,2015);
+  const matches=matchingVehicleListings('BMW seria 5 2012-2017 de vânzare în Germania',[{vehicleListings:[record]}],{requestedCountry:'DE'});
+  assert.equal(matches.length,1);assert.match(vehicleListingsReply(matches,'ro'),/Nespecificat \(prima înmatriculare 2015\)/);
+  assert.match(vehicleListingsReply(matches,'en'),/Not stated \(first registration 2015\)/);
+  assert.equal(matchingVehicleListings('BMW seria 5 2016-2017 de vânzare',[{vehicleListings:[record]}]).length,0);
+ }
+ for(const date of ['2015-13-01','2015-02-30','2015-00','13/2015','01/02/2015','2015-04-01Tbad','']){
+  const page=make(date),record=extractVehicleListings(page.html,page.url)[0];assert.equal(record.registrationYear,null,date);
+  assert.equal(matchingVehicleListings('BMW seria 5 2012-2017 de vânzare',[{vehicleListings:[record]}]).length,0,date);
+ }
+ const product=make('2015-04-01');
+ product.html=product.html.replace('"@type":"Car"','"@type":"Product"');
+ assert.equal(extractVehicleListings(product.html,product.url)[0].registrationYear,2015);
+}
 const missing=source('missing',2013,8000,{offers:{'@type':'Offer',price:8000,priceCurrency:'GBP',seller:{name:'Seller',address:{addressCountry:'GB'}}}});
 assert.match(vehicleListingsReply(extractVehicleListings(missing.html,missing.url),'ro'),/Nespecificat/);
 const unlocated=source('unknown',2013,8000,{offers:{'@type':'Offer',price:8000,priceCurrency:'GBP',seller:{name:'Seller'}}});

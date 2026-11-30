@@ -54,6 +54,10 @@ function pistonHeadsSpecs(html,url){
   transmission:/^(?:auto|automatic|manual|semi-auto|semi-automatic)$/i.test(fields.gearbox||'')?fields.gearbox:''};
 }
 export function extractVehicleListings(html,sourceUrl){
+ // An inspected dealer returned a structured price inconsistent with the
+ // visible price. Do not infer a correction or publish it as a verified offer.
+ // Keep this exact host disabled until its data and reuse rights are reviewed.
+ try{if(new URL(sourceUrl).hostname.toLowerCase()==='kfz-wolfram.qualitaetshaendler.de')return []}catch{return []}
  const found=[];
  for(const match of String(html||'').slice(0,350000).matchAll(/<script\b[^>]*\btype\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script\s*>/gi)){
   let parsed;try{parsed=JSON.parse(match[1])}catch{continue}
@@ -62,7 +66,7 @@ export function extractVehicleListings(html,sourceUrl){
    const itemBrand=text(typeof item.brand==='object'?item.brand.name:item.brand);
    const namedVehicleProduct=types.includes('product')&&/^(?:bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)$/i.test(itemBrand)
      &&/\b(?:used|for sale)\b/i.test(text(item.name))&&/\b(?:19|20)\d{2}\b/.test(text(item.name));
-   if(!types.some(t=>['car','vehicle'].includes(t))&&!(types.includes('product')&&(item.mileageFromOdometer||item.vehicleIdentificationNumber||item.vehicleModelDate))&&!namedVehicleProduct)continue;
+   if(!types.some(t=>['car','vehicle'].includes(t))&&!(types.includes('product')&&(item.mileageFromOdometer||item.vehicleIdentificationNumber||item.vehicleModelDate||item.dateVehicleFirstRegistered))&&!namedVehicleProduct)continue;
    const offer=one(item.offers);if(!offer||typeof offer!=='object'||/aggregateoffer/i.test(String(offer['@type']||'')))continue;
    if(/outofstock|soldout|discontinued/i.test(String(offer.availability||'')))continue;
    const itemUrl=text(item.url)||text(offer.url)||text(item.mainEntityOfPage?.['@id']);
@@ -72,6 +76,17 @@ export function extractVehicleListings(html,sourceUrl){
    // Model/registration year is not proof of the manufacturing year.
    const parseYear=v=>{const n=Number(String(v||'').slice(0,4));return Number.isInteger(n)&&n>=1900&&n<=2100?n:null};
    const year=parseYear(item.productionDate),modelYear=parseYear(item.vehicleModelDate||item.modelDate);
+   // dateVehicleFirstRegistered is not the manufacture year. Accept only a
+   // year, ISO date, or explicit month/year; never guess ambiguous dates.
+   const registration=String(item.dateVehicleFirstRegistered??'').trim();
+   let registrationYear=null;
+   const iso=registration.match(/^((?:19|20)\d{2})(?:-(\d{2})(?:-(\d{2}))?)?$/);
+   const monthYear=registration.match(/^(0?[1-9]|1[0-2])\s*\/\s*((?:19|20)\d{2})$/);
+   if(iso){
+    const y=Number(iso[1]),m=iso[2]?Number(iso[2]):1,d=iso[3]?Number(iso[3]):1;
+    const date=new Date(Date.UTC(y,m-1,d));
+    if(date.getUTCFullYear()===y&&date.getUTCMonth()===m-1&&date.getUTCDate()===d)registrationYear=parseYear(iso[1]);
+   }else if(monthYear)registrationYear=parseYear(monthYear[2]);
    const advertisedYear=namedVehicleProduct?parseYear(text(item.name).match(/\b(?:19|20)\d{2}\b/)?.[0]):null;
    const brand=text(typeof item.brand==='object'?item.brand.name:item.brand),model=text(item.model);
    const title=pistonHeadsCaption(html,sourceUrl,brand,advertisedYear)||text(item.name);
@@ -86,7 +101,7 @@ export function extractVehicleListings(html,sourceUrl){
    const sellerName=seller&&typeof seller==='object'?text(seller.name):'';
    const contact=pistonHeadsSellerContact(html,sourceUrl,sellerName);
    const specs=pistonHeadsSpecs(html,sourceUrl);
-   found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,price,currency,mileage:mileage||specs.mileage||'',
+   found.push({url:sourceUrl,title,brand,model,year,modelYear,advertisedYear,registrationYear,price,currency,mileage:mileage||specs.mileage||'',
     fuel:text(item.fuelType)||specs.fuel||'',transmission:text(item.vehicleTransmission)||specs.transmission||'',
     seller:sellerName,address:addressText||contact.location||'',addressIsLocalityOnly:!addressText&&!!contact.location,country:country||contact.country||'',
     phone:(seller&&typeof seller==='object'?text(seller.telephone):'')||contact.phone||'',email:seller&&typeof seller==='object'?text(seller.email):''});
@@ -176,7 +191,7 @@ export function matchingVehicleListings(request,sources,{requestedCountry='',cou
   if(/\b(?:diesel|motorina)\b/.test(q)&&!/\bdiesel\b/.test(normalize(row.fuel)))continue;
   if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:auto|automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
-  const availableYear=row.year??row.modelYear??row.advertisedYear;
+  const availableYear=row.year??row.modelYear??row.advertisedYear??row.registrationYear;
   const yearRange=requestedYearRange(q);
   if(years.length>=2&&(!availableYear||(yearRange?(availableYear<Math.min(...years)||availableYear>Math.max(...years)):!years.includes(availableYear))))continue;
   if(years.length===1&&availableYear!==years[0])continue;
@@ -208,7 +223,7 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  const indexed=rows.some(r=>r.evidenceProvider==='PistonTraders')?(language==='ro'?' Unele oferte provin din PistonTraders, motor independent care indexează stocurile dealerilor UK; prețul, disponibilitatea și anul afișat trebuie confirmate la dealer. Anul afișat nu confirmă fabricația.':language==='ca'?' Algunes ofertes provenen de PistonTraders, un índex independent de concessionaris del Regne Unit; confirma preu, disponibilitat i any al concessionari.':' Some listings come from PistonTraders, an independent index of UK dealers; confirm price, availability and year with the dealer. The advertised year does not confirm manufacture.') : '';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
  const lines=[labels.intro+unconfirmed+indexed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
- for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,r.url]));
+ for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':r.advertisedYear?' ('+(language==='ro'?'an în anunț, fabricație neconfirmată':language==='ca'?'any anunciat, fabricació no confirmada':'advertised year, manufacture unconfirmed')+' '+r.advertisedYear+')':r.registrationYear?' ('+(language==='ro'?'prima înmatriculare':language==='ca'?'primera matriculació':'first registration')+' '+r.registrationYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address+(r.addressIsLocalityOnly?(language==='ro'?' (localitate; adresa completă nespecificată)':language==='ca'?' (localitat; adreça completa no indicada)':' (locality; full address not stated)'):''),r.phone,r.email,r.url]));
  return lines.join('\n');
 }
 

@@ -1366,7 +1366,7 @@ const ROUTE_REPLY_TEXT={
 
 async function handleBackendRequest(request, env, runtime={}) {
     if(request.signal?.aborted)return Response.json({status:"error",reason:"search_timeout",transit:[]},{status:408});
-    const API_VERSION = "v207";
+    const API_VERSION = "v208";
     // The previous FP8 model took 32–55 seconds on live mobile requests.
     // Keep the supported fast 8B default; allow only a deployed, active fast model as an override.
     const allowedTextModels=["@cf/meta/llama-3.1-8b-instruct-fast","@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
@@ -2773,13 +2773,22 @@ async function handleBackendRequest(request, env, runtime={}) {
           error:isWorkersAiQuotaExceeded(error)?'ai_quota_exceeded':'education_translation_unavailable'},503);
       }
     }
+    // Recognized listing requests have deterministic, source-grounded replies
+    // in these three UI languages. Their input language need not match the UI.
+    // Keep the general language gate for other requests and unsupported locales.
+    const listingLanguageException=(value,selected)=>{
+      if(!['ro','en','ca'].includes(selected))return false;
+      const q=String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+      const vehicle=/\b(?:car|cars|vehicle|vehicles|van|vans|masina|masini|autoturism|autoturisme|cotxe|cotxes|coche|coches|bmw|audi|mercedes|toyota|ford|volkswagen|volvo|vauxhall|opel|renault|peugeot|skoda|tesla|nissan|honda|kia|hyundai)\b/.test(q)&&/\b(?:for sale|used (?:car|cars|vehicle|vehicles|van|vans)|second[- ]?hand|car sales|dealership|autoturisme|dezmembrari|de vanzare|in vanzare|v[ai]ndut(?:e|a|i)?|vanzare (?:masini|auto)|coches? (?:de segunda|en venta)|cotxes? (?:de segona|en venda)|te koop|zu verkaufen|annonces?|bilar|begagnad|en venda|en venta)\b/.test(q);
+      return vehicle||Boolean(propertyRequest(value))||isSourcedCommerceRequest(value);
+    };
     // Intercept before handoffs, creative generation, dialogue or research. The
     // separate check lets clients protect their local-only paths as well.
     if((data?.module||'assistant')==='assistant'&&typeof data.message==='string'&&data.message.trim()&&data.message.length<=4000){
       const requested=String(data.language||'').toLowerCase().split(/[-_]/)[0];
       const selected=POCKET_LANGUAGE_NAMES[requested]?requested:null;
       const detected=selected?detectAssistantLanguage(data.message):null;
-      if(selected&&detected&&detected!==selected){
+      if(selected&&detected&&detected!==selected&&!listingLanguageException(data.message,selected)){
         let reply=languageGateReply(selected,detected);
         const localizedByModel=!reply;
         // No user text is sent for localizing this fixed notice.

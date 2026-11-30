@@ -16,4 +16,16 @@ for(const [language,message] of [['ro','Salut! Ce faci?'],['en','How are you?'],
  const [status,body]=await request({language,message,language_check_only:true});assert.equal(status,200);assert.equal(body.language_mismatch,false,message);
 }
 const [,translation]=await request({module:'education_translate',language:'ca',message:'Translate this educational JSON accurately from Romanian to Catalan: {"a":"Salut"}'});assert.notEqual(translation.language_mismatch,true);
-console.log('PASS assistant language gate: real endpoint, early block, checks and translation isolation');
+// The listing exception is narrow: selected output language remains unchanged;
+// real sources below are simulated, and the preflight must agree with the reply.
+for(const [language,message] of [
+ ['en','Caută apartament de închiriat în Germania'],
+ ['en','Caută BMW seria 5 de vânzare în Germania 2012-2017'],
+ ['ro','please search for cars for sale in Germany']
+]){
+ const [,check]=await request({language,message,language_check_only:true});assert.equal(check.language_mismatch,false,message);
+ const [,body]=await request({language,message});assert.notEqual(body.language_mismatch,true,message);assert.equal(body.language,language);
+ if(message.includes('apartament')){assert.equal(body.commerce_listing_evidence,'source_not_configured');assert.match(body.reply,/authorized property source/i)}
+ else assert.equal(body.vehicle_listing_count,0);
+}
+console.log('PASS assistant language gate: ordinary conversations remain gated; supported listing requests use UI language irrespective of recognized input language');

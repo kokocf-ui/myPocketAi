@@ -14,7 +14,7 @@ assert.ok(globalRows.every(x=>!x.countryUnconfirmed));
 const {default:worker}=await import('./backend.js');
 const {webcrypto}=await import('node:crypto');globalThis.crypto??=webcrypto;
 const good='https://dealer.example/cars/germany',wrong='https://dealer.example/cars/britain';
-const data=country=>({'@type':'Car',name:'BMW 5 Series 520d',brand:{name:'BMW'},model:'520d',url:country==='Germany'?good:wrong,vehicleModelDate:'2014',offers:{'@type':'Offer',price:7000,priceCurrency:'EUR',seller:{name:'Dealer',address:{addressCountry:country}}}});
+const data=country=>({'@type':'Car',name:'BMW 5 Series 520d',brand:{name:'BMW'},model:'520d',url:country==='Germany'?good:wrong,dateVehicleFirstRegistered:'2014-04-15',offers:{'@type':'Offer',price:7000,priceCurrency:'EUR',seller:{name:'Dealer',address:{addressCountry:country}}}});
 let queries=[],tavilyQueries=[],ukApiCalls=0;
 const old=globalThis.fetch;
 globalThis.fetch=async(input,opts={})=>{
@@ -30,5 +30,9 @@ try{
  const res=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:request})}),{EXA_API_KEY:'fixture',TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
  const body=await res.json();assert.equal(res.status,200);assert.equal(body.vehicle_listing_count,1,JSON.stringify(body));assert.equal(ukApiCalls,0);assert.equal(queries.length,2);assert.ok(queries.every(q=>/germania/i.test(q)));assert.ok(queries.some(q=>/Gebrauchtwagen kaufen/.test(q)));assert.ok(queries.some(q=>!/Gebrauchtwagen kaufen/.test(q)),'keep a separate original discovery path');assert.equal(body.sources[0].url,good);assert.equal(body.web_search_diagnostics.searchCountry,'DE');
  assert.equal(tavilyQueries.length,1);assert.match(tavilyQueries[0],/Gebrauchtwagen kaufen/);assert.match(tavilyQueries[0],/2012/);assert.match(tavilyQueries[0],/2017/);
+ assert.match(body.reply,/Nespecificat \(prima înmatriculare 2014\)/);
+ // Same Romanian request with an English interface still takes the sourced path.
+ const english=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'en',message:request})}),{EXA_API_KEY:'fixture',TAVILY_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model')}}});
+ const result=await english.json();assert.equal(result.language,'en');assert.equal(result.vehicle_listing_count,1);assert.match(result.reply,/Not stated \(first registration 2014\)/);assert.equal(result.sources[0].url,good);
 }finally{globalThis.fetch=old}
 console.log('PASS non-UK vehicle search: explicit country preserved, UK-only source not used, structured foreign country excluded');
