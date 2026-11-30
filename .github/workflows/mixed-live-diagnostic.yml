@@ -276,8 +276,8 @@ jobs:
         run: node tests_pistontraders_vehicle_source.mjs
       - name: Four BMW variants using only the public inventory API
         run: node scripts/diagnose_pistontraders_live.mjs --allow-network
-      - name: One exact reported vehicle search against deployed backend (no transport probes)
-        run: node scripts/diagnose_vehicle_live.mjs --allow-network
+      - name: Four reported BMW variants against deployed backend (may use search quota, no transport)
+        run: node scripts/diagnose_vehicle_live.mjs --allow-network --four-variants
 
   dealer-schema-diagnostic:
     if: inputs.inspect_dealer_schema == true
