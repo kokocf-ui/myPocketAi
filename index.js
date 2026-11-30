@@ -1343,6 +1343,7 @@ main.page:has(#view-tools.active){overflow:hidden!important;padding-bottom:calc(
 .answer-reader-controls button,.answer-reader-controls select{border:1px solid #5597ac;border-radius:10px;background:#0c2e45;color:#e4ffff;min-height:40px;padding:6px 10px;font:inherit;font-size:14px}
 .answer-reader-controls label{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:14px}
 .answer-reader-body{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;padding:16px;font-size:17px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;scroll-behavior:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+body:has(.answer-reader) .extra-fun-daily-banner{display:none!important}
 .assistant-listing-note{font-size:13px;line-height:1.45;color:#c6dce7;margin:12px 2px 14px}
 .assistant-listing-card{box-sizing:border-box;width:100%;min-width:0;background:linear-gradient(145deg,#173c50,#102b3d);border:1px solid #4b8193;border-radius:15px;padding:14px;margin:0 0 12px;box-shadow:0 3px 8px #03101b55;overflow-wrap:anywhere}
 .assistant-listing-card h3{margin:0 0 9px;color:#e9fbff;font-size:17px;line-height:1.35}
@@ -25200,7 +25201,7 @@ const POCKET_HISTORY_MAX=60;
 function pocketStoredTurns(messages){
  return (Array.isArray(messages)?messages:[]).filter(m=>
   m&&['user','assistant'].includes(m.role)&&typeof (m.text??m.content)==='string')
-  .map(m=>{const value=String(m.text??m.content);return {role:m.role,text:m.role==='assistant'&&assistantListingData(value)?value:value.slice(0,1800)}}).slice(-40);
+  .map(m=>{const value=String(m.text??m.content);return {role:m.role,text:m.role==='assistant'&&typeof assistantListingData==='function'&&assistantListingData(value)?value:value.slice(0,1800)}}).slice(-40);
 }
 function loadHistory(){
  try{
