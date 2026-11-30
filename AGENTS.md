@@ -8,6 +8,10 @@ La sfârșitul **fiecărei lucrări**, adaugă în `VERSION_JOB_AUDIT.md` o înr
 
 Pentru buildurile APK de test, `scripts/check_latest_test_base.mjs` verifică prin GitHub că sursa candidatului conține commitul celui mai recent test semnat și oprește buildul când nu se poate demonstra. Același control este aplicat deployului manual backend-only; **nu este aplicat automat deployului de pe `main`**, care poate avea o linie de release diferită. Fiecare APK publicat de workflow include separat `myPocketAI-build-info.txt` în release, cu commit, versiune, hash și run. Aceste controale ajută, dar nu certifică funcționarea live sau pe telefon. Pentru integrare pe altă linie de istoric, comparația și rezolvarea trebuie făcute explicit, nu ocolite prin simpla mărire a versiunii.
 
+## Etapa recentă — fabricație auto și surse europene (2026-11-30)
+
+Backend v209 este publicat din `4adc134` și verificat ulterior fără redeploy; UI/APK rămâne 1.0.164 din `78c932b`. Criteriul explicit de fabricație cere date de producție, nu an de model, an afișat sau prima înmatriculare; cazul live UK a avut 0 rezultate explicite față de 12 pentru cererea generică. Aceasta nu dovedește absența ofertelor și recunoașterea formulărilor nu este universală. DealerMAX MCP italian a răspuns live, dar nu este integrat: căutarea semantică nu filtrează modelul exact, există valori zero/TVA, iar drepturile de afișare/export în aplicație necesită clarificare. Trellistate HTTP 500, Domoleo drepturi și acces neconfirmate; nu afirma acoperire europeană completă. Linkuri, teste și limite în `VERSION_JOB_AUDIT.md`.
+
 Textele de mai jos sunt **istorice**; orice „branch activ” vechi nu înlocuiește nota de ramură a sesiunii curente și nici auditul actual.
 
 
