@@ -143,3 +143,19 @@ const tooEarly={...overnightAccess,startDateTime:'2026-11-19T07:00:00Z'};
 const rejectedEarly=await connectCandidateFlightToGround({}, {origin,destination,flight,requestedAt:'2026-11-20T08:00:00Z'},
  {...mocks,planAccess:async()=>({status:'success',journeys:[tooEarly]})});
 assert.equal(rejectedEarly.completeDoorToDoor,false,'Do not accept a route before the relaxed bound');
+
+// Exercise the actual connector-to-national fallback contract; a swallowed
+// undefined language variable previously prevented BOTH national planners.
+{
+ const calls=[];
+ const fallback=await connectCandidateFlightToGround(...args,{
+  ...mocks,planAccess:async()=>({status:'unavailable',journeys:[]}),
+  planEgress:async()=>({status:'unavailable',journeys:[]}),
+  planNationalAccess:async(_,q)=>{calls.push(['access',q]);return {status:'scheduled_connection_found',journey:access.journeys[0]}},
+  planNationalEgress:async(_,q)=>{calls.push(['egress',q]);return {status:'scheduled_connection_found',journey:egress.journeys[0]}}
+ });
+ assert.equal(fallback.completeDoorToDoor,true);
+ assert.deepEqual(calls.map(([name])=>name),['access','egress']);
+ assert.ok(calls.every(([,query])=>query.lang==='ro'));
+ assert.equal(calls[0][1].deadlineMs,Date.parse('2026-11-20T04:35:00Z'));
+}

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply} from './vehicle_listing_evidence.mjs';
+import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleEmptySearchDetails} from './vehicle_listing_evidence.mjs';
 const source=(id,year,price,overrides={})=>{
  const url=`https://classified.example/cars/${id}`;
  const data={'@type':'Car',name:`BMW 5 Series 520d ${year}`,brand:{name:'BMW'},model:'520d',url,productionDate:String(year),mileageFromOdometer:{value:85000,unitText:'miles'},fuelType:'Diesel',vehicleTransmission:'Automatic',offers:{'@type':'Offer',price,priceCurrency:'GBP',seller:{name:'Example seller',telephone:'+44 1234 567890',email:'sales@example.test',address:{streetAddress:'12 Test Road',addressLocality:'Leeds',postalCode:'LS1 1AA',addressCountry:'GB'}}},...overrides};
@@ -19,24 +19,56 @@ assert.match(vehicleListingsReply(modelOnly,'ro'),/Nespecificat \(an model 2014\
 const missing=source('missing',2013,8000,{offers:{'@type':'Offer',price:8000,priceCurrency:'GBP',seller:{name:'Seller',address:{addressCountry:'GB'}}}});
 assert.match(vehicleListingsReply(extractVehicleListings(missing.html,missing.url),'ro'),/Nespecificat/);
 const unlocated=source('unknown',2013,8000,{offers:{'@type':'Offer',price:8000,priceCurrency:'GBP',seller:{name:'Seller'}}});
-assert.equal(matchingVehicleListings('BMW seria 5 de vânzare în Anglia 2012 2015',[{vehicleListings:extractVehicleListings(unlocated.html,unlocated.url)}]).length,0,'GBP is not proof of UK location');
+const unconfirmed=matchingVehicleListings('BMW seria 5 de vânzare în Anglia între 2012 și 2015',[{vehicleListings:extractVehicleListings(unlocated.html,unlocated.url)}]);
+assert.equal(unconfirmed.length,1);assert.equal(unconfirmed[0].countryUnconfirmed,true);
+assert.match(vehicleListingsReply(unconfirmed,'ro'),/locația UK nu este confirmată/,'GBP is not proof of UK location');
+const foreign=source('foreign',2013,8000,{offers:{'@type':'Offer',price:8000,priceCurrency:'GBP',seller:{address:{addressCountry:'FR'}}}});
+assert.equal(matchingVehicleListings('BMW seria 5 de vânzare în UK între 2012 și 2015',[{vehicleListings:extractVehicleListings(foreign.html,foreign.url)}]).length,0);
+assert.equal(vehicleDiscoveryQuery('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'),'bmw 5 Series 2012 2015 used car for sale classified advertisement UK');
+const exactYears=matchingVehicleListings('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK',listings);
+assert.deepEqual(exactYears.map(r=>r.year),[2012,2012],'A list of years is not silently broadened to a range');
+assert.match(vehicleEmptySearchDetails('ro','error',null,[]),/nu pot deduce că nu există/);
+const explain=vehicleEmptySearchDetails('ro','success',{sourceCount:3,pagesFetched:0},[{url:'https://classified.example/search'}]);
+assert.match(explain,/3 surse; 0 pagini/);assert.match(explain,/nu oferte confirmate/);
 assert.match(vehicleListingsReply([], 'ro'),/Nu am putut verifica/);
 console.log('PASS vehicle listing evidence prototype: deterministic order, contact provenance, exclusions and honest empty result');
 // Actual Worker: search results are only leads; individual page schema is the
 // only accepted source for a row and the model must not fabricate details.
 const {default:worker}=await import('./backend.js');
 const {webcrypto}=await import('node:crypto');globalThis.crypto??=webcrypto;
-let modelCalls=0,searchCalls=0;const original=globalThis.fetch;
-globalThis.fetch=async input=>{
+let modelCalls=0,searchCalls=0,searchQueries=[];const original=globalThis.fetch;
+globalThis.fetch=async (input,opts)=>{
  const url=typeof input==='string'?input:input.url;
- if(url==='https://api.exa.ai/search'){searchCalls++;return Response.json({results:[s1,s2,s3].map(s=>({url:s.url,title:'Individual BMW vehicle for sale',highlights:['BMW 5 Series UK']}))})}
+ if(url==='https://api.exa.ai/search'){searchCalls++;searchQueries.push(JSON.parse(opts.body).query);return Response.json({results:[s1,s2,s3].map(s=>({url:s.url,title:'Individual BMW vehicle for sale',highlights:['BMW 5 Series UK']}))})}
  const page=[s1,s2,s3].find(s=>s.url===url);if(page)return new Response(page.html,{headers:{'content-type':'text/html'}});
  throw Error('Unexpected external call');
 };
 try{
  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5 de vânzare în Anglia între 2012 și 2015 și fă un PDF.'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{modelCalls++;return {response:'Invented'}}}});
  const body=await response.json();assert.equal(response.status,200);assert.equal(body.vehicle_listing_count,3,JSON.stringify(body));
- assert.equal(modelCalls,0);assert.ok(searchCalls>=1);assert.ok(body.reply.indexOf('GBP 6000')<body.reply.indexOf('GBP 9000'));
+ assert.equal(modelCalls,0);assert.ok(searchCalls>=1);assert.ok(searchQueries.some(q=>q.includes('5 Series 2012 2015 used car')));assert.ok(body.reply.indexOf('GBP 6000')<body.reply.indexOf('GBP 9000'));
  assert.match(body.reply,/\+44 1234 567890/);assert.doesNotMatch(body.reply,/Invented/);
 }finally{globalThis.fetch=original}
 console.log('PASS actual Worker uses classified discovery and directly sourced individual facts');
+
+// Search can return quickly because providers and page reads finish (or fail)
+// quickly. A blocked listing must be reported, not converted into "no cars".
+{
+ let count=0;const old=globalThis.fetch;
+ globalThis.fetch=async (input)=>{
+  const url=typeof input==='string'?input:input.url;
+  if(url==='https://api.exa.ai/search'){count++;return Response.json({results:[{url:'https://classified.example/cars/123',title:'BMW listing',highlights:['BMW 5 Series']}]})}
+  if(url==='https://classified.example/cars/123')return new Response('Rate limited',{status:429,headers:{'content-type':'text/html'}});
+  throw Error('unexpected call');
+ };
+ try{
+  const response=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:'Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK și prezintă-mi o listă pregătită pentru descărcare'})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{throw Error('no model needed')}}});
+  const body=await response.json();
+  assert.equal(body.vehicle_listing_count,0,JSON.stringify(body));
+  assert.match(body.reply,/1 surse; 0 pagini/);
+  assert.match(body.reply,/Linkuri de căutare neverificate, nu oferte confirmate/);
+  assert.match(body.reply,/https:\/\/classified\.example\/cars\/123/);
+  assert.equal(count,2,'Existing two bounded searches, no retries');
+ }finally{globalThis.fetch=old}
+}
+console.log('PASS vehicle failure path: blocked page is disclosed with unverified leads, not invented results');

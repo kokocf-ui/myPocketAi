@@ -151,3 +151,22 @@ for(const status of ['free_quota_not_confirmed','search_http_401','search_http_4
  });
  assert.equal(stops,1,status+' must stop immediately, not expand into retries');
 }
+
+// Regression: the first and cheapest domestic search must cover the nearby
+// origin and both major arrival airports before a broad six-by-six request.
+{
+ const from={latitude:47.06,longitude:21.95,country_code:'RO'},to={latitude:44.44,longitude:26.10,country_code:'RO'};
+ const observed=[];
+ const route={legs:[{from:'OMR',to:'OTP',startLocal:'2026-12-02 09:00',endLocal:'2026-12-02 10:20',flightNumber:'fixture'}]};
+ const result=await discoverMixedFlightCandidates(env,{origin:from,destination:to,
+  departureAt:'2026-12-02T01:21:00Z',now:Date.parse('2026-11-30T12:00:00Z'),maxProviderQueries:3,
+  discover:async(_,p)=>({airports:(p===from?['OMR','DEB','CLJ']:['BBU','OTP','ROU','GHV']).map(iata=>({iata,country_code:'RO'}))}),
+  search:async(_,q)=>{observed.push(q);return {status:'candidate_results_only',candidates:observed.length===1?[route]:[]}}
+ });
+ assert.deepEqual(observed[0].departureAirports,['OMR']);
+ assert.deepEqual(observed[0].arrivalAirports,['BBU','OTP']);
+ assert.equal(observed[0].stops,1);
+ assert.equal(result.candidates[0].legs[0].to,'OTP');
+ assert.ok(observed.length<=3);
+ assert.ok(observed.some(q=>q.outboundDate==='2026-12-01'),'Previous day remains in budget');
+}

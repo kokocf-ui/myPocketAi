@@ -234,6 +234,12 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
    if(keys.has(key))return;
    keys.add(key);requests.push({departureAirports:a,arrivalAirports:b,stops});
   };
+  // For a domestic itinerary, first prioritize the nearest departure airport
+  // and the nearest two arrival airports. A six-by-six pooled request can
+  // spend the short deadline on distant/unrecognized codes before reaching
+  // the obvious corridor. This is still provider discovery, not a timetable.
+  if(domesticSameCountry&&departureAirports.length>1&&arrivalAirports.length>1)
+   add(departureAirports.slice(0,1),arrivalAirports.slice(0,2),1);
   // Probe direct routes from all nearby airports first. One shared no-stop
   // search can find a useful nonstop without spending the entire query budget.
   if(departureAirports.length===1&&arrivalAirports.length===1){

@@ -10,7 +10,7 @@ class Element{
  constructor(tag){this.tag=tag;this.children=[];this.style={};this.textContent='';this.className='';this.classList={add(){},remove(){}};this.attrs={}}
  append(...nodes){this.children.push(...nodes)} replaceChildren(...nodes){this.children=[...nodes]} setAttribute(n,v){this.attrs[n]=v} addEventListener(){}
 }
-const document={createElement:t=>new Element(t)},body=new Element('main'),state={language:'ro',lastTransitChoice:{mixedJourney:true},lastTransitResponse:null};
+const document={createElement:t=>new Element(t),querySelector:()=>null},body=new Element('main'),state={language:'ro',lastTransitChoice:{mixedJourney:true},lastTransitResponse:null};
 const $=()=>body;let options=[];
 const run=new Function('document','state','$','renderTransitChoices','showTransitRetrySelector','clearTransitOptionsViewport','dialogText','mixedFarePresentation','mixedOperatorName','resolveMixedFlightGroundOptions','transportTicketUrl','mixedCompleteGroundJourney','transitStopCount',frontend.slice(start,end)+';return {renderMixedUnifiedResults};');
 const api=run(document,state,$,list=>{options=list;body.replaceChildren()},()=>{},()=>{},(ro,en)=>ro,()=>'',()=>new Element('a'),()=>{},transportTicketUrl,mixedCompleteGroundJourney,transitStopCount);

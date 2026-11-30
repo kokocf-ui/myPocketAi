@@ -12,6 +12,7 @@ window.__progress={
   document.getElementById('moduleQuickLayer').classList.add('open');document.getElementById('moduleQuickLayer').setAttribute('aria-hidden','false');
   this.task=runModuleSearch(choice);
  },
+ refresh(){this.task=refreshTransitDepartures(document.querySelector('.transit-refresh-action'));},
  back(){return returnFromMixedJourneyResults()}
 };`;
 html=html.replace('function extraFunGames(){',hook+'\nfunction extraFunGames(){');
@@ -43,10 +44,20 @@ try{
   const body=page.locator('#moduleLayerBody');
   const finish=await nextPending();
   await body.locator('.module-search-status').waitFor();
+  assert.equal((await body.innerText()).trim(),'Caut…','Only the pulsating wait message is displayed');
+  assert.equal(await body.locator('.transit-wait-pulse').count(),1);
+  assert.equal(await page.locator('.module-quick-header').isVisible(),false);
   assert.equal(await body.locator('.mixed-unverified-candidate').count(),0,'No intermediate cards while HTTP search is running');
   finish();await page.evaluate(()=>window.__progress.task);
   assert.equal(await body.locator('.mixed-unverified-candidate').count(),0,'Operator-only evidence is not a complete journey');
   assert.equal(await body.locator('.mixed-no-routes-note').count(),1,'The final empty search is disclosed');
+  // Retry must preserve the mixed protocol and the same validation path, never
+  // the generic transit refresh that bypassed door/boarding validation.
+  await page.evaluate(()=>window.__progress.refresh());
+  const finishRefresh=await nextPending();
+  assert.equal((await body.innerText()).trim(),'Caut…');
+  finishRefresh();await page.evaluate(()=>window.__progress.task);
+  assert.equal(await body.locator('.mixed-no-routes-note').count(),1);
 
   await page.evaluate(()=>window.__progress.start());
   const finishLate=await nextPending();
@@ -58,6 +69,6 @@ try{
   assert.equal(await body.locator('.mixed-unverified-candidate').count(),0);
   assert.deepEqual(errors,[]);await page.close();
  }
- assert.equal(requests,6,'Exactly one POST per search; no polling/retries');
+ assert.equal(requests,9,'Exactly one POST per search; no polling/retries');
  console.log('PASS real streamed HTTP browser 360/393/430: wait until final, cancellation ignores late chunks, no query replay');
 }finally{for(const end of pending)end();await browser.close();await new Promise(ok=>server.close(ok))}

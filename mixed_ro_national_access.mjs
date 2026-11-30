@@ -32,7 +32,7 @@ async function reverseCityOfPoint(env,pt,fetchImpl){
 
 // Verified legs only: an unverified stage inside the access composition
 // means the air variant stays hidden (strict door-connection policy).
-const verifiedLegs=legs=>Array.isArray(legs)?legs.filter(l=>l&&l.unverifiedConnection!==true):null;
+const verifiedLegs=legs=>Array.isArray(legs)&&legs.every(l=>l&&l.unverifiedConnection!==true&&l.localScheduleEstimated!==true)?legs:null;
 const strictlyVerified=legs=>Array.isArray(legs)&&legs.length>0&&
  legs.every(l=>l&&l.unverifiedConnection!==true);
 
@@ -65,7 +65,7 @@ async function resolveArrivalPoint(env,leg,cityHint,deps){
  * (boardingCutoff = flight departure − 90/55 min) via `deadlineMs`.
  */
 export async function composeNationalAirportGroundConnection(env,{
- door,airport,earliestMs,deadlineMs,lang='ro',maxCandidates=4
+ door,airport,earliestMs,deadlineMs,lang='ro',maxCandidates=4,direction='access'
 }={},deps={}){
  if(!point(door)||!point(airport))return {status:'points_unavailable',journey:null};
  // The caller supplies the already relaxed earliest time. Never begin
@@ -86,11 +86,14 @@ export async function composeNationalAirportGroundConnection(env,{
  // The deadline day AND always the previous day: a real overnight departure
  // (train/coach the evening before) is the connection the 2026-11-29 retest
  // demands for early flights, regardless of how far ahead the request is.
+ const isEgress=direction==='egress';
+ const startPoint=isEgress?airport:door,endPoint=isEgress?door:airport;
+ const startCity=isEgress?airportCity:doorCity,endCity=isEgress?doorCity:airportCity;
  const deadlineDate=bucharestTravelDate(new Date(deadlineMs).toISOString());
  const previousDate=bucharestTravelDate(new Date(deadlineMs-24*3600000).toISOString());
  const dates=previousDate!==deadlineDate?[deadlineDate,previousDate]:[deadlineDate];
  const searches=await Promise.allSettled(dates.map(date=>
-  nationalSearch(env,{origin:doorCity,destination:airportCity},{date,vehicle:'all',limit:12})));
+  nationalSearch(env,{origin:startCity,destination:endCity},{date,vehicle:'all',limit:12})));
  const candidates=[];
  const seen=new Set();
  // The earlier-departure contract: the traveler explicitly accepts leaving
@@ -110,14 +113,14 @@ export async function composeNationalAirportGroundConnection(env,{
   }
  }
  // Prefer the arrival closest to the boarding cutoff: the least waiting.
- candidates.sort((a,b)=>Date.parse(b.arrivalDateTime)-Date.parse(a.arrivalDateTime));
+ candidates.sort((a,b)=>isEgress?Date.parse(a.arrivalDateTime)-Date.parse(b.arrivalDateTime):Date.parse(b.arrivalDateTime)-Date.parse(a.arrivalDateTime));
  for(const journey of candidates.slice(0,maxCandidates)){
   const intercity=verifiedLegs(journey.legs);
   if(!strictlyVerified(intercity))continue;
   const firstLeg=intercity[0],lastLeg=intercity.at(-1);
-  const boardingPt=await resolveStopPoint(env,firstLeg,doorCity,deps);
+  const boardingPt=await resolveStopPoint(env,firstLeg,startCity,deps);
   if(!boardingPt)continue;
-  const alightingPt=await resolveArrivalPoint(env,lastLeg,airportCity,deps);
+  const alightingPt=await resolveArrivalPoint(env,lastLeg,endCity,deps);
   if(!alightingPt)continue;
   const intercityDeparture=Date.parse(firstLeg.departureTime);
   const intercityArrival=Date.parse(lastLeg.arrivalTime);
@@ -125,18 +128,18 @@ export async function composeNationalAirportGroundConnection(env,{
   // Door → departure stop, verified urban planning only. The door leg may
   // start as early as "now" — the earlier-departure contract never anchors
   // it to the requested door time.
-  const pre=await urbanConnect(env,door,boardingPt,{
+  const pre=await urbanConnect(env,startPoint,boardingPt,{
    departureAt:new Date(earliest).toISOString(),
    latestArrival:new Date(intercityDeparture-5*60000).toISOString(),lang,fetchImpl});
   if(!strictlyVerified(verifiedLegs(pre)))continue;
   // Arrival stop → airport, verified urban planning only.
-  const post=await urbanConnect(env,alightingPt,airport,{
+  const post=await urbanConnect(env,alightingPt,endPoint,{
    departureAt:new Date(intercityArrival+4*60000).toISOString(),
    latestArrival:new Date(deadlineMs).toISOString(),lang,fetchImpl});
   if(!strictlyVerified(verifiedLegs(post)))continue;
   const anchoredInterCity=intercity.map(l=>({
    ...l,
-   ...(point(firstLeg)&&(l===firstLeg)?{
+   ...(l===firstLeg?{
     departurePoint:{lat:boardingPt.latitude,lon:boardingPt.longitude,
      latitude:boardingPt.latitude,longitude:boardingPt.longitude,label:String(l.from||'')}}:{}),
    ...(l===lastLeg?{

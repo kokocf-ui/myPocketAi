@@ -39,6 +39,17 @@ export function extractVehicleListings(html,sourceUrl){
  }
  return found;
 }
+// Keep the original provider query as a second path; this targeted query uses
+// the market's language and never claims the search covers the whole market.
+export function vehicleDiscoveryQuery(request){
+ const q=normalize(request),brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
+ const brand=brands.find(b=>new RegExp('\\b'+b+'\\b').test(q));
+ if(!brand)return text(request)+' used cars for sale classified advertisements';
+ const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
+ const years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]).slice(0,2);
+ const market=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/.test(q)?'UK':'';
+ return [brand,series?(series[1]||series[2])+' Series':'',...years,'used car for sale classified advertisement',market].filter(Boolean).join(' ');
+}
 export function matchingVehicleListings(request,sources){
  const q=normalize(request),years=[...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>Number(m[0]));
  const brands=['bmw','audi','mercedes','toyota','ford','volkswagen','volvo','vauxhall','opel','renault','peugeot','skoda','tesla','nissan','honda','kia','hyundai'];
@@ -52,15 +63,19 @@ export function matchingVehicleListings(request,sources){
   if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
   const availableYear=row.year??row.modelYear;
-  if(years.length>=2&&(!availableYear||availableYear<Math.min(...years)||availableYear>Math.max(...years)))continue;
+  const yearRange=/\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
+  if(years.length>=2&&(!availableYear||(yearRange?(availableYear<Math.min(...years)||availableYear>Math.max(...years)):!years.includes(availableYear))))continue;
   if(years.length===1&&availableYear!==years[0])continue;
   if(brand==='bmw'){
    const series=q.match(/\b(?:seria|serie|series)\s*[- ]?(\d)\b|\b(\d)\s*(?:seria|series)\b/);
    const n=series&&(series[1]||series[2]);if(n&&!new RegExp('\\b'+n+'(?:\\s*(?:series|seria|serie)\\b|\\d{2}[a-z]?\\b|\\b)').test(hay))continue;
   }
-  // A UK domain or a GBP price is not proof of the seller's location.
-  if(uk&&!/^(?:gb|uk|united kingdom|great britain|england|scotland|wales|northern ireland)$/i.test(row.country))continue;
-  const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push(row);
+  // A UK domain or a GBP price is not proof of seller location. Exclude
+  // explicitly different countries; missing country is shown as unconfirmed.
+  const country=String(row.country||'').trim();
+  const isUk=/^(?:gb|uk|united kingdom|great britain|england|scotland|wales|northern ireland)$/i.test(country);
+  if(uk&&country&&!isUk)continue;
+  const key=urlKey(row.url,row.url);if(!key||seen.has(key))continue;seen.add(key);result.push({...row,countryUnconfirmed:uk&&!isUk});
  }
  return result.sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)||a.currency.localeCompare(b.currency)||a.price-b.price).slice(0,30);
 }
@@ -70,8 +85,24 @@ export function vehicleListingsReply(rows,language='en',translatedLabels=null){
  ca:{empty:'No he pogut verificar anuncis individuals que coincideixin amb la sol·licitud a les pàgines accessibles. No inventaré vehicles, preus ni dades de contacte.',intro:'Aquests anuncis individuals provenen de pàgines accessibles i estan ordenats per any i preu. Les dades poden canviar; comprova tots els criteris, la disponibilitat i el contacte a l’anunci. Les monedes no es converteixen.',unknown:'No indicat',headers:['Any','Model','Preu','Quilometratge','Combustible','Canvi','Venedor','Adreça','Telèfon','Correu','Anunci']}}[language]||translatedLabels;
  if(!labels)return null;
  if(!rows.length)return labels.empty;
+ const unconfirmed=rows.some(r=>r.countryUnconfirmed)?(language==='ro'?' Unele anunțuri nu indică țara vânzătorului; locația UK nu este confirmată.':language==='ca'?' En alguns anuncis no consta el país del venedor; la ubicació al Regne Unit no està confirmada.':' Some listings do not state the seller country; a UK location is not confirmed.'):' ';
  const line=values=>'| '+values.map(v=>safe(v)||labels.unknown).join(' | ')+' |';
- const lines=[labels.intro,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
+ const lines=[labels.intro+unconfirmed,'',line(labels.headers),line(labels.headers.map(()=>'---'))];
  for(const r of rows)lines.push(line([r.year?String(r.year):labels.unknown+(r.modelYear?' ('+(language==='ro'?'an model':language==='ca'?'any model':'model year')+' '+r.modelYear+')':''),r.title,r.currency+' '+String(r.price),r.mileage,r.fuel,r.transmission,r.seller,r.address,r.phone,r.email,r.url]));
  return lines.join('\n');
+}
+
+// Honest empty-search diagnostics; never elevate discovery links to verified
+// vehicles or claim a source is empty just because access/schema failed.
+export function vehicleEmptySearchDetails(language,status,diagnostics,leads=[]){
+ const d=diagnostics||{},sources=Number(d.sourceCount)||0,pages=Number(d.pagesFetched)||0;
+ const failed=status==='error'||status==='not_configured';
+ const messages={
+  ro:failed?'Sursele de căutare nu sunt disponibile sau au refuzat accesul; nu pot deduce că nu există anunțuri.':`Căutarea a returnat ${sources} surse; ${pages} pagini au putut fi citite. O pagină citită nu garantează extragerea unui anunț individual.`,
+  en:failed?'Search sources are unavailable or denied access; this does not mean listings do not exist.':`Search returned ${sources} sources; ${pages} pages were readable. A readable page does not guarantee an individual listing could be extracted.`,
+  ca:failed?'Les fonts de cerca no estan disponibles o han denegat l’accés; això no significa que no hi hagi anuncis.':`La cerca ha retornat ${sources} fonts; s’han pogut llegir ${pages} pàgines. Una pàgina llegible no garanteix l’extracció d’un anunci individual.`
+ };
+ const labels={ro:'Linkuri de căutare neverificate, nu oferte confirmate:',en:'Unverified search links, not confirmed offers:',ca:'Enllaços de cerca no verificats, no ofertes confirmades:'};
+ const urls=[...new Set(leads.map(x=>x?.url).filter(x=>typeof x==='string'&&/^https:\/\//i.test(x)))].slice(0,5);
+ return messages[language]+(urls.length?'\n\n'+labels[language]+'\n'+urls.map(u=>'- '+u).join('\n'):'');
 }

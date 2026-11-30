@@ -210,7 +210,7 @@ export async function connectCandidateFlightToGround(env,{
   try{
    const national=await bounded(()=>planNationalAccess(env,{
     door:origin,airport:from,
-    earliestMs:accessEarliestMs,deadlineMs:boardingCutoff,language:lang
+    earliestMs:accessEarliestMs,deadlineMs:boardingCutoff,lang:language
    }),{status:'search_timeout',journey:null});
    if(national?.status==='scheduled_connection_found'&&national.journey){
     entry={status:'scheduled_connection_found',journey:national.journey,
@@ -228,7 +228,7 @@ export async function connectCandidateFlightToGround(env,{
   try{
    const national=await bounded(()=>planNationalEgress(env,{
     door:destination,airport:to,
-    earliestMs:egressAfter,deadlineMs:egressAfter+36*3600000,language:lang
+    earliestMs:egressAfter,deadlineMs:egressAfter+36*3600000,lang:language,direction:'egress'
    }),{status:'search_timeout',journey:null});
    if(national?.status==='scheduled_connection_found'&&national.journey&&
       validIso(national.journey?.startDateTime)&&validIso(national.journey?.arrivalDateTime)){

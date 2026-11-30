@@ -74,6 +74,7 @@ assert.equal(Date.parse(legs[0].departureTime)<Date.parse('2026-12-03T21:05:00.0
 assert.equal(Date.parse(legs.at(-1).arrivalTime)<=deadlineMs,true,'arrival meets the check-in deadline');
 assert.equal(result.journey.door_connection_verified,true);
 assert.ok(result.journey.legs.some(l=>l.mode==='train'),'the intercity train is a real leg');
+assert.equal(result.journey.legs.find(l=>l.mode==='train').departurePoint.latitude,47.0554,'The resolved boarding stop coordinates survive composition');
 // The too-late same-day service is NOT the one used.
 assert.ok(!result.journey.legs.some(l=>l.lineNames?.includes('R 4406')),'the same-day train arriving after check-in is rejected');
 // The earlier-departure contract: leaving home BEFORE the requested time —
@@ -141,3 +142,27 @@ console.log('PASS National RO airport access: overnight door connection, check-i
  assert.match(avatarActivity,/android:screenOrientation="portrait"/,'AvatarLaunchActivity is portrait-locked');
 }
 console.log('PASS Rotation lock: both activities portrait-locked, no activity recreation on rotate');
+
+// Never "verify" a journey by dropping a bad stage from its middle.
+{
+ const unsafe={...overnightIntercity,legs:[{...overnightIntercity.legs[0],unverifiedConnection:true},overnightIntercity.legs[0]]};
+ const checked=await composeNationalAirportGroundConnection({}, {door,airport,earliestMs,deadlineMs,lang:'ro'},
+  {...deps,nationalSearch:async()=>({journeys:[unsafe]})});
+ assert.equal(checked.journey,null);
+}
+// Onward airport access runs in the opposite geographic direction.
+{
+ const reverse={...overnightIntercity,legs:[{...overnightIntercity.legs[0],from:'Cluj Napoca',to:'Oradea',fromLocality:'Cluj-Napoca',toLocality:'Oradea'}]};
+ const checked=await composeNationalAirportGroundConnection({}, {door,airport,earliestMs,deadlineMs,lang:'ro',direction:'egress'},
+  {...deps,nationalSearch:async(_,q)=>{assert.equal(q.origin,'Cluj-Napoca');assert.equal(q.destination,'Oradea');return {journeys:[reverse]}}});
+ assert.equal(checked.status,'scheduled_connection_found');
+ assert.equal(checked.journey.legs[0].departurePoint.latitude,airport.latitude);
+ assert.equal(checked.journey.legs.at(-1).arrivalPoint.latitude,door.latitude);
+}
+
+{
+ const estimated={...overnightIntercity,legs:[{...overnightIntercity.legs[0],localScheduleEstimated:true}]};
+ const checked=await composeNationalAirportGroundConnection({}, {door,airport,earliestMs,deadlineMs,lang:'ro'},
+  {...deps,nationalSearch:async()=>({journeys:[estimated]})});
+ assert.equal(checked.journey,null,'Headway-estimated journeys are not promoted to verified connections');
+}
