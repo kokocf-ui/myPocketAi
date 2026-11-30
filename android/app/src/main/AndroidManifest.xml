@@ -31,10 +31,15 @@
                 <action android:name="android.intent.action.TIME_SET"/>
             </intent-filter>
         </receiver>
-        <activity android:name=".MainActivity" android:exported="false" />
+        <!-- 2026-11-29 retest: rotating the phone recreated the activity and
+             dropped the user back to the main interface. Portrait lock keeps
+             the WebView and its state alive across any device rotation. -->
+        <activity android:name=".MainActivity" android:exported="false"
+                  android:screenOrientation="portrait" />
         <activity android:name=".AvatarLaunchActivity"
                   android:exported="true"
                   android:hardwareAccelerated="true"
+                  android:screenOrientation="portrait"
                   android:theme="@style/PocketAvatarLaunchTheme">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>

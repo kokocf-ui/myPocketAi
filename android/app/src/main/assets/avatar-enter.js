@@ -23,6 +23,11 @@
   'html,body{background:transparent!important;background-color:transparent!important;background-image:none!important;}',
   'html::before,html::after,body::before,body::after{background:transparent!important;background-image:none!important;}',
   'body > div:not(#pocket-native-mist){background-color:transparent!important;background-image:none!important;}',
+  // The 3D renderer starts hidden at the CSS level so it can never flash for
+  // the fraction of a second before the first configureRenderer() call —
+  // that flash read as a first short avatar appearance. The reveal sets an
+  // inline opacity 1 !important, which overrides this rule exactly once.
+  'canvas:not(#pocket-native-mist){opacity:0!important;}',
   '#pocket-native-mist{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;background:transparent!important;pointer-events:none!important;z-index:2147483000!important;}'
  ].join('');
  (doc.head||root).append(style);
@@ -31,13 +36,56 @@
  body.appendChild(mist);
  const ctx=mist.getContext('2d',{alpha:true});
  const startedAt=performance.now();
- const particles=[];
+ // Soft vapor mist (ceață/fum), ported from public/avatar-v4.html: pre-rendered
+ // irregular fog stamps with grain and soft falloff. No bright radial-gradient
+ // cores, no small bubbles — only large low-alpha drifting vapor sprites.
  let seed=5139;
  const rand=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};
- for(let i=0;i<155;i++)particles.push({
-  angle:rand()*Math.PI*2,radius:rand(),size:1.4+rand()*4.7,
-  speed:.3+rand()*.8,phase:rand()*6.28,alpha:.2+rand()*.6
- });
+ const mistNormal=()=>(rand()+rand()+rand()-1.5)/1.5;
+ function makeVaporStamp(stampSeed){
+  const n=56,c=doc.createElement('canvas');c.width=c.height=n;
+  const sctx=c.getContext('2d',{alpha:true}),img=sctx.createImageData(n,n),data=img.data;
+  const seedFactor=stampSeed*1.37;
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+   const nx=(x+.5-n/2)/(n*.5),ny=(y+.5-n/2)/(n*.5);
+   const angle=Math.atan2(ny,nx),r=Math.hypot(nx,ny);
+   const deformed=r*(1+.13*Math.sin(5*angle+seedFactor)+.095*Math.sin(8*angle-seedFactor));
+   const cutoff=Math.max(0,1-deformed),falloff=Math.pow(cutoff,1.35)*Math.exp(-deformed*deformed*1.25);
+   const grain=.69+.17*Math.sin(x*.48+y*.25+seedFactor)+.14*Math.cos(x*.27-y*.39+2*seedFactor)
+    +.09*Math.sin(x*.88-y*.67+seedFactor*2.1);
+   const i=(y*n+x)*4;
+   data[i]=stampSeed%2?38:29;data[i+1]=stampSeed%2?179:153;data[i+2]=stampSeed%2?244:224;
+   data[i+3]=Math.round(234*Math.max(0,grain)*falloff);
+  }
+  sctx.putImageData(img,0,0);return c;
+ }
+ const vaporStamps=[makeVaporStamp(1),makeVaporStamp(2),makeVaporStamp(3),makeVaporStamp(4)];
+ const particles=[];
+ {
+  // The vapor halo must COVER the avatar before it dissolves: a symmetric
+  // vertical band around the face center (head top to chin) and a horizontal
+  // span about as wide as the avatar itself. The 2026-11-29 build clustered
+  // all offsets BELOW the center (y .12…+.45) and scaled them by the screen
+  // HEIGHT, so on portrait phones the fog landed at the neck and drifted down
+  // as a narrow streak instead of enveloping the head.
+  const clusters=[];
+  for(let c=0;c<16;c++){
+   const x=Math.max(-.44,Math.min(.44,mistNormal()*.30));
+   clusters.push({x,y:-.04+mistNormal()*.14+.05*Math.abs(x),sx:.09+.06*rand(),sy:.055+.04*rand()});
+  }
+  for(let i=0;i<240;i++){
+   const cluster=clusters[Math.floor(rand()*clusters.length)];
+   let ox=cluster.x+mistNormal()*cluster.sx;
+   let oy=cluster.y+mistNormal()*cluster.sy;
+   if(i%7===0){ox=(rand()<.5?-1:1)*(.26+.24*rand());oy=(rand()-.5)*.30;}
+   ox=Math.max(-.53,Math.min(.53,ox));
+   const dispersion=Math.max(0,1-Math.pow(Math.abs(ox)/.62,1.7));
+   const s=rand();
+   particles.push({ox,oy,r:s<.11?(.8+rand()*2):s<.64?(4+rand()*9):(13+rand()*15),
+    a:(.22+.26*rand())*dispersion,speed:.28+.83*rand(),phase:rand()*6.28,
+    cycle:rand(),drift:.5+rand()*.8,stamp:(i+Math.floor(rand()*4))%4});
+  }
+ }
  let ratio=1,width=0,height=0,ready=false,readyAt=0,finished=false,surface=null;
  function resize(){
   ratio=Math.min(window.devicePixelRatio||1,2);
@@ -73,6 +121,7 @@
    surface.style.setProperty('filter','blur(15px) brightness(.7)','important');
    surface.style.setProperty('transform','translateY(20px) scale(.94)','important');
    surface.style.setProperty('transition','opacity 1.75s ease,filter 1.9s ease,transform 2s ease','important');
+   surface.style.setProperty('will-change','opacity,filter,transform','important');
    surface.style.setProperty('transform-origin','center center','important');
    surface.style.setProperty('background','transparent','important');
   }
@@ -83,23 +132,27 @@
   if(finished||!ctx)return;
   ctx.clearRect(0,0,width,height);
   const t=ready?Math.max(0,(now-readyAt)/1000):0;
-  const spread=ready?Math.min(1,t/1.9):.05;
-  const cloud=ready?Math.max(0,1-t/2.8):.14;
-  // Move the mist ring to the face/neck center, not the lower chest.
-  // The original 59% center sat noticeably below the head on portrait phones.
-  const cx=width*.5,cy=height*.47;
+  const spread=ready?Math.min(1,t/1.6):.05;
+  // Sequenced entrance: the mist alone fills the area first, the avatar
+  // materializes FROM inside the mist after ~0.9s, then the vapor dissipates.
+  const cloud=ready?(t<1.1?1:Math.max(0,1-(t-1.1)/2.4)):.9;
+  // Move the mist ring onto the avatar's HEAD: ~44% of the screen height
+  // matches the face center on portrait phones (measured 2026-11-29).
+  const cx=width*.5,cy=height*.44;
+  const scale=width/375;
+  const ringScale=1.0+.55*spread;
   for(const p of particles){
-   const k=.09+p.radius*.19+spread*(.12+p.speed*.17);
-   const x=cx+Math.cos(p.angle)*width*k+Math.sin(t*1.6+p.phase)*5;
-   const y=cy+Math.sin(p.angle)*height*(.09+p.radius*.17+spread*.1)-t*13*p.speed;
-   const alpha=p.alpha*cloud*(.64+.36*Math.sin(t*1.8+p.phase)**2);
-   const radius=p.size*(1+spread*.9);
-   const gradient=ctx.createRadialGradient(x,y,0,x,y,radius*3.5);
-   gradient.addColorStop(0,'rgba(136,240,255,'+Math.min(.87,alpha)+')');
-   gradient.addColorStop(.35,'rgba(34,185,225,'+Math.min(.38,alpha*.4)+')');
-   gradient.addColorStop(1,'rgba(20,145,203,0)');
-   ctx.fillStyle=gradient;ctx.beginPath();ctx.arc(x,y,radius*3.5,0,Math.PI*2);ctx.fill();
+   const life=(t*p.speed*.33+p.cycle)%1;
+   const fadeLife=.40+.60*Math.sin(Math.PI*life);
+   const density=Math.max(0,1-Math.abs(p.ox)/.62);
+   const x=cx+p.ox*width*ringScale+Math.sin(t*p.drift+p.phase)*width*.008;
+   const y=cy+p.oy*height*ringScale-life*.034*height+Math.cos(t*.65+p.phase)*height*.004;
+   const radius=p.r*(.82+life*.48)*scale*(1+spread*.35);
+   if(radius<.35)continue;
+   ctx.globalAlpha=Math.min(.72,p.a*density*fadeLife*cloud);
+   ctx.drawImage(vaporStamps[p.stamp],x-radius,y-radius,radius*2,radius*2);
   }
+  ctx.globalAlpha=1;
   requestAnimationFrame(animation);
  }
  requestAnimationFrame(animation);
@@ -107,15 +160,25 @@
   if(ready||!configureRenderer()||!window.PocketAvatarAPI)return false;
   ready=true;readyAt=performance.now();
   try{window.PocketAvatarAPI.setVisible(true)}catch(_){}
-  requestAnimationFrame(()=>{
+  // The renderer stays hidden while the mist plays alone; it then fades in
+  // from inside the vapor (blur + rise) while the mist dissipates.
+  // Reveal exactly once: stacked timeouts or a re-run of begin() must never
+  // replay the fade (the user saw the avatar appear twice during launch).
+  if(revealed||revealPending)return;
+  revealPending=setTimeout(()=>{
+   revealPending=null;
+   if(finished)return;
    requestAnimationFrame(()=>{
-    if(surface){
-     surface.style.setProperty('opacity','1','important');
-     surface.style.setProperty('filter','blur(0) brightness(1)','important');
-     surface.style.setProperty('transform','translateY(0) scale(1)','important');
-    }
+    requestAnimationFrame(()=>{
+     if(surface&&!revealed){
+      revealed=true;
+      surface.style.setProperty('opacity','1','important');
+      surface.style.setProperty('filter','blur(0) brightness(1)','important');
+      surface.style.setProperty('transform','translateY(0) scale(1)','important');
+     }
+    });
    });
-  });
+  },900);
   message('ready');
   return true;
  }
@@ -125,6 +188,7 @@
   if(finished||begin()||++attempts>65)clearInterval(poll);
  },100);
  let spokenSequence=0;
+ let revealPending=null,revealed=false;
  let lipLimitTimer=null;
  window.pocketLaunchSpeak=(speaking,text)=>{
   if(finished)return;
@@ -151,13 +215,15 @@
  // This event is sent only when the FINAL TTS sentence has completed.
  // Let the closed-mouth morph settle, then freeze the lip animation so
  // late audio/boundary callbacks cannot restart articulation.
+ // The model must stay VISIBLE here: hiding it while the launch activity is
+ // still on screen read as a second entrance/glitch (off then on again).
  window.pocketLaunchEndGreeting=()=>{
   clearTimeout(lipLimitTimer);lipLimitTimer=null;
   const version=++spokenSequence;
   try{window.PocketAvatarAPI?.stop?.()}catch(_){}
   setTimeout(()=>{
    if(version!==spokenSequence||finished)return;
-   try{window.PocketAvatarAPI?.stop?.();window.PocketAvatarAPI?.setVisible?.(false)}catch(_){}
+   try{window.PocketAvatarAPI?.stop?.()}catch(_){}
   },240);
  };
  window.pocketLaunchBoundary=(charIndex)=>{
@@ -166,6 +232,7 @@
  window.pocketLaunchFinish=()=>{
   finished=true;spokenSequence++;clearTimeout(lipLimitTimer);lipLimitTimer=null;clearInterval(poll);
   try{window.PocketAvatarAPI?.stop?.();window.PocketAvatarAPI?.setVisible?.(false)}catch(_){}
+  if(revealPending){clearTimeout(revealPending);revealPending=null}
   if(surface){surface.style.setProperty('opacity','0','important')}
   mist.style.opacity='0';
  };

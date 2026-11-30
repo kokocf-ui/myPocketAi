@@ -10,7 +10,7 @@ new vm.Script(inline);
 assert.match(page,/id="pocketUnifiedModal"/,'one reusable Pocket AI dialog is present');
 assert.match(inline,/function pocketConfirm\(/,'confirmations use the shared Pocket AI dialog');
 assert.match(inline,/function pocketEdit\(/,'editing uses the shared Pocket AI dialog');
-assert.doesNotMatch(inline,/\b(?:window\.)?(?:confirm|prompt|alert)\s*\(/,'no unstyled native browser message dialogs');
+assert.doesNotMatch(inline,/(?:^|[^\w$.])(?:window\.)?(?:confirm|prompt|alert)\s*\(/,'no unstyled native browser message dialogs');
 assert.match(inline,/const shared=tasksParseSpokenDeadline\(/,'agenda reuses the task date-time parser');
 
 assert.doesNotMatch(inline,/webkitSpeechRecognition|window\.SpeechRecognition|new SpeechRecognition\(/,'no browser speech recognizer in the APK frontend');

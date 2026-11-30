@@ -105,14 +105,32 @@ function subjectInventory(subject,{country,stage,grade,track}){
     'Program general de științe diferențiat pe clase; nu este manual sau programă națională verificată.'};
  }
  if(subject==='computing'){
-  const pathLevel=stage==='advanced'?'advanced':stage==='medium'?'medium':'beginner';
+  // England: computing has a statutory National Curriculum programme of study
+  // for KS1-KS3 (Y1-Y9). KS3 content belongs to the secondary-level unit path.
+  // At KS4 the DfE GCSE subject content is delivered through exam boards, so
+  // Y10-Y11 remain board-dependent rather than framework-verified.
+  const eng=country==='GB-ENG';
+  const ks3=eng&&stage==='lower';
+  const pathLevel=stage==='advanced'?'advanced':stage==='medium'||ks3?'medium':'beginner';
+  const engSource=(eng&&(stage==='beginner'||ks3))?'https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study'
+   :stage==='medium'?'https://www.aqa.org.uk/subjects/computer-science-and-it/gcse/computer-science-8525':null;
   return {units:COMPUTING_PATHS.filter(p=>p.level===pathLevel).map(p=>
    unit(p.id,p.ro,p.en,'',COMPUTING_TOPICS.filter(t=>t.path===p.id).length)),
-   verified:false,gradeSpecific:false,source:null,note:''};
+   verified:eng&&(stage==='beginner'||ks3),gradeSpecific:false,source:engSource,
+   note:stage==='medium'&&eng?'GCSE Computer Science depinde de awarding body: AQA 8525, Pearson Edexcel 1CP2, OCR J277.':
+    stage==='advanced'&&eng?'A-level Computer Science: AQA 7517, Pearson Edexcel 9COM, OCR H446.':''};
  }
- if(subject==='foreign_languages')return {units:FOREIGN_TOPICS.map(t=>unit(t.id,t.ro,t.en)),
-  verified:false,gradeSpecific:false,source:null,
-  note:'CEFR este un nivel de competență, nu un an școlar.'};
+ if(subject==='foreign_languages'){
+  // England: languages are statutory from KS2 (Y3) through KS3 (Y9); one
+  // modern or ancient language minimum. Y1-Y2 and GCSE years stay general.
+  const eng=country==='GB-ENG';
+  const engStatutory=['Y3','Y4','Y5','Y6','Y7','Y8','Y9'].includes(grade);
+  return {units:FOREIGN_TOPICS.map(t=>unit(t.id,t.ro,t.en)),
+   verified:eng&&engStatutory,gradeSpecific:false,
+   source:eng&&engStatutory?'https://www.gov.uk/government/publications/national-curriculum-in-england-languages-programmes-of-study':null,
+   note:'CEFR este un nivel de competență, nu un an școlar.'+(eng&&!engStatutory?
+    ' În Anglia, programa de limbi moderne devine obligatorie din KS2 (Y3); la GCSE/A-level specificațiile aparțin awarding body-urilor.':'')};
+ }
  if(subject==='exams'){
   const specs=examByGrade(country,grade);
   return {units:specs.map(x=>unit(x.id,x.ro||x.name||x.id,x.en||x.name||x.id)),

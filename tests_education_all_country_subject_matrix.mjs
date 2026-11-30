@@ -48,9 +48,27 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
     assert.ok(plan.units.every(x=>x.ro&&x.en),'No empty pupil-facing labels');
     if(plan.status==='framework-verified')assert.ok(plan.source,
      'Official curriculum claims need a source: '+country+'/'+stage+'/'+year.id+'/'+plan.subject);
-    if(['physics','chemistry','biology','astronomy','mathematics','computing','foreign_languages'].includes(plan.subject))
+    if(['physics','chemistry','biology','astronomy','mathematics'].includes(plan.subject))
      assert.equal(plan.status,'general-learning',
       'A general minLevel/CEFR lesson catalogue must NOT be certified as a national grade syllabus');
+    // Computing and foreign languages stay generic for every jurisdiction
+    // EXCEPT England, whose statutory National Curriculum programmes of study
+    // (computing KS1-KS3; languages KS2-KS3) are cited per grade with a URL.
+    if(plan.subject==='computing'||plan.subject==='foreign_languages'){
+     if(country==='GB-ENG'){
+      const statutory=plan.subject==='computing'?
+       (stage==='beginner'||stage==='lower'):
+       ['Y3','Y4','Y5','Y6','Y7','Y8','Y9'].includes(String(year.id));
+      if(statutory){
+       assert.equal(plan.status,'framework-verified',
+        'England statutory PoS years are cited: '+plan.subject+' '+year.id);
+       assert.ok(plan.source&&plan.source.startsWith('https://www.gov.uk/'),
+        'England framework marks need their gov.uk PoS source');
+      }else assert.equal(plan.status,'general-learning',
+       'England non-statutory years stay general: '+plan.subject+' '+year.id);
+     }else assert.equal(plan.status,'general-learning',
+      'A general minLevel/CEFR lesson catalogue must NOT be certified as a national grade syllabus');
+    }
    }
   }
   if(['ES','MT','VA','RO'].includes(country)){

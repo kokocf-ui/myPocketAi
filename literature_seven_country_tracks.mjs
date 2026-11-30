@@ -9,7 +9,7 @@ const profiles={
   title:'Limba și literatura română · Republica Moldova',language:'ro',
   source:'https://www.edu.gov.md/ro/content/invatamint-general',
   sourceTitle:'MEC Moldova — Curriculum Limba și literatura română, gimnaziu și liceu',
-  note:'Moldova are curriculum propriu, distinct de România. Curriculumul 2026 publicat spre consultare nu este prezentat automat ca aprobat. Alege limba de instruire; lista autorilor este de explorare, nu lectură obligatorie.',
+  note:'Moldova are curriculum propriu, distinct de România. Curriculumul 2026 publicat spre consultare nu este prezentat automat ca aprobat. Programele adoptate la Limba și literatura română pentru gimnaziu (Chișinău, 2020) și pentru clasele X-XII (Chișinău, 2020) sunt publicate la mec.gov.md; marcajul „verificat” acoperă clasele V-XII. Alege limba de instruire; lista autorilor este de explorare, nu lectură obligatorie.',
   tracks:[['NAT','Școală cu predare în română'],['ALO','Școală cu predare în limba minorităților']],
   stages:{beginner:range(1,4),lower:range(5,9),medium:range(10,12)},
   chapters:{language:['Fonetică, vocabular și exprimare în limba română','Ortografie, punctuație și redactare','Părțile de vorbire și flexiunea','Sintaxa propoziției și a frazei'],
@@ -165,7 +165,8 @@ export const LIT_SEVEN_COUNTRY_PROGRAMS=Object.freeze(Object.fromEntries(
    source:p.source,sourceTitle:p.sourceTitle,note:p.note,regions:false,
    language:p.language,tracks:p.tracks,grades,
    verified:code==='PL'?{beginner:['I','IV']}:
-    code==='AT'?{medium:['5','6','7','8']}:{},
+    code==='AT'?{medium:['5','6','7','8']}:
+    code==='MD'?{lower:['5','6','7','8','9'],medium:['10','11','12']}:{},
    // Only national framework + grade verified where previously documented.
    // Original lesson sequences and sample authors remain advisory, not mandatory.
    byGrade

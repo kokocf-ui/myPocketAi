@@ -31,11 +31,13 @@ const incomplete=(flight,origin,destination,status)=>({
  * by city/country. A missing provider yields an explicitly incomplete itinerary.
  */
 export async function prepareMixedFlightOptions(env,{
- candidates=[],origin,destination,requestedAt=null,language='ro',limit=6
+ candidates=[],origin,destination,requestedAt=null,language='ro',limit=6,airportCandidates=null
 }={},{
  connect=connectCandidateFlightToGround,
  discover=discoverAirportCandidates,resolveZone=resolveAirportZone,
- planAccess,planEgress=null,planRegional=null,now=Date.now()
+ planAccess,planEgress=null,planRegional=null,
+ planNationalAccess=null,planNationalEgress=null,
+ now=Date.now(),budgetMs=20000,signal=null,onPrepared=null
 }={}){
  const selected=Array.isArray(candidates)?candidates.slice(0,Math.max(0,Math.min(6,limit))):[];
  if(!point(origin)||!point(destination))return selected.map(flight=>({
@@ -45,16 +47,18 @@ export async function prepareMixedFlightOptions(env,{
  const cachedDiscover=(e,place,options)=>{
   const key=Number(place.latitude)+','+Number(place.longitude)+'|'+
    (options?.radiusKm||'')+'|'+(options?.limit||'');
-  if(!locationCache.has(key))locationCache.set(key,Promise.resolve().then(()=>discover(e,place,options)));
+  const known=place===origin?airportCandidates?.origin:place===destination?airportCandidates?.destination:null;
+  if(!locationCache.has(key))locationCache.set(key,Array.isArray(known)&&known.length?
+   Promise.resolve({status:'ok',airports:known}):Promise.resolve().then(()=>discover(e,place,options)));
   return locationCache.get(key);
  };
- const cachedZone=(e,airport,at)=>{
+ const cachedZone=(e,airport,at,options)=>{
   const key=String(airport?.iata||'')+'|'+at;
-  if(!zoneCache.has(key))zoneCache.set(key,Promise.resolve().then(()=>resolveZone(e,airport,at)));
+  if(!zoneCache.has(key))zoneCache.set(key,Promise.resolve().then(()=>resolveZone(e,airport,at,options)));
   return zoneCache.get(key);
  };
- return Promise.all(selected.map(async flight=>{
-  if(!Array.isArray(flight?.legs)||flight.legs.length!==1)return {
+ const enrichOne=async (flight,index)=>{
+  if(!Array.isArray(flight?.legs)||!flight.legs.length||flight.legs.length>6)return {
    ...flight,itinerary:incomplete(flight,origin,destination,'air_transfer_unverified')
   };
   try{
@@ -62,12 +66,31 @@ export async function prepareMixedFlightOptions(env,{
     origin,destination,flight,requestedAt,language
    },{discover:cachedDiscover,resolveZone:cachedZone,
     ...(typeof planAccess==='function'?{planAccess}:{}),
-    planEgress,planRegional,now});
-   return {...flight,itinerary:{
+    planEgress,planRegional,
+    ...(typeof planNationalAccess==='function'?{planNationalAccess}:{}),
+    ...(typeof planNationalEgress==='function'?{planNationalEgress}:{}),
+    now,budgetMs,signal});
+   const prepared={...flight,itinerary:{
     ...incomplete(flight,origin,destination,details?.status||'provider_unavailable'),
     ...(details&&typeof details==='object'?details:{})
    }};
+   if(!signal?.aborted)onPrepared?.(prepared,index);
+   return prepared;
   }catch{return {...flight,itinerary:incomplete(flight,origin,destination,
     'ground_provider_unavailable')}}
- }));
+ };
+ const results=[];
+ const waveSize=2;
+ for(let start=0;start<selected.length;start+=waveSize){
+  if(signal?.aborted){
+   for(let j=start;j<selected.length;j++){
+    results.push({...selected[j],itinerary:incomplete(selected[j],origin,destination,'search_timeout')});
+   }
+   break;
+  }
+  const slice=selected.slice(start,start+waveSize);
+  const batch=await Promise.all(slice.map((f,off)=>enrichOne(f,start+off)));
+  results.push(...batch);
+ }
+ return results;
 }

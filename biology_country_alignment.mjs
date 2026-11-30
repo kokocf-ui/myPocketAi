@@ -5,8 +5,8 @@ export const BIOLOGY_COUNTRY_REFERENCES=Object.freeze({
  RO:{source:'https://www.edu.ro/Ordin_ministru_3393_2017',name:'Biologie V–VIII / Științe ale naturii la primar',kind:'separate-lower',scope:'grades-5-8',
   note:'Biologia este disciplină separată în clasele V–VIII; la primar noțiunile despre viețuitoare apar în alte discipline. Materialele de liceu depind de filieră, profil și programa aplicabilă.'},
  'GB-ENG':{source:'https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study',
-  name:'Science — Biology strand',kind:'integrated',scope:'key-stage-3',
-  note:'Biologia este inclusă în Science la KS3; școala publică propriul plan anual. La GCSE/A-level, combinația și opțiunile depind de exam board și școală.'},
+  name:'Science — Biology strand',kind:'integrated',scope:'key-stage-3-and-4',
+  note:'Biologia este inclusă în Science la KS3 (programme of study 2013: structura funcțiilor vii, materialul genetic și evoluția, interacțiuni ecosistem); conținutul e prescris pe key stage, nu pe Y7/Y8/Y9 — școala publică propriul plan anual. La GCSE (KS4) și A-level combinația și opțiunile depind de exam board și școală.'},
  'GB-SCT':{source:'https://education.gov.scot/curriculum-for-excellence/curriculum-areas/sciences/',
   name:'Curriculum for Excellence — Sciences',kind:'integrated',scope:'BGE-to-S3',
   note:'Experiences and outcomes din Sciences sunt organizate pe niveluri CfE, nu pe o ordine națională a lecțiilor pentru fiecare an S1–S3.'},
@@ -20,8 +20,8 @@ export const BIOLOGY_COUNTRY_REFERENCES=Object.freeze({
   name:'Junior Cycle Science — Biological world',kind:'integrated',scope:'junior-cycle-three-years',
   note:'Junior Cycle Science are domeniul Biological world, dar rezultatele de învățare nu stabilesc o ordine națională obligatorie J1/J2/J3.'},
  FR:{source:'https://www.education.gouv.fr/l-enseignement-des-sciences-7076',
-  name:'Sciences et technologie / SVT',kind:'mixed',scope:'cycles-3-and-4',
-  note:'În primar și cycle 3 științele sunt integrate; SVT din collège este organizată pe cicluri, cu ordinea anuală stabilită de școală și de reformele aplicabile.'},
+  name:'Sciences et technologie / SVT · cycle 4 (BOEN n°31, 2020) et lycée (BO spécial n°8, 2019)',kind:'mixed',scope:'cycles-3-and-4-and-lycee-bo-2019',
+  note:'În primar și cycle 3 științele sunt integrate; SVT din collège (5e–3e) este programă de ciclu BOEN n°31 (2020) — ordinea anuală o decide școala. La liceu temele oficiale per an sunt verificate: 2nde — L\u2019organisation fonctionnelle du vivant, Biodiversité et évolution, Géosciences, Agrosystèmes, Procréation, Microorganismes et santé; 1re spécialité — Transmission/variation du patrimoine génétique, Dynamique interne de la Terre, Écosystèmes et services, Immunité; terminale spécialité — Génétique et évolution, Passé géologique, Plante domestiquée, Climats de la Terre, Système nerveux et mouvement, Stress (BO spécial n°8 du 25 juillet 2019).'},
  ES:{source:'https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975',
   name:'Biología y Geología — ESO',kind:'region-dependent',scope:'ESO-minimum-curriculum',
   note:'Biología y Geología are cerințe de bază în ESO, dar comunitatea autonomă, traseul și anul definesc programa efectivă.'},
@@ -86,8 +86,13 @@ export const BIOLOGY_COUNTRY_REFERENCES=Object.freeze({
   note:'În Cipru Biologia are programe pe niveluri gimnaziale și liceale, cu opțiuni diferențiate în clasele superioare; ordinea lecțiilor este orientativă.'},
  MT:{source:'https://curriculum.gov.mt/syllabi-years-9-10-11-new/',name:'Integrated Science / Biology',kind:'mixed',scope:'years-7-to-11',
   note:'În Years 7–8 științele sunt integrate, iar în Years 9–11 Biology depinde de opțiunea elevului și de ruta SEC; nu se pretinde un curs unic obligatoriu.'},
- MD:{source:'https://edu.gov.md/sites/default/files/plan_cadru_2026-27.pdf',name:'Științe / Biologie — Plan-cadru MEC',kind:'mixed',scope:'gimnaziu-si-liceu',
-  note:'În Republica Moldova Științele din clasa a V-a preced Biologia din clasele VI–IX, iar la liceu programa diferă între profilul real și cel umanist.'},
+ // Verified against the national Biology curricula (Chişinău 2019/2020, MECC order 906/17.07.2019):
+ // mecc.gov.md/sites/default/files/biologie_gimnaziu_ro.pdf (VI-IX, 5 units per class)
+ // mecc.gov.md/sites/default/files/biologie_liceu_ro.pdf (X-XII)
+ // VI: celula, diversitatea organismelor, plante, organismul uman; VII: regnuri/vieţuitoare;
+ // VIII: funcţiile organismului uman; IX: reproducere/genetică/ecologie. Clasa V = Ştiinţe integrate.
+ MD:{source:'https://mecc.gov.md/sites/default/files/biologie_gimnaziu_ro.pdf',name:'Biologie — Curriculum național VI–IX / X–XII (ordin MECC 906/2019)',kind:'separate-lower',scope:'gimnaziu-vi-ix-curriculum-verified-si-liceu-x-xii',
+  note:'Biologia este disciplină separată în clasele VI–IX (5 unități de conținut pe clasă: celula → diversitatea organismelor → plante/animale → organismul uman → reproducere/genetică/ecologie); Științele integrate din clasa a V-a preced. La liceu (X–XII) programa diferă între profilul real și cel umanist; planul-cadru 2026 nu modifică disciplina.'},
  UA:{source:'https://mon.gov.ua/osvita-2/zagalna-serednya-osvita/osvitni-programi',name:'Пізнаємо природу / Біологія (НУШ)',kind:'mixed',scope:'nus-model-programmes',
   note:'În Noua Școală Ucraineană clasele 5–6 parcurg cursuri integrate despre natură, iar în 7–9 școlile aleg între programe model aprobate de minister.'},
  BY:{source:'https://adu.by/',name:'Чалавек і свет / Біялогія',kind:'separate',scope:'published-school-programmes',

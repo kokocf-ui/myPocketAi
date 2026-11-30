@@ -1,0 +1,19 @@
+# Audit versiunii și integrarea lucrărilor recente — 30 noiembrie 2026
+
+## Proveniență verificată
+
+- `main` la verificare: `1e540226549c7ac9d69bba474a39e339aa95e12b` (26 noiembrie, PR #557).
+- Cel mai recent APK de test găsit la momentul auditului: `education-test-46390099113`, versionCode **501930**, construit din `8cde4a915216db7b1a1a96bb65318e124ea33af1`, ramura `arena/9d2fdd81-mypocketai`. Release-ul indică și un deploy backend separat din același commit; acest lucru nu dovedește starea actuală a serviciului live.
+- GitHub compare: commitul APK-ului este cu **166 commituri înainte**, zero în urmă față de `main`. Cele 300 fișiere afișate de compare sunt trunchiate de API, deci auditul complet a folosit listele recursive Git tree pentru ambele commituri: **279 adăugate, 214 modificate, 7 eliminate**. Dimensiunea totală a conținutului adăugat/modificat este aproximativ 9,45 MB, fără a descărca istoricul Git.
+
+## Conținut relevant
+
+- Transport: rute mixte și ultimele legături, transport public cu detaliile etapelor și bilete, căutare adresă/POI, alternative aeriene cu conexiuni la sol, rutare RO și teste bazate pe capturi. Starea surselor naționale și a serviciilor live rămâne conform documentelor/testelor din snapshot, nu se presupune activarea lor.
+- Educație: ferestre de lucru, resurse și exerciții, pachete de studiu/examene, trasee pentru Anglia, Moldova, Franța, Italia, Polonia și Germania. Gradele și acoperirea rămân supuse limitărilor din auditurile de țară și programelor; nu sunt certificate prin copierea fișierelor.
+- Motor: snapshot-ul avea o implementare generală și traducere de payload mare, dar observerul trimitea automat text vizibil și putea include date utilizator sau locații. Nu este acceptabil să fie activat fără protecții; motorul este adaptat separat.
+
+## Integrare pe ramura curentă
+
+S-a transferat snapshot-ul fișierelor sursă direct, fără fetch de istoric. SHA-1 Git al fiecărui blob nou sau modificat este verificat față de arborele commitului sursă; excepții rezolvate explicit: `index.js`, `backend.js`, `translation_engine_ui.mjs`, workflow-ul APK și testul de versiune, pentru a păstra atât funcțiile snapshot-ului cât și corecțiile de pe ramura curentă. `VERSION_LOG.md` păstrează nota de lucru din această sesiune. Fișierele eliminate în snapshot au fost eliminate și aici.
+
+Teste locale trecute după integrare: `tests_mixed_international_regression.mjs`, `tests_mixed_route_quality.mjs`, `tests_ro_screenshot_regressions_20261128.mjs`, `tests_literature_seven_country_library.mjs`, `tests_education_source_translation.mjs`, `tests_44_language_localization_2026.mjs`, `tests_translation_engine_current.mjs`. Nu confirmă pe cont propriu comportamentul live sau pe Android. Modificările nu sunt publicate în `main` și nici deployate în serviciul live.
