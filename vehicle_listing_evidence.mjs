@@ -50,11 +50,17 @@ export function vehicleDiscoveryQuery(request,{yearOverride=null}={}){
  const market=/\b(?:uk|united kingdom|great britain|britain|england|anglia|regne unit|regatul unit)\b/.test(q)?'UK':'';
  return [brand,series?(series[1]||series[2])+' Series':'',...years,'used car for sale classified advertisement',market].filter(Boolean).join(' ');
 }
+// A hyphenated span (2012-2015) and explicit from/to are ranges;
+// a bare pair joined by "and" remains two discrete requested years.
+function requestedYearRange(q){
+ return /\b(?:19|20)\d{2}\s*[-–—]\s*(?:19|20)\d{2}\b/.test(q)||
+  /\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
+}
 // Use the existing two Exa calls more effectively for two distinct years.
 // A range stays a range; no extra search request or paid retry is added.
 export function vehicleDiscoveryQueries(request,originalQuery){
  const q=normalize(request),years=[...new Set([...q.matchAll(/\b(?:19|20)\d{2}\b/g)].map(m=>m[0]))];
- const range=/\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
+ const range=requestedYearRange(q);
  if(years.length===2&&!range)return years.map(year=>vehicleDiscoveryQuery(request,{yearOverride:year}));
  return [vehicleDiscoveryQuery(request),originalQuery];
 }
@@ -71,7 +77,7 @@ export function matchingVehicleListings(request,sources){
   if(/\b(?:automatic|automata|automatica)\b/.test(q)&&!/\b(?:automatic|automata|automatica)\b/.test(normalize(row.transmission)))continue;
   if(/\b(?:manual|manuala)\b/.test(q)&&!/\b(?:manual|manuala)\b/.test(normalize(row.transmission)))continue;
   const availableYear=row.year??row.modelYear;
-  const yearRange=/\b(?:intre|between|din|from)\b[^.?!]{0,60}\b(?:pana|and|to|through|si)\b/.test(q);
+  const yearRange=requestedYearRange(q);
   if(years.length>=2&&(!availableYear||(yearRange?(availableYear<Math.min(...years)||availableYear>Math.max(...years)):!years.includes(availableYear))))continue;
   if(years.length===1&&availableYear!==years[0])continue;
   if(brand==='bmw'){

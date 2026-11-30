@@ -11,6 +11,11 @@ on:
         type: boolean
         required: true
         default: false
+      skip_transport_probes:
+        description: 'Skip live transport probes for this deployment'
+        type: boolean
+        required: false
+        default: false
       verify_only:
         description: 'Run checks and LIVE probes only; do NOT publish another backend version'
         type: boolean
@@ -156,6 +161,7 @@ jobs:
           node tests_assistant_language_policy.mjs
           node tests_assistant_pdf_vehicle.mjs
           node tests_vehicle_listing_evidence.mjs
+          node tests_sourced_commerce_listings.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_assistant_intent_guards.mjs
           node tests_news_contextual_translation.mjs
@@ -261,6 +267,7 @@ jobs:
           node --check backend.js
           node tests_assistant_understanding.mjs
           node tests_vehicle_listing_evidence.mjs
+          node tests_sourced_commerce_listings.mjs
           node tests_vehicle_crawl_policy.mjs
           node tests_assistant_understanding_backend.mjs
           node tests_eva_identity_weather.mjs
@@ -371,7 +378,7 @@ jobs:
           fi
           tail -3 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::notice::/'
       - name: Verify progressive mixed protocol through existing frontend (no provider query)
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true }}
         run: node scripts/smoke_mixed_progress_protocol.mjs --allow-network
       - name: Save progressive protocol report
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
@@ -396,7 +403,7 @@ jobs:
           retention-days: 7
 
       - name: Verify authorized Finland and Estonia public transport LIVE
-        if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true }}
         run: node scripts/smoke_digitransit_worker_live.mjs --allow-network
       - name: Save Finland and Estonia verification report
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}

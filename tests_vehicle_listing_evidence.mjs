@@ -29,6 +29,9 @@ const split=vehicleDiscoveryQueries('Caută BMW seria 5, fabricație 2012 și 20
 assert.equal(split.length,2);assert.match(split[0],/2012/);assert.doesNotMatch(split[0],/2015/);
 assert.match(split[1],/2015/);assert.doesNotMatch(split[1],/2012/);
 assert.deepEqual(vehicleDiscoveryQueries('BMW seria 5 între 2012 și 2015','original'),[vehicleDiscoveryQuery('BMW seria 5 între 2012 și 2015'),'original']);
+const hyphen='Caută BMW seria 5, fabricație 2012-2015 vîndute în UK, și afișează-mi o listă pdf';
+assert.deepEqual(vehicleDiscoveryQueries(hyphen,'original'),[vehicleDiscoveryQuery(hyphen),'original']);
+assert.deepEqual(matchingVehicleListings(hyphen,listings).map(r=>r.year),[2012,2012,2014],'hyphenated years are inclusive range');
 const exactYears=matchingVehicleListings('Caută BMW seria 5, fabricație 2012 și 2015, de vânzare în UK',listings);
 assert.deepEqual(exactYears.map(r=>r.year),[2012,2012],'A list of years is not silently broadened to a range');
 assert.match(vehicleEmptySearchDetails('ro','error',null,[]),/nu pot deduce că nu există/);
@@ -127,3 +130,18 @@ console.log('PASS Worker does not read disallowed/irrelevant vehicle pages and d
  }finally{globalThis.fetch=old}
 }
 console.log('PASS exact two-year Worker search: two bounded discovery calls, source-page rows and model-year caveat');
+
+// Exact phone wording must never bypass the deterministic evidence gate.
+{
+ let ai=0,searches=0;const old=globalThis.fetch;
+ globalThis.fetch=async input=>{const url=typeof input==='string'?input:input.url;
+  if(url==='https://api.exa.ai/search'){searches++;return Response.json({results:[]})}
+  throw Error('unexpected external request '+url);
+ };
+ try{
+  const r=await worker.fetch(new Request('https://example.test/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({module:'assistant',language:'ro',message:hyphen})}),{EXA_API_KEY:'fixture',AI:{run:async()=>{ai++;return {response:'Approximate invented price'}}}});
+  const body=await r.json();assert.equal(body.vehicle_listing_count,0,JSON.stringify(body));
+  assert.match(body.reply,/Nu am putut verifica/);assert.equal(ai,0);assert.equal(searches,2);
+ }finally{globalThis.fetch=old}
+}
+console.log('PASS exact reported vîndute wording: evidence gate, no generative approximation');

@@ -138,7 +138,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.157 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.158 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -147,7 +147,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.157",
+  version: "1.0.158",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3876,7 +3876,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.157'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.158'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -16244,7 +16244,7 @@ function eduOpenPrint(mode='save'){
   // sheet discovers Wi-Fi (network) printers automatically through the
   // system print service, but Bluetooth printers are NOT visible to the
   // Android print framework — those need the manufacturer app.
-  if(!window.__pocketEduPrintConnectivityShown){
+  if(mode==='print'&&!window.__pocketEduPrintConnectivityShown){
    window.__pocketEduPrintConnectivityShown=true;
    pocketInfo(learningLabel('Căutarea imprimantei','Printer search'),
     learningLabel('Imprimarea folosește serviciile Android instalate. Descoperirea imprimantelor Wi-Fi sau Bluetooth depinde de serviciul de imprimare și de dispozitiv; această aplicație nu împerechează imprimante. Configurează imprimanta în Android sau în aplicația producătorului. Poți salva documentul ca PDF.',
@@ -16275,7 +16275,7 @@ function eduOpenPrint(mode='save'){
    learningLabel('Se salvează PDF-ul în Documentele mele…','Saving the PDF to My Documents…'));
   (async()=>{
    try{
-    const figures=await eduPdfFigures();
+    const figures=Array.isArray(material.figures)?material.figures:await eduPdfFigures();
     window.PocketAndroidPrint.postMessage(JSON.stringify({
      mode:mode==='print'?'print':'save',title,text:text.slice(0,160000),
      color:document.getElementById('litPdfColor')?.value!=='bw',
@@ -25098,7 +25098,8 @@ function assistantFileExportRow(text){
    ||(/\\b(?:fisier\\w*|files?|documents?|fitxer\\w*|dokument\\w*|datei\\w*|archivo\\w*)\\b/.test(folded)&&/\\b(?:salveaz\\w*|descarc\\w*|export\\w*|save|download\\w*|genereaz\\w*|creeaz\\w*|make|create|fac\\w*)\\b/.test(folded))
    ||(/\\b(?:lista|liste|list|llista|listado)\\b/.test(folded)&&/\\b(?:descarc\\w*|download\\w*|descarregar|descargar)\\b/.test(folded));
  });
- if(!wantsFile)return null;
+ const listRequest=recentUserTexts.length&&/\\b(?:lista|liste|list|llista|listado|tabel|table)\\b/.test(recentUserTexts.at(-1).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase());
+ if(!wantsFile&&!listRequest)return null;
  const stamp=new Date().toISOString().slice(0,10);
  const row=document.createElement('div');
  row.className='assistant-file-export';row.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
@@ -25107,8 +25108,11 @@ function assistantFileExportRow(text){
   button.type='button';button.textContent=label;
   button.style.cssText='background:#123c4d;color:#d9ecf1;border:1px solid #4b94a0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600';
   button.addEventListener('click',()=>{
+   if(extension==='pdf'&&String(text||'').length>60000){setStatus(dialogText('Răspunsul este prea lung pentru export PDF integral.','The answer is too long for complete PDF export.'));return}
    const blob=maker(String(text||''));
    void exportAssistantFileBlob(blob,'mypocketai-raspuns-'+stamp+'.'+extension)
+    .then(saved=>{if(saved&&extension==='pdf'&&window.PocketAndroidPrint?.postMessage&&window.PocketAndroidDocuments?.postMessage)
+     eduOpenPrint('save',{title:dialogText('Răspuns Eva','Eva answer')+' '+stamp,text:String(text||''),figures:[]});})
     .catch(()=>setStatus(dialogText('Salvarea nu a reușit. Încearcă din nou.','Save failed. Please retry.')));
   });
   return button;
@@ -25116,6 +25120,17 @@ function assistantFileExportRow(text){
  row.append(
   mk(dialogText('⬇ Descarcă .txt','⬇ Download .txt'),'txt','text/plain;charset=utf-8',t=>new Blob([t],{type:'text/plain;charset=utf-8'})),
   mk(dialogText('⬇ Descarcă .pdf','⬇ Download .pdf'),'pdf','application/pdf',buildPdfBlob));
+ if(window.PocketAndroidPrint?.postMessage&&window.PocketAndroidDocuments?.postMessage){
+  const library=document.createElement('button');library.type='button';
+  library.className='assistant-save-my-documents';
+  library.textContent=dialogText('💾 Salvează în Documentele mele','💾 Save to My Documents');
+  library.style.cssText='background:#123c4d;color:#d9ecf1;border:1px solid #4b94a0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600';
+  library.addEventListener('click',()=>{
+   if(String(text||'').length>160000){notify(dialogText('Răspunsul este prea lung pentru salvare integrală în Documentele mele.','The answer is too long to save completely to My Documents.'));return}
+   eduOpenPrint('save',{title:dialogText('Răspuns Eva','Eva answer')+' '+stamp,text:String(text||''),figures:[]});
+  });
+  row.append(library);
+ }
  return row;
 }
 function addBubble(text,role='assistant',isError=false,options={}){const empty=messagesEl.querySelector('.empty-state');if(empty)empty.remove();const el=document.createElement('div');el.className='bubble '+role+(isError?' error':'');const content=document.createElement('span');content.className='bubble-text';appendAnswerText(content,String(text));el.append(content);if(role==='assistant'&&!isError){const fileRow=assistantFileExportRow(String(text));if(fileRow)el.append(fileRow)}messagesEl.append(el);requestAnimationFrame(()=>{if(role==='assistant')prepareAnswerReader(content,el,text,options.autoOpen===true);messagesEl.scrollTop=messagesEl.scrollHeight;requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})});return el}
