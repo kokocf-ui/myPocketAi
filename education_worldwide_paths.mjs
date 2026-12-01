@@ -21,6 +21,9 @@ const fallback=scheme(
 const grades=(a,b,ro='Clasa',en='Grade')=>seq(a,b,'',ro,en);
 const years=(a,b)=>seq(a,b,'Y','Year','Year');
 const lv=(c,d,ro,en)=>seq(c,d,'',ro,en);
+// Imported after the object literal below: the finished countries get
+// per-year Bologna university ladders instead of the single generic entry.
+import {UNIVERSITY_HG_YEARS} from './education_university_hg_europe.mjs';
 export const EDUCATION_WORLDWIDE_SCHEMES={
  // Grade names are national; these entries are not claims that all school
  // streams or national lesson plans have been legally verified.
@@ -107,6 +110,9 @@ export const EDUCATION_WORLDWIDE_SCHEMES={
  UA:scheme(grades(1,4),grades(5,9),grades(10,12),'Tranziția către noile structuri poate diferi după cohortă; verifică programa actuală.'),
  IL:scheme(grades(1,6),grades(7,9),grades(10,12),'Diferite sisteme și limbi de predare; configurație orientativă.')
 };
+for(const uniCode of ['MD','FR','IT','PL','DE']){
+ if(EDUCATION_WORLDWIDE_SCHEMES[uniCode])EDUCATION_WORLDWIDE_SCHEMES[uniCode].advanced=UNIVERSITY_HG_YEARS[uniCode];
+}
 export const EDUCATION_WORLDWIDE_FALLBACK=fallback;
 export function worldwideSchoolYears(country,level,subject=''){
  const lv=level==='intermediate'?'medium':level;

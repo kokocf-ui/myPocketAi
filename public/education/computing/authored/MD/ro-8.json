@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "8",
+ "version": "",
+ "source": "https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf",
+ "sourceTitle": "Programa de studiu pentru disciplina Informatică, gimnaziu, clasele VII–IX, aprobată prin Ordin MECC nr. 906/2019",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Informatică",
+  "Lecția pe înțeles",
+  "Exemplu",
+  "Ce ne arată exemplul",
+  "Exerciții",
+  "Test",
+  "Activități originale, făcute după programa școlară; nu înlocuiesc manualul sau ora de la clasă.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "units": [
+  {
+   "title": "Structuri și algoritmi",
+   "keys": [
+    "eu-year-md-lower-8-l01",
+    "eu-year-md-lower-8-l02",
+    "eu-year-md-lower-8-l03",
+    "eu-year-md-lower-8-l04",
+    "eu-year-md-lower-8-l05",
+    "eu-year-md-lower-8-l06"
+   ]
+  },
+  {
+   "title": "Rețele și securitate",
+   "keys": [
+    "eu-year-md-lower-8-l07",
+    "eu-year-md-lower-8-l08",
+    "eu-year-md-lower-8-l09",
+    "eu-year-md-lower-8-l10",
+    "eu-year-md-lower-8-l11",
+    "eu-year-md-lower-8-l12"
+   ]
+  },
+  {
+   "title": "Concepte suplimentare",
+   "keys": [
+    "eu-year-md-lower-8-l13",
+    "eu-year-md-lower-8-l14",
+    "eu-year-md-lower-8-l15",
+    "eu-year-md-lower-8-l16",
+    "eu-year-md-lower-8-l17",
+    "eu-year-md-lower-8-l18",
+    "eu-year-md-lower-8-l19",
+    "eu-year-md-lower-8-l20",
+    "eu-year-md-lower-8-l21",
+    "eu-year-md-lower-8-l22",
+    "eu-year-md-lower-8-l23",
+    "eu-year-md-lower-8-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-lower-8-l01": {
+   "ro": {
+    "title": "Liste și tablouri de date",
+    "theory": "Liste și tablouri de date înseamnă datele se grupează în liste și tablouri pentru a fi tratate ca colecții. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Liste și tablouri de date din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată datele se grupează în liste și tablouri pentru a fi tratate ca colecții. În Liste și tablouri de date la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Liste și tablouri de date.",
+     "Descrii cum apare Liste și tablouri de date într-o situație reală.",
+     "Demonstrează datele se grupează în liste și tablouri pentru a fi tratate ca colecții cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Liste și tablouri de date respectă regulă.",
+     "Aplică Liste și tablouri de date la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Liste și tablouri de date?",
+     "Cum recunoaștem datele se grupează în liste și tablouri pentru a fi tratate ca colecții?",
+     "Ce regulă aplicăm în Liste și tablouri de date?",
+     "De ce contează Liste și tablouri de date la 8?",
+     "Ce greșeală evităm în Liste și tablouri de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Liste și tablouri de date și înțelegeți datele se grupează în liste și tablouri pentru a fi tratate ca colecții.",
+     "Identificați pașii esențiali din Liste și tablouri de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l02": {
+   "ro": {
+    "title": "Cicluri și condiții",
+    "theory": "În Cicluri și condiții, ciclurile repetă acțiuni, condițiile aleg între două drumuri după un criteriu. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Cicluri și condiții, Elena își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Cicluri și condiții confirmă ciclurile repetă acțiuni, condițiile aleg între două drumuri după un criteriu. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Cicluri și condiții.",
+     "Descrii cum apare Cicluri și condiții într-o situație reală.",
+     "Demonstrează ciclurile repetă acțiuni, condițiile aleg între două drumuri după un criteriu cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Cicluri și condiții respectă regulă.",
+     "Aplică Cicluri și condiții la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Cicluri și condiții?",
+     "Cum recunoaștem ciclurile repetă acțiuni, condițiile aleg între două drumuri după un criteriu?",
+     "Ce regulă aplicăm în Cicluri și condiții?",
+     "De ce contează Cicluri și condiții la 8?",
+     "Ce greșeală evităm în Cicluri și condiții?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Cicluri și condiții și înțelegeți ciclurile repetă acțiuni, condițiile aleg între două drumuri după un criteriu.",
+     "Identificați pașii esențiali din Cicluri și condiții și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l03": {
+   "ro": {
+    "title": "Algoritmi de căutare",
+    "theory": "Un concept esențial în Algoritmi de căutare: căutarea secvențială verifică pe rând, căutarea binară folosește o listă sortată. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Andrei aplică Algoritmi de căutare într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Algoritmi de căutare, căutarea secvențială verifică pe rând, căutarea binară folosește o listă sortată. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Algoritmi de căutare.",
+     "Descrii cum apare Algoritmi de căutare într-o situație reală.",
+     "Demonstrează căutarea secvențială verifică pe rând, căutarea binară folosește o listă sortată cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Algoritmi de căutare respectă regulă.",
+     "Aplică Algoritmi de căutare la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Algoritmi de căutare?",
+     "Cum recunoaștem căutarea secvențială verifică pe rând, căutarea binară folosește o listă sortată?",
+     "Ce regulă aplicăm în Algoritmi de căutare?",
+     "De ce contează Algoritmi de căutare la 8?",
+     "Ce greșeală evităm în Algoritmi de căutare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Algoritmi de căutare și înțelegeți căutarea secvențială verifică pe rând, căutarea binară folosește o listă sortată.",
+     "Identificați pașii esențiali din Algoritmi de căutare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l04": {
+   "ro": {
+    "title": "Algoritmi de sortare",
+    "theory": "Algoritmi de sortare înseamnă sortăm elementelor în ordine folosind metode corecte și eficiente. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Algoritmi de sortare din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată sortăm elementelor în ordine folosind metode corecte și eficiente. În Algoritmi de sortare la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Algoritmi de sortare.",
+     "Descrii cum apare Algoritmi de sortare într-o situație reală.",
+     "Demonstrează sortăm elementelor în ordine folosind metode corecte și eficiente cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Algoritmi de sortare respectă regulă.",
+     "Aplică Algoritmi de sortare la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Algoritmi de sortare?",
+     "Cum recunoaștem sortăm elementelor în ordine folosind metode corecte și eficiente?",
+     "Ce regulă aplicăm în Algoritmi de sortare?",
+     "De ce contează Algoritmi de sortare la 8?",
+     "Ce greșeală evităm în Algoritmi de sortare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Algoritmi de sortare și înțelegeți sortăm elementelor în ordine folosind metode corecte și eficiente.",
+     "Identificați pașii esențiali din Algoritmi de sortare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l05": {
+   "ro": {
+    "title": "Analiza complexității",
+    "theory": "În Analiza complexității, numărul de pași în funcție de dimensiunea problemei măsoară eficiența algoritmului. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Analiza complexității, Paul își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Analiza complexității confirmă numărul de pași în funcție de dimensiunea problemei măsoară eficiența algoritmului. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Analiza complexității.",
+     "Descrii cum apare Analiza complexității într-o situație reală.",
+     "Demonstrează numărul de pași în funcție de dimensiunea problemei măsoară eficiența algoritmului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Analiza complexității respectă regulă.",
+     "Aplică Analiza complexității la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Analiza complexității?",
+     "Cum recunoaștem numărul de pași în funcție de dimensiunea problemei măsoară eficiența algoritmului?",
+     "Ce regulă aplicăm în Analiza complexității?",
+     "De ce contează Analiza complexității la 8?",
+     "Ce greșeală evităm în Analiza complexității?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Analiza complexității și înțelegeți numărul de pași în funcție de dimensiunea problemei măsoară eficiența algoritmului.",
+     "Identificați pașii esențiali din Analiza complexității și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l06": {
+   "ro": {
+    "title": "Recunoașterea modelelor",
+    "theory": "Un concept esențial în Recunoașterea modelelor: observăm regulile și repetarea pentru a recunoaște structuri în date. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Ion aplică Recunoașterea modelelor într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Recunoașterea modelelor, observăm regulile și repetarea pentru a recunoaște structuri în date. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Recunoașterea modelelor.",
+     "Descrii cum apare Recunoașterea modelelor într-o situație reală.",
+     "Demonstrează observăm regulile și repetarea pentru a recunoaște structuri în date cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Recunoașterea modelelor respectă regulă.",
+     "Aplică Recunoașterea modelelor la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Recunoașterea modelelor?",
+     "Cum recunoaștem observăm regulile și repetarea pentru a recunoaște structuri în date?",
+     "Ce regulă aplicăm în Recunoașterea modelelor?",
+     "De ce contează Recunoașterea modelelor la 8?",
+     "Ce greșeală evităm în Recunoașterea modelelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Recunoașterea modelelor și înțelegeți observăm regulile și repetarea pentru a recunoaște structuri în date.",
+     "Identificați pașii esențiali din Recunoașterea modelelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l07": {
+   "ro": {
+    "title": "Structura unei rețele",
+    "theory": "Structura unei rețele înseamnă o rețea are noduri (calculatoare) și legături care permit comunicarea. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Structura unei rețele, Daria își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Structura unei rețele confirmă o rețea are noduri (calculatoare) și legături care permit comunicarea. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Structura unei rețele.",
+     "Descrii cum apare Structura unei rețele într-o situație reală.",
+     "Demonstrează o rețea are noduri (calculatoare) și legături care permit comunicarea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Structura unei rețele respectă regulă.",
+     "Aplică Structura unei rețele la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Structura unei rețele?",
+     "Cum recunoaștem o rețea are noduri (calculatoare) și legături care permit comunicarea?",
+     "Ce regulă aplicăm în Structura unei rețele?",
+     "De ce contează Structura unei rețele la 8?",
+     "Ce greșeală evităm în Structura unei rețele?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Structura unei rețele și înțelegeți o rețea are noduri (calculatoare) și legături care permit comunicarea.",
+     "Identificați pașii esențiali din Structura unei rețele și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l08": {
+   "ro": {
+    "title": "Protocole de comunicare",
+    "theory": "În Protocole de comunicare, protocoalele sunt regulile împărțite de toate echipamentele pentru a comunica. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Ana aplică Protocole de comunicare într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Protocole de comunicare, protocoalele sunt regulile împărțite de toate echipamentele pentru a comunica. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Protocole de comunicare.",
+     "Descrii cum apare Protocole de comunicare într-o situație reală.",
+     "Demonstrează protocoalele sunt regulile împărțite de toate echipamentele pentru a comunica cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Protocole de comunicare respectă regulă.",
+     "Aplică Protocole de comunicare la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Protocole de comunicare?",
+     "Cum recunoaștem protocoalele sunt regulile împărțite de toate echipamentele pentru a comunica?",
+     "Ce regulă aplicăm în Protocole de comunicare?",
+     "De ce contează Protocole de comunicare la 8?",
+     "Ce greșeală evităm în Protocole de comunicare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Protocole de comunicare și înțelegeți protocoalele sunt regulile împărțite de toate echipamentele pentru a comunica.",
+     "Identificați pașii esențiali din Protocole de comunicare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l09": {
+   "ro": {
+    "title": "Adresarea în rețea",
+    "theory": "Un concept esențial în Adresarea în rețea: adresa IP identifică un dispozitiv pe rețea și permite localizarea acestuia. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Adresarea în rețea din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată adresa IP identifică un dispozitiv pe rețea și permite localizarea acestuia. În Adresarea în rețea la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Adresarea în rețea.",
+     "Descrii cum apare Adresarea în rețea într-o situație reală.",
+     "Demonstrează adresa IP identifică un dispozitiv pe rețea și permite localizarea acestuia cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Adresarea în rețea respectă regulă.",
+     "Aplică Adresarea în rețea la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Adresarea în rețea?",
+     "Cum recunoaștem adresa IP identifică un dispozitiv pe rețea și permite localizarea acestuia?",
+     "Ce regulă aplicăm în Adresarea în rețea?",
+     "De ce contează Adresarea în rețea la 8?",
+     "Ce greșeală evităm în Adresarea în rețea?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Adresarea în rețea și înțelegeți adresa IP identifică un dispozitiv pe rețea și permite localizarea acestuia.",
+     "Identificați pașii esențiali din Adresarea în rețea și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l10": {
+   "ro": {
+    "title": "Parole și autentificare",
+    "theory": "Parole și autentificare înseamnă parolele robuste și autentificarea protejează accesul la date și servicii. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Parole și autentificare, Elena își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Parole și autentificare confirmă parolele robuste și autentificarea protejează accesul la date și servicii. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Parole și autentificare.",
+     "Descrii cum apare Parole și autentificare într-o situație reală.",
+     "Demonstrează parolele robuste și autentificarea protejează accesul la date și servicii cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Parole și autentificare respectă regulă.",
+     "Aplică Parole și autentificare la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Parole și autentificare?",
+     "Cum recunoaștem parolele robuste și autentificarea protejează accesul la date și servicii?",
+     "Ce regulă aplicăm în Parole și autentificare?",
+     "De ce contează Parole și autentificare la 8?",
+     "Ce greșeală evităm în Parole și autentificare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Parole și autentificare și înțelegeți parolele robuste și autentificarea protejează accesul la date și servicii.",
+     "Identificați pașii esențiali din Parole și autentificare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l11": {
+   "ro": {
+    "title": "Protecția datelor personale",
+    "theory": "În Protecția datelor personale, datele personale se protejează și se stochează cu minim acces și consimțământ. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Andrei aplică Protecția datelor personale într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Protecția datelor personale, datele personale se protejează și se stochează cu minim acces și consimțământ. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Protecția datelor personale.",
+     "Descrii cum apare Protecția datelor personale într-o situație reală.",
+     "Demonstrează datele personale se protejează și se stochează cu minim acces și consimțământ cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Protecția datelor personale respectă regulă.",
+     "Aplică Protecția datelor personale la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Protecția datelor personale?",
+     "Cum recunoaștem datele personale se protejează și se stochează cu minim acces și consimțământ?",
+     "Ce regulă aplicăm în Protecția datelor personale?",
+     "De ce contează Protecția datelor personale la 8?",
+     "Ce greșeală evităm în Protecția datelor personale?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Protecția datelor personale și înțelegeți datele personale se protejează și se stochează cu minim acces și consimțământ.",
+     "Identificați pașii esențiali din Protecția datelor personale și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l12": {
+   "ro": {
+    "title": "Securitatea în mediul online",
+    "theory": "Un concept esențial în Securitatea în mediul online: verificăm surse, evitam link-uri suspecte și protejăm datele în rețea. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Securitatea în mediul online din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată verificăm surse, evitam link-uri suspecte și protejăm datele în rețea. În Securitatea în mediul online la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea în mediul online.",
+     "Descrii cum apare Securitatea în mediul online într-o situație reală.",
+     "Demonstrează verificăm surse, evitam link-uri suspecte și protejăm datele în rețea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea în mediul online respectă regulă.",
+     "Aplică Securitatea în mediul online la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea în mediul online?",
+     "Cum recunoaștem verificăm surse, evitam link-uri suspecte și protejăm datele în rețea?",
+     "Ce regulă aplicăm în Securitatea în mediul online?",
+     "De ce contează Securitatea în mediul online la 8?",
+     "Ce greșeală evităm în Securitatea în mediul online?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea în mediul online și înțelegeți verificăm surse, evitam link-uri suspecte și protejăm datele în rețea.",
+     "Identificați pașii esențiali din Securitatea în mediul online și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l13": {
+   "ro": {
+    "title": "Clopul de date și unități",
+    "theory": "Clopul de date și unități înseamnă datele sunt măsurate în biți, octeți și alte unități binary. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Paul aplică Clopul de date și unități într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Clopul de date și unități, datele sunt măsurate în biți, octeți și alte unități binary. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Clopul de date și unități.",
+     "Descrii cum apare Clopul de date și unități într-o situație reală.",
+     "Demonstrează datele sunt măsurate în biți, octeți și alte unități binary cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Clopul de date și unități respectă regulă.",
+     "Aplică Clopul de date și unități la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Clopul de date și unități?",
+     "Cum recunoaștem datele sunt măsurate în biți, octeți și alte unități binary?",
+     "Ce regulă aplicăm în Clopul de date și unități?",
+     "De ce contează Clopul de date și unități la 8?",
+     "Ce greșeală evităm în Clopul de date și unități?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Clopul de date și unități și înțelegeți datele sunt măsurate în biți, octeți și alte unități binary.",
+     "Identificați pașii esențiali din Clopul de date și unități și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l14": {
+   "ro": {
+    "title": "Convertirea de date",
+    "theory": "În Convertirea de date, datele se convertesc între tipuri și formate pentru a fi folosite corect. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Ion ia un exemplu concret de Convertirea de date din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată datele se convertesc între tipuri și formate pentru a fi folosite corect. În Convertirea de date la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Convertirea de date.",
+     "Descrii cum apare Convertirea de date într-o situație reală.",
+     "Demonstrează datele se convertesc între tipuri și formate pentru a fi folosite corect cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Convertirea de date respectă regulă.",
+     "Aplică Convertirea de date la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Convertirea de date?",
+     "Cum recunoaștem datele se convertesc între tipuri și formate pentru a fi folosite corect?",
+     "Ce regulă aplicăm în Convertirea de date?",
+     "De ce contează Convertirea de date la 8?",
+     "Ce greșeală evităm în Convertirea de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Convertirea de date și înțelegeți datele se convertesc între tipuri și formate pentru a fi folosite corect.",
+     "Identificați pașii esențiali din Convertirea de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l15": {
+   "ro": {
+    "title": "Interfața utilizator",
+    "theory": "Un concept esențial în Interfața utilizator: interfața permite interacționarea cu programul prin elemente vizuale. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Interfața utilizator, Daria își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Interfața utilizator confirmă interfața permite interacționarea cu programul prin elemente vizuale. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Interfața utilizator.",
+     "Descrii cum apare Interfața utilizator într-o situație reală.",
+     "Demonstrează interfața permite interacționarea cu programul prin elemente vizuale cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Interfața utilizator respectă regulă.",
+     "Aplică Interfața utilizator la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Interfața utilizator?",
+     "Cum recunoaștem interfața permite interacționarea cu programul prin elemente vizuale?",
+     "Ce regulă aplicăm în Interfața utilizator?",
+     "De ce contează Interfața utilizator la 8?",
+     "Ce greșeală evităm în Interfața utilizator?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Interfața utilizator și înțelegeți interfața permite interacționarea cu programul prin elemente vizuale.",
+     "Identificați pașii esențiali din Interfața utilizator și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l16": {
+   "ro": {
+    "title": "Meniuri și comando",
+    "theory": "Meniuri și comando înseamnă meniuri și comenzi permit accesul la funcțiile programului. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ana aplică Meniuri și comando într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Meniuri și comando, meniuri și comenzi permit accesul la funcțiile programului. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Meniuri și comando.",
+     "Descrii cum apare Meniuri și comando într-o situație reală.",
+     "Demonstrează meniuri și comenzi permit accesul la funcțiile programului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Meniuri și comando respectă regulă.",
+     "Aplică Meniuri și comando la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Meniuri și comando?",
+     "Cum recunoaștem meniuri și comenzi permit accesul la funcțiile programului?",
+     "Ce regulă aplicăm în Meniuri și comando?",
+     "De ce contează Meniuri și comando la 8?",
+     "Ce greșeală evităm în Meniuri și comando?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Meniuri și comando și înțelegeți meniuri și comenzi permit accesul la funcțiile programului.",
+     "Identificați pașii esențiali din Meniuri și comando și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l17": {
+   "ro": {
+    "title": "Căutarea în text",
+    "theory": "În Căutarea în text, căutarea în text găsește și substituie fragmente conform criteriilor. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Căutarea în text din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată căutarea în text găsește și substituie fragmente conform criteriilor. În Căutarea în text la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Căutarea în text.",
+     "Descrii cum apare Căutarea în text într-o situație reală.",
+     "Demonstrează căutarea în text găsește și substituie fragmente conform criteriilor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Căutarea în text respectă regulă.",
+     "Aplică Căutarea în text la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Căutarea în text?",
+     "Cum recunoaștem căutarea în text găsește și substituie fragmente conform criteriilor?",
+     "Ce regulă aplicăm în Căutarea în text?",
+     "De ce contează Căutarea în text la 8?",
+     "Ce greșeală evităm în Căutarea în text?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Căutarea în text și înțelegeți căutarea în text găsește și substituie fragmente conform criteriilor.",
+     "Identificați pașii esențiali din Căutarea în text și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l18": {
+   "ro": {
+    "title": "Tablouri și calcule",
+    "theory": "Un concept esențial în Tablouri și calcule: tablouri înfășoară date în celule unde se execută calcule numerice. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Tablouri și calcule, Elena își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Tablouri și calcule confirmă tablouri înfășoară date în celule unde se execută calcule numerice. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Tablouri și calcule.",
+     "Descrii cum apare Tablouri și calcule într-o situație reală.",
+     "Demonstrează tablouri înfășoară date în celule unde se execută calcule numerice cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Tablouri și calcule respectă regulă.",
+     "Aplică Tablouri și calcule la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Tablouri și calcule?",
+     "Cum recunoaștem tablouri înfășoară date în celule unde se execută calcule numerice?",
+     "Ce regulă aplicăm în Tablouri și calcule?",
+     "De ce contează Tablouri și calcule la 8?",
+     "Ce greșeală evităm în Tablouri și calcule?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Tablouri și calcule și înțelegeți tablouri înfășoară date în celule unde se execută calcule numerice.",
+     "Identificați pașii esențiali din Tablouri și calcule și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l19": {
+   "ro": {
+    "title": "Grafice și diagrame",
+    "theory": "Grafice și diagrame înseamnă graficele și diagramele prezintă date numerice în formă vizuală. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Andrei aplică Grafice și diagrame într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Grafice și diagrame, graficele și diagramele prezintă date numerice în formă vizuală. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Grafice și diagrame.",
+     "Descrii cum apare Grafice și diagrame într-o situație reală.",
+     "Demonstrează graficele și diagramele prezintă date numerice în formă vizuală cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Grafice și diagrame respectă regulă.",
+     "Aplică Grafice și diagrame la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Grafice și diagrame?",
+     "Cum recunoaștem graficele și diagramele prezintă date numerice în formă vizuală?",
+     "Ce regulă aplicăm în Grafice și diagrame?",
+     "De ce contează Grafice și diagrame la 8?",
+     "Ce greșeală evităm în Grafice și diagrame?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Grafice și diagrame și înțelegeți graficele și diagramele prezintă date numerice în formă vizuală.",
+     "Identificați pașii esențiali din Grafice și diagrame și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l20": {
+   "ro": {
+    "title": "Filtre și sortare",
+    "theory": "În Filtre și sortare, filtrele și sortarea ajută la organizarea datelor pentru analiză. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Filtre și sortare din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată filtrele și sortarea ajută la organizarea datelor pentru analiză. În Filtre și sortare la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Filtre și sortare.",
+     "Descrii cum apare Filtre și sortare într-o situație reală.",
+     "Demonstrează filtrele și sortarea ajută la organizarea datelor pentru analiză cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Filtre și sortare respectă regulă.",
+     "Aplică Filtre și sortare la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Filtre și sortare?",
+     "Cum recunoaștem filtrele și sortarea ajută la organizarea datelor pentru analiză?",
+     "Ce regulă aplicăm în Filtre și sortare?",
+     "De ce contează Filtre și sortare la 8?",
+     "Ce greșeală evităm în Filtre și sortare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Filtre și sortare și înțelegeți filtrele și sortarea ajută la organizarea datelor pentru analiză.",
+     "Identificați pașii esențiali din Filtre și sortare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l21": {
+   "ro": {
+    "title": "Securitatea calculatoarelor",
+    "theory": "Un concept esențial în Securitatea calculatoarelor: calculatoarele se protejează de virusuri și acces neautorizat. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Securitatea calculatoarelor, Paul își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Securitatea calculatoarelor confirmă calculatoarele se protejează de virusuri și acces neautorizat. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea calculatoarelor.",
+     "Descrii cum apare Securitatea calculatoarelor într-o situație reală.",
+     "Demonstrează calculatoarele se protejează de virusuri și acces neautorizat cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea calculatoarelor respectă regulă.",
+     "Aplică Securitatea calculatoarelor la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea calculatoarelor?",
+     "Cum recunoaștem calculatoarele se protejează de virusuri și acces neautorizat?",
+     "Ce regulă aplicăm în Securitatea calculatoarelor?",
+     "De ce contează Securitatea calculatoarelor la 8?",
+     "Ce greșeală evităm în Securitatea calculatoarelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea calculatoarelor și înțelegeți calculatoarele se protejează de virusuri și acces neautorizat.",
+     "Identificați pașii esențiali din Securitatea calculatoarelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l22": {
+   "ro": {
+    "title": "Actualizările software",
+    "theory": "Actualizările software înseamnă actualizările software îmbunătățesc securitatea și funcționalitatea. La nivelul 8 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ion aplică Actualizările software într-o situație simplă de la 8: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Actualizările software, actualizările software îmbunătățesc securitatea și funcționalitatea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Actualizările software.",
+     "Descrii cum apare Actualizările software într-o situație reală.",
+     "Demonstrează actualizările software îmbunătățesc securitatea și funcționalitatea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Actualizările software respectă regulă.",
+     "Aplică Actualizările software la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Actualizările software?",
+     "Cum recunoaștem actualizările software îmbunătățesc securitatea și funcționalitatea?",
+     "Ce regulă aplicăm în Actualizările software?",
+     "De ce contează Actualizările software la 8?",
+     "Ce greșeală evităm în Actualizările software?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Actualizările software și înțelegeți actualizările software îmbunătățesc securitatea și funcționalitatea.",
+     "Identificați pașii esențiali din Actualizările software și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l23": {
+   "ro": {
+    "title": "Backup și restaurare",
+    "theory": "În Backup și restaurare, backup-ul păstrează copii ale datelor pentru restaurare la nevoie. Anul 8 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Daria ia un exemplu concret de Backup și restaurare din programul de clasa 8 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată backup-ul păstrează copii ale datelor pentru restaurare la nevoie. În Backup și restaurare la 8, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Backup și restaurare.",
+     "Descrii cum apare Backup și restaurare într-o situație reală.",
+     "Demonstrează backup-ul păstrează copii ale datelor pentru restaurare la nevoie cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Backup și restaurare respectă regulă.",
+     "Aplică Backup și restaurare la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Backup și restaurare?",
+     "Cum recunoaștem backup-ul păstrează copii ale datelor pentru restaurare la nevoie?",
+     "Ce regulă aplicăm în Backup și restaurare?",
+     "De ce contează Backup și restaurare la 8?",
+     "Ce greșeală evităm în Backup și restaurare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Backup și restaurare și înțelegeți backup-ul păstrează copii ale datelor pentru restaurare la nevoie.",
+     "Identificați pașii esențiali din Backup și restaurare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-8-l24": {
+   "ro": {
+    "title": "Calcularea în rețea",
+    "theory": "Un concept esențial în Calcularea în rețea: calculul distribuit împarte sarcinile pe mai multe calculatoare. În clasa/anul 8 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Calcularea în rețea, Ana își alege un exemplu real din 8 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Calcularea în rețea confirmă calculul distribuit împarte sarcinile pe mai multe calculatoare. La clasa 8 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Calcularea în rețea.",
+     "Descrii cum apare Calcularea în rețea într-o situație reală.",
+     "Demonstrează calculul distribuit împarte sarcinile pe mai multe calculatoare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Calcularea în rețea respectă regulă.",
+     "Aplică Calcularea în rețea la un alt caz de la 8."
+    ],
+    "test": [
+     "Ce înseamnă Calcularea în rețea?",
+     "Cum recunoaștem calculul distribuit împarte sarcinile pe mai multe calculatoare?",
+     "Ce regulă aplicăm în Calcularea în rețea?",
+     "De ce contează Calcularea în rețea la 8?",
+     "Ce greșeală evităm în Calcularea în rețea?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Calcularea în rețea și înțelegeți calculul distribuit împarte sarcinile pe mai multe calculatoare.",
+     "Identificați pașii esențiali din Calcularea în rețea și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  }
+ }
+}

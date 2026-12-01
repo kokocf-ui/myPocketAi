@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import {listingPriceConstraint as price} from './listing_price_constraint.mjs';
+import {isSourcedCommerceRequest,sourcedCommerceRows} from './sourced_commerce_listings.mjs';
+assert.deepEqual(price('caută ceas sub £1,500'),{kind:'max',value:1500,currency:'GBP'});
+assert.deepEqual(price('buget maxim 1500 lire'),{kind:'max',value:1500,currency:'GBP'});
+assert.deepEqual(price('buget 1.500 euro'),{kind:'max',value:1500,currency:'EUR'});
+assert.deepEqual(price('până la 99,99 EUR'),{kind:'max',value:99.99,currency:'EUR'});
+assert.deepEqual(price('cu preț și vânzător'),{kind:'none'});
+assert.equal(price('buget 1500').kind,'unsupported');
+assert.equal(price('între 100 și 500 lire').kind,'unsupported');
+assert.equal(price('BMW seria 5 între 2012 și 2017').kind,'none');
+assert.deepEqual(price('BMW seria 5 între 2012 și 2017 cu buget maxim £5000'),{kind:'max',value:5000,currency:'GBP'});
+assert.equal(price('buget £1500 euro').kind,'unsupported');
+assert.deepEqual(price('apartament cu minim 2 dormitoare si buget maxim £1500'),{kind:'max',value:1500,currency:'GBP'});
+assert.ok(isSourcedCommerceRequest('Caută bicicletă sub £1500'));
+const rows=[{url:'https://s.example/1',title:'bicicleta',price:1400,currency:'GBP'},{url:'https://s.example/2',title:'bicicleta',price:1600,currency:'GBP'},{url:'https://s.example/3',title:'bicicleta',price:20,currency:'EUR'},{url:'https://s.example/4',title:'bicicleta',price:null,currency:''}];
+assert.deepEqual(sourcedCommerceRows('Caută bicicleta sub £1500',[{commerceOffers:rows}]).map(x=>x.price),[1400]);
+assert.equal(sourcedCommerceRows('Caută bicicleta cu buget 1500',[{commerceOffers:rows}]).length,0);
+console.log('PASS price ceilings, currency guard and generic product intent');
+const diverse=[{url:'https://s.example/1',title:'bicicleta electrica',price:1000,currency:'GBP'},{url:'https://s.example/2',title:'masina electrica',price:1000,currency:'GBP'}];
+assert.deepEqual(sourcedCommerceRows('Caută bicicleta electrica sub £1500',[{commerceOffers:diverse}]).map(x=>x.title),['bicicleta electrica']);
+
+import {matchingVehicleListings} from './vehicle_listing_evidence.mjs';
+const cars=[{url:'https://car.example/1',title:'BMW 5 Series',price:4000,currency:'GBP',year:2014},{url:'https://car.example/2',title:'BMW 5 Series',price:6000,currency:'GBP',year:2015}];
+assert.equal(matchingVehicleListings('BMW seria 5 între 2012 și 2017 cu buget maxim £5000',[{vehicleListings:cars}]).length,1);

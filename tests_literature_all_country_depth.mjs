@@ -52,7 +52,7 @@ assert.ok(total>=450,'All actual country/year selections must be covered');
 assert.ok(missing>0,'Unknown national frameworks must remain advisory');
 for(const [country,level,grade,expected] of [
  ['RO','medium','9',true],['FR','medium','4e',false],
- ['GB-ENG','medium','Y9',true],['DE','medium','9',false]
+ ['GB-ENG','lower','Y9',true],['DE','medium','9',false]
 ]){
  assert.equal(litEuropeanPlan(country,level,grade).verified,expected,
   'Preserve the existing national verification evidence: '+country+'/'+grade);

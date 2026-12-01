@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "6",
+ "version": "",
+ "source": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.minimo:2025-06-26;221",
+ "sourceTitle": "Decreto Ministeriale 221/2025 — Nuclei di Tecnologia, Indicazioni nazionali per l’Informatica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Informatica",
+  "La lezione in comprensione",
+  "Esempio",
+  "Cosa mostra l’esempio",
+  "Esercizi",
+  "Test",
+  "Attività originali, realizzate secondo il programma scolastico; non sostituiscono il libro o la lezione.",
+  "Se non hai capito: passo dopo passo",
+  "Risposte (verifica dopo aver terminato)"
+ ],
+ "units": [
+  {
+   "title": "Strutture di dati avanzate",
+   "keys": [
+    "eu-year-it-lower-6-l01",
+    "eu-year-it-lower-6-l02",
+    "eu-year-it-lower-6-l03",
+    "eu-year-it-lower-6-l04",
+    "eu-year-it-lower-6-l05",
+    "eu-year-it-lower-6-l06"
+   ]
+  },
+  {
+   "title": "Reti e IA",
+   "keys": [
+    "eu-year-it-lower-6-l07",
+    "eu-year-it-lower-6-l08",
+    "eu-year-it-lower-6-l09",
+    "eu-year-it-lower-6-l10",
+    "eu-year-it-lower-6-l11",
+    "eu-year-it-lower-6-l12"
+   ]
+  },
+  {
+   "title": "Concettu supplementari",
+   "keys": [
+    "eu-year-it-lower-6-l13",
+    "eu-year-it-lower-6-l14",
+    "eu-year-it-lower-6-l15",
+    "eu-year-it-lower-6-l16",
+    "eu-year-it-lower-6-l17",
+    "eu-year-it-lower-6-l18",
+    "eu-year-it-lower-6-l19",
+    "eu-year-it-lower-6-l20",
+    "eu-year-it-lower-6-l21",
+    "eu-year-it-lower-6-l22",
+    "eu-year-it-lower-6-l23",
+    "eu-year-it-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-6-l01": {
+   "it": {
+    "title": "Tabelle, liste e insiemi",
+    "theory": "Tabelle, liste e insiemi significa si sceglie tabella, lista o insieme secondo le operazioni necessarie. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di Tabelle, liste e insiemi dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra si sceglie tabella, lista o insieme secondo le operazioni necessarie. In Tabelle, liste e insiemi al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Tabelle, liste e insiemi.",
+     "Descrivi come Tabelle, liste e insiemi appare in una situazione reale.",
+     "Dimostra si sceglie tabella, lista o insieme secondo le operazioni necessarie con un esempio breve.",
+     "Verifica se il risultato di Tabelle, liste e insiemi rispetta la regola.",
+     "Applica Tabelle, liste e insiemi a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Tabelle, liste e insiemi?",
+     "Come riconoscere si sceglie tabella, lista o insieme secondo le operazioni necessarie?",
+     "Quale regola si applica in Tabelle, liste e insiemi?",
+     "Perché Tabelle, liste e insiemi è importante al 6?",
+     "Quale errore evitiamo in Tabelle, liste e insiemi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Tabelle, liste e insiemi e comprendi si sceglie tabella, lista o insieme secondo le operazioni necessarie.",
+     "Identifica i passi essenziali di Tabelle, liste e insiemi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l02": {
+   "it": {
+    "title": "Gli insiemi e la presenza",
+    "theory": "In Gli insiemi e la presenza, gli insiemi verificano rapidamente la presenza di un elemento. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Gli insiemi e la presenza, Giulia sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Gli insiemi e la presenza conferma gli insiemi verificano rapidamente la presenza di un elemento. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Gli insiemi e la presenza.",
+     "Descrivi come Gli insiemi e la presenza appare in una situazione reale.",
+     "Dimostra gli insiemi verificano rapidamente la presenza di un elemento con un esempio breve.",
+     "Verifica se il risultato di Gli insiemi e la presenza rispetta la regola.",
+     "Applica Gli insiemi e la presenza a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Gli insiemi e la presenza?",
+     "Come riconoscere gli insiemi verificano rapidamente la presenza di un elemento?",
+     "Quale regola si applica in Gli insiemi e la presenza?",
+     "Perché Gli insiemi e la presenza è importante al 6?",
+     "Quale errore evitiamo in Gli insiemi e la presenza?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Gli insiemi e la presenza e comprendi gli insiemi verificano rapidamente la presenza di un elemento.",
+     "Identifica i passi essenziali di Gli insiemi e la presenza e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l03": {
+   "it": {
+    "title": "La gestione degli errori",
+    "theory": "Un concetto essenziale di La gestione degli errori: la gestione degli errori con condizioni evitaro esecuzioni incomplete. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Emma applica La gestione degli errori in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di La gestione degli errori, la gestione degli errori con condizioni evitaro esecuzioni incomplete. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di La gestione degli errori.",
+     "Descrivi come La gestione degli errori appare in una situazione reale.",
+     "Dimostra la gestione degli errori con condizioni evitaro esecuzioni incomplete con un esempio breve.",
+     "Verifica se il risultato di La gestione degli errori rispetta la regola.",
+     "Applica La gestione degli errori a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa La gestione degli errori?",
+     "Come riconoscere la gestione degli errori con condizioni evitaro esecuzioni incomplete?",
+     "Quale regola si applica in La gestione degli errori?",
+     "Perché La gestione degli errori è importante al 6?",
+     "Quale errore evitiamo in La gestione degli errori?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La gestione degli errori e comprendi la gestione degli errori con condizioni evitaro esecuzioni incomplete.",
+     "Identifica i passi essenziali di La gestione degli errori e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l04": {
+   "it": {
+    "title": "Il testing",
+    "theory": "Il testing significa il testing verifica la correttezza con input multipli. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di Il testing dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il testing verifica la correttezza con input multipli. In Il testing al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Il testing.",
+     "Descrivi come Il testing appare in una situazione reale.",
+     "Dimostra il testing verifica la correttezza con input multipli con un esempio breve.",
+     "Verifica se il risultato di Il testing rispetta la regola.",
+     "Applica Il testing a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Il testing?",
+     "Come riconoscere il testing verifica la correttezza con input multipli?",
+     "Quale regola si applica in Il testing?",
+     "Perché Il testing è importante al 6?",
+     "Quale errore evitiamo in Il testing?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il testing e comprendi il testing verifica la correttezza con input multipli.",
+     "Identifica i passi essenziali di Il testing e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l05": {
+   "it": {
+    "title": "Le funzioni modulari",
+    "theory": "In Le funzioni modulari, le funzioni modulari riducono la ripetizione e migliorano la chiarezza. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Le funzioni modulari, Sofia sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Le funzioni modulari conferma le funzioni modulari riducono la ripetizione e migliorano la chiarezza. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Le funzioni modulari.",
+     "Descrivi come Le funzioni modulari appare in una situazione reale.",
+     "Dimostra le funzioni modulari riducono la ripetizione e migliorano la chiarezza con un esempio breve.",
+     "Verifica se il risultato di Le funzioni modulari rispetta la regola.",
+     "Applica Le funzioni modulari a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Le funzioni modulari?",
+     "Come riconoscere le funzioni modulari riducono la ripetizione e migliorano la chiarezza?",
+     "Quale regola si applica in Le funzioni modulari?",
+     "Perché Le funzioni modulari è importante al 6?",
+     "Quale errore evitiamo in Le funzioni modulari?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le funzioni modulari e comprendi le funzioni modulari riducono la ripetizione e migliorano la chiarezza.",
+     "Identifica i passi essenziali di Le funzioni modulari e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l06": {
+   "it": {
+    "title": "Le strutture adatte",
+    "theory": "Un concetto essenziale di Le strutture adatte: la struttura giusta rende il programma efficace e manutenibile. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Leonardo applica Le strutture adatte in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Le strutture adatte, la struttura giusta rende il programma efficace e manutenibile. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Le strutture adatte.",
+     "Descrivi come Le strutture adatte appare in una situazione reale.",
+     "Dimostra la struttura giusta rende il programma efficace e manutenibile con un esempio breve.",
+     "Verifica se il risultato di Le strutture adatte rispetta la regola.",
+     "Applica Le strutture adatte a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Le strutture adatte?",
+     "Come riconoscere la struttura giusta rende il programma efficace e manutenibile?",
+     "Quale regola si applica in Le strutture adatte?",
+     "Perché Le strutture adatte è importante al 6?",
+     "Quale errore evitiamo in Le strutture adatte?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le strutture adatte e comprendi la struttura giusta rende il programma efficace e manutenibile.",
+     "Identifica i passi essenziali di Le strutture adatte e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l07": {
+   "it": {
+    "title": "Le strati di rete",
+    "theory": "Le strati di rete significa le reti strutturano la comunicazione in strati con ruoli definiti. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Per Le strati di rete, Chiara sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Le strati di rete conferma le reti strutturano la comunicazione in strati con ruoli definiti. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Le strati di rete.",
+     "Descrivi come Le strati di rete appare in una situazione reale.",
+     "Dimostra le reti strutturano la comunicazione in strati con ruoli definiti con un esempio breve.",
+     "Verifica se il risultato di Le strati di rete rispetta la regola.",
+     "Applica Le strati di rete a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Le strati di rete?",
+     "Come riconoscere le reti strutturano la comunicazione in strati con ruoli definiti?",
+     "Quale regola si applica in Le strati di rete?",
+     "Perché Le strati di rete è importante al 6?",
+     "Quale errore evitiamo in Le strati di rete?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le strati di rete e comprendi le reti strutturano la comunicazione in strati con ruoli definiti.",
+     "Identifica i passi essenziali di Le strati di rete e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l08": {
+   "it": {
+    "title": "Client e server",
+    "theory": "In Client e server, il client richiede, il server risponde secondo il protocollo. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Luca applica Client e server in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Client e server, il client richiede, il server risponde secondo il protocollo. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Client e server.",
+     "Descrivi come Client e server appare in una situazione reale.",
+     "Dimostra il client richiede, il server risponde secondo il protocollo con un esempio breve.",
+     "Verifica se il risultato di Client e server rispetta la regola.",
+     "Applica Client e server a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Client e server?",
+     "Come riconoscere il client richiede, il server risponde secondo il protocollo?",
+     "Quale regola si applica in Client e server?",
+     "Perché Client e server è importante al 6?",
+     "Quale errore evitiamo in Client e server?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Client e server e comprendi il client richiede, il server risponde secondo il protocollo.",
+     "Identifica i passi essenziali di Client e server e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l09": {
+   "it": {
+    "title": "I protocolli",
+    "theory": "Un concetto essenziale di I protocolli: i protocolli definiscono la forma e l’ordine dei messaggi. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di I protocolli dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra i protocolli definiscono la forma e l’ordine dei messaggi. In I protocolli al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di I protocolli.",
+     "Descrivi come I protocolli appare in una situazione reale.",
+     "Dimostra i protocolli definiscono la forma e l’ordine dei messaggi con un esempio breve.",
+     "Verifica se il risultato di I protocolli rispetta la regola.",
+     "Applica I protocolli a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa I protocolli?",
+     "Come riconoscere i protocolli definiscono la forma e l’ordine dei messaggi?",
+     "Quale regola si applica in I protocolli?",
+     "Perché I protocolli è importante al 6?",
+     "Quale errore evitiamo in I protocolli?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su I protocolli e comprendi i protocolli definiscono la forma e l’ordine dei messaggi.",
+     "Identifica i passi essenziali di I protocolli e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l10": {
+   "it": {
+    "title": "L’apprendimento automatico",
+    "theory": "L’apprendimento automatico significa l’apprendimento automatico è un campo dell’IA che apprendono modelli. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Per L’apprendimento automatico, Giulia sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di L’apprendimento automatico conferma l’apprendimento automatico è un campo dell’IA che apprendono modelli. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di L’apprendimento automatico.",
+     "Descrivi come L’apprendimento automatico appare in una situazione reale.",
+     "Dimostra l’apprendimento automatico è un campo dell’IA che apprendono modelli con un esempio breve.",
+     "Verifica se il risultato di L’apprendimento automatico rispetta la regola.",
+     "Applica L’apprendimento automatico a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa L’apprendimento automatico?",
+     "Come riconoscere l’apprendimento automatico è un campo dell’IA che apprendono modelli?",
+     "Quale regola si applica in L’apprendimento automatico?",
+     "Perché L’apprendimento automatico è importante al 6?",
+     "Quale errore evitiamo in L’apprendimento automatico?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su L’apprendimento automatico e comprendi l’apprendimento automatico è un campo dell’IA che apprendono modelli.",
+     "Identifica i passi essenziali di L’apprendimento automatico e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l11": {
+   "it": {
+    "title": "Le reti di neuroni",
+    "theory": "In Le reti di neuroni, le reti di neuroni riconoscono modelli in dati complessi. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Emma applica Le reti di neuroni in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Le reti di neuroni, le reti di neuroni riconoscono modelli in dati complessi. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Le reti di neuroni.",
+     "Descrivi come Le reti di neuroni appare in una situazione reale.",
+     "Dimostra le reti di neuroni riconoscono modelli in dati complessi con un esempio breve.",
+     "Verifica se il risultato di Le reti di neuroni rispetta la regola.",
+     "Applica Le reti di neuroni a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Le reti di neuroni?",
+     "Come riconoscere le reti di neuroni riconoscono modelli in dati complessi?",
+     "Quale regola si applica in Le reti di neuroni?",
+     "Perché Le reti di neuroni è importante al 6?",
+     "Quale errore evitiamo in Le reti di neuroni?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le reti di neuroni e comprendi le reti di neuroni riconoscono modelli in dati complessi.",
+     "Identifica i passi essenziali di Le reti di neuroni e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l12": {
+   "it": {
+    "title": "L’valutazione del modello",
+    "theory": "Un concetto essenziale di L’valutazione del modello: si valuta un modello su dati non visti per verificare la qualità. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di L’valutazione del modello dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra si valuta un modello su dati non visti per verificare la qualità. In L’valutazione del modello al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di L’valutazione del modello.",
+     "Descrivi come L’valutazione del modello appare in una situazione reale.",
+     "Dimostra si valuta un modello su dati non visti per verificare la qualità con un esempio breve.",
+     "Verifica se il risultato di L’valutazione del modello rispetta la regola.",
+     "Applica L’valutazione del modello a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa L’valutazione del modello?",
+     "Come riconoscere si valuta un modello su dati non visti per verificare la qualità?",
+     "Quale regola si applica in L’valutazione del modello?",
+     "Perché L’valutazione del modello è importante al 6?",
+     "Quale errore evitiamo in L’valutazione del modello?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su L’valutazione del modello e comprendi si valuta un modello su dati non visti per verificare la qualità.",
+     "Identifica i passi essenziali di L’valutazione del modello e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l13": {
+   "it": {
+    "title": "Unità di dato",
+    "theory": "Unità di dato significa i dati si misurano in bit, octet e altre unità binarie. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Sofia applica Unità di dato in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Unità di dato, i dati si misurano in bit, octet e altre unità binarie. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Unità di dato.",
+     "Descrivi come Unità di dato appare in una situazione reale.",
+     "Dimostra i dati si misurano in bit, octet e altre unità binarie con un esempio breve.",
+     "Verifica se il risultato di Unità di dato rispetta la regola.",
+     "Applica Unità di dato a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Unità di dato?",
+     "Come riconoscere i dati si misurano in bit, octet e altre unità binarie?",
+     "Quale regola si applica in Unità di dato?",
+     "Perché Unità di dato è importante al 6?",
+     "Quale errore evitiamo in Unità di dato?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Unità di dato e comprendi i dati si misurano in bit, octet e altre unità binarie.",
+     "Identifica i passi essenziali di Unità di dato e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l14": {
+   "it": {
+    "title": "Conversione dei dati",
+    "theory": "In Conversione dei dati, i dati si convertono tra tipi e formati per un uso corretto. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Leonardo prende un esempio concreto di Conversione dei dati dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra i dati si convertono tra tipi e formati per un uso corretto. In Conversione dei dati al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Conversione dei dati.",
+     "Descrivi come Conversione dei dati appare in una situazione reale.",
+     "Dimostra i dati si convertono tra tipi e formati per un uso corretto con un esempio breve.",
+     "Verifica se il risultato di Conversione dei dati rispetta la regola.",
+     "Applica Conversione dei dati a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Conversione dei dati?",
+     "Come riconoscere i dati si convertono tra tipi e formati per un uso corretto?",
+     "Quale regola si applica in Conversione dei dati?",
+     "Perché Conversione dei dati è importante al 6?",
+     "Quale errore evitiamo in Conversione dei dati?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Conversione dei dati e comprendi i dati si convertono tra tipi e formati per un uso corretto.",
+     "Identifica i passi essenziali di Conversione dei dati e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l15": {
+   "it": {
+    "title": "Interfaccia utente",
+    "theory": "Un concetto essenziale di Interfaccia utente: l’interfaccia permette di interagire con il programma tramite elementi visivi. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Interfaccia utente, Chiara sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Interfaccia utente conferma l’interfaccia permette di interagire con il programma tramite elementi visivi. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Interfaccia utente.",
+     "Descrivi come Interfaccia utente appare in una situazione reale.",
+     "Dimostra l’interfaccia permette di interagire con il programma tramite elementi visivi con un esempio breve.",
+     "Verifica se il risultato di Interfaccia utente rispetta la regola.",
+     "Applica Interfaccia utente a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Interfaccia utente?",
+     "Come riconoscere l’interfaccia permette di interagire con il programma tramite elementi visivi?",
+     "Quale regola si applica in Interfaccia utente?",
+     "Perché Interfaccia utente è importante al 6?",
+     "Quale errore evitiamo in Interfaccia utente?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Interfaccia utente e comprendi l’interfaccia permette di interagire con il programma tramite elementi visivi.",
+     "Identifica i passi essenziali di Interfaccia utente e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l16": {
+   "it": {
+    "title": "Menu e comandi",
+    "theory": "Menu e comandi significa menu e comandi permettono di accedere alle funzioni del programma. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Luca applica Menu e comandi in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Menu e comandi, menu e comandi permettono di accedere alle funzioni del programma. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Menu e comandi.",
+     "Descrivi come Menu e comandi appare in una situazione reale.",
+     "Dimostra menu e comandi permettono di accedere alle funzioni del programma con un esempio breve.",
+     "Verifica se il risultato di Menu e comandi rispetta la regola.",
+     "Applica Menu e comandi a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Menu e comandi?",
+     "Come riconoscere menu e comandi permettono di accedere alle funzioni del programma?",
+     "Quale regola si applica in Menu e comandi?",
+     "Perché Menu e comandi è importante al 6?",
+     "Quale errore evitiamo in Menu e comandi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Menu e comandi e comprendi menu e comandi permettono di accedere alle funzioni del programma.",
+     "Identifica i passi essenziali di Menu e comandi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l17": {
+   "it": {
+    "title": "Ricerca nel testo",
+    "theory": "In Ricerca nel testo, la ricerca nel testo trova e sostituisce frammenti secondo criteri. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di Ricerca nel testo dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra la ricerca nel testo trova e sostituisce frammenti secondo criteri. In Ricerca nel testo al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Ricerca nel testo.",
+     "Descrivi come Ricerca nel testo appare in una situazione reale.",
+     "Dimostra la ricerca nel testo trova e sostituisce frammenti secondo criteri con un esempio breve.",
+     "Verifica se il risultato di Ricerca nel testo rispetta la regola.",
+     "Applica Ricerca nel testo a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Ricerca nel testo?",
+     "Come riconoscere la ricerca nel testo trova e sostituisce frammenti secondo criteri?",
+     "Quale regola si applica in Ricerca nel testo?",
+     "Perché Ricerca nel testo è importante al 6?",
+     "Quale errore evitiamo in Ricerca nel testo?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Ricerca nel testo e comprendi la ricerca nel testo trova e sostituisce frammenti secondo criteri.",
+     "Identifica i passi essenziali di Ricerca nel testo e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l18": {
+   "it": {
+    "title": "Tabelle e calcoli",
+    "theory": "Un concetto essenziale di Tabelle e calcoli: le tabelle contengono dati in celle in cui si eseguono calcoli. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Tabelle e calcoli, Giulia sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Tabelle e calcoli conferma le tabelle contengono dati in celle in cui si eseguono calcoli. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Tabelle e calcoli.",
+     "Descrivi come Tabelle e calcoli appare in una situazione reale.",
+     "Dimostra le tabelle contengono dati in celle in cui si eseguono calcoli con un esempio breve.",
+     "Verifica se il risultato di Tabelle e calcoli rispetta la regola.",
+     "Applica Tabelle e calcoli a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Tabelle e calcoli?",
+     "Come riconoscere le tabelle contengono dati in celle in cui si eseguono calcoli?",
+     "Quale regola si applica in Tabelle e calcoli?",
+     "Perché Tabelle e calcoli è importante al 6?",
+     "Quale errore evitiamo in Tabelle e calcoli?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Tabelle e calcoli e comprendi le tabelle contengono dati in celle in cui si eseguono calcoli.",
+     "Identifica i passi essenziali di Tabelle e calcoli e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l19": {
+   "it": {
+    "title": "Grafici e diagrammi",
+    "theory": "Grafici e diagrammi significa grafici e diagrammi presentano dati numerici in forma visiva. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Emma applica Grafici e diagrammi in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Grafici e diagrammi, grafici e diagrammi presentano dati numerici in forma visiva. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Grafici e diagrammi.",
+     "Descrivi come Grafici e diagrammi appare in una situazione reale.",
+     "Dimostra grafici e diagrammi presentano dati numerici in forma visiva con un esempio breve.",
+     "Verifica se il risultato di Grafici e diagrammi rispetta la regola.",
+     "Applica Grafici e diagrammi a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Grafici e diagrammi?",
+     "Come riconoscere grafici e diagrammi presentano dati numerici in forma visiva?",
+     "Quale regola si applica in Grafici e diagrammi?",
+     "Perché Grafici e diagrammi è importante al 6?",
+     "Quale errore evitiamo in Grafici e diagrammi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Grafici e diagrammi e comprendi grafici e diagrammi presentano dati numerici in forma visiva.",
+     "Identifica i passi essenziali di Grafici e diagrammi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l20": {
+   "it": {
+    "title": "Filtri e ordinamento",
+    "theory": "In Filtri e ordinamento, filtri e ordinamento aiutano a organizzare i dati per l’analisi. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di Filtri e ordinamento dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra filtri e ordinamento aiutano a organizzare i dati per l’analisi. In Filtri e ordinamento al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Filtri e ordinamento.",
+     "Descrivi come Filtri e ordinamento appare in una situazione reale.",
+     "Dimostra filtri e ordinamento aiutano a organizzare i dati per l’analisi con un esempio breve.",
+     "Verifica se il risultato di Filtri e ordinamento rispetta la regola.",
+     "Applica Filtri e ordinamento a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Filtri e ordinamento?",
+     "Come riconoscere filtri e ordinamento aiutano a organizzare i dati per l’analisi?",
+     "Quale regola si applica in Filtri e ordinamento?",
+     "Perché Filtri e ordinamento è importante al 6?",
+     "Quale errore evitiamo in Filtri e ordinamento?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Filtri e ordinamento e comprendi filtri e ordinamento aiutano a organizzare i dati per l’analisi.",
+     "Identifica i passi essenziali di Filtri e ordinamento e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l21": {
+   "it": {
+    "title": "Sicurezza dei computer",
+    "theory": "Un concetto essenziale di Sicurezza dei computer: i computer si proteggono da virus e accessi non autorizzati. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Sicurezza dei computer, Sofia sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Sicurezza dei computer conferma i computer si proteggono da virus e accessi non autorizzati. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Sicurezza dei computer.",
+     "Descrivi come Sicurezza dei computer appare in una situazione reale.",
+     "Dimostra i computer si proteggono da virus e accessi non autorizzati con un esempio breve.",
+     "Verifica se il risultato di Sicurezza dei computer rispetta la regola.",
+     "Applica Sicurezza dei computer a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Sicurezza dei computer?",
+     "Come riconoscere i computer si proteggono da virus e accessi non autorizzati?",
+     "Quale regola si applica in Sicurezza dei computer?",
+     "Perché Sicurezza dei computer è importante al 6?",
+     "Quale errore evitiamo in Sicurezza dei computer?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Sicurezza dei computer e comprendi i computer si proteggono da virus e accessi non autorizzati.",
+     "Identifica i passi essenziali di Sicurezza dei computer e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l22": {
+   "it": {
+    "title": "Aggiornamenti software",
+    "theory": "Aggiornamenti software significa gli aggiornamenti migliorano la sicurezza e le funzionalità del software. Al livello 6 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Leonardo applica Aggiornamenti software in una situazione semplice del 6: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Aggiornamenti software, gli aggiornamenti migliorano la sicurezza e le funzionalità del software. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Aggiornamenti software.",
+     "Descrivi come Aggiornamenti software appare in una situazione reale.",
+     "Dimostra gli aggiornamenti migliorano la sicurezza e le funzionalità del software con un esempio breve.",
+     "Verifica se il risultato di Aggiornamenti software rispetta la regola.",
+     "Applica Aggiornamenti software a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Aggiornamenti software?",
+     "Come riconoscere gli aggiornamenti migliorano la sicurezza e le funzionalità del software?",
+     "Quale regola si applica in Aggiornamenti software?",
+     "Perché Aggiornamenti software è importante al 6?",
+     "Quale errore evitiamo in Aggiornamenti software?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Aggiornamenti software e comprendi gli aggiornamenti migliorano la sicurezza e le funzionalità del software.",
+     "Identifica i passi essenziali di Aggiornamenti software e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l23": {
+   "it": {
+    "title": "Backup e ripristino",
+    "theory": "In Backup e ripristino, il backup conserva copie dei dati per il ripristino in caso di bisogno. Il livello 6 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Chiara prende un esempio concreto di Backup e ripristino dal programma di 6 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il backup conserva copie dei dati per il ripristino in caso di bisogno. In Backup e ripristino al 6, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Backup e ripristino.",
+     "Descrivi come Backup e ripristino appare in una situazione reale.",
+     "Dimostra il backup conserva copie dei dati per il ripristino in caso di bisogno con un esempio breve.",
+     "Verifica se il risultato di Backup e ripristino rispetta la regola.",
+     "Applica Backup e ripristino a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Backup e ripristino?",
+     "Come riconoscere il backup conserva copie dei dati per il ripristino in caso di bisogno?",
+     "Quale regola si applica in Backup e ripristino?",
+     "Perché Backup e ripristino è importante al 6?",
+     "Quale errore evitiamo in Backup e ripristino?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Backup e ripristino e comprendi il backup conserva copie dei dati per il ripristino in caso di bisogno.",
+     "Identifica i passi essenziali di Backup e ripristino e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-lower-6-l24": {
+   "it": {
+    "title": "Calcolo in rete",
+    "theory": "Un concetto essenziale di Calcolo in rete: il calcolo distribuito ripartisce i compiti su più computer. Al livello 6 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Calcolo in rete, Luca sceglie un esempio reale del 6 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Calcolo in rete conferma il calcolo distribuito ripartisce i compiti su più computer. Al livello 6, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Calcolo in rete.",
+     "Descrivi come Calcolo in rete appare in una situazione reale.",
+     "Dimostra il calcolo distribuito ripartisce i compiti su più computer con un esempio breve.",
+     "Verifica se il risultato di Calcolo in rete rispetta la regola.",
+     "Applica Calcolo in rete a un altro caso del 6."
+    ],
+    "test": [
+     "Che significa Calcolo in rete?",
+     "Come riconoscere il calcolo distribuito ripartisce i compiti su più computer?",
+     "Quale regola si applica in Calcolo in rete?",
+     "Perché Calcolo in rete è importante al 6?",
+     "Quale errore evitiamo in Calcolo in rete?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Calcolo in rete e comprendi il calcolo distribuito ripartisce i compiti su più computer.",
+     "Identifica i passi essenziali di Calcolo in rete e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  }
+ }
+}

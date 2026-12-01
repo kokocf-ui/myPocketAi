@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "medium",
+ "grade": "11",
+ "version": "",
+ "source": "https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf",
+ "sourceTitle": "Programa de studiu pentru disciplina Informatică, gimnaziu, clasele VII–IX, aprobată prin Ordin MECC nr. 906/2019",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Informatică",
+  "Lecția pe înțeles",
+  "Exemplu",
+  "Ce ne arată exemplul",
+  "Exerciții",
+  "Test",
+  "Activități originale, făcute după programa școlară; nu înlocuiesc manualul sau ora de la clasă.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "units": [
+  {
+   "title": "Programare și date",
+   "keys": [
+    "eu-year-md-medium-11-l01",
+    "eu-year-md-medium-11-l02",
+    "eu-year-md-medium-11-l03",
+    "eu-year-md-medium-11-l04",
+    "eu-year-md-medium-11-l05",
+    "eu-year-md-medium-11-l06"
+   ]
+  },
+  {
+   "title": "AI și societate",
+   "keys": [
+    "eu-year-md-medium-11-l07",
+    "eu-year-md-medium-11-l08",
+    "eu-year-md-medium-11-l09",
+    "eu-year-md-medium-11-l10",
+    "eu-year-md-medium-11-l11",
+    "eu-year-md-medium-11-l12"
+   ]
+  },
+  {
+   "title": "Concepte suplimentare",
+   "keys": [
+    "eu-year-md-medium-11-l13",
+    "eu-year-md-medium-11-l14",
+    "eu-year-md-medium-11-l15",
+    "eu-year-md-medium-11-l16",
+    "eu-year-md-medium-11-l17",
+    "eu-year-md-medium-11-l18",
+    "eu-year-md-medium-11-l19",
+    "eu-year-md-medium-11-l20",
+    "eu-year-md-medium-11-l21",
+    "eu-year-md-medium-11-l22",
+    "eu-year-md-medium-11-l23",
+    "eu-year-md-medium-11-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-medium-11-l01": {
+   "ro": {
+    "title": "Structuri de date avansate",
+    "theory": "Structuri de date avansate înseamnă tablouri, liste și mulțimi se aleg după operațiile necesare. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Structuri de date avansate din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată tablouri, liste și mulțimi se aleg după operațiile necesare. În Structuri de date avansate la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Structuri de date avansate.",
+     "Descrii cum apare Structuri de date avansate într-o situație reală.",
+     "Demonstrează tablouri, liste și mulțimi se aleg după operațiile necesare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Structuri de date avansate respectă regulă.",
+     "Aplică Structuri de date avansate la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Structuri de date avansate?",
+     "Cum recunoaștem tablouri, liste și mulțimi se aleg după operațiile necesare?",
+     "Ce regulă aplicăm în Structuri de date avansate?",
+     "De ce contează Structuri de date avansate la 11?",
+     "Ce greșeală evităm în Structuri de date avansate?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Structuri de date avansate și înțelegeți tablouri, liste și mulțimi se aleg după operațiile necesare.",
+     "Identificați pașii esențiali din Structuri de date avansate și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l02": {
+   "ro": {
+    "title": "Mulțimi și căutare",
+    "theory": "În Mulțimi și căutare, mulțimile testă prezența rapid și evitau duplicatele. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Mulțimi și căutare, Elena își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Mulțimi și căutare confirmă mulțimile testă prezența rapid și evitau duplicatele. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Mulțimi și căutare.",
+     "Descrii cum apare Mulțimi și căutare într-o situație reală.",
+     "Demonstrează mulțimile testă prezența rapid și evitau duplicatele cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Mulțimi și căutare respectă regulă.",
+     "Aplică Mulțimi și căutare la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Mulțimi și căutare?",
+     "Cum recunoaștem mulțimile testă prezența rapid și evitau duplicatele?",
+     "Ce regulă aplicăm în Mulțimi și căutare?",
+     "De ce contează Mulțimi și căutare la 11?",
+     "Ce greșeală evităm în Mulțimi și căutare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Mulțimi și căutare și înțelegeți mulțimile testă prezența rapid și evitau duplicatele.",
+     "Identificați pașii esențiali din Mulțimi și căutare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l03": {
+   "ro": {
+    "title": "Gestionare erori",
+    "theory": "Un concept esențial în Gestionare erori: gestionarea erorilor previne execuția incorectă și găsește probleme. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Andrei aplică Gestionare erori într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Gestionare erori, gestionarea erorilor previne execuția incorectă și găsește probleme. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Gestionare erori.",
+     "Descrii cum apare Gestionare erori într-o situație reală.",
+     "Demonstrează gestionarea erorilor previne execuția incorectă și găsește probleme cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Gestionare erori respectă regulă.",
+     "Aplică Gestionare erori la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Gestionare erori?",
+     "Cum recunoaștem gestionarea erorilor previne execuția incorectă și găsește probleme?",
+     "Ce regulă aplicăm în Gestionare erori?",
+     "De ce contează Gestionare erori la 11?",
+     "Ce greșeală evităm în Gestionare erori?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Gestionare erori și înțelegeți gestionarea erorilor previne execuția incorectă și găsește probleme.",
+     "Identificați pașii esențiali din Gestionare erori și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l04": {
+   "ro": {
+    "title": "Testarea programelor",
+    "theory": "Testarea programelor înseamnă testarea verifică corectatea cu mai multe intrari și cazuri. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Testarea programelor din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată testarea verifică corectatea cu mai multe intrari și cazuri. În Testarea programelor la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Testarea programelor.",
+     "Descrii cum apare Testarea programelor într-o situație reală.",
+     "Demonstrează testarea verifică corectatea cu mai multe intrari și cazuri cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Testarea programelor respectă regulă.",
+     "Aplică Testarea programelor la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Testarea programelor?",
+     "Cum recunoaștem testarea verifică corectatea cu mai multe intrari și cazuri?",
+     "Ce regulă aplicăm în Testarea programelor?",
+     "De ce contează Testarea programelor la 11?",
+     "Ce greșeală evităm în Testarea programelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Testarea programelor și înțelegeți testarea verifică corectatea cu mai multe intrari și cazuri.",
+     "Identificați pașii esențiali din Testarea programelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l05": {
+   "ro": {
+    "title": "Baze de date relaționale",
+    "theory": "În Baze de date relaționale, bazele relaționale organizează date în tablouri legate prin chei. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Baze de date relaționale, Paul își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Baze de date relaționale confirmă bazele relaționale organizează date în tablouri legate prin chei. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Baze de date relaționale.",
+     "Descrii cum apare Baze de date relaționale într-o situație reală.",
+     "Demonstrează bazele relaționale organizează date în tablouri legate prin chei cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Baze de date relaționale respectă regulă.",
+     "Aplică Baze de date relaționale la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Baze de date relaționale?",
+     "Cum recunoaștem bazele relaționale organizează date în tablouri legate prin chei?",
+     "Ce regulă aplicăm în Baze de date relaționale?",
+     "De ce contează Baze de date relaționale la 11?",
+     "Ce greșeală evităm în Baze de date relaționale?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Baze de date relaționale și înțelegeți bazele relaționale organizează date în tablouri legate prin chei.",
+     "Identificați pașii esențiali din Baze de date relaționale și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l06": {
+   "ro": {
+    "title": "Normalizarea datelor",
+    "theory": "Un concept esențial în Normalizarea datelor: normalizarea reduce redundanța și păstrează integritatea datelor. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Ion aplică Normalizarea datelor într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Normalizarea datelor, normalizarea reduce redundanța și păstrează integritatea datelor. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Normalizarea datelor.",
+     "Descrii cum apare Normalizarea datelor într-o situație reală.",
+     "Demonstrează normalizarea reduce redundanța și păstrează integritatea datelor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Normalizarea datelor respectă regulă.",
+     "Aplică Normalizarea datelor la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Normalizarea datelor?",
+     "Cum recunoaștem normalizarea reduce redundanța și păstrează integritatea datelor?",
+     "Ce regulă aplicăm în Normalizarea datelor?",
+     "De ce contează Normalizarea datelor la 11?",
+     "Ce greșeală evităm în Normalizarea datelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Normalizarea datelor și înțelegeți normalizarea reduce redundanța și păstrează integritatea datelor.",
+     "Identificați pașii esențiali din Normalizarea datelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l07": {
+   "ro": {
+    "title": "Mașinile învăță",
+    "theory": "Mașinile învăță înseamnă mașinile învăță învață modele din date fără a fi programat explicit. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Mașinile învăță, Daria își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Mașinile învăță confirmă mașinile învăță învață modele din date fără a fi programat explicit. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Mașinile învăță.",
+     "Descrii cum apare Mașinile învăță într-o situație reală.",
+     "Demonstrează mașinile învăță învață modele din date fără a fi programat explicit cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Mașinile învăță respectă regulă.",
+     "Aplică Mașinile învăță la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Mașinile învăță?",
+     "Cum recunoaștem mașinile învăță învață modele din date fără a fi programat explicit?",
+     "Ce regulă aplicăm în Mașinile învăță?",
+     "De ce contează Mașinile învăță la 11?",
+     "Ce greșeală evităm în Mașinile învăță?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Mașinile învăță și înțelegeți mașinile învăță învață modele din date fără a fi programat explicit.",
+     "Identificați pașii esențiali din Mașinile învăță și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l08": {
+   "ro": {
+    "title": "Învățarea supravegheată",
+    "theory": "În Învățarea supravegheată, algoritmi de învățare supravegheată învață de la date etichetate. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Ana aplică Învățarea supravegheată într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Învățarea supravegheată, algoritmi de învățare supravegheată învață de la date etichetate. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Învățarea supravegheată.",
+     "Descrii cum apare Învățarea supravegheată într-o situație reală.",
+     "Demonstrează algoritmi de învățare supravegheată învață de la date etichetate cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Învățarea supravegheată respectă regulă.",
+     "Aplică Învățarea supravegheată la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Învățarea supravegheată?",
+     "Cum recunoaștem algoritmi de învățare supravegheată învață de la date etichetate?",
+     "Ce regulă aplicăm în Învățarea supravegheată?",
+     "De ce contează Învățarea supravegheată la 11?",
+     "Ce greșeală evităm în Învățarea supravegheată?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Învățarea supravegheată și înțelegeți algoritmi de învățare supravegheată învață de la date etichetate.",
+     "Identificați pașii esențiali din Învățarea supravegheată și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l09": {
+   "ro": {
+    "title": "Biais în date",
+    "theory": "Un concept esențial în Biais în date: biais-ul din date influențează rezultatele și trebuie indentificat. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Biais în date din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată biais-ul din date influențează rezultatele și trebuie indentificat. În Biais în date la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Biais în date.",
+     "Descrii cum apare Biais în date într-o situație reală.",
+     "Demonstrează biais-ul din date influențează rezultatele și trebuie indentificat cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Biais în date respectă regulă.",
+     "Aplică Biais în date la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Biais în date?",
+     "Cum recunoaștem biais-ul din date influențează rezultatele și trebuie indentificat?",
+     "Ce regulă aplicăm în Biais în date?",
+     "De ce contează Biais în date la 11?",
+     "Ce greșeală evităm în Biais în date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Biais în date și înțelegeți biais-ul din date influențează rezultatele și trebuie indentificat.",
+     "Identificați pașii esențiali din Biais în date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l10": {
+   "ro": {
+    "title": "Verificarea modelelor",
+    "theory": "Verificarea modelelor înseamnă modelele se verifică pe date nevăzute și se explică limitele. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Verificarea modelelor, Elena își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Verificarea modelelor confirmă modelele se verifică pe date nevăzute și se explică limitele. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Verificarea modelelor.",
+     "Descrii cum apare Verificarea modelelor într-o situație reală.",
+     "Demonstrează modelele se verifică pe date nevăzute și se explică limitele cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Verificarea modelelor respectă regulă.",
+     "Aplică Verificarea modelelor la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Verificarea modelelor?",
+     "Cum recunoaștem modelele se verifică pe date nevăzute și se explică limitele?",
+     "Ce regulă aplicăm în Verificarea modelelor?",
+     "De ce contează Verificarea modelelor la 11?",
+     "Ce greșeală evităm în Verificarea modelelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Verificarea modelelor și înțelegeți modelele se verifică pe date nevăzute și se explică limitele.",
+     "Identificați pașii esențiali din Verificarea modelelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l11": {
+   "ro": {
+    "title": "Securitatea și privacy",
+    "theory": "În Securitatea și privacy, securitatea protejează acces, privacy garantează consimțământ. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Andrei aplică Securitatea și privacy într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Securitatea și privacy, securitatea protejează acces, privacy garantează consimțământ. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea și privacy.",
+     "Descrii cum apare Securitatea și privacy într-o situație reală.",
+     "Demonstrează securitatea protejează acces, privacy garantează consimțământ cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea și privacy respectă regulă.",
+     "Aplică Securitatea și privacy la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea și privacy?",
+     "Cum recunoaștem securitatea protejează acces, privacy garantează consimțământ?",
+     "Ce regulă aplicăm în Securitatea și privacy?",
+     "De ce contează Securitatea și privacy la 11?",
+     "Ce greșeală evităm în Securitatea și privacy?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea și privacy și înțelegeți securitatea protejează acces, privacy garantează consimțământ.",
+     "Identificați pașii esențiali din Securitatea și privacy și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l12": {
+   "ro": {
+    "title": "Responsabilitate digitală",
+    "theory": "Un concept esențial în Responsabilitate digitală: responsabilitatea digitală înseamnă a folosi tehnologia cu grijă și transparență. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Responsabilitate digitală din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată responsabilitatea digitală înseamnă a folosi tehnologia cu grijă și transparență. În Responsabilitate digitală la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Responsabilitate digitală.",
+     "Descrii cum apare Responsabilitate digitală într-o situație reală.",
+     "Demonstrează responsabilitatea digitală înseamnă a folosi tehnologia cu grijă și transparență cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Responsabilitate digitală respectă regulă.",
+     "Aplică Responsabilitate digitală la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Responsabilitate digitală?",
+     "Cum recunoaștem responsabilitatea digitală înseamnă a folosi tehnologia cu grijă și transparență?",
+     "Ce regulă aplicăm în Responsabilitate digitală?",
+     "De ce contează Responsabilitate digitală la 11?",
+     "Ce greșeală evităm în Responsabilitate digitală?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Responsabilitate digitală și înțelegeți responsabilitatea digitală înseamnă a folosi tehnologia cu grijă și transparență.",
+     "Identificați pașii esențiali din Responsabilitate digitală și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l13": {
+   "ro": {
+    "title": "Clopul de date și unități",
+    "theory": "Clopul de date și unități înseamnă datele sunt măsurate în biți, octeți și alte unități binary. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Paul aplică Clopul de date și unități într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Clopul de date și unități, datele sunt măsurate în biți, octeți și alte unități binary. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Clopul de date și unități.",
+     "Descrii cum apare Clopul de date și unități într-o situație reală.",
+     "Demonstrează datele sunt măsurate în biți, octeți și alte unități binary cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Clopul de date și unități respectă regulă.",
+     "Aplică Clopul de date și unități la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Clopul de date și unități?",
+     "Cum recunoaștem datele sunt măsurate în biți, octeți și alte unități binary?",
+     "Ce regulă aplicăm în Clopul de date și unități?",
+     "De ce contează Clopul de date și unități la 11?",
+     "Ce greșeală evităm în Clopul de date și unități?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Clopul de date și unități și înțelegeți datele sunt măsurate în biți, octeți și alte unități binary.",
+     "Identificați pașii esențiali din Clopul de date și unități și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l14": {
+   "ro": {
+    "title": "Convertirea de date",
+    "theory": "În Convertirea de date, datele se convertesc între tipuri și formate pentru a fi folosite corect. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Ion ia un exemplu concret de Convertirea de date din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată datele se convertesc între tipuri și formate pentru a fi folosite corect. În Convertirea de date la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Convertirea de date.",
+     "Descrii cum apare Convertirea de date într-o situație reală.",
+     "Demonstrează datele se convertesc între tipuri și formate pentru a fi folosite corect cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Convertirea de date respectă regulă.",
+     "Aplică Convertirea de date la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Convertirea de date?",
+     "Cum recunoaștem datele se convertesc între tipuri și formate pentru a fi folosite corect?",
+     "Ce regulă aplicăm în Convertirea de date?",
+     "De ce contează Convertirea de date la 11?",
+     "Ce greșeală evităm în Convertirea de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Convertirea de date și înțelegeți datele se convertesc între tipuri și formate pentru a fi folosite corect.",
+     "Identificați pașii esențiali din Convertirea de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l15": {
+   "ro": {
+    "title": "Interfața utilizator",
+    "theory": "Un concept esențial în Interfața utilizator: interfața permite interacționarea cu programul prin elemente vizuale. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Interfața utilizator, Daria își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Interfața utilizator confirmă interfața permite interacționarea cu programul prin elemente vizuale. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Interfața utilizator.",
+     "Descrii cum apare Interfața utilizator într-o situație reală.",
+     "Demonstrează interfața permite interacționarea cu programul prin elemente vizuale cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Interfața utilizator respectă regulă.",
+     "Aplică Interfața utilizator la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Interfața utilizator?",
+     "Cum recunoaștem interfața permite interacționarea cu programul prin elemente vizuale?",
+     "Ce regulă aplicăm în Interfața utilizator?",
+     "De ce contează Interfața utilizator la 11?",
+     "Ce greșeală evităm în Interfața utilizator?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Interfața utilizator și înțelegeți interfața permite interacționarea cu programul prin elemente vizuale.",
+     "Identificați pașii esențiali din Interfața utilizator și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l16": {
+   "ro": {
+    "title": "Meniuri și comando",
+    "theory": "Meniuri și comando înseamnă meniuri și comenzi permit accesul la funcțiile programului. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ana aplică Meniuri și comando într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Meniuri și comando, meniuri și comenzi permit accesul la funcțiile programului. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Meniuri și comando.",
+     "Descrii cum apare Meniuri și comando într-o situație reală.",
+     "Demonstrează meniuri și comenzi permit accesul la funcțiile programului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Meniuri și comando respectă regulă.",
+     "Aplică Meniuri și comando la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Meniuri și comando?",
+     "Cum recunoaștem meniuri și comenzi permit accesul la funcțiile programului?",
+     "Ce regulă aplicăm în Meniuri și comando?",
+     "De ce contează Meniuri și comando la 11?",
+     "Ce greșeală evităm în Meniuri și comando?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Meniuri și comando și înțelegeți meniuri și comenzi permit accesul la funcțiile programului.",
+     "Identificați pașii esențiali din Meniuri și comando și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l17": {
+   "ro": {
+    "title": "Căutarea în text",
+    "theory": "În Căutarea în text, căutarea în text găsește și substituie fragmente conform criteriilor. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Căutarea în text din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată căutarea în text găsește și substituie fragmente conform criteriilor. În Căutarea în text la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Căutarea în text.",
+     "Descrii cum apare Căutarea în text într-o situație reală.",
+     "Demonstrează căutarea în text găsește și substituie fragmente conform criteriilor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Căutarea în text respectă regulă.",
+     "Aplică Căutarea în text la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Căutarea în text?",
+     "Cum recunoaștem căutarea în text găsește și substituie fragmente conform criteriilor?",
+     "Ce regulă aplicăm în Căutarea în text?",
+     "De ce contează Căutarea în text la 11?",
+     "Ce greșeală evităm în Căutarea în text?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Căutarea în text și înțelegeți căutarea în text găsește și substituie fragmente conform criteriilor.",
+     "Identificați pașii esențiali din Căutarea în text și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l18": {
+   "ro": {
+    "title": "Tablouri și calcule",
+    "theory": "Un concept esențial în Tablouri și calcule: tablouri înfășoară date în celule unde se execută calcule numerice. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Tablouri și calcule, Elena își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Tablouri și calcule confirmă tablouri înfășoară date în celule unde se execută calcule numerice. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Tablouri și calcule.",
+     "Descrii cum apare Tablouri și calcule într-o situație reală.",
+     "Demonstrează tablouri înfășoară date în celule unde se execută calcule numerice cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Tablouri și calcule respectă regulă.",
+     "Aplică Tablouri și calcule la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Tablouri și calcule?",
+     "Cum recunoaștem tablouri înfășoară date în celule unde se execută calcule numerice?",
+     "Ce regulă aplicăm în Tablouri și calcule?",
+     "De ce contează Tablouri și calcule la 11?",
+     "Ce greșeală evităm în Tablouri și calcule?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Tablouri și calcule și înțelegeți tablouri înfășoară date în celule unde se execută calcule numerice.",
+     "Identificați pașii esențiali din Tablouri și calcule și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l19": {
+   "ro": {
+    "title": "Grafice și diagrame",
+    "theory": "Grafice și diagrame înseamnă graficele și diagramele prezintă date numerice în formă vizuală. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Andrei aplică Grafice și diagrame într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Grafice și diagrame, graficele și diagramele prezintă date numerice în formă vizuală. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Grafice și diagrame.",
+     "Descrii cum apare Grafice și diagrame într-o situație reală.",
+     "Demonstrează graficele și diagramele prezintă date numerice în formă vizuală cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Grafice și diagrame respectă regulă.",
+     "Aplică Grafice și diagrame la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Grafice și diagrame?",
+     "Cum recunoaștem graficele și diagramele prezintă date numerice în formă vizuală?",
+     "Ce regulă aplicăm în Grafice și diagrame?",
+     "De ce contează Grafice și diagrame la 11?",
+     "Ce greșeală evităm în Grafice și diagrame?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Grafice și diagrame și înțelegeți graficele și diagramele prezintă date numerice în formă vizuală.",
+     "Identificați pașii esențiali din Grafice și diagrame și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l20": {
+   "ro": {
+    "title": "Filtre și sortare",
+    "theory": "În Filtre și sortare, filtrele și sortarea ajută la organizarea datelor pentru analiză. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Filtre și sortare din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată filtrele și sortarea ajută la organizarea datelor pentru analiză. În Filtre și sortare la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Filtre și sortare.",
+     "Descrii cum apare Filtre și sortare într-o situație reală.",
+     "Demonstrează filtrele și sortarea ajută la organizarea datelor pentru analiză cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Filtre și sortare respectă regulă.",
+     "Aplică Filtre și sortare la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Filtre și sortare?",
+     "Cum recunoaștem filtrele și sortarea ajută la organizarea datelor pentru analiză?",
+     "Ce regulă aplicăm în Filtre și sortare?",
+     "De ce contează Filtre și sortare la 11?",
+     "Ce greșeală evităm în Filtre și sortare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Filtre și sortare și înțelegeți filtrele și sortarea ajută la organizarea datelor pentru analiză.",
+     "Identificați pașii esențiali din Filtre și sortare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l21": {
+   "ro": {
+    "title": "Securitatea calculatoarelor",
+    "theory": "Un concept esențial în Securitatea calculatoarelor: calculatoarele se protejează de virusuri și acces neautorizat. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Securitatea calculatoarelor, Paul își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Securitatea calculatoarelor confirmă calculatoarele se protejează de virusuri și acces neautorizat. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea calculatoarelor.",
+     "Descrii cum apare Securitatea calculatoarelor într-o situație reală.",
+     "Demonstrează calculatoarele se protejează de virusuri și acces neautorizat cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea calculatoarelor respectă regulă.",
+     "Aplică Securitatea calculatoarelor la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea calculatoarelor?",
+     "Cum recunoaștem calculatoarele se protejează de virusuri și acces neautorizat?",
+     "Ce regulă aplicăm în Securitatea calculatoarelor?",
+     "De ce contează Securitatea calculatoarelor la 11?",
+     "Ce greșeală evităm în Securitatea calculatoarelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea calculatoarelor și înțelegeți calculatoarele se protejează de virusuri și acces neautorizat.",
+     "Identificați pașii esențiali din Securitatea calculatoarelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l22": {
+   "ro": {
+    "title": "Actualizările software",
+    "theory": "Actualizările software înseamnă actualizările software îmbunătățesc securitatea și funcționalitatea. La nivelul 11 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ion aplică Actualizările software într-o situație simplă de la 11: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Actualizările software, actualizările software îmbunătățesc securitatea și funcționalitatea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Actualizările software.",
+     "Descrii cum apare Actualizările software într-o situație reală.",
+     "Demonstrează actualizările software îmbunătățesc securitatea și funcționalitatea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Actualizările software respectă regulă.",
+     "Aplică Actualizările software la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Actualizările software?",
+     "Cum recunoaștem actualizările software îmbunătățesc securitatea și funcționalitatea?",
+     "Ce regulă aplicăm în Actualizările software?",
+     "De ce contează Actualizările software la 11?",
+     "Ce greșeală evităm în Actualizările software?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Actualizările software și înțelegeți actualizările software îmbunătățesc securitatea și funcționalitatea.",
+     "Identificați pașii esențiali din Actualizările software și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l23": {
+   "ro": {
+    "title": "Backup și restaurare",
+    "theory": "În Backup și restaurare, backup-ul păstrează copii ale datelor pentru restaurare la nevoie. Anul 11 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Daria ia un exemplu concret de Backup și restaurare din programul de clasa 11 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată backup-ul păstrează copii ale datelor pentru restaurare la nevoie. În Backup și restaurare la 11, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Backup și restaurare.",
+     "Descrii cum apare Backup și restaurare într-o situație reală.",
+     "Demonstrează backup-ul păstrează copii ale datelor pentru restaurare la nevoie cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Backup și restaurare respectă regulă.",
+     "Aplică Backup și restaurare la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Backup și restaurare?",
+     "Cum recunoaștem backup-ul păstrează copii ale datelor pentru restaurare la nevoie?",
+     "Ce regulă aplicăm în Backup și restaurare?",
+     "De ce contează Backup și restaurare la 11?",
+     "Ce greșeală evităm în Backup și restaurare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Backup și restaurare și înțelegeți backup-ul păstrează copii ale datelor pentru restaurare la nevoie.",
+     "Identificați pașii esențiali din Backup și restaurare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l24": {
+   "ro": {
+    "title": "Calcularea în rețea",
+    "theory": "Un concept esențial în Calcularea în rețea: calculul distribuit împarte sarcinile pe mai multe calculatoare. În clasa/anul 11 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Calcularea în rețea, Ana își alege un exemplu real din 11 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Calcularea în rețea confirmă calculul distribuit împarte sarcinile pe mai multe calculatoare. La clasa 11 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Calcularea în rețea.",
+     "Descrii cum apare Calcularea în rețea într-o situație reală.",
+     "Demonstrează calculul distribuit împarte sarcinile pe mai multe calculatoare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Calcularea în rețea respectă regulă.",
+     "Aplică Calcularea în rețea la un alt caz de la 11."
+    ],
+    "test": [
+     "Ce înseamnă Calcularea în rețea?",
+     "Cum recunoaștem calculul distribuit împarte sarcinile pe mai multe calculatoare?",
+     "Ce regulă aplicăm în Calcularea în rețea?",
+     "De ce contează Calcularea în rețea la 11?",
+     "Ce greșeală evităm în Calcularea în rețea?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Calcularea în rețea și înțelegeți calculul distribuit împarte sarcinile pe mai multe calculatoare.",
+     "Identificați pașii esențiali din Calcularea în rețea și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  }
+ }
+}

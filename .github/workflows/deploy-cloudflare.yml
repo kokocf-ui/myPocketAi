@@ -5,6 +5,22 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      backend_only:
+        description: 'Explicitly authorized backend-only deployment from the selected branch (no frontend deploy or merge)'
+        type: boolean
+        required: true
+        default: false
+      skip_transport_probes:
+        description: 'Skip live transport probes for this deployment'
+        type: boolean
+        required: false
+        default: false
+      verify_only:
+        description: 'Run checks and LIVE probes only; do NOT publish another backend version'
+        type: boolean
+        required: false
+        default: false
 
 # Multiple pushes cannot interleave two frontend/backend deployments.
 concurrency:
@@ -24,6 +40,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+
+      - name: Verify frontend candidate contains published test and backend sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
+
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
 
       - name: Verify generated app boot script before deployment
         run: |
@@ -113,6 +137,10 @@ jobs:
         run: |
           node --check scripts/patch-avatar-lipsync.mjs
           node tests_eva_dialogue.mjs
+          node tests_translation_engine_current.mjs
+          node tests_assistant_language_gate.mjs
+          node tests_assistant_preflight.mjs
+          node tests_assistant_table_render.mjs
           node tests_eva_history_recall.mjs
           node tests_remote_street_nearby.mjs
           node tests_local_multisource_shops.mjs
@@ -135,6 +163,17 @@ jobs:
           node tests_storybook_commons_photos.mjs
           node tests_localization.mjs
           node tests_44_language_localization_2026.mjs
+          node tests_assistant_language_policy.mjs
+          node tests_assistant_pdf_vehicle.mjs
+          node tests_vehicle_listing_evidence.mjs
+          node tests_pistontraders_vehicle_source.mjs
+          node tests_vehicle_country_scope.mjs
+          node tests_european_listing_discovery.mjs
+          node tests_sourced_commerce_listings.mjs
+          node tests_listing_price_constraint.mjs
+          node tests_property_listing_evidence.mjs
+          node tests_vehicle_crawl_policy.mjs
+          node tests_assistant_intent_guards.mjs
           node tests_news_contextual_translation.mjs
           node tests_avatar_lipsync_stop.mjs
           node tests_mixed_selector_ui.mjs
@@ -211,7 +250,7 @@ jobs:
             -o /tmp/poi-media-result.json
           python3 -c 'import json; d=json.load(open("/tmp/poi-media-result.json")); assert isinstance(d.get("details"),dict) and isinstance(d.get("logos"),list); print("PASS live Android place details")'
   deploy-backend:
-    if: ${{ github.ref == 'refs/heads/main' }}
+    if: ${{ github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.backend_only == true) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -225,11 +264,30 @@ jobs:
       - name: Install backend dependencies and pinned Wrangler
         run: |
           npm install --ignore-scripts --no-audit --no-fund
-          npm install --no-save --ignore-scripts --no-audit --no-fund wrangler@3.90.0
+          npm install --no-save --ignore-scripts --no-audit --no-fund wrangler@4.168.0
+
+      - name: Verify backend candidate contains published test and backend sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
 
       - name: Verify backend news-search routing before deploy
         run: |
           node --check backend.js
+          node tests_assistant_understanding.mjs
+          node tests_vehicle_listing_evidence.mjs
+          node tests_pistontraders_vehicle_source.mjs
+          node tests_vehicle_country_scope.mjs
+          node tests_european_listing_discovery.mjs
+          node tests_sourced_commerce_listings.mjs
+          node tests_listing_price_constraint.mjs
+          node tests_property_listing_evidence.mjs
+          node tests_vehicle_crawl_policy.mjs
+          node tests_assistant_understanding_backend.mjs
+          node tests_eva_identity_weather.mjs
+          node tests_eva_weather_backend.mjs
+          node tests_assistant_current_address_2026.mjs
+          node tests_assistant_location_map.mjs
           node --check eva_ai_orchestrator.mjs
           node --check eva_creative_quality.mjs
           node tests_eva_creative_quality.mjs
@@ -250,6 +308,7 @@ jobs:
           node tests_serpapi_account_status.mjs
           node --check mixed_serpapi_discovery.mjs
           node tests_mixed_serpapi_discovery.mjs
+          node tests_mixed_ro_national_access.mjs
           node tests_mixed_air_ground_coexist.mjs
           node tests_serpapi_flight_pilot.mjs
           node tests_cloudflare_model_retirement.mjs
@@ -258,6 +317,7 @@ jobs:
           node tests_romania_provider_readiness.mjs
           node tests_journey_city_autocomplete.mjs
           node tests_one_field_live_request.mjs
+          node tests_journey_search_refinements.mjs
           node tests_navigation_distance_units.mjs
           node tests_all_route_background_navigation.mjs
           node --check ro_urban_client.mjs
@@ -281,10 +341,17 @@ jobs:
           node tests_mixed_uk_fallback.mjs
           node tests_short_local_transit_arrival.mjs
 
+      - name: Verify reported transit failures and progressive mixed search offline
+        run: npm run test:transit-reported-failures && npm run test:mixed-orientation
+
+      - name: Verify country-scoped national transport adapters
+        run: npm run test:national-transport
+
       - name: Validate Romanian national Bilo provider
         run: node tests_ro_national_transit.mjs
 
       - name: Deploy backend (retry transient Cloudflare outages only)
+        if: ${{ inputs.verify_only != true }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -316,6 +383,47 @@ jobs:
             fi
             if [ "$attempt" -eq 1 ]; then sleep 15; else sleep 45; fi
           done
+      - name: Verify same-origin UI translation and Catalan Eva LIVE
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        run: |
+          if ! node scripts/smoke_translation_live.mjs > "$RUNNER_TEMP/translation-live.log" 2>&1; then
+            tail -15 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::error::/'
+            exit 1
+          fi
+          tail -3 "$RUNNER_TEMP/translation-live.log" | sed 's/^/::notice::/'
+      - name: Verify progressive mixed protocol through existing frontend (no provider query)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true }}
+        run: node scripts/smoke_mixed_progress_protocol.mjs --allow-network
+      - name: Save progressive protocol report
+        if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: mixed-progress-live-smoke
+          path: mixed-progress-live-smoke.json
+          if-no-files-found: warn
       - name: Verify deprecated Cloudflare communication route is closed
         run: |
           node --input-type=module -e "const r=await fetch('https://lifewise-ai-api.kokocf.workers.dev/api/communication',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'health'})});const d=await r.json();if(r.status!==410||d.error!=='communication_moved_to_oracle'){console.error('Unexpected legacy chat route',r.status,d);process.exit(1)}console.log('Cloudflare chat writes disabled; Oracle is the selected endpoint');"
+      - name: Verify user-authorized Eva, weather and location corrections LIVE
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        run: node scripts/smoke_eva_weather_release.mjs
+      - name: Save authorized live verification report
+        if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: eva-weather-live-smoke
+          path: eva-weather-live-smoke.json
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Verify authorized Finland and Estonia public transport LIVE
+        if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true && inputs.skip_transport_probes != true }}
+        run: node scripts/smoke_digitransit_worker_live.mjs --allow-network
+      - name: Save Finland and Estonia verification report
+        if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.backend_only == true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: digitransit-worker-live-smoke
+          path: digitransit-worker-live-smoke.json
+          if-no-files-found: warn
+          retention-days: 7

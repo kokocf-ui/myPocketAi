@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "medium",
+ "grade": "3l",
+ "version": "",
+ "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001019/O/D20241019.pdf",
+ "sourceTitle": "Rozporządzenie Ministra Edukacji Narodowej z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019) — informatyka od klasy IV szkoły podstawowej",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Originalna czynność · Polska · Informatyka",
+  "Lekcja do zrozumienia",
+  "Przykład",
+  "Co pokazuje przykład",
+  "Ćwiczenia",
+  "Test",
+  "Originalne czynności zgodne z programem nauczania; nie zastępują podręcznika ani lekcji.",
+  "Jeśli nie rozumiesz: krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Projekt finałowy",
+   "keys": [
+    "eu-year-pl-medium-3l-l01",
+    "eu-year-pl-medium-3l-l02",
+    "eu-year-pl-medium-3l-l03",
+    "eu-year-pl-medium-3l-l04",
+    "eu-year-pl-medium-3l-l05",
+    "eu-year-pl-medium-3l-l06"
+   ]
+  },
+  {
+   "title": "Technologia i społeczeństwo",
+   "keys": [
+    "eu-year-pl-medium-3l-l07",
+    "eu-year-pl-medium-3l-l08",
+    "eu-year-pl-medium-3l-l09",
+    "eu-year-pl-medium-3l-l10",
+    "eu-year-pl-medium-3l-l11",
+    "eu-year-pl-medium-3l-l12"
+   ]
+  },
+  {
+   "title": "Uzupełniające koncepcje",
+   "keys": [
+    "eu-year-pl-medium-3l-l13",
+    "eu-year-pl-medium-3l-l14",
+    "eu-year-pl-medium-3l-l15",
+    "eu-year-pl-medium-3l-l16",
+    "eu-year-pl-medium-3l-l17",
+    "eu-year-pl-medium-3l-l18",
+    "eu-year-pl-medium-3l-l19",
+    "eu-year-pl-medium-3l-l20",
+    "eu-year-pl-medium-3l-l21",
+    "eu-year-pl-medium-3l-l22",
+    "eu-year-pl-medium-3l-l23",
+    "eu-year-pl-medium-3l-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-medium-3l-l01": {
+   "pl": {
+    "title": "Integracja umiejętności",
+    "theory": "Integracja umiejętności oznacza projekt finałowy integruje analizę, programowanie, bazy danych i bezpieczeństwo. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Integracja umiejętności z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje projekt finałowy integruje analizę, programowanie, bazy danych i bezpieczeństwo. W Integracja umiejętności na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Integracja umiejętności.",
+     "Opisz, jak Integracja umiejętności pojawia się w realnej sytuacji.",
+     "Pokaż projekt finałowy integruje analizę, programowanie, bazy danych i bezpieczeństwo na krótkim przykładzie.",
+     "Sprawdź, czy wynik Integracja umiejętności zachowuje zasadę.",
+     "Zastosować Integracja umiejętności do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Integracja umiejętności?",
+     "Jak rozpoznać projekt finałowy integruje analizę, programowanie, bazy danych i bezpieczeństwo?",
+     "Jaka zasadą stosuje się w Integracja umiejętności?",
+     "Dlaczego Integracja umiejętności jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Integracja umiejętności?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Integracja umiejętności i zrozum projekt finałowy integruje analizę, programowanie, bazy danych i bezpieczeństwo.",
+     "Zidentyfikuj kluczowe kroki Integracja umiejętności i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l02": {
+   "pl": {
+    "title": "Planowanie",
+    "theory": "W Planowanie obowiązuje planowanie często rozkłada projekt na moduły i etapy. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Planowanie Kasia wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Planowanie potwierdza planowanie często rozkłada projekt na moduły i etapy. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Planowanie.",
+     "Opisz, jak Planowanie pojawia się w realnej sytuacji.",
+     "Pokaż planowanie często rozkłada projekt na moduły i etapy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Planowanie zachowuje zasadę.",
+     "Zastosować Planowanie do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Planowanie?",
+     "Jak rozpoznać planowanie często rozkłada projekt na moduły i etapy?",
+     "Jaka zasadą stosuje się w Planowanie?",
+     "Dlaczego Planowanie jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Planowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Planowanie i zrozum planowanie często rozkłada projekt na moduły i etapy.",
+     "Zidentyfikuj kluczowe kroki Planowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l03": {
+   "pl": {
+    "title": "Testowanie modułów",
+    "theory": "Podstawowy założonek Testowanie modułów: testamy każdy moduł i integrację, by zapewnić poprawność. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Marek aplikuje Testowanie modułów w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Testowanie modułów wynika testamy każdy moduł i integrację, by zapewnić poprawność. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Testowanie modułów.",
+     "Opisz, jak Testowanie modułów pojawia się w realnej sytuacji.",
+     "Pokaż testamy każdy moduł i integrację, by zapewnić poprawność na krótkim przykładzie.",
+     "Sprawdź, czy wynik Testowanie modułów zachowuje zasadę.",
+     "Zastosować Testowanie modułów do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Testowanie modułów?",
+     "Jak rozpoznać testamy każdy moduł i integrację, by zapewnić poprawność?",
+     "Jaka zasadą stosuje się w Testowanie modułów?",
+     "Dlaczego Testowanie modułów jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Testowanie modułów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Testowanie modułów i zrozum testamy każdy moduł i integrację, by zapewnić poprawność.",
+     "Zidentyfikuj kluczowe kroki Testowanie modułów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l04": {
+   "pl": {
+    "title": "Dokumentacja oddania",
+    "theory": "Dokumentacja oddania oznacza dokumentacja oddania wyjaśnia implementację i użycie. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Dokumentacja oddania z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dokumentacja oddania wyjaśnia implementację i użycie. W Dokumentacja oddania na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Dokumentacja oddania.",
+     "Opisz, jak Dokumentacja oddania pojawia się w realnej sytuacji.",
+     "Pokaż dokumentacja oddania wyjaśnia implementację i użycie na krótkim przykładzie.",
+     "Sprawdź, czy wynik Dokumentacja oddania zachowuje zasadę.",
+     "Zastosować Dokumentacja oddania do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Dokumentacja oddania?",
+     "Jak rozpoznać dokumentacja oddania wyjaśnia implementację i użycie?",
+     "Jaka zasadą stosuje się w Dokumentacja oddania?",
+     "Dlaczego Dokumentacja oddania jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Dokumentacja oddania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Dokumentacja oddania i zrozum dokumentacja oddania wyjaśnia implementację i użycie.",
+     "Zidentyfikuj kluczowe kroki Dokumentacja oddania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l05": {
+   "pl": {
+    "title": "Oddanie projektu",
+    "theory": "W Oddanie projektu obowiązuje oddajemy projekt z wersją i raportem. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Oddanie projektu Piotr wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Oddanie projektu potwierdza oddajemy projekt z wersją i raportem. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Oddanie projektu.",
+     "Opisz, jak Oddanie projektu pojawia się w realnej sytuacji.",
+     "Pokaż oddajemy projekt z wersją i raportem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Oddanie projektu zachowuje zasadę.",
+     "Zastosować Oddanie projektu do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Oddanie projektu?",
+     "Jak rozpoznać oddajemy projekt z wersją i raportem?",
+     "Jaka zasadą stosuje się w Oddanie projektu?",
+     "Dlaczego Oddanie projektu jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Oddanie projektu?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Oddanie projektu i zrozum oddajemy projekt z wersją i raportem.",
+     "Zidentyfikuj kluczowe kroki Oddanie projektu i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l06": {
+   "pl": {
+    "title": "Utrzymanie umiejętności",
+    "theory": "Podstawowy założonek Utrzymanie umiejętności: utrzymanie umiejętności ugruntowuje zdolności praktyką. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Maja aplikuje Utrzymanie umiejętności w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Utrzymanie umiejętności wynika utrzymanie umiejętności ugruntowuje zdolności praktyką. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Utrzymanie umiejętności.",
+     "Opisz, jak Utrzymanie umiejętności pojawia się w realnej sytuacji.",
+     "Pokaż utrzymanie umiejętności ugruntowuje zdolności praktyką na krótkim przykładzie.",
+     "Sprawdź, czy wynik Utrzymanie umiejętności zachowuje zasadę.",
+     "Zastosować Utrzymanie umiejętności do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Utrzymanie umiejętności?",
+     "Jak rozpoznać utrzymanie umiejętności ugruntowuje zdolności praktyką?",
+     "Jaka zasadą stosuje się w Utrzymanie umiejętności?",
+     "Dlaczego Utrzymanie umiejętności jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Utrzymanie umiejętności?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Utrzymanie umiejętności i zrozum utrzymanie umiejętności ugruntowuje zdolności praktyką.",
+     "Zidentyfikuj kluczowe kroki Utrzymanie umiejętności i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l07": {
+   "pl": {
+    "title": "Odpowiedzialność technologiczna",
+    "theory": "Odpowiedzialność technologiczna oznacza odpowiedzialność technologiczna kieruje użyciem pełnym szacunku. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Odpowiedzialność technologiczna Karol wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Odpowiedzialność technologiczna potwierdza odpowiedzialność technologiczna kieruje użyciem pełnym szacunku. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Odpowiedzialność technologiczna.",
+     "Opisz, jak Odpowiedzialność technologiczna pojawia się w realnej sytuacji.",
+     "Pokaż odpowiedzialność technologiczna kieruje użyciem pełnym szacunku na krótkim przykładzie.",
+     "Sprawdź, czy wynik Odpowiedzialność technologiczna zachowuje zasadę.",
+     "Zastosować Odpowiedzialność technologiczna do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Odpowiedzialność technologiczna?",
+     "Jak rozpoznać odpowiedzialność technologiczna kieruje użyciem pełnym szacunku?",
+     "Jaka zasadą stosuje się w Odpowiedzialność technologiczna?",
+     "Dlaczego Odpowiedzialność technologiczna jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Odpowiedzialność technologiczna?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Odpowiedzialność technologiczna i zrozum odpowiedzialność technologiczna kieruje użyciem pełnym szacunku.",
+     "Zidentyfikuj kluczowe kroki Odpowiedzialność technologiczna i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l08": {
+   "pl": {
+    "title": "Wpływ na pracę",
+    "theory": "W Wpływ na pracę obowiązuje technologia wpływa na pracę i stanowiska pracy. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Zosia aplikuje Wpływ na pracę w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Wpływ na pracę wynika technologia wpływa na pracę i stanowiska pracy. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wpływ na pracę.",
+     "Opisz, jak Wpływ na pracę pojawia się w realnej sytuacji.",
+     "Pokaż technologia wpływa na pracę i stanowiska pracy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wpływ na pracę zachowuje zasadę.",
+     "Zastosować Wpływ na pracę do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Wpływ na pracę?",
+     "Jak rozpoznać technologia wpływa na pracę i stanowiska pracy?",
+     "Jaka zasadą stosuje się w Wpływ na pracę?",
+     "Dlaczego Wpływ na pracę jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Wpływ na pracę?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wpływ na pracę i zrozum technologia wpływa na pracę i stanowiska pracy.",
+     "Zidentyfikuj kluczowe kroki Wpływ na pracę i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l09": {
+   "pl": {
+    "title": "Dostęp do technologii",
+    "theory": "Podstawowy założonek Dostęp do technologii: dostęp do technologii jest ważny dla równych szans. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Dostęp do technologii z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dostęp do technologii jest ważny dla równych szans. W Dostęp do technologii na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Dostęp do technologii.",
+     "Opisz, jak Dostęp do technologii pojawia się w realnej sytuacji.",
+     "Pokaż dostęp do technologii jest ważny dla równych szans na krótkim przykładzie.",
+     "Sprawdź, czy wynik Dostęp do technologii zachowuje zasadę.",
+     "Zastosować Dostęp do technologii do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Dostęp do technologii?",
+     "Jak rozpoznać dostęp do technologii jest ważny dla równych szans?",
+     "Jaka zasadą stosuje się w Dostęp do technologii?",
+     "Dlaczego Dostęp do technologii jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Dostęp do technologii?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Dostęp do technologii i zrozum dostęp do technologii jest ważny dla równych szans.",
+     "Zidentyfikuj kluczowe kroki Dostęp do technologii i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l10": {
+   "pl": {
+    "title": "Zrównoważony rozwój",
+    "theory": "Zrównoważony rozwój oznacza chronimy środowisko technologiami wydajnymi i zrównoważonymi. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Zrównoważony rozwój Kasia wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Zrównoważony rozwój potwierdza chronimy środowisko technologiami wydajnymi i zrównoważonymi. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Zrównoważony rozwój.",
+     "Opisz, jak Zrównoważony rozwój pojawia się w realnej sytuacji.",
+     "Pokaż chronimy środowisko technologiami wydajnymi i zrównoważonymi na krótkim przykładzie.",
+     "Sprawdź, czy wynik Zrównoważony rozwój zachowuje zasadę.",
+     "Zastosować Zrównoważony rozwój do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Zrównoważony rozwój?",
+     "Jak rozpoznać chronimy środowisko technologiami wydajnymi i zrównoważonymi?",
+     "Jaka zasadą stosuje się w Zrównoważony rozwój?",
+     "Dlaczego Zrównoważony rozwój jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Zrównoważony rozwój?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Zrównoważony rozwój i zrozum chronimy środowisko technologiami wydajnymi i zrównoważonymi.",
+     "Zidentyfikuj kluczowe kroki Zrównoważony rozwój i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l11": {
+   "pl": {
+    "title": "Innowacja odpowiedzialna",
+    "theory": "W Innowacja odpowiedzialna obowiązuje innowacja odpowiedzialna rozważa długoterminowe skutki. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Marek aplikuje Innowacja odpowiedzialna w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Innowacja odpowiedzialna wynika innowacja odpowiedzialna rozważa długoterminowe skutki. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Innowacja odpowiedzialna.",
+     "Opisz, jak Innowacja odpowiedzialna pojawia się w realnej sytuacji.",
+     "Pokaż innowacja odpowiedzialna rozważa długoterminowe skutki na krótkim przykładzie.",
+     "Sprawdź, czy wynik Innowacja odpowiedzialna zachowuje zasadę.",
+     "Zastosować Innowacja odpowiedzialna do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Innowacja odpowiedzialna?",
+     "Jak rozpoznać innowacja odpowiedzialna rozważa długoterminowe skutki?",
+     "Jaka zasadą stosuje się w Innowacja odpowiedzialna?",
+     "Dlaczego Innowacja odpowiedzialna jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Innowacja odpowiedzialna?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Innowacja odpowiedzialna i zrozum innowacja odpowiedzialna rozważa długoterminowe skutki.",
+     "Zidentyfikuj kluczowe kroki Innowacja odpowiedzialna i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l12": {
+   "pl": {
+    "title": "Kształcenie ciągłe",
+    "theory": "Podstawowy założonek Kształcenie ciągłe: kształcenie ciągłe adaptuje się do ewolucji cyfrowej. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Kształcenie ciągłe z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kształcenie ciągłe adaptuje się do ewolucji cyfrowej. W Kształcenie ciągłe na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kształcenie ciągłe.",
+     "Opisz, jak Kształcenie ciągłe pojawia się w realnej sytuacji.",
+     "Pokaż kształcenie ciągłe adaptuje się do ewolucji cyfrowej na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kształcenie ciągłe zachowuje zasadę.",
+     "Zastosować Kształcenie ciągłe do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Kształcenie ciągłe?",
+     "Jak rozpoznać kształcenie ciągłe adaptuje się do ewolucji cyfrowej?",
+     "Jaka zasadą stosuje się w Kształcenie ciągłe?",
+     "Dlaczego Kształcenie ciągłe jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Kształcenie ciągłe?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kształcenie ciągłe i zrozum kształcenie ciągłe adaptuje się do ewolucji cyfrowej.",
+     "Zidentyfikuj kluczowe kroki Kształcenie ciągłe i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l13": {
+   "pl": {
+    "title": "Jednostki danych",
+    "theory": "Jednostki danych oznacza dane mierzy się w bitach, bajtach i innych jednostках binarnych. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Piotr aplikuje Jednostki danych w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Jednostki danych wynika dane mierzy się w bitach, bajtach i innych jednostках binarnych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Jednostki danych.",
+     "Opisz, jak Jednostki danych pojawia się w realnej sytuacji.",
+     "Pokaż dane mierzy się w bitach, bajtach i innych jednostках binarnych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Jednostki danych zachowuje zasadę.",
+     "Zastosować Jednostki danych do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Jednostki danych?",
+     "Jak rozpoznać dane mierzy się w bitach, bajtach i innych jednostках binarnych?",
+     "Jaka zasadą stosuje się w Jednostki danych?",
+     "Dlaczego Jednostki danych jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Jednostki danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Jednostki danych i zrozum dane mierzy się w bitach, bajtach i innych jednostках binarnych.",
+     "Zidentyfikuj kluczowe kroki Jednostki danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l14": {
+   "pl": {
+    "title": "Konwersja danych",
+    "theory": "W Konwersja danych obowiązuje dane konwertuje się między typami i formatami dla prawidłowego użycia. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Konwersja danych z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dane konwertuje się między typami i formatami dla prawidłowego użycia. W Konwersja danych na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Konwersja danych.",
+     "Opisz, jak Konwersja danych pojawia się w realnej sytuacji.",
+     "Pokaż dane konwertuje się między typami i formatami dla prawidłowego użycia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Konwersja danych zachowuje zasadę.",
+     "Zastosować Konwersja danych do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Konwersja danych?",
+     "Jak rozpoznać dane konwertuje się między typami i formatami dla prawidłowego użycia?",
+     "Jaka zasadą stosuje się w Konwersja danych?",
+     "Dlaczego Konwersja danych jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Konwersja danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Konwersja danych i zrozum dane konwertuje się między typami i formatami dla prawidłowego użycia.",
+     "Zidentyfikuj kluczowe kroki Konwersja danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l15": {
+   "pl": {
+    "title": "Interfejs użytkownika",
+    "theory": "Podstawowy założonek Interfejs użytkownika: interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Interfejs użytkownika Karol wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Interfejs użytkownika potwierdza interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Interfejs użytkownika.",
+     "Opisz, jak Interfejs użytkownika pojawia się w realnej sytuacji.",
+     "Pokaż interfejs pozwala na interakcję z programem przez elementy wizualne na krótkim przykładzie.",
+     "Sprawdź, czy wynik Interfejs użytkownika zachowuje zasadę.",
+     "Zastosować Interfejs użytkownika do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Interfejs użytkownika?",
+     "Jak rozpoznać interfejs pozwala na interakcję z programem przez elementy wizualne?",
+     "Jaka zasadą stosuje się w Interfejs użytkownika?",
+     "Dlaczego Interfejs użytkownika jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Interfejs użytkownika?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Interfejs użytkownika i zrozum interfejs pozwala na interakcję z programem przez elementy wizualne.",
+     "Zidentyfikuj kluczowe kroki Interfejs użytkownika i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l16": {
+   "pl": {
+    "title": "Menu i polecenia",
+    "theory": "Menu i polecenia oznacza menu i polecenia pozwalają na dostęp do funkcji programu. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Zosia aplikuje Menu i polecenia w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Menu i polecenia wynika menu i polecenia pozwalają na dostęp do funkcji programu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Menu i polecenia.",
+     "Opisz, jak Menu i polecenia pojawia się w realnej sytuacji.",
+     "Pokaż menu i polecenia pozwalają na dostęp do funkcji programu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Menu i polecenia zachowuje zasadę.",
+     "Zastosować Menu i polecenia do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Menu i polecenia?",
+     "Jak rozpoznać menu i polecenia pozwalają na dostęp do funkcji programu?",
+     "Jaka zasadą stosuje się w Menu i polecenia?",
+     "Dlaczego Menu i polecenia jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Menu i polecenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Menu i polecenia i zrozum menu i polecenia pozwalają na dostęp do funkcji programu.",
+     "Zidentyfikuj kluczowe kroki Menu i polecenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l17": {
+   "pl": {
+    "title": "Wyszukiwanie w tekście",
+    "theory": "W Wyszukiwanie w tekście obowiązuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Wyszukiwanie w tekście z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. W Wyszukiwanie w tekście na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wyszukiwanie w tekście.",
+     "Opisz, jak Wyszukiwanie w tekście pojawia się w realnej sytuacji.",
+     "Pokaż wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wyszukiwanie w tekście zachowuje zasadę.",
+     "Zastosować Wyszukiwanie w tekście do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Wyszukiwanie w tekście?",
+     "Jak rozpoznać wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów?",
+     "Jaka zasadą stosuje się w Wyszukiwanie w tekście?",
+     "Dlaczego Wyszukiwanie w tekście jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Wyszukiwanie w tekście?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wyszukiwanie w tekście i zrozum wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów.",
+     "Zidentyfikuj kluczowe kroki Wyszukiwanie w tekście i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l18": {
+   "pl": {
+    "title": "Tablice i obliczenia",
+    "theory": "Podstawowy założonek Tablice i obliczenia: tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Tablice i obliczenia Kasia wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Tablice i obliczenia potwierdza tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice i obliczenia.",
+     "Opisz, jak Tablice i obliczenia pojawia się w realnej sytuacji.",
+     "Pokaż tablice zawierają dane w komórkach, w których wykonuje się obliczenia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice i obliczenia zachowuje zasadę.",
+     "Zastosować Tablice i obliczenia do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Tablice i obliczenia?",
+     "Jak rozpoznać tablice zawierają dane w komórkach, w których wykonuje się obliczenia?",
+     "Jaka zasadą stosuje się w Tablice i obliczenia?",
+     "Dlaczego Tablice i obliczenia jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Tablice i obliczenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice i obliczenia i zrozum tablice zawierają dane w komórkach, w których wykonuje się obliczenia.",
+     "Zidentyfikuj kluczowe kroki Tablice i obliczenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l19": {
+   "pl": {
+    "title": "Wykresy i diagramy",
+    "theory": "Wykresy i diagramy oznacza wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Marek aplikuje Wykresy i diagramy w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Wykresy i diagramy wynika wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wykresy i diagramy.",
+     "Opisz, jak Wykresy i diagramy pojawia się w realnej sytuacji.",
+     "Pokaż wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wykresy i diagramy zachowuje zasadę.",
+     "Zastosować Wykresy i diagramy do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Wykresy i diagramy?",
+     "Jak rozpoznać wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej?",
+     "Jaka zasadą stosuje się w Wykresy i diagramy?",
+     "Dlaczego Wykresy i diagramy jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Wykresy i diagramy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wykresy i diagramy i zrozum wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej.",
+     "Zidentyfikuj kluczowe kroki Wykresy i diagramy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l20": {
+   "pl": {
+    "title": "Filtry i sortowanie",
+    "theory": "W Filtry i sortowanie obowiązuje filtry i sortowanie pomagają uporządkować dane do analizy. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Filtry i sortowanie z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje filtry i sortowanie pomagają uporządkować dane do analizy. W Filtry i sortowanie na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Filtry i sortowanie.",
+     "Opisz, jak Filtry i sortowanie pojawia się w realnej sytuacji.",
+     "Pokaż filtry i sortowanie pomagają uporządkować dane do analizy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Filtry i sortowanie zachowuje zasadę.",
+     "Zastosować Filtry i sortowanie do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Filtry i sortowanie?",
+     "Jak rozpoznać filtry i sortowanie pomagają uporządkować dane do analizy?",
+     "Jaka zasadą stosuje się w Filtry i sortowanie?",
+     "Dlaczego Filtry i sortowanie jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Filtry i sortowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Filtry i sortowanie i zrozum filtry i sortowanie pomagają uporządkować dane do analizy.",
+     "Zidentyfikuj kluczowe kroki Filtry i sortowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l21": {
+   "pl": {
+    "title": "Bezpieczeństwo komputerów",
+    "theory": "Podstawowy założonek Bezpieczeństwo komputerów: komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Bezpieczeństwo komputerów Piotr wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Bezpieczeństwo komputerów potwierdza komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Bezpieczeństwo komputerów.",
+     "Opisz, jak Bezpieczeństwo komputerów pojawia się w realnej sytuacji.",
+     "Pokaż komputery chronią się przed wirusami i nieuprawnionym dostępem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Bezpieczeństwo komputerów zachowuje zasadę.",
+     "Zastosować Bezpieczeństwo komputerów do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Bezpieczeństwo komputerów?",
+     "Jak rozpoznać komputery chronią się przed wirusami i nieuprawnionym dostępem?",
+     "Jaka zasadą stosuje się w Bezpieczeństwo komputerów?",
+     "Dlaczego Bezpieczeństwo komputerów jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Bezpieczeństwo komputerów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Bezpieczeństwo komputerów i zrozum komputery chronią się przed wirusami i nieuprawnionym dostępem.",
+     "Zidentyfikuj kluczowe kroki Bezpieczeństwo komputerów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l22": {
+   "pl": {
+    "title": "Aktualizacje oprogramowania",
+    "theory": "Aktualizacje oprogramowania oznacza aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Na poziomie 3l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Maja aplikuje Aktualizacje oprogramowania w prostych sytuacji 3l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Aktualizacje oprogramowania wynika aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Aktualizacje oprogramowania.",
+     "Opisz, jak Aktualizacje oprogramowania pojawia się w realnej sytuacji.",
+     "Pokaż aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania na krótkim przykładzie.",
+     "Sprawdź, czy wynik Aktualizacje oprogramowania zachowuje zasadę.",
+     "Zastosować Aktualizacje oprogramowania do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Aktualizacje oprogramowania?",
+     "Jak rozpoznać aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania?",
+     "Jaka zasadą stosuje się w Aktualizacje oprogramowania?",
+     "Dlaczego Aktualizacje oprogramowania jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Aktualizacje oprogramowania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Aktualizacje oprogramowania i zrozum aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania.",
+     "Zidentyfikuj kluczowe kroki Aktualizacje oprogramowania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l23": {
+   "pl": {
+    "title": "Kopie zapasowe i przywrócenie",
+    "theory": "W Kopie zapasowe i przywrócenie obowiązuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. Poziom 3l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Karol bierze konkretny przykład Kopie zapasowe i przywrócenie z programu nauczania 3l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. W Kopie zapasowe i przywrócenie na poziomie 3l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kopie zapasowe i przywrócenie.",
+     "Opisz, jak Kopie zapasowe i przywrócenie pojawia się w realnej sytuacji.",
+     "Pokaż kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kopie zapasowe i przywrócenie zachowuje zasadę.",
+     "Zastosować Kopie zapasowe i przywrócenie do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Kopie zapasowe i przywrócenie?",
+     "Jak rozpoznać kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby?",
+     "Jaka zasadą stosuje się w Kopie zapasowe i przywrócenie?",
+     "Dlaczego Kopie zapasowe i przywrócenie jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Kopie zapasowe i przywrócenie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kopie zapasowe i przywrócenie i zrozum kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby.",
+     "Zidentyfikuj kluczowe kroki Kopie zapasowe i przywrócenie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-3l-l24": {
+   "pl": {
+    "title": "Obliczenia w sieci",
+    "theory": "Podstawowy założonek Obliczenia w sieci: obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 3l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Obliczenia w sieci Zosia wybiera realny przykład z 3l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Obliczenia w sieci potwierdza obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 3l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obliczenia w sieci.",
+     "Opisz, jak Obliczenia w sieci pojawia się w realnej sytuacji.",
+     "Pokaż obliczenia rozproszone rozkładają zadania na wiele komputerów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obliczenia w sieci zachowuje zasadę.",
+     "Zastosować Obliczenia w sieci do innego przypadku 3l."
+    ],
+    "test": [
+     "Co znaczy Obliczenia w sieci?",
+     "Jak rozpoznać obliczenia rozproszone rozkładają zadania na wiele komputerów?",
+     "Jaka zasadą stosuje się w Obliczenia w sieci?",
+     "Dlaczego Obliczenia w sieci jest ważne na poziomie 3l?",
+     "Jakiego błędu unikamy w Obliczenia w sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obliczenia w sieci i zrozum obliczenia rozproszone rozkładają zadania na wiele komputerów.",
+     "Zidentyfikuj kluczowe kroki Obliczenia w sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "",
+ "source": "https://kultusministerium.hessen.de/sites/default/files/2024-06/kch_informatik.pdf",
+ "sourceTitle": "Kerncurriculum Informatik — Wahlunterricht Sekundarstufe I (Hessen), Jahrgangsstufen 7–10",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Originale Aktivität · Deutschland · Informatik",
+  "Die Lektion zum Verstehen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Test",
+  "Originale Aktivitäten nach dem Lehrplan; sie ersetzen kein Lehrbuch und keinen Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Antworten (prüfe nach dem Beenden)"
+ ],
+ "units": [
+  {
+   "title": "Datenstrukturen und Fehler",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05",
+    "eu-year-de-medium-11-l06"
+   ]
+  },
+  {
+   "title": "Netz und KI",
+   "keys": [
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09",
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12"
+   ]
+  },
+  {
+   "title": "Ergänzende Konzepte",
+   "keys": [
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15",
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20",
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Tabellen, Listen und Mengen",
+    "theory": "Tabellen, Listen und Mengen bedeutet man wählt Tabelle, Liste oder Menge nach den nötigen Operationen. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Tabellen, Listen und Mengen aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt man wählt Tabelle, Liste oder Menge nach den nötigen Operationen. In Tabellen, Listen und Mengen auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Tabellen, Listen und Mengen.",
+     "Beschreibe, wie Tabellen, Listen und Mengen in einer wirklichen Situation vorkommt.",
+     "Zeige man wählt Tabelle, Liste oder Menge nach den nötigen Operationen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Tabellen, Listen und Mengen die Regel beachtet.",
+     "Wende Tabellen, Listen und Mengen auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Tabellen, Listen und Mengen?",
+     "Wie erkennt man man wählt Tabelle, Liste oder Menge nach den nötigen Operationen?",
+     "Welche Regel gilt in Tabellen, Listen und Mengen?",
+     "Warum ist Tabellen, Listen und Mengen auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Tabellen, Listen und Mengen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Tabellen, Listen und Mengen aufmerksam und verstehe man wählt Tabelle, Liste oder Menge nach den nötigen Operationen.",
+     "Identifiziere die wesentlichen Schritte von Tabellen, Listen und Mengen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Mengen und Vorkommen",
+    "theory": "Im Mengen und Vorkommen gilt Mengen prüfen schnell das Vorkommen eines Elements. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Mengen und Vorkommen wählt Max ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Mengen und Vorkommen bestätigt Mengen prüfen schnell das Vorkommen eines Elements. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Mengen und Vorkommen.",
+     "Beschreibe, wie Mengen und Vorkommen in einer wirklichen Situation vorkommt.",
+     "Zeige Mengen prüfen schnell das Vorkommen eines Elements mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Mengen und Vorkommen die Regel beachtet.",
+     "Wende Mengen und Vorkommen auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Mengen und Vorkommen?",
+     "Wie erkennt man Mengen prüfen schnell das Vorkommen eines Elements?",
+     "Welche Regel gilt in Mengen und Vorkommen?",
+     "Warum ist Mengen und Vorkommen auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Mengen und Vorkommen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Mengen und Vorkommen aufmerksam und verstehe Mengen prüfen schnell das Vorkommen eines Elements.",
+     "Identifiziere die wesentlichen Schritte von Mengen und Vorkommen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Fehlerbehandlung",
+    "theory": "Ein wesentliches Konzept des Fehlerbehandlung: Fehlerbehandlung mit Bedingungen vermeidet unvollständige Ausführungen. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Emma wendet Fehlerbehandlung in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Fehlerbehandlung ergibt sich Fehlerbehandlung mit Bedingungen vermeidet unvollständige Ausführungen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Fehlerbehandlung.",
+     "Beschreibe, wie Fehlerbehandlung in einer wirklichen Situation vorkommt.",
+     "Zeige Fehlerbehandlung mit Bedingungen vermeidet unvollständige Ausführungen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Fehlerbehandlung die Regel beachtet.",
+     "Wende Fehlerbehandlung auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Fehlerbehandlung?",
+     "Wie erkennt man Fehlerbehandlung mit Bedingungen vermeidet unvollständige Ausführungen?",
+     "Welche Regel gilt in Fehlerbehandlung?",
+     "Warum ist Fehlerbehandlung auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Fehlerbehandlung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Fehlerbehandlung aufmerksam und verstehe Fehlerbehandlung mit Bedingungen vermeidet unvollständige Ausführungen.",
+     "Identifiziere die wesentlichen Schritte von Fehlerbehandlung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Testing",
+    "theory": "Testing bedeutet Testing überprüft die Korrektheit mit mehreren Eingaben. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Testing aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Testing überprüft die Korrektheit mit mehreren Eingaben. In Testing auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Testing.",
+     "Beschreibe, wie Testing in einer wirklichen Situation vorkommt.",
+     "Zeige Testing überprüft die Korrektheit mit mehreren Eingaben mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Testing die Regel beachtet.",
+     "Wende Testing auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Testing?",
+     "Wie erkennt man Testing überprüft die Korrektheit mit mehreren Eingaben?",
+     "Welche Regel gilt in Testing?",
+     "Warum ist Testing auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Testing?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Testing aufmerksam und verstehe Testing überprüft die Korrektheit mit mehreren Eingaben.",
+     "Identifiziere die wesentlichen Schritte von Testing und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Modulare Funktionen",
+    "theory": "Im Modulare Funktionen gilt modulare Funktionen reduzieren Wiederholung und verbessern die Klarheit. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Modulare Funktionen wählt Clara ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Modulare Funktionen bestätigt modulare Funktionen reduzieren Wiederholung und verbessern die Klarheit. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Modulare Funktionen.",
+     "Beschreibe, wie Modulare Funktionen in einer wirklichen Situation vorkommt.",
+     "Zeige modulare Funktionen reduzieren Wiederholung und verbessern die Klarheit mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Modulare Funktionen die Regel beachtet.",
+     "Wende Modulare Funktionen auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Modulare Funktionen?",
+     "Wie erkennt man modulare Funktionen reduzieren Wiederholung und verbessern die Klarheit?",
+     "Welche Regel gilt in Modulare Funktionen?",
+     "Warum ist Modulare Funktionen auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Modulare Funktionen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Modulare Funktionen aufmerksam und verstehe modulare Funktionen reduzieren Wiederholung und verbessern die Klarheit.",
+     "Identifiziere die wesentlichen Schritte von Modulare Funktionen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Angepasste Strukturen",
+    "theory": "Ein wesentliches Konzept des Angepasste Strukturen: die richtige Struktur macht das Programm effizient und wartbar. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Jonas wendet Angepasste Strukturen in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Angepasste Strukturen ergibt sich die richtige Struktur macht das Programm effizient und wartbar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Angepasste Strukturen.",
+     "Beschreibe, wie Angepasste Strukturen in einer wirklichen Situation vorkommt.",
+     "Zeige die richtige Struktur macht das Programm effizient und wartbar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Angepasste Strukturen die Regel beachtet.",
+     "Wende Angepasste Strukturen auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Angepasste Strukturen?",
+     "Wie erkennt man die richtige Struktur macht das Programm effizient und wartbar?",
+     "Welche Regel gilt in Angepasste Strukturen?",
+     "Warum ist Angepasste Strukturen auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Angepasste Strukturen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Angepasste Strukturen aufmerksam und verstehe die richtige Struktur macht das Programm effizient und wartbar.",
+     "Identifiziere die wesentlichen Schritte von Angepasste Strukturen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Netzwerkschichten",
+    "theory": "Netzwerkschichten bedeutet Netzwerke strukturieren die Kommunikation in Schichten mit definierten Rollen. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Netzwerkschichten wählt Lena ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Netzwerkschichten bestätigt Netzwerke strukturieren die Kommunikation in Schichten mit definierten Rollen. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Netzwerkschichten.",
+     "Beschreibe, wie Netzwerkschichten in einer wirklichen Situation vorkommt.",
+     "Zeige Netzwerke strukturieren die Kommunikation in Schichten mit definierten Rollen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Netzwerkschichten die Regel beachtet.",
+     "Wende Netzwerkschichten auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Netzwerkschichten?",
+     "Wie erkennt man Netzwerke strukturieren die Kommunikation in Schichten mit definierten Rollen?",
+     "Welche Regel gilt in Netzwerkschichten?",
+     "Warum ist Netzwerkschichten auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Netzwerkschichten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Netzwerkschichten aufmerksam und verstehe Netzwerke strukturieren die Kommunikation in Schichten mit definierten Rollen.",
+     "Identifiziere die wesentlichen Schritte von Netzwerkschichten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Client und Server",
+    "theory": "Im Client und Server gilt der Client fordert, der Server antwortet nach dem Protokoll. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Mia wendet Client und Server in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Client und Server ergibt sich der Client fordert, der Server antwortet nach dem Protokoll. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Client und Server.",
+     "Beschreibe, wie Client und Server in einer wirklichen Situation vorkommt.",
+     "Zeige der Client fordert, der Server antwortet nach dem Protokoll mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Client und Server die Regel beachtet.",
+     "Wende Client und Server auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Client und Server?",
+     "Wie erkennt man der Client fordert, der Server antwortet nach dem Protokoll?",
+     "Welche Regel gilt in Client und Server?",
+     "Warum ist Client und Server auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Client und Server?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Client und Server aufmerksam und verstehe der Client fordert, der Server antwortet nach dem Protokoll.",
+     "Identifiziere die wesentlichen Schritte von Client und Server und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Protokolle",
+    "theory": "Ein wesentliches Konzept des Protokolle: Protokolle definieren Form und Reihenfolge der Nachrichten. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Protokolle aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Protokolle definieren Form und Reihenfolge der Nachrichten. In Protokolle auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Protokolle.",
+     "Beschreibe, wie Protokolle in einer wirklichen Situation vorkommt.",
+     "Zeige Protokolle definieren Form und Reihenfolge der Nachrichten mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Protokolle die Regel beachtet.",
+     "Wende Protokolle auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Protokolle?",
+     "Wie erkennt man Protokolle definieren Form und Reihenfolge der Nachrichten?",
+     "Welche Regel gilt in Protokolle?",
+     "Warum ist Protokolle auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Protokolle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Protokolle aufmerksam und verstehe Protokolle definieren Form und Reihenfolge der Nachrichten.",
+     "Identifiziere die wesentlichen Schritte von Protokolle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Maschinelles Lernen",
+    "theory": "Maschinelles Lernen bedeutet Maschinelles Lernen ist ein Teilgebiet der KI, das Modelle aus Daten lernt. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Maschinelles Lernen wählt Max ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Maschinelles Lernen bestätigt Maschinelles Lernen ist ein Teilgebiet der KI, das Modelle aus Daten lernt. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Maschinelles Lernen.",
+     "Beschreibe, wie Maschinelles Lernen in einer wirklichen Situation vorkommt.",
+     "Zeige Maschinelles Lernen ist ein Teilgebiet der KI, das Modelle aus Daten lernt mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Maschinelles Lernen die Regel beachtet.",
+     "Wende Maschinelles Lernen auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Maschinelles Lernen?",
+     "Wie erkennt man Maschinelles Lernen ist ein Teilgebiet der KI, das Modelle aus Daten lernt?",
+     "Welche Regel gilt in Maschinelles Lernen?",
+     "Warum ist Maschinelles Lernen auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Maschinelles Lernen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Maschinelles Lernen aufmerksam und verstehe Maschinelles Lernen ist ein Teilgebiet der KI, das Modelle aus Daten lernt.",
+     "Identifiziere die wesentlichen Schritte von Maschinelles Lernen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Neuronale Netze",
+    "theory": "Im Neuronale Netze gilt neuronale Netze erkennen Muster in komplexen Daten. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Emma wendet Neuronale Netze in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Neuronale Netze ergibt sich neuronale Netze erkennen Muster in komplexen Daten. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Neuronale Netze.",
+     "Beschreibe, wie Neuronale Netze in einer wirklichen Situation vorkommt.",
+     "Zeige neuronale Netze erkennen Muster in komplexen Daten mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Neuronale Netze die Regel beachtet.",
+     "Wende Neuronale Netze auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Neuronale Netze?",
+     "Wie erkennt man neuronale Netze erkennen Muster in komplexen Daten?",
+     "Welche Regel gilt in Neuronale Netze?",
+     "Warum ist Neuronale Netze auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Neuronale Netze?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Neuronale Netze aufmerksam und verstehe neuronale Netze erkennen Muster in komplexen Daten.",
+     "Identifiziere die wesentlichen Schritte von Neuronale Netze und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Modellbewertung",
+    "theory": "Ein wesentliches Konzept des Modellbewertung: man bewertet ein Modell auf ungesehenen Daten, um die Qualität zu prüfen. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Modellbewertung aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt man bewertet ein Modell auf ungesehenen Daten, um die Qualität zu prüfen. In Modellbewertung auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Modellbewertung.",
+     "Beschreibe, wie Modellbewertung in einer wirklichen Situation vorkommt.",
+     "Zeige man bewertet ein Modell auf ungesehenen Daten, um die Qualität zu prüfen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Modellbewertung die Regel beachtet.",
+     "Wende Modellbewertung auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Modellbewertung?",
+     "Wie erkennt man man bewertet ein Modell auf ungesehenen Daten, um die Qualität zu prüfen?",
+     "Welche Regel gilt in Modellbewertung?",
+     "Warum ist Modellbewertung auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Modellbewertung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Modellbewertung aufmerksam und verstehe man bewertet ein Modell auf ungesehenen Daten, um die Qualität zu prüfen.",
+     "Identifiziere die wesentlichen Schritte von Modellbewertung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Dateneinheiten",
+    "theory": "Dateneinheiten bedeutet Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Clara wendet Dateneinheiten in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Dateneinheiten ergibt sich Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Dateneinheiten.",
+     "Beschreibe, wie Dateneinheiten in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden in Bits, Bytes und anderen binären Einheiten gemessen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Dateneinheiten die Regel beachtet.",
+     "Wende Dateneinheiten auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Dateneinheiten?",
+     "Wie erkennt man Daten werden in Bits, Bytes und anderen binären Einheiten gemessen?",
+     "Welche Regel gilt in Dateneinheiten?",
+     "Warum ist Dateneinheiten auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Dateneinheiten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Dateneinheiten aufmerksam und verstehe Daten werden in Bits, Bytes und anderen binären Einheiten gemessen.",
+     "Identifiziere die wesentlichen Schritte von Dateneinheiten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Datenkonvertierung",
+    "theory": "Im Datenkonvertierung gilt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Jonas ein konkretes Beispiel zum Datenkonvertierung aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. In Datenkonvertierung auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datenkonvertierung.",
+     "Beschreibe, wie Datenkonvertierung in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datenkonvertierung die Regel beachtet.",
+     "Wende Datenkonvertierung auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Datenkonvertierung?",
+     "Wie erkennt man Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt?",
+     "Welche Regel gilt in Datenkonvertierung?",
+     "Warum ist Datenkonvertierung auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Datenkonvertierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datenkonvertierung aufmerksam und verstehe Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt.",
+     "Identifiziere die wesentlichen Schritte von Datenkonvertierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Benutzeroberfläche",
+    "theory": "Ein wesentliches Konzept des Benutzeroberfläche: die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Benutzeroberfläche wählt Lena ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Benutzeroberfläche bestätigt die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Benutzeroberfläche.",
+     "Beschreibe, wie Benutzeroberfläche in einer wirklichen Situation vorkommt.",
+     "Zeige die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Benutzeroberfläche die Regel beachtet.",
+     "Wende Benutzeroberfläche auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Benutzeroberfläche?",
+     "Wie erkennt man die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente?",
+     "Welche Regel gilt in Benutzeroberfläche?",
+     "Warum ist Benutzeroberfläche auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Benutzeroberfläche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Benutzeroberfläche aufmerksam und verstehe die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente.",
+     "Identifiziere die wesentlichen Schritte von Benutzeroberfläche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Menüs und Befehle",
+    "theory": "Menüs und Befehle bedeutet Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Mia wendet Menüs und Befehle in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Menüs und Befehle ergibt sich Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Menüs und Befehle.",
+     "Beschreibe, wie Menüs und Befehle in einer wirklichen Situation vorkommt.",
+     "Zeige Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Menüs und Befehle die Regel beachtet.",
+     "Wende Menüs und Befehle auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Menüs und Befehle?",
+     "Wie erkennt man Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen?",
+     "Welche Regel gilt in Menüs und Befehle?",
+     "Warum ist Menüs und Befehle auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Menüs und Befehle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Menüs und Befehle aufmerksam und verstehe Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen.",
+     "Identifiziere die wesentlichen Schritte von Menüs und Befehle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Suche im Text",
+    "theory": "Im Suche im Text gilt die Suche im Text findet und ersetzt Fragmente nach Kriterien. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Suche im Text aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt die Suche im Text findet und ersetzt Fragmente nach Kriterien. In Suche im Text auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Suche im Text.",
+     "Beschreibe, wie Suche im Text in einer wirklichen Situation vorkommt.",
+     "Zeige die Suche im Text findet und ersetzt Fragmente nach Kriterien mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Suche im Text die Regel beachtet.",
+     "Wende Suche im Text auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Suche im Text?",
+     "Wie erkennt man die Suche im Text findet und ersetzt Fragmente nach Kriterien?",
+     "Welche Regel gilt in Suche im Text?",
+     "Warum ist Suche im Text auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Suche im Text?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Suche im Text aufmerksam und verstehe die Suche im Text findet und ersetzt Fragmente nach Kriterien.",
+     "Identifiziere die wesentlichen Schritte von Suche im Text und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Tabellen und Berechnungen",
+    "theory": "Ein wesentliches Konzept des Tabellen und Berechnungen: Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Tabellen und Berechnungen wählt Max ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Tabellen und Berechnungen bestätigt Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Tabellen und Berechnungen.",
+     "Beschreibe, wie Tabellen und Berechnungen in einer wirklichen Situation vorkommt.",
+     "Zeige Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Tabellen und Berechnungen die Regel beachtet.",
+     "Wende Tabellen und Berechnungen auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Tabellen und Berechnungen?",
+     "Wie erkennt man Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden?",
+     "Welche Regel gilt in Tabellen und Berechnungen?",
+     "Warum ist Tabellen und Berechnungen auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Tabellen und Berechnungen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Tabellen und Berechnungen aufmerksam und verstehe Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden.",
+     "Identifiziere die wesentlichen Schritte von Tabellen und Berechnungen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Diagramme und Grafiken",
+    "theory": "Diagramme und Grafiken bedeutet Diagramme und Grafiken stellen numerische Daten visuell dar. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Emma wendet Diagramme und Grafiken in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Diagramme und Grafiken ergibt sich Diagramme und Grafiken stellen numerische Daten visuell dar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Diagramme und Grafiken.",
+     "Beschreibe, wie Diagramme und Grafiken in einer wirklichen Situation vorkommt.",
+     "Zeige Diagramme und Grafiken stellen numerische Daten visuell dar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Diagramme und Grafiken die Regel beachtet.",
+     "Wende Diagramme und Grafiken auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Diagramme und Grafiken?",
+     "Wie erkennt man Diagramme und Grafiken stellen numerische Daten visuell dar?",
+     "Welche Regel gilt in Diagramme und Grafiken?",
+     "Warum ist Diagramme und Grafiken auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Diagramme und Grafiken?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Diagramme und Grafiken aufmerksam und verstehe Diagramme und Grafiken stellen numerische Daten visuell dar.",
+     "Identifiziere die wesentlichen Schritte von Diagramme und Grafiken und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Filter und Sortierung",
+    "theory": "Im Filter und Sortierung gilt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Filter und Sortierung aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. In Filter und Sortierung auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Filter und Sortierung.",
+     "Beschreibe, wie Filter und Sortierung in einer wirklichen Situation vorkommt.",
+     "Zeige Filter und Sortierung helfen, Daten zur Analyse zu organisieren mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Filter und Sortierung die Regel beachtet.",
+     "Wende Filter und Sortierung auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Filter und Sortierung?",
+     "Wie erkennt man Filter und Sortierung helfen, Daten zur Analyse zu organisieren?",
+     "Welche Regel gilt in Filter und Sortierung?",
+     "Warum ist Filter und Sortierung auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Filter und Sortierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Filter und Sortierung aufmerksam und verstehe Filter und Sortierung helfen, Daten zur Analyse zu organisieren.",
+     "Identifiziere die wesentlichen Schritte von Filter und Sortierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Computersicherheit",
+    "theory": "Ein wesentliches Konzept des Computersicherheit: Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Computersicherheit wählt Clara ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Computersicherheit bestätigt Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Computersicherheit.",
+     "Beschreibe, wie Computersicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Computer schützen sich gegen Viren und unbefugte Zugriffe mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Computersicherheit die Regel beachtet.",
+     "Wende Computersicherheit auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Computersicherheit?",
+     "Wie erkennt man Computer schützen sich gegen Viren und unbefugte Zugriffe?",
+     "Welche Regel gilt in Computersicherheit?",
+     "Warum ist Computersicherheit auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Computersicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Computersicherheit aufmerksam und verstehe Computer schützen sich gegen Viren und unbefugte Zugriffe.",
+     "Identifiziere die wesentlichen Schritte von Computersicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Software-Updates",
+    "theory": "Software-Updates bedeutet Updates verbessern Sicherheit und Funktionalität der Software. Auf Niveau 11 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Jonas wendet Software-Updates in einer einfachen Situation des 11 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Software-Updates ergibt sich Updates verbessern Sicherheit und Funktionalität der Software. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Software-Updates.",
+     "Beschreibe, wie Software-Updates in einer wirklichen Situation vorkommt.",
+     "Zeige Updates verbessern Sicherheit und Funktionalität der Software mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Software-Updates die Regel beachtet.",
+     "Wende Software-Updates auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Software-Updates?",
+     "Wie erkennt man Updates verbessern Sicherheit und Funktionalität der Software?",
+     "Welche Regel gilt in Software-Updates?",
+     "Warum ist Software-Updates auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Software-Updates?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Software-Updates aufmerksam und verstehe Updates verbessern Sicherheit und Funktionalität der Software.",
+     "Identifiziere die wesentlichen Schritte von Software-Updates und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Backup und Wiederherstellung",
+    "theory": "Im Backup und Wiederherstellung gilt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. Das Niveau 11 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Lena ein konkretes Beispiel zum Backup und Wiederherstellung aus dem Programm des 11 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. In Backup und Wiederherstellung auf 11 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Backup und Wiederherstellung.",
+     "Beschreibe, wie Backup und Wiederherstellung in einer wirklichen Situation vorkommt.",
+     "Zeige Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Backup und Wiederherstellung die Regel beachtet.",
+     "Wende Backup und Wiederherstellung auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Backup und Wiederherstellung?",
+     "Wie erkennt man Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall?",
+     "Welche Regel gilt in Backup und Wiederherstellung?",
+     "Warum ist Backup und Wiederherstellung auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Backup und Wiederherstellung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Backup und Wiederherstellung aufmerksam und verstehe Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall.",
+     "Identifiziere die wesentlichen Schritte von Backup und Wiederherstellung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Rechnung im Netzwerk",
+    "theory": "Ein wesentliches Konzept des Rechnung im Netzwerk: verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 11 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Rechnung im Netzwerk wählt Mia ein wirkliches Beispiel aus dem 11 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Rechnung im Netzwerk bestätigt verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 11 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Rechnung im Netzwerk.",
+     "Beschreibe, wie Rechnung im Netzwerk in einer wirklichen Situation vorkommt.",
+     "Zeige verteilte Berechnung teilt Aufgaben auf mehrere Computer mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Rechnung im Netzwerk die Regel beachtet.",
+     "Wende Rechnung im Netzwerk auf einen anderen Fall des 11 an."
+    ],
+    "test": [
+     "Was bedeutet Rechnung im Netzwerk?",
+     "Wie erkennt man verteilte Berechnung teilt Aufgaben auf mehrere Computer?",
+     "Welche Regel gilt in Rechnung im Netzwerk?",
+     "Warum ist Rechnung im Netzwerk auf 11 wichtig?",
+     "Welcher Fehler vermeiden wir in Rechnung im Netzwerk?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Rechnung im Netzwerk aufmerksam und verstehe verteilte Berechnung teilt Aufgaben auf mehrere Computer.",
+     "Identifiziere die wesentlichen Schritte von Rechnung im Netzwerk und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  }
+ }
+}

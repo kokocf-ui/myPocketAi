@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM1",
+ "version": "",
+ "source": "https://education.gouv.fr/file/special/2122/attachment/Annexe%20-%20Programme%20de%20sciences%20et%20technologie%20du%20cycle%203-365166.pdf",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3 (BOEN 25/06/2023) et Sciences numériques et technologie au collège et au lycée",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique",
+  "Pour apprendre",
+  "Exemple",
+  "Ce que montre l’exemple",
+  "Exercices",
+  "Test",
+  "Activités originales, réalisées selon le programme scolaire ; elles ne remplacent ni le manuel ni la leçon.",
+  "Si tu n’as pas compris : étape par étape",
+  "Réponses (vérifie après avoir terminé)"
+ ],
+ "units": [
+  {
+   "title": "Composants de l’ordinateur",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l01",
+    "eu-year-fr-beginner-cm1-l02",
+    "eu-year-fr-beginner-cm1-l03",
+    "eu-year-fr-beginner-cm1-l04",
+    "eu-year-fr-beginner-cm1-l05",
+    "eu-year-fr-beginner-cm1-l06"
+   ]
+  },
+  {
+   "title": "Périphériques d’entrée",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l07",
+    "eu-year-fr-beginner-cm1-l08",
+    "eu-year-fr-beginner-cm1-l09",
+    "eu-year-fr-beginner-cm1-l10",
+    "eu-year-fr-beginner-cm1-l11",
+    "eu-year-fr-beginner-cm1-l12"
+   ]
+  },
+  {
+   "title": "Périphériques de sortie",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l13",
+    "eu-year-fr-beginner-cm1-l14",
+    "eu-year-fr-beginner-cm1-l15",
+    "eu-year-fr-beginner-cm1-l16",
+    "eu-year-fr-beginner-cm1-l17",
+    "eu-year-fr-beginner-cm1-l18"
+   ]
+  },
+  {
+   "title": "Autres éléments de l’ordinateur",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l19",
+    "eu-year-fr-beginner-cm1-l20",
+    "eu-year-fr-beginner-cm1-l21",
+    "eu-year-fr-beginner-cm1-l22",
+    "eu-year-fr-beginner-cm1-l23",
+    "eu-year-fr-beginner-cm1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm1-l01": {
+   "fr": {
+    "title": "L’unité centrale",
+    "theory": "L’unité centrale signifie l’unité centrale est la partie principale où sont assemblés les composants. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de L’unité centrale du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre l’unité centrale est la partie principale où sont assemblés les composants. Dans L’unité centrale au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de L’unité centrale.",
+     "Décris comment L’unité centrale apparaît dans une situation réelle.",
+     "Démontre l’unité centrale est la partie principale où sont assemblés les composants avec un exemple court.",
+     "Vérifie si le résultat de L’unité centrale respecte la règle.",
+     "Applique L’unité centrale à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie L’unité centrale ?",
+     "Comment reconnaître l’unité centrale est la partie principale où sont assemblés les composants ?",
+     "Quelle règle applique-t-on dans L’unité centrale ?",
+     "Pourquoi L’unité centrale compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans L’unité centrale ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’unité centrale et comprenez l’unité centrale est la partie principale où sont assemblés les composants.",
+     "Identifiez les étapes essentielles de L’unité centrale et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l02": {
+   "fr": {
+    "title": "L’écran (moniteur)",
+    "theory": "Dans L’écran (moniteur), l’écran affiche les images et les textes que l’ordinateur génère. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour L’écran (moniteur), Chloé choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de L’écran (moniteur) confirme l’écran affiche les images et les textes que l’ordinateur génère. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de L’écran (moniteur).",
+     "Décris comment L’écran (moniteur) apparaît dans une situation réelle.",
+     "Démontre l’écran affiche les images et les textes que l’ordinateur génère avec un exemple court.",
+     "Vérifie si le résultat de L’écran (moniteur) respecte la règle.",
+     "Applique L’écran (moniteur) à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie L’écran (moniteur) ?",
+     "Comment reconnaître l’écran affiche les images et les textes que l’ordinateur génère ?",
+     "Quelle règle applique-t-on dans L’écran (moniteur) ?",
+     "Pourquoi L’écran (moniteur) compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans L’écran (moniteur) ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’écran (moniteur) et comprenez l’écran affiche les images et les textes que l’ordinateur génère.",
+     "Identifiez les étapes essentielles de L’écran (moniteur) et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l03": {
+   "fr": {
+    "title": "Le clavier",
+    "theory": "Un concept essentiel de Le clavier: le clavier permet d’écrire des lettres, des chiffres et des symboles. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Nadia applique Le clavier dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Le clavier, le clavier permet d’écrire des lettres, des chiffres et des symboles. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Le clavier.",
+     "Décris comment Le clavier apparaît dans une situation réelle.",
+     "Démontre le clavier permet d’écrire des lettres, des chiffres et des symboles avec un exemple court.",
+     "Vérifie si le résultat de Le clavier respecte la règle.",
+     "Applique Le clavier à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le clavier ?",
+     "Comment reconnaître le clavier permet d’écrire des lettres, des chiffres et des symboles ?",
+     "Quelle règle applique-t-on dans Le clavier ?",
+     "Pourquoi Le clavier compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le clavier ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le clavier et comprenez le clavier permet d’écrire des lettres, des chiffres et des symboles.",
+     "Identifiez les étapes essentielles de Le clavier et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l04": {
+   "fr": {
+    "title": "La souris",
+    "theory": "La souris signifie la souris permet de pointer, cliquer et déplacer le curseur sur l’écran. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de La souris du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre la souris permet de pointer, cliquer et déplacer le curseur sur l’écran. Dans La souris au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La souris.",
+     "Décris comment La souris apparaît dans une situation réelle.",
+     "Démontre la souris permet de pointer, cliquer et déplacer le curseur sur l’écran avec un exemple court.",
+     "Vérifie si le résultat de La souris respecte la règle.",
+     "Applique La souris à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie La souris ?",
+     "Comment reconnaître la souris permet de pointer, cliquer et déplacer le curseur sur l’écran ?",
+     "Quelle règle applique-t-on dans La souris ?",
+     "Pourquoi La souris compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans La souris ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La souris et comprenez la souris permet de pointer, cliquer et déplacer le curseur sur l’écran.",
+     "Identifiez les étapes essentielles de La souris et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l05": {
+   "fr": {
+    "title": "Le bloc d’alimentation",
+    "theory": "Dans Le bloc d’alimentation, le bloc d’alimentation fournit le courant électrique à l’ordinateur. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Le bloc d’alimentation, Inès choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Le bloc d’alimentation confirme le bloc d’alimentation fournit le courant électrique à l’ordinateur. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Le bloc d’alimentation.",
+     "Décris comment Le bloc d’alimentation apparaît dans une situation réelle.",
+     "Démontre le bloc d’alimentation fournit le courant électrique à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Le bloc d’alimentation respecte la règle.",
+     "Applique Le bloc d’alimentation à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le bloc d’alimentation ?",
+     "Comment reconnaître le bloc d’alimentation fournit le courant électrique à l’ordinateur ?",
+     "Quelle règle applique-t-on dans Le bloc d’alimentation ?",
+     "Pourquoi Le bloc d’alimentation compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le bloc d’alimentation ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le bloc d’alimentation et comprenez le bloc d’alimentation fournit le courant électrique à l’ordinateur.",
+     "Identifiez les étapes essentielles de Le bloc d’alimentation et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l06": {
+   "fr": {
+    "title": "La tour et l’écran",
+    "theory": "Un concept essentiel de La tour et l’écran: l’ordinateur peut être une tour séparée de l’écran ou un appareil tout-en-un. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Hugo applique La tour et l’écran dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La tour et l’écran, l’ordinateur peut être une tour séparée de l’écran ou un appareil tout-en-un. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La tour et l’écran.",
+     "Décris comment La tour et l’écran apparaît dans une situation réelle.",
+     "Démontre l’ordinateur peut être une tour séparée de l’écran ou un appareil tout-en-un avec un exemple court.",
+     "Vérifie si le résultat de La tour et l’écran respecte la règle.",
+     "Applique La tour et l’écran à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie La tour et l’écran ?",
+     "Comment reconnaître l’ordinateur peut être une tour séparée de l’écran ou un appareil tout-en-un ?",
+     "Quelle règle applique-t-on dans La tour et l’écran ?",
+     "Pourquoi La tour et l’écran compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans La tour et l’écran ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La tour et l’écran et comprenez l’ordinateur peut être une tour séparée de l’écran ou un appareil tout-en-un.",
+     "Identifiez les étapes essentielles de La tour et l’écran et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l07": {
+   "fr": {
+    "title": "Le clavier d’entrée",
+    "theory": "Le clavier d’entrée signifie le clavier envoie les caractères tapés à l’ordinateur. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Le clavier d’entrée, Jade choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Le clavier d’entrée confirme le clavier envoie les caractères tapés à l’ordinateur. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Le clavier d’entrée.",
+     "Décris comment Le clavier d’entrée apparaît dans une situation réelle.",
+     "Démontre le clavier envoie les caractères tapés à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Le clavier d’entrée respecte la règle.",
+     "Applique Le clavier d’entrée à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le clavier d’entrée ?",
+     "Comment reconnaître le clavier envoie les caractères tapés à l’ordinateur ?",
+     "Quelle règle applique-t-on dans Le clavier d’entrée ?",
+     "Pourquoi Le clavier d’entrée compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le clavier d’entrée ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le clavier d’entrée et comprenez le clavier envoie les caractères tapés à l’ordinateur.",
+     "Identifiez les étapes essentielles de Le clavier d’entrée et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l08": {
+   "fr": {
+    "title": "La souris d’entrée",
+    "theory": "Dans La souris d’entrée, la souris envoie les mouvements et les clics à l’ordinateur. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Léa applique La souris d’entrée dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La souris d’entrée, la souris envoie les mouvements et les clics à l’ordinateur. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La souris d’entrée.",
+     "Décris comment La souris d’entrée apparaît dans une situation réelle.",
+     "Démontre la souris envoie les mouvements et les clics à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de La souris d’entrée respecte la règle.",
+     "Applique La souris d’entrée à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie La souris d’entrée ?",
+     "Comment reconnaître la souris envoie les mouvements et les clics à l’ordinateur ?",
+     "Quelle règle applique-t-on dans La souris d’entrée ?",
+     "Pourquoi La souris d’entrée compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans La souris d’entrée ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La souris d’entrée et comprenez la souris envoie les mouvements et les clics à l’ordinateur.",
+     "Identifiez les étapes essentielles de La souris d’entrée et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l09": {
+   "fr": {
+    "title": "Le scanner",
+    "theory": "Un concept essentiel de Le scanner: le scanner capte une image papier et la transforme en image numérique. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Le scanner du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre le scanner capte une image papier et la transforme en image numérique. Dans Le scanner au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Le scanner.",
+     "Décris comment Le scanner apparaît dans une situation réelle.",
+     "Démontre le scanner capte une image papier et la transforme en image numérique avec un exemple court.",
+     "Vérifie si le résultat de Le scanner respecte la règle.",
+     "Applique Le scanner à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le scanner ?",
+     "Comment reconnaître le scanner capte une image papier et la transforme en image numérique ?",
+     "Quelle règle applique-t-on dans Le scanner ?",
+     "Pourquoi Le scanner compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le scanner ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le scanner et comprenez le scanner capte une image papier et la transforme en image numérique.",
+     "Identifiez les étapes essentielles de Le scanner et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l10": {
+   "fr": {
+    "title": "Le microphone",
+    "theory": "Le microphone signifie le microphone capte le son et l’envoie à l’ordinateur. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Le microphone, Chloé choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Le microphone confirme le microphone capte le son et l’envoie à l’ordinateur. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Le microphone.",
+     "Décris comment Le microphone apparaît dans une situation réelle.",
+     "Démontre le microphone capte le son et l’envoie à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Le microphone respecte la règle.",
+     "Applique Le microphone à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le microphone ?",
+     "Comment reconnaître le microphone capte le son et l’envoie à l’ordinateur ?",
+     "Quelle règle applique-t-on dans Le microphone ?",
+     "Pourquoi Le microphone compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le microphone ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le microphone et comprenez le microphone capte le son et l’envoie à l’ordinateur.",
+     "Identifiez les étapes essentielles de Le microphone et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l11": {
+   "fr": {
+    "title": "La webcam",
+    "theory": "Dans La webcam, la webcam capte l’image en direct et l’envoie à l’ordinateur. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Nadia applique La webcam dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La webcam, la webcam capte l’image en direct et l’envoie à l’ordinateur. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La webcam.",
+     "Décris comment La webcam apparaît dans une situation réelle.",
+     "Démontre la webcam capte l’image en direct et l’envoie à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de La webcam respecte la règle.",
+     "Applique La webcam à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie La webcam ?",
+     "Comment reconnaître la webcam capte l’image en direct et l’envoie à l’ordinateur ?",
+     "Quelle règle applique-t-on dans La webcam ?",
+     "Pourquoi La webcam compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans La webcam ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La webcam et comprenez la webcam capte l’image en direct et l’envoie à l’ordinateur.",
+     "Identifiez les étapes essentielles de La webcam et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l12": {
+   "fr": {
+    "title": "Reconnaître les périphériques d’entrée",
+    "theory": "Un concept essentiel de Reconnaître les périphériques d’entrée: les périphériques d’entrée apportent des informations à l’ordinateur. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Reconnaître les périphériques d’entrée du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre les périphériques d’entrée apportent des informations à l’ordinateur. Dans Reconnaître les périphériques d’entrée au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Reconnaître les périphériques d’entrée.",
+     "Décris comment Reconnaître les périphériques d’entrée apparaît dans une situation réelle.",
+     "Démontre les périphériques d’entrée apportent des informations à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Reconnaître les périphériques d’entrée respecte la règle.",
+     "Applique Reconnaître les périphériques d’entrée à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Reconnaître les périphériques d’entrée ?",
+     "Comment reconnaître les périphériques d’entrée apportent des informations à l’ordinateur ?",
+     "Quelle règle applique-t-on dans Reconnaître les périphériques d’entrée ?",
+     "Pourquoi Reconnaître les périphériques d’entrée compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Reconnaître les périphériques d’entrée ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Reconnaître les périphériques d’entrée et comprenez les périphériques d’entrée apportent des informations à l’ordinateur.",
+     "Identifiez les étapes essentielles de Reconnaître les périphériques d’entrée et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l13": {
+   "fr": {
+    "title": "L’écran de sortie",
+    "theory": "L’écran de sortie signifie l’écran présente les résultats produit par l’ordinateur. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Inès applique L’écran de sortie dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de L’écran de sortie, l’écran présente les résultats produit par l’ordinateur. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de L’écran de sortie.",
+     "Décris comment L’écran de sortie apparaît dans une situation réelle.",
+     "Démontre l’écran présente les résultats produit par l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de L’écran de sortie respecte la règle.",
+     "Applique L’écran de sortie à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie L’écran de sortie ?",
+     "Comment reconnaître l’écran présente les résultats produit par l’ordinateur ?",
+     "Quelle règle applique-t-on dans L’écran de sortie ?",
+     "Pourquoi L’écran de sortie compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans L’écran de sortie ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’écran de sortie et comprenez l’écran présente les résultats produit par l’ordinateur.",
+     "Identifiez les étapes essentielles de L’écran de sortie et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l14": {
+   "fr": {
+    "title": "L’imprimante",
+    "theory": "Dans L’imprimante, l’imprimante reproduit sur papier les documents de l’ordinateur. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de L’imprimante du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre l’imprimante reproduit sur papier les documents de l’ordinateur. Dans L’imprimante au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de L’imprimante.",
+     "Décris comment L’imprimante apparaît dans une situation réelle.",
+     "Démontre l’imprimante reproduit sur papier les documents de l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de L’imprimante respecte la règle.",
+     "Applique L’imprimante à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie L’imprimante ?",
+     "Comment reconnaître l’imprimante reproduit sur papier les documents de l’ordinateur ?",
+     "Quelle règle applique-t-on dans L’imprimante ?",
+     "Pourquoi L’imprimante compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans L’imprimante ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’imprimante et comprenez l’imprimante reproduit sur papier les documents de l’ordinateur.",
+     "Identifiez les étapes essentielles de L’imprimante et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l15": {
+   "fr": {
+    "title": "Les haut-parleurs",
+    "theory": "Un concept essentiel de Les haut-parleurs: les haut-parleurs diffusent le son produit par l’ordinateur. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Les haut-parleurs, Jade choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Les haut-parleurs confirme les haut-parleurs diffusent le son produit par l’ordinateur. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Les haut-parleurs.",
+     "Décris comment Les haut-parleurs apparaît dans une situation réelle.",
+     "Démontre les haut-parleurs diffusent le son produit par l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Les haut-parleurs respecte la règle.",
+     "Applique Les haut-parleurs à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Les haut-parleurs ?",
+     "Comment reconnaître les haut-parleurs diffusent le son produit par l’ordinateur ?",
+     "Quelle règle applique-t-on dans Les haut-parleurs ?",
+     "Pourquoi Les haut-parleurs compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Les haut-parleurs ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les haut-parleurs et comprenez les haut-parleurs diffusent le son produit par l’ordinateur.",
+     "Identifiez les étapes essentielles de Les haut-parleurs et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l16": {
+   "fr": {
+    "title": "Le casque",
+    "theory": "Le casque signifie le casque permet d’écouter le son de l’ordinateur. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Léa applique Le casque dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Le casque, le casque permet d’écouter le son de l’ordinateur. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Le casque.",
+     "Décris comment Le casque apparaît dans une situation réelle.",
+     "Démontre le casque permet d’écouter le son de l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Le casque respecte la règle.",
+     "Applique Le casque à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le casque ?",
+     "Comment reconnaître le casque permet d’écouter le son de l’ordinateur ?",
+     "Quelle règle applique-t-on dans Le casque ?",
+     "Pourquoi Le casque compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le casque ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le casque et comprenez le casque permet d’écouter le son de l’ordinateur.",
+     "Identifiez les étapes essentielles de Le casque et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l17": {
+   "fr": {
+    "title": "Le plotter",
+    "theory": "Dans Le plotter, le plotter imprime des dessins de grande taille. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Le plotter du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre le plotter imprime des dessins de grande taille. Dans Le plotter au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Le plotter.",
+     "Décris comment Le plotter apparaît dans une situation réelle.",
+     "Démontre le plotter imprime des dessins de grande taille avec un exemple court.",
+     "Vérifie si le résultat de Le plotter respecte la règle.",
+     "Applique Le plotter à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le plotter ?",
+     "Comment reconnaître le plotter imprime des dessins de grande taille ?",
+     "Quelle règle applique-t-on dans Le plotter ?",
+     "Pourquoi Le plotter compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le plotter ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le plotter et comprenez le plotter imprime des dessins de grande taille.",
+     "Identifiez les étapes essentielles de Le plotter et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l18": {
+   "fr": {
+    "title": "Reconnaître les périphériques de sortie",
+    "theory": "Un concept essentiel de Reconnaître les périphériques de sortie: les périphériques de sortie présentent les résultats de l’ordinateur. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Reconnaître les périphériques de sortie, Chloé choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Reconnaître les périphériques de sortie confirme les périphériques de sortie présentent les résultats de l’ordinateur. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Reconnaître les périphériques de sortie.",
+     "Décris comment Reconnaître les périphériques de sortie apparaît dans une situation réelle.",
+     "Démontre les périphériques de sortie présentent les résultats de l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Reconnaître les périphériques de sortie respecte la règle.",
+     "Applique Reconnaître les périphériques de sortie à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Reconnaître les périphériques de sortie ?",
+     "Comment reconnaître les périphériques de sortie présentent les résultats de l’ordinateur ?",
+     "Quelle règle applique-t-on dans Reconnaître les périphériques de sortie ?",
+     "Pourquoi Reconnaître les périphériques de sortie compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Reconnaître les périphériques de sortie ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Reconnaître les périphériques de sortie et comprenez les périphériques de sortie présentent les résultats de l’ordinateur.",
+     "Identifiez les étapes essentielles de Reconnaître les périphériques de sortie et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l19": {
+   "fr": {
+    "title": "Les câbles",
+    "theory": "Les câbles signifie les câbles relient les périphériques à l’ordinateur. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Nadia prend un exemple concret de Les câbles du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre les câbles relient les périphériques à l’ordinateur. Dans Les câbles au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Les câbles.",
+     "Décris comment Les câbles apparaît dans une situation réelle.",
+     "Démontre les câbles relient les périphériques à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Les câbles respecte la règle.",
+     "Applique Les câbles à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Les câbles ?",
+     "Comment reconnaître les câbles relient les périphériques à l’ordinateur ?",
+     "Quelle règle applique-t-on dans Les câbles ?",
+     "Pourquoi Les câbles compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Les câbles ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les câbles et comprenez les câbles relient les périphériques à l’ordinateur.",
+     "Identifiez les étapes essentielles de Les câbles et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l20": {
+   "fr": {
+    "title": "Les ports",
+    "theory": "Dans Les ports, les ports sont les emplacements où on branche les périphériques. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Les ports, Lucas choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Les ports confirme les ports sont les emplacements où on branche les périphériques. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Les ports.",
+     "Décris comment Les ports apparaît dans une situation réelle.",
+     "Démontre les ports sont les emplacements où on branche les périphériques avec un exemple court.",
+     "Vérifie si le résultat de Les ports respecte la règle.",
+     "Applique Les ports à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Les ports ?",
+     "Comment reconnaître les ports sont les emplacements où on branche les périphériques ?",
+     "Quelle règle applique-t-on dans Les ports ?",
+     "Pourquoi Les ports compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Les ports ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les ports et comprenez les ports sont les emplacements où on branche les périphériques.",
+     "Identifiez les étapes essentielles de Les ports et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l21": {
+   "fr": {
+    "title": "La mémoire",
+    "theory": "Un concept essentiel de La mémoire: la mémoire stocke temporairement les données de l’ordinateur. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Inès applique La mémoire dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La mémoire, la mémoire stocke temporairement les données de l’ordinateur. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La mémoire.",
+     "Décris comment La mémoire apparaît dans une situation réelle.",
+     "Démontre la mémoire stocke temporairement les données de l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de La mémoire respecte la règle.",
+     "Applique La mémoire à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie La mémoire ?",
+     "Comment reconnaître la mémoire stocke temporairement les données de l’ordinateur ?",
+     "Quelle règle applique-t-on dans La mémoire ?",
+     "Pourquoi La mémoire compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans La mémoire ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La mémoire et comprenez la mémoire stocke temporairement les données de l’ordinateur.",
+     "Identifiez les étapes essentielles de La mémoire et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l22": {
+   "fr": {
+    "title": "Le disque dur",
+    "theory": "Le disque dur signifie le disque dur stocke les fichiers de façon permanente. Au niveau CM1, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de Le disque dur du programme de CM1 et le résout pas à pas.",
+    "worked": "L’exemple montre le disque dur stocke les fichiers de façon permanente. Dans Le disque dur au CM1, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Le disque dur.",
+     "Décris comment Le disque dur apparaît dans une situation réelle.",
+     "Démontre le disque dur stocke les fichiers de façon permanente avec un exemple court.",
+     "Vérifie si le résultat de Le disque dur respecte la règle.",
+     "Applique Le disque dur à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Le disque dur ?",
+     "Comment reconnaître le disque dur stocke les fichiers de façon permanente ?",
+     "Quelle règle applique-t-on dans Le disque dur ?",
+     "Pourquoi Le disque dur compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Le disque dur ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le disque dur et comprenez le disque dur stocke les fichiers de façon permanente.",
+     "Identifiez les étapes essentielles de Le disque dur et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l23": {
+   "fr": {
+    "title": "Les périphériques",
+    "theory": "Dans Les périphériques, les périphériques sont les appareils attachés à l’ordinateur. Le niveau CM1 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Les périphériques, Jade choisit un exemple réel du CM1 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Les périphériques confirme les périphériques sont les appareils attachés à l’ordinateur. Au niveau CM1, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Les périphériques.",
+     "Décris comment Les périphériques apparaît dans une situation réelle.",
+     "Démontre les périphériques sont les appareils attachés à l’ordinateur avec un exemple court.",
+     "Vérifie si le résultat de Les périphériques respecte la règle.",
+     "Applique Les périphériques à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Les périphériques ?",
+     "Comment reconnaître les périphériques sont les appareils attachés à l’ordinateur ?",
+     "Quelle règle applique-t-on dans Les périphériques ?",
+     "Pourquoi Les périphériques compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Les périphériques ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les périphériques et comprenez les périphériques sont les appareils attachés à l’ordinateur.",
+     "Identifiez les étapes essentielles de Les périphériques et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l24": {
+   "fr": {
+    "title": "Identifier les éléments de la salle",
+    "theory": "Un concept essentiel de Identifier les éléments de la salle: on reconnaît chaque élément informatique dans la salle et son rôle. Au niveau CM1, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Léa applique Identifier les éléments de la salle dans une situation simple du CM1 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Identifier les éléments de la salle, on reconnaît chaque élément informatique dans la salle et son rôle. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Identifier les éléments de la salle.",
+     "Décris comment Identifier les éléments de la salle apparaît dans une situation réelle.",
+     "Démontre on reconnaît chaque élément informatique dans la salle et son rôle avec un exemple court.",
+     "Vérifie si le résultat de Identifier les éléments de la salle respecte la règle.",
+     "Applique Identifier les éléments de la salle à un autre cas du CM1."
+    ],
+    "test": [
+     "Que signifie Identifier les éléments de la salle ?",
+     "Comment reconnaître on reconnaît chaque élément informatique dans la salle et son rôle ?",
+     "Quelle règle applique-t-on dans Identifier les éléments de la salle ?",
+     "Pourquoi Identifier les éléments de la salle compte-t-il au CM1 ?",
+     "Quelle erreur évitons-nous dans Identifier les éléments de la salle ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Identifier les éléments de la salle et comprenez on reconnaît chaque élément informatique dans la salle et son rôle.",
+     "Identifiez les étapes essentielles de Identifier les éléments de la salle et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  }
+ }
+}

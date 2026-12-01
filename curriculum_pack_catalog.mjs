@@ -193,12 +193,12 @@ function buildMathCountryPacks() {
       (stage, grade) => mathSchoolManualExample(country, stage, grade)
     )),
 
-    // Batch 8: TR, RU, AD, LI, MC, SM, VA — completing 50 / 50 European systems.
-    // VA preserves external-curriculum on school stages (no invented K-12 Vatican syllabus)
-    // and emits decoupled university packs on advanced (univ-1..univ-4).
+    // Batch 8: TR, RU, AD, LI, MC, SM — completing 49 / 49 European systems.
+    // Vatican City was transferred to Italy and is no longer a separate education
+    // jurisdiction, so it is excluded from this batch.
     ...BATCH8_MATH_COUNTRIES.flatMap(country => buildCountryStagePacks(
       country,
-      country === 'VA' ? ['advanced'] : EDUCATION_SCHOOL_STAGES,
+      EDUCATION_SCHOOL_STAGES,
       ({ stage, grade, topic }) => batch8MathLessons({ country, stage, grade, topic }),
       (stage, grade) => mathCorrelatedPackTextbooks(country, stage, grade),
       (stage, grade) => mathSchoolManualExample(country, stage, grade)

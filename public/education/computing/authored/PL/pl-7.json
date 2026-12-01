@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "7",
+ "version": "",
+ "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001019/O/D20241019.pdf",
+ "sourceTitle": "Rozporządzenie Ministra Edukacji Narodowej z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019) — informatyka od klasy IV szkoły podstawowej",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Originalna czynność · Polska · Informatyka",
+  "Lekcja do zrozumienia",
+  "Przykład",
+  "Co pokazuje przykład",
+  "Ćwiczenia",
+  "Test",
+  "Originalne czynności zgodne z programem nauczania; nie zastępują podręcznika ani lekcji.",
+  "Jeśli nie rozumiesz: krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Programowanie zaawansowane",
+   "keys": [
+    "eu-year-pl-lower-7-l01",
+    "eu-year-pl-lower-7-l02",
+    "eu-year-pl-lower-7-l03",
+    "eu-year-pl-lower-7-l04",
+    "eu-year-pl-lower-7-l05",
+    "eu-year-pl-lower-7-l06"
+   ]
+  },
+  {
+   "title": "Dane i etyka",
+   "keys": [
+    "eu-year-pl-lower-7-l07",
+    "eu-year-pl-lower-7-l08",
+    "eu-year-pl-lower-7-l09",
+    "eu-year-pl-lower-7-l10",
+    "eu-year-pl-lower-7-l11",
+    "eu-year-pl-lower-7-l12"
+   ]
+  },
+  {
+   "title": "Uzupełniające koncepcje",
+   "keys": [
+    "eu-year-pl-lower-7-l13",
+    "eu-year-pl-lower-7-l14",
+    "eu-year-pl-lower-7-l15",
+    "eu-year-pl-lower-7-l16",
+    "eu-year-pl-lower-7-l17",
+    "eu-year-pl-lower-7-l18",
+    "eu-year-pl-lower-7-l19",
+    "eu-year-pl-lower-7-l20",
+    "eu-year-pl-lower-7-l21",
+    "eu-year-pl-lower-7-l22",
+    "eu-year-pl-lower-7-l23",
+    "eu-year-pl-lower-7-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-lower-7-l01": {
+   "pl": {
+    "title": "Funkcje i klarność",
+    "theory": "Funkcje i klarność oznacza funkcje unikają powielone kod i czynią program czytelnym. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Funkcje i klarność z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje funkcje unikają powielone kod i czynią program czytelnym. W Funkcje i klarność na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Funkcje i klarność.",
+     "Opisz, jak Funkcje i klarność pojawia się w realnej sytuacji.",
+     "Pokaż funkcje unikają powielone kod i czynią program czytelnym na krótkim przykładzie.",
+     "Sprawdź, czy wynik Funkcje i klarność zachowuje zasadę.",
+     "Zastosować Funkcje i klarność do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Funkcje i klarność?",
+     "Jak rozpoznać funkcje unikają powielone kod i czynią program czytelnym?",
+     "Jaka zasadą stosuje się w Funkcje i klarność?",
+     "Dlaczego Funkcje i klarność jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Funkcje i klarność?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Funkcje i klarność i zrozum funkcje unikają powielone kod i czynią program czytelnym.",
+     "Zidentyfikuj kluczowe kroki Funkcje i klarność i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l02": {
+   "pl": {
+    "title": "Tablice",
+    "theory": "W Tablice obowiązuje tablica pozwala na szybki dostęp przez indeks. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Tablice Kasia wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Tablice potwierdza tablica pozwala na szybki dostęp przez indeks. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice.",
+     "Opisz, jak Tablice pojawia się w realnej sytuacji.",
+     "Pokaż tablica pozwala na szybki dostęp przez indeks na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice zachowuje zasadę.",
+     "Zastosować Tablice do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Tablice?",
+     "Jak rozpoznać tablica pozwala na szybki dostęp przez indeks?",
+     "Jaka zasadą stosuje się w Tablice?",
+     "Dlaczego Tablice jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Tablice?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice i zrozum tablica pozwala na szybki dostęp przez indeks.",
+     "Zidentyfikuj kluczowe kroki Tablice i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l03": {
+   "pl": {
+    "title": "Listy",
+    "theory": "Podstawowy założonek Listy: lista pozwala na częste wkładanie elementów. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Marek aplikuje Listy w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Listy wynika lista pozwala na częste wkładanie elementów. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Listy.",
+     "Opisz, jak Listy pojawia się w realnej sytuacji.",
+     "Pokaż lista pozwala na częste wkładanie elementów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Listy zachowuje zasadę.",
+     "Zastosować Listy do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Listy?",
+     "Jak rozpoznać lista pozwala na częste wkładanie elementów?",
+     "Jaka zasadą stosuje się w Listy?",
+     "Dlaczego Listy jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Listy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Listy i zrozum lista pozwala na częste wkładanie elementów.",
+     "Zidentyfikuj kluczowe kroki Listy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l04": {
+   "pl": {
+    "title": "Zbiory",
+    "theory": "Zbiory oznacza zbiór sprawdza obecność elementu bez duplikatów. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Zbiory z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje zbiór sprawdza obecność elementu bez duplikatów. W Zbiory na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Zbiory.",
+     "Opisz, jak Zbiory pojawia się w realnej sytuacji.",
+     "Pokaż zbiór sprawdza obecność elementu bez duplikatów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Zbiory zachowuje zasadę.",
+     "Zastosować Zbiory do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Zbiory?",
+     "Jak rozpoznać zbiór sprawdza obecność elementu bez duplikatów?",
+     "Jaka zasadą stosuje się w Zbiory?",
+     "Dlaczego Zbiory jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Zbiory?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Zbiory i zrozum zbiór sprawdza obecność elementu bez duplikatów.",
+     "Zidentyfikuj kluczowe kroki Zbiory i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l05": {
+   "pl": {
+    "title": "Struktury dopasowane",
+    "theory": "W Struktury dopasowane obowiązuje wybieramy strukturę według potrzebnych operacji. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Struktury dopasowane Piotr wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Struktury dopasowane potwierdza wybieramy strukturę według potrzebnych operacji. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Struktury dopasowane.",
+     "Opisz, jak Struktury dopasowane pojawia się w realnej sytuacji.",
+     "Pokaż wybieramy strukturę według potrzebnych operacji na krótkim przykładzie.",
+     "Sprawdź, czy wynik Struktury dopasowane zachowuje zasadę.",
+     "Zastosować Struktury dopasowane do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Struktury dopasowane?",
+     "Jak rozpoznać wybieramy strukturę według potrzebnych operacji?",
+     "Jaka zasadą stosuje się w Struktury dopasowane?",
+     "Dlaczego Struktury dopasowane jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Struktury dopasowane?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Struktury dopasowane i zrozum wybieramy strukturę według potrzebnych operacji.",
+     "Zidentyfikuj kluczowe kroki Struktury dopasowane i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l06": {
+   "pl": {
+    "title": "Obsługa błędów",
+    "theory": "Podstawowy założonek Obsługa błędów: obsługa błędów z warunkami zapobiega niepełnemu wykonaniu. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Maja aplikuje Obsługa błędów w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Obsługa błędów wynika obsługa błędów z warunkami zapobiega niepełnemu wykonaniu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obsługa błędów.",
+     "Opisz, jak Obsługa błędów pojawia się w realnej sytuacji.",
+     "Pokaż obsługa błędów z warunkami zapobiega niepełnemu wykonaniu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obsługa błędów zachowuje zasadę.",
+     "Zastosować Obsługa błędów do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Obsługa błędów?",
+     "Jak rozpoznać obsługa błędów z warunkami zapobiega niepełnemu wykonaniu?",
+     "Jaka zasadą stosuje się w Obsługa błędów?",
+     "Dlaczego Obsługa błędów jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Obsługa błędów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obsługa błędów i zrozum obsługa błędów z warunkami zapobiega niepełnemu wykonaniu.",
+     "Zidentyfikuj kluczowe kroki Obsługa błędów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l07": {
+   "pl": {
+    "title": "Bazy danych",
+    "theory": "Bazy danych oznacza baza danych przechowuje uzstructured informacje w tablicach. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Bazy danych Karol wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Bazy danych potwierdza baza danych przechowuje uzstructured informacje w tablicach. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Bazy danych.",
+     "Opisz, jak Bazy danych pojawia się w realnej sytuacji.",
+     "Pokaż baza danych przechowuje uzstructured informacje w tablicach na krótkim przykładzie.",
+     "Sprawdź, czy wynik Bazy danych zachowuje zasadę.",
+     "Zastosować Bazy danych do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Bazy danych?",
+     "Jak rozpoznać baza danych przechowuje uzstructured informacje w tablicach?",
+     "Jaka zasadą stosuje się w Bazy danych?",
+     "Dlaczego Bazy danych jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Bazy danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Bazy danych i zrozum baza danych przechowuje uzstructured informacje w tablicach.",
+     "Zidentyfikuj kluczowe kroki Bazy danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l08": {
+   "pl": {
+    "title": "Rekordy",
+    "theory": "W Rekordy obowiązuje rekord to wiersz z pól w tabeli. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Zosia aplikuje Rekordy w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Rekordy wynika rekord to wiersz z pól w tabeli. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Rekordy.",
+     "Opisz, jak Rekordy pojawia się w realnej sytuacji.",
+     "Pokaż rekord to wiersz z pól w tabeli na krótkim przykładzie.",
+     "Sprawdź, czy wynik Rekordy zachowuje zasadę.",
+     "Zastosować Rekordy do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Rekordy?",
+     "Jak rozpoznać rekord to wiersz z pól w tabeli?",
+     "Jaka zasadą stosuje się w Rekordy?",
+     "Dlaczego Rekordy jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Rekordy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Rekordy i zrozum rekord to wiersz z pól w tabeli.",
+     "Zidentyfikuj kluczowe kroki Rekordy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l09": {
+   "pl": {
+    "title": "Zapytania",
+    "theory": "Podstawowy założonek Zapytania: zapytanie wybiera, dodaje, modyfikuje i usuwa rekordy. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Zapytania z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje zapytanie wybiera, dodaje, modyfikuje i usuwa rekordy. W Zapytania na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Zapytania.",
+     "Opisz, jak Zapytania pojawia się w realnej sytuacji.",
+     "Pokaż zapytanie wybiera, dodaje, modyfikuje i usuwa rekordy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Zapytania zachowuje zasadę.",
+     "Zastosować Zapytania do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Zapytania?",
+     "Jak rozpoznać zapytanie wybiera, dodaje, modyfikuje i usuwa rekordy?",
+     "Jaka zasadą stosuje się w Zapytania?",
+     "Dlaczego Zapytania jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Zapytania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Zapytania i zrozum zapytanie wybiera, dodaje, modyfikuje i usuwa rekordy.",
+     "Zidentyfikuj kluczowe kroki Zapytania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l10": {
+   "pl": {
+    "title": "Etyka cyfrowa",
+    "theory": "Etyka cyfrowa oznacza etyka cyfrowa prowadzi do odpowiedzialnego znajomowania sieci. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Etyka cyfrowa Kasia wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Etyka cyfrowa potwierdza etyka cyfrowa prowadzi do odpowiedzialnego znajomowania sieci. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Etyka cyfrowa.",
+     "Opisz, jak Etyka cyfrowa pojawia się w realnej sytuacji.",
+     "Pokaż etyka cyfrowa prowadzi do odpowiedzialnego znajomowania sieci na krótkim przykładzie.",
+     "Sprawdź, czy wynik Etyka cyfrowa zachowuje zasadę.",
+     "Zastosować Etyka cyfrowa do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Etyka cyfrowa?",
+     "Jak rozpoznać etyka cyfrowa prowadzi do odpowiedzialnego znajomowania sieci?",
+     "Jaka zasadą stosuje się w Etyka cyfrowa?",
+     "Dlaczego Etyka cyfrowa jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Etyka cyfrowa?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Etyka cyfrowa i zrozum etyka cyfrowa prowadzi do odpowiedzialnego znajomowania sieci.",
+     "Zidentyfikuj kluczowe kroki Etyka cyfrowa i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l11": {
+   "pl": {
+    "title": "Sprawdzanie źródła",
+    "theory": "W Sprawdzanie źródła obowiązuje sprawdzamy źródła przed publikacją lub podzieleniem się. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Marek aplikuje Sprawdzanie źródła w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Sprawdzanie źródła wynika sprawdzamy źródła przed publikacją lub podzieleniem się. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Sprawdzanie źródła.",
+     "Opisz, jak Sprawdzanie źródła pojawia się w realnej sytuacji.",
+     "Pokaż sprawdzamy źródła przed publikacją lub podzieleniem się na krótkim przykładzie.",
+     "Sprawdź, czy wynik Sprawdzanie źródła zachowuje zasadę.",
+     "Zastosować Sprawdzanie źródła do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Sprawdzanie źródła?",
+     "Jak rozpoznać sprawdzamy źródła przed publikacją lub podzieleniem się?",
+     "Jaka zasadą stosuje się w Sprawdzanie źródła?",
+     "Dlaczego Sprawdzanie źródła jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Sprawdzanie źródła?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Sprawdzanie źródła i zrozum sprawdzamy źródła przed publikacją lub podzieleniem się.",
+     "Zidentyfikuj kluczowe kroki Sprawdzanie źródła i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l12": {
+   "pl": {
+    "title": "Czas w sieci",
+    "theory": "Podstawowy założonek Czas w sieci: zarządzamy czasem w sieci, by chronić zdrowie i koncentrację. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Czas w sieci z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje zarządzamy czasem w sieci, by chronić zdrowie i koncentrację. W Czas w sieci na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Czas w sieci.",
+     "Opisz, jak Czas w sieci pojawia się w realnej sytuacji.",
+     "Pokaż zarządzamy czasem w sieci, by chronić zdrowie i koncentrację na krótkim przykładzie.",
+     "Sprawdź, czy wynik Czas w sieci zachowuje zasadę.",
+     "Zastosować Czas w sieci do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Czas w sieci?",
+     "Jak rozpoznać zarządzamy czasem w sieci, by chronić zdrowie i koncentrację?",
+     "Jaka zasadą stosuje się w Czas w sieci?",
+     "Dlaczego Czas w sieci jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Czas w sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Czas w sieci i zrozum zarządzamy czasem w sieci, by chronić zdrowie i koncentrację.",
+     "Zidentyfikuj kluczowe kroki Czas w sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l13": {
+   "pl": {
+    "title": "Jednostki danych",
+    "theory": "Jednostki danych oznacza dane mierzy się w bitach, bajtach i innych jednostках binarnych. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Piotr aplikuje Jednostki danych w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Jednostki danych wynika dane mierzy się w bitach, bajtach i innych jednostках binarnych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Jednostki danych.",
+     "Opisz, jak Jednostki danych pojawia się w realnej sytuacji.",
+     "Pokaż dane mierzy się w bitach, bajtach i innych jednostках binarnych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Jednostki danych zachowuje zasadę.",
+     "Zastosować Jednostki danych do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Jednostki danych?",
+     "Jak rozpoznać dane mierzy się w bitach, bajtach i innych jednostках binarnych?",
+     "Jaka zasadą stosuje się w Jednostki danych?",
+     "Dlaczego Jednostki danych jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Jednostki danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Jednostki danych i zrozum dane mierzy się w bitach, bajtach i innych jednostках binarnych.",
+     "Zidentyfikuj kluczowe kroki Jednostki danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l14": {
+   "pl": {
+    "title": "Konwersja danych",
+    "theory": "W Konwersja danych obowiązuje dane konwertuje się między typami i formatami dla prawidłowego użycia. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Konwersja danych z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dane konwertuje się między typami i formatami dla prawidłowego użycia. W Konwersja danych na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Konwersja danych.",
+     "Opisz, jak Konwersja danych pojawia się w realnej sytuacji.",
+     "Pokaż dane konwertuje się między typami i formatami dla prawidłowego użycia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Konwersja danych zachowuje zasadę.",
+     "Zastosować Konwersja danych do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Konwersja danych?",
+     "Jak rozpoznać dane konwertuje się między typami i formatami dla prawidłowego użycia?",
+     "Jaka zasadą stosuje się w Konwersja danych?",
+     "Dlaczego Konwersja danych jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Konwersja danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Konwersja danych i zrozum dane konwertuje się między typami i formatami dla prawidłowego użycia.",
+     "Zidentyfikuj kluczowe kroki Konwersja danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l15": {
+   "pl": {
+    "title": "Interfejs użytkownika",
+    "theory": "Podstawowy założonek Interfejs użytkownika: interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Interfejs użytkownika Karol wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Interfejs użytkownika potwierdza interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Interfejs użytkownika.",
+     "Opisz, jak Interfejs użytkownika pojawia się w realnej sytuacji.",
+     "Pokaż interfejs pozwala na interakcję z programem przez elementy wizualne na krótkim przykładzie.",
+     "Sprawdź, czy wynik Interfejs użytkownika zachowuje zasadę.",
+     "Zastosować Interfejs użytkownika do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Interfejs użytkownika?",
+     "Jak rozpoznać interfejs pozwala na interakcję z programem przez elementy wizualne?",
+     "Jaka zasadą stosuje się w Interfejs użytkownika?",
+     "Dlaczego Interfejs użytkownika jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Interfejs użytkownika?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Interfejs użytkownika i zrozum interfejs pozwala na interakcję z programem przez elementy wizualne.",
+     "Zidentyfikuj kluczowe kroki Interfejs użytkownika i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l16": {
+   "pl": {
+    "title": "Menu i polecenia",
+    "theory": "Menu i polecenia oznacza menu i polecenia pozwalają na dostęp do funkcji programu. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Zosia aplikuje Menu i polecenia w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Menu i polecenia wynika menu i polecenia pozwalają na dostęp do funkcji programu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Menu i polecenia.",
+     "Opisz, jak Menu i polecenia pojawia się w realnej sytuacji.",
+     "Pokaż menu i polecenia pozwalają na dostęp do funkcji programu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Menu i polecenia zachowuje zasadę.",
+     "Zastosować Menu i polecenia do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Menu i polecenia?",
+     "Jak rozpoznać menu i polecenia pozwalają na dostęp do funkcji programu?",
+     "Jaka zasadą stosuje się w Menu i polecenia?",
+     "Dlaczego Menu i polecenia jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Menu i polecenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Menu i polecenia i zrozum menu i polecenia pozwalają na dostęp do funkcji programu.",
+     "Zidentyfikuj kluczowe kroki Menu i polecenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l17": {
+   "pl": {
+    "title": "Wyszukiwanie w tekście",
+    "theory": "W Wyszukiwanie w tekście obowiązuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Wyszukiwanie w tekście z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. W Wyszukiwanie w tekście na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wyszukiwanie w tekście.",
+     "Opisz, jak Wyszukiwanie w tekście pojawia się w realnej sytuacji.",
+     "Pokaż wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wyszukiwanie w tekście zachowuje zasadę.",
+     "Zastosować Wyszukiwanie w tekście do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Wyszukiwanie w tekście?",
+     "Jak rozpoznać wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów?",
+     "Jaka zasadą stosuje się w Wyszukiwanie w tekście?",
+     "Dlaczego Wyszukiwanie w tekście jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Wyszukiwanie w tekście?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wyszukiwanie w tekście i zrozum wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów.",
+     "Zidentyfikuj kluczowe kroki Wyszukiwanie w tekście i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l18": {
+   "pl": {
+    "title": "Tablice i obliczenia",
+    "theory": "Podstawowy założonek Tablice i obliczenia: tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Tablice i obliczenia Kasia wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Tablice i obliczenia potwierdza tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice i obliczenia.",
+     "Opisz, jak Tablice i obliczenia pojawia się w realnej sytuacji.",
+     "Pokaż tablice zawierają dane w komórkach, w których wykonuje się obliczenia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice i obliczenia zachowuje zasadę.",
+     "Zastosować Tablice i obliczenia do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Tablice i obliczenia?",
+     "Jak rozpoznać tablice zawierają dane w komórkach, w których wykonuje się obliczenia?",
+     "Jaka zasadą stosuje się w Tablice i obliczenia?",
+     "Dlaczego Tablice i obliczenia jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Tablice i obliczenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice i obliczenia i zrozum tablice zawierają dane w komórkach, w których wykonuje się obliczenia.",
+     "Zidentyfikuj kluczowe kroki Tablice i obliczenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l19": {
+   "pl": {
+    "title": "Wykresy i diagramy",
+    "theory": "Wykresy i diagramy oznacza wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Marek aplikuje Wykresy i diagramy w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Wykresy i diagramy wynika wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wykresy i diagramy.",
+     "Opisz, jak Wykresy i diagramy pojawia się w realnej sytuacji.",
+     "Pokaż wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wykresy i diagramy zachowuje zasadę.",
+     "Zastosować Wykresy i diagramy do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Wykresy i diagramy?",
+     "Jak rozpoznać wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej?",
+     "Jaka zasadą stosuje się w Wykresy i diagramy?",
+     "Dlaczego Wykresy i diagramy jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Wykresy i diagramy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wykresy i diagramy i zrozum wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej.",
+     "Zidentyfikuj kluczowe kroki Wykresy i diagramy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l20": {
+   "pl": {
+    "title": "Filtry i sortowanie",
+    "theory": "W Filtry i sortowanie obowiązuje filtry i sortowanie pomagają uporządkować dane do analizy. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Filtry i sortowanie z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje filtry i sortowanie pomagają uporządkować dane do analizy. W Filtry i sortowanie na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Filtry i sortowanie.",
+     "Opisz, jak Filtry i sortowanie pojawia się w realnej sytuacji.",
+     "Pokaż filtry i sortowanie pomagają uporządkować dane do analizy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Filtry i sortowanie zachowuje zasadę.",
+     "Zastosować Filtry i sortowanie do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Filtry i sortowanie?",
+     "Jak rozpoznać filtry i sortowanie pomagają uporządkować dane do analizy?",
+     "Jaka zasadą stosuje się w Filtry i sortowanie?",
+     "Dlaczego Filtry i sortowanie jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Filtry i sortowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Filtry i sortowanie i zrozum filtry i sortowanie pomagają uporządkować dane do analizy.",
+     "Zidentyfikuj kluczowe kroki Filtry i sortowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l21": {
+   "pl": {
+    "title": "Bezpieczeństwo komputerów",
+    "theory": "Podstawowy założonek Bezpieczeństwo komputerów: komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Bezpieczeństwo komputerów Piotr wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Bezpieczeństwo komputerów potwierdza komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Bezpieczeństwo komputerów.",
+     "Opisz, jak Bezpieczeństwo komputerów pojawia się w realnej sytuacji.",
+     "Pokaż komputery chronią się przed wirusami i nieuprawnionym dostępem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Bezpieczeństwo komputerów zachowuje zasadę.",
+     "Zastosować Bezpieczeństwo komputerów do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Bezpieczeństwo komputerów?",
+     "Jak rozpoznać komputery chronią się przed wirusami i nieuprawnionym dostępem?",
+     "Jaka zasadą stosuje się w Bezpieczeństwo komputerów?",
+     "Dlaczego Bezpieczeństwo komputerów jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Bezpieczeństwo komputerów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Bezpieczeństwo komputerów i zrozum komputery chronią się przed wirusami i nieuprawnionym dostępem.",
+     "Zidentyfikuj kluczowe kroki Bezpieczeństwo komputerów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l22": {
+   "pl": {
+    "title": "Aktualizacje oprogramowania",
+    "theory": "Aktualizacje oprogramowania oznacza aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Na poziomie 7 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Maja aplikuje Aktualizacje oprogramowania w prostych sytuacji 7: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Aktualizacje oprogramowania wynika aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Aktualizacje oprogramowania.",
+     "Opisz, jak Aktualizacje oprogramowania pojawia się w realnej sytuacji.",
+     "Pokaż aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania na krótkim przykładzie.",
+     "Sprawdź, czy wynik Aktualizacje oprogramowania zachowuje zasadę.",
+     "Zastosować Aktualizacje oprogramowania do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Aktualizacje oprogramowania?",
+     "Jak rozpoznać aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania?",
+     "Jaka zasadą stosuje się w Aktualizacje oprogramowania?",
+     "Dlaczego Aktualizacje oprogramowania jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Aktualizacje oprogramowania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Aktualizacje oprogramowania i zrozum aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania.",
+     "Zidentyfikuj kluczowe kroki Aktualizacje oprogramowania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l23": {
+   "pl": {
+    "title": "Kopie zapasowe i przywrócenie",
+    "theory": "W Kopie zapasowe i przywrócenie obowiązuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. Poziom 7 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Karol bierze konkretny przykład Kopie zapasowe i przywrócenie z programu nauczania 7 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. W Kopie zapasowe i przywrócenie na poziomie 7 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kopie zapasowe i przywrócenie.",
+     "Opisz, jak Kopie zapasowe i przywrócenie pojawia się w realnej sytuacji.",
+     "Pokaż kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kopie zapasowe i przywrócenie zachowuje zasadę.",
+     "Zastosować Kopie zapasowe i przywrócenie do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Kopie zapasowe i przywrócenie?",
+     "Jak rozpoznać kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby?",
+     "Jaka zasadą stosuje się w Kopie zapasowe i przywrócenie?",
+     "Dlaczego Kopie zapasowe i przywrócenie jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Kopie zapasowe i przywrócenie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kopie zapasowe i przywrócenie i zrozum kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby.",
+     "Zidentyfikuj kluczowe kroki Kopie zapasowe i przywrócenie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-7-l24": {
+   "pl": {
+    "title": "Obliczenia w sieci",
+    "theory": "Podstawowy założonek Obliczenia w sieci: obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 7 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Obliczenia w sieci Zosia wybiera realny przykład z 7 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Obliczenia w sieci potwierdza obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 7 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obliczenia w sieci.",
+     "Opisz, jak Obliczenia w sieci pojawia się w realnej sytuacji.",
+     "Pokaż obliczenia rozproszone rozkładają zadania na wiele komputerów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obliczenia w sieci zachowuje zasadę.",
+     "Zastosować Obliczenia w sieci do innego przypadku 7."
+    ],
+    "test": [
+     "Co znaczy Obliczenia w sieci?",
+     "Jak rozpoznać obliczenia rozproszone rozkładają zadania na wiele komputerów?",
+     "Jaka zasadą stosuje się w Obliczenia w sieci?",
+     "Dlaczego Obliczenia w sieci jest ważne na poziomie 7?",
+     "Jakiego błędu unikamy w Obliczenia w sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obliczenia w sieci i zrozum obliczenia rozproszone rozkładają zadania na wiele komputerów.",
+     "Zidentyfikuj kluczowe kroki Obliczenia w sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  }
+ }
+}

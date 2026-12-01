@@ -32,7 +32,13 @@ for(const e of EXAM_SPECS){
 assert.ok(examByCountry('RO').some(x=>x.id==='en8'&&x.grades.includes('8')));
 assert.ok(examByCountry('RO').some(x=>x.id==='bac'));
 const countries=EXAM_COUNTRY_CODES.filter(code=>examByCountry(code).length);
-assert.equal(countries.length,13);
+assert.equal(countries.length,14);
+const mdExams=examByCountry('MD');
+assert.ok(mdExams.some(x=>x.id==='en9'&&x.grades.includes('9')),'MD national graduation exam, Grade 9');
+assert.ok(mdExams.some(x=>x.id==='bac12'&&x.grades.includes('12')),'MD baccalaureate, Grade 12');
+assert.ok(mdExams.some(x=>x.id==='university'),'MD university admission entry');
+assert.ok(mdExams.filter(x=>x.id!=='university').every(x=>x.source.includes('ance.gov.md')),
+ 'MD school exam programmes cite ANEE');
 for(const code of countries){const admission=examByCountry(code).find(x=>x.id==='university');assert.ok(admission&&admission.universityAdmission&&admission.advisory&&!admission.requiresInstitution&&!admission.requiresProgramme,'University field flow must not require institution and faculty: '+code);assert.ok(admission.grades.includes('Universitate'))}
 assert.ok(examByCountry('RO').find(x=>x.id==='university').source.includes('edu.ro'));
 assert.ok(UNIVERSITY_DOMAINS.length>=10);
@@ -92,6 +98,14 @@ const reading=EXAM_LOCAL_BANK.romanian.filter(x=>x.id.startsWith('romanian-readi
 const writing=EXAM_LOCAL_BANK.romanian.filter(x=>x.id.startsWith('romanian-writing-'));
 const vocabulary=EXAM_LOCAL_BANK.romanian.filter(x=>x.id.startsWith('romanian-vocabulary-'));
 assert.equal(reading.length,5);assert.ok(reading[0].passage.length>200);assert.equal(writing.length,5);assert.equal(vocabulary.length,5);
+// Italy esame-primo: the italian subject is the native-language exam lane, so
+// the bank must be original esame-primo content in Italian, not the generic
+// foreign-language vocabulary items other countries share.
+const italianBank=EXAM_LOCAL_BANK.italian;
+assert.ok(italianBank.length>=20,'IT esame-primo needs a native-language practice pool');
+assert.ok(italianBank.every(q=>q.id.startsWith('italian-esame-primo-')),'Italian bank ids mark the esame-primo lane');
+assert.ok(italianBank.every(q=>!/[ăîâșț]/.test(q.prompt)),'Italian bank questions must be written in Italian');
+assert.ok(italianBank.some(q=>/concordanza|narratore|argomentativ/.test(q.prompt)),'Italian bank covers esame-primo grammar, narrative and writing competences');
 const onceWrong=reading.map((q,i)=>i===2?(q.correct+1)%q.choices.length:q.correct);
 assert.deepEqual(examTrainingScore(reading,onceWrong),{correct:4,total:5,percent:80,kind:'practice-only'},'One wrong answer out of five MUST be 80%, not 60%');
 
@@ -124,7 +138,7 @@ assert.match(EXAM_UI_SCRIPT,/Capitol de recapitulare/,'AI prompt scoped to selec
 assert.match(EXAM_UI_SCRIPT,/controller\.signal/,'Abort support');
 assert.match(EXAM_UI_SCRIPT,/function examDictate/,'Dictation');
 assert.match(EXAM_UI_SCRIPT,/const read=examBtn/,'Reading toggle');
-assert.match(EXAM_UI_SCRIPT,/ro:'Universitate',en:'University',icon:'🎓'/,'Direct university entrance card');
+assert.match(EXAM_UI_SCRIPT,/ro:'Admitere la universitate',en:'University admission',icon:'🎓'/,'Direct university entrance card');
 assert.match(EXAM_UI_SCRIPT,/function examOpen\(stage\)/,'University navigation');
 assert.match(EXAM_UI_SCRIPT,/if\(stage==='universityDomains'\)/,'Field chooser before subject');
 assert.doesNotMatch(EXAM_UI_SCRIPT,/addField\('institution'/,'No mandatory institution field');

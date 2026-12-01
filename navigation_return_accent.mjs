@@ -147,17 +147,17 @@ button.pocket-nav-return:focus-visible{outline:3px solid #ffd6e0!important;outli
 }
 #view-module.learning-active .module-actions-row.pocket-inline-nav > .pocket-inline-back,
 #view-module.my-documents-active .module-actions-row.pocket-docs-nav > .pocket-docs-back{
- margin-left:auto!important;flex:0 0 min(45%,240px)!important;
+ margin-right:auto!important;flex:0 0 min(45%,240px)!important;
  width:min(45%,240px)!important;max-width:240px!important;
 }
 #view-module.learning-active .education-toolbar button.pocket-nav-return{
- margin-left:auto!important;
+ margin-right:auto!important;
 }
 .education-paged-dialog .education-theory-head > button.pocket-nav-return{
- order:99!important;margin-left:auto!important;
+ order:-1!important;margin-right:auto!important;
 }
 #moduleQuickLayer .module-quick-header button.pocket-nav-return{
- order:99!important;margin-left:auto!important;
+ order:-1!important;margin-right:auto!important;
 }
 /* When a draggable scrollbar is already drawn, the native WebView bar
    must be invisible. This does NOT disable swiping, scrolling, or keyboard. */

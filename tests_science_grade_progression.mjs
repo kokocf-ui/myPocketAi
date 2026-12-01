@@ -16,6 +16,7 @@ import {EDUCATION_SCHOOL_YEARS} from './education_school_paths.mjs';
 import {SCIENCE_RO_LOWER_TOPICS,scienceSchoolTopicLessons,scienceRoAnnualCoverage} from './science_ro_course_plan.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
+import {biologyCountryStageInfo} from './biology_country_alignment.mjs';
 import {THEORY_ENTRIES} from './education_theory.mjs';
 
 const tables={physics:PHYSICS_TOPICS,chemistry:CHEMISTRY_TOPICS,
@@ -55,7 +56,7 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
       facts.exercise!==facts.answer,
       'Not just a lesson title: '+country+'/'+year.id+'/'+subject+'/'+topic.id+' lengths '+[facts.explanation.length,facts.workedExample.length,facts.exercise.length,facts.answer.length].join('/'));
      assert.ok(english.explanation.length>=260&&english.workedExample.length>=35,
-      'English version must contain independently authored substantive content');
+      'Shared source must remain substantive for translation');
      const p=years.findIndex(x=>x.id===year.id);
      const output=scienceGradeLessonFrame({subject,stage:'lower',grade:year.id,
       topic:topic.id,chapter:topic.ro,language:'ro',gradePosition:p});
@@ -67,7 +68,8 @@ for(const country of EDUCATION_EUROPE_COUNTRIES){
       'Reader must expose the selected lesson content, not generic boilerplate');
      assert.ok(translated.includes(english.workedExample)&&translated.includes(english.answer));
      assert.doesNotMatch(output,/programă obligatorie a țării|calificare oficială/);
-     assert.notEqual(facts.explanation,english.explanation,'English must not be raw Romanian');
+     assert.deepEqual(english,facts,'No prewritten translated duplicate; shared reader owns translation');
+     assert.equal(facts.sourceLanguage,'ro');
     }
     if(schoolStage==='upper')for(const topic of plan.topics){
      const enGuide=SCIENCE_GUIDES_EN[subject]?.[topic.id];
@@ -264,6 +266,51 @@ assert.equal(rendered.children.length,2,'Upper English chapter remains one autho
 rendered.children[1].onclick();
 assert.ok(opened.at(-1).body.includes(SCIENCE_GUIDES_EN.chemistry.atomic[0]),
  'Upper secondary remains connected to its chapter reference');
+
+// Sciences verification round 28.11.2026: Moldova and France sequences are now
+// extracted from the official curricula, not invented progressions.
+// Moldova physics VI-IX follows the MECC order 906/2019 curriculum units.
+const mdYears=[{id:'6'},{id:'7'},{id:'8'},{id:'9'}];
+const md6=physicsCountryGradePlan({country:'MD',stage:'lower',grade:'6',years:mdYears});
+assert.ok(md6.topics.includes('measurement')&&md6.topics.includes('heat')&&md6.topics.includes('optics'),
+ 'MD 6 follows the verified unit list: Introducere/Măsurări/Mecanice/Termice/Electrice/Optice');
+const md7=physicsCountryGradePlan({country:'MD',stage:'lower',grade:'7',years:mdYears});
+assert.ok(md7.topics.includes('kinematics')&&md7.topics.includes('dynamics')&&md7.topics.includes('fluids'),
+ 'MD 7 follows Mişcarea/Interacţiuni/hidrostatică (Pascal, Arhimede)/energie mecanică');
+const md9=physicsCountryGradePlan({country:'MD',stage:'lower',grade:'9',years:mdYears});
+assert.ok(md9.topics.includes('optics')&&md9.topics.includes('electromagnetism'),
+ 'MD 9 follows Fenomene optice + Interacţiuni prin câmpuri (curriculum IX)');
+// Moldova chemistry VII-IX follows the verified curriculum axes.
+const mdCh7=chemistryCountryGradePlan({country:'MD',stage:'lower',grade:'7',years:mdYears});
+assert.ok(mdCh7.source.includes('chimie_gimnaziu_ro.pdf'),'MD chemistry cites the MECC 906/2019 curriculum');
+assert.ok(mdCh7.topics.includes('fundamentals'),'MD 7 axis: mediu-materie-substanţe-amestecuri-apă-aer');
+const mdCh9=chemistryCountryGradePlan({country:'MD',stage:'lower',grade:'9',years:mdYears});
+assert.ok(mdCh9.topics.includes('periodic'),'MD 9 axis: Legea Periodicităţii/Sistemul Periodic');
+const mdBio=biologyCountryStageInfo({country:'MD',stage:'lower',grade:'8',years:mdYears});
+assert.equal(mdBio.kind,'separate','MD Biology VI-IX is a separate discipline per the MECC curriculum');
+assert.ok(mdBio.source.includes('biologie_gimnaziu_ro.pdf'),'MD biology cites the verified curriculum');
+// France lycée: BO spécial n°8 du 25 juillet 2019 verified themes per year.
+const frYears=[{id:'2nde'},{id:'1re'},{id:'terminale'}];
+const frPh1=physicsCountryGradePlan({country:'FR',stage:'upper',grade:'1re',years:frYears});
+assert.ok(frPh1.source.includes('1e_Physique-chimie'),'FR 1re physics cites the BO spécial n°8 programme');
+assert.ok(frPh1.topics.includes('dynamics')&&frPh1.topics.includes('waves'),
+ 'FR 1re keeps the official themes Mouvement et interactions / Ondes et signaux');
+assert.equal(frPh1.verifiedAnnual,false,'Theme framework is official; lesson order stays teacher-decided (honest mark)');
+const frPhT=physicsCountryGradePlan({country:'FR',stage:'upper',grade:'terminale',years:frYears});
+assert.ok(frPhT.topics.includes('electromagnetism')&&frPhT.topics.includes('thermodynamics'),
+ 'FR terminale keeps the official physique themes');
+const frCh2=chemistryCountryGradePlan({country:'FR',stage:'upper',grade:'2nde',years:frYears});
+assert.ok(frCh2.topics.includes('fundamentals')&&frCh2.topics.includes('bonding'),
+ 'FR 2nde chemistry keeps Constitution et transformations de la matière');
+assert.ok(frCh2.note.includes('BO spécial n°8'),'FR upper chemistry notes the official BO source');
+const frChT=chemistryCountryGradePlan({country:'FR',stage:'upper',grade:'terminale',years:frYears});
+assert.ok(frChT.source.includes('spe249_annexe'),'FR terminale chemistry cites the BO annex');
+// France collège PC stays honest: cycle programmes, order school-decided.
+const frPh3=physicsCountryGradePlan({country:'FR',stage:'lower',grade:'3e',years:[{id:'5e'},{id:'4e'},{id:'3e'}]});
+assert.equal(frPh3.status,'mixed-physics-chemistry','FR 3e physics-chimie remains the combined cycle-4 subject');
+const frBio=biologyCountryStageInfo({country:'FR',stage:'lower',grade:'3e',years:[{id:'6e'},{id:'5e'},{id:'4e'},{id:'3e'}]});
+assert.ok(frBio.note.includes('BOEN n°31'),'FR SVT note cites the cycle-4 programme');
+assert.ok(frBio.note.includes('BO spécial n°8'),'FR SVT note cites the verified lycée themes');
 
 console.log('PASS 50 European jurisdictions: '+checked+' science grade routes; '+
  gradeVariations+' grade-varied plans, '+frontendRoutes+' visible Android year routes, '+advisoryStages+' fallback school stages, school-stage lessons and frontend syntax');

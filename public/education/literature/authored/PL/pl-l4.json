@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "medium",
+ "grade": "L4",
+ "sourceLanguage": "pl",
+ "source": "https://bip.cke.gov.pl/attachments/download/10091",
+ "sourceTitle": "Informator CKE o egzaminie maturalnym z języka polskiego (poziom podstawowy) oraz podstawa programowa szkół ponadpodstawowych (Dz.U. 2018 poz. 469)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Oryginalne testy · Polska · przygotowanie do egzaminu",
+  "Uczymy się",
+  "Oryginalny przykład",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdź się",
+  "Oryginalne ćwiczenia — nie oficjalna ocena ani tekst podręcznika. Czytaj z dorosłym, jeśli trzeba.",
+  "Jeśli nie zrozumiałeś: własnymi słowami, krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "chapters": {
+  "eu-year-pl-medium-l4-parcurs": {
+   "pl": {
+    "title": "Przebieg matury z języka polskiego (poziom podstawowy)",
+    "theory": "Matura z języka polskiego na poziomie podstawowym składa się z części ustnej i części pisemnej: część pisemna zawiera test «Język polski w użyciu» oraz wypracowanie z odwołaniem do lektur obowiązkowych. Wymagania pochodzą z podstawy programowej dla szkół ponadpodstawowych w czterech obszarach: kształcenie literackie i kulturowe, kształcenie językowe, tworzenie wypowiedzi, samokształcenie.",
+    "sample": "Przykładowy przebieg: lektura polecenia i testu (30 minut), test z języka w użyciu (25 minut), plan wypracowania z tezą i argumentami (20 minut), redagowanie wypracowania (70 minut), kontrola językowa i lektorów (15 minut).",
+    "worked": "Krok 1: przeczytaj polecenie dwa razy. Krok 2: w teście odpowiadaj na podstawie podanych tekstów. Krok 3: wybierz lekturę, którą znasz i która pasuje do tematu. Krok 4: zapisz tezę i argumenty na brudniku. Krok 5: sprawdź ortografię, interpunkcję i odniesienia do lektury.",
+    "exercises": [
+     "Zapisz własny przebieg części pisemnej z podziałem na minuty.",
+     "Wyjaśnij różnicę między częścią ustną a pisemną.",
+     "Przygotuj listę kontrolną: ortografia, interpunkcja, odniesienia do lektury.",
+     "Wybierz temat wypracowania i zapisz trzy lektury, które pasują.",
+     "Wyjaśnij koledze, co sprawdza test «Język polski w użyciu»."
+    ],
+    "test": [
+     "Z jakich części składa się matura z polskiego?",
+     "Jakie obszary podstawy programowej sprawdza egzamin?",
+     "Jak wybrać lekturę do wypracowania?",
+     "Po co plan na brudniku?",
+     "Ile czasu zostawić na kontrolę?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykładowy przebieg, potem dopasuj timpy.",
+     "Ćwicz najpierw jeden element: test albo wypracowanie.",
+     "Porównaj swój przebieg z przykładem i skoryguj plan."
+    ],
+    "answers": [
+     "Z części ustnej i części pisemnej (test + wypracowanie z lekturą).",
+     "Kształcenie literackie i kulturowe, językowe, tworzenie wypowiedzi, samokształcenie.",
+     "W temacie, który znasz najlepiej i który pasuje do argumentów.",
+     "Organizuje tezę i argumenty przed redagowaniem.",
+     "Około kwadransu: język, interpunkcja, odniesienia."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-intelegere": {
+   "pl": {
+    "title": "Odbiór tekstów kultury",
+    "theory": "Maturalna część testowa sprawdza odbiór różnych tekstów kultury: literackich, publicystycznych, ikonicznych. Rozróżnienie to relacjonowanie (co tekst mówi) od interpretacji (co znaczy); każda odpowiedź w teście opiera się na materiale podanym w zadaniu.",
+    "sample": "Przykład: metafora «miasto jako organizm w gorączce» w tekście publicystycznym: relacjonowanie — autor porównuje miasto do organizmu; interpretacja — obraz sugeruje, że problemy miasta przenikają się i rosną razem.",
+    "worked": "Pytanie: «Co sugeruje metafora w tekście?» Odpowiedź rozwinięta: metafora łączy dwie porządki (fizjologię i życie miasta), więc czytelnik widzi problemy jako powiązane i rosnące razem; interpretacja opiera się na materiale podanym w zadaniu, nie na wiedzy ogólnej.",
+    "exercises": [
+     "Rozróżnij w dwóch tekstach relacjonowanie i interpretację.",
+     "Wyznacz tezę i argumenty tekstu publicystycznego.",
+     "Zinterpretuj jeden obraz poetycki z podanego tekstu.",
+     "Odpowiedz na zadanie testowe, wskazując fragment, który uzasadnia wybór.",
+     "Porównaj sposób prowadzenia tematu w dwóch tekstach kultury."
+    ],
+    "test": [
+     "Czym różni się relacjonowanie od interpretacji?",
+     "Jak wyznaczyć tezę tekstu?",
+     "Na czym opiera się odpowiedź testowa?",
+     "Jak interpretować obraz poetycki?",
+     "Co porównują teksty kultury?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: oddziel relacjonowanie od odczytania.",
+     "W teście zawsze wracaj do podanego materiału przed wyborem.",
+     "Porównaj swoją odpowiedź z przykładem i sprawdź podstawę."
+    ],
+    "answers": [
+     "Relacjonowanie powtarza treść; interpretacja wyjaśnia sens.",
+     "W pierwszym akapicie lub po formule sygnalizującej stanowisko.",
+     "Na materiale podanym w zadaniu, nie na wiedzy ogólnej.",
+     "Przez związek obrazu z tematem i kontekstem wiersza.",
+     "Sposób prowadzenia tematu, środków i adresata."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-narativ": {
+   "pl": {
+    "title": "Narracja i kompozycja utworu",
+    "theory": "Analiza narracyjna na maturze obejmuje narratora i punkt widzenia, porządek zdarzeń (anachronie, elipsy) i kompozycję całości. Obserwacja zawsze prowadzi do wniosku o sensie utworu, nie kończy się na nazwaniu.",
+    "sample": "Przykład: narracja pierwszoosobowa, która zaczyna się od zakończenia (prolepsja): czytelnik od początku zna wynik, więc napięcie przenosi się z «co się stanie» na «dlaczego».",
+    "worked": "Pytanie: «Jaki efekt daje prolepsja?» Odpowiedź rozwinięta: zapowiedź zakończenia odczytuje czytelnika z pytania o wynik; napięcie przenosi się na przyczyny i odpowiedzialność bohatera; kompozycja sama w sobie interpretuje zdarzenia. Odpowiedź łączy środek z wnioskiem.",
+    "exercises": [
+     "Ustal narratora i punkt widzenia fragmentu.",
+     "Porównaj kolejność zdarzeń i kolejność narracji w utworze.",
+     "Zinterpretuj konflikt centralny podanego tekstu.",
+     "Połącz dwie obserwacje kompozycyjne z wnioskiem o sensie.",
+     "Przepisz fragment z inną narracją i porównaj efekty."
+    ],
+    "test": [
+     "Co to jest prolepsja?",
+     "Jak analizować punkt widzenia?",
+     "Jak interpretować konflikt?",
+     "Co łączy obserwację z wnioskiem?",
+     "Jak cytować fragment prozy?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: najpierw narrator i porządek zdarzeń.",
+     "Narysuj porządek zdarzeń przed interpretacją motywów.",
+     "Porównaj odpowiedź z przykładem i dodaj związek z sensem."
+    ],
+    "answers": [
+     "Zapowiedź przyszłych zdarzeń; przenosi napięcie na przyczyny.",
+     "Przez zaimki i zakres wiedzy, jaką narrator udostępnia.",
+     "Przez sprzeczne interesy postaci i stawkę konfliktu.",
+     "Sekwencja: obserwacja → wyjaśnienie → efekt na sens.",
+     "Krótkimi, dokładnymi cytatami w cudzysłowie."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-poezie": {
+   "pl": {
+    "title": "Analiza wiersza",
+    "theory": "Maturalna analiza wiersza obserwuje formę (wers, strofa, rym), obrazy i środki stylistyczne, rytm i dźwięki, a potem łączy je z tematem i przesłaniem. Każde stwierdzenie poparte cytatem; ogólniki bez cytatu nie są argumentem.",
+    "sample": "Przykład: powracający w każdej strofie motyw «korzenia»: obserwacja — motyw; wyjaśnienie — związek z pochodzeniem i tożsamością; efekt — przesłanie ciągłości staje się centralne.",
+    "worked": "Pytanie: «Skomentuj motyw przewodni wiersza.» Odpowiedź rozwinięta: motyw powraca w każdej strofie (obserwacja, z cytatem); buduje tożsamość jako związek nie do zerwania (wyjaśnienie); czytelnik czuje w finale przesłanie ciągłości (efekt). Odpowiedź idzie po sekwencji i cytuje na każdym kroku.",
+    "exercises": [
+     "Skomentuj motyw przewodni wiersza z cytatem w każdej strofie.",
+     "Przeanalizuj rym i rytm strofy oraz ich efekt.",
+     "Wyjaśnij rozwiniętą metaforę z podanego wiersza.",
+     "Porównaj dwa wiersze o tym samym temacie: forma i przesłanie.",
+     "Policz sylaby czterech wersów i zinterpretuj rytm."
+    ],
+    "test": [
+     "Co to jest motyw literacki?",
+     "Jak komentować motyw?",
+     "Co wnosi rym?",
+     "Jak porównać dwa wiersze?",
+     "Dlaczego cytujemy wersy?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: ustal motyw i jego strofy.",
+     "Analizuj strofę po strofie, z cytatem, potem buduj wniosek.",
+     "Porównaj swoją sekwencję z przykładem i dodaj cytowanie."
+    ],
+    "answers": [
+     "Obraz centralny, który powraca i organizuje sens utworu.",
+     "Z cytatem w strofie: obserwacja, wyjaśnienie, efekt.",
+     "Akcentuje i zamyka sensy wersów.",
+     "Przez formę, ton i prowadzenie wspólnego tematu.",
+     "Bo analiza dowodzi się z tekstu, nie z wrażeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-dialog": {
+   "pl": {
+    "title": "Dramat: konwencje i konflikt",
+    "theory": "W tekście dramatycznym rozpoznajesz konwencje (akty, sceny, didaskalia), podwójną adresację kwestii (postaciom i widzowi), konflikt i rejestry. Analiza pokazuje, jak słowa i didaskalia budują napięcie, które rozegra się na scenie.",
+    "sample": "Przykład: scena, w której postać kłamie, a widz, ostrzeżony wcześniejszą kwestią, zna prawdę: ironia dramatyczna rodzi napięcie z tej różnicy wiedzy.",
+    "worked": "Pytanie: «Jaki efekt ma ironia dramatyczna?» Odpowiedź rozwinięta: widz wie więcej niż oszukiwana postać; każda podwójna kwestia staje się groźna dla czytelnika, który widzi to, czego postać nie widzi. Odpowiedź łączy kwestię, wiedzę widza i efekt.",
+    "exercises": [
+     "Rozpoznaj podwójną adresację kwestii w podanej scenie.",
+     "Zaklasyfikuj scenę do rejestru (komedia, tragizm) z dowodami.",
+     "Przeanalizuj konflikt sceny: kto, dlaczego, o jaką stawkę.",
+     "Napisz mini-scenę, w której tylko widz zna sekret.",
+     "Porównaj kwestię czytaną z jej efektem odegranym."
+    ],
+    "test": [
+     "Co to są didaskalia?",
+     "Co to jest podwójna adresacja?",
+     "Jak rozpoznać rejest tragizmu?",
+     "O jaką stawkę gra konflikt?",
+     "Dlaczego cytujemy didaskalia?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: oddziel, co słyszą postacie, a co widz.",
+     "Weź krótką scenę: najpierw kto co wie.",
+     "Porównaj odpowiedź z przykładem i dodaj efekt na widza."
+    ],
+    "answers": [
+     "Notatki reżyserskie: ruch, dekoracja, ton sceny.",
+     "Postać mówi jednocześnie do postaci i do widza.",
+     "Przez stawkę, losy postaci i rozstrzygnięcie.",
+     "Sprzeczne interesy postaci, widoczne dla widza.",
+     "Bo orientują grę i należą do analizy tekstu."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-vocabular": {
+   "pl": {
+    "title": "Język: style, wartości, spójniki",
+    "theory": "Analiza językowa na maturze obejmuje style, wartości czasów i trybów, modalizację (wskaźniki oceny) i spójniki logiczne. Odpowiedź cytuje i wyjaśnia wartość w kontekście, nie regułę z podręcznika.",
+    "sample": "Przykład: «zapewne przyszedł» — «zapewne» osłabia pewność stwierdzenia; czas przeszły lokalizuje zdarzenie względem momentu narracji.",
+    "worked": "Pytanie: «Przeanalizuj wartość czasu.» Odpowiedź rozwinięta: zaprzeszły («przyszedł» w konstrukcji zaprzeszłej) pokazuje wcześniejszość względem innego zdarzenia; wartość jest relacyjna, nie tylko czasowa; kontekst ustala relację. Odpowiedź nazywa formę, wartość i relację.",
+    "exercises": [
+     "Przeanalizuj wartość czterech form czasowych w fragmencie.",
+     "Wskaż trzy wskaźniki modalizacji i wyjaśnij ocenę, którą niosą.",
+     "Zaklasyfikuj spójniki tekstu argumentacyjnego według funkcji.",
+     "Wyjaśnij styl trzech wyrażeń i podaj równoważniki neutralne.",
+     "Przepisz trzy zdania, przechodząc od stylu potocznego do neutralnego."
+    ],
+    "test": [
+     "Co to jest modalizacja?",
+     "Jaką wartość ma forma zaprzeszła?",
+     "Jak klasyfikujemy spójniki?",
+     "Jak rozpoznać styl neutralny?",
+     "Dlaczego analizujemy język na egzaminie?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: oddziel środek językowy, cytat i wartość.",
+     "Weź proste zdanie: najpierw forma, potem wartość.",
+     "Porównaj odpowiedź z przykładem i doprecyzuj wartość w kontekście."
+    ],
+    "answers": [
+     "Wyrażenie oceny lub stopnia pewności przez nadawcę.",
+     "Wcześniejszość względem innego zdarzenia narracji; relacja, nie tylko czas.",
+     "Według funkcji: dodawanie, przeciwstawienie, przyczyna, skutek, wniosek.",
+     "Przez precyzyjne słownictwo, bez wyrażeń potocznych.",
+     "Bo wartości budują argumentowany sens tekstu."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-redactare": {
+   "pl": {
+    "title": "Wypracowanie maturalne z lekturą",
+    "theory": "Wypracowanie maturalne ma strukturę: wstęp z tematem i tezą, rozwinięcie w dwóch–trzech argumentowanych akapitach (z odwołaniami do lektury, których wymaga temat), zakończenie powracające do tezy. Każdy akapit argumentuje: obserwacja, odwołanie do lektury, analiza, związek z tezą.",
+    "sample": "Przykład wstępu w trzech krokach: temat (co stawia polecenie), teza (co będziesz bronić), zapowiedź dwóch linii argumentacji z wybraną lekturą.",
+    "worked": "Pytanie: «Jak przywołać lekturę w wypracowaniu?» Odpowiedź rozwinięta: odwołanie opisuje konkretną sytuację z utworu i służy jako dowód: «w scenie, gdy bohater...». Przywołanie nie jest wyliczeniem fabuły — dowodzi tezy akapitu. Odpowiedź pokazuje mechanikę odwołanie-analiza.",
+    "exercises": [
+     "Zrób plan wypracowania dla podanego tematu z wybraną lekturą.",
+     "Napisz jeden akapit argumentacyjny z odwołaniem do lektury.",
+     "Sformułuj tezę dla dwóch różnych tematów maturalnych.",
+     "Napisz przejścia między dwoma liniami argumentacji.",
+     "Napisz zakończenie z podsumowaniem bez nowych wątków."
+    ],
+    "test": [
+     "Co zawiera wstęp wypracowania?",
+     "Jak przywołać sytuację z lektury?",
+     "Jaka struktura ma akapit argumentacyjny?",
+     "Do czego służą przejścia?",
+     "Co robi zakończenie?"
+    ],
+    "steps": [
+     "Przeczytaj teorię i przykład wstępu: zapisz trzy kroki.",
+     "Napisz jeden akapit przed próbą całego wypracowania.",
+     "Porównaj akapit z mechaniką przykładu i popraw kolejność."
+    ],
+    "answers": [
+     "Temat, teza i zapowiedź linii argumentacji.",
+     "Opisem konkretnej sytuacji, która dowodzi tezy akapitu.",
+     "Obserwacja, odwołanie do lektury, analiza, związek z tezą.",
+     "Łączą argumenty i pokazują postęp rozumowania.",
+     "Podsumowuje wykazane tezy."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-interpretare": {
+   "pl": {
+    "title": "Interpretacja i porównanie",
+    "theory": "Maturalna interpretacja łączy analizę z sensem: każdy środek stylistyczny staje się argumentem dla tezy o przesłaniu. Interpretacja pozostaje ostrożna: poparta tekstem, z uwzględnieniem alternatywnych odczytań, nie jako jedyna słuszna.",
+    "sample": "Przykład: jeśli powtarzający się motyw pokazuje przywiązanie do origins, konkurencyjne odczytanie — strach przed zmianą — może tak samo dobrze tłumaczyć tekst; porównujemy je na dowodach.",
+    "worked": "Pytanie: «Jak bronić interpretacji?» Odpowiedź rozwinięta: formułujesz tezę, dowodzisz ją dwoma–trzema cytowanymi elementami, potem uwzględniasz odczytanie alternatywne i pokazujesz, dlaczego twoja teza tłumaczy więcej szczegółów. Odpowiedź trzyma regułę: dowody, nie wrażenia.",
+    "exercises": [
+     "Sformułuj tezę interpretacyjną i dowódź jej trzema cytowaniami.",
+     "Porównaj dwa możliwe odczytania tej samej sceny.",
+     "Uwzględnij alternatywne odczytanie swojej interpretacji.",
+     "Wyjaśnij różnicę między interpretacją a wrażeniem osobistym.",
+     "Połącz obserwację stylistyczną z przesłaniem utworu."
+    ],
+    "test": [
+     "Co to jest teza interpretacyjna?",
+     "Jak dowodzi się interpretacji?",
+     "Dlaczego uwzględnia się alternatywy?",
+     "Co odróżnia interpretację od wrażenia?",
+     "Co łączy obserwację z przesłaniem?"
+    ],
+    "steps": [
+     "Przeczytaj teorię i przykład: ustal tezę i dowody.",
+     "Zbierz cytowania, zanim sformułujesz finalną tezę.",
+     "Porównaj odpowiedź z regułą i zachowaj alternatywę."
+    ],
+    "answers": [
+     "Propozycja objaśnienia, którą esej dowodzi z tekstu.",
+     "Dwoma–trzema cytowaniami, które ją bezpośrednio wspierają.",
+     "Bo tekst dopuszcza kilka uzasadnionych odczytań.",
+     "Interpretacja opiera się na dowodach; wrażenie na odczuciach.",
+     "Sekwencja obserwacja → wyjaśnienie → sens ogólny."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-verificare": {
+   "pl": {
+    "title": "Kontrola pracy maturalnej",
+    "theory": "Kontrola końcowa sprawdza: odpowiedź na polecenie, porządek zapowiedziany, poprawność odwołań do lektury, przejścia, język (zgodność, interpunkcja). Symulacja w realnych warunkach mierzy metodę, nigdy oficjalną ocenę.",
+    "sample": "Przykładowa kontrola w pięciu punktach: (1) czy odpowiadasz na każde polecenie? (2) czy każde odwołanie do lektury służy argumentowi? (3) czy teza jest rozwijana w każdym akapicie? (4) czy przejścia łączą argumenty? (5) język: zgodność, interpunkcja.",
+    "worked": "Pytanie: «Jak sprawdzić pracę w ostatnich minutach?» Odpowiedź rozwinięta: najpierw odwołania do lektury (błędne odwołanie osłabia cały argument), potem pierwsze zdania akapitów, by potwierdzić plan, wreszcie oczywiste błędy. Kolejność według ryzyka zachowuje użyteczność kontroli.",
+    "exercises": [
+     "Zbuduj własną listę kontrolną w pięciu punktach i zastosuj ją do pracy.",
+     "Sprawdź trzy odwołania do lektury wobec treści utworu.",
+     "Przeczytaj otwarcia akapitów i potwierdź plan.",
+     "Popraw dwa niewłaściwe użycia terminów.",
+     "Prowadź dziennik czasu na trzech symulacjach i koryguj."
+    ],
+    "test": [
+     "Co sprawdzasz najpierw pod presją czasu?",
+     "Dlaczego odwołania muszą być trafne?",
+     "Jak pomaga czytanie otwarć akapitów?",
+     "Które błędy ważą najwięcej?",
+     "Co daje dziennik czasu?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykładową kontrolę: uporządkuj sprawdzanie po ryzyku.",
+     "Ćwicz kontrolę na symulacji, punkt po punkcie.",
+     "Porównaj swoją kolejność z przykładem i ją uzasadnij."
+    ],
+    "answers": [
+     "Odwołania do lektury — wspierają najwięcej punktów i sprawdzają się szybko.",
+     "Nietrafne odwołanie osłabia zbudowaną na nim analizę.",
+     "Potwierdza plan bez czytania całości.",
+     "Błędne użycie terminów i przeskok czasów.",
+     "Dowody do korekty rozdziału czasu."
+    ]
+   }
+  },
+  "eu-year-pl-medium-l4-exprimare": {
+   "pl": {
+    "title": "Akademicki styl wypracowania",
+    "theory": "Wypracowanie maturalne wymaga stylu akademickiego bez pustki: poprawnie uzytych terminow, twierdzen skalowanych do dowodow i zdan, ktorych podrzednosc odzwierciedla logike argumentu. Styl jest sprawdzalny: kazde zdanie dowodzi, argumentuje lub zapowiada.",
+    "sample": "Slabe: Autor stosuje wiele srodkow, by pokazac cos o losie. Mocne: Powtarzanie czasownikow ruchu — odszedl, wrocil, znów odszedl — kazе widziec w losie cykl, ktory sie zamyka, a nie wybor.",
+    "worked": "Metoda naprawy: zastap nieokreslona fraze nazwanym srodkiem, dolacz cytat, a potem sformuluj efekt jako twierdzenie o odbiorze czytelnika.",
+    "exercises": [
+     "Przepisz piec nieostrych zdan analizy, nazywajac srodki i dodajac cytaty.",
+     "Skaluj piec twierdzen stopniowanymi czasownikami (dowodzi, sugeruje, moze oznaczac).",
+     "Zamien trzy zdania z nominalizacja z powrotem na konstrukcje czasownikowe.",
+     "Popraw podrzednosc w czterech zdaniach, by gramatyka odzwierciedlala logike.",
+     "Oznacz kazde zdanie akapitu jako dowodzace, argumentujace lub zapowiadajace."
+    ],
+    "test": [
+     "Co czyni styl akademicki sprawdzalnym?",
+     "Dlaczego wolimy konstrukcje czasownikowe?",
+     "Jak skaluje sie twierdzenia do dowodow?",
+     "Co powinno zrobic kazde zdanie pracy?",
+     "Jak podrzednosc odzwierciedla logike?"
+    ],
+    "steps": [
+     "Przeczytaj wyjasnienie i przyklad slabe-mocne: nazwij kroki naprawy.",
+     "Przepisz jedno zdanie naraz, trzymajac cytat bez zmian.",
+     "Porownaj przepisanie z mocnym przykladem i sprawdz stopien twierdzenia."
+    ],
+    "answers": [
+     "Kazde zdanie dowodzi, argumentuje lub zapowiada — zadne nie jest puste.",
+     "Czasowniki niosa dzialanie; nominalizacja ukrywa, kto dziala.",
+     "Wybierajac czasowniki analizy, ktorych sila odpowiada cytatowi.",
+     "Stawia temat, teze, zapowiedz; dowodzi; zakonczenie.",
+     "Zdania podrzedne stawiaja przyczyne i skutek tam, gdzie chce argument."
+    ]
+   }
+  }
+ },
+ "version": "1198e562a4b666d41f5413de3177a041da58e5f0ab3f79b9b83fa458a8028405"
+}

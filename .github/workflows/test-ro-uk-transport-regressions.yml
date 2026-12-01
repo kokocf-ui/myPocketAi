@@ -50,6 +50,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - name: Syntax and unit tests
         run: |
           node --check backend.js
@@ -65,6 +67,7 @@ jobs:
       - name: Existing transport and UI tests
         run: |
           node tests_ro_national_transit.mjs
+          node tests_ro_door_to_door.mjs
           node tests_mixed_selector_ui.mjs
           node tests_mixed_results_back.mjs
           node tests_assistant_route_palette.mjs

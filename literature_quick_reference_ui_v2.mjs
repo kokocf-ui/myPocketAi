@@ -45,9 +45,9 @@ export function literatureQuickReferenceAttach(panel,options={}){
   overlay.setAttribute('data-lit-quick-overlay',mode);
   overlay.setAttribute('role','dialog');
   overlay.setAttribute('aria-modal','true');
-  overlay.style.cssText='position:fixed!important;inset:0!important;z-index:2147483000!important;display:flex!important;align-items:center!important;justify-content:center!important;background:rgba(0,9,20,.78)!important;padding:10px!important;box-sizing:border-box!important;overflow:hidden!important';
+  overlay.style.cssText='position:fixed!important;top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;left:0!important;right:0!important;z-index:2147483000!important;display:flex!important;align-items:center!important;justify-content:center!important;background:rgba(0,9,20,.78)!important;padding:10px!important;box-sizing:border-box!important;overflow:hidden!important';
   const box=el('section','lit-quick-dialog');
-  box.style.cssText='box-sizing:border-box!important;display:flex!important;flex-direction:column!important;gap:13px!important;width:min(100%,560px)!important;max-height:calc(100dvh - 20px)!important;height:min(85dvh,720px)!important;min-height:270px!important;overflow:hidden!important;border-radius:15px!important;border:1px solid #8bb3c3!important;background:#fff!important;color:#1d2a34!important;padding:clamp(14px,3.4vw,24px)!important';
+  box.style.cssText='box-sizing:border-box!important;display:flex!important;flex-direction:column!important;gap:13px!important;width:min(100%,560px)!important;max-height:100%!important;height:auto!important;min-height:270px!important;overflow:hidden!important;border-radius:15px!important;border:1px solid #8bb3c3!important;background:#fff!important;color:#1d2a34!important;padding:clamp(14px,3.4vw,24px)!important';
   const header=el('div','lit-quick-head');
   header.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;flex:0 0 auto';
   const heading=el('strong','',wordMode?tr('📖 Dicționar','📖 Dictionary'):tr('📚 Ghid rapid','📚 Quick reference'));

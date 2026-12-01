@@ -1,0 +1,34 @@
+# Studiu: identificarea surselor pentru căutări în Europa
+
+**Data:** 30 noiembrie 2026. Acesta este un studiu de documentație și de cod, nu o integrare nouă sau o demonstrație a acoperirii reale.
+
+## Concluzie
+
+Da: există nomenclatoare internaționale de categorii și baze geografice cu magazine, dealeri, agenții și alte afaceri. Nu există însă un catalog unic care să garanteze toate afacerile și toate ofertele din toate țările. O afacere identificată pe hartă este un **punct de plecare**, nu dovada că vinde o mașină, o locuință sau un produs care îndeplinește filtrele cerute.
+
+## Surse utile
+
+| Sursă | Ce oferă | Condiții și limite |
+| --- | --- | --- |
+| OpenStreetMap (OSM) | Categorii precum `shop=car` (dealer auto), `office=estate_agent` și `shop=estate_agent` (agenții imobiliare), `shop=bicycle`, magazine și servicii. Înregistrările pot include nume, adresă, site și contact, dacă au fost adăugate. | Acoperirea și actualitatea variază. Datele sunt ODbL: atribuire și verificarea obligațiilor pentru baze derivate. Fiecare server de interogare are reguli de folosire proprii. [Categorii OSM](https://wiki.openstreetmap.org/wiki/Shops), [dealer](https://wiki.openstreetmap.org/wiki/Tag:shop%3Dcar), [agenție](https://wiki.openstreetmap.org/wiki/Tag:shop%3Destate_agent), [licență](https://www.openstreetmap.org/copyright/en). |
+| Geoapify Places | Un API cu categorii ierarhice, inclusiv `commercial.vehicle`, `office.estate_agent`, `service.estate_agent` și numeroase categorii comerciale. Poate căuta pe o arie și returna date geografice și alte câmpuri disponibile. | Necesită cheie și are costuri/limite de verificat pentru contul concret. `commercial.vehicle` este o categorie largă, nu dovedește singură că un punct este dealer auto; contactele pot lipsi. Filtrul Places `countrycode` este documentat ca „coming soon”; nu trebuie presupus funcțional. [Documentație](https://apidocs.geoapify.com/docs/places/). |
+| Overture Maps Places | Date deschise de puncte de interes, cu taxonomie ierarhică, nume, adrese, website-uri și alte câmpuri opționale. Poate completa OSM. | Ghidul descrie licențe CDLA Permissive 2.0 și Apache 2.0 în funcție de sursă; verifică atribuirea și efectele combinării cu OSM. Este un set de date, nu un API live deja integrat în aplicație: sunt necesare găzduire/index spațial și actualizări. Nu reprezintă anunțuri Marketplace sau stocuri. [Ghid](https://docs.overturemaps.org/guides/places/), [schema](https://docs.overturemaps.org/schema/reference/places/place/). |
+| Schema.org | Vocabular folosit în pagini web: `AutoDealer`, `RealEstateAgent`, `Store`, `Product`, `Offer` etc. Ajută la citirea datelor structurate ale unei firme sau ale unei oferte individuale. | Este un vocabular, **nu** o bază de date sau permisiune de acces la orice site. Site-urile pot să nu folosească schema sau să publice date învechite. [RealEstateAgent](https://schema.org/RealEstateAgent), [AutoDealer](https://schema.org/AutoDealer). |
+| Google Places | Categorii de afaceri și căutare pe zonă, prin servicii comerciale. | Necesită evaluarea contului, costurilor și condițiilor de afișare/export; nu este dovada unui stoc sau preț pentru un articol. Nearby Search cere o zonă delimitată și limitează numărul de rezultate. [Tipuri](https://developers.google.com/maps/documentation/places/web-service/place-types), [Nearby Search](https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/searchNearby). |
+
+Nominatim public are o [politică explicită](https://operations.osmfoundation.org/policies/nominatim/): cel mult o cerere pe secundă pentru întreaga aplicație, identificare și atribuire; interzice autocomplete și interogări sistematice pentru descărcarea tuturor punctelor de interes. Politica limitează expres utilizarea generată de platforme de tip no-code/vibe-coding. **Nu propun folosirea instanței publice ca serviciu generic nou pentru această aplicație**; pentru scalare se poate evalua un serviciu găzduit contractual sau o instanță proprie.
+
+## Ce există deja în aplicație
+
+- `backend.js` are categorii pentru magazine, dealeri auto și alte puncte de interes, plus cod Geoapify Places; `photon_category_discovery.mjs` conține deja mapări OSM pentru dealeri. Acestea sunt pentru descoperirea de locuri și nu constituie o căutare completă de oferte individuale.
+- În codul verificat nu există categorie dedicată de agenție imobiliară în lista de categorii pentru puncte de interes. Nu există o sursă imobiliară autorizată configurată în mod demonstrat.
+- Căutarea actuală de anunțuri folosește căutare web și extragere structurată; adaptorul PistonTraders este strict UK pentru tiparul acceptat. Codul local nepublicat are corecții pentru țări, dar acestea au fost testate numai cu date simulate.
+- Nu am verificat în această cercetare starea cheilor/abonamentelor sau funcționarea live a unui nou furnizor. Nu am conectat un catalog nou și nu am publicat o versiune nouă.
+
+## Propunere concretă
+
+1. **Înțelegerea cererii:** identifică intenția (locuri sau oferte), obiectul, filtrele și locul cerut. Țara cerută are prioritate față de GPS și limba interfeței. Dacă locul este ambiguu, cere clarificare. Păstrează interogarea originală; adaugă variante în limbile relevante fără a le prezenta drept filtre verificate.
+2. **Descoperirea surselor:** mapează o categorie semantică extensibilă către categoriile Geoapify/OSM/Overture. Începe prin reutilizarea capabilităților existente și un proiect-pilot pentru agenții imobiliare, dealeri și câteva magazine; nu e nevoie de listă fixă de nume de firme sau de o soluție per țară. Delimitează aria reală; un cerc în jurul capitalei nu înseamnă întreaga țară.
+3. **Separă firmele de oferte:** descoperirea firmei este doar un indiciu. Caută oferta individuală prin API, feed sau alte surse pentru care accesul și reutilizarea sunt permise. Respectă politicile fiecărui furnizor, verifică disponibilitatea și compatibilitatea cu filtrele atunci când sursa permite; nu inventa prețuri sau contacte. Nu folosi numele firmei ca dovadă a unui anunț.
+4. **Rezultat și PDF:** dacă utilizatorul cere oferte, combină numai oferte individuale susținute de surse în același tabel, cu legătura fiecăreia; dacă ofertele nu pot fi verificate, spune asta. O listă de firme se poate oferi separat și eticheta explicit ca firme, nu ca oferte. PDF-ul cerut trebuie să redea aceleași date și atribuiri.
+5. **Siguranță și măsurare:** limită de timp, număr și dimensiune de răspuns; verificarea URL-urilor și a redirecționărilor pentru a preveni accesul intern; deduplicare conservatoare, fără a contopi sucursale; cache și limite conform furnizorului. Teste simulate pentru mai multe țări, ambiguitate, locații lipsă și deduplicare; apoi verificări live cu furnizori și drepturi confirmate în piețe reprezentative. Nu eticheta o testare locală drept acoperire pentru întreaga Europă.

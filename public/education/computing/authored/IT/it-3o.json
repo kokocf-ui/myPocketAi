@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "3o",
+ "version": "",
+ "source": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.minimo:2025-06-26;221",
+ "sourceTitle": "Decreto Ministeriale 221/2025 — Nuclei di Tecnologia, Indicazioni nazionali per l’Informatica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Informatica",
+  "La lezione in comprensione",
+  "Esempio",
+  "Cosa mostra l’esempio",
+  "Esercizi",
+  "Test",
+  "Attività originali, realizzate secondo il programma scolastico; non sostituiscono il libro o la lezione.",
+  "Se non hai capito: passo dopo passo",
+  "Risposte (verifica dopo aver terminato)"
+ ],
+ "units": [
+  {
+   "title": "Progetto finale",
+   "keys": [
+    "eu-year-it-medium-3o-l01",
+    "eu-year-it-medium-3o-l02",
+    "eu-year-it-medium-3o-l03",
+    "eu-year-it-medium-3o-l04",
+    "eu-year-it-medium-3o-l05",
+    "eu-year-it-medium-3o-l06"
+   ]
+  },
+  {
+   "title": "Tecnologia e società",
+   "keys": [
+    "eu-year-it-medium-3o-l07",
+    "eu-year-it-medium-3o-l08",
+    "eu-year-it-medium-3o-l09",
+    "eu-year-it-medium-3o-l10",
+    "eu-year-it-medium-3o-l11",
+    "eu-year-it-medium-3o-l12"
+   ]
+  },
+  {
+   "title": "Concettu supplementari",
+   "keys": [
+    "eu-year-it-medium-3o-l13",
+    "eu-year-it-medium-3o-l14",
+    "eu-year-it-medium-3o-l15",
+    "eu-year-it-medium-3o-l16",
+    "eu-year-it-medium-3o-l17",
+    "eu-year-it-medium-3o-l18",
+    "eu-year-it-medium-3o-l19",
+    "eu-year-it-medium-3o-l20",
+    "eu-year-it-medium-3o-l21",
+    "eu-year-it-medium-3o-l22",
+    "eu-year-it-medium-3o-l23",
+    "eu-year-it-medium-3o-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-3o-l01": {
+   "it": {
+    "title": "Integrazione delle competenze",
+    "theory": "Integrazione delle competenze significa un progetto finale integra analisi, programmazione, database e sicurezza. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di Integrazione delle competenze dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra un progetto finale integra analisi, programmazione, database e sicurezza. In Integrazione delle competenze al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Integrazione delle competenze.",
+     "Descrivi come Integrazione delle competenze appare in una situazione reale.",
+     "Dimostra un progetto finale integra analisi, programmazione, database e sicurezza con un esempio breve.",
+     "Verifica se il risultato di Integrazione delle competenze rispetta la regola.",
+     "Applica Integrazione delle competenze a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Integrazione delle competenze?",
+     "Come riconoscere un progetto finale integra analisi, programmazione, database e sicurezza?",
+     "Quale regola si applica in Integrazione delle competenze?",
+     "Perché Integrazione delle competenze è importante al 3o?",
+     "Quale errore evitiamo in Integrazione delle competenze?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Integrazione delle competenze e comprendi un progetto finale integra analisi, programmazione, database e sicurezza.",
+     "Identifica i passi essenziali di Integrazione delle competenze e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l02": {
+   "it": {
+    "title": "Pianificazione",
+    "theory": "In Pianificazione, la pianificazione decompone il progetto in moduli e step. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Pianificazione, Giulia sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Pianificazione conferma la pianificazione decompone il progetto in moduli e step. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Pianificazione.",
+     "Descrivi come Pianificazione appare in una situazione reale.",
+     "Dimostra la pianificazione decompone il progetto in moduli e step con un esempio breve.",
+     "Verifica se il risultato di Pianificazione rispetta la regola.",
+     "Applica Pianificazione a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Pianificazione?",
+     "Come riconoscere la pianificazione decompone il progetto in moduli e step?",
+     "Quale regola si applica in Pianificazione?",
+     "Perché Pianificazione è importante al 3o?",
+     "Quale errore evitiamo in Pianificazione?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Pianificazione e comprendi la pianificazione decompone il progetto in moduli e step.",
+     "Identifica i passi essenziali di Pianificazione e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l03": {
+   "it": {
+    "title": "Testare ogni modulo",
+    "theory": "Un concetto essenziale di Testare ogni modulo: si testa ogni modulo e l’integrazione per assicurare correttezza. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Emma applica Testare ogni modulo in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Testare ogni modulo, si testa ogni modulo e l’integrazione per assicurare correttezza. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Testare ogni modulo.",
+     "Descrivi come Testare ogni modulo appare in una situazione reale.",
+     "Dimostra si testa ogni modulo e l’integrazione per assicurare correttezza con un esempio breve.",
+     "Verifica se il risultato di Testare ogni modulo rispetta la regola.",
+     "Applica Testare ogni modulo a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Testare ogni modulo?",
+     "Come riconoscere si testa ogni modulo e l’integrazione per assicurare correttezza?",
+     "Quale regola si applica in Testare ogni modulo?",
+     "Perché Testare ogni modulo è importante al 3o?",
+     "Quale errore evitiamo in Testare ogni modulo?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Testare ogni modulo e comprendi si testa ogni modulo e l’integrazione per assicurare correttezza.",
+     "Identifica i passi essenziali di Testare ogni modulo e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l04": {
+   "it": {
+    "title": "Documentazione di consegna",
+    "theory": "Documentazione di consegna significa la documentazione di consegna spiega l’implementazione e l’uso. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di Documentazione di consegna dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra la documentazione di consegna spiega l’implementazione e l’uso. In Documentazione di consegna al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Documentazione di consegna.",
+     "Descrivi come Documentazione di consegna appare in una situazione reale.",
+     "Dimostra la documentazione di consegna spiega l’implementazione e l’uso con un esempio breve.",
+     "Verifica se il risultato di Documentazione di consegna rispetta la regola.",
+     "Applica Documentazione di consegna a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Documentazione di consegna?",
+     "Come riconoscere la documentazione di consegna spiega l’implementazione e l’uso?",
+     "Quale regola si applica in Documentazione di consegna?",
+     "Perché Documentazione di consegna è importante al 3o?",
+     "Quale errore evitiamo in Documentazione di consegna?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Documentazione di consegna e comprendi la documentazione di consegna spiega l’implementazione e l’uso.",
+     "Identifica i passi essenziali di Documentazione di consegna e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l05": {
+   "it": {
+    "title": "Consegnare il progetto",
+    "theory": "In Consegnare il progetto, si consegna il progetto con versione e report. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Consegnare il progetto, Sofia sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Consegnare il progetto conferma si consegna il progetto con versione e report. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Consegnare il progetto.",
+     "Descrivi come Consegnare il progetto appare in una situazione reale.",
+     "Dimostra si consegna il progetto con versione e report con un esempio breve.",
+     "Verifica se il risultato di Consegnare il progetto rispetta la regola.",
+     "Applica Consegnare il progetto a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Consegnare il progetto?",
+     "Come riconoscere si consegna il progetto con versione e report?",
+     "Quale regola si applica in Consegnare il progetto?",
+     "Perché Consegnare il progetto è importante al 3o?",
+     "Quale errore evitiamo in Consegnare il progetto?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Consegnare il progetto e comprendi si consegna il progetto con versione e report.",
+     "Identifica i passi essenziali di Consegnare il progetto e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l06": {
+   "it": {
+    "title": "Ripresa delle competenze",
+    "theory": "Un concetto essenziale di Ripresa delle competenze: la ripresa consolida le competenze con la pratica. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Leonardo applica Ripresa delle competenze in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Ripresa delle competenze, la ripresa consolida le competenze con la pratica. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Ripresa delle competenze.",
+     "Descrivi come Ripresa delle competenze appare in una situazione reale.",
+     "Dimostra la ripresa consolida le competenze con la pratica con un esempio breve.",
+     "Verifica se il risultato di Ripresa delle competenze rispetta la regola.",
+     "Applica Ripresa delle competenze a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Ripresa delle competenze?",
+     "Come riconoscere la ripresa consolida le competenze con la pratica?",
+     "Quale regola si applica in Ripresa delle competenze?",
+     "Perché Ripresa delle competenze è importante al 3o?",
+     "Quale errore evitiamo in Ripresa delle competenze?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Ripresa delle competenze e comprendi la ripresa consolida le competenze con la pratica.",
+     "Identifica i passi essenziali di Ripresa delle competenze e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l07": {
+   "it": {
+    "title": "La responsabilità tecnologica",
+    "theory": "La responsabilità tecnologica significa la responsabilità tecnologica guida l’uso rispettoso della tecnologia. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Per La responsabilità tecnologica, Chiara sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di La responsabilità tecnologica conferma la responsabilità tecnologica guida l’uso rispettoso della tecnologia. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di La responsabilità tecnologica.",
+     "Descrivi come La responsabilità tecnologica appare in una situazione reale.",
+     "Dimostra la responsabilità tecnologica guida l’uso rispettoso della tecnologia con un esempio breve.",
+     "Verifica se il risultato di La responsabilità tecnologica rispetta la regola.",
+     "Applica La responsabilità tecnologica a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa La responsabilità tecnologica?",
+     "Come riconoscere la responsabilità tecnologica guida l’uso rispettoso della tecnologia?",
+     "Quale regola si applica in La responsabilità tecnologica?",
+     "Perché La responsabilità tecnologica è importante al 3o?",
+     "Quale errore evitiamo in La responsabilità tecnologica?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La responsabilità tecnologica e comprendi la responsabilità tecnologica guida l’uso rispettoso della tecnologia.",
+     "Identifica i passi essenziali di La responsabilità tecnologica e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l08": {
+   "it": {
+    "title": "L’impatto sul lavoro",
+    "theory": "In L’impatto sul lavoro, la tecnologia influenza il lavoro e i posti di lavoro. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Luca applica L’impatto sul lavoro in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di L’impatto sul lavoro, la tecnologia influenza il lavoro e i posti di lavoro. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di L’impatto sul lavoro.",
+     "Descrivi come L’impatto sul lavoro appare in una situazione reale.",
+     "Dimostra la tecnologia influenza il lavoro e i posti di lavoro con un esempio breve.",
+     "Verifica se il risultato di L’impatto sul lavoro rispetta la regola.",
+     "Applica L’impatto sul lavoro a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa L’impatto sul lavoro?",
+     "Come riconoscere la tecnologia influenza il lavoro e i posti di lavoro?",
+     "Quale regola si applica in L’impatto sul lavoro?",
+     "Perché L’impatto sul lavoro è importante al 3o?",
+     "Quale errore evitiamo in L’impatto sul lavoro?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su L’impatto sul lavoro e comprendi la tecnologia influenza il lavoro e i posti di lavoro.",
+     "Identifica i passi essenziali di L’impatto sul lavoro e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l09": {
+   "it": {
+    "title": "L’accesso alla tecnologia",
+    "theory": "Un concetto essenziale di L’accesso alla tecnologia: l’accesso alla tecnologia è importante per pari opportunità. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di L’accesso alla tecnologia dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra l’accesso alla tecnologia è importante per pari opportunità. In L’accesso alla tecnologia al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di L’accesso alla tecnologia.",
+     "Descrivi come L’accesso alla tecnologia appare in una situazione reale.",
+     "Dimostra l’accesso alla tecnologia è importante per pari opportunità con un esempio breve.",
+     "Verifica se il risultato di L’accesso alla tecnologia rispetta la regola.",
+     "Applica L’accesso alla tecnologia a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa L’accesso alla tecnologia?",
+     "Come riconoscere l’accesso alla tecnologia è importante per pari opportunità?",
+     "Quale regola si applica in L’accesso alla tecnologia?",
+     "Perché L’accesso alla tecnologia è importante al 3o?",
+     "Quale errore evitiamo in L’accesso alla tecnologia?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su L’accesso alla tecnologia e comprendi l’accesso alla tecnologia è importante per pari opportunità.",
+     "Identifica i passi essenziali di L’accesso alla tecnologia e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l10": {
+   "it": {
+    "title": "La sostenibilità",
+    "theory": "La sostenibilità significa si protegge l’ambiente con tecnologie efficienti e sostenibili. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Per La sostenibilità, Giulia sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di La sostenibilità conferma si protegge l’ambiente con tecnologie efficienti e sostenibili. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di La sostenibilità.",
+     "Descrivi come La sostenibilità appare in una situazione reale.",
+     "Dimostra si protegge l’ambiente con tecnologie efficienti e sostenibili con un esempio breve.",
+     "Verifica se il risultato di La sostenibilità rispetta la regola.",
+     "Applica La sostenibilità a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa La sostenibilità?",
+     "Come riconoscere si protegge l’ambiente con tecnologie efficienti e sostenibili?",
+     "Quale regola si applica in La sostenibilità?",
+     "Perché La sostenibilità è importante al 3o?",
+     "Quale errore evitiamo in La sostenibilità?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La sostenibilità e comprendi si protegge l’ambiente con tecnologie efficienti e sostenibili.",
+     "Identifica i passi essenziali di La sostenibilità e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l11": {
+   "it": {
+    "title": "L’innovazione responsabile",
+    "theory": "In L’innovazione responsabile, l’innovazione responsabile considera gli effetti a lungo termine. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Emma applica L’innovazione responsabile in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di L’innovazione responsabile, l’innovazione responsabile considera gli effetti a lungo termine. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di L’innovazione responsabile.",
+     "Descrivi come L’innovazione responsabile appare in una situazione reale.",
+     "Dimostra l’innovazione responsabile considera gli effetti a lungo termine con un esempio breve.",
+     "Verifica se il risultato di L’innovazione responsabile rispetta la regola.",
+     "Applica L’innovazione responsabile a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa L’innovazione responsabile?",
+     "Come riconoscere l’innovazione responsabile considera gli effetti a lungo termine?",
+     "Quale regola si applica in L’innovazione responsabile?",
+     "Perché L’innovazione responsabile è importante al 3o?",
+     "Quale errore evitiamo in L’innovazione responsabile?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su L’innovazione responsabile e comprendi l’innovazione responsabile considera gli effetti a lungo termine.",
+     "Identifica i passi essenziali di L’innovazione responsabile e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l12": {
+   "it": {
+    "title": "La formazione continua",
+    "theory": "Un concetto essenziale di La formazione continua: la formazione continua si adapta all’evoluzione digitale. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di La formazione continua dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra la formazione continua si adapta all’evoluzione digitale. In La formazione continua al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di La formazione continua.",
+     "Descrivi come La formazione continua appare in una situazione reale.",
+     "Dimostra la formazione continua si adapta all’evoluzione digitale con un esempio breve.",
+     "Verifica se il risultato di La formazione continua rispetta la regola.",
+     "Applica La formazione continua a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa La formazione continua?",
+     "Come riconoscere la formazione continua si adapta all’evoluzione digitale?",
+     "Quale regola si applica in La formazione continua?",
+     "Perché La formazione continua è importante al 3o?",
+     "Quale errore evitiamo in La formazione continua?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La formazione continua e comprendi la formazione continua si adapta all’evoluzione digitale.",
+     "Identifica i passi essenziali di La formazione continua e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l13": {
+   "it": {
+    "title": "Unità di dato",
+    "theory": "Unità di dato significa i dati si misurano in bit, octet e altre unità binarie. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Sofia applica Unità di dato in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Unità di dato, i dati si misurano in bit, octet e altre unità binarie. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Unità di dato.",
+     "Descrivi come Unità di dato appare in una situazione reale.",
+     "Dimostra i dati si misurano in bit, octet e altre unità binarie con un esempio breve.",
+     "Verifica se il risultato di Unità di dato rispetta la regola.",
+     "Applica Unità di dato a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Unità di dato?",
+     "Come riconoscere i dati si misurano in bit, octet e altre unità binarie?",
+     "Quale regola si applica in Unità di dato?",
+     "Perché Unità di dato è importante al 3o?",
+     "Quale errore evitiamo in Unità di dato?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Unità di dato e comprendi i dati si misurano in bit, octet e altre unità binarie.",
+     "Identifica i passi essenziali di Unità di dato e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l14": {
+   "it": {
+    "title": "Conversione dei dati",
+    "theory": "In Conversione dei dati, i dati si convertono tra tipi e formati per un uso corretto. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Leonardo prende un esempio concreto di Conversione dei dati dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra i dati si convertono tra tipi e formati per un uso corretto. In Conversione dei dati al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Conversione dei dati.",
+     "Descrivi come Conversione dei dati appare in una situazione reale.",
+     "Dimostra i dati si convertono tra tipi e formati per un uso corretto con un esempio breve.",
+     "Verifica se il risultato di Conversione dei dati rispetta la regola.",
+     "Applica Conversione dei dati a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Conversione dei dati?",
+     "Come riconoscere i dati si convertono tra tipi e formati per un uso corretto?",
+     "Quale regola si applica in Conversione dei dati?",
+     "Perché Conversione dei dati è importante al 3o?",
+     "Quale errore evitiamo in Conversione dei dati?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Conversione dei dati e comprendi i dati si convertono tra tipi e formati per un uso corretto.",
+     "Identifica i passi essenziali di Conversione dei dati e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l15": {
+   "it": {
+    "title": "Interfaccia utente",
+    "theory": "Un concetto essenziale di Interfaccia utente: l’interfaccia permette di interagire con il programma tramite elementi visivi. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Interfaccia utente, Chiara sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Interfaccia utente conferma l’interfaccia permette di interagire con il programma tramite elementi visivi. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Interfaccia utente.",
+     "Descrivi come Interfaccia utente appare in una situazione reale.",
+     "Dimostra l’interfaccia permette di interagire con il programma tramite elementi visivi con un esempio breve.",
+     "Verifica se il risultato di Interfaccia utente rispetta la regola.",
+     "Applica Interfaccia utente a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Interfaccia utente?",
+     "Come riconoscere l’interfaccia permette di interagire con il programma tramite elementi visivi?",
+     "Quale regola si applica in Interfaccia utente?",
+     "Perché Interfaccia utente è importante al 3o?",
+     "Quale errore evitiamo in Interfaccia utente?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Interfaccia utente e comprendi l’interfaccia permette di interagire con il programma tramite elementi visivi.",
+     "Identifica i passi essenziali di Interfaccia utente e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l16": {
+   "it": {
+    "title": "Menu e comandi",
+    "theory": "Menu e comandi significa menu e comandi permettono di accedere alle funzioni del programma. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Luca applica Menu e comandi in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Menu e comandi, menu e comandi permettono di accedere alle funzioni del programma. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Menu e comandi.",
+     "Descrivi come Menu e comandi appare in una situazione reale.",
+     "Dimostra menu e comandi permettono di accedere alle funzioni del programma con un esempio breve.",
+     "Verifica se il risultato di Menu e comandi rispetta la regola.",
+     "Applica Menu e comandi a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Menu e comandi?",
+     "Come riconoscere menu e comandi permettono di accedere alle funzioni del programma?",
+     "Quale regola si applica in Menu e comandi?",
+     "Perché Menu e comandi è importante al 3o?",
+     "Quale errore evitiamo in Menu e comandi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Menu e comandi e comprendi menu e comandi permettono di accedere alle funzioni del programma.",
+     "Identifica i passi essenziali di Menu e comandi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l17": {
+   "it": {
+    "title": "Ricerca nel testo",
+    "theory": "In Ricerca nel testo, la ricerca nel testo trova e sostituisce frammenti secondo criteri. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di Ricerca nel testo dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra la ricerca nel testo trova e sostituisce frammenti secondo criteri. In Ricerca nel testo al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Ricerca nel testo.",
+     "Descrivi come Ricerca nel testo appare in una situazione reale.",
+     "Dimostra la ricerca nel testo trova e sostituisce frammenti secondo criteri con un esempio breve.",
+     "Verifica se il risultato di Ricerca nel testo rispetta la regola.",
+     "Applica Ricerca nel testo a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Ricerca nel testo?",
+     "Come riconoscere la ricerca nel testo trova e sostituisce frammenti secondo criteri?",
+     "Quale regola si applica in Ricerca nel testo?",
+     "Perché Ricerca nel testo è importante al 3o?",
+     "Quale errore evitiamo in Ricerca nel testo?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Ricerca nel testo e comprendi la ricerca nel testo trova e sostituisce frammenti secondo criteri.",
+     "Identifica i passi essenziali di Ricerca nel testo e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l18": {
+   "it": {
+    "title": "Tabelle e calcoli",
+    "theory": "Un concetto essenziale di Tabelle e calcoli: le tabelle contengono dati in celle in cui si eseguono calcoli. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Tabelle e calcoli, Giulia sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Tabelle e calcoli conferma le tabelle contengono dati in celle in cui si eseguono calcoli. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Tabelle e calcoli.",
+     "Descrivi come Tabelle e calcoli appare in una situazione reale.",
+     "Dimostra le tabelle contengono dati in celle in cui si eseguono calcoli con un esempio breve.",
+     "Verifica se il risultato di Tabelle e calcoli rispetta la regola.",
+     "Applica Tabelle e calcoli a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Tabelle e calcoli?",
+     "Come riconoscere le tabelle contengono dati in celle in cui si eseguono calcoli?",
+     "Quale regola si applica in Tabelle e calcoli?",
+     "Perché Tabelle e calcoli è importante al 3o?",
+     "Quale errore evitiamo in Tabelle e calcoli?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Tabelle e calcoli e comprendi le tabelle contengono dati in celle in cui si eseguono calcoli.",
+     "Identifica i passi essenziali di Tabelle e calcoli e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l19": {
+   "it": {
+    "title": "Grafici e diagrammi",
+    "theory": "Grafici e diagrammi significa grafici e diagrammi presentano dati numerici in forma visiva. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Emma applica Grafici e diagrammi in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Grafici e diagrammi, grafici e diagrammi presentano dati numerici in forma visiva. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Grafici e diagrammi.",
+     "Descrivi come Grafici e diagrammi appare in una situazione reale.",
+     "Dimostra grafici e diagrammi presentano dati numerici in forma visiva con un esempio breve.",
+     "Verifica se il risultato di Grafici e diagrammi rispetta la regola.",
+     "Applica Grafici e diagrammi a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Grafici e diagrammi?",
+     "Come riconoscere grafici e diagrammi presentano dati numerici in forma visiva?",
+     "Quale regola si applica in Grafici e diagrammi?",
+     "Perché Grafici e diagrammi è importante al 3o?",
+     "Quale errore evitiamo in Grafici e diagrammi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Grafici e diagrammi e comprendi grafici e diagrammi presentano dati numerici in forma visiva.",
+     "Identifica i passi essenziali di Grafici e diagrammi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l20": {
+   "it": {
+    "title": "Filtri e ordinamento",
+    "theory": "In Filtri e ordinamento, filtri e ordinamento aiutano a organizzare i dati per l’analisi. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di Filtri e ordinamento dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra filtri e ordinamento aiutano a organizzare i dati per l’analisi. In Filtri e ordinamento al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Filtri e ordinamento.",
+     "Descrivi come Filtri e ordinamento appare in una situazione reale.",
+     "Dimostra filtri e ordinamento aiutano a organizzare i dati per l’analisi con un esempio breve.",
+     "Verifica se il risultato di Filtri e ordinamento rispetta la regola.",
+     "Applica Filtri e ordinamento a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Filtri e ordinamento?",
+     "Come riconoscere filtri e ordinamento aiutano a organizzare i dati per l’analisi?",
+     "Quale regola si applica in Filtri e ordinamento?",
+     "Perché Filtri e ordinamento è importante al 3o?",
+     "Quale errore evitiamo in Filtri e ordinamento?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Filtri e ordinamento e comprendi filtri e ordinamento aiutano a organizzare i dati per l’analisi.",
+     "Identifica i passi essenziali di Filtri e ordinamento e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l21": {
+   "it": {
+    "title": "Sicurezza dei computer",
+    "theory": "Un concetto essenziale di Sicurezza dei computer: i computer si proteggono da virus e accessi non autorizzati. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Sicurezza dei computer, Sofia sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Sicurezza dei computer conferma i computer si proteggono da virus e accessi non autorizzati. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Sicurezza dei computer.",
+     "Descrivi come Sicurezza dei computer appare in una situazione reale.",
+     "Dimostra i computer si proteggono da virus e accessi non autorizzati con un esempio breve.",
+     "Verifica se il risultato di Sicurezza dei computer rispetta la regola.",
+     "Applica Sicurezza dei computer a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Sicurezza dei computer?",
+     "Come riconoscere i computer si proteggono da virus e accessi non autorizzati?",
+     "Quale regola si applica in Sicurezza dei computer?",
+     "Perché Sicurezza dei computer è importante al 3o?",
+     "Quale errore evitiamo in Sicurezza dei computer?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Sicurezza dei computer e comprendi i computer si proteggono da virus e accessi non autorizzati.",
+     "Identifica i passi essenziali di Sicurezza dei computer e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l22": {
+   "it": {
+    "title": "Aggiornamenti software",
+    "theory": "Aggiornamenti software significa gli aggiornamenti migliorano la sicurezza e le funzionalità del software. Al livello 3o impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Leonardo applica Aggiornamenti software in una situazione semplice del 3o: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Aggiornamenti software, gli aggiornamenti migliorano la sicurezza e le funzionalità del software. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Aggiornamenti software.",
+     "Descrivi come Aggiornamenti software appare in una situazione reale.",
+     "Dimostra gli aggiornamenti migliorano la sicurezza e le funzionalità del software con un esempio breve.",
+     "Verifica se il risultato di Aggiornamenti software rispetta la regola.",
+     "Applica Aggiornamenti software a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Aggiornamenti software?",
+     "Come riconoscere gli aggiornamenti migliorano la sicurezza e le funzionalità del software?",
+     "Quale regola si applica in Aggiornamenti software?",
+     "Perché Aggiornamenti software è importante al 3o?",
+     "Quale errore evitiamo in Aggiornamenti software?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Aggiornamenti software e comprendi gli aggiornamenti migliorano la sicurezza e le funzionalità del software.",
+     "Identifica i passi essenziali di Aggiornamenti software e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l23": {
+   "it": {
+    "title": "Backup e ripristino",
+    "theory": "In Backup e ripristino, il backup conserva copie dei dati per il ripristino in caso di bisogno. Il livello 3o ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Chiara prende un esempio concreto di Backup e ripristino dal programma di 3o e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il backup conserva copie dei dati per il ripristino in caso di bisogno. In Backup e ripristino al 3o, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Backup e ripristino.",
+     "Descrivi come Backup e ripristino appare in una situazione reale.",
+     "Dimostra il backup conserva copie dei dati per il ripristino in caso di bisogno con un esempio breve.",
+     "Verifica se il risultato di Backup e ripristino rispetta la regola.",
+     "Applica Backup e ripristino a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Backup e ripristino?",
+     "Come riconoscere il backup conserva copie dei dati per il ripristino in caso di bisogno?",
+     "Quale regola si applica in Backup e ripristino?",
+     "Perché Backup e ripristino è importante al 3o?",
+     "Quale errore evitiamo in Backup e ripristino?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Backup e ripristino e comprendi il backup conserva copie dei dati per il ripristino in caso di bisogno.",
+     "Identifica i passi essenziali di Backup e ripristino e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-medium-3o-l24": {
+   "it": {
+    "title": "Calcolo in rete",
+    "theory": "Un concetto essenziale di Calcolo in rete: il calcolo distribuito ripartisce i compiti su più computer. Al livello 3o lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Calcolo in rete, Luca sceglie un esempio reale del 3o e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Calcolo in rete conferma il calcolo distribuito ripartisce i compiti su più computer. Al livello 3o, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Calcolo in rete.",
+     "Descrivi come Calcolo in rete appare in una situazione reale.",
+     "Dimostra il calcolo distribuito ripartisce i compiti su più computer con un esempio breve.",
+     "Verifica se il risultato di Calcolo in rete rispetta la regola.",
+     "Applica Calcolo in rete a un altro caso del 3o."
+    ],
+    "test": [
+     "Che significa Calcolo in rete?",
+     "Come riconoscere il calcolo distribuito ripartisce i compiti su più computer?",
+     "Quale regola si applica in Calcolo in rete?",
+     "Perché Calcolo in rete è importante al 3o?",
+     "Quale errore evitiamo in Calcolo in rete?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Calcolo in rete e comprendi il calcolo distribuito ripartisce i compiti su più computer.",
+     "Identifica i passi essenziali di Calcolo in rete e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import app from './index.js';
+const html=await(await app.fetch(new Request('https://test.example/'))).text();
+const start=html.indexOf('async function refreshTransitDepartures(button){');
+const end=html.indexOf('function appendMixedTransitComparison(',start);
+assert.ok(start>0&&end>start);
+let calls=0,captured;
+const choice={kind:'transit',title:'Transport mixt',prompt:'Transport mixt',mixedJourney:true,mixedComposition:true,transitDirect:true,
+ journeyOrigin:{latitude:47,longitude:22,label:'Door'},transitDestination:{latitude:44,longitude:26,label:'Destination'},transitDepartureAt:'2026-12-02T03:21:00+02:00'};
+const state={lastTransitChoice:choice,transitRefreshBusy:false,busy:false,moduleSearchBusy:false};
+const sandbox={state,runModuleSearch:async c=>{calls++;captured=c},fetch:()=>{throw Error('mixed refresh must not call generic transit endpoint')},console};
+const refresh=vm.runInNewContext(html.slice(start,end)+';refreshTransitDepartures',sandbox);
+await refresh(null);
+assert.equal(calls,1);assert.equal(captured.mixedJourney,true);assert.equal(captured.mixedComposition,true);
+assert.deepEqual(captured.journeyOrigin,choice.journeyOrigin);assert.deepEqual(captured.transitDestination,choice.transitDestination);
+assert.equal(captured.transitDepartureAt,choice.transitDepartureAt);
+state.moduleSearchBusy=true;await refresh(null);assert.equal(calls,1,'A repeated tap does not send a second query');
+assert.ok(!html.includes('scheduleMixedAutoRefresh('),'No hidden automatic re-query');
+assert.ok(html.includes("status.classList.add('mixed-wait-word','transit-wait-pulse')"));
+assert.ok(html.includes(".module-quick-sheet.mixed-search-waiting .module-quick-header{display:none}"));
+console.log('PASS mixed refresh retains streamed search, no generic bypass, no duplicate requests, pulsing single-message wait');

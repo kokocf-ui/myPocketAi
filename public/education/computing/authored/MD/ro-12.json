@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "medium",
+ "grade": "12",
+ "version": "",
+ "source": "https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf",
+ "sourceTitle": "Programa de studiu pentru disciplina Informatică, gimnaziu, clasele VII–IX, aprobată prin Ordin MECC nr. 906/2019",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Informatică",
+  "Lecția pe înțeles",
+  "Exemplu",
+  "Ce ne arată exemplul",
+  "Exerciții",
+  "Test",
+  "Activități originale, făcute după programa școlară; nu înlocuiesc manualul sau ora de la clasă.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "units": [
+  {
+   "title": "Proiecte și sisteme",
+   "keys": [
+    "eu-year-md-medium-12-l01",
+    "eu-year-md-medium-12-l02",
+    "eu-year-md-medium-12-l03",
+    "eu-year-md-medium-12-l04",
+    "eu-year-md-medium-12-l05",
+    "eu-year-md-medium-12-l06"
+   ]
+  },
+  {
+   "title": "Etica și perspectivă",
+   "keys": [
+    "eu-year-md-medium-12-l07",
+    "eu-year-md-medium-12-l08",
+    "eu-year-md-medium-12-l09",
+    "eu-year-md-medium-12-l10",
+    "eu-year-md-medium-12-l11",
+    "eu-year-md-medium-12-l12"
+   ]
+  },
+  {
+   "title": "Concepte suplimentare",
+   "keys": [
+    "eu-year-md-medium-12-l13",
+    "eu-year-md-medium-12-l14",
+    "eu-year-md-medium-12-l15",
+    "eu-year-md-medium-12-l16",
+    "eu-year-md-medium-12-l17",
+    "eu-year-md-medium-12-l18",
+    "eu-year-md-medium-12-l19",
+    "eu-year-md-medium-12-l20",
+    "eu-year-md-medium-12-l21",
+    "eu-year-md-medium-12-l22",
+    "eu-year-md-medium-12-l23",
+    "eu-year-md-medium-12-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-medium-12-l01": {
+   "ro": {
+    "title": "Planificarea unui proiect",
+    "theory": "Planificarea unui proiect înseamnă planificarea unui proiect începe cu analizarea problemei și etapelor. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Planificarea unui proiect din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată planificarea unui proiect începe cu analizarea problemei și etapelor. În Planificarea unui proiect la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Planificarea unui proiect.",
+     "Descrii cum apare Planificarea unui proiect într-o situație reală.",
+     "Demonstrează planificarea unui proiect începe cu analizarea problemei și etapelor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Planificarea unui proiect respectă regulă.",
+     "Aplică Planificarea unui proiect la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Planificarea unui proiect?",
+     "Cum recunoaștem planificarea unui proiect începe cu analizarea problemei și etapelor?",
+     "Ce regulă aplicăm în Planificarea unui proiect?",
+     "De ce contează Planificarea unui proiect la 12?",
+     "Ce greșeală evităm în Planificarea unui proiect?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Planificarea unui proiect și înțelegeți planificarea unui proiect începe cu analizarea problemei și etapelor.",
+     "Identificați pașii esențiali din Planificarea unui proiect și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l02": {
+   "ro": {
+    "title": "Documentarea codului",
+    "theory": "În Documentarea codului, documentarea codului explică logica și facilitează întreținerea. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Documentarea codului, Elena își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Documentarea codului confirmă documentarea codului explică logica și facilitează întreținerea. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Documentarea codului.",
+     "Descrii cum apare Documentarea codului într-o situație reală.",
+     "Demonstrează documentarea codului explică logica și facilitează întreținerea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Documentarea codului respectă regulă.",
+     "Aplică Documentarea codului la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Documentarea codului?",
+     "Cum recunoaștem documentarea codului explică logica și facilitează întreținerea?",
+     "Ce regulă aplicăm în Documentarea codului?",
+     "De ce contează Documentarea codului la 12?",
+     "Ce greșeală evităm în Documentarea codului?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Documentarea codului și înțelegeți documentarea codului explică logica și facilitează întreținerea.",
+     "Identificați pașii esențiali din Documentarea codului și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l03": {
+   "ro": {
+    "title": "Versionarea codului",
+    "theory": "Un concept esențial în Versionarea codului: versionarea păstrează istoricul modificărilor și permite colaborarea. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Andrei aplică Versionarea codului într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Versionarea codului, versionarea păstrează istoricul modificărilor și permite colaborarea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Versionarea codului.",
+     "Descrii cum apare Versionarea codului într-o situație reală.",
+     "Demonstrează versionarea păstrează istoricul modificărilor și permite colaborarea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Versionarea codului respectă regulă.",
+     "Aplică Versionarea codului la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Versionarea codului?",
+     "Cum recunoaștem versionarea păstrează istoricul modificărilor și permite colaborarea?",
+     "Ce regulă aplicăm în Versionarea codului?",
+     "De ce contează Versionarea codului la 12?",
+     "Ce greșeală evităm în Versionarea codului?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Versionarea codului și înțelegeți versionarea păstrează istoricul modificărilor și permite colaborarea.",
+     "Identificați pașii esențiali din Versionarea codului și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l04": {
+   "ro": {
+    "title": "Sisteme distribuite",
+    "theory": "Sisteme distribuite înseamnă sisteme distribuite coordonează mai multe mașini care comunică în rețea. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Sisteme distribuite din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată sisteme distribuite coordonează mai multe mașini care comunică în rețea. În Sisteme distribuite la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Sisteme distribuite.",
+     "Descrii cum apare Sisteme distribuite într-o situație reală.",
+     "Demonstrează sisteme distribuite coordonează mai multe mașini care comunică în rețea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Sisteme distribuite respectă regulă.",
+     "Aplică Sisteme distribuite la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Sisteme distribuite?",
+     "Cum recunoaștem sisteme distribuite coordonează mai multe mașini care comunică în rețea?",
+     "Ce regulă aplicăm în Sisteme distribuite?",
+     "De ce contează Sisteme distribuite la 12?",
+     "Ce greșeală evităm în Sisteme distribuite?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Sisteme distribuite și înțelegeți sisteme distribuite coordonează mai multe mașini care comunică în rețea.",
+     "Identificați pașii esențiali din Sisteme distribuite și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l05": {
+   "ro": {
+    "title": "Arhitecturi cloud",
+    "theory": "În Arhitecturi cloud, arhitecturi cloud distribuie servicii pe mai multe servere pentru disponibilitate. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Arhitecturi cloud, Paul își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Arhitecturi cloud confirmă arhitecturi cloud distribuie servicii pe mai multe servere pentru disponibilitate. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Arhitecturi cloud.",
+     "Descrii cum apare Arhitecturi cloud într-o situație reală.",
+     "Demonstrează arhitecturi cloud distribuie servicii pe mai multe servere pentru disponibilitate cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Arhitecturi cloud respectă regulă.",
+     "Aplică Arhitecturi cloud la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Arhitecturi cloud?",
+     "Cum recunoaștem arhitecturi cloud distribuie servicii pe mai multe servere pentru disponibilitate?",
+     "Ce regulă aplicăm în Arhitecturi cloud?",
+     "De ce contează Arhitecturi cloud la 12?",
+     "Ce greșeală evităm în Arhitecturi cloud?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Arhitecturi cloud și înțelegeți arhitecturi cloud distribuie servicii pe mai multe servere pentru disponibilitate.",
+     "Identificați pașii esențiali din Arhitecturi cloud și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l06": {
+   "ro": {
+    "title": "Toleranța la erori",
+    "theory": "Un concept esențial în Toleranța la erori: toleranța la erori permite sistemului să funcționeze și la pană. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Ion aplică Toleranța la erori într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Toleranța la erori, toleranța la erori permite sistemului să funcționeze și la pană. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Toleranța la erori.",
+     "Descrii cum apare Toleranța la erori într-o situație reală.",
+     "Demonstrează toleranța la erori permite sistemului să funcționeze și la pană cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Toleranța la erori respectă regulă.",
+     "Aplică Toleranța la erori la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Toleranța la erori?",
+     "Cum recunoaștem toleranța la erori permite sistemului să funcționeze și la pană?",
+     "Ce regulă aplicăm în Toleranța la erori?",
+     "De ce contează Toleranța la erori la 12?",
+     "Ce greșeală evităm în Toleranța la erori?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Toleranța la erori și înțelegeți toleranța la erori permite sistemului să funcționeze și la pană.",
+     "Identificați pașii esențiali din Toleranța la erori și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l07": {
+   "ro": {
+    "title": "Securitate și confidentialitate",
+    "theory": "Securitate și confidentialitate înseamnă securitatea protejează date, confidentialitatea asigură folosirea cu consimțământ. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Securitate și confidentialitate, Daria își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Securitate și confidentialitate confirmă securitatea protejează date, confidentialitatea asigură folosirea cu consimțământ. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Securitate și confidentialitate.",
+     "Descrii cum apare Securitate și confidentialitate într-o situație reală.",
+     "Demonstrează securitatea protejează date, confidentialitatea asigură folosirea cu consimțământ cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitate și confidentialitate respectă regulă.",
+     "Aplică Securitate și confidentialitate la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Securitate și confidentialitate?",
+     "Cum recunoaștem securitatea protejează date, confidentialitatea asigură folosirea cu consimțământ?",
+     "Ce regulă aplicăm în Securitate și confidentialitate?",
+     "De ce contează Securitate și confidentialitate la 12?",
+     "Ce greșeală evităm în Securitate și confidentialitate?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitate și confidentialitate și înțelegeți securitatea protejează date, confidentialitatea asigură folosirea cu consimțământ.",
+     "Identificați pașii esențiali din Securitate și confidentialitate și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l08": {
+   "ro": {
+    "title": "Criptografia aplicată",
+    "theory": "În Criptografia aplicată, criptografia ascunde informațiile și protejează transmiterea. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Ana aplică Criptografia aplicată într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Criptografia aplicată, criptografia ascunde informațiile și protejează transmiterea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Criptografia aplicată.",
+     "Descrii cum apare Criptografia aplicată într-o situație reală.",
+     "Demonstrează criptografia ascunde informațiile și protejează transmiterea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Criptografia aplicată respectă regulă.",
+     "Aplică Criptografia aplicată la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Criptografia aplicată?",
+     "Cum recunoaștem criptografia ascunde informațiile și protejează transmiterea?",
+     "Ce regulă aplicăm în Criptografia aplicată?",
+     "De ce contează Criptografia aplicată la 12?",
+     "Ce greșeală evităm în Criptografia aplicată?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Criptografia aplicată și înțelegeți criptografia ascunde informațiile și protejează transmiterea.",
+     "Identificați pașii esențiali din Criptografia aplicată și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l09": {
+   "ro": {
+    "title": "Protocole și straturi",
+    "theory": "Un concept esențial în Protocole și straturi: protocole în straturi structura comunicarea rețea cu roluri definiți. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Protocole și straturi din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată protocole în straturi structura comunicarea rețea cu roluri definiți. În Protocole și straturi la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Protocole și straturi.",
+     "Descrii cum apare Protocole și straturi într-o situație reală.",
+     "Demonstrează protocole în straturi structura comunicarea rețea cu roluri definiți cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Protocole și straturi respectă regulă.",
+     "Aplică Protocole și straturi la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Protocole și straturi?",
+     "Cum recunoaștem protocole în straturi structura comunicarea rețea cu roluri definiți?",
+     "Ce regulă aplicăm în Protocole și straturi?",
+     "De ce contează Protocole și straturi la 12?",
+     "Ce greșeală evităm în Protocole și straturi?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Protocole și straturi și înțelegeți protocole în straturi structura comunicarea rețea cu roluri definiți.",
+     "Identificați pașii esențiali din Protocole și straturi și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l10": {
+   "ro": {
+    "title": "Impactul tehnologic",
+    "theory": "Impactul tehnologic înseamnă tehnologia afectează munca, sănătatea, mediul și drepturile. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Impactul tehnologic, Elena își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Impactul tehnologic confirmă tehnologia afectează munca, sănătatea, mediul și drepturile. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Impactul tehnologic.",
+     "Descrii cum apare Impactul tehnologic într-o situație reală.",
+     "Demonstrează tehnologia afectează munca, sănătatea, mediul și drepturile cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Impactul tehnologic respectă regulă.",
+     "Aplică Impactul tehnologic la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Impactul tehnologic?",
+     "Cum recunoaștem tehnologia afectează munca, sănătatea, mediul și drepturile?",
+     "Ce regulă aplicăm în Impactul tehnologic?",
+     "De ce contează Impactul tehnologic la 12?",
+     "Ce greșeală evităm în Impactul tehnologic?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Impactul tehnologic și înțelegeți tehnologia afectează munca, sănătatea, mediul și drepturile.",
+     "Identificați pașii esențiali din Impactul tehnologic și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l11": {
+   "ro": {
+    "title": "Etică tehnologică",
+    "theory": "În Etică tehnologică, etica tehnologică ne îndrumă să inovari cu responsabilitate. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Andrei aplică Etică tehnologică într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Etică tehnologică, etica tehnologică ne îndrumă să inovari cu responsabilitate. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Etică tehnologică.",
+     "Descrii cum apare Etică tehnologică într-o situație reală.",
+     "Demonstrează etica tehnologică ne îndrumă să inovari cu responsabilitate cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Etică tehnologică respectă regulă.",
+     "Aplică Etică tehnologică la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Etică tehnologică?",
+     "Cum recunoaștem etica tehnologică ne îndrumă să inovari cu responsabilitate?",
+     "Ce regulă aplicăm în Etică tehnologică?",
+     "De ce contează Etică tehnologică la 12?",
+     "Ce greșeală evităm în Etică tehnologică?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Etică tehnologică și înțelegeți etica tehnologică ne îndrumă să inovari cu responsabilitate.",
+     "Identificați pașii esențiali din Etică tehnologică și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l12": {
+   "ro": {
+    "title": "Perspective digitale",
+    "theory": "Un concept esențial în Perspective digitale: perspective digitale consideră efectele pe termen lung ale tehnologiei. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Perspective digitale din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată perspective digitale consideră efectele pe termen lung ale tehnologiei. În Perspective digitale la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Perspective digitale.",
+     "Descrii cum apare Perspective digitale într-o situație reală.",
+     "Demonstrează perspective digitale consideră efectele pe termen lung ale tehnologiei cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Perspective digitale respectă regulă.",
+     "Aplică Perspective digitale la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Perspective digitale?",
+     "Cum recunoaștem perspective digitale consideră efectele pe termen lung ale tehnologiei?",
+     "Ce regulă aplicăm în Perspective digitale?",
+     "De ce contează Perspective digitale la 12?",
+     "Ce greșeală evităm în Perspective digitale?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Perspective digitale și înțelegeți perspective digitale consideră efectele pe termen lung ale tehnologiei.",
+     "Identificați pașii esențiali din Perspective digitale și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l13": {
+   "ro": {
+    "title": "Clopul de date și unități",
+    "theory": "Clopul de date și unități înseamnă datele sunt măsurate în biți, octeți și alte unități binary. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Paul aplică Clopul de date și unități într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Clopul de date și unități, datele sunt măsurate în biți, octeți și alte unități binary. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Clopul de date și unități.",
+     "Descrii cum apare Clopul de date și unități într-o situație reală.",
+     "Demonstrează datele sunt măsurate în biți, octeți și alte unități binary cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Clopul de date și unități respectă regulă.",
+     "Aplică Clopul de date și unități la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Clopul de date și unități?",
+     "Cum recunoaștem datele sunt măsurate în biți, octeți și alte unități binary?",
+     "Ce regulă aplicăm în Clopul de date și unități?",
+     "De ce contează Clopul de date și unități la 12?",
+     "Ce greșeală evităm în Clopul de date și unități?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Clopul de date și unități și înțelegeți datele sunt măsurate în biți, octeți și alte unități binary.",
+     "Identificați pașii esențiali din Clopul de date și unități și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l14": {
+   "ro": {
+    "title": "Convertirea de date",
+    "theory": "În Convertirea de date, datele se convertesc între tipuri și formate pentru a fi folosite corect. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Ion ia un exemplu concret de Convertirea de date din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată datele se convertesc între tipuri și formate pentru a fi folosite corect. În Convertirea de date la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Convertirea de date.",
+     "Descrii cum apare Convertirea de date într-o situație reală.",
+     "Demonstrează datele se convertesc între tipuri și formate pentru a fi folosite corect cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Convertirea de date respectă regulă.",
+     "Aplică Convertirea de date la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Convertirea de date?",
+     "Cum recunoaștem datele se convertesc între tipuri și formate pentru a fi folosite corect?",
+     "Ce regulă aplicăm în Convertirea de date?",
+     "De ce contează Convertirea de date la 12?",
+     "Ce greșeală evităm în Convertirea de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Convertirea de date și înțelegeți datele se convertesc între tipuri și formate pentru a fi folosite corect.",
+     "Identificați pașii esențiali din Convertirea de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l15": {
+   "ro": {
+    "title": "Interfața utilizator",
+    "theory": "Un concept esențial în Interfața utilizator: interfața permite interacționarea cu programul prin elemente vizuale. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Interfața utilizator, Daria își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Interfața utilizator confirmă interfața permite interacționarea cu programul prin elemente vizuale. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Interfața utilizator.",
+     "Descrii cum apare Interfața utilizator într-o situație reală.",
+     "Demonstrează interfața permite interacționarea cu programul prin elemente vizuale cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Interfața utilizator respectă regulă.",
+     "Aplică Interfața utilizator la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Interfața utilizator?",
+     "Cum recunoaștem interfața permite interacționarea cu programul prin elemente vizuale?",
+     "Ce regulă aplicăm în Interfața utilizator?",
+     "De ce contează Interfața utilizator la 12?",
+     "Ce greșeală evităm în Interfața utilizator?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Interfața utilizator și înțelegeți interfața permite interacționarea cu programul prin elemente vizuale.",
+     "Identificați pașii esențiali din Interfața utilizator și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l16": {
+   "ro": {
+    "title": "Meniuri și comando",
+    "theory": "Meniuri și comando înseamnă meniuri și comenzi permit accesul la funcțiile programului. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ana aplică Meniuri și comando într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Meniuri și comando, meniuri și comenzi permit accesul la funcțiile programului. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Meniuri și comando.",
+     "Descrii cum apare Meniuri și comando într-o situație reală.",
+     "Demonstrează meniuri și comenzi permit accesul la funcțiile programului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Meniuri și comando respectă regulă.",
+     "Aplică Meniuri și comando la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Meniuri și comando?",
+     "Cum recunoaștem meniuri și comenzi permit accesul la funcțiile programului?",
+     "Ce regulă aplicăm în Meniuri și comando?",
+     "De ce contează Meniuri și comando la 12?",
+     "Ce greșeală evităm în Meniuri și comando?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Meniuri și comando și înțelegeți meniuri și comenzi permit accesul la funcțiile programului.",
+     "Identificați pașii esențiali din Meniuri și comando și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l17": {
+   "ro": {
+    "title": "Căutarea în text",
+    "theory": "În Căutarea în text, căutarea în text găsește și substituie fragmente conform criteriilor. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Căutarea în text din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată căutarea în text găsește și substituie fragmente conform criteriilor. În Căutarea în text la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Căutarea în text.",
+     "Descrii cum apare Căutarea în text într-o situație reală.",
+     "Demonstrează căutarea în text găsește și substituie fragmente conform criteriilor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Căutarea în text respectă regulă.",
+     "Aplică Căutarea în text la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Căutarea în text?",
+     "Cum recunoaștem căutarea în text găsește și substituie fragmente conform criteriilor?",
+     "Ce regulă aplicăm în Căutarea în text?",
+     "De ce contează Căutarea în text la 12?",
+     "Ce greșeală evităm în Căutarea în text?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Căutarea în text și înțelegeți căutarea în text găsește și substituie fragmente conform criteriilor.",
+     "Identificați pașii esențiali din Căutarea în text și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l18": {
+   "ro": {
+    "title": "Tablouri și calcule",
+    "theory": "Un concept esențial în Tablouri și calcule: tablouri înfășoară date în celule unde se execută calcule numerice. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Tablouri și calcule, Elena își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Tablouri și calcule confirmă tablouri înfășoară date în celule unde se execută calcule numerice. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Tablouri și calcule.",
+     "Descrii cum apare Tablouri și calcule într-o situație reală.",
+     "Demonstrează tablouri înfășoară date în celule unde se execută calcule numerice cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Tablouri și calcule respectă regulă.",
+     "Aplică Tablouri și calcule la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Tablouri și calcule?",
+     "Cum recunoaștem tablouri înfășoară date în celule unde se execută calcule numerice?",
+     "Ce regulă aplicăm în Tablouri și calcule?",
+     "De ce contează Tablouri și calcule la 12?",
+     "Ce greșeală evităm în Tablouri și calcule?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Tablouri și calcule și înțelegeți tablouri înfășoară date în celule unde se execută calcule numerice.",
+     "Identificați pașii esențiali din Tablouri și calcule și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l19": {
+   "ro": {
+    "title": "Grafice și diagrame",
+    "theory": "Grafice și diagrame înseamnă graficele și diagramele prezintă date numerice în formă vizuală. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Andrei aplică Grafice și diagrame într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Grafice și diagrame, graficele și diagramele prezintă date numerice în formă vizuală. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Grafice și diagrame.",
+     "Descrii cum apare Grafice și diagrame într-o situație reală.",
+     "Demonstrează graficele și diagramele prezintă date numerice în formă vizuală cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Grafice și diagrame respectă regulă.",
+     "Aplică Grafice și diagrame la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Grafice și diagrame?",
+     "Cum recunoaștem graficele și diagramele prezintă date numerice în formă vizuală?",
+     "Ce regulă aplicăm în Grafice și diagrame?",
+     "De ce contează Grafice și diagrame la 12?",
+     "Ce greșeală evităm în Grafice și diagrame?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Grafice și diagrame și înțelegeți graficele și diagramele prezintă date numerice în formă vizuală.",
+     "Identificați pașii esențiali din Grafice și diagrame și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l20": {
+   "ro": {
+    "title": "Filtre și sortare",
+    "theory": "În Filtre și sortare, filtrele și sortarea ajută la organizarea datelor pentru analiză. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Filtre și sortare din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată filtrele și sortarea ajută la organizarea datelor pentru analiză. În Filtre și sortare la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Filtre și sortare.",
+     "Descrii cum apare Filtre și sortare într-o situație reală.",
+     "Demonstrează filtrele și sortarea ajută la organizarea datelor pentru analiză cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Filtre și sortare respectă regulă.",
+     "Aplică Filtre și sortare la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Filtre și sortare?",
+     "Cum recunoaștem filtrele și sortarea ajută la organizarea datelor pentru analiză?",
+     "Ce regulă aplicăm în Filtre și sortare?",
+     "De ce contează Filtre și sortare la 12?",
+     "Ce greșeală evităm în Filtre și sortare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Filtre și sortare și înțelegeți filtrele și sortarea ajută la organizarea datelor pentru analiză.",
+     "Identificați pașii esențiali din Filtre și sortare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l21": {
+   "ro": {
+    "title": "Securitatea calculatoarelor",
+    "theory": "Un concept esențial în Securitatea calculatoarelor: calculatoarele se protejează de virusuri și acces neautorizat. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Securitatea calculatoarelor, Paul își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Securitatea calculatoarelor confirmă calculatoarele se protejează de virusuri și acces neautorizat. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea calculatoarelor.",
+     "Descrii cum apare Securitatea calculatoarelor într-o situație reală.",
+     "Demonstrează calculatoarele se protejează de virusuri și acces neautorizat cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea calculatoarelor respectă regulă.",
+     "Aplică Securitatea calculatoarelor la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea calculatoarelor?",
+     "Cum recunoaștem calculatoarele se protejează de virusuri și acces neautorizat?",
+     "Ce regulă aplicăm în Securitatea calculatoarelor?",
+     "De ce contează Securitatea calculatoarelor la 12?",
+     "Ce greșeală evităm în Securitatea calculatoarelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea calculatoarelor și înțelegeți calculatoarele se protejează de virusuri și acces neautorizat.",
+     "Identificați pașii esențiali din Securitatea calculatoarelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l22": {
+   "ro": {
+    "title": "Actualizările software",
+    "theory": "Actualizările software înseamnă actualizările software îmbunătățesc securitatea și funcționalitatea. La nivelul 12 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ion aplică Actualizările software într-o situație simplă de la 12: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Actualizările software, actualizările software îmbunătățesc securitatea și funcționalitatea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Actualizările software.",
+     "Descrii cum apare Actualizările software într-o situație reală.",
+     "Demonstrează actualizările software îmbunătățesc securitatea și funcționalitatea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Actualizările software respectă regulă.",
+     "Aplică Actualizările software la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Actualizările software?",
+     "Cum recunoaștem actualizările software îmbunătățesc securitatea și funcționalitatea?",
+     "Ce regulă aplicăm în Actualizările software?",
+     "De ce contează Actualizările software la 12?",
+     "Ce greșeală evităm în Actualizările software?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Actualizările software și înțelegeți actualizările software îmbunătățesc securitatea și funcționalitatea.",
+     "Identificați pașii esențiali din Actualizările software și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l23": {
+   "ro": {
+    "title": "Backup și restaurare",
+    "theory": "În Backup și restaurare, backup-ul păstrează copii ale datelor pentru restaurare la nevoie. Anul 12 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Daria ia un exemplu concret de Backup și restaurare din programul de clasa 12 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată backup-ul păstrează copii ale datelor pentru restaurare la nevoie. În Backup și restaurare la 12, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Backup și restaurare.",
+     "Descrii cum apare Backup și restaurare într-o situație reală.",
+     "Demonstrează backup-ul păstrează copii ale datelor pentru restaurare la nevoie cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Backup și restaurare respectă regulă.",
+     "Aplică Backup și restaurare la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Backup și restaurare?",
+     "Cum recunoaștem backup-ul păstrează copii ale datelor pentru restaurare la nevoie?",
+     "Ce regulă aplicăm în Backup și restaurare?",
+     "De ce contează Backup și restaurare la 12?",
+     "Ce greșeală evităm în Backup și restaurare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Backup și restaurare și înțelegeți backup-ul păstrează copii ale datelor pentru restaurare la nevoie.",
+     "Identificați pașii esențiali din Backup și restaurare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-medium-12-l24": {
+   "ro": {
+    "title": "Calcularea în rețea",
+    "theory": "Un concept esențial în Calcularea în rețea: calculul distribuit împarte sarcinile pe mai multe calculatoare. În clasa/anul 12 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Calcularea în rețea, Ana își alege un exemplu real din 12 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Calcularea în rețea confirmă calculul distribuit împarte sarcinile pe mai multe calculatoare. La clasa 12 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Calcularea în rețea.",
+     "Descrii cum apare Calcularea în rețea într-o situație reală.",
+     "Demonstrează calculul distribuit împarte sarcinile pe mai multe calculatoare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Calcularea în rețea respectă regulă.",
+     "Aplică Calcularea în rețea la un alt caz de la 12."
+    ],
+    "test": [
+     "Ce înseamnă Calcularea în rețea?",
+     "Cum recunoaștem calculul distribuit împarte sarcinile pe mai multe calculatoare?",
+     "Ce regulă aplicăm în Calcularea în rețea?",
+     "De ce contează Calcularea în rețea la 12?",
+     "Ce greșeală evităm în Calcularea în rețea?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Calcularea în rețea și înțelegeți calculul distribuit împarte sarcinile pe mai multe calculatoare.",
+     "Identificați pașii esențiali din Calcularea în rețea și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  }
+ }
+}

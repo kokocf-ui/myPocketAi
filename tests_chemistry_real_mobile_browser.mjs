@@ -8,8 +8,9 @@ import {chromium} from 'playwright';
 fs.mkdirSync('chemistry-browser-audit',{recursive:true});
 const server=http.createServer(async(req,res)=>{
  try{
-  const asset=req.url.match(/^\/education\/science\/shared\/(physics|chemistry|biology|astronomy)\.json$/);
-  if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public/education/science/shared/'+asset[1]+'.json',import.meta.url)));return}
+  if(/^\/education\/study-v1\/(math|physics|chemistry|biology)\.json$/.test(req.url)){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public'+req.url,import.meta.url)));return}
+  const asset=req.url.match(/^\/education\/science\/shared-v2\/(physics|chemistry|biology|astronomy)\.json$/);
+  if(asset){res.writeHead(200,{'Content-Type':'application/json'});res.end(fs.readFileSync(new URL('./public/education/science/shared-v2/'+asset[1]+'.json',import.meta.url)));return}
 
   const answer=await frontend.fetch(new Request('http://localhost:3881'+req.url,{headers:req.headers}),
    {COMMUNICATION_ORACLE_ORIGIN:''});
@@ -50,12 +51,10 @@ page.on('pageerror',e=>exceptions.push(String(e)));
 const dialog=page.locator('#educationPagedLessonDialog');
 try{
  const tiles=await navigate(page,'RO');
- // Home is shown on the top-left of the Education header (user-requested
- // restore); Back stays pinned on the right of the same row, so the two
- // are visually distinct.
- const topHome=page.locator('#view-module .module-actions-row > .module-home-btn');
+ // Home (X) lives in the fixed global header; Back (Înapoi) sits to its left.
+ const topHome=page.locator('.app-header [data-nav-home]');
  if(await topHome.count())assert.equal(await topHome.isVisible(),true,
-  'The header Acasă (Home) button must be visible again');
+  'The fixed-header Acasă (X) button must be visible');
 
  let labels=await tiles.allTextContents();
  assert.ok(!labels.some(x=>/Clasa\s+(?:a\s+)?(?:5|6)\b|Grade\s+(?:5|6)\b/i.test(x)),
@@ -75,11 +74,12 @@ try{
   const scrollBar=await page.locator('#view-module .science-choice-list').evaluate(element=>
    getComputedStyle(element,'::-webkit-scrollbar').width);
   assert.equal(scrollBar,'0px','Native WebView scrollbar must be hidden beside custom drag grip');
-  const backButton=page.locator('#view-module .pocket-inline-back').first();
-  if(await backButton.count()){
-   const [b,r]=await Promise.all([backButton.boundingBox(),page.locator('#view-module').boundingBox()]);
-   if(b&&r)assert.ok(b.x+b.width/2>=r.x+r.width/2,
-    'Back must stay to the right; left side must not contain a second Home');
+  // Back (Înapoi) sits left of Home (X) inside the fixed global header.
+  const headerBack=page.locator('.app-header [data-nav-back]');
+  if(await headerBack.count()){
+   const [b,h]=await Promise.all([headerBack.boundingBox(),page.locator('.app-header').boundingBox()]);
+   if(b&&h)assert.ok(b.x+b.width/2<=h.x+h.width/2,
+    'Back must stay on the left of the fixed header');
   }
   assert.equal(new Set(chapterLabels).size,chapterLabels.length);
   if(lastChapters&&grade===8)assert.notDeepEqual(chapterLabels,lastChapters,
@@ -99,8 +99,8 @@ try{
   const backInReader=header.locator('button.pocket-nav-return').first();
   if(await backInReader.count()){
    const [btn,area]=await Promise.all([backInReader.boundingBox(),header.boundingBox()]);
-   if(btn&&area)assert.ok(btn.x+btn.width/2>=area.x+area.width/2,
-    'Lesson reader Back button must always be in the right-hand portion');
+   if(btn&&area)assert.ok(btn.x+btn.width/2<=area.x+area.width/2,
+    'Lesson reader Back button must stay on the left side');
   }
   const body=await dialog.locator('.education-paged-text').innerText();
   assert.ok(body.length>=200,'One-paragraph Chemistry lesson '+grade);

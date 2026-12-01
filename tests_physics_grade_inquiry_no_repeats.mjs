@@ -8,7 +8,9 @@ import {THEORY_ENTRIES} from './education_theory.mjs';
 let checks=0;
 for(const [country,gradeA,gradeB,topic] of [
  ['PT','7','8','energy'],
- ['MD','6','7','energy'],
+ // MD 6 and MD 8 both carry the official «Fenomene termice» unit (MECC 906/2019);
+ // the old energy pair assumed the pre-verification invented sequence.
+ ['MD','6','8','heat'],
  ['SK','6','7','heat'],
  ['FR','6e','5e','energy']
 ]){

@@ -1,10 +1,8 @@
-// Batch 8 (final batch) of the 50-country Mathematics completion board (2026/27):
+// Batch 8 (final batch) of the European Mathematics completion board (2026/27):
 // Türkiye (TR), Russia (RU), Andorra (AD), Liechtenstein (LI), Monaco (MC),
-// San Marino (SM), and Vatican City (VA) — completing 50 / 50 European systems.
-// Vatican City (VA) preserves its honest external-school selector for
-// beginner/lower/medium ('external-curriculum' — students attend Italian or
-// international schools in Rome; no Vatican K-12 syllabus is invented) and
-// serves decoupled university packs for advanced (univ-1..univ-4).
+// San Marino (SM) — completing 49 / 49 European systems.
+// Vatican City was transferred to Italy and is no longer a separate European
+// education jurisdiction, so it is not part of this batch.
 // Imported ONLY by curriculum_pack_catalog.mjs -> ./public/packs/ (0 KB in Worker JS).
 
 import { B2_PRIMARY_BANK } from './math_batch2_bank_primary_2026.mjs';
@@ -16,12 +14,8 @@ import { B58_EXTRA_BANK } from './math_batch5_8_bank_2026.mjs';
 import { BATCH8_MATH_PLAN } from './math_batch8_plan_2026.mjs';
 
 export { BATCH8_MATH_PLAN };
-export const BATCH8_MATH_COUNTRIES = Object.freeze(['TR', 'RU', 'AD', 'LI', 'MC', 'SM', 'VA']);
-export const BATCH8_NATIVE_YEARS = Object.freeze([
-  'VA:beginner:external-curriculum',
-  'VA:lower:external-curriculum',
-  'VA:medium:external-curriculum'
-]);
+export const BATCH8_MATH_COUNTRIES = Object.freeze(['TR', 'RU', 'AD', 'LI', 'MC', 'SM']);
+export const BATCH8_NATIVE_YEARS = Object.freeze([]);
 
 export const BATCH8_MATH_SOURCES = Object.freeze({
   TR: { beginner: 'https://mufredat.meb.gov.tr/', lower: 'https://mufredat.meb.gov.tr/', medium: 'https://tymm.meb.gov.tr/' },
@@ -30,7 +24,6 @@ export const BATCH8_MATH_SOURCES = Object.freeze({
   LI: { beginner: 'https://fl.lehrplan.ch/', lower: 'https://fl.lehrplan.ch/', medium: 'https://www.llv.li/de/landesverwaltung/schulamt' },
   MC: { beginner: 'https://monservicepublic.gouv.mc/themes/education', lower: 'https://monservicepublic.gouv.mc/themes/education', medium: 'https://monservicepublic.gouv.mc/themes/education' },
   SM: { beginner: 'https://www.istruzioneecultura.sm/', lower: 'https://www.istruzioneecultura.sm/', medium: 'https://www.istruzioneecultura.sm/' },
-  VA: { advanced: 'https://www.educatio.va/' },
   university: 'https://ehea.info/'
 });
 
@@ -49,8 +42,7 @@ const CURRENCY = Object.freeze({
   AD: 'euro',
   LI: 'franci elvețieni',
   MC: 'euro',
-  SM: 'euro',
-  VA: 'euro'
+  SM: 'euro'
 });
 
 export const BATCH8_COUNTRY_NAMES = Object.freeze({
@@ -59,8 +51,7 @@ export const BATCH8_COUNTRY_NAMES = Object.freeze({
   AD: 'Andorra',
   LI: 'Liechtenstein',
   MC: 'Monaco',
-  SM: 'San Marino',
-  VA: 'Cetatea Vaticanului'
+  SM: 'San Marino'
 });
 
 const UNIT_TITLES = Object.freeze({
@@ -93,10 +84,6 @@ const UNIT_TITLES = Object.freeze({
     arithmetic: 'Numeri e operazioni', geometry: 'Spazio e figure (Geometria)', measurement: 'Grandezze e misure', algebra: 'Algebra',
     statistics: 'Dati, statistica e probabilità', functions: 'Relazioni e funzioni', trigonometry: 'Goniometria e trigonometria', analysis: 'Analisi matematica',
     'linear-algebra': 'Algebra lineare', discrete: 'Matematica discreta', differential: 'Equazioni differenziali'
-  },
-  VA: {
-    analysis: 'Analisi matematica', 'linear-algebra': 'Algebra lineare', statistics: 'Probabilità e statistica',
-    discrete: 'Matematica discreta', differential: 'Equazioni differenziali'
   }
 });
 
@@ -127,7 +114,7 @@ function gradeLabel(country, stage, grade) {
     if (country === 'LI') return g === '4' ? 'Masterstudium Mathematik (EHEA), 1. Jahr' : 'Bachelorstudium Mathematik (EHEA), ' + g + '. Jahr';
     if (country === 'MC') return g === '4' ? 'Master 1 Mathématiques (enseignement supérieur partenaire)' : 'Licence de Mathématiques, L' + g;
     if (country === 'SM') return g === '4' ? 'Laurea Magistrale (1º anno, area matematica)' : 'Laurea Triennale (area matematica), ' + g + 'º anno';
-    return g === '4' ? ' Secondo ciclo / Licenza accademica (EHEA – Santa Sede), 1º anno' : 'Primo ciclo accademico (EHEA – Santa Sede), ' + g + 'º anno';
+    return g === '4' ? 'Secondo ciclo / Laurea Magistrale (EHEA), 1º anno' : 'Primo ciclo / Laurea Triennale (EHEA), ' + g + 'º anno';
   }
   if (country === 'TR') return g + '. Sınıf (' + (stage === 'beginner' ? 'İlkokul' : stage === 'lower' ? 'Ortaokul' : 'Lise') + ')';
   if (country === 'RU') return g + ' класс';
@@ -146,7 +133,7 @@ function gradeLabel(country, stage, grade) {
 }
 
 function sourceFor(country, stage) {
-  if (stage === 'advanced') return country === 'VA' ? BATCH8_MATH_SOURCES.VA.advanced : BATCH8_MATH_SOURCES.university;
+  if (stage === 'advanced') return BATCH8_MATH_SOURCES.university;
   return BATCH8_MATH_SOURCES[country][stage];
 }
 
@@ -156,9 +143,6 @@ export function batch8CurriculumFrame(country, stage, grade) {
   const g = String(grade);
   const head = BATCH8_COUNTRY_NAMES[country] + ', ' + gradeLabel(country, stage, g).trim() + '. ';
   if (stage === 'advanced') {
-    if (country === 'VA') {
-      return head + 'Notă: Sfântul Scaun participă la Spațiul European al Învățământului Superior (Bologna / AVEPRO), însă universitățile pontificale se concentrează pe teologie, filosofie, drept canonic și științe umaniste; această sinteză oferă trunchiul universitar standard de matematică (EHEA) fără a pretinde o licență pontificală dedicată în matematică pură.' + TAIL;
-    }
     if (country === 'MC' || country === 'LI' || country === 'AD') {
       return head + 'Sinteză universitară raportată la ciclurile Bologna (EHEA); studiile complete de matematică pură se urmează de regulă în universități partenere din țările vecine.' + TAIL;
     }

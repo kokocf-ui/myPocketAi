@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "medium",
+ "grade": "Y13",
+ "sourceLanguage": "en",
+ "source": "https://www.gov.uk/government/publications/gce-as-and-a-level-for-english-language-and-literature",
+ "sourceTitle": "GCE AS and A level English language and literature subject content (Department for Education)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Original tests · England · exam preparation",
+  "We learn",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check yourself",
+  "Original exercises, not an official assessment or textbook text. Read with an adult if needed.",
+  "If you did not understand: in your own words, step by step",
+  "Answers (check after you finish)"
+ ],
+ "chapters": {
+  "eu-year-gb-eng-medium-y13-parcurs": {
+   "en": {
+    "title": "A-level English: papers, AOs and method",
+    "theory": "A-level English tests deeper critical reading across prose, poetry and drama, with assessment objectives for argument (AO1), textual detail (AO2), context (AO3), connections between texts (AO4) and different interpretations (AO5). The method: thesis-driven essays, integrated quotation, and engagement with critics and readings other than your own.",
+    "sample": "Example essay journey: decode the question and set a thesis (10 minutes), plan paragraphs mapped to AOs (15), draft with embedded quotes and a critic reference (70), refine the argument's progression (15), proofread (10).",
+    "worked": "Steps 1-5: (1) turn the question into a thesis you can defend; (2) map each paragraph to the AOs it serves; (3) quote briefly and analyse closely; (4) weigh another reading and answer it; (5) check progression, not just correctness.",
+    "exercises": [
+     "Decode one exam question into a defensible thesis sentence.",
+     "Map a planned essay's paragraphs to the five AOs.",
+     "Integrate one critic's view and answer it in a paragraph.",
+     "Write one close-analysis paragraph on a prose extract.",
+     "Set your own timings for a paper and defend the allocation."
+    ],
+    "test": [
+     "What do the five assessment objectives cover?",
+     "What makes an A-level essay thesis-driven?",
+     "How is context used at A-level?",
+     "What does AO5 require?",
+     "Why refine progression?"
+    ],
+    "steps": [
+     "Read the explanation and the example journey, then decode one real question.",
+     "Draft one paragraph per AO before writing a full essay.",
+     "Compare your map with the example and rebalance coverage."
+    ],
+    "answers": [
+     "Argument, textual detail, context, connections between texts, alternative readings.",
+     "Every paragraph advances a claim the essay set out to defend.",
+     "To illuminate meaning of moments, framed by the text itself.",
+     "Engaging with plausible different interpretations, not dismissing them.",
+     "The essay must progress logically, not just be correct locally."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-intelegere": {
+   "en": {
+    "title": "Close reading and critical approaches",
+    "theory": "Close reading at A-level examines diction, syntax, imagery and structure for the work they do. Critical approaches (feminist, Marxist, historicist, psychoanalytic) offer lenses: each lens changes which details matter. The craft is to use a lens where the text genuinely supports it.",
+    "sample": "Example: a dinner-scene where the woman speaks only when spoken to supports a feminist reading of silence as constraint — but only if the surrounding text also denies her other speech.",
+    "worked": "Question: «How do you apply a critical lens honestly?» Answer developed: state what the lens foregrounds, then prove the pattern from the text — here, repeated instances where the woman's speech is interrupted or withheld — and let a counter-detail (her private diary) complicate the reading. The answer uses evidence and keeps nuance.",
+    "exercises": [
+     "Apply one lens to a passage and prove it with three textual details.",
+     "Let a counter-detail complicate your reading and address it.",
+     "Compare two lenses on the same extract and note the shift of focus.",
+     "Analyse one sentence's syntax for the work it performs.",
+     "Distinguish description from analysis in a weak paragraph."
+    ],
+    "test": [
+     "What does a critical lens change?",
+     "How is a lens applied honestly?",
+     "Why address counter-details?",
+     "What does syntax analysis add?",
+     "How do you spot description-only writing?"
+    ],
+    "steps": [
+     "Read the explanation and example: state the lens, the pattern, the complication.",
+     "Prove the pattern from repeated details before interpreting.",
+     "Compare your sequence with the example and keep the nuance."
+    ],
+    "answers": [
+     "Which textual details count as evidence and which readings become plausible.",
+     "By grounding the lens's claims in repeated, quotable detail.",
+     "They test the reading's limits and make it credible.",
+     "It reveals pace, emphasis and control beyond word choice.",
+     "Claims without claims-to-prove: no analysis follows."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-narativ": {
+   "en": {
+    "title": "Narrative: voice, time and unreliability",
+    "theory": "At A-level, narrative analysis examines voice (who controls the telling), time (order, duration, frequency) and reliability — where the telling conflicts with what the story knows. Unreliability is read through contradictions, gaps and ironic cues, always anchored in the text.",
+    "sample": "Example: a narrator who praises their own generosity while their account lists acts of withholding — the conflict between claim and content signals unreliability, and the gap invites the reader to judge.",
+    "worked": "Question: «How do you argue unreliability?» Answer developed: by showing the conflict between the narrator's self-presentation and the events reported — the praise of generosity alongside a pattern of refusals — and by noting the cues (defensiveness, over-insistence) that guide the reader to distrust. The answer builds the case from pattern, not assertion.",
+    "exercises": [
+     "Identify the controlling voice of an extract and its biases.",
+     "Chart time order vs telling order in one chapter.",
+     "Build an unreliability case from three textual signals.",
+     "Test a narrator's claim against their reported actions.",
+     "Explain how a gap in the telling shapes the reader's judgement."
+    ],
+    "test": [
+     "What signals unreliability?",
+     "How is narrative time analysed?",
+     "What makes a case for unreliability strong?",
+     "Why does the reader judge the narrator?",
+     "How does voice control a narrative?"
+    ],
+    "steps": [
+     "Read the explanation and example: conflict of claim and content first.",
+     "Chart the telling order before interpreting motives.",
+     "Compare your case with the example and add the cue types."
+    ],
+    "answers": [
+     "Contradiction between self-presentation and reported events, plus ironic cues.",
+     "By comparing the order events happen to the order they are told.",
+     "Repeated, quotable conflicts between claim and content.",
+     "Because the telling is filtered through one controlling voice.",
+     "Through what is emphasised, withheld and repeated."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-poezie": {
+   "en": {
+    "title": "Poetry at A-level: form, structure, comparison",
+    "theory": "A-level poetry essays argue about meaning through form and structure: metre and its breaks, stanza organisation, the turn (volta), rhyme as emphasis. Comparisons connect poems by argument — what studying them together reveals that neither shows alone.",
+    "sample": "Example: two sonnets on desire — one holds the volta at line 9 to resolve the argument, one refuses the turn and ends unresolved; the comparison argues that form itself carries each poem's stance on desire's resolution.",
+    "worked": "Question: «How does form carry meaning here?» Answer developed: the first sonnet's timely volta resolves the octave's problem, enacting control over desire; the second delays and finally refuses the turn, so the form enacts desire's irresolution. The comparison reads form as meaning, not decoration. The answer ties structure to stance.",
+    "exercises": [
+     "Compare two poems by what their forms do with the same problem.",
+     "Locate the volta in a sonnet and weigh its effect.",
+     "Analyse how metre and its breaks shape one passage.",
+     "Write a comparison thesis that the pairing itself supports.",
+     "Explain rhyme choices as emphasis, not pattern-spotting."
+    ],
+    "test": [
+     "How can form carry meaning?",
+     "What does a volta do?",
+     "How do you argue a comparison thesis?",
+     "Why does rhyme count as emphasis?",
+     "What makes a pairing illuminating?"
+    ],
+    "steps": [
+     "Read the explanation and example: fix each poem's formal choice first.",
+     "Map the structure of both poems before interpreting.",
+     "Compare your thesis with the example and sharpen the shared insight."
+    ],
+    "answers": [
+     "When its choices enact the poem's stance — control, refusal, release.",
+     "It turns the argument, often at line 9, redistributing meaning.",
+     "When the pairing reveals what neither poem shows alone.",
+     "Repeated sound guides attention and marks closure or excess.",
+     "A thesis neither poem proves alone."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-dialog": {
+   "en": {
+    "title": "Drama: staging, convention and genre",
+    "theory": "A-level drama questions read plays as performance texts: staging choices, generic conventions (tragedy, comedy, tragicomedy), dramatic irony and the audience's knowledge. Text and performance are read together — what the words permit, what staging decides.",
+    "sample": "Example: a recognition scene where an object dropped in act one returns; the audience foresees the recognition before the character does — dramatic irony sharpens the fall the genre demands.",
+    "worked": "Question: «How does genre shape the scene?» Answer developed: as tragedy, the recognition must arrive too late to prevent the fall; the returning object and the audience's foreknowledge make the scene's timing itself the meaning — the character's agency narrows exactly as the genre requires. The answer reads convention and staging as one.",
+    "exercises": [
+     "Read a scene for what staging must decide beyond the words.",
+     "Identify the genre a scene enacts and the convention at work.",
+     "Track dramatic irony through audience knowledge in one act.",
+     "Explain how a prop or motif carries the scene's meaning.",
+     "Compare two plays' handling of recognition."
+    ],
+    "test": [
+     "What does reading a play as performance add?",
+     "How does genre constrain a scene?",
+     "What is dramatic irony here?",
+     "How do motifs carry meaning?",
+     "Why compare recognition scenes?"
+    ],
+    "steps": [
+     "Read the explanation and example: fix the convention, then the staging decision.",
+     "Analyse the audience's knowledge state before interpreting.",
+     "Compare your answer with the example and keep the genre link."
+    ],
+    "answers": [
+     "Staging turns dialogue into visible action: space, props, timing.",
+     "The convention sets what must happen and when.",
+     "The audience knows what the character does not, sharpening the fall.",
+     "Props make abstract stakes visible and repeatable.",
+     "They reveal each genre's stance on fate and knowledge."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-vocabular": {
+   "en": {
+    "title": "Language study: lexis, discourse, data",
+    "theory": "A-level English Language examines lexis, semantics, grammar, phonology and discourse, often with data (transcripts, texts). Analysis moves from feature to function: what the feature does in its context, and what patterns across data suggest — without overclaiming.",
+    "sample": "Example: three instances of hedges («sort of», «maybe») in a transcript — the pattern suggests the speaker managing accountability in a delicate request, not mere vagueness.",
+    "worked": "Question: «How do you move from feature to function?» Answer developed: collect the instances, describe each in context, then state the pattern and its plausible function — here, hedging softens an imposition — and note alternative readings the data cannot exclude. The answer is evidence-led and cautious.",
+    "exercises": [
+     "Collect one feature across a short text and describe each instance in context.",
+     "State a pattern and its plausible function from three instances.",
+     "Name two alternative readings your data cannot exclude.",
+     "Analyse one sentence's grammar for its contextual function.",
+     "Transcribe a short exchange and mark two discourse features."
+    ],
+    "test": [
+     "What separates function from feature?",
+     "How do you state a pattern honestly?",
+     "Why note alternative readings?",
+     "What does discourse analysis look at?",
+     "How is transcription used?"
+    ],
+    "steps": [
+     "Read the explanation and example: instances, pattern, function, limits.",
+     "Describe every instance before naming the pattern.",
+     "Compare your claim with the example and add the caution."
+    ],
+    "answers": [
+     "Function explains what the feature does in its context.",
+     "After describing every instance, with the evidence visible.",
+     "Overclaiming from limited data is the field's core error.",
+     "Beyond the sentence: turn-taking, structure, larger units.",
+     "It fixes the data so patterns can be checked."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-redactare": {
+   "en": {
+    "title": "The A-level essay: thesis, paragraphs, critics",
+    "theory": "The A-level essay is an argument: a thesis in the introduction, paragraphs that each advance it, quotation analysed at sentence level, and critics engaged — cited, weighed and answered. Transitions carry the argument's logic; the conclusion states what the essay has shown, not what the text is about.",
+    "sample": "Example paragraph shape: claim (echoing the thesis) → evidence (short quote) → analysis at word level → link to a critic → return to the thesis, advanced one step.",
+    "worked": "Question: «How do you engage a critic?» Answer developed: cite the reading precisely, state where it holds, then either extend it with a detail it does not cover or answer it with evidence it ignores — engagement means the argument moves, not that a name appears. The answer shows the two honest moves.",
+    "exercises": [
+     "Turn a question into a thesis and outline four advancing paragraphs.",
+     "Write one paragraph with the claim-evidence-analysis-critic shape.",
+     "Engage one critic: extend or answer, and say which you did.",
+     "Write transitions that carry logic between three paragraphs.",
+     "Draft a conclusion that reports what was shown."
+    ],
+    "test": [
+     "What makes a paragraph advance the thesis?",
+     "What are the honest moves with a critic?",
+     "How are quotes used at A-level?",
+     "What do transitions carry?",
+     "What does the conclusion do?"
+    ],
+    "steps": [
+     "Read the explanation and the paragraph shape: fix the claim first.",
+     "Write the paragraph before adding the critic.",
+     "Compare your paragraph with the shape and correct the order."
+    ],
+    "answers": [
+     "It makes a claim, proves it, and returns to the thesis moved forward.",
+     "Extend with new evidence, or answer with evidence it ignores.",
+     "Brief, embedded, analysed at word level.",
+     "The logical relation between paragraphs.",
+     "Reports the essay's demonstrated claim."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-interpretare": {
+   "en": {
+    "title": "Different interpretations and synoptic revision",
+    "theory": "AO5 asks for other readings: plausible interpretations a text supports, held alongside yours. Synoptic revision organises the course: per text — thesis, three moments, one context, one critic, one alternative reading; per pairing — the insight the comparison alone gives.",
+    "sample": "Example map for a novel: thesis (money corrupts speech); moments (opening party, confrontation, ending); context (the era's new wealth); critic (a Marxist reading); alternative (a reading centred on grief, not money).",
+    "worked": "Question: «How do you hold two readings?» Answer developed: state each reading's evidence, then argue which explains more of the text — without pretending the other is empty; the best answers let one reading answer questions the other raises. The answer shows the standing rule for AO5.",
+    "exercises": [
+     "Build a synoptic map for one text with all five components.",
+     "State two readings of one scene and their evidence bases.",
+     "Argue which reading explains more, without dismissing the other.",
+     "Write one paragraph where your reading answers another's question.",
+     "Test your map: does every component have a quotation?"
+    ],
+    "test": [
+     "What does AO5 require?",
+     "What is a synoptic map?",
+     "How do you weigh two readings?",
+     "Can readings combine?",
+     "What tests a revision map?"
+    ],
+    "steps": [
+     "Read the explanation and the example map: fix thesis and moments first.",
+     "State both readings' evidence before choosing.",
+     "Compare your paragraph with the rule and keep both readings alive."
+    ],
+    "answers": [
+     "Plausible alternative readings, engaged honestly, alongside your own.",
+     "Per text: thesis, moments, context, critic, alternative reading.",
+     "By which explains more of the textual evidence.",
+     "Yes — the strongest answers let them answer each other.",
+     "Every component must attach to a quotation."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-verificare": {
+   "en": {
+    "title": "Synoptic checking before the exam",
+    "theory": "Final-stage checking is organised: every set text has a revision map; every mapped component has a quotation; every practice essay is checked against the AOs. Mock scores indicate readiness — they are never official predictions.",
+    "sample": "Example final check per text: (1) thesis sayable in one sentence; (2) three moments quoted; (3) one context point; (4) one critic; (5) one alternative reading; then a timed essay checked against the five AOs.",
+    "worked": "Question: «How do you check readiness?» Answer developed: for each text, run the five-item map — anything missing shows exactly what to revise — then one timed essay checked against the AOs, noting which objective was weakest. Readiness becomes measurable, not a feeling. The answer turns revision into a checklist with evidence.",
+    "exercises": [
+     "Run the five-item map on every set text and mark the gaps.",
+     "Check one practice essay against the five AOs with notes.",
+     "Name the weakest AO across three essays and plan the fix.",
+     "Verify every map component carries a quotation.",
+     "Time one essay and adjust the plan-to-draft ratio."
+    ],
+    "test": [
+     "What does the five-item map check?",
+     "How do AOs structure the essay check?",
+     "What does the weakest AO tell you?",
+     "Why must components carry quotations?",
+     "What do mock scores mean?"
+    ],
+    "steps": [
+     "Read the explanation and the example check: run the map on one text first.",
+     "Check the essay AO by AO, not impressionistically.",
+     "Compare your notes with the example and plan the fix."
+    ],
+    "answers": [
+     "Thesis, moments, context, critic, alternative — the exam's core demands.",
+     "They name the skills each paragraph must serve.",
+     "Which skill needs the next revision block.",
+     "So claims are exam-ready, not memorised opinions.",
+     "Indicative readiness measures, never official predictions."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-exprimare": {
+   "en": {
+    "title": "Academic style for critical essays",
+    "theory": "A-level essays require academic style without emptiness: precise terminology used correctly, claims graded to the evidence, and sentences whose subordination mirrors the logic of the argument. Style is checkable: every sentence must prove, argue or signpost.",
+    "sample": "Weak: «The author uses lots of techniques to show things about power.» Strong: «The consistent passive constructions — «orders were given», «the decree was read» — make power appear ownerless, so the court's agency dissolves into procedure.»",
+    "worked": "Repair method: replace the vague noun phrase with the named feature, attach the quoted evidence, then state the effect as a claim about the reader's perception.",
+    "exercises": [
+     "Rewrite five vague analysis sentences with named features and quoted evidence.",
+     "Grade five claims with calibrated verbs (demonstrates, suggests, may imply).",
+     "Convert three nominalised sentences back into verbal clauses and compare.",
+     "Fix subordination in four sentences so the grammar mirrors the logic.",
+     "Mark every sentence of a paragraph as proving, arguing or signposting."
+    ],
+    "test": [
+     "What makes academic style checkable?",
+     "Why prefer verbal clauses over nominalisation?",
+     "How are claims graded to evidence?",
+     "What must every essay sentence do?",
+     "How does subordination mirror logic?"
+    ],
+    "steps": [
+     "Read the explanation and the weak-strong sample: name the repair steps.",
+     "Rewrite one sentence at a time, keeping the evidence fixed.",
+     "Compare your rewrite with the strong sample and check the claim's grade."
+    ],
+    "answers": [
+     "Every sentence must prove, argue or signpost — no sentence is empty.",
+     "Verbs carry agency; nominalisation hides who acts and dulls the analysis.",
+     "By choosing analysis verbs whose strength matches the quoted evidence.",
+     "It proves a claim, argues a point or signposts the argument's path.",
+     "Subordinate clauses place reason and result where the argument needs them."
+    ]
+   }
+  }
+ },
+ "version": "70a61c1afb8ccdbcad2fc71a85550f2ee7b38b9a54e0618dc6537fab9ffc5eaf"
+}

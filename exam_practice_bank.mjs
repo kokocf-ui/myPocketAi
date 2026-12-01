@@ -1,6 +1,12 @@
 import {EXAM_REMAINING_BANK} from './exam_bank_remaining.mjs';
 // Original exam practice bank; NOT official test papers, official grading or copyrighted exam content.
-export const EXAM_LOCAL_BANK={
+export const EXAM_LOCAL_BANK={astronomy:[
+ {id:"astronomy-1",prompt:"Care este diferența esențială dintre o pitică albă și o stea din secvența principală?",choices:["Pitica albă nu mai produce energie prin fuziune; doar își răcește nucleul","Pitica albă fuzionează heliu, iar secvența principală hidrogen","Ambele fuzionează hidrogen în același ritm","Steaua din secvența principală nu are nucleu compact"],correct:0,explanation:"O pitică albă este reziduu stelar fără fuziune: își pierde doar căldura reziduală prin radiație, în timp ce o stea din secvența principală fuzionează hidrogen în heliu în nucleu."},
+ {id:"astronomy-2",prompt:"Ce stabilește legea lui Hubble pentru galaxiile îndepărtate?",choices:["Că galaxiile se rotesc mai repede la margine","Că luminozitatea scade cu pătratul distanței","Că viteza de recesiune crește proporțional cu distanța","Că galaxiile apropiate sunt mai albastre"],correct:2,explanation:"Legea lui Hubble: v = H₀·d; deplasarea spre roșu a spectrului crește cu distanța, evidență pentru universul în expansiune."},
+ {id:"astronomy-3",prompt:"Ce cauzează anotimpurile pe Pământ?",choices:["Distanța variabilă față de Lună","Înclinarea axei de rotație față de planul orbitei","Forma eliptică a orbitei","Schimbarea luminozității Soarelui"],correct:1,explanation:"Axa de rotație a Pământului este înclinată cu ~23,4°; de-a lungul orbitei, fiecare emisferă primește unghiuri diferite de insolație — distanța față de Soare nu este cauza principală."},
+ {id:"astronomy-4",prompt:"Ce măsoară magnitudinea aparentă a unui corp ceresc?",choices:["Masa corpului","Temperatura efectivă a fotosferei","Raza corpului","Luminozitatea observată de la Pământ"],correct:3,explanation:"Magnitudinea aparentă clasifică fluxul primit la Pământ pe o scală logaritmică, cu corpuri mai strălucitoare având valori mai mici; magnitudinea absolută normalizează distanța la 10 pc."},
+ {id:"astronomy-5",prompt:"Unde se formează în principal stelele cu masă mare?",choices:["În coroanele stelelor existente","În mediul intergalactic gol","În norii moleculari giganti din brațele spirale","În apropierea găurilor negre supermasive"],correct:2,explanation:"Stelele se formează prin colaps gravitațional al norilor moleculari giganti (H₂ și praf); ratele de formare sunt cele mai mari în brațele spirale ale galaxiilor."},
+],
   "math": [
     {
       "id": "math-1",
@@ -323,62 +329,242 @@ export const EXAM_LOCAL_BANK={
       "id": "english-1",
       "prompt": "Choose the correct sentence.",
       "choices": [
-        "She go to school.",
-        "She goes to school.",
-        "She going school.",
-        "She to go school."
+            "She go to school every day.",
+            "She goes to school every day.",
+            "She going school every day.",
+            "She to go school every day."
       ],
       "correct": 1,
-      "explanation": "Third-person singular present simple uses 'goes'."
-    },
+      "explanation": "With he/she/it in the present simple the verb takes -s: «She goes» shows correct subject–verb agreement."
+},
     {
       "id": "english-2",
-      "prompt": "Complete: If it rains, we ___ inside.",
+      "prompt": "Which sentence uses the apostrophe correctly?",
       "choices": [
-        "stay",
-        "stayed",
-        "staying",
-        "will staying"
-      ],
-      "correct": 0,
-      "explanation": "In this general conditional, 'stay' is grammatical; 'will staying' is not."
-    },
-    {
-      "id": "english-3",
-      "prompt": "Which word is closest in meaning to «rapid»?",
-      "choices": [
-        "Slow",
-        "Quick",
-        "Heavy",
-        "Silent"
+            "The dog wagged it's tail.",
+            "The dog wagged its tail.",
+            "Its a lovely dog.",
+            "The dog wagged it is tail."
       ],
       "correct": 1,
-      "explanation": "«Quick» and «rapid» are synonyms."
-    },
+      "explanation": "«its» is the possessive; «it's» only ever means «it is» or «it has». The tail belongs to the dog: its tail."
+},
+    {
+      "id": "english-3",
+      "prompt": "«The classroom was a zoo.» This sentence contains:",
+      "choices": [
+            "a simile",
+            "a metaphor",
+            "alliteration",
+            "a rhetorical question"
+      ],
+      "correct": 1,
+      "explanation": "The sentence says one thing IS another without using like or as: that identification is a metaphor; a simile would use like or as."
+},
     {
       "id": "english-4",
-      "prompt": "Choose the plural of «child».",
+      "prompt": "A text told by «I» and sharing the narrator's own thoughts is written in:",
       "choices": [
-        "Childs",
-        "Childrens",
-        "Children",
-        "Childes"
+            "first person",
+            "second person",
+            "third person",
+            "the passive voice"
       ],
-      "correct": 2,
-      "explanation": "«Child» has the irregular plural «children»."
-    },
+      "correct": 0,
+      "explanation": "«I» signals a first-person narrator who reports events from inside the story."
+},
     {
       "id": "english-5",
-      "prompt": "Which form is correct? «I have ___ my homework.»",
+      "prompt": "Choose the correct homophone: «The students left ___ books in ___ classroom over there.  ___ waiting outside.»",
       "choices": [
-        "do",
-        "did",
-        "does",
-        "done"
+            "their / there / They're",
+            "there / their / Their",
+            "they're / there / Their",
+            "their / they're / There"
       ],
-      "correct": 3,
-      "explanation": "Present perfect uses have + past participle «done»."
-    }
+      "correct": 0,
+      "explanation": "«their» shows possession, «there» a place, «they're» the contraction of they are."
+},
+    {
+      "id": "english-6",
+      "prompt": "The main idea of a paragraph is best found by:",
+      "choices": [
+            "reading only the first word of each sentence",
+            "asking what all the sentences add up to",
+            "counting the long words",
+            "copying the longest sentence"
+      ],
+      "correct": 1,
+      "explanation": "The main idea is the point the sentences jointly support; every sentence should connect to it."
+},
+    {
+      "id": "english-7",
+      "prompt": "«Even though the sky was clear, Amara packed an umbrella.» What can you infer?",
+      "choices": [
+            "Amara dislikes the sun",
+            "Amara expects rain later",
+            "The umbrella is broken",
+            "Amara forgot the forecast"
+      ],
+      "correct": 1,
+      "explanation": "An inference must be supported by the text: the contrast «even though» implies she expects rain despite the clear sky."
+},
+    {
+      "id": "english-8",
+      "prompt": "«She said, «I am tired.»» rewritten as reported speech is:",
+      "choices": [
+            "She said that she is tired only",
+            "She said that she was tired.",
+            "She says that I was tired.",
+            "She said «that she tired.»"
+      ],
+      "correct": 1,
+      "explanation": "In reported speech the pronoun shifts to she and the present «am» typically backscales to was."
+},
+    {
+      "id": "english-9",
+      "prompt": "The prefix in «submarine» means:",
+      "choices": [
+            "above",
+            "under",
+            "between",
+            "again"
+      ],
+      "correct": 1,
+      "explanation": "«sub-» means under: a submarine travels under the sea; «inter-» means between, «super-» above."
+},
+    {
+      "id": "english-10",
+      "prompt": "Which connective signals contrast?",
+      "choices": [
+            "therefore",
+            "however",
+            "furthermore",
+            "for example"
+      ],
+      "correct": 1,
+      "explanation": "«However» links opposing ideas; «therefore» gives a result, «furthermore» adds, «for example» illustrates."
+},
+    {
+      "id": "english-11",
+      "prompt": "Which opening suits a FORMAL letter to a head teacher?",
+      "choices": [
+            "Hi there!",
+            "Dear Ms Okafor,",
+            "Yo, what's up,",
+            "Hey you,"
+      ],
+      "correct": 1,
+      "explanation": "Formal writing uses the recipient's name with Dear and a comma, avoiding slang greetings."
+},
+    {
+      "id": "english-12",
+      "prompt": "In poetry, a group of lines separated by a gap is called:",
+      "choices": [
+            "a stanza",
+            "a sentence",
+            "a chapter",
+            "a margin"
+      ],
+      "correct": 0,
+      "explanation": "A stanza is a poetic paragraph; sentences belong to prose structure."
+},
+    {
+      "id": "english-13",
+      "prompt": "«The school opens at 8:30 and lessons last 50 minutes.» This sentence is:",
+      "choices": [
+            "an opinion",
+            "a fact",
+            "a rhetorical question",
+            "an anecdote"
+      ],
+      "correct": 1,
+      "explanation": "It states verifiable information: times and durations can be checked against the timetable."
+},
+    {
+      "id": "english-14",
+      "prompt": "«Because the bus broke down, we arrived late.» The clause «Because the bus broke down» is:",
+      "choices": [
+            "a main clause",
+            "a subordinate clause giving the reason",
+            "a question",
+            "a list"
+      ],
+      "correct": 1,
+      "explanation": "It cannot stand alone and gives the reason: it is a subordinate (dependent) clause."
+},
+    {
+      "id": "english-15",
+      "prompt": "Which sentence uses the semicolon correctly?",
+      "choices": [
+            "I studied hard; I passed the test.",
+            "I studied hard; and passed.",
+            "I studied; hard; I passed.",
+            "I studied hard:; I passed."
+      ],
+      "correct": 0,
+      "explanation": "A semicolon joins two closely related main clauses; no conjunction is needed after it here."
+},
+    {
+      "id": "english-16",
+      "prompt": "A poster saying «Recycle now — your planet needs you!» mainly aims to:",
+      "choices": [
+            "describe",
+            "persuade",
+            "entertain with a joke",
+            "give step-by-step instructions"
+      ],
+      "correct": 1,
+      "explanation": "Strong verbs and emotional appeal target the reader's behaviour: the purpose is persuasion."
+},
+    {
+      "id": "english-17",
+      "prompt": "A character snaps «Fine! Do it your way!» and slams the door. The dialogue suggests the character is:",
+      "choices": [
+            "delighted",
+            "angry and resentful",
+            "sleepy",
+            "confused about the time"
+      ],
+      "correct": 1,
+      "explanation": "The exclamation, the sarcasm of «Fine!» and the slammed door all point to anger, not to the words' literal meaning."
+},
+    {
+      "id": "english-18",
+      "prompt": "«The window was broken by the storm» is in:",
+      "choices": [
+            "the active voice",
+            "the passive voice",
+            "the imperative",
+            "the conditional"
+      ],
+      "correct": 1,
+      "explanation": "The subject (window) undergoes the action and the agent follows «by»: that is the passive voice."
+},
+    {
+      "id": "english-19",
+      "prompt": "The best way to support a claim about a novel's character is to:",
+      "choices": [
+            "repeat the claim louder",
+            "quote a short scene and explain it",
+            "summarise the whole plot",
+            "name the publisher"
+      ],
+      "correct": 1,
+      "explanation": "Evidence-based writing integrates a brief quotation and then explains what it proves."
+},
+    {
+      "id": "english-20",
+      "prompt": "Choose the correct plural form:",
+      "choices": [
+            "two mothers-in-laws",
+            "two mother-in-laws",
+            "two mothers-in-law",
+            "two mother's-in-law"
+      ],
+      "correct": 0,
+      "explanation": "In compound nouns the main noun carries the plural: mothers-in-law."
+}
   ],
   "science": [
     {

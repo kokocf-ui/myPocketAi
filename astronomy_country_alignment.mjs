@@ -15,7 +15,17 @@ const evidence=Object.freeze({
   {stage:'primary',grades:['Y5'],subject:'Science – Earth and space',kind:'integrated',
    topicIds:['solar','sky'],sourceYear:2014,validFrom:'2014/15',
    source:'https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study',
-   title:'National curriculum England, science Year 5 – Earth and space'}
+   title:'National curriculum England, science Year 5 – Earth and space'},
+  // Verified from the same statutory POS (KS3 physics strand "Space physics"):
+  // gravity force/weight, gravity Earth-Moon and Earth-Sun (qualitative),
+  // our sun as a star, other stars in our galaxy and other galaxies, seasons
+  // and the Earth's tilt, day length per hemisphere, the light year.
+  {stage:'lower',grades:['Y7','Y8','Y9'],subject:'Science – Space physics (KS3 strand; year allocation school-decided)',kind:'integrated',
+   // gravity itself is listed in the KS3 physics strand and taught by the
+   // physics subject; the astronomy selector keeps sky/solar/stars/distances.
+   topicIds:['solar','sky','stars','distances'],sourceYear:2014,validFrom:'2014/15',
+   source:'https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study',
+   title:'National curriculum England, KS3 physics – Space physics (prescribed at key-stage level, not per year)'}
  ],
  'GB-SCT':[
   {stage:'primary',grades:null,subject:'Sciences – Planet Earth',kind:'integrated',
@@ -158,6 +168,13 @@ const evidence=Object.freeze({
    title:'Croatian Physics curriculum NN 10/2019: model of Solar System formation and universe; track affects year allocation'}
  ],
  MD:[
+  // Verified from the national Physics gimnaziu curriculum VI-IX (MECC order
+  // 906/17.07.2019): class IX unit "Interacţiuni prin câmpuri" teaches the law
+  // of universal gravitation and "Originea şi componenta Sistemului Solar".
+  {stage:'lower',grades:['9'],subject:'Fizică – Originea şi componenta Sistemului Solar (clasa IX)',kind:'integrated',
+   topicIds:['solar'],sourceYear:2019,validFrom:'2019/20',
+   source:'https://mecc.gov.md/sites/default/files/fizica_gimnaziu_ro.pdf',
+   title:'MD Fizică IX (MECC 906/2019): legea atracţiei universale, originea şi componenta Sistemului Solar'},
   {stage:'upper',grades:null,subject:'Fizică. Astronomie (clasele X–XII)',kind:'integrated',
    topicIds:null,sourceYear:2019,validFrom:'2019/20',
    source:'https://edu.gov.md/sites/default/files/13_fizica_ro_2019-20_final_12.09.2019f_0.pdf',

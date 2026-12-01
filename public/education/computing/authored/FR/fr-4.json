@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "4",
+ "version": "",
+ "source": "https://education.gouv.fr/file/special/2122/attachment/Annexe%20-%20Programme%20de%20sciences%20et%20technologie%20du%20cycle%203-365166.pdf",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3 (BOEN 25/06/2023) et Sciences numériques et technologie au collège et au lycée",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique",
+  "Pour apprendre",
+  "Exemple",
+  "Ce que montre l’exemple",
+  "Exercices",
+  "Test",
+  "Activités originales, réalisées selon le programme scolaire ; elles ne remplacent ni le manuel ni la leçon.",
+  "Si tu n’as pas compris : étape par étape",
+  "Réponses (vérifie après avoir terminé)"
+ ],
+ "units": [
+  {
+   "title": "Części komputera",
+   "keys": [
+    "eu-year-fr-lower-4-l01",
+    "eu-year-fr-lower-4-l02",
+    "eu-year-fr-lower-4-l03",
+    "eu-year-fr-lower-4-l04",
+    "eu-year-fr-lower-4-l05",
+    "eu-year-fr-lower-4-l06"
+   ]
+  },
+  {
+   "title": "Urządzenia wejściowe",
+   "keys": [
+    "eu-year-fr-lower-4-l07",
+    "eu-year-fr-lower-4-l08",
+    "eu-year-fr-lower-4-l09",
+    "eu-year-fr-lower-4-l10",
+    "eu-year-fr-lower-4-l11",
+    "eu-year-fr-lower-4-l12"
+   ]
+  },
+  {
+   "title": "Urządzenia wyjściowe",
+   "keys": [
+    "eu-year-fr-lower-4-l13",
+    "eu-year-fr-lower-4-l14",
+    "eu-year-fr-lower-4-l15",
+    "eu-year-fr-lower-4-l16",
+    "eu-year-fr-lower-4-l17",
+    "eu-year-fr-lower-4-l18"
+   ]
+  },
+  {
+   "title": "Inne elementy",
+   "keys": [
+    "eu-year-fr-lower-4-l19",
+    "eu-year-fr-lower-4-l20",
+    "eu-year-fr-lower-4-l21",
+    "eu-year-fr-lower-4-l22",
+    "eu-year-fr-lower-4-l23",
+    "eu-year-fr-lower-4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-4-l01": {
+   "fr": {
+    "title": "Jednostka centralna",
+    "theory": "Jednostka centralna signifie jednostka centralna to główna część, w której są zmontowane komponenty. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Jednostka centralna du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre jednostka centralna to główna część, w której są zmontowane komponenty. Dans Jednostka centralna au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Jednostka centralna.",
+     "Décris comment Jednostka centralna apparaît dans une situation réelle.",
+     "Démontre jednostka centralna to główna część, w której są zmontowane komponenty avec un exemple court.",
+     "Vérifie si le résultat de Jednostka centralna respecte la règle.",
+     "Applique Jednostka centralna à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Jednostka centralna ?",
+     "Comment reconnaître jednostka centralna to główna część, w której są zmontowane komponenty ?",
+     "Quelle règle applique-t-on dans Jednostka centralna ?",
+     "Pourquoi Jednostka centralna compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Jednostka centralna ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Jednostka centralna et comprenez jednostka centralna to główna część, w której są zmontowane komponenty.",
+     "Identifiez les étapes essentielles de Jednostka centralna et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l02": {
+   "fr": {
+    "title": "Ekran",
+    "theory": "Dans Ekran, ekran pokazuje obrazy i tekst generowane przez komputer. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Ekran, Chloé choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Ekran confirme ekran pokazuje obrazy i tekst generowane przez komputer. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Ekran.",
+     "Décris comment Ekran apparaît dans une situation réelle.",
+     "Démontre ekran pokazuje obrazy i tekst generowane przez komputer avec un exemple court.",
+     "Vérifie si le résultat de Ekran respecte la règle.",
+     "Applique Ekran à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Ekran ?",
+     "Comment reconnaître ekran pokazuje obrazy i tekst generowane przez komputer ?",
+     "Quelle règle applique-t-on dans Ekran ?",
+     "Pourquoi Ekran compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Ekran ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Ekran et comprenez ekran pokazuje obrazy i tekst generowane przez komputer.",
+     "Identifiez les étapes essentielles de Ekran et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l03": {
+   "fr": {
+    "title": "Klawiatura",
+    "theory": "Un concept essentiel de Klawiatura: klawiatura służy do wpisywania liter, cyfr i znaków. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Nadia applique Klawiatura dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Klawiatura, klawiatura służy do wpisywania liter, cyfr i znaków. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Klawiatura.",
+     "Décris comment Klawiatura apparaît dans une situation réelle.",
+     "Démontre klawiatura służy do wpisywania liter, cyfr i znaków avec un exemple court.",
+     "Vérifie si le résultat de Klawiatura respecte la règle.",
+     "Applique Klawiatura à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Klawiatura ?",
+     "Comment reconnaître klawiatura służy do wpisywania liter, cyfr i znaków ?",
+     "Quelle règle applique-t-on dans Klawiatura ?",
+     "Pourquoi Klawiatura compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Klawiatura ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Klawiatura et comprenez klawiatura służy do wpisywania liter, cyfr i znaków.",
+     "Identifiez les étapes essentielles de Klawiatura et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l04": {
+   "fr": {
+    "title": "Mysz",
+    "theory": "Mysz signifie mysz służy do wskazania, kliknięcia i poruszania kursorem. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Mysz du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre mysz służy do wskazania, kliknięcia i poruszania kursorem. Dans Mysz au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Mysz.",
+     "Décris comment Mysz apparaît dans une situation réelle.",
+     "Démontre mysz służy do wskazania, kliknięcia i poruszania kursorem avec un exemple court.",
+     "Vérifie si le résultat de Mysz respecte la règle.",
+     "Applique Mysz à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Mysz ?",
+     "Comment reconnaître mysz służy do wskazania, kliknięcia i poruszania kursorem ?",
+     "Quelle règle applique-t-on dans Mysz ?",
+     "Pourquoi Mysz compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Mysz ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mysz et comprenez mysz służy do wskazania, kliknięcia i poruszania kursorem.",
+     "Identifiez les étapes essentielles de Mysz et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l05": {
+   "fr": {
+    "title": "Źródło zasilania",
+    "theory": "Dans Źródło zasilania, źródło zasilania dostarcza prąd do komputera. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Źródło zasilania, Inès choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Źródło zasilania confirme źródło zasilania dostarcza prąd do komputera. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Źródło zasilania.",
+     "Décris comment Źródło zasilania apparaît dans une situation réelle.",
+     "Démontre źródło zasilania dostarcza prąd do komputera avec un exemple court.",
+     "Vérifie si le résultat de Źródło zasilania respecte la règle.",
+     "Applique Źródło zasilania à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Źródło zasilania ?",
+     "Comment reconnaître źródło zasilania dostarcza prąd do komputera ?",
+     "Quelle règle applique-t-on dans Źródło zasilania ?",
+     "Pourquoi Źródło zasilania compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Źródło zasilania ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Źródło zasilania et comprenez źródło zasilania dostarcza prąd do komputera.",
+     "Identifiez les étapes essentielles de Źródło zasilania et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l06": {
+   "fr": {
+    "title": "Tower i ekran",
+    "theory": "Un concept essentiel de Tower i ekran: komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Hugo applique Tower i ekran dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Tower i ekran, komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Tower i ekran.",
+     "Décris comment Tower i ekran apparaît dans une situation réelle.",
+     "Démontre komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym avec un exemple court.",
+     "Vérifie si le résultat de Tower i ekran respecte la règle.",
+     "Applique Tower i ekran à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Tower i ekran ?",
+     "Comment reconnaître komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym ?",
+     "Quelle règle applique-t-on dans Tower i ekran ?",
+     "Pourquoi Tower i ekran compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Tower i ekran ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Tower i ekran et comprenez komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym.",
+     "Identifiez les étapes essentielles de Tower i ekran et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l07": {
+   "fr": {
+    "title": "Klawiatura",
+    "theory": "Klawiatura signifie klawiatura przesyła wpisane znaki do komputera. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Klawiatura, Jade choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Klawiatura confirme klawiatura przesyła wpisane znaki do komputera. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Klawiatura.",
+     "Décris comment Klawiatura apparaît dans une situation réelle.",
+     "Démontre klawiatura przesyła wpisane znaki do komputera avec un exemple court.",
+     "Vérifie si le résultat de Klawiatura respecte la règle.",
+     "Applique Klawiatura à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Klawiatura ?",
+     "Comment reconnaître klawiatura przesyła wpisane znaki do komputera ?",
+     "Quelle règle applique-t-on dans Klawiatura ?",
+     "Pourquoi Klawiatura compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Klawiatura ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Klawiatura et comprenez klawiatura przesyła wpisane znaki do komputera.",
+     "Identifiez les étapes essentielles de Klawiatura et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l08": {
+   "fr": {
+    "title": "Mysz",
+    "theory": "Dans Mysz, mysz przesyła ruchy i kliknięcia do komputera. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Léa applique Mysz dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Mysz, mysz przesyła ruchy i kliknięcia do komputera. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Mysz.",
+     "Décris comment Mysz apparaît dans une situation réelle.",
+     "Démontre mysz przesyła ruchy i kliknięcia do komputera avec un exemple court.",
+     "Vérifie si le résultat de Mysz respecte la règle.",
+     "Applique Mysz à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Mysz ?",
+     "Comment reconnaître mysz przesyła ruchy i kliknięcia do komputera ?",
+     "Quelle règle applique-t-on dans Mysz ?",
+     "Pourquoi Mysz compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Mysz ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mysz et comprenez mysz przesyła ruchy i kliknięcia do komputera.",
+     "Identifiez les étapes essentielles de Mysz et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l09": {
+   "fr": {
+    "title": "Skaner",
+    "theory": "Un concept essentiel de Skaner: skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Skaner du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy. Dans Skaner au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Skaner.",
+     "Décris comment Skaner apparaît dans une situation réelle.",
+     "Démontre skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy avec un exemple court.",
+     "Vérifie si le résultat de Skaner respecte la règle.",
+     "Applique Skaner à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Skaner ?",
+     "Comment reconnaître skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy ?",
+     "Quelle règle applique-t-on dans Skaner ?",
+     "Pourquoi Skaner compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Skaner ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Skaner et comprenez skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy.",
+     "Identifiez les étapes essentielles de Skaner et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l10": {
+   "fr": {
+    "title": "Mikrofon",
+    "theory": "Mikrofon signifie mikrofon odbiera dźwięk i przesyła go do komputera. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Mikrofon, Chloé choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Mikrofon confirme mikrofon odbiera dźwięk i przesyła go do komputera. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Mikrofon.",
+     "Décris comment Mikrofon apparaît dans une situation réelle.",
+     "Démontre mikrofon odbiera dźwięk i przesyła go do komputera avec un exemple court.",
+     "Vérifie si le résultat de Mikrofon respecte la règle.",
+     "Applique Mikrofon à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Mikrofon ?",
+     "Comment reconnaître mikrofon odbiera dźwięk i przesyła go do komputera ?",
+     "Quelle règle applique-t-on dans Mikrofon ?",
+     "Pourquoi Mikrofon compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Mikrofon ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mikrofon et comprenez mikrofon odbiera dźwięk i przesyła go do komputera.",
+     "Identifiez les étapes essentielles de Mikrofon et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l11": {
+   "fr": {
+    "title": "Kamera",
+    "theory": "Dans Kamera, kamera odbiera obraz na żywo. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Nadia applique Kamera dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Kamera, kamera odbiera obraz na żywo. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Kamera.",
+     "Décris comment Kamera apparaît dans une situation réelle.",
+     "Démontre kamera odbiera obraz na żywo avec un exemple court.",
+     "Vérifie si le résultat de Kamera respecte la règle.",
+     "Applique Kamera à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Kamera ?",
+     "Comment reconnaître kamera odbiera obraz na żywo ?",
+     "Quelle règle applique-t-on dans Kamera ?",
+     "Pourquoi Kamera compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Kamera ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Kamera et comprenez kamera odbiera obraz na żywo.",
+     "Identifiez les étapes essentielles de Kamera et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l12": {
+   "fr": {
+    "title": "Rozpoznawanie urządzeń wejściowych",
+    "theory": "Un concept essentiel de Rozpoznawanie urządzeń wejściowych: urządzenia wejściowe dostarczają informacje do komputera. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Rozpoznawanie urządzeń wejściowych du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre urządzenia wejściowe dostarczają informacje do komputera. Dans Rozpoznawanie urządzeń wejściowych au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Rozpoznawanie urządzeń wejściowych.",
+     "Décris comment Rozpoznawanie urządzeń wejściowych apparaît dans une situation réelle.",
+     "Démontre urządzenia wejściowe dostarczają informacje do komputera avec un exemple court.",
+     "Vérifie si le résultat de Rozpoznawanie urządzeń wejściowych respecte la règle.",
+     "Applique Rozpoznawanie urządzeń wejściowych à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Rozpoznawanie urządzeń wejściowych ?",
+     "Comment reconnaître urządzenia wejściowe dostarczają informacje do komputera ?",
+     "Quelle règle applique-t-on dans Rozpoznawanie urządzeń wejściowych ?",
+     "Pourquoi Rozpoznawanie urządzeń wejściowych compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Rozpoznawanie urządzeń wejściowych ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Rozpoznawanie urządzeń wejściowych et comprenez urządzenia wejściowe dostarczają informacje do komputera.",
+     "Identifiez les étapes essentielles de Rozpoznawanie urządzeń wejściowych et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l13": {
+   "fr": {
+    "title": "Ekran",
+    "theory": "Ekran signifie ekran pokazuje wyniki wygenerowane przez komputer. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Inès applique Ekran dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Ekran, ekran pokazuje wyniki wygenerowane przez komputer. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Ekran.",
+     "Décris comment Ekran apparaît dans une situation réelle.",
+     "Démontre ekran pokazuje wyniki wygenerowane przez komputer avec un exemple court.",
+     "Vérifie si le résultat de Ekran respecte la règle.",
+     "Applique Ekran à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Ekran ?",
+     "Comment reconnaître ekran pokazuje wyniki wygenerowane przez komputer ?",
+     "Quelle règle applique-t-on dans Ekran ?",
+     "Pourquoi Ekran compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Ekran ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Ekran et comprenez ekran pokazuje wyniki wygenerowane przez komputer.",
+     "Identifiez les étapes essentielles de Ekran et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l14": {
+   "fr": {
+    "title": "Drukarka",
+    "theory": "Dans Drukarka, drukarka odtwórza na papierze dokumenty komputera. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de Drukarka du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre drukarka odtwórza na papierze dokumenty komputera. Dans Drukarka au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Drukarka.",
+     "Décris comment Drukarka apparaît dans une situation réelle.",
+     "Démontre drukarka odtwórza na papierze dokumenty komputera avec un exemple court.",
+     "Vérifie si le résultat de Drukarka respecte la règle.",
+     "Applique Drukarka à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Drukarka ?",
+     "Comment reconnaître drukarka odtwórza na papierze dokumenty komputera ?",
+     "Quelle règle applique-t-on dans Drukarka ?",
+     "Pourquoi Drukarka compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Drukarka ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Drukarka et comprenez drukarka odtwórza na papierze dokumenty komputera.",
+     "Identifiez les étapes essentielles de Drukarka et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l15": {
+   "fr": {
+    "title": "Głośniki",
+    "theory": "Un concept essentiel de Głośniki: głośniki wyemitowają dźwięk komputera. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Głośniki, Jade choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Głośniki confirme głośniki wyemitowają dźwięk komputera. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Głośniki.",
+     "Décris comment Głośniki apparaît dans une situation réelle.",
+     "Démontre głośniki wyemitowają dźwięk komputera avec un exemple court.",
+     "Vérifie si le résultat de Głośniki respecte la règle.",
+     "Applique Głośniki à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Głośniki ?",
+     "Comment reconnaître głośniki wyemitowają dźwięk komputera ?",
+     "Quelle règle applique-t-on dans Głośniki ?",
+     "Pourquoi Głośniki compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Głośniki ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Głośniki et comprenez głośniki wyemitowają dźwięk komputera.",
+     "Identifiez les étapes essentielles de Głośniki et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l16": {
+   "fr": {
+    "title": "Słuchawki",
+    "theory": "Słuchawki signifie słuchawki pozwalają na słuchanie dźwięku. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Léa applique Słuchawki dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Słuchawki, słuchawki pozwalają na słuchanie dźwięku. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Słuchawki.",
+     "Décris comment Słuchawki apparaît dans une situation réelle.",
+     "Démontre słuchawki pozwalają na słuchanie dźwięku avec un exemple court.",
+     "Vérifie si le résultat de Słuchawki respecte la règle.",
+     "Applique Słuchawki à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Słuchawki ?",
+     "Comment reconnaître słuchawki pozwalają na słuchanie dźwięku ?",
+     "Quelle règle applique-t-on dans Słuchawki ?",
+     "Pourquoi Słuchawki compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Słuchawki ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Słuchawki et comprenez słuchawki pozwalają na słuchanie dźwięku.",
+     "Identifiez les étapes essentielles de Słuchawki et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l17": {
+   "fr": {
+    "title": "Ploter",
+    "theory": "Dans Ploter, plotter drukuje duże wydruki graficzne. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Ploter du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre plotter drukuje duże wydruki graficzne. Dans Ploter au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Ploter.",
+     "Décris comment Ploter apparaît dans une situation réelle.",
+     "Démontre plotter drukuje duże wydruki graficzne avec un exemple court.",
+     "Vérifie si le résultat de Ploter respecte la règle.",
+     "Applique Ploter à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Ploter ?",
+     "Comment reconnaître plotter drukuje duże wydruki graficzne ?",
+     "Quelle règle applique-t-on dans Ploter ?",
+     "Pourquoi Ploter compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Ploter ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Ploter et comprenez plotter drukuje duże wydruki graficzne.",
+     "Identifiez les étapes essentielles de Ploter et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l18": {
+   "fr": {
+    "title": "Rozpoznawanie urządzeń wyjściowych",
+    "theory": "Un concept essentiel de Rozpoznawanie urządzeń wyjściowych: urządzenia wyjściowe prezentują wyniki komputera. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Rozpoznawanie urządzeń wyjściowych, Chloé choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Rozpoznawanie urządzeń wyjściowych confirme urządzenia wyjściowe prezentują wyniki komputera. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Rozpoznawanie urządzeń wyjściowych.",
+     "Décris comment Rozpoznawanie urządzeń wyjściowych apparaît dans une situation réelle.",
+     "Démontre urządzenia wyjściowe prezentują wyniki komputera avec un exemple court.",
+     "Vérifie si le résultat de Rozpoznawanie urządzeń wyjściowych respecte la règle.",
+     "Applique Rozpoznawanie urządzeń wyjściowych à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Rozpoznawanie urządzeń wyjściowych ?",
+     "Comment reconnaître urządzenia wyjściowe prezentują wyniki komputera ?",
+     "Quelle règle applique-t-on dans Rozpoznawanie urządzeń wyjściowych ?",
+     "Pourquoi Rozpoznawanie urządzeń wyjściowych compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Rozpoznawanie urządzeń wyjściowych ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Rozpoznawanie urządzeń wyjściowych et comprenez urządzenia wyjściowe prezentują wyniki komputera.",
+     "Identifiez les étapes essentielles de Rozpoznawanie urządzeń wyjściowych et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l19": {
+   "fr": {
+    "title": "Kable",
+    "theory": "Kable signifie kable łączą urządzenia z komputerem. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Nadia prend un exemple concret de Kable du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre kable łączą urządzenia z komputerem. Dans Kable au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Kable.",
+     "Décris comment Kable apparaît dans une situation réelle.",
+     "Démontre kable łączą urządzenia z komputerem avec un exemple court.",
+     "Vérifie si le résultat de Kable respecte la règle.",
+     "Applique Kable à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Kable ?",
+     "Comment reconnaître kable łączą urządzenia z komputerem ?",
+     "Quelle règle applique-t-on dans Kable ?",
+     "Pourquoi Kable compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Kable ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Kable et comprenez kable łączą urządzenia z komputerem.",
+     "Identifiez les étapes essentielles de Kable et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l20": {
+   "fr": {
+    "title": "Porty",
+    "theory": "Dans Porty, porty to miejsca, w które wpinamy urządzenia. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Porty, Lucas choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Porty confirme porty to miejsca, w które wpinamy urządzenia. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Porty.",
+     "Décris comment Porty apparaît dans une situation réelle.",
+     "Démontre porty to miejsca, w które wpinamy urządzenia avec un exemple court.",
+     "Vérifie si le résultat de Porty respecte la règle.",
+     "Applique Porty à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Porty ?",
+     "Comment reconnaître porty to miejsca, w które wpinamy urządzenia ?",
+     "Quelle règle applique-t-on dans Porty ?",
+     "Pourquoi Porty compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Porty ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Porty et comprenez porty to miejsca, w które wpinamy urządzenia.",
+     "Identifiez les étapes essentielles de Porty et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l21": {
+   "fr": {
+    "title": "Pamięć",
+    "theory": "Un concept essentiel de Pamięć: pamięć tymczasowo przechowuje dane komputera. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Inès applique Pamięć dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Pamięć, pamięć tymczasowo przechowuje dane komputera. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Pamięć.",
+     "Décris comment Pamięć apparaît dans une situation réelle.",
+     "Démontre pamięć tymczasowo przechowuje dane komputera avec un exemple court.",
+     "Vérifie si le résultat de Pamięć respecte la règle.",
+     "Applique Pamięć à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Pamięć ?",
+     "Comment reconnaître pamięć tymczasowo przechowuje dane komputera ?",
+     "Quelle règle applique-t-on dans Pamięć ?",
+     "Pourquoi Pamięć compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Pamięć ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Pamięć et comprenez pamięć tymczasowo przechowuje dane komputera.",
+     "Identifiez les étapes essentielles de Pamięć et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l22": {
+   "fr": {
+    "title": "Dysk twardy",
+    "theory": "Dysk twardy signifie dysk twardy przechowuje pliki na stale. Au niveau 4, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de Dysk twardy du programme de 4 et le résout pas à pas.",
+    "worked": "L’exemple montre dysk twardy przechowuje pliki na stale. Dans Dysk twardy au 4, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Dysk twardy.",
+     "Décris comment Dysk twardy apparaît dans une situation réelle.",
+     "Démontre dysk twardy przechowuje pliki na stale avec un exemple court.",
+     "Vérifie si le résultat de Dysk twardy respecte la règle.",
+     "Applique Dysk twardy à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Dysk twardy ?",
+     "Comment reconnaître dysk twardy przechowuje pliki na stale ?",
+     "Quelle règle applique-t-on dans Dysk twardy ?",
+     "Pourquoi Dysk twardy compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Dysk twardy ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Dysk twardy et comprenez dysk twardy przechowuje pliki na stale.",
+     "Identifiez les étapes essentielles de Dysk twardy et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l23": {
+   "fr": {
+    "title": "Peryferia",
+    "theory": "Dans Peryferia, peryferia to urządzenia podłączone do komputera. Le niveau 4 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Peryferia, Jade choisit un exemple réel du 4 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Peryferia confirme peryferia to urządzenia podłączone do komputera. Au niveau 4, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Peryferia.",
+     "Décris comment Peryferia apparaît dans une situation réelle.",
+     "Démontre peryferia to urządzenia podłączone do komputera avec un exemple court.",
+     "Vérifie si le résultat de Peryferia respecte la règle.",
+     "Applique Peryferia à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Peryferia ?",
+     "Comment reconnaître peryferia to urządzenia podłączone do komputera ?",
+     "Quelle règle applique-t-on dans Peryferia ?",
+     "Pourquoi Peryferia compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Peryferia ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Peryferia et comprenez peryferia to urządzenia podłączone do komputera.",
+     "Identifiez les étapes essentielles de Peryferia et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-4-l24": {
+   "fr": {
+    "title": "Identyfikacja elementów",
+    "theory": "Un concept essentiel de Identyfikacja elementów: rozpoznajemy każdy element i jego rolę. Au niveau 4, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Léa applique Identyfikacja elementów dans une situation simple du 4 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Identyfikacja elementów, rozpoznajemy każdy element i jego rolę. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Identyfikacja elementów.",
+     "Décris comment Identyfikacja elementów apparaît dans une situation réelle.",
+     "Démontre rozpoznajemy każdy element i jego rolę avec un exemple court.",
+     "Vérifie si le résultat de Identyfikacja elementów respecte la règle.",
+     "Applique Identyfikacja elementów à un autre cas du 4."
+    ],
+    "test": [
+     "Que signifie Identyfikacja elementów ?",
+     "Comment reconnaître rozpoznajemy każdy element i jego rolę ?",
+     "Quelle règle applique-t-on dans Identyfikacja elementów ?",
+     "Pourquoi Identyfikacja elementów compte-t-il au 4 ?",
+     "Quelle erreur évitons-nous dans Identyfikacja elementów ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Identyfikacja elementów et comprenez rozpoznajemy każdy element i jego rolę.",
+     "Identifiez les étapes essentielles de Identyfikacja elementów et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  }
+ }
+}

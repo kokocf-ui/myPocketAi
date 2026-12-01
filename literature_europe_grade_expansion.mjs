@@ -162,8 +162,16 @@ export function expandLiteratureEuropeanGrades(programs){
    if(Object.isFrozen(profile))throw Error('Frozen literature profile lacks year catalogue: '+country);
    profile.grades={};
   }
-  const stages=['beginner','lower','medium','advanced'];
-  const currentYears=Object.fromEntries(stages.map(stage=>[stage,studyYears(country,stage)]));
+ const stages=['beginner','lower','medium','advanced'];
+ // Dedicated national profiles carry authoritative year catalogues; do not
+ // overwrite them with the subject-agnostic school-years used for computing
+ // or other subjects. Only generic (non-authored) profiles derive years here.
+ const dedicated=original && profile.grades && Object.keys(profile.grades).length>0;
+ const currentYears=Object.fromEntries(stages.map(stage=>[stage,
+  dedicated && profile.grades[stage] && profile.grades[stage].length
+   ? profile.grades[stage].map(String)
+   : studyYears(country,stage)
+ ]));
   for(const stage of stages){
    // Older profile lists sometimes assign a currently selectable year to a
    // different stage. Generate that year under the selector's actual stage,

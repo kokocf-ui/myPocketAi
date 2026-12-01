@@ -40,5 +40,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - run: node --check ro_urban_gtfs.mjs && node --check ro_urban_gtfs_import.mjs && node --check ro_urban_server.mjs && node --check ro_urban_client.mjs && node --check ro_urban_walking.mjs && node --check backend.js
       - run: node --test tests_transport_route_topology.mjs tests_ro_urban_gtfs.mjs tests_ro_urban_server.mjs tests_ro_urban_client.mjs tests_ro_urban_walking.mjs

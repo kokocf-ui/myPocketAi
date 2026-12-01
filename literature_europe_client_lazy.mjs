@@ -4,8 +4,8 @@
 // Years of the dedicated country profiles whose generic sixteen-row sequence is
 // replaced by the national-pack chapter keys (official programme + textbooks).
 export const LIT_NATIONAL_PACK_YEARS={
- AT:{beginner:['1']},HR:{beginner:['1']},MD:{beginner:['1']},
- PL:{beginner:['I']},RS:{beginner:['1']},TR:{beginner:['1']}
+ AT:{beginner:['1']},HR:{beginner:['1']},MD:{beginner:['1'],lower:['9'],medium:['12']},
+ PL:{beginner:['I'],lower:['VIII'],medium:['L4']},DE:{lower:['10'],medium:['13']},RS:{beginner:['1']},TR:{beginner:['1']}
 };
 export function literatureClientGradeExpand(programs,journey){
  if(!programs||!journey?.country||!journey?.grade)return null;

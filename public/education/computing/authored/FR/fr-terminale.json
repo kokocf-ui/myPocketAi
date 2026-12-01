@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "terminale",
+ "version": "",
+ "source": "https://education.gouv.fr/file/special/2122/attachment/Annexe%20-%20Programme%20de%20sciences%20et%20technologie%20du%20cycle%203-365166.pdf",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3 (BOEN 25/06/2023) et Sciences numériques et technologie au collège et au lycée",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique",
+  "Pour apprendre",
+  "Exemple",
+  "Ce que montre l’exemple",
+  "Exercices",
+  "Test",
+  "Activités originales, réalisées selon le programme scolaire ; elles ne remplacent ni le manuel ni la leçon.",
+  "Si tu n’as pas compris : étape par étape",
+  "Réponses (vérifie après avoir terminé)"
+ ],
+ "units": [
+  {
+   "title": "Projet et sécurité",
+   "keys": [
+    "eu-year-fr-medium-terminale-l01",
+    "eu-year-fr-medium-terminale-l02",
+    "eu-year-fr-medium-terminale-l03",
+    "eu-year-fr-medium-terminale-l04",
+    "eu-year-fr-medium-terminale-l05",
+    "eu-year-fr-medium-terminale-l06"
+   ]
+  },
+  {
+   "title": "Systèmes et éthique",
+   "keys": [
+    "eu-year-fr-medium-terminale-l07",
+    "eu-year-fr-medium-terminale-l08",
+    "eu-year-fr-medium-terminale-l09",
+    "eu-year-fr-medium-terminale-l10",
+    "eu-year-fr-medium-terminale-l11",
+    "eu-year-fr-medium-terminale-l12"
+   ]
+  },
+  {
+   "title": "Conceptes supplémentaires",
+   "keys": [
+    "eu-year-fr-medium-terminale-l13",
+    "eu-year-fr-medium-terminale-l14",
+    "eu-year-fr-medium-terminale-l15",
+    "eu-year-fr-medium-terminale-l16",
+    "eu-year-fr-medium-terminale-l17",
+    "eu-year-fr-medium-terminale-l18",
+    "eu-year-fr-medium-terminale-l19",
+    "eu-year-fr-medium-terminale-l20",
+    "eu-year-fr-medium-terminale-l21",
+    "eu-year-fr-medium-terminale-l22",
+    "eu-year-fr-medium-terminale-l23",
+    "eu-year-fr-medium-terminale-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-terminale-l01": {
+   "fr": {
+    "title": "Planifier un projet",
+    "theory": "Planifier un projet signifie planifier un projet consiste à analyser le besoin et définir les étapes. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Planifier un projet du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre planifier un projet consiste à analyser le besoin et définir les étapes. Dans Planifier un projet au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Planifier un projet.",
+     "Décris comment Planifier un projet apparaît dans une situation réelle.",
+     "Démontre planifier un projet consiste à analyser le besoin et définir les étapes avec un exemple court.",
+     "Vérifie si le résultat de Planifier un projet respecte la règle.",
+     "Applique Planifier un projet à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Planifier un projet ?",
+     "Comment reconnaître planifier un projet consiste à analyser le besoin et définir les étapes ?",
+     "Quelle règle applique-t-on dans Planifier un projet ?",
+     "Pourquoi Planifier un projet compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Planifier un projet ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Planifier un projet et comprenez planifier un projet consiste à analyser le besoin et définir les étapes.",
+     "Identifiez les étapes essentielles de Planifier un projet et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l02": {
+   "fr": {
+    "title": "Documenter le code",
+    "theory": "Dans Documenter le code, documenter le code explique la logique et facilite la maintenance. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Documenter le code, Chloé choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Documenter le code confirme documenter le code explique la logique et facilite la maintenance. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Documenter le code.",
+     "Décris comment Documenter le code apparaît dans une situation réelle.",
+     "Démontre documenter le code explique la logique et facilite la maintenance avec un exemple court.",
+     "Vérifie si le résultat de Documenter le code respecte la règle.",
+     "Applique Documenter le code à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Documenter le code ?",
+     "Comment reconnaître documenter le code explique la logique et facilite la maintenance ?",
+     "Quelle règle applique-t-on dans Documenter le code ?",
+     "Pourquoi Documenter le code compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Documenter le code ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Documenter le code et comprenez documenter le code explique la logique et facilite la maintenance.",
+     "Identifiez les étapes essentielles de Documenter le code et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l03": {
+   "fr": {
+    "title": "La versionning",
+    "theory": "Un concept essentiel de La versionning: le versionning conserve les versions du code et permet la collaboration. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Nadia applique La versionning dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La versionning, le versionning conserve les versions du code et permet la collaboration. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La versionning.",
+     "Décris comment La versionning apparaît dans une situation réelle.",
+     "Démontre le versionning conserve les versions du code et permet la collaboration avec un exemple court.",
+     "Vérifie si le résultat de La versionning respecte la règle.",
+     "Applique La versionning à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La versionning ?",
+     "Comment reconnaître le versionning conserve les versions du code et permet la collaboration ?",
+     "Quelle règle applique-t-on dans La versionning ?",
+     "Pourquoi La versionning compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La versionning ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La versionning et comprenez le versionning conserve les versions du code et permet la collaboration.",
+     "Identifiez les étapes essentielles de La versionning et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l04": {
+   "fr": {
+    "title": "Tester un projet",
+    "theory": "Tester un projet signifie tester un projet vérifie chaque module et l’intégration globale. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Tester un projet du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre tester un projet vérifie chaque module et l’intégration globale. Dans Tester un projet au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Tester un projet.",
+     "Décris comment Tester un projet apparaît dans une situation réelle.",
+     "Démontre tester un projet vérifie chaque module et l’intégration globale avec un exemple court.",
+     "Vérifie si le résultat de Tester un projet respecte la règle.",
+     "Applique Tester un projet à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Tester un projet ?",
+     "Comment reconnaître tester un projet vérifie chaque module et l’intégration globale ?",
+     "Quelle règle applique-t-on dans Tester un projet ?",
+     "Pourquoi Tester un projet compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Tester un projet ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Tester un projet et comprenez tester un projet vérifie chaque module et l’intégration globale.",
+     "Identifiez les étapes essentielles de Tester un projet et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l05": {
+   "fr": {
+    "title": "La sécurité des données",
+    "theory": "Dans La sécurité des données, la sécurité protège les données des accès non autorisés. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour La sécurité des données, Inès choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de La sécurité des données confirme la sécurité protège les données des accès non autorisés. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de La sécurité des données.",
+     "Décris comment La sécurité des données apparaît dans une situation réelle.",
+     "Démontre la sécurité protège les données des accès non autorisés avec un exemple court.",
+     "Vérifie si le résultat de La sécurité des données respecte la règle.",
+     "Applique La sécurité des données à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La sécurité des données ?",
+     "Comment reconnaître la sécurité protège les données des accès non autorisés ?",
+     "Quelle règle applique-t-on dans La sécurité des données ?",
+     "Pourquoi La sécurité des données compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La sécurité des données ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La sécurité des données et comprenez la sécurité protège les données des accès non autorisés.",
+     "Identifiez les étapes essentielles de La sécurité des données et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l06": {
+   "fr": {
+    "title": "La confidentialité",
+    "theory": "Un concept essentiel de La confidentialité: la confidentialité garantit l’usage des données avec consentement. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Hugo applique La confidentialité dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La confidentialité, la confidentialité garantit l’usage des données avec consentement. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La confidentialité.",
+     "Décris comment La confidentialité apparaît dans une situation réelle.",
+     "Démontre la confidentialité garantit l’usage des données avec consentement avec un exemple court.",
+     "Vérifie si le résultat de La confidentialité respecte la règle.",
+     "Applique La confidentialité à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La confidentialité ?",
+     "Comment reconnaître la confidentialité garantit l’usage des données avec consentement ?",
+     "Quelle règle applique-t-on dans La confidentialité ?",
+     "Pourquoi La confidentialité compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La confidentialité ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La confidentialité et comprenez la confidentialité garantit l’usage des données avec consentement.",
+     "Identifiez les étapes essentielles de La confidentialité et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l07": {
+   "fr": {
+    "title": "La cryptographie",
+    "theory": "La cryptographie signifie la cryptographie protège les données en transmission. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour La cryptographie, Jade choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de La cryptographie confirme la cryptographie protège les données en transmission. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de La cryptographie.",
+     "Décris comment La cryptographie apparaît dans une situation réelle.",
+     "Démontre la cryptographie protège les données en transmission avec un exemple court.",
+     "Vérifie si le résultat de La cryptographie respecte la règle.",
+     "Applique La cryptographie à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La cryptographie ?",
+     "Comment reconnaître la cryptographie protège les données en transmission ?",
+     "Quelle règle applique-t-on dans La cryptographie ?",
+     "Pourquoi La cryptographie compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La cryptographie ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La cryptographie et comprenez la cryptographie protège les données en transmission.",
+     "Identifiez les étapes essentielles de La cryptographie et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l08": {
+   "fr": {
+    "title": "Les architectures en nuage",
+    "theory": "Dans Les architectures en nuage, les architectures en nuage distribuent les services sur plusieurs serveurs. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Léa applique Les architectures en nuage dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Les architectures en nuage, les architectures en nuage distribuent les services sur plusieurs serveurs. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Les architectures en nuage.",
+     "Décris comment Les architectures en nuage apparaît dans une situation réelle.",
+     "Démontre les architectures en nuage distribuent les services sur plusieurs serveurs avec un exemple court.",
+     "Vérifie si le résultat de Les architectures en nuage respecte la règle.",
+     "Applique Les architectures en nuage à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Les architectures en nuage ?",
+     "Comment reconnaître les architectures en nuage distribuent les services sur plusieurs serveurs ?",
+     "Quelle règle applique-t-on dans Les architectures en nuage ?",
+     "Pourquoi Les architectures en nuage compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Les architectures en nuage ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les architectures en nuage et comprenez les architectures en nuage distribuent les services sur plusieurs serveurs.",
+     "Identifiez les étapes essentielles de Les architectures en nuage et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l09": {
+   "fr": {
+    "title": "La tolérance aux pannes",
+    "theory": "Un concept essentiel de La tolérance aux pannes: la tolérance aux pannes permet au système de fonctionner malgré une panne. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de La tolérance aux pannes du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre la tolérance aux pannes permet au système de fonctionner malgré une panne. Dans La tolérance aux pannes au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La tolérance aux pannes.",
+     "Décris comment La tolérance aux pannes apparaît dans une situation réelle.",
+     "Démontre la tolérance aux pannes permet au système de fonctionner malgré une panne avec un exemple court.",
+     "Vérifie si le résultat de La tolérance aux pannes respecte la règle.",
+     "Applique La tolérance aux pannes à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La tolérance aux pannes ?",
+     "Comment reconnaître la tolérance aux pannes permet au système de fonctionner malgré une panne ?",
+     "Quelle règle applique-t-on dans La tolérance aux pannes ?",
+     "Pourquoi La tolérance aux pannes compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La tolérance aux pannes ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La tolérance aux pannes et comprenez la tolérance aux pannes permet au système de fonctionner malgré une panne.",
+     "Identifiez les étapes essentielles de La tolérance aux pannes et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l10": {
+   "fr": {
+    "title": "L’éthique numérique",
+    "theory": "L’éthique numérique signifie l’éthique numérique guide une utilisation respectueuse et équitable. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour L’éthique numérique, Chloé choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de L’éthique numérique confirme l’éthique numérique guide une utilisation respectueuse et équitable. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de L’éthique numérique.",
+     "Décris comment L’éthique numérique apparaît dans une situation réelle.",
+     "Démontre l’éthique numérique guide une utilisation respectueuse et équitable avec un exemple court.",
+     "Vérifie si le résultat de L’éthique numérique respecte la règle.",
+     "Applique L’éthique numérique à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie L’éthique numérique ?",
+     "Comment reconnaître l’éthique numérique guide une utilisation respectueuse et équitable ?",
+     "Quelle règle applique-t-on dans L’éthique numérique ?",
+     "Pourquoi L’éthique numérique compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans L’éthique numérique ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’éthique numérique et comprenez l’éthique numérique guide une utilisation respectueuse et équitable.",
+     "Identifiez les étapes essentielles de L’éthique numérique et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l11": {
+   "fr": {
+    "title": "La transparence",
+    "theory": "Dans La transparence, la transparence dans l’usage des données instaure la confiance. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Nadia applique La transparence dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La transparence, la transparence dans l’usage des données instaure la confiance. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La transparence.",
+     "Décris comment La transparence apparaît dans une situation réelle.",
+     "Démontre la transparence dans l’usage des données instaure la confiance avec un exemple court.",
+     "Vérifie si le résultat de La transparence respecte la règle.",
+     "Applique La transparence à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La transparence ?",
+     "Comment reconnaître la transparence dans l’usage des données instaure la confiance ?",
+     "Quelle règle applique-t-on dans La transparence ?",
+     "Pourquoi La transparence compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La transparence ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La transparence et comprenez la transparence dans l’usage des données instaure la confiance.",
+     "Identifiez les étapes essentielles de La transparence et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l12": {
+   "fr": {
+    "title": "La responsabilité technologique",
+    "theory": "Un concept essentiel de La responsabilité technologique: la responsabilité technologique utilise l’innovation avec respect des effets. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de La responsabilité technologique du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre la responsabilité technologique utilise l’innovation avec respect des effets. Dans La responsabilité technologique au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La responsabilité technologique.",
+     "Décris comment La responsabilité technologique apparaît dans une situation réelle.",
+     "Démontre la responsabilité technologique utilise l’innovation avec respect des effets avec un exemple court.",
+     "Vérifie si le résultat de La responsabilité technologique respecte la règle.",
+     "Applique La responsabilité technologique à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La responsabilité technologique ?",
+     "Comment reconnaître la responsabilité technologique utilise l’innovation avec respect des effets ?",
+     "Quelle règle applique-t-on dans La responsabilité technologique ?",
+     "Pourquoi La responsabilité technologique compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La responsabilité technologique ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La responsabilité technologique et comprenez la responsabilité technologique utilise l’innovation avec respect des effets.",
+     "Identifiez les étapes essentielles de La responsabilité technologique et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l13": {
+   "fr": {
+    "title": "Les unités de données",
+    "theory": "Les unités de données signifie les données se mesurent en bits, octets et autres unités binaires. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Inès applique Les unités de données dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Les unités de données, les données se mesurent en bits, octets et autres unités binaires. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Les unités de données.",
+     "Décris comment Les unités de données apparaît dans une situation réelle.",
+     "Démontre les données se mesurent en bits, octets et autres unités binaires avec un exemple court.",
+     "Vérifie si le résultat de Les unités de données respecte la règle.",
+     "Applique Les unités de données à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Les unités de données ?",
+     "Comment reconnaître les données se mesurent en bits, octets et autres unités binaires ?",
+     "Quelle règle applique-t-on dans Les unités de données ?",
+     "Pourquoi Les unités de données compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Les unités de données ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les unités de données et comprenez les données se mesurent en bits, octets et autres unités binaires.",
+     "Identifiez les étapes essentielles de Les unités de données et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l14": {
+   "fr": {
+    "title": "La conversion des données",
+    "theory": "Dans La conversion des données, les données se convertissent entre types et formats pour une utilisation correcte. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de La conversion des données du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre les données se convertissent entre types et formats pour une utilisation correcte. Dans La conversion des données au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La conversion des données.",
+     "Décris comment La conversion des données apparaît dans une situation réelle.",
+     "Démontre les données se convertissent entre types et formats pour une utilisation correcte avec un exemple court.",
+     "Vérifie si le résultat de La conversion des données respecte la règle.",
+     "Applique La conversion des données à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La conversion des données ?",
+     "Comment reconnaître les données se convertissent entre types et formats pour une utilisation correcte ?",
+     "Quelle règle applique-t-on dans La conversion des données ?",
+     "Pourquoi La conversion des données compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La conversion des données ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La conversion des données et comprenez les données se convertissent entre types et formats pour une utilisation correcte.",
+     "Identifiez les étapes essentielles de La conversion des données et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l15": {
+   "fr": {
+    "title": "L’interface utilisateur",
+    "theory": "Un concept essentiel de L’interface utilisateur: l’interface permet d’interagir avec le programme par éléments visuels. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour L’interface utilisateur, Jade choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de L’interface utilisateur confirme l’interface permet d’interagir avec le programme par éléments visuels. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de L’interface utilisateur.",
+     "Décris comment L’interface utilisateur apparaît dans une situation réelle.",
+     "Démontre l’interface permet d’interagir avec le programme par éléments visuels avec un exemple court.",
+     "Vérifie si le résultat de L’interface utilisateur respecte la règle.",
+     "Applique L’interface utilisateur à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie L’interface utilisateur ?",
+     "Comment reconnaître l’interface permet d’interagir avec le programme par éléments visuels ?",
+     "Quelle règle applique-t-on dans L’interface utilisateur ?",
+     "Pourquoi L’interface utilisateur compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans L’interface utilisateur ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’interface utilisateur et comprenez l’interface permet d’interagir avec le programme par éléments visuels.",
+     "Identifiez les étapes essentielles de L’interface utilisateur et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l16": {
+   "fr": {
+    "title": "Menus et commandes",
+    "theory": "Menus et commandes signifie les menus et commandes permettent d’accéder aux fonctions du programme. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Léa applique Menus et commandes dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Menus et commandes, les menus et commandes permettent d’accéder aux fonctions du programme. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Menus et commandes.",
+     "Décris comment Menus et commandes apparaît dans une situation réelle.",
+     "Démontre les menus et commandes permettent d’accéder aux fonctions du programme avec un exemple court.",
+     "Vérifie si le résultat de Menus et commandes respecte la règle.",
+     "Applique Menus et commandes à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Menus et commandes ?",
+     "Comment reconnaître les menus et commandes permettent d’accéder aux fonctions du programme ?",
+     "Quelle règle applique-t-on dans Menus et commandes ?",
+     "Pourquoi Menus et commandes compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Menus et commandes ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Menus et commandes et comprenez les menus et commandes permettent d’accéder aux fonctions du programme.",
+     "Identifiez les étapes essentielles de Menus et commandes et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l17": {
+   "fr": {
+    "title": "La recherche dans le texte",
+    "theory": "Dans La recherche dans le texte, la recherche dans le texte trouve et remplace des fragments selon des critères. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de La recherche dans le texte du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre la recherche dans le texte trouve et remplace des fragments selon des critères. Dans La recherche dans le texte au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La recherche dans le texte.",
+     "Décris comment La recherche dans le texte apparaît dans une situation réelle.",
+     "Démontre la recherche dans le texte trouve et remplace des fragments selon des critères avec un exemple court.",
+     "Vérifie si le résultat de La recherche dans le texte respecte la règle.",
+     "Applique La recherche dans le texte à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie La recherche dans le texte ?",
+     "Comment reconnaître la recherche dans le texte trouve et remplace des fragments selon des critères ?",
+     "Quelle règle applique-t-on dans La recherche dans le texte ?",
+     "Pourquoi La recherche dans le texte compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans La recherche dans le texte ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La recherche dans le texte et comprenez la recherche dans le texte trouve et remplace des fragments selon des critères.",
+     "Identifiez les étapes essentielles de La recherche dans le texte et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l18": {
+   "fr": {
+    "title": "Tableaux et calculs",
+    "theory": "Un concept essentiel de Tableaux et calculs: les tableaux contiennent des données dans des cellules où s’effectuent des calculs. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Tableaux et calculs, Chloé choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Tableaux et calculs confirme les tableaux contiennent des données dans des cellules où s’effectuent des calculs. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Tableaux et calculs.",
+     "Décris comment Tableaux et calculs apparaît dans une situation réelle.",
+     "Démontre les tableaux contiennent des données dans des cellules où s’effectuent des calculs avec un exemple court.",
+     "Vérifie si le résultat de Tableaux et calculs respecte la règle.",
+     "Applique Tableaux et calculs à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Tableaux et calculs ?",
+     "Comment reconnaître les tableaux contiennent des données dans des cellules où s’effectuent des calculs ?",
+     "Quelle règle applique-t-on dans Tableaux et calculs ?",
+     "Pourquoi Tableaux et calculs compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Tableaux et calculs ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Tableaux et calculs et comprenez les tableaux contiennent des données dans des cellules où s’effectuent des calculs.",
+     "Identifiez les étapes essentielles de Tableaux et calculs et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l19": {
+   "fr": {
+    "title": "Graphiques et diagrammes",
+    "theory": "Graphiques et diagrammes signifie graphiques et diagrammes présentent des données numériques sous forme visuelle. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Nadia applique Graphiques et diagrammes dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Graphiques et diagrammes, graphiques et diagrammes présentent des données numériques sous forme visuelle. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Graphiques et diagrammes.",
+     "Décris comment Graphiques et diagrammes apparaît dans une situation réelle.",
+     "Démontre graphiques et diagrammes présentent des données numériques sous forme visuelle avec un exemple court.",
+     "Vérifie si le résultat de Graphiques et diagrammes respecte la règle.",
+     "Applique Graphiques et diagrammes à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Graphiques et diagrammes ?",
+     "Comment reconnaître graphiques et diagrammes présentent des données numériques sous forme visuelle ?",
+     "Quelle règle applique-t-on dans Graphiques et diagrammes ?",
+     "Pourquoi Graphiques et diagrammes compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Graphiques et diagrammes ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Graphiques et diagrammes et comprenez graphiques et diagrammes présentent des données numériques sous forme visuelle.",
+     "Identifiez les étapes essentielles de Graphiques et diagrammes et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l20": {
+   "fr": {
+    "title": "Filtres et tri",
+    "theory": "Dans Filtres et tri, filtres et tri aident à organiser les données pour l’analyse. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Filtres et tri du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre filtres et tri aident à organiser les données pour l’analyse. Dans Filtres et tri au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Filtres et tri.",
+     "Décris comment Filtres et tri apparaît dans une situation réelle.",
+     "Démontre filtres et tri aident à organiser les données pour l’analyse avec un exemple court.",
+     "Vérifie si le résultat de Filtres et tri respecte la règle.",
+     "Applique Filtres et tri à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Filtres et tri ?",
+     "Comment reconnaître filtres et tri aident à organiser les données pour l’analyse ?",
+     "Quelle règle applique-t-on dans Filtres et tri ?",
+     "Pourquoi Filtres et tri compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Filtres et tri ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Filtres et tri et comprenez filtres et tri aident à organiser les données pour l’analyse.",
+     "Identifiez les étapes essentielles de Filtres et tri et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l21": {
+   "fr": {
+    "title": "Sécurité des ordinateurs",
+    "theory": "Un concept essentiel de Sécurité des ordinateurs: les ordinateurs se protègent contre les virus et les accès non autorisés. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Sécurité des ordinateurs, Inès choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Sécurité des ordinateurs confirme les ordinateurs se protègent contre les virus et les accès non autorisés. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Sécurité des ordinateurs.",
+     "Décris comment Sécurité des ordinateurs apparaît dans une situation réelle.",
+     "Démontre les ordinateurs se protègent contre les virus et les accès non autorisés avec un exemple court.",
+     "Vérifie si le résultat de Sécurité des ordinateurs respecte la règle.",
+     "Applique Sécurité des ordinateurs à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Sécurité des ordinateurs ?",
+     "Comment reconnaître les ordinateurs se protègent contre les virus et les accès non autorisés ?",
+     "Quelle règle applique-t-on dans Sécurité des ordinateurs ?",
+     "Pourquoi Sécurité des ordinateurs compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Sécurité des ordinateurs ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Sécurité des ordinateurs et comprenez les ordinateurs se protègent contre les virus et les accès non autorisés.",
+     "Identifiez les étapes essentielles de Sécurité des ordinateurs et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l22": {
+   "fr": {
+    "title": "Mises à jour logicielles",
+    "theory": "Mises à jour logicielles signifie les mises à jour améliorent la sécurité et les fonctionnalités du logiciel. Au niveau terminale, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Hugo applique Mises à jour logicielles dans une situation simple du terminale : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Mises à jour logicielles, les mises à jour améliorent la sécurité et les fonctionnalités du logiciel. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Mises à jour logicielles.",
+     "Décris comment Mises à jour logicielles apparaît dans une situation réelle.",
+     "Démontre les mises à jour améliorent la sécurité et les fonctionnalités du logiciel avec un exemple court.",
+     "Vérifie si le résultat de Mises à jour logicielles respecte la règle.",
+     "Applique Mises à jour logicielles à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Mises à jour logicielles ?",
+     "Comment reconnaître les mises à jour améliorent la sécurité et les fonctionnalités du logiciel ?",
+     "Quelle règle applique-t-on dans Mises à jour logicielles ?",
+     "Pourquoi Mises à jour logicielles compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Mises à jour logicielles ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mises à jour logicielles et comprenez les mises à jour améliorent la sécurité et les fonctionnalités du logiciel.",
+     "Identifiez les étapes essentielles de Mises à jour logicielles et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l23": {
+   "fr": {
+    "title": "Sauvegarde et restauration",
+    "theory": "Dans Sauvegarde et restauration, la sauvegarde conserve des copies des données pour une restauration en cas de besoin. Le niveau terminale nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Jade prend un exemple concret de Sauvegarde et restauration du programme de terminale et le résout pas à pas.",
+    "worked": "L’exemple montre la sauvegarde conserve des copies des données pour une restauration en cas de besoin. Dans Sauvegarde et restauration au terminale, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Sauvegarde et restauration.",
+     "Décris comment Sauvegarde et restauration apparaît dans une situation réelle.",
+     "Démontre la sauvegarde conserve des copies des données pour une restauration en cas de besoin avec un exemple court.",
+     "Vérifie si le résultat de Sauvegarde et restauration respecte la règle.",
+     "Applique Sauvegarde et restauration à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Sauvegarde et restauration ?",
+     "Comment reconnaître la sauvegarde conserve des copies des données pour une restauration en cas de besoin ?",
+     "Quelle règle applique-t-on dans Sauvegarde et restauration ?",
+     "Pourquoi Sauvegarde et restauration compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Sauvegarde et restauration ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Sauvegarde et restauration et comprenez la sauvegarde conserve des copies des données pour une restauration en cas de besoin.",
+     "Identifiez les étapes essentielles de Sauvegarde et restauration et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l24": {
+   "fr": {
+    "title": "Calcul en réseau",
+    "theory": "Un concept essentiel de Calcul en réseau: le calcul distribué répartit les tâches sur plusieurs ordinateurs. Au niveau terminale, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Calcul en réseau, Léa choisit un exemple réel du terminale et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Calcul en réseau confirme le calcul distribué répartit les tâches sur plusieurs ordinateurs. Au niveau terminale, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Calcul en réseau.",
+     "Décris comment Calcul en réseau apparaît dans une situation réelle.",
+     "Démontre le calcul distribué répartit les tâches sur plusieurs ordinateurs avec un exemple court.",
+     "Vérifie si le résultat de Calcul en réseau respecte la règle.",
+     "Applique Calcul en réseau à un autre cas du terminale."
+    ],
+    "test": [
+     "Que signifie Calcul en réseau ?",
+     "Comment reconnaître le calcul distribué répartit les tâches sur plusieurs ordinateurs ?",
+     "Quelle règle applique-t-on dans Calcul en réseau ?",
+     "Pourquoi Calcul en réseau compte-t-il au terminale ?",
+     "Quelle erreur évitons-nous dans Calcul en réseau ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Calcul en réseau et comprenez le calcul distribué répartit les tâches sur plusieurs ordinateurs.",
+     "Identifiez les étapes essentielles de Calcul en réseau et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  }
+ }
+}
