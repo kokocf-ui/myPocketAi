@@ -79,7 +79,13 @@ export function eduOpenLessonWorkspace(options={}){
   const pick=()=>{const key=choose.value,row=key?pack.chapters[key][pack.language]:{title:label('Cerință proprie','Custom problem'),test:[],exercises:[],steps:[],sample:'',worked:''};render({pack,row,lessonKey:key||'__custom-year',subject:options.subject})};choose.onchange=pick;pick();
  }else render(options);
  const viewport=window.visualViewport,fullHeight=window.innerHeight;
- const resize=()=>{if(!compact)return;const height=viewport?.height||window.innerHeight;dialog.style.setProperty('top',((viewport?.offsetTop||0)+8)+'px','important');dialog.style.setProperty('bottom','auto','important');dialog.style.setProperty('margin','0 auto','important');dialog.style.setProperty('height',Math.max(160,height-16)+'px','important');dialog.style.setProperty('max-height',Math.max(160,height-16)+'px','important');dialog.classList.toggle('edu-compact-keyboard',height<fullHeight*.75)};
+ const resize=()=>{if(!compact)return;const height=viewport?.height||window.innerHeight,offset=viewport?.offsetTop||0,keyboard=height<fullHeight*.75;
+  // Fixed app frame (2026-12-01): without the keyboard the window stays between the header
+  // and the bottom dock; with the keyboard open it still uses the whole visible area.
+  const rootStyle=getComputedStyle(document.documentElement),headerSpace=parseFloat(rootStyle.getPropertyValue('--pocket-header-space'))||0,dockSpace=parseFloat(rootStyle.getPropertyValue('--pocket-dock-space'))||0;
+  const framed=!keyboard&&headerSpace>0&&height-headerSpace-dockSpace-6>=320;
+  const top=framed?offset+headerSpace:offset+8,size=Math.max(160,framed?height-headerSpace-dockSpace-6:height-16);
+  dialog.style.setProperty('top',top+'px','important');dialog.style.setProperty('bottom','auto','important');dialog.style.setProperty('margin','0 auto','important');dialog.style.setProperty('height',size+'px','important');dialog.style.setProperty('max-height',size+'px','important');dialog.classList.toggle('edu-compact-keyboard',keyboard)};
  if(compact){viewport?.addEventListener('resize',resize);window.addEventListener('resize',resize);resize()}
  dialog.addEventListener('close',()=>{viewport?.removeEventListener('resize',resize);window.removeEventListener('resize',resize);body.querySelectorAll('.edu-lesson-workspace').forEach(w=>w.eduCancel?.());dialog.remove()},{once:true});
  try{dialog.showModal()}catch{dialog.setAttribute('open','')}

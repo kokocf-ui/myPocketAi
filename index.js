@@ -7,6 +7,7 @@ import {evaFarewellIntent,evaFarewellReply,evaFarewellFallback} from './eva_fare
 import {transitStopCount} from './transit_stop_counts.mjs';
 import {assistantUnderstandRequest} from './assistant_understanding.mjs';
 import {EDUCATION_MOBILE_CONTAINMENT_STYLE} from './education_mobile_containment.mjs';
+import {EDUCATION_STEP_NAV_STYLE,EDUCATION_STEP_NAV_SCRIPT} from './education_step_nav_ui.mjs';
 import {practicalValidatePack,practicalLoadPack,practicalCheckpointCorrect,practicalCanSelfReview} from './practical_course_pack_loader.mjs';
 import {PRACTICAL_WORKSHOP_SCRIPT,PRACTICAL_WORKSHOP_STYLE} from './practical_workshop_ui.mjs';
 import {foreignResourceKey,foreignValidateResource,foreignLoadResource} from './foreign_language_resource_loader.mjs';
@@ -27921,6 +27922,7 @@ html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn{grid-column:3!important;grid-row:1!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:50px!important;min-height:50px!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important}
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{content:'✕';font-size:24px;line-height:1;font-weight:900}
 html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.route-results-active):not(#pocket-frame-a):not(#pocket-frame-b)>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow-y:auto!important;overscroll-behavior:contain!important}
+${EDUCATION_STEP_NAV_STYLE}
 </style>
 <script>
 (()=>{
@@ -27952,6 +27954,7 @@ html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.r
  pocketMeasureDock();
 })();
 </script>
+<script>${EDUCATION_STEP_NAV_SCRIPT}</script>
 </body>
 </html>`;
 }
