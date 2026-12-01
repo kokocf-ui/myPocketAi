@@ -38,7 +38,7 @@ export function checkLatestTestBase({repo,head,api}){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  try{
   const release=checkLatestTestBase({repo:process.env.GITHUB_REPOSITORY,head:process.env.GITHUB_SHA,
-   api:path=>JSON.parse(execFileSync('gh',['api',path],{encoding:'utf8'}))});
+   api:path=>JSON.parse(execFileSync('gh',['api',path],{encoding:'utf8',maxBuffer:64*1024*1024}))});
   if(process.env.GITHUB_ENV)appendFileSync(process.env.GITHUB_ENV,`POCKET_PREVIOUS_TEST_TAG=${release.tag}\nPOCKET_PREVIOUS_TEST_SHA=${release.sha}\n`);
   console.log(`Provenance OK: ${process.env.GITHUB_SHA} includes ${release.tag} source ${release.sha} and recorded backend floor ${PUBLISHED_BACKEND_FLOOR}. Compare this floor with the latest live deployment; it is not automatically updated.`);
  }catch(e){console.error('Provenance check failed:',e.message);process.exitCode=1;}
