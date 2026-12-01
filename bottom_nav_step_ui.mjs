@@ -23,8 +23,8 @@ const ACC = `html body #pocketAccountDialog${FRAME}`;
 
 const CLOSE = `flex:0 0 58px!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:var(--pocket-orig-h,48px)!important;min-height:var(--pocket-orig-h,48px)!important;max-height:var(--pocket-orig-h,48px)!important;margin:0!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-grid!important;place-items:center!important;box-sizing:border-box!important;align-self:center!important`;
 const BACK = `flex:0 0 50px!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:var(--pocket-orig-h,48px)!important;min-height:var(--pocket-orig-h,48px)!important;max-height:var(--pocket-orig-h,48px)!important;margin:0!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-grid!important;place-items:center!important;box-sizing:border-box!important;align-self:center!important`;
-const X_GLYPH = `{content:'✕';font-size:24px;line-height:1;font-weight:900}`;
-const BACK_GLYPH = `{content:'‹';font-size:34px;line-height:1;font-weight:700;transform:translateY(-2px)}`;
+const X_GLYPH = `{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}`;
+const BACK_GLYPH = `{content:'‹' / '';font-size:34px;line-height:1;font-weight:700;transform:translateY(-2px)}`;
 const APP_BTN = `background:linear-gradient(150deg,#17608a,#0b3558 58%,#08243e)!important;background-color:#0b3558!important;border:1px solid rgba(87,214,246,.7)!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 0 #06192b,0 8px 15px rgba(0,0,0,.35)!important;text-shadow:none!important`;
 
 export const BOTTOM_NAV_STEP_STYLE = `

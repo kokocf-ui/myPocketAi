@@ -27884,7 +27884,7 @@ html body>main.page>#view-assistant.active>#chatHomePlaceholder{display:none!imp
 html body #view-assistant .assistant-actions{grid-template-columns:minmax(0,1fr) auto!important;margin-bottom:8px!important}
 html body #view-assistant .assistant-actions>#newChatBtn{order:0!important;grid-column:1!important}
 html body #view-assistant .assistant-actions>.back-btn{order:1!important;grid-column:2!important;width:58px!important;min-width:58px!important;max-width:58px!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;justify-content:center!important;align-items:center!important}
-html body #view-assistant .assistant-actions>.back-btn::before{content:'✕';font-size:24px;line-height:1;font-weight:900}
+html body #view-assistant .assistant-actions>.back-btn::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
 /* Conversations: the saved-history list fills the frame, the clear button stays at the bottom. */
 html body>main.page>#view-conversations.active{display:flex!important;flex-direction:column!important;height:100%!important;min-height:min(100%,300px)!important}
 html body>main.page>#view-conversations.active>*{flex:0 0 auto!important}
@@ -27898,11 +27898,12 @@ html body>main.page:not(.science-keyboard-visible):not(.math-keyboard-visible):n
 /* Floating windows (answer reader, route alternatives, route map) stay inside
    the frame too; live turn-by-turn navigation keeps its full-screen map. */
 html body .answer-reader:not(#pocket-frame-a):not(#pocket-frame-b){top:var(--pocket-header-space,84px)!important;bottom:calc(var(--pocket-dock-space,92px) + 6px)!important;max-height:none!important}
-html body .route-map-window:not(.navigating):not(#pocket-frame-a):not(#pocket-frame-b){top:var(--pocket-header-space,84px)!important;bottom:calc(var(--pocket-dock-space,92px) + 6px)!important;left:8px!important;right:8px!important}
+/* Very short screens (landscape) keep the original full-screen map window. */
+@media (min-height:520px){html body .route-map-window:not(.navigating):not(#pocket-frame-a):not(#pocket-frame-b){top:var(--pocket-header-space,84px)!important;bottom:calc(var(--pocket-dock-space,92px) + 6px)!important;left:8px!important;right:8px!important;height:auto!important;max-height:none!important;min-height:0!important}}
 
 /* Step-by-step Back: one compact arrow button, always on the left. */
 html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b){flex:0 0 auto!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:50px!important;min-height:50px!important;max-height:50px!important;margin:0!important;padding:0!important;display:inline-grid!important;place-items:center!important;box-sizing:border-box!important;border:1px solid #eab3c1!important;border-radius:17px!important;background:linear-gradient(145deg,#913653,#63213c)!important;color:#fff!important;box-shadow:inset 0 2px 0 rgba(255,255,255,.125),0 4px 0 #331323,0 8px 15px rgba(0,0,0,.4)!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;text-indent:0!important;overflow:hidden!important;white-space:nowrap!important;order:-1!important;align-self:center!important}
-html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b)::before{content:'‹';font-size:34px;line-height:1;font-weight:800;transform:translate(-1px,-2px)}
+html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b)::before{content:'‹' / '';font-size:34px;line-height:1;font-weight:800;transform:translate(-1px,-2px)}
 html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b):active{transform:translateY(3px)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 1px 0 #331323,0 3px 6px rgba(0,0,0,.25)!important}
 html body .module-quick-header:not(#pocket-frame-a):not(#pocket-frame-b){justify-content:flex-start!important}
 html body .module-quick-header:not(#pocket-frame-a):not(#pocket-frame-b)>h2{flex:1 1 0!important;min-width:0!important;text-align:left!important}
@@ -27912,6 +27913,8 @@ html body .module-places-results-head:not(#pocket-frame-a):not(#pocket-frame-b)>
 html body .route-choice-screen .answer-reader-header:not(#pocket-frame-a):not(#pocket-frame-b){display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important}
 html body .route-choice-screen .answer-reader-header:not(#pocket-frame-a):not(#pocket-frame-b)>h2{flex:1 1 0!important;min-width:0!important;text-align:left!important}
 html body .route-map-header:not(#pocket-frame-a):not(#pocket-frame-b){grid-template-columns:auto minmax(0,1fr) auto!important}
+/* The map window keeps its original 40px header-button height (more room for directions). */
+html body .route-map-header>.pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b){height:40px!important;min-height:40px!important;max-height:40px!important;border-radius:14px!important}
 
 /* Maps and Hotels header: [‹ step back] [title] [✕ close to main screen]. */
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b){display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;grid-auto-rows:auto!important;column-gap:10px!important;row-gap:8px!important;align-content:start!important;align-items:center!important}
@@ -27923,7 +27926,7 @@ html body #view-module.pocket-xnav.active:has(#returnToSearchSource):not(#pocket
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-heading-row>.section-title{margin:0!important;text-align:left!important;font-size:clamp(17px,4.6vw,23px)!important;line-height:1.15!important}
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>#returnToSearchSource{grid-column:1!important;grid-row:1!important}
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn{grid-column:3!important;grid-row:1!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:50px!important;min-height:50px!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important}
-html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{content:'✕';font-size:24px;line-height:1;font-weight:900}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
 html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.route-results-active):not(#pocket-frame-a):not(#pocket-frame-b)>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow-y:auto!important;overscroll-behavior:contain!important}
 ${EDUCATION_STEP_NAV_STYLE}
 ${ORGANIZE_STEP_NAV_STYLE}
