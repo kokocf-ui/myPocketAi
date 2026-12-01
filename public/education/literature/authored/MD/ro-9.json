@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "9",
+ "sourceLanguage": "ro",
+ "source": "https://mecc.gov.md/ro/curriculum",
+ "sourceTitle": "Curriculum național (MECC) — limba și literatura română, gimnaziu (clasa a IX-a)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Teste originale · Republica Moldova · pregătire pentru examen",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verifică-te",
+  "Exerciții originale, nu o evaluare oficială și nici text din manual. Citește-le cu un adult, dacă e nevoie.",
+  "Dacă nu ai înțeles: pe înțelesul tău, pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "chapters": {
+  "eu-year-md-lower-9-parcurs": {
+   "ro": {
+    "title": "Parcursul probei de limba română — evaluarea națională",
+    "theory": "Proba scrisă de limba și literatura română din cadrul evaluării naționale verifică competențele din curriculumul național al gimnaziului: înțelegerea unui text citit, exprimarea scrisă corectă și coerentă, elementele de limbă. Ordinea de lucru este mereu aceeași: lectură integrală, întrebări cu referințe la text, apoi redactarea cu revizuire.",
+    "sample": "Exemplu de parcurs: lectură integrală (8 minute), răspunsuri la întrebări cu citarea textului (25 de minute), secțiunea de limbă și comunicare (20 de minute), redactarea compunerii la schiță apoi la curat (45 de minute), revizuirea finală (10 minute).",
+    "worked": "Pas 1: citește textul integral. Pas 2: răspunde citând textul. Pas 3: rezolvă cerințele de limbă cu regula aplicată. Pas 4: schițează compunerea înainte de a o scrie. Pas 5: recitește și corectează ortografia și acordurile.",
+    "exercises": [
+     "Scrie propriul tău plan de lucru în cinci pași pentru proba de română.",
+     "Explică de ce fiecare răspuns trebuie susținut cu elemente din text.",
+     "Listează trei competențe ale curriculumului gimnazial verificate de probă.",
+     "Pregătește o fișă de revizuire: ortografie, punctuație, acorduri.",
+     "Explică unui coleg ce evaluează secțiunea de limbă și comunicare."
+    ],
+    "test": [
+     "Pe ce se sprijină proba de română a evaluării naționale?",
+     "Ce competențe din curriculum verifică proba?",
+     "De ce este necesară schița înainte de redactare?",
+     "Ce cuprinde secțiunea de limbă și comunicare?",
+     "Cât timp merită revizuirea finală?"
+    ],
+    "steps": [
+     "Citește teoria și exemplul de parcurs, apoi repetă cei cinci pași cu voce tare.",
+     "Exersează pe un text scurt: mai întâi citările, apoi regulile de limbă.",
+     "Compară planul tău cu exemplul și completează pasul lipsă."
+    ],
+    "answers": [
+     "Pe înțelegerea textului, exprimarea scrisă și elementele de limbă din curriculum.",
+     "Înțelegerea textului citit, exprimarea scrisă corectă și coerentă, elementele de limbă.",
+     "Organizează ideile și evită repetițiile în redactarea finală.",
+     "Cerințe de morfologie, sintaxă și ortografie aplicate pe text.",
+     "Zeci de minute: corectarea ortografiei, acordurilor și punctuației."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-intelegere": {
+   "ro": {
+    "title": "Înțelegerea textului citit",
+    "theory": "Înțelegerea separă informația explicită de cea implicită: explicitul este scris în text, implicitul se deduce din indici. Fiecare răspuns se susține cu citarea unui element precis; explicația arată cum construiește textul sensul, nu doar ce relatează.",
+    "sample": "Exemplu: «Andrei oprise mâna spre ușă, apoi se răzgândi.» Explicit: a luat o decizie și s-a schimbat. Implicit: ezitarea arată teama sau îndoiala — deducția se susține din verbele mișcării oprite.",
+    "worked": "Întrebare: «Ce dezvăluie ezitarea personajului?» Răspuns dezvoltat: verbul „oprise” și „se răzgândi” arată o decizie oprită pe jumătate; textul sugerează îndoiala prin gest, nu prin numele ei, iar cititorul deduce teama față de ce există în spatele ușii. Răspunsul citează și explică deducția.",
+    "exercises": [
+     "Evidențiază într-un text trei informații explicite și două implicite, cu justificare.",
+     "Explică ce dezvăluie un gest al personajului, cu citare.",
+     "Formulează trei întrebări de înțelegere și răspunde cu elemente din text.",
+     "Distinge într-un paragraf rezumatul de explicație.",
+     "Determină tema unui text scurt și susține-o cu două detalii."
+    ],
+    "test": [
+     "Cum se susține un răspuns de înțelegere?",
+     "Ce diferență e între informație explicită și implicită?",
+     "Cum se deduce o trăsătură din gest?",
+     "Ce caută o întrebare de înțelegere?",
+     "Ce este tema unui text?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: subliniază citarea, deducția și legătura la sens.",
+     "Ia un text ușor: marchează mai întâi informațiile scrise, apoi indicii.",
+     "Compară răspunsul tău cu exemplul și completează deducția lipsă."
+    ],
+    "answers": [
+     "Prin citarea unui element precis al textului, nu prin presupuneri.",
+     "Explicitul e scris; implicitul se deduce din indici și relații.",
+     "Prin verbele și detaliile care arată comportamentul, nu prin numele trăsăturii.",
+     "Elementul care se regăsește în text și deducția pe care o cere.",
+     "Subiectul central pe care se construiesc toate detaliile textului."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-narativ": {
+   "ro": {
+    "title": "Textul narativ: narator, timp, personaje",
+    "theory": "În textul narativ recunoști naratorul (participante sau martor), timpul narativ (trecut, prezent), structura (situație inițială, element perturbator, acțiuni, deznodământ) și personajele prin fapte și relatii. Analiza corectă distinge ceea ce se întâmplă de modul în care se povestește.",
+    "sample": "Exemplu: „M-am întors în sat copil și am plecat om.” Naratorul participant (persoana I) își povestește maturizarea; fraza concentrează întreaga schimbare în două momente legate de timp.",
+    "worked": "Întrebare: „Cine povestește și de unde?” Răspuns dezvoltat: naratorul este participant, pentru că relatează la persoana I evenimente prin care a trecut; perspectiva din interior face schimbarea credibilă și dă mărturiei ton personal. Răspunsul dă observația și dovada pronominală.",
+    "exercises": [
+     "Construiește schema narativă (5 etape) a unei narațiuni scurte.",
+     "Schimbă naratorul unei narațiuni din martor în participant.",
+     "Descrie un personaj prin trei fapte, nu prin adjective.",
+     "Determină timpul narativ al unui fragment și efectul lui.",
+     "Rescrie un episod la persoana a III-a păstrând sensul."
+    ],
+    "test": [
+     "Cum recunoști naratorul participant?",
+     "Care sunt etapele structurii narative?",
+     "Ce schimbă perspectiva din interior?",
+     "Cum se determină timpul narativ?",
+     "Ce este elementul perturbator?"
+    ],
+    "steps": [
+     "Recitește teoria și schițează cele cinci etape pe o foaie.",
+     "Ia un fragment scurt: caută mai întâi pronumele, apoi timpul verbelor.",
+     "Compară schema ta cu exemplul și corectează etapa lipsă."
+    ],
+    "answers": [
+     "Relatează la persoana I evenimente prin care a trecut.",
+     "Situație inițială, element perturbator, acțiuni, deznodământ, sens.",
+     "Face mărturia credibilă și tonul personal.",
+     "Din timpurile verbale și markerii cronologici ai textului.",
+     "Momentul care rupe echilibrul inițial și pornește acțiunea."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-poezie": {
+   "ro": {
+    "title": "Textul poetic: imagini și figuri de stil",
+    "theory": "În textul poetic observi versurile și strofele, imaginile artistice și figurile de stil: comparația, metafora, personificarea, repetiția. Fiecare observație se încheie cu efectul asupra sensului: figura contează pentru ceea ce face cititorul să simtă și să înțeleagă.",
+    "sample": "Exemplu: „Iarna pe uliță / fata babei / trece tot cu roaba / cum vor fi cu casa” — observație: scena mică, concretă; efect: viața țărănească este surprinsă în gesturile ei simple, nu prin mari cuvinte.",
+    "worked": "Întrebare: „Ce efect are imaginea din strofă?” Răspuns dezvoltat: imaginea scenei casnice transformă o zi obișnuită în tablou; detaliile concrete (roaba, casa) apropie scena de cititor și dau autenticitate descrierii. Răspunsul numește mijlocul, citează și încheie cu efectul.",
+    "exercises": [
+     "Găsește două figuri într-o poezie, numește-le și explică efectul.",
+     "Transformă o comparație în metaforă și explică diferența.",
+     "Citește o strofă cu voce tare și marchează ritmul.",
+     "Explică efectul unei repetiții în două versuri.",
+     "Rescrie un vers în proză și compară efectele."
+    ],
+    "test": [
+     "Ce diferență e între comparație și metaforă?",
+     "De ce figura se explică prin efect?",
+     "Ce aduce ritmul poeziei?",
+     "Ce este o personificare?",
+     "Cum se citează un vers?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: cerclă cuvintele care construiesc imaginea.",
+     "Ia o poezie ușoară: găsește imaginile, apoi numește figura.",
+     "Compară secvența ta cu exemplul și completează efectul."
+    ],
+    "answers": [
+     "Comparația păstrează un element de comparație (ca, cât); metafora identifică direct.",
+     "Pentru că figurele produc un efect pe care explicația îl numește.",
+     "Ritmul impune pauze și accentuează cuvintele esențiale.",
+     "Atunci când un obiect sau o idee face acțiuni umane.",
+     "Cu numărul versului și cu citarea exactă a cuvintelor."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-dialog": {
+   "ro": {
+    "title": "Dialogul și oralitatea",
+    "theory": "În dialog (narat sau dramatic) recunoști replicile, indicațiile scenice și caracterizarea prin felul de a vorbi. Dialogul dezvăluie relații: cine cere, cine ordonă, cine ocolește. Punctuația replicilor narate urmează regula liniei de dialog și a ghilimelelor.",
+    "sample": "Exemplu: „— Unde ai fost până acum? — întrebă mama. / — S-a rupt un copac pe drum — răspunse Luca, fără s-o privească.” Observație: răspunsul scurt și privirea ocolită sugerează vinovăția, fără s-o numească.",
+    "worked": "Întrebare: „Ce dezvăluie dialogul dintre cei doi?” Răspuns dezvoltat: întrebarea directă a mamei arată așteptarea; răspunsul scurt și refuzul privirii trădează nestînarea. Dialogul construiește relația fără s-o declare: cuvintele spun faptele, gesturile spun emoțiile.",
+    "exercises": [
+     "Scrie șase replici între două personaje cu opinii opuse, fără a spune cine are dreptate.",
+     "Transformă o narațiune scurtă în dialog dramatic cu indicații scenice.",
+     "Subliniază într-un dialog elementele care caracterizează fiecare personaj.",
+     "Inserează o replică întreruptă cu punctuația corectă.",
+     "Observă într-o conversație reală două gesturi care spun mai mult decât cuvintele."
+    ],
+    "test": [
+     "Cum se punctează replicile narate?",
+     "Ce dezvăluie felul de a vorbi?",
+     "Ce sunt indicațiile scenice?",
+     "Ce diferență e între dialogul narat și cel dramatic?",
+     "De ce contează gesturile?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: marchează unde stau liniuța și ghilimelele.",
+     "Ia un schimb scurt: marchează mai întâi cine vorbește, apoi gesturile.",
+     "Rescrie replicile și compară punctuația cu regula din teorie."
+    ],
+    "answers": [
+     "Replica la capăt de rând se deschide cu liniuță; în discurs direct, cu ghilimele.",
+     "Lexicul, tonul și gesturile dezvăluie caracterul și relațiile.",
+     "Sunt notele de la care se joacă scena: mișcări, obiecte, ton.",
+     "În dialogul narat replica e introdusă de narațiune; în dramatic, de numele personajului.",
+     "Pentru că construiesc emoția și relația și când cuvintele sunt neutre."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-vocabular": {
+   "ro": {
+    "title": "Vocabularul: sensuri, sinonime, familii de cuvinte",
+    "theory": "Sensul unui cuvânt depinde de context: propriu sau figurat; sinonimele se aleg după registru și nuanță; familia de cuvinte se construiește din cuvinte derivate cu aceeași rădăcină. Fiecare explicație citează împrejurarea din text care fixează sensul.",
+    "sample": "Exemplu: „drum” — propriu: cale de acces; figurat: „drumul vieții”. Sinonime: cale (neutru), cărare (familiar), traseu (tehnic). Familia: drum, drumuri, drumet.",
+    "worked": "Întrebare: „Ce sens are cuvântul subliniat?” Răspuns dezvoltat: în „drumul vieții”, „drum” are sens figurat: desemnează destinul, nu calea fizică; contextul („vieții”) fixează sensul, iar citarea îl dovedește. Răspunsul dă sensul în context și îl deosebește de cel propriu.",
+    "exercises": [
+     "Construiește trei enunțuri în care același cuvânt are sensuri diferite.",
+     "Dă două sinonime de registre diferite pentru trei cuvinte din text.",
+     "Formează familia unui substantiv și folosește patru derivate în enunțuri.",
+     "Alege din dicționar sensul care se potrivește unui cuvânt ambiguu.",
+     "Înlocuiește trei cuvinte familiare cu echivalente de registru neutru."
+    ],
+    "test": [
+     "Cum fixează contextul sensul unui cuvânt?",
+     "Cum alegi sinonimul potrivit?",
+     "Ce este familia de cuvinte?",
+     "Cum recunoști registrul familiar?",
+     "De ce citezi împrejurarea?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: caută mai întâi enunțul care arată sensul.",
+     "Ia trei cuvinte ușoare: sensuri, familie, apoi sensul din context.",
+     "Compară răspunsul cu exemplul și adaugă citarea care dovedește."
+    ],
+    "answers": [
+     "Enunțul arată situația, termenii și tonul: sensul se ajustează la context.",
+     "Controlând registrul și nuanța exactă cerută de împrejurare.",
+     "Totalitatea cuvintelor derivate din aceeași rădăcină.",
+     "Prin tournurile orale, argoul și prescurtările.",
+     "Pentru că sensul se construiește în context, nu din cuvânt singur."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-exprimare": {
+   "ro": {
+    "title": "Limba și comunicarea: morfologie și sintaxă",
+    "theory": "Secțiunea de limbă cer-e analiza morfologică (părți de vorbire) și sintactică (funcții), acordul, transformările cerute (diateze, timpuri, propoziții). Analiza urmează mereu aceeași ordine: găsește verbele, găsește subiectele, apoi numește funcțiile.",
+    "sample": "Exemplu: „Vântul rece împingea norii spre vale.” „Vântul” = subiect; „împingea” = predicat verbal; „norii” = complement direct; „rece” = atribut; „spre vale” = complement circumstanțial de loc.",
+    "worked": "Întrebare: „Analizați „spre vale”.” Răspuns dezvoltat: „spre” este prepoziție, „valea” este substantiv; împreună funcționează ca complement circumstanțial de loc, pentru că răspunde la întrebarea „spre unde?”. Răspunsul dă mai întâi forma, apoi funcția.",
+    "exercises": [
+     "Analizează morfologic și sintactic o frază dată, pas cu pas.",
+     "Transformă trei enunțuri de la activ la pasiv, verificând acordul.",
+     "Numește funcția fiecărui cuvânt dintr-un enunț al textului.",
+     "Rescrie un enunț la trecut fără să schimbi sensul.",
+     "Recunoaște două propoziții dintr-o frază și numește legătura lor."
+    ],
+    "test": [
+     "Cum diferențiezi partea de vorbire de funcție?",
+     "Ce întrebări recunosc complementul direct?",
+     "De ce analiza începe cu verbele?",
+     "Ce se schimbă la pasiv?",
+     "Ce este atributul?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: copiază fraza și scrie peste fiecare cuvânt partea lui.",
+     "Ia un enunț simplu de cinci cuvinte: mai întâi părțile, apoi funcțiile.",
+     "Compară analiza ta cu exemplul și verifică fiecare funcție cu întrebarea."
+    ],
+    "answers": [
+     "Partea de vorbire e clasa gramaticală; funcția e rolul în enunț.",
+     "Cu întrebările „cine? ce?” puse verbului.",
+     "Pentru că același cuvânt poate avea funcții diferite în fraze diferite.",
+     "Sensul rămâne; se schimbă construcția și accentul pus pe acțiune.",
+     "Cuvântul care arată o însușire a unui nume."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-redactare": {
+   "ro": {
+    "title": "Redactarea compunerii",
+    "theory": "Compunerea pornește de la o schiță: ideea centrală, introducere, dezvoltare cu argumente sau momente, concluzie. Tipologia cere reguli: compunerea narativă ordonează evenimentele; cea descriptivă organizează trăsăturile; eseul scurt argumentează o opinie cu exemple.",
+    "sample": "Exemplu de schiță argumentativă: opinie („lectura cărților clasice rămâne utilă azi”), argument 1 (experiențe pe care viața le oferă rar), argument 2 (limbajul și structurile care modelează exprimarea), exemplu (o carte citită personal), concluzie.",
+    "worked": "Întrebare: „Cum începi compunerea?” Răspuns dezvoltat: cu o frază care așază tema și opinia: „Cărțile clasice nu sunt doar teme școlare, ci experiențe care ne modelează felul de a vorbi și de a gândi.” Frazarea arată cele două elemente: tema și poziția.",
+    "exercises": [
+     "Schițează complet o compunere argumentative (opinie, două argumente, exemplu).",
+     "Scrie introducerea unei compuneri descriptive pe tema textului dat.",
+     "Rescrie un paragraf eliminând repetițiile și rupturile de timp.",
+     "Scrie concluzia care revine la opinie fără a o repeta identic.",
+     "Recitește o compunere și corectează trei tipuri de erori."
+    ],
+    "test": [
+     "Ce elemente are introducerea?",
+     "Ce diferență e între compunerea narativă și cea descriptivă?",
+     "Cum răspunzi la o obiecție?",
+     "De ce se scrie schița mai întâi?",
+     "Ce face o concluzie eficientă?"
+    ],
+    "steps": [
+     "Recitește teoria și schița de exemplu: scrie cele cinci elemente în coloană.",
+     "Începe doar cu introducerea, fără a dezvolta tot.",
+     "Compară introducerea ta cu elementele cerute și completează-l pe cel lipsă."
+    ],
+    "answers": [
+     "Tema, opinia (dacă e argumentativă) și anunțul celor ce urmează.",
+     "Narativul ordonează evenimente; descriptivul organizează trăsături.",
+     "Acceptând ce e adevărat în obiecție și arătând de ce opinia rămâne valabilă.",
+     "Pentru că organizează ideile și evită repetițiile.",
+     "Revine la opinie în cuvinte noi, fără teme noi."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-interpretare": {
+   "ro": {
+    "title": "Analiza și interpretarea",
+    "theory": "Analiza observă (cuvinte, figuri, construcții); interpretarea explică cum observațiile construiesc sensul. Secvența corectă: elementul din text → explicația → efectul asupra sensului. Interpretarea nu rezumă: explică mesajul și intenția textului.",
+    "sample": "Exemplu: autorul repetă de trei ori „cu grijă” (observație) pentru a sublinia atenția personajului (explicație) și a arăta că micul gest are greutatea unei decizii (efect asupra sensului).",
+    "worked": "Întrebare: „Comentează repetiția din fragment.” Răspuns dezvoltat: repetiția insistă asupra aceluiași detaliu (observație); ea arată că acțiunea mică devine decisivă pentru personaj (explicație); cititorul simte tensiunea pas cu pas (efect). Răspunsul urmează secvența și nu se limitează la numire.",
+    "exercises": [
+     "Analizează un paragraf scurt: două observații cu secvența completă.",
+     "Transformă un rezumat într-o interpretare, eliminând frazele de acțiune.",
+     "Dă un titlu unui text netitulat și motivează-l cu elemente din text.",
+     "Găsește o repetiție într-un text și explică ce efect produce.",
+     "Explică diferența dintre analiză și interpretare cu un exemplu."
+    ],
+    "test": [
+     "De ce interpretarea nu rezumă?",
+     "Care sunt cele trei pași ai unei observații?",
+     "Când repetiția devine mijloc expresiv?",
+     "Ce efect are prezentul istoric?",
+     "Cum alegi un titlu potrivit?"
+    ],
+    "steps": [
+     "Recitește teoria și exemplul: separă observația, explicația și efectul.",
+     "Ia un paragraf ușor: găsește un singur element și completează trei pași.",
+     "Compară secvența ta cu exemplul și completează pasul lipsă."
+    ],
+    "answers": [
+     "Pentru că rezumatul repetă conținutul; interpretarea explică cum funcționează.",
+     "Elementul din text, explicația, efectul asupra sensului.",
+     "Când textul o folosește intenționat, pentru insistare.",
+     "Face evenimentele prezente și apropie cititorul.",
+     "Când e motivat cu elemente precise ale textului."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-verificare": {
+   "ro": {
+    "title": "Autoverificarea și revizuirea",
+    "theory": "Verificarea eficientă compară fiecare răspuns cu criteriile: înțelegere corectă, referință la text, claritate, ortografie și punctuație. După fiecare exercițiu se recitește partea greșită și se refă cerința fără model. Scorul unei simulări este orientativ.",
+    "sample": "Exemplu de fișă de revizuire: (1) recitește răspunsul; (2) marchează greșelile de ortografie și punctuație; (3) verifică dacă fiecare afirmație citează textul; (4) rescrie frazele neclare; (5) refă întrebarea cea mai greu după o zi.",
+    "worked": "Întrebare: „Cum folosești o simulare pentru progres?” Răspuns dezvoltat: rezolvi în condiții realiste (timp măsurat, fără ajutoare), apoi compari fiecare răspuns cu criteriile; la sfârșit repeți exercițiul greșit fără model. Secvența transformă eroarea în informație despre ce trebuie repetat.",
+    "exercises": [
+     "Construiește fișa ta de revizuire în cinci pași și aplic-o unui exercițiu.",
+     "Recitește un răspuns și corectează trei tipuri de erori.",
+     "Explică unui coleg metoda de verificare cu regulile tale.",
+     "Pregătește trei întrebări pentru tine și răspunde-le a doua zi.",
+     "Ține un carnet al greșelilor timp de o săptămână."
+    ],
+    "test": [
+     "De ce scorul simulării e orientativ?",
+     "Ce criterii verifică un răspuns scris?",
+     "De ce se repetă cerința greșită după o zi?",
+     "La ce folosește carnetul greșelilor?",
+     "Cum creezi condiții realiste?"
+    ],
+    "steps": [
+     "Recitește teoria și fișa de exemplu: aplică pașii unui răspuns propriu.",
+     "Corectează un criteriu odată: mai întâi ortografia, apoi claritatea.",
+     "Compară fișa ta cu cea de exemplu și adaugă pasul lipsă."
+    ],
+    "answers": [
+     "Pentru că nu e calibrată pe un barem oficial: măsoară exercițiul.",
+     "Înțelegerea, referința la text, claritatea, ortografia, punctuația.",
+     "Repetarea la interval consolidează și arată dacă eroarea e corectată.",
+     "Arată tipurile de eroare care se repetă și ce trebuie repetat.",
+     "Cu timp măsurat, fără ajutoare și fără a reciti soluțiile."
+    ]
+   }
+  }
+ },
+ "version": "79c47dfaf340b5adbc0a4cb1b2b78cd4445233e8bc3045d58c3dbe440a168da0"
+}

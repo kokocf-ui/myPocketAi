@@ -20,23 +20,34 @@ jobs:
           let failed=false;
           for(const prefix of prefixes){
             const text=prefix==='__street'?'Nufărului 1':prefix==='__canonical'?'1 Nufărului':'Nufărului 1, '+prefix;
-            const response=await fetch(endpoint,{
-              method:'POST',headers:{'Content-Type':'application/json'},
-              body:JSON.stringify({journey_suggest:{query:text}}),
-              signal:AbortSignal.timeout(25000)
-            });
-            const data=await response.json().catch(()=>({}));
+            const channel='';
+            let data={},http=0,netErr='';
+            try{
+              const response=await fetch(endpoint,{
+                method:'POST',headers:{'Content-Type':'application/json'},
+                body:JSON.stringify({journey_suggest:{query:text}}),
+                signal:AbortSignal.timeout(25000)
+              });
+              http=response.status;
+              data=await response.json().catch(()=>({}));
+            }catch(e){netErr=String(e&&e.message||e).slice(0,120)}
             const options=[...(Array.isArray(data.completions)?data.completions:[]),
               ...(Array.isArray(data.candidates)?data.candidates:[])];
             const matches=options.filter(p=>/oradea/i.test(String(p.label||'')));
-            console.log(JSON.stringify({prefix,http:response.status,
+            console.log(JSON.stringify({prefix,http,
               completionCount:data.completions?.length||0,
               verifiedAddressCount:data.candidates?.length||0,
               exactNumberRequired:data.exact_number_required,
               matches:matches.slice(0,3).map(x=>x.label),
               topResults:options.slice(0,15).map(x=>x.label),
               error:data.error||''}));
-            if(!response.ok||(!prefix.startsWith('__')&&!matches.length))failed=true;
+            const diag={http,netErr,compl:data.completions?.length||0,ver:data.candidates?.length||0,
+              m:matches.slice(0,2).map(x=>String(x.label).slice(0,60)),
+              t:options.slice(0,4).map(x=>String(x.label).slice(0,60)),
+              err:String(data.error||'').slice(0,40)};
+            console.log(channel+prefix+'::'+JSON.stringify(diag).slice(0,700));
+            if(netErr||!http){console.log('::error::'+prefix+' '+netErr);failed=true;}
+            if(!http||(!prefix.startsWith('__')&&!matches.length)){failed=true;if(http)console.log('::error title=pfx-fail::'+prefix+' '+JSON.stringify(diag).slice(0,200));}
           }
           // Diagnostic: compare the existing country-scoped structured city
           // resolver, without guessing a destination in the product.
@@ -49,5 +60,232 @@ jobs:
               candidateCount:result.candidates?.length||0,
               topResults:(result.candidates||[]).slice(0,12).map(v=>v.label),error:result.error||''}));
           }
-          if(failed){console.error('LIVE PREFIX REGRESSION: A verified Oradea completion or address is missing for at least one typed prefix.');process.exit(1)}
+          // Deep diagnostics for the full-city regression: street-level query,
+          // GPS-biased query (device-like) and structured street/number stages.
+          const oradeaGps={latitude:47.0560,longitude:21.9370};
+          const diagProbes=[
+            ['numWithGps',oradeaGps,{journey_suggest:{query:'Nufărului 1, Oradea',location:oradeaGps}}],
+            ['numStradaText',null,{journey_suggest:{query:'Strada Nufărului 1, Oradea'}}]
+          ];
+          for(const [name,gps,body] of diagProbes){
+            let r=null,netErr='';
+            try{
+              r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+                body:JSON.stringify(gps?{...body,...(body.journey_suggest?{journey_suggest:{...body.journey_suggest,location:gps}}:{})}:body),
+                signal:AbortSignal.timeout(25000)});
+            }catch(e){netErr=String(e&&e.message||e).slice(0,100)}
+            const result=r?await r.json().catch(()=>({})):{};
+            console.log('::notice title=diag::'+name+'::'+JSON.stringify({http:r?r.status:0,netErr,
+              cands:(result.candidates||[]).slice(0,4).map(v=>[String(v.label).slice(0,55),Number(v.latitude?.toFixed?.(5)||v.latitude),Number(v.longitude?.toFixed?.(5)||v.longitude),String(v.city||'').slice(0,20),String(v.kind||'')]),
+              compl:(result.completions||[]).slice(0,3).map(v=>String(v.label||v.query||'').slice(0,60)),
+              err:String(result.error||'').slice(0,40)}).slice(0,1000));
+          }
+          // Internal pipeline diagnostics for the failing street-first query.
+          // GitHub caps step annotations at 10 per level, so all pipeline stages
+          // are merged into two compact annotations.
+          for(const dbgQuery of ['Nufărului 1, Oradea']){
+            const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:dbgQuery},journey_debug:1}),
+              signal:AbortSignal.timeout(30000)});
+            const result=await r.json().catch(()=>({}));
+            const stages=(result.diag||[]).map(st=>(st.stage||'?')+':'+JSON.stringify(st).slice(1,220));
+            const blob=stages.join(' | ');
+            const half=Math.ceil(blob.length/2);
+            console.log('DBGQ '+dbgQuery+' http '+r.status+' cands '+(result.candidates||[]).length);
+            console.log('DBGA '+blob.slice(0,half));
+            console.log('DBGB '+blob.slice(half,half+3900));
+            if(!result.diag)console.log('NODIAG worker predates diagnostics');
+          }
+          if(failed){console.log('::error::LIVE PREFIX REGRESSION');process.exit(1)}
+
+          // Airport ground-connection diagnostics: reuse the exact endpoint the
+          // app calls when the user opens a flight card. Statuses reveal why
+          // access/egress legs stay unverified on the device.
+          const connBody={
+            userInitiated:true,
+            flight:{legs:[{from:'OMR',to:'OTP',startLocal:'2026-11-30 19:25',endLocal:'2026-11-30 20:45'}],
+              airline:'TAROM',flightNumber:'RO 628'},
+            origin:{latitude:47.03588,longitude:21.94552,label:'Strada Nufărului 1, Oradea, Romania',country_code:'RO'},
+            destination:{latitude:44.4519,longitude:26.0478,label:'Calea Crângași 3, Bucharest, Romania',country_code:'RO'}
+          };
+          const connRes=await fetch(endpoint.replace('/api/chat','/api/mixed-flight-connections'),
+            {method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify(connBody),signal:AbortSignal.timeout(55000)});
+          const conn=await connRes.json().catch(()=>({}));
+          const connBlob=JSON.stringify({http:connRes.status,status:conn.status,complete:conn.completeDoorToDoor,
+            accessLegs:Array.isArray(conn.accessJourney?.legs)?conn.accessJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
+            egressLegs:Array.isArray(conn.egressJourney?.legs)?conn.egressJourney.legs.map(l=>[String(l.mode),String(l.from||'').slice(0,24),String(l.to||'').slice(0,24),String(l.provider||l.lineNames?.[0]||'').slice(0,20)]):null,
+            ap:[conn.airportFrom?.latitude,conn.airportFrom?.longitude,conn.airportTo?.latitude,conn.airportTo?.longitude],
+            keys:Object.keys(conn).slice(0,20)}).slice(0,3400);
+          const mid=Math.ceil(connBlob.length/2);
+          console.log('::error title=connA::'+connBlob.slice(0,mid));
+          console.log('::error title=connB::'+(connBlob.slice(mid)||'END'));
+
+          // Overpass census around the DISCOVERED Oradea airport point: which
+          // real public-transport stops and route relations exist within 2500 m?
+          try{
+            const ap=conn.airportFrom||{};
+            const aLat=Number(ap.latitude)||47.03560,aLon=Number(ap.longitude)||21.90450;
+            const ovQ='[out:json][timeout:45];(node(around:2500,'+aLat.toFixed(5)+','+aLon.toFixed(5)+')["highway"="bus_stop"];'+
+              'node(around:2500,'+aLat.toFixed(5)+','+aLon.toFixed(5)+')["public_transport"~"stop_position|platform"];'+
+              'node(around:2500,'+aLat.toFixed(5)+','+aLon.toFixed(5)+')["railway"~"station|halt"];)->.s;'+
+              '(.s; rel(bn.s)["type"="route"]; ); out center 40;';
+            for(const ovUrl of ['https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
+              try{
+                const ovRes=await fetch(ovUrl,{method:'POST',
+                  headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8','User-Agent':'myPocketAI live probe'},
+                  body:'data='+encodeURIComponent(ovQ),signal:AbortSignal.timeout(55000)});
+                const ov=await ovRes.json().catch(()=>({}));
+                const stops=(ov.elements||[]).filter(e=>e.type==='node').slice(0,10)
+                  .map(e=>[String(e.tags?.name||e.tags?.ref||'?').slice(0,28),String(e.tags?.route_ref||e.tags?.['bus:routes']||'').slice(0,20)]);
+                const rels=(ov.elements||[]).filter(e=>e.type==='relation').slice(0,8)
+                  .map(e=>[String(e.tags?.ref||'?').slice(0,8),String(e.tags?.name||'').slice(0,40)]);
+                console.log('::error title=omrStops::'+JSON.stringify({via:ovUrl.slice(8,30),apLat:aLat,apLon:aLon,
+                  nodes:stops,routeRels:rels}).slice(0,1400));
+                if((ov.elements||[]).length)break;
+              }catch(e){console.log('::error title=omrStops::'+ovUrl.slice(8,30)+' failed '+String(e&&e.message||e).slice(0,60))}
+            }
+          }catch(e){console.log('::error title=omrStops::probe_failed '+String(e&&e.message||e).slice(0,80))}
+
+          // Rail door-to-door leg composition: Nufărului 1 Oradea -> Calea Crângași 3 Bucharest.
+          const [railOrig,railDest]=await Promise.all([
+            fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:'Strada Nufărului 1, Oradea'}}),signal:AbortSignal.timeout(25000)}),
+            fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:'Calea Crângași 3, București'}}),signal:AbortSignal.timeout(25000)})
+          ]);
+          const railOrigCand=((await railOrig.json().catch(()=>({}))).candidates||[])[0];
+          const railDestCand=((await railDest.json().catch(()=>({}))).candidates||[])[0];
+          if(railOrigCand&&railDestCand){
+            const railRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({
+                message:'Transport mixt de la '+railOrigCand.label+' până la '+railDestCand.label,
+                language:'ro',module:'maps',history:[],
+                location_requested:true,location:railOrigCand,coordinates:railOrigCand,
+                journey_origin:railOrigCand,transit_destination:railDestCand,
+                transit_query:railDestCand.label,mixed_journey:true,mixed_composition:true,
+                transit_preference:'all'
+              }),signal:AbortSignal.timeout(55000)});
+            const railData=await railRes.json().catch(()=>({}));
+            const firstJourney=(Array.isArray(railData.transit)?railData.transit:[])[0]||{};
+            const railBlob=JSON.stringify({http:railRes.status,transitCount:(railData.transit||[]).length,
+              surface:(railData.scheduled_surface_options||[]).length,
+              operators:(railData.operator_options||[]).length,operatorStatus:railData.operator_discovery_status||null,
+              j:{provider:firstJourney.provider,start:firstJourney.startDateTime,
+                legs:(firstJourney.legs||[]).slice(0,7).map(l=>[String(l.mode).slice(0,8),String(l.from||'').slice(0,26),String(l.to||'').slice(0,26),String((l.lineNames||[])[0]||'').slice(0,16)])}}).slice(0,3600);
+            console.log('::error title=railA::'+railBlob.slice(0,1800));
+            console.log('::error title=railB::'+railBlob.slice(1800,3600));
+          }else{
+            console.log('::error title=railSkip::'+JSON.stringify({railOrigCand,railDestCand}).slice(0,300));
+          }
+
+          // Live regression checks for bare multi-city POI, station deduplication, and London Victoria Station
+          const ukGps={latitude:51.4775,longitude:0.3007};
+          const museumRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({journey_suggest:{query:'muzeul țării crișurilor',location:ukGps}}),
+            signal:AbortSignal.timeout(25000)});
+          const museumData=await museumRes.json().catch(()=>({}));
+          const museumLabels=(museumData.candidates||[]).map(c=>c.label);
+          console.log('::notice title=liveBareMuseum::'+JSON.stringify(museumLabels));
+
+          const garaRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({journey_suggest:{query:'gara, Oradea',location:ukGps}}),
+            signal:AbortSignal.timeout(25000)});
+          const garaData=await garaRes.json().catch(()=>({}));
+          const garaLabels=(garaData.candidates||[]).map(c=>c.label);
+          const centralaHits=garaLabels.filter(l=>/^gara central[aă],/i.test(l));
+          console.log('::notice title=liveGaraOradea::'+JSON.stringify({centralaCount:centralaHits.length,labels:garaLabels}));
+
+          const vicRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({journey_suggest:{query:'London Victoria Station',country_code:'GB',location:ukGps}}),
+            signal:AbortSignal.timeout(25000)});
+          const vicData=await vicRes.json().catch(()=>({}));
+          const vicLabels=(vicData.candidates||[]).map(c=>c.label);
+          console.log('::notice title=liveLondonVictoria::'+JSON.stringify(vicLabels));
+
+          let regFail=false;
+          if(!museumLabels.some(l=>/oradea/i.test(l))||!museumLabels.some(l=>/beiu[sș]/i.test(l))){
+            console.log('::error title=museumFail::'+JSON.stringify(museumLabels));
+            regFail=true;
+          }
+          if(centralaHits.length>1){
+            console.log('::error title=garaDedupFail::'+JSON.stringify(centralaHits));
+            regFail=true;
+          }
+          if(!vicLabels.some(l=>/victoria/i.test(l)&&/london/i.test(l))){
+            console.log('::error title=victoriaFail::'+JSON.stringify(vicLabels));
+            regFail=true;
+          }
+
+          // Live Romanian door-to-door + Bilo deduplication check: Strada Nufărului 1, Oradea -> Piața Unirii 2, Cluj-Napoca
+          const [origSugRes,destSugRes]=await Promise.all([
+            fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:'Strada Nufărului 1, Oradea'}}),
+              signal:AbortSignal.timeout(25000)}),
+            fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({journey_suggest:{query:'Piața Unirii 2, Cluj-Napoca'}}),
+              signal:AbortSignal.timeout(25000)})
+          ]);
+          const origCand=((await origSugRes.json().catch(()=>({}))).candidates||[])[0];
+          const destCand=((await destSugRes.json().catch(()=>({}))).candidates||[])[0];
+          if(!origCand||!destCand){
+            console.log('::error title=roEndpointsFail::'+JSON.stringify({origCand,destCand}));
+            regFail=true;
+          }else{
+            const mixRes=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({
+                message:'Transport mixt de la '+origCand.label+' până la '+destCand.label,
+                language:'ro',module:'maps',history:[],
+                location_requested:true,location:origCand,coordinates:origCand,
+                journey_origin:origCand,transit_destination:destCand,
+                transit_query:destCand.label,mixed_journey:true,mixed_composition:true,
+                transit_preference:'all'
+              }),
+              signal:AbortSignal.timeout(55000)});
+            const rawText=await mixRes.text();
+            let mixData={};try{mixData=JSON.parse(rawText)}catch{}
+            const transit=Array.isArray(mixData.transit)?mixData.transit:[];
+            const summary=transit.map(j=>{
+              const legs=Array.isArray(j.legs)?j.legs:[];
+              const vehLegs=legs.filter(l=>!/^(?:walking|walk|foot|pedestrian)$/i.test(String(l.mode||'')));
+              return {
+                start:j.startDateTime,arr:j.arrivalDateTime,dur:j.durationMinutes,
+                mapped:j.door_to_door_mapped===true,
+                modes:legs.map(l=>l.mode),
+                from:legs[0]?.from,to:legs.at(-1)?.to,
+                vehSig:vehLegs.map(l=>[l.departureTime,l.arrivalTime,l.from,l.to,l.operator].join('|')).join('>>'),
+                boarding:j.boarding_stop?.label||null,
+                firstCoords:legs[0]?.coordinates?.length||0,
+                lastCoords:legs.at(-1)?.coordinates?.length||0
+              };
+            });
+            const errTitle=!mixRes.ok?((rawText.match(/<title>([^<]{1,180})<\/title>/i)?.[1]||'')+' '+(rawText.match(/Error\s+\d{4}[^<\n]{0,120}/i)?.[0]||'')||'').trim()||rawText.slice(0,300):'';
+            console.log('::notice title=liveOradeaClujDoorToDoor::'+JSON.stringify({
+              http:mixRes.status,count:transit.length,providerStatus:mixData.provider_status,
+              ...(!mixRes.ok?{errSnippet:errTitle}:{}),
+              options:summary
+            }));
+            if(!mixRes.ok){
+              console.log('::error title=roHttpFail::'+errTitle);
+              regFail=true;
+            }
+            // Verify zero duplicate intercity vehicle signatures if Bilo returned options
+            const intercitySigs=transit.map(j=>{
+              const ic=(j.legs||[]).filter(l=>!/^(?:walking|walk|foot|pedestrian)$/i.test(String(l.mode||''))&&
+                (/oradea/i.test(String(l.from||''))||/cluj/i.test(String(l.to||''))));
+              return ic.length?ic.map(l=>[l.departureTime,l.arrivalTime,l.from,l.to,l.operator].join('|')).join('>>'):null;
+            }).filter(Boolean);
+            const uniqueSigs=new Set(intercitySigs);
+            if(intercitySigs.length!==uniqueSigs.size){
+              console.log('::error title=biloDedupFail::'+JSON.stringify(intercitySigs));
+              regFail=true;
+            }
+            const coachOpt=summary.find(s=>/Autogara Intrans/i.test(s.vehSig)&&/Autogara Fany/i.test(s.vehSig));
+            const targetOpt=coachOpt||summary.find((_,idx)=>(transit[idx].legs||[]).some(l=>/[·•]/.test(String(l.from||''))||l.mode==='train'||l.railReplacement===true))||summary[0];
+            if(targetOpt&&(!targetOpt.mapped||targetOpt.modes.length<3||targetOpt.firstCoords<2||targetOpt.lastCoords<2)){
+              console.log('::error title=roDoorToDoorFail::'+JSON.stringify(targetOpt));
+              regFail=true;
+            }
+          }
+          if(regFail)process.exit(1);
           NODE

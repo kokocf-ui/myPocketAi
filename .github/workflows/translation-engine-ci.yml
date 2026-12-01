@@ -1,0 +1,41 @@
+name: Translation engine CI
+on:
+  pull_request:
+    paths:
+      - 'translation_engine_ui.mjs'
+      - 'scripts/build_ui_literal_catalog.mjs'
+      - 'public/education/ui-label-catalog-v1.json'
+      - 'tests_translation_engine.mjs'
+      - 'tests_translation_engine_browser.mjs'
+      - 'exam_lesson_practice.mjs'
+      - 'index.js'
+      - 'european_app_locales.mjs'
+      - '.github/workflows/translation-engine-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1 wrangler@4.168.0
+      - run: npx playwright install --with-deps chromium
+      - name: Engine contracts and generated UI catalogue
+        run: |
+          node --check translation_engine_ui.mjs || node --input-type=module -e "await import('./translation_engine_ui.mjs');console.log('engine module OK')"
+          node scripts/build_ui_literal_catalog.mjs --check
+          node tests_translation_engine.mjs
+      - name: Real browser against the production dry-run bundle
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          npx wrangler deploy --config wrangler-frontend.toml --dry-run --outdir .bundle-check/engine
+          node scripts/check_bundled_browser_names.mjs .bundle-check/engine/index.js
+          export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
+          export POCKET_BUNDLE=./.bundle-check/engine/index.check.mjs
+          node tests_translation_engine_browser.mjs

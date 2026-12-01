@@ -29,6 +29,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - name: Verify creative routing before real model calls
         run: |
           node --check scripts/eva-creative-live-canary.mjs

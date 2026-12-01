@@ -1,0 +1,364 @@
+{
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "sourceLanguage": "de",
+ "source": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/realschule/realschulabschluss",
+ "sourceTitle": "Mittlerer Abschluss (Hessen) — Zentrale Abschlussprüfung Deutsch, Kultusministerium Hessen",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Originaltests · Deutschland · Prüfungsvorbereitung",
+  "Wir lernen",
+  "Originalbeispiel",
+  "Erklärung",
+  "Übungen",
+  "Prüfe dich",
+  "Originalübungen — keine offizielle Bewertung und kein Schulbuchtext. Lies bei Bedarf mit einer erwachsenen Person.",
+  "Falls du es nicht verstanden hast: mit eigenen Worten, Schritt für Schritt",
+  "Antworten (erst nach dem Abschluss prüfen)"
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-parcurs": {
+   "de": {
+    "title": "Prüfungsfahrt Klasse 10",
+    "theory": "Die Zentrale Abschlussprüfung Deutsch (Hessen) verbindet Lesen, Sprachrichtigkeit und Schreiben. Der Parcours zeigt den Weg: erst Aufgabenstellung und Material ruhig lesen, dann Arbeitsaufträge unterstreichen, dann eigene Texte planen, schreiben und gegenlesen.",
+    "sample": "Schwach: einfach loszuschreiben. Stark: Aufgabe klären — Was soll das Produkt leisten? Adressat, Textsorte, Umfang notieren, drei Stichpunkte als Fahrplan.",
+    "worked": "Methode: vor jedem Schrittdurchgang die Operatoren klären (nennen, erläutern, erörtern) und die Zeit verteilen: 150 Minuten sind ein Budget, kein Luftschloss.",
+    "exercises": [
+     "Lege für eine Probeaufgabe einen Zeitplan in Minuten fest.",
+     "Unterstreiche in drei Arbeitsaufträgen die Operatoren.",
+     "Entwirf zu einem Thema drei Stichpunkte als Fahrplan.",
+     "Notiere für zwei Textsorten je zwei Merkmale.",
+     "Prüfe eine Probearbeit gegen die Arbeitsaufträge."
+    ],
+    "test": [
+     "Welche drei Teile hat die Prüfung?",
+     "Warum klärt man Operatoren zuerst?",
+     "Was bedeutet Budget beim Zeitplan?",
+     "Welche Information steckt im Arbeitsauftrag?",
+     "Was prüft der Schlussdurchgang?"
+    ],
+    "steps": [
+     "Lies das Beispiel schwach-stark und benenne den Unterschied.",
+     "Setze den Fahrplan einmal an einem Text um.",
+     "Vergleiche deine Reihenfolge mit dem Beispiel."
+    ],
+    "answers": [
+     "Lesen, Sprachrichtigkeit, Schreiben.",
+     "Sie zeigen, welche Handlung verlangt wird.",
+     "Zeit ist begrenzt und wird verteilt.",
+     "Textsorte, Adressat, Umfang.",
+     "Ob alle Arbeitsaufträge erfüllt sind."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-intelegere": {
+   "de": {
+    "title": "Lesen mit Plan",
+    "theory": "Lesen in der Prüfung ist gezieltes Auswerten: Überschrift und Aufbau erfassen, dann Stellen markieren, die die Aufgabe beantworten. Jede Antwort bleibt am Text belegbar, nicht an Vermutungen.",
+    "sample": "Schwach: „Der Text handelt von einem Jungen.“ Stark: „Der Text zeigt, wie Jonas die Umzugsaufregung durch sein Tagebuch bändigt — Absatz 2, Zeile 12.“",
+    "worked": "Methode: Aufgabentyp bestimmen (Informationsentnahme, Schlussfolgerung, Wertung), dann die passende Leseweise wählen: überfliegend, selektiv, vertiefend.",
+    "exercises": [
+     "Bestimme für fünf Aufgaben die Typen.",
+     "Markiere zu zwei Aufgaben die Belegstellen.",
+     "Fasse den Inhalt eines Textes in drei Sätzen.",
+     "Trenne in einer Textstelle Aussage und Meinung.",
+     "Formuliere zu einem Absatz eine Überschrift."
+    ],
+    "test": [
+     "Was heißt selektives Lesen?",
+     "Warum braucht jede Antwort einen Beleg?",
+     "Welche Leseweise nutzt man beim Überfliegen?",
+     "Wie erkennt man Meinung im Text?",
+     "Wozu dient die Überschrift?"
+    ],
+    "steps": [
+     "Bestimme zuerst den Aufgabentyp.",
+     "Suche dann nur die Stellen, die die Aufgabe verlangen.",
+     "Prüfe am Ende: Beleg, Ort im Text, eigene Worte."
+    ],
+    "answers": [
+     "Gezieltes Auswählen passender Stellen.",
+     "Damit die Antwort prüfbar am Text bleibt.",
+     "Überfliegendes Lesen für Aufbau und Kernaussagen.",
+     "Als Wertung, wenn Wortwahl bewertet.",
+     "Sie bündelt den Absatzkern."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-narativ": {
+   "de": {
+    "title": "Erzählen mit Spannung",
+    "theory": "Erzähltexte leben von Perspektive und Aufbau: Einstieg in die Szene, Steigerung, Höhepunkt, Ausklang. Die Prüfung verlangt einen geordneten Handlungsbogen mit treffenden Verben.",
+    "sample": "Schwach: „Es war spannend.“ Stark: „Als der Zug pfeifend in den Nebel glitt, schrieb Lena zum ersten Mal an ihren Bruder.“",
+    "worked": "Methode: Bauplan vorbereiten — Ort, Zeit, Figuren, Auslöser, Höhepunkt, Wendung, Ende — und erst dann schreiben.",
+    "exercises": [
+     "Entwirf zu drei Themen einen Erzählbauplan.",
+     "Ersetze in fünf Sätzen schwache Verben.",
+     "Schreibe zwei Einstiege in die Szene.",
+     "Setze in einer Erzählung Tempo- und Ruhestellen.",
+     "Variiere eine Erzählung in zwei Perspektiven."
+    ],
+    "test": [
+     "Welche Teile hat der Bogen?",
+     "Warum sind starke Verben wirksam?",
+     "Was macht einen Szeneneinstieg lebendig?",
+     "Wozu dient eine Ruhestelle?",
+     "Was ändert die Perspektive?"
+    ],
+    "steps": [
+     "Notiere zuerst den Bauplan in Stichpunkten.",
+     "Schreibe den Höhepunkt zuerst als Kernszene.",
+     "Vergleiche deine Fassung mit dem Beispiel."
+    ],
+    "answers": [
+     "Einstieg, Steigerung, Höhepunkt, Ausklang.",
+     "Sie zeigen Handlung statt nur Bewerten.",
+     "Ein konkreter Moment mit Sinnen.",
+     "Sie gibt Kontrast vor dem Höhepunkt.",
+     "Blickwinkel, Nähe und Wissen der Figur."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-poezie": {
+   "de": {
+    "title": "Gedichte verstehen",
+    "theory": "Gedichte verdichten: Sprecher, Motive, Bilder und Klangform tragen die Aussage. Erst die Form lesen (Strophen, Reim), dann Bilder deuten, dann Thesen formulieren.",
+    "sample": "Schwach: „Das Gedicht ist schön.“ Stark: „Der Sprecher vergleicht den Abschied mit Herbstwind — das Naturbild trägt die Trauer.“",
+    "worked": "Methode: dreischrittig — Befund (Was steht?), Deutung (Wie wirkt es?), Thesen (Was will der Text?).",
+    "exercises": [
+     "Bestimme Strophen und Reimschema zweier Gedichte.",
+     "Benenne in fünf Versen die Kernbilder.",
+     "Formuliere zu drei Gedichten je eine These.",
+     "Vergleiche zwei Naturbilder in ihrer Wirkung.",
+     "Paraphrasiere ein Gedicht in Prosa."
+    ],
+    "test": [
+     "Was gehört zur Struktur?",
+     "Wie deutet man ein Bild?",
+     "Was ist eine These zum Gedicht?",
+     "Wozu dient der Vergleich zweier Bilder?",
+     "Was leistet die Paraphrase?"
+    ],
+    "steps": [
+     "Erfasse zuerst Form: Strophen, Verse, Reim.",
+     "Deute dann zentrale Bilder mit Beleg.",
+     "Formuliere zuletzt die These in einem Satz."
+    ],
+    "answers": [
+     "Sprecher, Motive, Bilder, Klangform.",
+     "Vom Beleg zur Wirkung — nicht raten.",
+     "Eine straffe Aussage über den Text.",
+     "Sie zeigt unterschiedliche Wirkweisen.",
+     "Sie trennt Inhalt von Gestalt."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-dialog": {
+   "de": {
+    "title": "Dialoge und Gesprächsregeln",
+    "theory": "Dialoge zeigen Figuren durch Sprache: Tempo, Anrede, Unterbrechungen. In Prüfungen gilt: direkte Rede korrekt setzen und Gesprächsbeiträge sachlich auswerten.",
+    "sample": "Schwach: „Sie reden miteinander.“ Stark: „Ihr Absatzbruch zeigt Missmut: „Ich habe gesagt: nein“, wirft sie dazwischen.“",
+    "worked": "Methode: Gesprächsausschnitt markieren, Sprecherwechsel ordnen, dann Rede und Verhalten vergleichen.",
+    "exercises": [
+     "Setze in fünf Beispielen direkte Rede korrekt.",
+     "Ordne einen Gesprächsausschnitt nach Sprechern.",
+     "Deute in drei Dialogen die Unterbrechungen.",
+     "Formuliere Gesprächsregeln für die Diskussion.",
+     "Schreibe einen Kurzdialog zu einer Kausalität."
+    ],
+    "test": [
+     "Was zeigen Dialoge über Figuren?",
+     "Wie setzt man direkte Rede?",
+     "Was signalisiert eine Unterbrechung?",
+     "Wozu dienen Gesprächsregeln?",
+     "Was macht einen Dialog echt?"
+    ],
+    "steps": [
+     "Markiere zuerst Sprecherwechsel farbig.",
+     "Analysiere dann Wortwahl und Tempo.",
+     "Deute zuletzt die Beziehung der Sprecher."
+    ],
+    "answers": [
+     "Sprache, Tempo, Anrede, Verhalten.",
+     "Anführungszeichen, Doppelschreibung, Komma.",
+     "Zwang, Emotion, Macht.",
+     "Sie halten die Diskussion fair.",
+     "Konkrete Konflikte und Eigenart."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-vocabular": {
+   "de": {
+    "title": "Wortschatz gezielt aufbauen",
+    "theory": "Sprachliche Mittel sind Werkzeuge: Konnektoren ordnen Gedanken, präzise Verben ersetzen Macher-Wörter, Fachbegriffe der Textsorten zeigen Können. Die Prüfung lobt Präzision, nicht Aufblähung.",
+    "sample": "Schwach: „sehr gut, toll, richtig cool.“ Stark: „überzeugend, treffend, schlüssig — jeder Satz tritt begründet auf.“",
+    "worked": "Methode: Wortfelder pflegen — für Ursache, Vergleich, Bewertung je drei starke Konnektoren bereithalten.",
+    "exercises": [
+     "Ersetze in zehn Sätzen schwache Verben.",
+     "Sortiere fünfzehn Konnektoren nach Funktion.",
+     "Tausche in einem Text vier Füllwörter aus.",
+     "Präge dir drei Synonyme für „wichtig“ ein.",
+     "Prüfe einen Text auf Wiederholungen."
+    ],
+    "test": [
+     "Was leisten Konnektoren?",
+     "Warum sind genaue Verben stärker?",
+     "Wie vermeidet man Wiederholung?",
+     "Was sind Füllwörter?",
+     "Wozu dient ein Wortfeld?"
+    ],
+    "steps": [
+     "Sammle Konnektoren in drei Funktionen.",
+     "Ersetze dann Wortwiederholungen gezielt.",
+     "Lies laut: das Ohr findet Stockungen."
+    ],
+    "answers": [
+     "Sie verbinden Gedanken sichtbar.",
+     "Sie zeigen Handlung und Grad genau.",
+     "Durch Synonyme und Umformulierungen.",
+     "Wörter ohne Information.",
+     "Er hält Alternativen bereit."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-exprimare": {
+   "de": {
+    "title": "Academischer Schreibstil",
+    "theory": "Prüfungsdeutsch ist akademisch ohne Blähe: genaue Begriffe, belegte Aussagen, Sätze, deren Gliederung die Argumentlogik zeigt. Jeder Satz erfüllt eine Funktion: behaupten, belegen, überleiten.",
+    "sample": "Schwach: „Der Autor macht irgendwie alles traurig.“ Stark: „Die Wiederholung des Abschiedsmotivs in den Strophen 2 und 4 trägt die Trauer des Sprechers — belegt durch die Parallelverse.“",
+    "worked": "Methode: vage Formulierung ersetzen durch benanntes Mittel, Beleg anfügen, Wirkung als Aussage über die Wirkung auf die Lesenden formulieren.",
+    "exercises": [
+     "Schreibe fünf vage Analysesätze um.",
+     "Kalibriere fünf Aussagen mit abgestuften Verben.",
+     "Verwandle drei Nominalkonstruktionen zurück.",
+     "Prüfe die Nebensatzstruktur von vier Sätzen.",
+     "Kennzeichne die Funktion jedes Satzes."
+    ],
+    "test": [
+     "Was macht den Stil prüfbar?",
+     "Warum präferieren wir Verbkonstruktionen?",
+     "Wie kalibriert man Aussagen?",
+     "Was muss jeder Satz leisten?",
+     "Wie spiegelt der Nebensatz die Logik?"
+    ],
+    "steps": [
+     "Lies Theorie und Beispiel schwach-stark.",
+     "Schreibe einen Satz um und halte den Beleg fest.",
+     "Vergleiche mit dem starken Beispiel."
+    ],
+    "answers": [
+     "Jeder Satz behauptet, belegt oder überleitet.",
+     "Verben tragen Handlung; Nominalisierung versteckt.",
+     "Mit Verben, deren Kraft zum Beleg passt.",
+     "Thema, These, Beleg, Überleitung, Schluss.",
+     "Gliedersätze stellen Ursache und Wirkung dorthin."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-redactare": {
+   "de": {
+    "title": "Aufsätze planen und schreiben",
+    "theory": "Der Aufsatz hat Architektur: Einleitung mit Begriff und These, Hauptteil mit Belegen, Schluss mit Gewicht. Planung halbiert die Schreibzeit, weil die Gedanken schon geordnet sind.",
+    "sample": "Schwach: lose Sätze hintereinander. Stark: These — Beleg — Deutung — Überleitung, viermal wiederholt, dann Schluss, der die These aufhebt.",
+    "worked": "Methode: Dreispaltiger Entwurf (Behauptung, Beleg, Deutung) als Tabelle, dann fließend ausformulieren.",
+    "exercises": [
+     "Entwirf zwei Tabellenentwürfe zu Themen.",
+     "Schreibe eine Einleitung mit These.",
+     "Verbinde zwei Belege mit Deutungen.",
+     "Schreibe einen Schluss, der aufwiegt.",
+     "Gegenlese einen Text auf Architektur."
+    ],
+    "test": [
+     "Welche Teile hat der Aufsatz?",
+     "Warum zuerst planen?",
+     "Was trägt ein Hauptteil?",
+     "Was leistet der Schluss?",
+     "Was prüft die Gegenlese?"
+    ],
+    "steps": [
+     "Skizziere die Tabelle mit drei Spalten.",
+     "Fülle zuerst Belege, dann Behauptungen.",
+     "Formuliere zuletzt den Schluss."
+    ],
+    "answers": [
+     "Einleitung, Hauptteil, Schluss.",
+     "Sie ordnet die Gedanken vor dem Schreiben.",
+     "Beleg und Deutung im Wechsel.",
+     "Er hebt die These und öffnet den Blick.",
+     "Ob Architektur und Belege stimmen."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-interpretare": {
+   "de": {
+    "title": "Texte interpretieren",
+    "theory": "Interpretation verbindet Befund und Deutung: Ausgang vom Text, genau benannte Mittel, Wirkung an der Lesenden geprüft, Thesen im Schluss gewogen.",
+    "sample": "Schwach: „Ich finde den Text traurig.“ Stark: „Die kurzen Sätze des Beginns verlangsamen das Tempo und tragen die Schwere des Abschieds.“",
+    "worked": "Methode: vier Schritte — Textüberblick, Analyse der Gestaltungsmittel, Deutung der Wirkung, bewertendes Fazit.",
+    "exercises": [
+     "Analysiere den Aufbau zweier Texte.",
+     "Benenne in jedem Absatz ein Gestaltungsmittel.",
+     "Deute die Wirkung dreier Mittel.",
+     "Schreibe zu einem Text ein Fazit.",
+     "Vergleiche zwei Interpretationen."
+    ],
+    "test": [
+     "Was trennt Zusammenfassung und Interpretation?",
+     "Wozu benennt man Mittel?",
+     "Wie prüft man Wirkung?",
+     "Was trägt das Fazit?",
+     "Wozu dient der Vergleich?"
+    ],
+    "steps": [
+     "Lies zuerst ganz, dann absatzweise.",
+     "Sammle Mittel mit Belegstelle.",
+     "Formuliere Wirkungen in ganzen Sätzen."
+    ],
+    "answers": [
+     "Interpretation deutet die Gestaltung.",
+     "Sie machen Deutung prüfbar.",
+     "Am Beleg und am Lesereffekt.",
+     "Gewichtung der Befunde.",
+     "Er zeigt Stärken und Grenzen."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-verificare": {
+   "de": {
+    "title": "Gegenlesen wie Korrektor",
+    "theory": "Gegenlesen ist Technik: erst Inhalt gegen die Arbeitsaufträge, dann Sprachrichtigkeit (Satzbau, Zeiten, Rechtschreibung), dann Form (Absätze, Lesbarkeit). Ein letzter Blick rettet Punkte.",
+    "sample": "Schwach: abgeben, sobald fertig. Stark: drei Durchgänge — Aufgabencheck, Sprachcheck, Formcheck — mit luftiger Handschrift und klaren Absätzen.",
+    "worked": "Methode: Checkliste von sieben Punkten laut abarbeiten; laut lesen zeigt Brüche, das Auge übersieht sie.",
+    "exercises": [
+     "Prüfe drei Probeaufgaben gegen Arbeitsaufträge.",
+     "Suche in zehn Sätzen Zeitformfehler.",
+     "Setze fehlende Kommas in fünf Sätzen.",
+     "Prüfe Absätze auf Einheit und Übergang.",
+     "Lies einen Text laut und markiere Brüche."
+    ],
+    "test": [
+     "Welche drei Durchgänge gibt es?",
+     "Warum laut lesen?",
+     "Was prüft der Sprachcheck?",
+     "Was gehört zum Formcheck?",
+     "Was rettet im letzten Blick Punkte?"
+    ],
+    "steps": [
+     "Prüfe zuerst die Arbeitsaufträge.",
+     "Lies dann laut und behebe Sprachfehler.",
+     "Prüfe zuletzt Form und Lesbarkeit."
+    ],
+    "answers": [
+     "Aufgaben, Sprache, Form.",
+     "Das Ohr entdeckt Brüche, das Auge übersieht sie.",
+     "Satzbau, Zeiten, Rechtschreibung, Zeichensetzung.",
+     "Absätze, Handschrift, Lesbarkeit.",
+     "Erfüllte Arbeitsaufträge und klare Gliederung."
+    ]
+   }
+  }
+ },
+ "version": "2ab1156125f292cf3698871bec5d2f5236979cee2dc0e79415f8ec5f5c3079c9",
+ "schema": "mypocket-literature-authored/v2"
+}

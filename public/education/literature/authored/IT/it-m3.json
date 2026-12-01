@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M3",
+ "sourceLanguage": "it",
+ "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
+ "sourceTitle": "Indicazioni nazionali per il curricolo del primo ciclo (D.M. 221/2025) — competenze al termine della classe terza",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Teste originale · Italia · esame di primo ciclo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verificati",
+  "Esercizi originali, non una valutazione ufficiale e nemmeno testo da un libro di testo. Leggili con un adulto, se serve.",
+  "Se non hai capito: a parole tue, passo a passo",
+  "Risposte (controlla dopo che hai finito)"
+ ],
+ "chapters": {
+  "eu-year-it-lower-m3-parcurs": {
+   "it": {
+    "title": "Il percorso della prova d'italiano",
+    "theory": "La prova scritta di italiano dell'esame di Stato del primo ciclo valuta la comprensione e l'analisi di un testo e la produzione scritta. Le competenze attese sono quelle delle Indicazioni nazionali al termine della classe terza: leggere e comprendere testi di vario tipo, analizzarli criticamente e scrivere testi chiari, organizzati e corretti. L'ordine del lavoro consigliato è sempre lo stesso: prima la lettura completa, poi le domande, infine la riscrittura con revisione.",
+    "sample": "Esempio di percorso: prima lettura integrale (6-8 minuti), sottolineatura delle parole chiave, lettura delle domande, ricerca delle risposte con riferimento preciso al testo, stesura, revisione finale dell'ortografia e della punteggiatura.",
+    "worked": "Passo 1: leggi il titolo e immagina il tema. Passo 2: prima lettura senza fermarti. Passo 3: seconda lettura con sottolineature. Passo 4: rispondi citando il testo. Passo 5: rileggi e correggi.",
+    "exercises": [
+     "Descrivi con parole tue, in 4-5 frasi, il tuo metodo personale di lavoro su una prova di comprensione.",
+     "Perché è utile una seconda lettura prima di rispondere alle domande? Spiega con un esempio.",
+     "Elenca tre errori tipici che puoi evitare nella revisione finale.",
+     "Costruisci il tuo schema di lavoro in cinque passi e applicalo a un testo breve.",
+     "Spiega a un compagno perché conviene leggere prima le domande solo dopo la prima lettura."
+    ],
+    "test": [
+     "Quali sono le due componenti principali della prova scritta di italiano?",
+     "Quali competenze delle Indicazioni nazionali valuta la prova?",
+     "Perché la revisione finale è una fase indispensabile?",
+     "In che ordine conviene lavorare su una prova di comprensione?",
+     "Cosa significa rispondere citando il testo?"
+    ],
+    "steps": [
+     "Leggi la spiegazione e l'esempio originale, poi ripeti ad alta voce le cinque fasi del percorso.",
+     "Rileggi la spiegazione passo a passo: prova con un testo facile, senza misurare il tempo.",
+     "Confronta le tue cinque fasi con quelle della spiegazione e correggi l'ordine se serve."
+    ],
+    "answers": [
+     "La prova valuta la comprensione e l'analisi di un testo e la produzione scritta.",
+     "Le competenze attese al termine della classe terza: leggere, comprendere, analizzare criticamente e scrivere testi chiari e corretti.",
+     "Permette di correggere ortografia, punteggiatura e frasi poco chiare: senza revisione gli errori restano nel testo finale.",
+     "Prima lettura completa, poi sottolineature, poi domande con riferimenti al testo, infine revisione.",
+     "Significa sostenere ogni affermazione con elementi precisi presenti nel testo, non con supposizioni."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-intelegere": {
+   "it": {
+    "title": "Comprensione del testo: informazioni esplicite e implicite",
+    "theory": "La comprensione richiede di separare ciò che il testo dice esplicitamente da ciò che si deduce dagli indizi. Le informazioni esplicite sono scritte nel testo; le informazioni implicite si ricavano collegando indizi, esempi e conoscenze. Ogni risposta deve essere sostenuta da elementi precisi del testo, non da supposizioni.",
+    "sample": "Frammento: «Dopo la pioggia, il sentiero era diventato un ruscello fangoso; Marco tolse le scarpe e continuò a piedi nudi.» Informazione esplicita: dopo la pioggia il sentiero era fangoso. Informazione implicita: Marco preferisce continuare il cammino anche in condizioni scomode.",
+    "worked": "Domanda: «Perché Marco si toglie le scarpe?» Risposta sviluppata: il testo dice che il sentiero era diventato un ruscello fangoso; la conseguenza logica è che le scarpe si sarebbero bagnate o impantanate, quindi Marco le toglie per continuare più comodamente. La risposta cita il testo e aggiunge la deduzione spiegata.",
+    "exercises": [
+     "Evidenzia in un testo a tua scelta tre informazioni esplicite e due implicite, giustificando la differenza.",
+     "Riscrivi una frase complessa con parole più semplici, mantenendo lo stesso significato.",
+     "Formula tre domande di comprensione su un testo breve e rispondi citando il testo.",
+     "Trova in un articolo di giornale un indizio che permette una deduzione e spiega il collegamento.",
+     "Spiega la differenza tra supposizione e deduzione con un esempio dal testo scelto."
+    ],
+    "test": [
+     "Qual è la differenza tra informazione esplicita e informazione implicita?",
+     "Perché una risposta corretta deve citare il testo?",
+     "Come si riconosce un indizio utile alla deduzione?",
+     "Cosa rischia chi risponde senza rileggere il testo?",
+     "Come si controlla se una deduzione è ragionevole?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e i due frammenti: sottolinea le parole che distinguono esplicito da implicito.",
+     "Prendi un testo facilissimo: prima trova solo informazioni esplicite, poi prova una deduzione.",
+     "Rifai l'esempio originale coprendo la risposta scritta e confronta la tua deduzione con quella scritta."
+    ],
+    "answers": [
+     "Le informazioni esplicite sono scritte; quelle implicite si deducono dagli indizi.",
+     "La citazione rende la risposta verificabile e evita risposte basate su supposizioni.",
+     "Un indizio è un dettaglio del testo che, collegato ad altri, permette di dedurre ciò che non è detto direttamente.",
+     "Può scrivere cose non presenti nel testo o contraddire le informazioni scritte.",
+     "Si controlla che ogni passaggio sia sostenuto da indizi precisi e che non esistano spiegazioni alternative più semplici."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-narativ": {
+   "it": {
+    "title": "Il testo narrativo: trama, personaggi, narratore",
+    "theory": "Nel testo narrativo riconosci la struttura (situazione iniziale, elemento disturbante, vicende, scioglimento), i personaggi e le loro relazioni, la voce narrante e il tempo della storia. La analisi corretta distingue la storia (ciò che accade) dal testo (come viene raccontata): il narratore può essere interno o esterno e può usare il presente o il passato.",
+    "sample": "Esempio di schema per un racconto breve: situazione iniziale (chi, dove, quando), problema (cosa rompe l'equilibrio), tentativi (come i personaggi reagiscono), scioglimento (come termina) e messaggio (ciò che il racconto suggerisce).",
+    "worked": "Domanda: «Chi racconta la storia e da quale punto di vista?» Risposta sviluppata: il racconto è narrato in terza persona da un narratore esterno che conosce i pensieri del protagonista (narratore onnisciente); lo si deduce da frasi come «pensò che...», che mostrano l'accesso alla sua interiorità. La risposta formula l'osservazione e la prova con un esempio preciso.",
+    "exercises": [
+     "Costruisci lo schema narrativo (5 fasi) di un racconto conosciuto.",
+     "Riscrivi un episodio al presente, cambiando poi il narratore da esterno a interno.",
+     "Descrivi un personaggio con tre tratti concreti, ciascuno provato da un elemento del testo.",
+     "Trova in un racconto la frase che segna l'elemento disturbante e motiva la scelta.",
+     "Racconta la stessa storia in cinque frasi, prima dal protagonista poi da un testimone."
+    ],
+    "test": [
+     "Quali sono le cinque fasi della struttura narrativa?",
+     "Come distingui un narratore interno da uno esterno?",
+     "Qual è la differenza tra storia e testo narrativo?",
+     "A cosa serve riconoscere l'elemento disturbante?",
+     "Cosa cambia tra due narrazioni della stessa storia con narratori diversi?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e disegna lo schema delle cinque fasi su un foglio, poi riempilo con l'esempio.",
+     "Prendi un racconto cortissimo: cerchia i pronomi per capire chi parla e chi vede la scena.",
+     "Confronta le tue cinque fasi con l'esempio originale e correggi quelle mancanti."
+    ],
+    "answers": [
+     "Situazione iniziale, elemento disturbante, vicende, scioglimento, messaggio.",
+     "Il narratore interno usa la prima persona o conosce dall'interno i pensieri di un personaggio; quello esterno osserva dall'esterno.",
+     "La storia è l'insieme degli eventi; il testo è il modo in cui vengono raccontati (ordine, voce, tempo).",
+     "Segna il momento esatto in cui l'equilibrio si rompe e la storia inizia a muoversi.",
+     "Cambia ciò che il lettore sa e sente: lo stesso evento appare diverso se raccontato da dentro o da fuori."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-poezie": {
+   "it": {
+    "title": "Il testo poetico: versi, immagini, figure retoriche",
+    "theory": "Nel testo poetico osservi la disposizione sui versi e sulle strofe, le immagini che evoca e le figure retoriche che costruiscono il senso: similitudine (comparazione con come/quale), metafora (identificazione senza comparante), personificazione, iperbole. Ogni osservazione deve essere collegata al significato: la figura conta per ciò che fa sentire e capire, non da sola.",
+    "sample": "Versi di esempio: «La luna era un'isola di argento / sospesa nel mare della notte.» La metafora «isola di argento» presenta la luna come oggetto luminoso e isolato; «mare della notte» amplia il cielo in un'immagine unica. Il senso complessivo è di distanza luminosa e silenzio.",
+    "worked": "Domanda: «Quale effetto crea la metafora nella prima strofa?» Risposta sviluppata: la metafora trasforma la luna in un'«isola di argento», cioè le attribuisce valore, colore e isolamento; l'effetto è rendere visiva e preziosa un'immagine quotidiana, accentuando la solitudine luminosa della scena notturna. La risposta nomina la figura, la spiega e indica l'effetto sul significato.",
+    "exercises": [
+     "Trova in una poesia due figure retoriche, nominali e spiega l'effetto di ciascuna.",
+     "Trasforma una similitudine in metafora e viceversa, mantenendo il senso.",
+     "Riscrivi un verso in prosa e confronta l'effetto dei due linguaggi.",
+     "Leggi una strofa ad alta voce e segna dove le pause dei versi cambiano il ritmo.",
+     "Scegli un'immagine poetica e spiega quale sensazione fisica evoca in te."
+    ],
+    "test": [
+     "Che differenza c'è tra similitudine e metafora?",
+     "Perché la figura retorica va collegata al significato?",
+     "Cosa aggiunge la disposizione in versi rispetto alla prosa?",
+     "Come si riconosce una personificazione?",
+     "Perché leggere ad alta voce aiuta l'analisi?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e l'esempio dei versi: cerchia le parole che creano le immagini.",
+     "Prendi una poesia facilissima: trova prima le immagini, poi prova a nominare la figura.",
+     "Riscrivi tu la trasformazione similitudine-metafora e confronta con l'esempio della spiegazione."
+    ],
+    "answers": [
+     "La similitudine confronta tramite un comparante (come, quale); la metafora identifica direttamente senza comparante.",
+     "La figura produce un effetto sul lettore: senza indicare l'effetto l'osservazione resta un'etichetta senza analisi.",
+     "I versi creano ritmo, pause e sorprese che la prosa distribuisce in modo più regolare.",
+     "Quando un oggetto o un'idea astratta compie azioni umane (il vento che sussurra).",
+     "Perché il ritmo e le pause sono parte del significato e si sentono meglio pronunciati."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-dialog": {
+   "it": {
+    "title": "Dialogo, teatro e oralità",
+    "theory": "Nel dialogo (narrativo o teatrale) riconosci le battute, le indicazioni sceniche e la caratterizzazione dei personaggi attraverso il modo di parlare. Il dialogo rivela relazioni (chi comanda, chi chiede, chi scherza) e deve essere scritto con punteggiatura corretta: le battute si aprono alla riga con la trattina, oppure restano tra virgolette se dentro la narrazione.",
+    "sample": "Esempio di battute: «Dove sei stato finora? — chiese la madre. — È caduto un albero sulla strada — rispose Luca, senza guardarla.» Osservazione: la domanda della madre è diretta e preoccupata; la risposta di Luca evita lo sguardo: il dialogo suggerisce una scusa o un imbarazzo senza dirlo esplicitamente.",
+    "worked": "Domanda: «Cosa rivela il dialogo dei due personaggi?» Risposta sviluppata: la madre parla con una domanda diretta che mostra attesa; Luca risponde con una spiegazione oggettiva ma evita lo sguardo, dettaglio che tradisce l'imbarazzo. Il dialogo, quindi, costruisce la relazione tra i due senza dichiararla: le parole dicono i fatti, i gesti suggeriscono le emozioni.",
+    "exercises": [
+     "Scrivi sei battute tra due personaggi che hanno opinioni opposte, senza dire esplicitamente chi ha ragione.",
+     "Trasforma una narrazione breve in un dialogo teatrale con indicazioni sceniche tra parentesi.",
+     "Rileggi un dialogo e sottolinea gli elementi che caratterizzano ciascun personaggio.",
+     "Inserisci in un dialogo una battuta interrotta con la punteggiatura corretta.",
+     "Osserva una conversazione reale e nota due gesti che dicono più delle parole."
+    ],
+    "test": [
+     "Come si punteggiatura le battute di un dialogo?",
+     "Cosa può rivelare il modo di parlare di un personaggio?",
+     "Che differenza c'è tra il dialogo in narrazione e la battuta teatrale?",
+     "A cosa servono le indicazioni sceniche?",
+     "Perché i gesti contano quanto le parole nel dialogo?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e l'esempio di battute: segna dove stanno trattina e virgolette.",
+     "Prendi uno scambio di battute facilissimo: prima marca chi parla, poi aggiungi i gesti.",
+     "Riscrivi tu le sei battute e confronta la punteggiatura con la regola della spiegazione."
+    ],
+    "answers": [
+     "In narrazione la battuta si apre con la trattina a capo; dentro il discorso si usano le virgolette.",
+     "Il lessico, il registro e i gesti rivelano carattere, relazioni ed emozioni.",
+     "La battuta teatrale è preceduta dal nome del personaggio e accompagnata dalle indicazioni sceniche.",
+     "Dicono cosa fanno i personaggi sulla scena: movimenti, oggetti, tono della voce.",
+     "Perché costruiscono la relazione e le emozioni anche quando le parole restano neutre."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-vocabular": {
+   "it": {
+    "title": "Lessico: senso proprio e figurato, sinonimi e famiglie",
+    "theory": "Il significato di una parola dipende dal contesto: nel senso proprio designa la realtà abituale; nel senso figurato un'immagine o un'idea collegata (una «strada difficile» non è ripida ma complessa). Arricchiscono il lessico i sinonimi (scelti secondo registro e contesto), gli antonimi, le famiglie di parole derivate e i termini tecnici del settore trattato.",
+    "sample": "Esempi: «testa» (proprio: parte del corpo; figurato: capo di una fila). Sinonimi di «felice»: contento (registro quotidiano), lieto (più formale). Famiglia di «terra»: terreno, terrestre, terrazzo, seppellire.",
+    "worked": "Domanda: «Sostituisci felice con un sinonimo adatto in una frase formale.» Risposta sviluppata: in una frase formale «lieto» suona più adatto («Siamo lieti di comunicare...»), mentre «contento» resta colloquiale. La scelta del sinonimo quindi non è meccanica: si controlla registro, contesto e accordo con la frase.",
+    "exercises": [
+     "Costruisci tre frasi in cui la stessa parola abbia sensi diversi, indicando proprio o figurato.",
+     "Trova tre sinonimi di una parola a tua scelta e spiega in quale frase si adatta ciascuno.",
+     "Forma la famiglia di parole di un aggettivo e usa quattro derivati in frasi.",
+     "Cerca in un testo tre termini tecnici e spiega perché appartengono a quel settore.",
+     "Sostituisci in una frase un termine colloquiale con uno formale e confronta l'effetto."
+    ],
+    "test": [
+     "Come si scelgono sinonimi di significato simile?",
+     "Che cos'è una famiglia di parole?",
+     "Quando una parola assume senso figurato?",
+     "Perché il registro conta nella scelta delle parole?",
+     "A cosa servono i termini tecnici?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e l'esempio di «testa»: prova tu un'altra parola con senso proprio e figurato.",
+     "Prendi tre parole facilissime: costruisci per ognuna la famiglia prima di cercare sinonimi.",
+     "Riscrivi la frase formale con il tuo sinonimo e confronta il registro con l'esempio."
+    ],
+    "answers": [
+     "Si controlla il registro (quotidiano, formale), il contesto e la collocazione nella frase.",
+     "È l'insieme delle parole derivate dalla stessa radice (terra, terreno, terrestre).",
+     "Quando il contesto indica un'immagine o un'idea collegata, non la realtà abituale della parola.",
+     "Perché la stessa idea va detta in modo diverso a un amico o in una comunicazione ufficiale.",
+     "Nominalmente con precisione i concetti di un settore e vengono capiti da chi lo studia."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-exprimare": {
+   "it": {
+    "title": "Grammatica e sintassi: parti del discorso e analisi",
+    "theory": "L'analisi parte dalla frase e dalle relazioni tra le parole: prima si riconoscono le parti del discorso (nome, verbo, aggettivo, avverbio, pronome, preposizione, congiunzione), poi le funzioni sintattiche (soggetto, predicato, complementi). La forma o la funzione si giustificano con domande precise (chi? che cosa? come? dove?) e con il contesto.",
+    "sample": "Esempio: «Il vento freddo spingeva le nubi verso la valle.» Il vento = soggetto (chi compie l'azione); spingeva = predicato verbale; le nubi = complemento oggetto (che cosa?); verso la valle = complemento di moto a luogo; freddo = attributo del soggetto.",
+    "worked": "Domanda: «Analizza «verso la valle».» Risposta sviluppata: «verso» è preposizione che funge da elemento di collegamento, «la valle» è gruppo nominale; l'insieme funge da complemento di moto a luogo perché risponde alla domanda «verso dove?». La risposta dà prima la forma (parti del discorso) e poi la funzione (analisi logica), come richiede l'analisi completa.",
+    "exercises": [
+     "Analizza gramaticalmente una frase a tua scelta: parti del discorso e funzioni.",
+     "Trasforma una frase attiva in passiva e spiega come cambiano le funzioni.",
+     "Riconosci in un paragrafo due proposizioni e il loro legame.",
+     "Trova in un testo tre avverbi e spiega quale parola precisano.",
+     "Costruisci una frase con complemento di mezzo e sottolineane la domanda giusta."
+    ],
+    "test": [
+     "Come si distingue la parte del discorso dalla funzione sintattica?",
+     "Quali domande riconoscono il complemento oggetto?",
+     "Perché l'analisi parte dal contesto della frase?",
+     "Cambia qualcosa tra attivo e passivo per il significato?",
+     "Come si riconosce un attributo?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e l'esempio: copia la frase e scrivi sopra ogni parola la sua parte del discorso.",
+     "Prendi una frase facilissima di cinque parole: prima le parti, poi le funzioni, piano per piano.",
+     "Confronta la tua analisi con quella dell'esempio e verifica ogni funzione con la domanda giusta."
+    ],
+    "answers": [
+     "La parte del discorso è la classe grammaticale della parola; la funzione è il ruolo che svolge nella frase.",
+     "Con le domande «chi/che cosa?» rivolte al verbo.",
+     "Perché la stessa parola può avere funzioni diverse in frasi diverse.",
+     "Il significato resta; cambiano la costruzione e il rilievo dato a chi subisce l'azione.",
+     "È l'aggettivo (o participio) che si riferisce a un nome e precisa una sua qualità."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-redactare": {
+   "it": {
+    "title": "Produzione scritta: tipologie testuali e piano",
+    "theory": "La produzione scritta parte da un piano: idea centrale, introduzione, sviluppo con argomenti o momenti, conclusione. Ogni tipologia ha regole: il testo narrativo ordina gli eventi nel tempo; il testo descrittivo organizza qualità e dettagli; il testo argomentativo espone una tesi, la sostiene con argomenti ed esempi e risponde alle obiezioni; il testo espositivo informa con chiarezza e ordine.",
+    "sample": "Esempio di piano argomentativo: tesi («la città andrebbe attraversata di più in bicicletta»), argomento 1 (salute), argomento 2 (traffico e ambiente), esempio concreto (una pista ciclabile reale), obiezione (pioggia, sicurezza) con risposta, conclusione.",
+    "worked": "Domanda: «Scrivi l'introduzione di un testo argomentativo sulla tesi data.» Risposta sviluppata: l'introduzione presenta il tema con una frase di contesto, formula la tesi in modo esplicito e annuncia gli argomenti. La risposta mostra i tre elementi (contesto, tesi, annuncio) e resta breve, riservando lo sviluppo ai paragrafi successivi.",
+    "exercises": [
+     "Scrivi il piano completo (tesi, tre argomenti, esempio, obiezione, conclusione) di un tema a tua scelta.",
+     "Trasforma un paragrafo narrativo in descrizione, mantenendo gli stessi elementi.",
+     "Rileggi una tua redazione e correggi ripetizioni, accordi e punteggiatura.",
+     "Scrivi la conclusione di un testo argomentativo richiamando la tesi senza ripeterla identica.",
+     "Riduci in cinque frasi un testo espositivo lungo, mantenendo l'ordine delle informazioni."
+    ],
+    "test": [
+     "Quali elementi deve avere l'introduzione di un testo argomentativo?",
+     "Che differenza c'è tra testo descrittivo e testo espositivo?",
+     "Come si risponde a un'obiezione?",
+     "Perché il piano si scrive prima della redazione?",
+     "Cosa rende efficace una conclusione?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e il piano di esempio: riscrivi i sei elementi in colonna e riempili con la tua tesi.",
+     "Prendi la tipologia più facile per te: scrivi prima solo l'introduzione, senza sviluppare.",
+     "Confronta la tua introduzione con i tre elementi richiesti e completa quello mancante."
+    ],
+    "answers": [
+     "Contesto del tema, tesi esplicita e annuncio degli argomenti che seguiranno.",
+     "La descrizione organizza qualità e dettagli di un oggetto; l'esposizione informa con ordine su un argomento.",
+     "Accettando ciò che è vero nell'obiezione e mostrando con argomenti perché la tesi resta valida.",
+     "Perché organizza le idee e evita ripetizioni e salti durante la stesura.",
+     "Richiama la tesi in modo nuovo e chiude senza introdurre argomenti nuovi."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-interpretare": {
+   "it": {
+    "title": "Analisi e commento: collegare osservazioni e senso",
+    "theory": "L'analisi osserva (lessico, figure, struttura, ritmo); il commento spiega come le osservazioni costruiscono il significato. La sequenza corretta di ogni osservazione è: elemento del testo → spiegazione → effetto sul significato. Il commento non riassume la trama: spiega come funziona il messaggio.",
+    "sample": "Esempio di osservazione completa: l'autore ripete tre volte l'aggettivo «vuoto» (osservazione) per insistere sull'assenza dei personaggi (spiegazione) e rendere il paesaggio protagonista del silenzio (effetto sul significato).",
+    "worked": "Domanda: «Commenta l'uso del tempo verbale in un frammento al presente storico.» Risposta sviluppata: il presente storico rende gli avvenimenti passati come se accadessero davanti ai nostri occhi (osservazione); questo avvicina il lettore agli eventi e dà intensità alla scena (spiegazione ed effetto). La risposta segue la sequenza richiesta e non si limita a nominare il tempo verbale.",
+    "exercises": [
+     "Analizza un paragrafo breve: due osservazioni, ciascuna con la sequenza elemento-spiegazione-effetto.",
+     "Trasforma un riassunto in un commento di un paragrafo, eliminando le frasi di trama.",
+     "Scegli un titolo a un testo non titolato e motivalo con elementi del testo.",
+     "Trova in un testo una ripetizione e spiega che effetto produce.",
+     "Spiega la differenza tra analisi e commento con parole tue e un esempio."
+    ],
+    "test": [
+     "Perché il commento non deve riassumere la trama?",
+     "Quali sono i tre passi di un'osservazione completa?",
+     "Che effetto ha il presente storico nel racconto?",
+     "Quando la ripetizione diventa un elemento espressivo?",
+     "Come si sceglie un titolo adatto?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e l'esempio dell'aggettivo ripetuto: separa osservazione, spiegazione ed effetto.",
+     "Prendi un paragrafo facilissimo: trova un solo elemento e completa i tre passi.",
+     "Confronta la tua sequenza a tre passi con quella dell'esempio e completa il passo mancante."
+    ],
+    "answers": [
+     "Perché il riassunto ripete i contenuti, mentre il commento spiega come funzionano.",
+     "Elemento del testo, spiegazione, effetto sul significato.",
+     "Rende gli eventi presenti e vicini, con intensità teatrale.",
+     "Quando il testo la usa di proposito, per insistere su un'immagine o un'idea.",
+     "Quando è motivato da elementi precisi del testo, non da una impressione generale."
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-verificare": {
+   "it": {
+    "title": "Autoverifica e ripasso",
+    "theory": "La verifica efficace confronta ogni risposta con criteri precisi: comprensione corretta, riferimento al testo, chiarezza, ortografia e punteggiatura. Dopo ogni esercizio si rilegge la parte sbagliata e si rifà la domanda senza guardare la soluzione. Il punteggio di una simulazione è orientativo: misura il percorso, non una valutazione ufficiale.",
+    "sample": "Esempio di scheda di ripasso: (1) rileggi la risposta; (2) segna gli errori di ortografia e punteggiatura; (3) controlla se ogni affermazione cita il testo; (4) riscrivi le frasi poco chiare; (5) rifai la domanda più difficile dopo un giorno.",
+    "worked": "Domanda: «Come usi una simulazione per migliorare?» Risposta sviluppata: prima si risolve in condizioni realistiche (tempo misurato, senza aiuti); poi si confronta ogni risposta con i criteri; infine si ripete l'esercizio sbagliato senza guardare la soluzione. La sequenza trasforma l'errore in informazione su cosa ripassare.",
+    "exercises": [
+     "Costruisci la tua scheda di ripasso in cinque passi e applicala a un esercizio già svolto.",
+     "Rileggi una risposta tua e correggi tre tipi di errori (ortografia, chiarezza, riferimento al testo).",
+     "Spiega a un compagno il metodo di verifica: formula le regole con parole tue.",
+     "Prepara tre domande per te stesso su un testo e rispondile il giorno dopo senza rileggere prima.",
+     "Tieni un quaderno degli errori: annota tipo di errore e correzione per una settimana."
+    ],
+    "test": [
+     "Perché il punteggio di una simulazione resta orientativo?",
+     "Quali criteri servono per correggere una risposta scritta?",
+     "Perché rifare la domanda sbagliata dopo un giorno?",
+     "A cosa serve un quaderno degli errori?",
+     "Come si crea una condizione realistica di prova?"
+    ],
+    "steps": [
+     "Rileggi la spiegazione e la scheda di ripasso: copia i cinque passi e applicali a una risposta tua.",
+     "Prendi un solo esercizio: correggi prima l'ortografia, poi la chiarezza, un criterio per volta.",
+     "Confronta la tua scheda con quella di esempio e aggiungi il passo che ti manca."
+    ],
+    "answers": [
+     "Perché non è calibrata su un barem ufficiale: misura l'esercizio, non una valutazione reale.",
+     "Comprensione, riferimento al testo, chiarezza, ortografia, punteggiatura.",
+     "La ripetizione dopo un intervallo consolida il ricordo e mostra se l'errore è davvero corretto.",
+     "Mostra i tipi di errore che si ripetono e guida su cosa ripassare.",
+     "Con tempo misurato, senza aiuti e senza rileggere le soluzioni prima di finire."
+    ]
+   }
+  }
+ },
+ "version": "5eef0b6637bdee3c8f34a158d124d132d1e8cc7e2b2c250f1e33e1fddfb05cde"
+}

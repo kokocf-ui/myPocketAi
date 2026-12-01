@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "VIII",
+ "sourceLanguage": "pl",
+ "source": "https://cke.gov.pl/images/_EGZAMIN_OSMOKLASISTY/Informatory/2024/standard/Informator_E8_polski_2025_P1.pdf",
+ "sourceTitle": "Informator CKE o egzaminie ósmoklasisty z języka polskiego (2025) oraz podstawa programowa klas IV–VIII (Dz.U. 2017 poz. 356)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Oryginalne testy · Polska · przygotowanie do egzaminu",
+  "Uczymy się",
+  "Oryginalny przykład",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdź się",
+  "Oryginalne ćwiczenia — nie oficjalna ocena ani tekst podręcznika. Czytaj z dorosłym, jeśli trzeba.",
+  "Jeśli nie zrozumiałeś: własnymi słowami, krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "chapters": {
+  "eu-year-pl-lower-viii-parcurs": {
+   "pl": {
+    "title": "Przebieg egzaminu ósmoklasisty z języka polskiego",
+    "theory": "Egzamin ósmoklasisty z języka polskiego sprawdza czytanie i wyraźne odczytanie tekstu oraz tworzenie własnej wypowiedzi pisemnej. Wymagania pochodzą z podstawy programowej dla klas IV–VIII. Kolejność pracy jest zawsze ta sama: pełna lektura tekstu, zadania z odwołaniem do tekstu, pisemna forma wypowiedzi zaplanowana na brudniku, kontrola końcowa.",
+    "sample": "Przykładowy przebieg: pełna lektura tekstu (10 minut), zadania zamknięte i otwarte z odwołaniem do tekstu (40 minut), plan i brudnik własnej wypowiedzi (15 minut), redagowanie właściwej formy (45 minut), kontrola ortografii i interpunkcji (10 minut).",
+    "worked": "Krok 1: przeczytaj cały tekst. Krok 2: odpowiadaj, cytując fragment. Krok 3: w zadaniach na rozumienie wskaż dowód i wyjaśnij wniosek. Krok 4: zrób plan wypowiedzi przed redagowaniem. Krok 5: sprawdź ortografię i interpunkcję.",
+    "exercises": [
+     "Zapisz własny plan pracy w pięciu krokach na pełny czas egzaminu.",
+     "Wyjaśnij, dlaczego odpowiedź musi być podparta fragmentem tekstu.",
+     "Przygotuj listę kontrolną: ortografia, interpunkcja, zgodność czasów.",
+     "Rozwiąż jedno zadanie na dosłowne rozumienie i jedno na wnioskowanie.",
+     "Wyjaśnij koledze, co sprawdza część z formą własnej wypowiedzi."
+    ],
+    "test": [
+     "Na czym opiera się egzamin ósmoklasisty z polskiego?",
+     "Jakie wymagania podstawy programowej sprawdza egzamin?",
+     "Po co plan na brudniku przed redagowaniem?",
+     "Co sprawdza zadanie na wnioskowanie?",
+     "Ile czasu zostawić na kontrolę?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykładowy przebieg, potem powtórz pięć kroków.",
+     "Ćwicz na krótkim tekście: najpierw cytaty, potem wnioski.",
+     "Porównaj swój plan z przykładem i uzupełnij brakujący krok."
+    ],
+    "answers": [
+     "Na czytaniu tekstu i tworzeniu własnej wypowiedzi pisemnej.",
+     "Wymagania z zakresu czytania, tworzenia wypowiedzi i ortografii z klas IV–VIII.",
+     "Organizuje myśli i zapobiega powtórzeniom w tekście końcowym.",
+     "Czy dowód z tekstu poprawnie uzasadnia wniosek czytelnika.",
+     "Około dziesięciu minut: ortografia, interpunkcja, zgodność."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-intelegere": {
+   "pl": {
+    "title": "Czytanie ze zrozumieniem: informacja i wniosek",
+    "theory": "Zrozumienie tekstu rozdziela informacje dosłowne od ukrytych: dosłowne są zapisane, ukryte wynikają ze związków między detaliami. Każda odpowiedź opiera się na fragmencie; wyjaśnienie pokazuje, jak tekst buduje sens, nie tylko co relacjonuje.",
+    "sample": "Przykład: «Dawid zamarł na progu, trzymając paczkę jak najdroższy skarb.» Informacja dosłowna: stoi w drzwiach z paczką. Wniosek: paczka i zatrzymanie sugerują ważną chwilę — wniosek opiera się na porównaniu.",
+    "worked": "Pytanie: «Co sugeruje porównanie?» Odpowiedź rozwinięta: porównanie «jak najdroższy skarb» nadaje paczce wartość emocjonalną, a zatrzymanie na progu pokazuje, że chwila jest dla bohatera znacząca; czytelnik wnioskuje to z zestawienia obu szczegółów.",
+    "exercises": [
+     "Wskaż trzy informacje dosłowne i dwa wnioski z krótkiego tekstu, z cytatami.",
+     "Wyjaśnij, co sugeruje jeden detal zachowania bohatera.",
+     "Sformułuj trzy pytania do tekstu i odpowiedz, cytując.",
+     "Rozróżnij w akapicie streszczenie i wyjaśnienie.",
+     "Określ temat krótkiego tekstu i poprzyj go dwoma detaliami."
+    ],
+    "test": [
+     "Czym musi być podparta odpowiedź?",
+     "Czym różni się informacja od wniosku?",
+     "Jak dedukuje się cechę z zachowania?",
+     "Czego szuka zadanie na rozumienie?",
+     "Co to jest temat tekstu?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: podkreśl cytat, wniosek i związek z sensem.",
+     "Weź łatwy fragment: najpierw oznacz fakty, potem poszukaj wskazówek.",
+     "Porównaj odpowiedź z przykładem i uzupełnij brakujący wniosek."
+    ],
+    "answers": [
+     "Krótkim cytatem lub dokładnym wskazaniem miejsca w tekście.",
+     "Nazywając detal, który go sugeruje, i wyjaśniając związek.",
+     "Przez czyny i detale, które czytelnik interpretuje.",
+     "Element obecny w tekście, który odpowiedź cytuje i wyjaśnia.",
+     "Główny przedmiot, o którym mówi cały tekst."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-narativ": {
+   "pl": {
+    "title": "Opowiadanie i narracja",
+    "theory": "W narracji rozpoznajesz narratora (uczestnik, świadk), czas opowiadania i strukturę: sytuację początkową, zdarzenie, rozwój, rozwiązanie. Dobra naroacja pokazuje uczucia przez czynny, nie przez nazwanie ich.",
+    "sample": "Przykład: «Wróciłem do domu po latach dziecko, a odszedłem dorosły.» Narrator uczestnik (pierwsza osoba) opowiada przemianę; jedno zdanie skupia całą zmianę.",
+    "worked": "Pytanie: «Kto opowiada i skąd?» Odpowiedź rozwinięta: narrator uczestniczy w zdarzeniach, bo mówi o sobie w pierwszej osobie; perspektywa od środka uwiarygadnia relację i nadaje jej osobisty ton.",
+    "exercises": [
+     "Zbuduj pięcioetapowy schemat opowiadania na wybrany wątek.",
+     "Zmień narratora fragmentu ze świadka na uczestnika.",
+     "Opisz bohatera trzema czynami, nie przymiotnikami.",
+     "Ustal czas narracji fragmentu i wyjaśnij jego efekt.",
+     "Przepisz epizod w trzeciej osobie, zachowując sens."
+    ],
+    "test": [
+     "Jak rozpoznać narratora uczestnika?",
+     "Jakie etapy ma schemat opowiadania?",
+     "Co zmienia perspektywa od środka?",
+     "Jak ustalić czas narracji?",
+     "Co to jest zdarzenie rozterki?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i naszkicuj pięć etapów na kartce.",
+     "Weź krótki fragment: najpierw zaimki, potem czas czasowników.",
+     "Porównaj schemat z przykładem i uzupełnij brakującą etapę."
+    ],
+    "answers": [
+     "Mówi o sobie w pierwszej osobie o zdarzeniach, które przeżył.",
+     "Sytuacja początkowa, zdarzenie, rozwój, rozwiązanie, sens.",
+     "Uwiarygadnia relację i nadaje jej osobisty ton.",
+     "Z czasów czasowników i wyznaczników chronologii.",
+     "Momenty, który zaczyna zmianę sytuacji."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-poezie": {
+   "pl": {
+    "title": "Wiersz: obrazy i środki stylistyczne",
+    "theory": "W wierszu obserwujesz strofy, obrazy poetyckie i środki stylistyczne: porównanie, metaforę, ożywienie, powtórzenie. Każda obserwacja kończy się efektem na sens: środek ważny jest tym, co każe czcić i rozumieć czytelnika.",
+    "sample": "Przykład: «Wiatr cicho szlochał w gałęziach.» Ożywienie: wiatr działa jak istota, która płacze; obraz nadaje krajobrazowi ludzki smutek i przygotowuje temat straty.",
+    "worked": "Pytanie: «Jaki efekt tworzy ożywienie?» Odpowiedź rozwinięta: «wiatr szlochał» przypisuje przyrodzie ludzką skargę; dźwięk natury staje się wyrazem tęsknoty, a czytelnik czuje melancholię sceny. Odpowiedź nazywa środek, cytuje i zamyka efektem.",
+    "exercises": [
+     "Znajdź dwa środki stylistyczne w wierszu, nazwij je i wyjaśnij efekty.",
+     "Zamień porównanie na metaforę i opisz różnicę.",
+     "Przeczytaj strofę głośno i zaznacz rytm.",
+     "Wyjaśnij efekt powtórzenia w dwóch wersach.",
+     "Przepisz wers prozą i porównaj efekty obu zapisów."
+    ],
+    "test": [
+     "Czym różni się porównanie od metafory?",
+     "Dlaczego środek wyjaśnia się efektem?",
+     "Co wnosi rytm wiersza?",
+     "Co to jest ożywienie?",
+     "Jak cytuje się wers?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: zakreśl słowa budujące obraz.",
+     "Weź łatwy wiersz: najpierw obrazy, potem nazwa środka.",
+     "Porównaj swoją sekwencję z przykładem i uzupełnij efekt."
+    ],
+    "answers": [
+     "Porównanie zachowuje szyk porównawczy (jak, niż); metafora utożsamia.",
+     "Bo środki wywołują efekt, który wyjaśnienie nazywa.",
+     "Nakłada pauzy i akcentuje ważne słowa.",
+     "Gdy przedmiot lub idea wykonuje czynności ludzkie.",
+     "Z numerem wersu i dokładnym cytatem słów."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-dialog": {
+   "pl": {
+    "title": "Dialog i mówienie",
+    "theory": "W dialogu (opowiadany lub sceniczny) rozpoznajesz kwestie, didaskalia i charakterystykę przez sposób mówienia. Dialog ujawnia relacje: kto prosi, kto nakazuje, kto unika odpowiedzi. Interpunkcja dialogu opowiadanego ma własne reguły (myślnik, cudzysłów).",
+    "sample": "Przykład: «— Gdzie ty byłeś? — zapytała mama. / — Złamało się drzewo na drodze — odparł Łukasz, nie patrząc na nią.» Krótka odpowiedź i unik wzroku sugerują winę, nie nazywając jej.",
+    "worked": "Pytanie: «Co ujawnia dialog?» Odpowiedź rozwinięta: bezpośrednie pytanie mamy pokazuje oczekiwanie; krótkość odpowiedzi i uchylenie wzroku zdradzają skruchę. Dialog buduje relację, nie nazywając jej: słowa mówią fakty, gesty mówią emocje.",
+    "exercises": [
+     "Napisz sześć kwestii między dwiema postaciami o sprzecznych zdaniach.",
+     "Zamień krótką narrację w dialog sceniczny z didaskaliami.",
+     "Podkreśl elementy charakteryzujące każdą postać w dialogu.",
+     "Wstaw przerwaną kwestię z poprawną interpunkcją.",
+     "Zauważ w rozmowie dwa gesty, które mówią więcej niż słowa."
+    ],
+    "test": [
+     "Jak interpunkcja zapisuje dialog opowiadany?",
+     "Co ujawnia sposób mówienia?",
+     "Co to są didaskalia?",
+     "Czym dialog sceniczny różni się od opowiadanego?",
+     "Dlaczego gesty są ważne?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: zaznacz, gdzie stoi myślnik i cudzysłów.",
+     "Weź krótką wymianę: najpierw kto mówi, potem gesty.",
+     "Przepisz kwestie i porównaj interpunkcję z regułą."
+    ],
+    "answers": [
+     "Nowa kwestia od nowej linii z myślnikiem; w mowie zapisanej — cudzysłów.",
+     "Słownik, ton i gesty ujawniają charakter i relacje.",
+     "Notatki reżyserskie: ruchy, przedmioty, ton.",
+     "W opowiadanym kwestię wprowadza narracja; scenicznym — nazwa postaci.",
+     "Bo budują emocje i relacje także przy neutralnych słowach."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-vocabular": {
+   "pl": {
+    "title": "Słownictwo: znaczenia, synonimy, rodziny wyrazów",
+    "theory": "Znaczenie wyrazu zależy od kontekstu: dosłowne lub przenośne; synonimy wybieramy ze względu na styl i odcień; rodzinę wyrazów tworzą słowa o tej samej podstawie. Wyjaśnienie zawsze cytuje okoliczność w tekście, która ustala sens.",
+    "sample": "Przykład: «droga» — dosłownie: szlak; przenośnie: «droga życia». Synonimy: szosa (neut.), ścieżka (swob.), trasa (techn.). Rodzina: droga, drożka, drogowy.",
+    "worked": "Pytanie: «Jakie znaczenie ma podkreślony wyraz?» Odpowiedź rozwinięta: w «droga życia» wyraz ma znaczenie przenośne — oznacza los, nie szlak; kontekst («życia») ustala sens, a cytowanie go potwierdza. Odpowiedź podaje sens w kontekście i odróżnia go od dosłownego.",
+    "exercises": [
+     "Zbuduj trzy zdania, w których ten sam wyraz ma różne znaczenia.",
+     "Podaj dwa synonimy o różnym stylu dla trzech wyrazów z tekstu.",
+     "Utwórz rodzinę wyrazów i użyj czterech pochodnych w zdaniach.",
+     "Wybierz ze słownika znaczenie pasujące do kontekstu wyrazu.",
+     "Zastąp trzy potoczne wyrazy równoważnikami neutralnymi."
+    ],
+    "test": [
+     "Jak kontekst ustala znaczenie wyrazu?",
+     "Jak wybieramy synonim?",
+     "Co to jest rodzina wyrazów?",
+     "Jak rozpoznać styl potoczny?",
+     "Dlaczego cytujemy okoliczność?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: najpierw znajdź zdanie pokazujące sens.",
+     "Weź trzy łatwe wyrazy: znaczenia, rodzina, potem sens w kontekście.",
+     "Porównaj odpowiedź z przykładem i dodaj cytat potwierdzający."
+    ],
+    "answers": [
+     "Zdanie pokazuje sytuację i ton: sens dopasowuje się do kontekstu.",
+     "Kontrolując styl i dokładny odcień wymagany przez sytuację.",
+     "Zbiór wyrazów pochodnych od tej samej podstawy.",
+     "Przez wyrażenia mówione, kolokwializmy i skróty.",
+     "Bo sens buduje się w kontekście, nie z samego wyrazu."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-exprimare": {
+   "pl": {
+    "title": "Składnia i ortografia",
+    "theory": "Część językowa sprawdza analizę składniową (części zdania i części mowy), zgodność, transformacje (strona bierna, czas przeszły, zdania złożone). Analiza zawsze idzie po tej samej drodze: znajdź czasowniki, znajdź podmioty, potem nazwij funkcje.",
+    "sample": "Przykład: «Zimny wiatr pchał chmury ku dolinie.» «wiatr» = podmiot; «pchał» = orzeczenie; «chmury» = dopełnienie; «zimny» = przydawka; «ku dolinie» = okolicznik miejsca.",
+    "worked": "Pytanie: «Przeanalizuj «ku dolinie».» Odpowiedź rozwinięta: «ku» to przyimek, «dolina» rzeczownik; razem pełnią funkcję okolicznika miejsca, bo odpowiadają na pytanie «dokąd?». Odpowiedź podaje najpierw formę, potem funkcję.",
+    "exercises": [
+     "Przeanalizuj składniowo podane zdanie krok po kroku.",
+     "Zamień trzy zdania ze strony czynnej na bierną, sprawdzając zgodność.",
+     "Nazwij funkcję każdego wyrazu w zdaniu z tekstu.",
+     "Przepisz zdanie w czasie przeszłym, zachowując sens.",
+     "Rozpoznaj dwa zdania składowe w zdaniu złożonym i nazwij ich związek."
+    ],
+    "test": [
+     "Czym różni się część mowy od funkcji składniowej?",
+     "Jakimi pytaniami sprawdzamy dopełnienie?",
+     "Dlaczego analiza zaczyna się od czasowników?",
+     "Co zmienia strona bierna?",
+     "Co to jest przydawka?"
+    ],
+    "steps": [
+     "Przeczytaj wyjaśnienie i przykład: przepisz zdanie i podpisz część mowy nad każdym wyrazem.",
+     "Weź zdanie pięciowyrazowe: najpierw części, potem funkcje.",
+     "Porównaj analizę z przykładem i sprawdź każdą funkcję pytaniem."
+    ],
+    "answers": [
+     "Część mowy to klasa gramatyczna; funkcja to rola w zdaniu.",
+     "Pytaniem «kogo? co?» skierowanym do czasownika.",
+     "Bo ten sam wyraz może mieć różne funkcje w różnych zdaniach.",
+     "Sens zostaje; zmienia się konstrukcja i akcent na podmiot bierny.",
+     "Wyraz określający cechę rzeczownika."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-redactare": {
+   "pl": {
+    "title": "Własna wypowiedź pisemna",
+    "theory": "Własna wypowiedź zaczyna się od planu: idea główna, wstęp, rozwinięcie z argumentami, zakończenie. Rodzaj wypowiedzi narzuca reguły: opowiadanie układa zdarzenia; rozprawka przedstawia tezę, argumenty i przykłady; opis organizuje cechy.",
+    "sample": "Przykładowy plan rozprawki: teza («warto czytać klasykę»), argument 1 (doświadczenia rzadkie w życiu), argument 2 (język, który kształtuje wyrażanie), przykład (książka przeczytana osobiście), zakończenie.",
+    "worked": "Pytanie: «Jak zacząć rozprawkę?» Odpowiedź rozwinięta: zdaniem, które stawia temat i tezę: «Klasyka to nie tylko lekcje, ale doświadczenia, które kształtują nasz sposób mówienia i myślenia». Zdanie pokazuje temat i stanowisko.",
+    "exercises": [
+     "Zrób pełny plan rozprawki (teza, dwa argumenty, przykład, zakończenie).",
+     "Napisz wstęp opisu na temat tekstu z egzaminu.",
+     "Przepisz akapit, usuwając powtórzenia i przeskoki czasu.",
+     "Napisz zakończenie powracające do tezy bez jej kopiowania.",
+     "Przeczytaj pracę i popraw trzy rodzaje błędów."
+    ],
+    "test": [
+     "Jakie elementy ma wstęp?",
+     "Czym rozprawka różni się od opowiadania?",
+     "Jak odpowiadamy na zarzut?",
+     "Po co plan przed redagowaniem?",
+     "Co robi dobre zakończenie?"
+    ],
+    "steps": [
+     "Przeczytaj teorię i przykładowy plan: zapisz pięć elementów w kolumnie.",
+     "Napisz tylko wstęp, bez rozwijania całości.",
+     "Porównaj wstęp z wymaganymi elementami i uzupełnij brakujący."
+    ],
+    "answers": [
+     "Temat, teza i zapowiedź argumentów.",
+     "Rozprawka argumentuje tezę; opowiadanie układa zdarzenia.",
+     "Uznając prawdziwą część zarzutu i uzasadniając, dlaczego teza stoi.",
+     "Bo porządkuje myśli i zapobiega powtórzeniom.",
+     "Wraca do tezy nowymi słowami, bez nowych wątków."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-interpretare": {
+   "pl": {
+    "title": "Analiza i interpretacja",
+    "theory": "Analiza obserwuje (słowa, środki, budowa); interpretacja wyjaśnia, jak obserwacje budują sens. Prawidłowa sekwencja: element z tekstu → wyjaśnienie → efekt na sens. Interpretacja nie streszcza: wyjaśnia przesłanie i intencję tekstu.",
+    "sample": "Przykład: autor powtarza trzykrotnie «ostrożnie» (obserwacja), by podkreślić uwagę bohatera (wyjaśnienie) i pokazać, że drobny gest waży jak decyzja (efekt na sens).",
+    "worked": "Pytanie: «Skomentuj powtórzenie w fragmencie.» Odpowiedź rozwinięta: powtórzenie akcentuje ten sam detal (obserwacja); pokazuje, że drobna czynność staje się rozstrzygająca (wyjaśnienie); czytelnik czuje napięcie krok po kroku (efekt). Odpowiedź idzie po sekwencji i nie kończy się na nazwaniu.",
+    "exercises": [
+     "Przeanalizuj krótki akapit: dwie obserwacje z pełną sekwencją.",
+     "Zamień streszczenie w interpretację, usuwając zdania akcji.",
+     "Nadaj tytuł tekstowi bez tytułu i uzasadnij go tekstem.",
+     "Znajdź powtórzenie w tekście i wyjaśnij jego efekt.",
+     "Wyjaśnij różnicę między analizą a interpretacją na przykładzie."
+    ],
+    "test": [
+     "Dlaczego interpretacja nie streszcza?",
+     "Jakie są trzy kroki obserwacji?",
+     "Kiedy powtórzenie jest środkiem wyrazowym?",
+     "Jaki efekt ma czas teraźniejszy narracji?",
+     "Jak wybrać odpowiedni tytuł?"
+    ],
+    "steps": [
+     "Przeczytaj teorię i przykład: oddziel obserwację, wyjaśnienie i efekt.",
+     "Weź łatwy akapit: znajdź jeden element i uzupełnij trzy kroki.",
+     "Porównaj swoją sekwencję z przykładem i uzupełnij brakujący krok."
+    ],
+    "answers": [
+     "Bo streszczenie powtarza treść; interpretacja wyjaśnia, jak działa.",
+     "Element z tekstu, wyjaśnienie, efekt na sens.",
+     "Gdy tekst używa jej zamierzenie, by akcentować myśl.",
+     "Sprawia, że zdarzenia stają się obecne i bliskie.",
+     "Gdy motywują go dokładne elementy tekstu."
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-verificare": {
+   "pl": {
+    "title": "Samokontrola i powtórka",
+    "theory": "Skuteczna kontrola porównuje każdą odpowiedź z kryteriami: poprawne zrozumienie, odwołanie do tekstu, jasność, ortografia i interpunkcja. Po każdym zadaniu czytamy błędne miejsce i powtarzamy pytanie bez wzoru. Punktacja symulacji jest orientacyjna.",
+    "sample": "Przykładowa karta powtórki: (1) przeczytaj odpowiedź; (2) zaznacz błędy ortograficzne i interpunkcyjne; (3) sprawdź, czy każde stwierdzenie przywołuje tekst; (4) przepisz niejasne zdania; (5) powtórz najtrudniejsze pytanie następnego dnia.",
+    "worked": "Pytanie: «Jak używać symulacji do postępu?» Odpowiedź rozwinięta: rozwiązujesz w realnych warunkach (mierzony czas, bez pomocy), potem porównujesz każdą odpowiedź z kryteriami; na końcu powtarzasz błędne zadanie bez wzoru. Sekwencja zamienia błąd w informację, co powtarzać.",
+    "exercises": [
+     "Zbuduj własną kartę powtórki w pięciu krokach i zastosuj ją do zadania.",
+     "Przeczytaj odpowiedź i popraw trzy rodzaje błędów.",
+     "Wyjaśnij koledze metodę kontroli własnymi słowami.",
+     "Przygotuj trzy pytania dla siebie i odpowiadaj następnego dnia.",
+     "Prowadź przez tydzień zeszyt błędów."
+    ],
+    "test": [
+     "Dlaczego punktacja symulacji jest orientacyjna?",
+     "Jakie kryteria sprawdzają odpowiedź pisemną?",
+     "Dlaczego powtarzamy błędne pytanie po dniu?",
+     "Do czego służy zeszyt błędów?",
+     "Jak stworzyć realne warunki próby?"
+    ],
+    "steps": [
+     "Przeczytaj teorię i przykładową kartę: zastosuj kroki do własnej odpowiedzi.",
+     "Popraw jedno kryterium naraz: najpierw ortografia, potem jasność.",
+     "Porównaj swoją kartę z przykładem i dodaj brakujący krok."
+    ],
+    "answers": [
+     "Bo nie jest skalowana do oficjalnej punktacji: mierzy ćwiczenie.",
+     "Zrozumienie, odwołanie do tekstu, jasność, ortografia, interpunkcja.",
+     "Powtórka po odstępie utrwala i pokazuje, czy błąd naprawiono.",
+     "Pokazuje powtarzające się typy błędów i kierunek powtórki.",
+     "Z mierzonym czasem, bez pomocy i bez zaglądania do wzorów."
+    ]
+   }
+  }
+ },
+ "version": "ae99dd4e6edd4f1b32b6c29bba0e30ef79dde184ab0f0db79aa915534295fe5c"
+}

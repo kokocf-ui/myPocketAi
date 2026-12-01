@@ -1,6 +1,7 @@
 // School examinations by jurisdiction; official-framework links and explicit limitations.
 // Exam examples are ORIGINAL practice materials, never official past papers or certified grading.
 export const EXAM_SUBJECTS=[
+  {id:"astronomy",ro:"Astronomie / astrofizică",en:"Astronomy / astrophysics",area:"science"},
   {
     "id": "romanian",
     "ro": "Limba și literatura română",
@@ -170,8 +171,7 @@ export const EXAM_SPECS=[
     "ro": "Bacalaureat",
     "en": "Baccalaureate",
     "grades": [
-      "12",
-      "13 seral"
+      "12"
     ],
     "subjects": [
       "romanian",
@@ -219,6 +219,70 @@ export const EXAM_SPECS=[
     "notice": "Nu este un singur examen național de admitere; probele de aptitudini depind de liceu și profil. Exercițiile sunt orientative."
   },
   {
+    "country": "MD",
+    "id": "en9",
+    "ro": "Evaluarea Națională – clasa a IX-a",
+    "en": "National graduation exam, Grade 9",
+    "grades": [
+      "9"
+    ],
+    "subjects": [
+      "romanian",
+      "math",
+      "history"
+    ],
+    "source": "https://ance.gov.md/sites/default/files/09_programa_de_examen_istoria_romanilor_si_universala_ro.pdf",
+    "notice": "Examenul național de absolvire a gimnaziului: probele și programele pe discipline sunt publicate de ANEE. Programa citată aici este cea de istoria românilor și universală; exemplele aplicate sunt originale, nu subiecte oficiale."
+  },
+  {
+    "country": "MD",
+    "id": "bac12",
+    "ro": "Bacalaureat – clasa a XII-a",
+    "en": "Baccalaureate, Grade 12",
+    "grades": [
+      "12"
+    ],
+    "subjects": [
+      "romanian",
+      "math",
+      "history",
+      "biology",
+      "chemistry",
+      "physics",
+      "geography",
+      "computing",
+      "foreign"
+    ],
+    "source": "https://ance.gov.md/sites/default/files/programa_bac_istoria_romanilor_si_universala_romana.pdf",
+    "notice": "Probele de bacalaureat diferă după planul de învățământ și profil; programele pe probe sunt publicate de ANEE. Programa citată este cea de istoria românilor și universală."
+  },
+  {
+    "country": "MD",
+    "id": "university",
+    "ro": "Admitere la universitate – licență",
+    "en": "University admission – bachelor",
+    "grades": [
+      "Universitate"
+    ],
+    "subjects": [
+      "romanian",
+      "math",
+      "biology",
+      "chemistry",
+      "physics",
+      "computing",
+      "history",
+      "geography",
+      "foreign"
+    ],
+    "source": "https://mec.gov.md/",
+    "universityAdmission": true,
+    "advisory": true,
+    "requiresInstitution": false,
+    "requiresProgramme": false,
+    "notice": "Fiecare universitate publică metodologia proprie de admitere și programele probei; nu există un examen național unic de admitere în Republica Moldova."
+  },
+  {
     "country": "GB-ENG",
     "id": "ks2",
     "ro": "KS2 – evaluări Year 6",
@@ -254,6 +318,12 @@ export const EXAM_SPECS=[
     ],
     "source": "https://www.gov.uk/government/publications/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season",
     "requiresBoard": true,
+    "boards": [
+      {"board": "AQA", "spec": "History 8145 · Geography 8035 · Maths 8300 · English Lang/Lit 8700/8702 · Biology 8461 · Chemistry 8462 · Physics 8463", "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"},
+      {"board": "Pearson Edexcel", "spec": "History 1HI0 · Geography A/B 1GA0/1GB0 · Maths 1MA1 · English Lang/Lit 1EN0/1ET0 · Sciences 1BI0/1CH0/1PH0", "url": "https://qualifications.pearson.com/en/qualifications/edexcel-gcses.html"},
+      {"board": "OCR", "spec": "History A/B J410/J411 · Geography A/B J383/J384 · Maths J560 · English Lang/Lit J351/J352 · Gateway/21st Century Sciences", "url": "https://www.ocr.org.uk/qualifications/gcse/"}
+    ],
+    "season": "Sesiunea principală are loc în mai–iunie; calendarul final pe centre de examinare este publicat de JCQ (jcq.org.uk). Rezultatele: august.",
     "notice": "Fiecare materie și format depind de awarding body (AQA, Pearson Edexcel, OCR etc.). Fără board confirmat, subiectele sunt doar de antrenament."
   },
   {
@@ -278,6 +348,12 @@ export const EXAM_SPECS=[
     ],
     "source": "https://www.gov.uk/government/publications/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season/what-people-working-in-schools-and-colleges-need-to-know-about-the-exam-and-assessment-season",
     "requiresBoard": true,
+    "boards": [
+      {"board": "AQA", "spec": "History 7042 · Geography 7037 · Maths 7357 · Biology 7402 · Chemistry 7405 · Physics 7408 · English Lit A/B 7712/7717", "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"},
+      {"board": "Pearson Edexcel", "spec": "History 9HI0 · Geography 9GE0 · Maths 9MA0 · Biology 9BN0 · Chemistry 9CH0 · Physics 9PH0 · English Lit 9ET0", "url": "https://qualifications.pearson.com/en/qualifications/edexcel-a-levels.html"},
+      {"board": "OCR", "spec": "History A H405 (AS H105) · Geography H481 · Maths H240 · Biology H420 · Chemistry H432 · Physics H556 · English Lit H472", "url": "https://www.ocr.org.uk/qualifications/as-and-a-level/"}
+    ],
+    "season": "Sesiunea principală are loc în mai–iunie; calendarul final pe centre de examinare este publicat de JCQ (jcq.org.uk). Rezultatele: august.",
     "notice": "Alege syllabus/board pentru conținut exact; AS și A-level nu sunt același examen."
   },
   {
@@ -437,7 +513,7 @@ export const EXAM_SPECS=[
     "ro": "Bac – probe anticipate Première",
     "en": "French Bac anticipated tests",
     "grades": [
-      "1ere"
+      "1re"
     ],
     "subjects": [
       "french",
@@ -452,7 +528,7 @@ export const EXAM_SPECS=[
     "ro": "Baccalauréat – Terminale",
     "en": "French Baccalauréat, Terminale",
     "grades": [
-      "Terminale"
+      "terminale"
     ],
     "subjects": [
       "philosophy",
@@ -496,8 +572,7 @@ export const EXAM_SPECS=[
     "ro": "Matura",
     "en": "Matura",
     "grades": [
-      "Liceum IV",
-      "Technikum V"
+      "L4"
     ],
     "subjects": [
       "polish",
@@ -511,7 +586,7 @@ export const EXAM_SPECS=[
       "computing"
     ],
     "source": "https://egzaminy.gov.pl/cke",
-    "notice": "Distingere între nivelul de bază și extins, proba orală și disciplina aleasă; formulele de examene sunt specifice generației."
+    "notice": "Matura după liceu (klasa IV) și după technikum (klasa V): același id de an școlar L4. Distingere între nivelul de bază și extins, proba orală și disciplina aleasă; formulele de examene sunt specifice generației."
   },
   {
     "country": "PT",
@@ -553,6 +628,23 @@ export const EXAM_SPECS=[
   },
   {
     "country": "DE",
+    "id": "msa",
+    "ro": "Zentrale Abschlussprüfung Klasse 10 (MSA/HSA)",
+    "en": "Central completion exam, year 10 (MSA/HSA)",
+    "grades": [
+      "10"
+    ],
+    "subjects": [
+      "german",
+      "math",
+      "foreign"
+    ],
+    "source": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/realschule/realschulabschluss",
+    "requiresRegion": true,
+    "notice": "Hessen: zentrale Abschlussarbeiten in Deutsch, Mathematik und Englisch plus Präsentationsprüfung; Niveau HSA/MSA nach Bildungsgang. Termine und Aufgaben veröffentlicht das Kultusministerium jährlich."
+  },
+  {
+    "country": "DE",
     "id": "abitur",
     "ro": "Abitur – Gymnasium / Oberstufe",
     "en": "German Abitur",
@@ -573,7 +665,7 @@ export const EXAM_SPECS=[
     ],
     "source": "https://www.kmk.org/bildungsministerkonferenz/vertiefende-bildungsinhalte/bildungswege-und-schulabschluesse/gymnasiale-oberstufe-und-abitur.html",
     "requiresRegion": true,
-    "notice": "Land-ul stabilește detaliile probelor; nu există o listă națională unică de subiecte Abitur pentru toate landurile."
+    "notice": "Land-ul stabilește detaliile probelor; nu există o listă națională unică de subiecte Abitur pentru toate landurile. Hessen: 5 Prüfungsfächer — 3 scrise centrale (2 Leistungskurse + al 3-lea la nivel Grundkurs) și 2 orale (una poate fi prezentare sau BLL); Deutsch și Mathematik obligatorii plus o limbă străină, știință sau informatică."
   },
   {
     "country": "ES",
@@ -604,7 +696,7 @@ export const EXAM_SPECS=[
     "ro": "Esame di Stato – fine primo ciclo",
     "en": "Italian first-cycle State exam",
     "grades": [
-      "3 Secondaria I"
+      "M3"
     ],
     "subjects": [
       "italian",
@@ -621,7 +713,7 @@ export const EXAM_SPECS=[
     "ro": "Esame di maturità – secondo ciclo",
     "en": "Italian second-cycle State exam",
     "grades": [
-      "5 Superiore"
+      "S5"
     ],
     "subjects": [
       "italian",
@@ -1047,10 +1139,14 @@ export const EXAM_SPECS=[
   "notice": "CAO gestionează multe candidaturi; selecția poate depinde de Leaving Certificate, cerințe ale programului și probe suplimentare."
 }
 ];
-export const EXAM_COUNTRY_CODES=["RO","GB-ENG","GB-SCT","GB-WLS","GB-NIR","FR","PL","PT","DE","ES","IT","NL","IE"];
+// One Bac route: differences are by subject/profile, not a second exam for seral.
+// University course revision is not university admission and has no common
+// national examination syllabus or official automatic grading.
+EXAM_SPECS.push({country:'RO',id:'university-course',ro:'Examene universitare · recapitulare orientativă',en:'University course exams · advisory revision',grades:['uni-ba-1','uni-ba-2','uni-ba-3'],subjects:['romanian','math','physics','chemistry','biology','astronomy','history','geography','computing'],source:'https://www.aracis.ro/standarde-specifice-evaluare-pe-domenii-de-licenta/',advisory:true,notice:'Recapitulare pentru examenele disciplinelor de licență, nu admitere. Nu există o programă națională unică; tematica și evaluarea depind de facultate și de fișa disciplinei. Aplicații originale, acoperire parțială, nu barem oficial.'});
+export const EXAM_COUNTRY_CODES=["RO","MD","GB-ENG","GB-SCT","GB-WLS","GB-NIR","FR","PL","PT","DE","ES","IT","NL","IE"];
 export const EXAM_SESSION_YEARS=[2026,2027,2028];
 export function examByCountry(country){return EXAM_SPECS.filter(e=>e.country===country)}
-export function examByGrade(country,grade){return examByCountry(country).filter(e=>e.grades.includes(String(grade)))}
+export function examByGrade(country,grade){return examByCountry(country).filter(e=>e.grades.includes(country==='RO'&&String(grade)==='13 seral'?'12':String(grade)))}
 export function examSubjects(exam){return (exam?.subjects||[]).map(id=>EXAM_SUBJECTS.find(s=>s.id===id)).filter(Boolean)}
 export function examProfile(country,examId,subjectId){const e=examByCountry(country).find(x=>x.id===examId);return e&&e.subjects.includes(subjectId)?{exam:e,subject:EXAM_SUBJECTS.find(x=>x.id===subjectId)}:null}
 export function examSourceStatus(exam,session){return !exam||exam.advisory?'orientative':Number(session)===2027?'framework-verified':'session-unverified'}

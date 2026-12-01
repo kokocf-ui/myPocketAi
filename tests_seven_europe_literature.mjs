@@ -28,7 +28,8 @@ for(const [country,language] of Object.entries(expected)){
   for(const row of grades){
    assert.ok(national.byGrade[row.id],country+' missing actual chapter route for '+row.id);
    const planned=litEuropeanPlan(country,stage,row.id,national.tracks[0][0]);
-   const frameworkVerified=(country==='PL'&&stage==='beginner'&&['I','IV'].includes(row.id));
+   const frameworkVerified=(country==='PL'&&stage==='beginner'&&['I','IV'].includes(row.id))||
+    (country==='MD'&&['lower','medium'].includes(stage));
    assert.equal(planned.verified,frameworkVerified,'Verify only documented national framework and grade');
    assert.ok(planned.note.includes('program')||planned.note.length>90,'Advisory national grade sequence must be explained');
    if((LIT_NATIONAL_PACK_YEARS[country]?.[stage]||[]).includes(row.id)){

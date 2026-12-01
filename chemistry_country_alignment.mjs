@@ -9,7 +9,7 @@ export const CHEMISTRY_EUROPE_REFERENCES=Object.freeze({
  'GB-WLS':{source:'https://hwb.gov.wales/curriculum-for-wales/areas-of-learning-and-experience/science-and-technology/',kind:'integrated',scope:'progression-steps',name:'Science and Technology'},
  'GB-NIR':{source:'https://ccea.org.uk/key-stage-3/curriculum/science-and-technology',kind:'integrated',scope:'key-stage-3',name:'Science and Technology · KS3'},
  IE:{source:'https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/',kind:'integrated',scope:'junior-cycle-three-years',name:'Junior Cycle Science · Chemical World'},
- FR:{source:'https://www.education.gouv.fr/l-enseignement-des-sciences-7076',kind:'combined',scope:'college-cycle-4',name:'Sciences et technologie / Physique-chimie'},
+ FR:{source:'https://www.education.gouv.fr/l-enseignement-des-sciences-7076',kind:'combined',scope:'college-cycle-4-and-lycee-bo-2019',name:'Sciences et technologie / Physique-chimie · cycle 4 (BOEN n°31, 2020) et lycée (BO spécial n°8, 2019)'},
  PT:{source:'https://www.dge.mec.pt/fisico-quimica',kind:'combined',scope:'third-cycle-7-to-9',name:'Físico-Química'},
  ES:{source:'https://www.boe.es/eli/es/rd/2022/03/29/217/con',kind:'combined',scope:'ESO-minimum-framework',name:'Física y Química · ESO'},
  IT:{source:'https://www.mim.gov.it/',kind:'integrated',scope:'scuola-secondaria-I-grado',name:'Scienze · scuola secondaria I'},
@@ -37,7 +37,14 @@ export const CHEMISTRY_EUROPE_REFERENCES=Object.freeze({
  EE:{source:'https://www.riigiteataja.ee/et/akt/123122025007',kind:'separate',scope:'pohikool-iii-kooliaste',name:'Keemia · põhikool'},
  LV:{source:'https://skola2030.lv/',kind:'separate',scope:'grades-8-to-9',name:'Ķīmija · Skola2030'},
  LT:{source:'https://emokykla.lt/bendrosios-programos/vidurinis-ugdymas/12',kind:'mixed',scope:'grades-8-to-10-stage',name:'Gamtos mokslai / Chemija'},
- MD:{source:'https://edu.gov.md/sites/default/files/plan_cadru_2026-27.pdf',kind:'separate',scope:'gimnaziu-vii-ix',name:'Chimia · gimnaziu'},
+ // Verified axes from the national Chemistry curriculum VII-IX (Chişinău 2019/2020, MECC order 906/17.07.2019):
+ // mecc.gov.md/sites/default/files/chimie_gimnaziu_ro.pdf
+ // VII: mediu - materie - substanţe - compoziţia substanţelor - amestecuri - apă - aer - protecţia mediului;
+ // VIII: compoziţia substanţelor - formule - legea conservării masei - reacţii chimice - cantitatea de substanţă -
+ // clase de compuşi anorganici - acizi - baze - oxizi - săruri - legături genetice - apa - soluţiile;
+ // IX: Legea Periodicităţii şi Sistemul Periodic - procesele chimice în soluţii - disocierea electrolitică -
+ // reacţii de schimb ionic - metalele şi compuşii lor - nemetalele şi compuşii lor - compuşi organici.
+ MD:{source:'https://mecc.gov.md/sites/default/files/chimie_gimnaziu_ro.pdf',kind:'separate',scope:'gimnaziu-vii-ix-curriculum-verified',name:'Chimia · gimnaziu VII–IX (ordin MECC 906/2019)'},
  UA:{source:'https://mon.gov.ua/osvita-2/zagalna-serednya-osvita/osvitni-programi',kind:'mixed',scope:'nus-grades-7-to-9',name:'Хімія · НУШ'},
  BY:{source:'https://adu.by/',kind:'separate',scope:'grades-7-to-9',name:'Хімія · 7–9 класы'},
  RU:{source:'https://edsoo.ru/',kind:'separate',scope:'grades-8-to-9',name:'Химия · основная школа'},
@@ -89,7 +96,10 @@ export const CHEMISTRY_YEAR_TOPIC_SUGGESTIONS=Object.freeze({
  HU:{'7':['fundamentals','solutions','atomic','periodic','bonding'],
      '8':['reactions','inorganic','acids','solutions','bonding','periodic']},
  CZ:{'8':['fundamentals','atomic','solutions','periodic','bonding','reactions'],
-     '9':['reactions','inorganic','acids','solutions','bonding','fundamentals']}
+     '9':['reactions','inorganic','acids','solutions','bonding','fundamentals']},
+ MD:{'7':['fundamentals','solutions'],
+     '8':['atomic','bonding','reactions','inorganic','acids','solutions'],
+     '9':['periodic','solutions','reactions','inorganic']}
 });
 export const CHEMISTRY_COUNTRY_GENERIC_SOURCE='https://op.europa.eu/en/publication-detail/-/publication/b82d1d07-abf4-11f1-b9e5-01aa75ed71a1/language-en';
 export function chemistryCountryGradePlan({country='',stage='lower',grade='',years=[]}={}){
@@ -114,10 +124,33 @@ export function chemistryCountryGradePlan({country='',stage='lower',grade='',yea
   source:reference?.source||CHEMISTRY_COUNTRY_GENERIC_SOURCE,subjectYearIndex:index,
   subjectYearCount:list.length,verifiedAnnual:false,
   note:'Noțiuni de materiale și transformări în Științe integrate; NU Chimie separată.'};
- if(stage==='upper')return {country:code,stage,grade:id,status:'advisory',topics:[],
-  kind:'track-dependent',source:reference?.source||CHEMISTRY_COUNTRY_GENERIC_SOURCE,
-  subjectYearIndex:index,subjectYearCount:list.length,verifiedAnnual:false,
-  note:'Profilul, filiera, opțiunile și cohorta trebuie cunoscute pentru o programă oficială.'};
+ if(stage==='upper'){
+  // France: the lycée physique-chimie programmes (BO spécial n°8 du 25 juillet
+  // 2019) are officially organised around four themes per year; chemistry keeps
+  // «Constitution et transformations de la matière» plus its shares of the
+  // other themes. 2nde is enseignement commun, 1re/terminale spécialité.
+  if(code==='FR'&&['2nde','1re','terminale'].includes(id)){
+   const frChemUpper={
+    '2nde':['fundamentals','atomic','bonding','reactions','solutions'],
+    '1re':['bonding','reactions','solutions','acids'],
+    'terminale':['reactions','acids','solutions','bonding']
+   };
+   const frChemSource={
+    '2nde':'https://www.education.gouv.fr/sites/default/files/document/SP8_MENJ_1159506.pdf-232677.pdf',
+    '1re':'https://cache.media.education.gouv.fr/file/CSP/52/6/1e_Physique-chimie_Specialite_Voie_generale_1022526.pdf',
+    'terminale':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/92/9/spe249_annexe_1158929.pdf'
+   };
+   return {country:code,stage,grade:id,status:'framework-stage-advisory-year',topics:[...frChemUpper[id]],
+    kind:'combined',source:frChemSource[id],subjectYearIndex:index,subjectYearCount:list.length,
+    verifiedAnnual:false,
+    note:'Programa oficială de fizică-chimie pentru '+id+' (BO spécial n°8 du 25 juillet 2019) este organizată pe cele patru teme oficiale; pentru chimie se reține în special «Constitution et transformations de la matière». Ordinea lecțiilor rămâne a profesorului, deci marcajul anual onest se păstrează.',
+    sourceScope:'official-lycee-themes-bo-2019'};
+  }
+  return {country:code,stage,grade:id,status:'advisory',topics:[],
+   kind:'track-dependent',source:reference?.source||CHEMISTRY_COUNTRY_GENERIC_SOURCE,
+   subjectYearIndex:index,subjectYearCount:list.length,verifiedAnnual:false,
+   note:'Profilul, filiera, opțiunile și cohorta trebuie cunoscute pentru o programă oficială.'};
+ }
  const indexAmong=subjectIndex<0?0:subjectIndex;
  const progression=offered.length<=1?0:Math.round(indexAmong*3/(offered.length-1));
  const topics=CHEMISTRY_YEAR_TOPIC_SUGGESTIONS[code]?.[id]||CHEMISTRY_ADVISORY_LOWER_STEPS[progression];

@@ -1,3 +1,4 @@
+import {transportTicketUrl} from './transport_ticket_links.mjs';
 import {transportNoticeLine} from "./transport_availability_disclosure.mjs";
 /**
  * Romania inter-city rail/coach provider (Bilo HTTP integration).
@@ -7,14 +8,93 @@ import {transportNoticeLine} from "./transport_availability_disclosure.mjs";
  */
 const ROMANIA_CITIES=new Set([
  'bucuresti','brasov','cluj napoca','cluj','oradea','timisoara','iasi','sibiu',
- 'constanta','craiova','arad','pitesti','ploiesti','targu mures','baia mare','satu mare',
+ 'constanta','craiova','arad','pitesti','ploiesti','targu mures','tirgu mures','baia mare','satu mare',
  'suceava','bacau','botosani','galati','braila','alba iulia','deva','hunedoara',
  'zalau','bistrita','resita','giurgiu','tulcea','focsani','ramnicu valcea',
  'targoviste','calarasi','slatina','drobeta turnu severin','buzau','vaslui',
- 'sfantu gheorghe','miercurea ciuc','pietra neamt','piatra neamt','beius','salonta'
+ 'sfantu gheorghe','miercurea ciuc','pietra neamt','piatra neamt','beius','salonta',
+ 'otopeni','turda','campia turzii','media','medias','sighisoara','lugoj','petrosani'
 ]);
+const RO_COUNTY_CODES=new Set([
+ 'ab','ag','ar','b','bc','bh','bi','bn','br','bt','bv','bz','cj','cl','cs','ct',
+ 'cv','db','dj','gj','gl','gr','hd','hr','if','il','is','mh','mm','ms','nt','ot',
+ 'ph','sb','sj','sm','sv','tl','tm','tr','vl','vn','vs'
+]);
+const RO_EXONYM_MAP=Object.freeze({
+ 'bucharest':'București',
+ 'bucarest':'București',
+ 'bukarest':'București',
+ 'bucuresti ilfov':'București',
+ 'bucharest ilfov':'București',
+ 'klausenburg':'Cluj-Napoca',
+ 'kolozsvar':'Cluj-Napoca',
+ 'grosswardein':'Oradea',
+ 'nagyvarad':'Oradea',
+ 'kronstadt':'Brașov',
+ 'hermannstadt':'Sibiu',
+ 'temeswar':'Timișoara',
+ 'temeschwar':'Timișoara',
+ 'jassy':'Iași',
+ 'constanza':'Constanța'
+});
 const normalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
  .toLowerCase().replace(/[\s_-]+/g,' ').trim();
+const romanianAirportLocality=raw=>{
+ const n=normalize(raw);
+ if(!/\b(?:aeroport\w*|airport|henri coanda|avram iancu|traian vuia|aurel vlaicu|mihail kogalniceanu|stefan cel mare|george enescu)\b/.test(n))return '';
+ if(/\b(?:henri coanda|otopeni|aurel vlaicu|baneasa|otp|bbu|bucuresti|bucharest)\b/.test(n))return 'București';
+ if(/\b(?:avram iancu|cluj|clj)\b/.test(n))return 'Cluj-Napoca';
+ if(/\b(?:oradea|omr)\b/.test(n))return 'Oradea';
+ if(/\b(?:traian vuia|timisoara|tsr)\b/.test(n))return 'Timișoara';
+ if(/\b(?:iasi|ias)\b/.test(n))return 'Iași';
+ if(/\b(?:sibiu|sbz)\b/.test(n))return 'Sibiu';
+ if(/\b(?:brasov|ghimbav|ghv)\b/.test(n))return 'Brașov';
+ if(/\b(?:maramures|tautii|baia mare|bay)\b/.test(n))return 'Baia Mare';
+ if(/\b(?:stefan cel mare|suceava|suj)\b/.test(n))return 'Suceava';
+ if(/\b(?:george enescu|bacau|bcm)\b/.test(n))return 'Bacău';
+ if(/\b(?:craiova|cra)\b/.test(n))return 'Craiova';
+ if(/\b(?:transilvania|targu mures|tirgu mures|tgm)\b/.test(n))return 'Târgu Mureș';
+ if(/\b(?:mihail kogalniceanu|constanta|cnd)\b/.test(n))return 'Constanța';
+ if(/\b(?:satu mare|smj)\b/.test(n))return 'Satu Mare';
+ if(/\b(?:arad|arw)\b/.test(n))return 'Arad';
+ if(/\b(?:tulcea|delta dunarii|tce)\b/.test(n))return 'Tulcea';
+ return '';
+};
+const mapRoExonym=value=>{
+ const trimmed=String(value||'').replace(/^\d{5,6}\s+/,'').replace(/\s+\d{5,6}$/,'').trim();
+ if(!trimmed)return '';
+ const airportCity=romanianAirportLocality(trimmed);
+ if(airportCity)return airportCity;
+ const n=normalize(trimmed);
+ if(/^sector(?:ul)?\s*[1-6]$/.test(n))return 'București';
+ if(RO_EXONYM_MAP[n])return RO_EXONYM_MAP[n];
+ return trimmed;
+};
+const isRoAdminSuffixPart=part=>{
+ const n=normalize(part).replace(/^ro\s+/,'');
+ if(!n)return true;
+ if(RO_COUNTY_CODES.has(n))return true;
+ if(/^(?:jud(?:etul|\.)?|county|region|regiunea)\b/.test(n))return true;
+ if(/\b(?:county|judetul)\b$/.test(n))return true;
+ if(/^(?:zona metropolitana|metropolitan area)\b/.test(n)||/\bmetropolitan area$/.test(n))return true;
+ return false;
+};
+export function canonicalizeRomanianCityName(raw){
+ const cleaned=cleanTown(raw);
+ if(!cleaned)return '';
+ const airportCity=romanianAirportLocality(cleaned);
+ if(airportCity)return airportCity;
+ const rawParts=cleaned.split(',').map(s=>s.trim()).filter(Boolean);
+ while(rawParts.length>=2&&/^rom[aâ]nia$/i.test(normalize(rawParts.at(-1))))rawParts.pop();
+ while(rawParts.length>=2&&isRoAdminSuffixPart(rawParts.at(-1)))rawParts.pop();
+ for(let i=rawParts.length-1;i>=0;i--){
+  const candidate=mapRoExonym(rawParts[i]);
+  const cn=normalize(candidate);
+  if(ROMANIA_CITIES.has(cn))return candidate;
+ }
+ const last=mapRoExonym(rawParts.at(-1)||cleaned);
+ return last||cleaned;
+}
 const cleanTown=v=>String(v||'')
  // Only the first sentence can be part of a locality. Following requests
  // like ". Prezintă-mi toate variantele" are instructions, not station names.
@@ -32,6 +112,25 @@ const cleanTown=v=>String(v||'')
  .replace(/\s+(?:pe\s+|la\s+data\s+de\s+)?\d{1,2}\s+(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?:\s+\d{4})?(?:\s+la\s+ora\s+\d{1,2}(?::\d{2})?)?$/iu,'')
  .replace(/\s+(?:cu\s+(?:trenul|autocarul|autobuzul)|pentru\s+\d+\s+(?:persoane|adulți|adulti)|la\s+ora\s+\d{1,2}(?::\d{2})?)$/iu,'')
  .trim().slice(0,100);
+const extractRoLocality=(raw,structuredCity='')=>{
+ const cleaned=cleanTown(raw);
+ const sc=mapRoExonym(cleanTown(structuredCity));
+ const cleanedCanon=canonicalizeRomanianCityName(cleaned);
+ if(sc&&(!cleaned||normalize(cleaned).includes(normalize(sc))||normalize(cleanedCanon)===normalize(sc)))return sc;
+ if(!cleaned.includes(','))return mapRoExonym(cleaned);
+ const origParts=cleaned.split(',').map(s=>s.trim()).filter(Boolean);
+ const parts=[...origParts];
+ if(parts.length>=2&&/^rom[aâ]nia$/i.test(parts.at(-1)))parts.pop();
+ while(parts.length>=2&&isRoAdminSuffixPart(parts.at(-1)))parts.pop();
+ if(origParts.length===2&&parts.length===1&&/^rom[aâ]nia$/i.test(origParts[1])){
+  const single=mapRoExonym(parts[0]);
+  return single!==parts[0]?single:cleaned;
+ }
+ const tail=mapRoExonym(parts.at(-1)||cleaned);
+ if(parts.length>=2&&!/^(?:jud(?:ețul|etul|\.)?|municipiul)\b/iu.test(tail)&&tail.length>=2)return tail;
+ if(parts.length===1&&origParts.length>=3&&tail.length>=2)return tail;
+ return cleanedCanon||cleaned;
+};
 const isRoGPS=pt=>Number.isFinite(Number(pt?.latitude))&&Number.isFinite(Number(pt?.longitude))
  && Number(pt.latitude)>=43.55&&Number(pt.latitude)<=48.35
  && Number(pt.longitude)>=20.15&&Number(pt.longitude)<=29.95;
@@ -87,11 +186,20 @@ export function isUnverifiedClosedCorridorRail(journey,date=''){
  const oradea=s=>/\boradea\b/.test(s),cluj=s=>/\bcluj(?: napoca)?\b/.test(s);
  return oradea(a)&&cluj(b)||cluj(a)&&oradea(b);
 }
+const BUCHAREST_LOCAL_CLOCK_FMT=new Intl.DateTimeFormat('ro-RO',{
+ timeZone:'Europe/Bucharest',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'
+});
+const BUCHAREST_OFFSET_FMT=new Intl.DateTimeFormat('en-GB',{
+ timeZone:'Europe/Bucharest',timeZoneName:'shortOffset'
+});
+const BUCHAREST_DATE_FMT=new Intl.DateTimeFormat('en-GB',{
+ timeZone:'Europe/Bucharest',year:'numeric',month:'2-digit',day:'2-digit'
+});
+const bucharestOffsetCache=new Map();
+
 function localClock(iso){
  const date=new Date(iso);
- return Number.isFinite(date.getTime())
-  ?date.toLocaleString('ro-RO',{timeZone:'Europe/Bucharest',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})
-  :'';
+ return Number.isFinite(date.getTime())?BUCHAREST_LOCAL_CLOCK_FMT.format(date):'';
 }
 export function romanianNationalQuery(message,opts={}){
  const text=String(message||'');
@@ -108,13 +216,14 @@ export function romanianNationalQuery(message,opts={}){
  if(explicitCar)return null;
  const naturalIntercity=/\b(?:vreau sa ajung|cum (?:pot sa |pot )?ajung|ce variante (?:am|exista)|cum (?:pot sa )?merg|cum ma deplasez|cum pot calatori)\b/.test(normalized);
  const matched=text.match(/(?:^|\s)(?:din|de\s+la)\s+(.+?)\s+(?:p[aâ]n[aă]\s+la|către|catre|spre|la)\s+(.+?)(?:[?!]|$)/iu);
- const origin=matched?cleanTown(matched[1]):cleanTown(opts.origin?.city||opts.origin?.label||'');
- const destination=matched?cleanTown(matched[2]):cleanTown(opts.destination?.city||opts.destination?.label||opts.transit_query||'');
+ const origin=matched?extractRoLocality(matched[1],opts.origin?.city):extractRoLocality(opts.origin?.city||opts.origin?.label||'',opts.origin?.city);
+ const destination=matched?extractRoLocality(matched[2],opts.destination?.city):extractRoLocality(opts.destination?.city||opts.destination?.label||opts.transit_query||'',opts.destination?.city);
  if(!matched&&!destination&&opts.mixed_journey!==true&&opts.travel_mode!=='transit'&&!naturalIntercity&&!/\b(?:traseu\w*|ruta|rute|itinerar\w*|plecare|sosire|mersul\s+trenurilor|spre|pana\s+la|catre)\b/.test(normalized))return null;
  const explicitRomania=/\b(?:romania|romaniei|romanesti|romanian)\b/.test(normalized)
     ||String(opts.origin?.country_code||'').toUpperCase()==='RO'
     ||String(opts.destination?.country_code||'').toUpperCase()==='RO';
- const majorPair=ROMANIA_CITIES.has(normalize(origin))&&ROMANIA_CITIES.has(normalize(destination));
+ const majorPair=ROMANIA_CITIES.has(normalize(canonicalizeRomanianCityName(origin)))&&
+  ROMANIA_CITIES.has(normalize(canonicalizeRomanianCityName(destination)));
  // A named two-town journey is transport intent even before the passenger
  // selects train/coach. Do not turn a valid intercity route into a POI lookup.
  if(!explicitTransit&&!(naturalIntercity&&majorPair))return null;
@@ -168,13 +277,16 @@ export function romanianHistoryJourney(history,selectedDestination=''){
 // responses can contain full legs OR flat rail/bus records with HH:mm times.
 // Accept only explicitly sourced modes, stops and times; never fabricate a trip.
 function bucharestOffset(date){
- const base=new Date(date+'T12:00:00Z');
+ const key=String(date||'');
+ if(bucharestOffsetCache.has(key))return bucharestOffsetCache.get(key);
+ const base=new Date(key+'T12:00:00Z');
  if(!Number.isFinite(base.getTime()))return null;
- const name=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Bucharest',timeZoneName:'shortOffset'})
-  .formatToParts(base).find(p=>p.type==='timeZoneName')?.value||'';
+ const name=BUCHAREST_OFFSET_FMT.formatToParts(base).find(p=>p.type==='timeZoneName')?.value||'';
  const m=name.match(/^GMT([+-])(\d{1,2})(?::(\d{2}))?$/);
- if(!m)return name==='GMT'?0:null;
- return (m[1]==='-'?-1:1)*(Number(m[2])*60+Number(m[3]||0));
+ const val=!m?(name==='GMT'?0:null):(m[1]==='-'?-1:1)*(Number(m[2])*60+Number(m[3]||0));
+ if(bucharestOffsetCache.size>=64)bucharestOffsetCache.delete(bucharestOffsetCache.keys().next().value);
+ bucharestOffsetCache.set(key,val);
+ return val;
 }
 function providerTimestamp(value,date,previous=null){
  if(value&&typeof value==='object'){
@@ -309,13 +421,20 @@ function biloLegFields(seg,item,rootMode,date){
   seg.transport_type,seg.category,seg.transport?.mode,seg.transport?.type,
   seg.service?.type,seg.service?.category,item.mode,item.transport_mode,
   item.transport_type,rootMode];
+ const replacementHints=[seg.mode,seg.transport_mode,seg.transport_type,
+  seg.replacement_type,seg.replacement_reason,seg.service?.category,
+  seg.service?.type,seg.service?.name,seg.train_type,seg.service_type,
+  seg.vehicle?.description,seg.description,seg.notes,seg.note,seg.warnings,
+  seg.warning,seg.alerts,seg.alert,seg.remarks,seg.remark,seg.info,
+  item.notes,item.note,item.warnings,item.warning,item.description,item.remarks]
+  .flatMap(v=>Array.isArray(v)?v:[v]);
+ const rawTrainNo=normalize(seg.train_number||seg.trainNumber||seg.train?.number||
+  seg.line||seg.lineName||seg.service?.number||item.train_number||'');
  const replacement=seg.rail_replacement===true||seg.railReplacement===true||
   seg.replacement_bus===true||seg.replacementBus===true||
   seg.is_replacement_bus===true||seg.isRailReplacement===true||
-  [seg.mode,seg.transport_mode,seg.transport_type,
-   seg.replacement_type,seg.replacement_reason,seg.service?.category,
-   seg.service?.type,seg.vehicle?.description,seg.description]
-   .some(v=>/\b(?:rail|train|tren|feroviar).*(?:replacement|inlocui|substitu)|(?:replacement|inlocui|substitu).*(?:rail|train|tren|feroviar)/.test(normalize(v)));
+  /^(?:ir|r|re|r\s+e)\s+a\s*\d+\b/.test(rawTrainNo)||
+  replacementHints.some(v=>/\b(?:rail|train|tren|feroviar).*(?:replacement|inlocui|substitu)|(?:replacement|inlocui|substitu).*(?:rail|train|tren|feroviar|auto|autobuz|autocar)|\b(?:transbordare\s+auto|(?:autobuz|autocar|mijloc\s+auto|serviciu\s+auto)\s+(?:de\s+)?(?:inlocui|substitu|transbordare|cfr))\b/.test(normalize(v)));
  let mode=physical.map(normalizeMode).find(Boolean)||
    category.map(normalizeMode).find(Boolean)||'';
  if(replacement&&(!mode||mode==='train'))mode='coach';
@@ -378,9 +497,79 @@ const biloSourceStopReference=value=>{
  return {id:code,source:'Bilo provider-local stop reference',
   ...(positioned?{latitude,longitude}:{})};
 };
+function biloCanonicalMode(mode,railReplacement=false){
+ const m=String(mode||'').toLowerCase();
+ const base=['train','rail'].includes(m)?'rail':
+  ['coach','bus','minibus','trolleybus'].includes(m)?'road':m;
+ return railReplacement?base+':rr':base;
+}
+function biloCanonicalEndpoint(rawName,locality=''){
+ const raw=String(rawName||'').trim();
+ const parts=raw.split(/\s*[·•]\s*/).map(s=>s.trim()).filter(Boolean);
+ const city=normalize(locality||(parts.length>=2?parts[0]:''));
+ let stop=normalize(parts.length>=2?parts.slice(1).join(' '):raw);
+ if(city&&stop.startsWith(city+' '))stop=stop.slice(city.length+1).trim();
+ const bare=Boolean(city)&&stop===city;
+ return {city:city||(bare?stop:''),stop:bare?'':stop,rawLen:raw.length};
+}
+function biloStopsEquivalent(aName,aLoc,bName,bLoc){
+ const a=biloCanonicalEndpoint(aName,aLoc),b=biloCanonicalEndpoint(bName,bLoc);
+ if(a.city&&b.city&&a.city!==b.city)return false;
+ if(a.stop&&b.stop)return a.stop===b.stop;
+ return Boolean(a.city||b.city)&&(a.city===b.city||a.city===b.stop||b.city===a.stop);
+}
+export function mergeOrAppendBiloJourney(list,candidate){
+ if(!candidate||!Array.isArray(candidate.legs)||!candidate.legs.length)return list;
+ const matchIdx=list.findIndex(existing=>{
+  if(!Array.isArray(existing?.legs)||existing.legs.length!==candidate.legs.length)return false;
+  return existing.legs.every((eLeg,i)=>{
+   const cLeg=candidate.legs[i];
+   if(biloCanonicalMode(eLeg.mode,eLeg.railReplacement)!==biloCanonicalMode(cLeg.mode,cLeg.railReplacement))return false;
+   const depDiff=Math.abs(Date.parse(eLeg.departureTime)-Date.parse(cLeg.departureTime));
+   const arrDiff=Math.abs(Date.parse(eLeg.arrivalTime)-Date.parse(cLeg.arrivalTime));
+   if(!Number.isFinite(depDiff)||!Number.isFinite(arrDiff)||depDiff>60000||arrDiff>60000)return false;
+   if(!biloStopsEquivalent(eLeg.from,eLeg.fromLocality,cLeg.from,cLeg.fromLocality))return false;
+   if(!biloStopsEquivalent(eLeg.to,eLeg.toLocality,cLeg.to,cLeg.toLocality))return false;
+   const opE=normalize(eLeg.operator||''),opC=normalize(cLeg.operator||'');
+   if(opE&&opC&&opE!==opC)return false;
+   const lnE=normalize((eLeg.lineNames||[])[0]||''),lnC=normalize((cLeg.lineNames||[])[0]||'');
+   if(lnE&&lnC&&lnE!==lnC)return false;
+   return true;
+  });
+ });
+ if(matchIdx<0){list.push(candidate);return list;}
+ const prev=list[matchIdx];
+ const mergedLegs=prev.legs.map((eLeg,i)=>{
+  const cLeg=candidate.legs[i];
+  const richerFrom=biloCanonicalEndpoint(cLeg.from,cLeg.fromLocality).stop&&
+   (!biloCanonicalEndpoint(eLeg.from,eLeg.fromLocality).stop||String(cLeg.from||'').length>String(eLeg.from||'').length);
+  const richerTo=biloCanonicalEndpoint(cLeg.to,cLeg.toLocality).stop&&
+   (!biloCanonicalEndpoint(eLeg.to,eLeg.toLocality).stop||String(cLeg.to||'').length>String(eLeg.to||'').length);
+  return {
+   ...eLeg,
+   from:richerFrom?cLeg.from:eLeg.from,
+   to:richerTo?cLeg.to:eLeg.to,
+   ...(cLeg.fromLocality&&!eLeg.fromLocality?{fromLocality:cLeg.fromLocality}:{}),
+   ...(cLeg.toLocality&&!eLeg.toLocality?{toLocality:cLeg.toLocality}:{}),
+   ...(cLeg.fromSourceStopRef&&!eLeg.fromSourceStopRef?{fromSourceStopRef:cLeg.fromSourceStopRef}:{}),
+   ...(cLeg.toSourceStopRef&&!eLeg.toSourceStopRef?{toSourceStopRef:cLeg.toSourceStopRef}:{}),
+   operator:eLeg.operator||cLeg.operator||'',
+   lineNames:(eLeg.lineNames?.length?eLeg.lineNames:cLeg.lineNames)||[],
+   bookingUrl:eLeg.bookingUrl||cLeg.bookingUrl,
+   operatorUrl:eLeg.operatorUrl||cLeg.operatorUrl,
+   ...(eLeg.railReplacement||cLeg.railReplacement?{railReplacement:true}:{})
+  };
+ });
+ list[matchIdx]={
+  ...prev,
+  legs:mergedLegs,
+  fareLocal:prev.fareLocal||candidate.fareLocal||null
+ };
+ return list;
+}
 export function normalizeBiloTrips(payload,limit=5,date=''){
  const {items,mode:rootMode}=biloRecords(payload);
- const seen=new Set(),out=[];
+ const out=[];
  for(const item of items.slice(0,100)){
   if(out.length>=Math.min(20,Math.max(1,limit)))break;
   if(!item||typeof item!=='object')continue;
@@ -402,7 +591,7 @@ export function normalizeBiloTrips(payload,limit=5,date=''){
      seg.service?.operator||record.operator||'';
    const fromStopRef=biloSourceStopReference(seg.from||seg.origin||seg.departureStation||seg.departure_station);
    const toStopRef=biloSourceStopReference(seg.to||seg.destination||seg.arrivalStation||seg.arrival_station);
-   legs.push({mode:fields.mode,from:fields.from,to:fields.to,
+   legs.push({mode:fields.mode,from:fields.from,to:fields.to,bookingUrl:transportTicketUrl(seg.bookingUrl||seg.booking_url),operatorUrl:transportTicketUrl(seg.operatorUrl),
      ...(fromStopRef?{fromSourceStopRef:fromStopRef}:{}),
      ...(toStopRef?{toSourceStopRef:toStopRef}:{}),
      ...(fields.railReplacement?{railReplacement:true}:{}),
@@ -413,14 +602,19 @@ export function normalizeBiloTrips(payload,limit=5,date=''){
      operator:String(typeof operator==='object'?operator.name||'':operator).slice(0,100)});
   }
   if(!legs.length)continue;
-  if(isUnverifiedClosedCorridorRail({legs},date))continue;
   const start=legs[0].departureTime,end=legs[legs.length-1].arrivalTime;
   const durationMinutes=Math.round((Date.parse(end)-Date.parse(start))/60000);
   if(durationMinutes<1||durationMinutes>48*60)continue;
-  const id=legs.map(x=>[x.from,x.to,x.departureTime,x.mode].join('|')).join(',');
-  if(seen.has(id))continue;
-  seen.add(id);
-  out.push({startDateTime:start,arrivalDateTime:end,durationMinutes,legs,
+  if(isUnverifiedClosedCorridorRail({legs},date)){
+   const opNorm=normalize(legs[0]?.operator||'');
+   const knownRailReplacementOp=/\b(?:cfr|sntfc|interregional|transferoviar|astra\s+trans|regio\s+calatori)\b/.test(opNorm);
+   if(knownRailReplacementOp&&durationMinutes>=90&&durationMinutes<=360){
+    legs[0]={...legs[0],mode:'coach',railReplacement:true};
+   }else{
+    continue;
+   }
+  }
+  mergeOrAppendBiloJourney(out,{startDateTime:start,arrivalDateTime:end,durationMinutes,legs,
     time_zone:'Europe/Bucharest',fareLocal:biloFare(record)||biloFare(item),
     scheduled:true,real_time:false,source:'Bilo: operator schedule'});
  }
@@ -481,13 +675,28 @@ async function officialBiloBusJourneys(query,date,limit,fetchImpl){
  }catch(e){return {status:e?.name==='TimeoutError'?'timeout':'network_error',
    journeys:[],records:0};}
 }
+const biloSearchCache=new Map();
+const biloDetailCache=new Map();
+const biloInflight=new Map();
+
 export async function planRomanianNationalJourney(env,query,opts={}){
  const key=String(env?.BILO_API_KEY||'').trim();
  if(!query?.origin||!query?.destination)return {status:'origin_or_destination_required',journeys:[]};
  if(!key)return {status:'not_configured',journeys:[]};
  const date=opts.date;
  if(!isDate(date))return {status:'date_invalid',journeys:[]};
+ const canonicalOrigin=canonicalizeRomanianCityName(query.origin)||query.origin;
+ const canonicalDestination=canonicalizeRomanianCityName(query.destination)||query.destination;
+ const normalizedQuery={...query,origin:canonicalOrigin,destination:canonicalDestination};
  const limit=Math.min(20,Math.max(1,Number(opts.limit)||10));
+ const useProdCache=!opts.fetchImpl;
+ const cacheKey=useProdCache?[normalize(canonicalOrigin),normalize(canonicalDestination),date,opts.vehicle||'all',limit].join('|'):'';
+ if(useProdCache){
+  const hit=biloSearchCache.get(cacheKey);
+  if(hit&&hit.until>Date.now())return hit.value;
+  if(biloInflight.has(cacheKey))return biloInflight.get(cacheKey);
+ }
+ const runSearch=async()=>{
  const url='https://mcp.bilo.ro/api/v1/search';
  const requestId=opts.idempotencyKey||crypto.randomUUID();
  const fetchImpl=opts.fetchImpl||fetch;
@@ -498,7 +707,7 @@ export async function planRomanianNationalJourney(env,query,opts={}){
   const response=await fetchImpl(url,{
    method:'POST',
    headers:{...headers,'Idempotency-Key':requestId},
-   body:JSON.stringify({origin:query.origin,destination:query.destination,date,
+   body:JSON.stringify({origin:normalizedQuery.origin,destination:normalizedQuery.destination,date,
     mode:'all',limit}),
    signal:AbortSignal.timeout(9500)
   });
@@ -509,18 +718,20 @@ export async function planRomanianNationalJourney(env,query,opts={}){
   const payload=await response.json();
   const diagnosis=inspectBiloSearchResponse(payload);
   const {items,mode:rootMode}=biloRecords(payload);
-  // Enrich every returned record with a documented tripId, even when other
-  // search records are already usable. Previously the first parseable record
-  // caused all remaining details to be skipped.
+  const maxDetail=useProdCache?Math.min(limit,6):Math.min(limit,12);
   const candidates=[];
   const seenIds=new Set();
   for(const record of items){
    const id=biloTripId(record);
    if(!id||seenIds.has(id))continue;
    seenIds.add(id);candidates.push({id,record});
-   if(candidates.length>=Math.min(limit,8))break;
+   if(candidates.length>=maxDetail)break;
   }
-  const fetched=await Promise.all(candidates.map(async candidate=>{
+  const fetchDetailRecord=async candidate=>{
+   if(useProdCache){
+    const dHit=biloDetailCache.get(candidate.id+'|'+date);
+    if(dHit&&dHit.until>Date.now())return {id:candidate.id,trip:dHit.trip};
+   }
    try{
     const detailResponse=await fetchImpl('https://mcp.bilo.ro/api/v1/trip-details',{
      method:'POST',headers,body:JSON.stringify({tripId:candidate.id}),
@@ -532,34 +743,68 @@ export async function planRomanianNationalJourney(env,query,opts={}){
     if(!detailed.length)return null;
     const trip=detailed[0];
     if(!trip.fareLocal)trip.fareLocal=biloFare(candidate.record);
+    if(useProdCache){
+     if(biloDetailCache.size>=256)biloDetailCache.delete(biloDetailCache.keys().next().value);
+     biloDetailCache.set(candidate.id+'|'+date,{trip,until:Date.now()+1800000});
+    }
     return {id:candidate.id,trip};
    }catch{return null;}
-  }));
+  };
+  const fetched=await Promise.all(candidates.map(fetchDetailRecord));
   const details=new Map(fetched.filter(Boolean).map(x=>[x.id,x.trip]));
-  const completed=[],seenJourneys=new Set();
+  const completed=[];
   for(const record of items){
    const id=biloTripId(record);
    const trip=details.get(id)||normalizeBiloTrips({mode:rootMode,results:[record]},1,date)[0];
    if(!trip)continue;
-   const key=trip.legs.map(l=>[l.mode,l.from,l.to,l.departureTime].join('|')).join(';');
-   if(seenJourneys.has(key))continue;
-   seenJourneys.add(key);completed.push(trip);
+   mergeOrAppendBiloJourney(completed,trip);
   }
   // Rail replacement buses and independent long-distance coaches are
   // different services. Even if the all-mode response returned a CFR bus,
   // independently search the documented mode=bus API for private operators.
-  const closedOrigin=normalize(query.origin),closedDestination=normalize(query.destination);
+  const closedOrigin=normalize(normalizedQuery.origin),closedDestination=normalize(normalizedQuery.destination);
   const closedCorridor=date>='2024-01-08'&&date<='2026-12-12'&&
    ((closedOrigin==='oradea'&&['cluj','cluj napoca'].includes(closedDestination))||
     (closedDestination==='oradea'&&['cluj','cluj napoca'].includes(closedOrigin)));
   const includeRoad=opts.vehicle!=='rail'||closedCorridor;
   const checkOfficial=includeRoad&&(opts.tryOfficialBusSearch===true||
    (!opts.fetchImpl&&opts.tryOfficialBusSearch!==false));
-  const busLookup=checkOfficial?await officialBiloBusJourneys(query,date,limit,fetchImpl)
+  const busLookup=checkOfficial?await officialBiloBusJourneys(normalizedQuery,date,limit,fetchImpl)
     :{status:'not_checked',journeys:[],records:0};
   for(const coach of busLookup.journeys){
-   const key=coach.legs.map(l=>[l.mode,l.from,l.to,l.departureTime].join('|')).join(';');
-   if(!seenJourneys.has(key)){seenJourneys.add(key);completed.push(coach);}
+   mergeOrAppendBiloJourney(completed,coach);
+  }
+  const roadCountSoFar=completed.filter(t=>(t.legs||[]).some(l=>['coach','bus','minibus'].includes(String(l.mode||'').toLowerCase()))).length;
+  const checkKeyedBus=includeRoad&&(opts.tryKeyedBusSearch===true||
+   (!opts.fetchImpl&&opts.tryKeyedBusSearch!==false&&(closedCorridor||roadCountSoFar<2)));
+  if(checkKeyedBus){
+   try{
+    const busRes=await fetchImpl(url,{
+     method:'POST',
+     headers:{...headers,'Idempotency-Key':crypto.randomUUID()},
+     body:JSON.stringify({origin:normalizedQuery.origin,destination:normalizedQuery.destination,date,
+      mode:'bus',limit:Math.min(16,Math.max(limit,10))}),
+     signal:AbortSignal.timeout(7000)
+    });
+    if(busRes.ok){
+     const busPayload=await busRes.json();
+     const {items:busItems,mode:busRoot}=biloRecords(busPayload);
+     const busCands=[];
+     for(const rec of busItems){
+      const id=biloTripId(rec);
+      if(!id||seenIds.has(id))continue;
+      seenIds.add(id);busCands.push({id,record:rec});
+      if(busCands.length>=(useProdCache?3:6))break;
+     }
+     const busFetched=busCands.length?await Promise.all(busCands.map(fetchDetailRecord)):[];
+     const busDetails=new Map(busFetched.filter(Boolean).map(x=>[x.id,x.trip]));
+     for(const rec of busItems){
+      const id=biloTripId(rec);
+      const trip=busDetails.get(id)||details.get(id)||normalizeBiloTrips({mode:busRoot||'bus',results:[rec]},1,date)[0];
+      if(trip)mergeOrAppendBiloJourney(completed,trip);
+     }
+    }
+   }catch{}
   }
   if(completed.length){
    // Safe aggregate statistics help distinguish missing provider coverage
@@ -583,6 +828,17 @@ export async function planRomanianNationalJourney(env,query,opts={}){
     ?(candidates.length?'trip_details_not_usable':biloParseHint(payload,date)):null,
    detail_requests:candidates.length,detail_successes:details.size,journeys:[]};
  }catch(e){return {status:e?.name==='TimeoutError'?'timeout':'provider_network_error',journeys:[]};}
+ };
+ if(!useProdCache)return runSearch();
+ const p=runSearch().then(res=>{
+  if(res?.status==='ok'&&res.journeys?.length){
+   if(biloSearchCache.size>=64)biloSearchCache.delete(biloSearchCache.keys().next().value);
+   biloSearchCache.set(cacheKey,{value:res,until:Date.now()+300000});
+  }
+  return res;
+ }).finally(()=>biloInflight.delete(cacheKey));
+ biloInflight.set(cacheKey,p);
+ return p;
 }
 export async function reverseRomanianOriginCity(env,pt,fetchImpl=fetch){
  if(!isRoGPS(pt)||!env?.GEOAPIFY_API_KEY)return '';
@@ -601,7 +857,7 @@ export async function reverseRomanianOriginCity(env,pt,fetchImpl=fetch){
 export function bucharestTravelDate(value,now=new Date()){
  const timestamp=value?new Date(value):now;
  const dt=Number.isFinite(timestamp.getTime())?timestamp:now;
- const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Bucharest',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(dt);
+ const parts=BUCHAREST_DATE_FMT.formatToParts(dt);
  const fields=Object.fromEntries(parts.map(p=>[p.type,p.value]));
  return fields.year+'-'+fields.month+'-'+fields.day;
 }
@@ -638,6 +894,7 @@ export function romanianDepartureDate(message,selectedAt='',now=new Date()){
  return new Date(Date.parse(base+'T12:00:00Z')+increment*86400000).toISOString().slice(0,10);
 }
 export function romanianJourneySummary(journeys,origin,destination,language='ro'){
+ if(!Array.isArray(journeys)||!journeys.length)return '';
  const english=language==='en',clock=localClock;
  const duration=minutes=>{
   const hours=Math.floor(minutes/60),mins=Math.round(minutes%60);
@@ -645,13 +902,17 @@ export function romanianJourneySummary(journeys,origin,destination,language='ro'
  };
  const modeName=mode=>{
   const m=String(mode||'').toLowerCase();
+  if(m==='walking'||m==='walk'||m==='foot'||m==='pedestrian')return english?'Walk':'Mers pe jos';
   if(m==='train'||m==='rail')return english?'Train':'Tren';
   if(m==='coach')return english?'Coach':'Autocar';
   if(m==='bus'||m==='minibus')return english?'Bus':'Autobuz';
+  if(m==='tram')return english?'Tram':'Tramvai';
+  if(m==='trolleybus')return english?'Trolleybus':'Troleibuz';
   return english?'Public transport':'Transport public';
  };
  const lines=journeys.slice(0,8).map((j,i)=>{
-  const legs=j.legs.filter(l=>l.mode!=='walking');
+  const allLegs=Array.isArray(j?.legs)?j.legs:[];
+  const legs=allLegs.filter(l=>!/^(?:walking|walk|foot|pedestrian)$/i.test(String(l?.mode||'')));
   const kinds=[...new Set(legs.map(l=>modeName(l.mode)))].join(' + ');
   const transfers=Math.max(0,legs.length-1);
   const fare=j.fareLocal?' · '+j.fareLocal.amount.toFixed(2)+' '+j.fareLocal.currency:'';
@@ -660,8 +921,11 @@ export function romanianJourneySummary(journeys,origin,destination,language='ro'
    (transfers?' · '+transfers+(english?' transfers':' schimbări'):'')+fare;
  }).join('\n');
  const first=journeys[0];
- const steps=first.legs.map((l,i)=>(i+1)+'. '+clock(l.departureTime)+' – '+clock(l.arrivalTime)+
-  ' · '+l.from+' → '+l.to+' · '+[modeName(l.mode),...l.lineNames,l.operator].filter(Boolean).join(' ')).join('\n');
+ const steps=(Array.isArray(first?.legs)?first.legs:[]).map((l,i)=>{
+  const lineNames=Array.isArray(l?.lineNames)?l.lineNames:[];
+  return (i+1)+'. '+clock(l.departureTime)+' – '+clock(l.arrivalTime)+
+   ' · '+l.from+' → '+l.to+' · '+[modeName(l.mode),...lineNames,l.operator].filter(Boolean).join(' ');
+ }).join('\n');
  const caution=english
   ?'Scheduled times, not live. Fares and seat availability must be confirmed with the operator.'
   :'Ore programate, nu în timp real. Prețurile și locurile se confirmă la operator.';

@@ -1,6 +1,12 @@
 name: Build myPocket AI Android APK
 on:
   workflow_dispatch:
+    inputs:
+      publish_signed_apk:
+        description: 'Publish this signed branch-test APK as a prerelease with a direct download link (no production deploy)'
+        type: boolean
+        default: false
+        required: false
   pull_request:
     branches: [main]
     paths:
@@ -8,8 +14,11 @@ on:
       - 'tests_one_field_live_request.mjs'
       - 'national_public_transport_ui.mjs'
       - 'tests_transport_departure_entrypoints.mjs'
+      - 'tests_national_transit_back_browser.mjs'
       - 'android/**'
       - 'index.js'
+      - 'route_navigation_ui.mjs'
+      - 'tests_route_navigation*.mjs'
       - 'backend.js'
       - 'communication_ui.mjs'
       - 'communication_live_style.mjs'
@@ -70,6 +79,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -112,12 +123,20 @@ jobs:
           if-no-files-found: error
           retention-days: 7
   signed-branch-preview:
-    # Manual only, never a production deployment or GitHub Release.
+    concurrency:
+      group: pocketai-signed-branch-test
+      cancel-in-progress: false
+    # Manual only; optional prerelease artifact, never a production deployment.
+    permissions:
+      contents: write
     if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
-    runs-on: ubuntu-latest
+    # Playwright 1.56 supports Ubuntu 24.04, not the new ubuntu-latest 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Install application dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -128,14 +147,78 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+      - name: Verify candidate contains latest signed test source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tests_release_provenance.mjs && node scripts/check_latest_test_base.mjs
       - name: Validate and bundle branch snapshot
         run: |
           node --check index.js
           node tests_android_ui_preview.mjs
+          node tests_frontend_boot_syntax.mjs
+          node tests_vehicle_listing_evidence.mjs
+          node tests_pistontraders_vehicle_source.mjs
+          node tests_vehicle_country_scope.mjs
+          node tests_european_listing_discovery.mjs
+          node tests_sourced_commerce_listings.mjs
+          node tests_listing_price_constraint.mjs
+          node tests_property_listing_evidence.mjs
+          node tests_vehicle_crawl_policy.mjs
+          node tests_assistant_file_export.mjs
+          node tests_assistant_listing_cards.mjs
+          node tests_journey_search_refinements.mjs
+          node tests_education_exercise_tutor.mjs
+          node tests_education_review_2026.mjs
+          node tests_education_input_tools.mjs
+          node tests_walking_address_arrival.mjs
+          node tests_transit_full_journey_native.mjs
+          node tests_route_navigation_ui.mjs
+          npm run test:transit-reported-failures
+          npm run test:mixed-orientation
           node tests_divertisment_frontend_presence.mjs
           node tests_education_source_translation.mjs
+          node scripts/build_ui_literal_catalog.mjs --check
+          node tests_translation_engine_current.mjs
           node tests_science_container_translation.mjs
+          node tests_practical_courses.mjs
+          node tests_practical_workshops.mjs
+          node tests_foreign_language_resources.mjs
           node scripts/build_android_ui_preview.mjs
+      - name: Verify compiled mobile walking and handwriting removal before signing
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          # Surface a bounded diagnostic through the Checks API as CI log
+          # downloads are not reachable in the restricted coding workspace.
+          run_checked() {
+            if "$@" > "$RUNNER_TEMP/walking-mobile-gate.log" 2>&1; then
+              cat "$RUNNER_TEMP/walking-mobile-gate.log"
+            else
+              echo "::error::Failed command: $*"
+              head -35 "$RUNNER_TEMP/walking-mobile-gate.log" | sed 's/^/::error::/'
+              tail -20 "$RUNNER_TEMP/walking-mobile-gate.log" | sed 's/^/::error::/'
+              return 1
+            fi
+          }
+          run_checked npm install --no-save --no-package-lock playwright@1.56.1 wrangler@4.168.0 leaflet@1.9.4 @tomickigrzegorz/leaflet-rotate@0.3.0
+          run_checked npx playwright install --with-deps chromium
+          run_checked npx wrangler deploy --config wrangler-frontend.toml --dry-run --outdir .bundle-check/signed-walking
+          run_checked node scripts/check_bundled_browser_names.mjs .bundle-check/signed-walking/index.js
+          export CHROMIUM_PATH="$(node --input-type=module -e "import {chromium} from 'playwright';console.log(chromium.executablePath())")"
+          export POCKET_BUNDLE=./.bundle-check/signed-walking/index.check.mjs
+          run_checked node tests_assistant_language_gate.mjs
+          run_checked node tests_assistant_preflight.mjs
+          run_checked node tests_assistant_table_render.mjs
+          run_checked node tests_assistant_vehicle_export_browser.mjs
+          run_checked node tests_translation_engine.mjs
+          run_checked node tests_translation_engine_browser.mjs
+          run_checked node tests_mixed_indicative_browser.mjs
+          run_checked node tests_mixed_progress_browser.mjs
+          run_checked node tests_transit_walking_parity_browser.mjs
+          run_checked node tests_education_input_browser.mjs
+          run_checked node tests_transit_viewport_browser.mjs
+          run_checked node tests_route_navigation_browser.mjs
+          run_checked node tests_national_transit_back_browser.mjs
       - name: Check permanent keystore and latest published APK
         env:
           GH_TOKEN: ${{ github.token }}
@@ -164,7 +247,15 @@ jobs:
           CODE=$(printf '%s' "$BADGING" | sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p")
           [[ "$CODE" =~ ^[0-9]+$ ]] && test "$CODE" -lt 2100000000
           echo "Reference release: $TAG, versionCode=$CODE"
-          echo "POCKET_VERSION_CODE=$((CODE + 1))" >> "$GITHUB_ENV"
+          # A user can already have a previous signed test installed. Increment
+          # beyond our published test versions too, not just the stable APK.
+          MAX_CODE=$CODE
+          PREVIEW_NOTES=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --jq '.[] | select(.prerelease == true and (.tag_name | startswith("education-test-"))) | .body')
+          while read -r PREVIEW_CODE; do
+            if [[ "$PREVIEW_CODE" =~ ^[0-9]+$ ]] && test "$PREVIEW_CODE" -gt "$MAX_CODE"; then MAX_CODE=$PREVIEW_CODE; fi
+          done < <(printf '%s\n' "$PREVIEW_NOTES" | sed -nE 's/.*(versionCode|APK)[[:space:]]*([0-9]{5,10}).*/\2/p')
+          test "$MAX_CODE" -lt 2100000000
+          echo "POCKET_VERSION_CODE=$((MAX_CODE + 1))" >> "$GITHUB_ENV"
           echo "POCKET_KEY_ALIAS=mypocketai-release" >> "$GITHUB_ENV"
           echo "POCKET_KEYSTORE_PATH=$KEY" >> "$GITHUB_ENV"
       - name: Build permanent-key signed branch APK
@@ -177,7 +268,16 @@ jobs:
           POCKET_FIREBASE_APP_ID: ${{ vars.POCKET_FIREBASE_APP_ID }}
           POCKET_FIREBASE_PROJECT_ID: ${{ vars.POCKET_FIREBASE_PROJECT_ID }}
           POCKET_FIREBASE_SENDER_ID: ${{ vars.POCKET_FIREBASE_SENDER_ID }}
-        run: gradle -p android --no-daemon assembleRelease
+        # Log downloads are unreachable in the coding workspace, so surface the
+        # failure root through bounded ::error:: annotations (cap 10/step).
+        run: |
+          if gradle -p android --no-daemon assembleRelease > "$RUNNER_TEMP/apk-build.log" 2>&1; then
+            echo 'Gradle build succeeded.'
+            exit 0
+          fi
+          grep -E "\.java:[0-9]+: error" "$RUNNER_TEMP/apk-build.log" | head -9 | sed 's/^/::error::/'
+          grep -E "What went wrong|FAILURE:" "$RUNNER_TEMP/apk-build.log" | head -1 | sed 's/^/::error::/'
+          exit 1
       - name: Verify signing certificate, identity, version and snapshots
         run: |
           set -euo pipefail
@@ -194,6 +294,11 @@ jobs:
           grep -F 'assets/tools-ui-preview.html' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/literature/authored/FR/CP.json' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/literature/authored/HU/1.json' "$RUNNER_TEMP/preview-files.txt"
+          for COURSE in finance trades business digital career daily; do
+            grep -F "assets/preview/education/practical/course-v1/$COURSE.json" "$RUNNER_TEMP/preview-files.txt"
+          done
+          grep -F 'assets/preview/education/languages/resources-v1/en-GB.json' "$RUNNER_TEMP/preview-files.txt"
+          grep -F 'assets/preview/education/ui-label-catalog-v1.json' "$RUNNER_TEMP/preview-files.txt"
           test "$(grep -c 'assets/preview/packs/p-.*\.json' "$RUNNER_TEMP/preview-files.txt")" -ge 3496
           cp "$APK" myPocketAI-signed-education-test.apk
           sha256sum myPocketAI-signed-education-test.apk
@@ -203,6 +308,42 @@ jobs:
           path: myPocketAI-signed-education-test.apk
           if-no-files-found: error
           retention-days: 7
+      - name: Create build provenance report
+        run: |
+          set -euo pipefail
+          UI_VERSION=$(sed -n 's/.*version: "\([0-9][0-9.]*\)".*/\1/p' index.js | head -1)
+          test -n "$UI_VERSION"
+          {
+            echo "myPocketAI signed test APK — build provenance"
+            echo "Source commit: $GITHUB_SHA"
+            echo "Branch: $GITHUB_REF_NAME"
+            echo "Previous signed test: $POCKET_PREVIOUS_TEST_TAG ($POCKET_PREVIOUS_TEST_SHA)"
+            echo "Interface version: $UI_VERSION"
+            echo "Android versionCode: $POCKET_VERSION_CODE"
+            echo "Build run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "APK SHA-256: $(sha256sum myPocketAI-signed-education-test.apk | cut -d' ' -f1)"
+            echo "Package and signing certificate were verified against the published stable APK."
+            echo "The build does not deploy or independently verify the live backend."
+            echo "Physical-device behavior and printer compatibility remain unverified."
+          } > myPocketAI-build-info.txt
+      - name: Publish requested signed test APK for direct mobile download
+        # Branch dispatches publish the prerelease directly: the registered
+        # default-branch schema no longer carries the publish input.
+        # The user explicitly requested this signed branch APK for testing.
+        if: ${{ github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release create "education-test-${GITHUB_RUN_ID}" myPocketAI-signed-education-test.apk myPocketAI-build-info.txt \
+            --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "myPocketAI — test interfață (${GITHUB_RUN_ID})" \
+            --notes "Signed branch-test APK from ${GITHUB_SHA}; versionCode ${POCKET_VERSION_CODE}. Includes the reviewed branch UI snapshot and Education assets. The online API remains the currently deployed service; this workflow does not deploy the backend and does not confirm live translation or device behavior. Test prerelease, not the latest production release." > "$RUNNER_TEMP/release-publish.log" 2>&1; then
+            cat "$RUNNER_TEMP/release-publish.log"
+          else
+            tail -10 "$RUNNER_TEMP/release-publish.log" | sed 's/^/::error::/'
+            exit 1
+          fi
+
       - name: Remove temporary key and reference APK
         if: always()
         run: rm -f "$RUNNER_TEMP/pocket-preview-release.jks" "$RUNNER_TEMP/check.csr" "$RUNNER_TEMP/published/myPocketAI-signed-release.apk"
