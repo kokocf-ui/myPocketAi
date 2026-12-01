@@ -8,6 +8,7 @@ import {transitStopCount} from './transit_stop_counts.mjs';
 import {assistantUnderstandRequest} from './assistant_understanding.mjs';
 import {EDUCATION_MOBILE_CONTAINMENT_STYLE} from './education_mobile_containment.mjs';
 import {EDUCATION_STEP_NAV_STYLE,EDUCATION_STEP_NAV_SCRIPT} from './education_step_nav_ui.mjs';
+import {ORGANIZE_STEP_NAV_STYLE,ORGANIZE_STEP_NAV_SCRIPT} from './organize_step_nav_ui.mjs';
 import {practicalValidatePack,practicalLoadPack,practicalCheckpointCorrect,practicalCanSelfReview} from './practical_course_pack_loader.mjs';
 import {PRACTICAL_WORKSHOP_SCRIPT,PRACTICAL_WORKSHOP_STYLE} from './practical_workshop_ui.mjs';
 import {foreignResourceKey,foreignValidateResource,foreignLoadResource} from './foreign_language_resource_loader.mjs';
@@ -6617,7 +6618,7 @@ function tasksToAgenda(item,automatic=false){
 function tasksVoiceStatus(message){
  const status=document.querySelector('.tasks-voice-status');
  if(status)status.textContent=message||'';
- const mic=document.querySelector('.tasks-toolbar .tasks-dictation');
+ const mic=document.querySelector('.tasks-dictation');
  if(mic){mic.setAttribute('aria-pressed',tasksListening?'true':'false');mic.classList.toggle('is-listening',tasksListening)}
 }
 function tasksVoiceStop(){
@@ -27923,6 +27924,7 @@ html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{content:'✕';font-size:24px;line-height:1;font-weight:900}
 html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.route-results-active):not(#pocket-frame-a):not(#pocket-frame-b)>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow-y:auto!important;overscroll-behavior:contain!important}
 ${EDUCATION_STEP_NAV_STYLE}
+${ORGANIZE_STEP_NAV_STYLE}
 </style>
 <script>
 (()=>{
@@ -27955,6 +27957,7 @@ ${EDUCATION_STEP_NAV_STYLE}
 })();
 </script>
 <script>${EDUCATION_STEP_NAV_SCRIPT}</script>
+<script>${ORGANIZE_STEP_NAV_SCRIPT}</script>
 </body>
 </html>`;
 }
