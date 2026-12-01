@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {latestTestRelease,assertReleaseAncestor,checkLatestTestBase,PUBLISHED_BACKEND_FLOOR} from './scripts/check_latest_test_base.mjs';
+import {latestTestRelease,assertReleaseAncestor,checkLatestTestBase,PUBLISHED_BACKEND_FLOOR,REJECTED_TEST_RELEASES} from './scripts/check_latest_test_base.mjs';
 const a='a'.repeat(40),b='b'.repeat(40),c='c'.repeat(40);
 const release=(sha,day,tag)=>({prerelease:true,draft:false,tag_name:tag,body:`Signed branch-test APK from ${sha}; versionCode 12345.`,target_commitish:sha,published_at:day,assets:[{name:'myPocketAI-signed-education-test.apk'}]});
 const rows=[release(a,'2026-01-01','education-test-1'),release(b,'2026-02-01','education-test-2')];
@@ -13,4 +13,9 @@ const paths=[];assert.equal(checkLatestTestBase({repo:'owner/repo',head:c,api:p=
 assert.ok(paths[1].includes(`${b}...${c}`));assert.ok(paths[2].includes(`${PUBLISHED_BACKEND_FLOOR}...${c}`));
 assert.throws(()=>checkLatestTestBase({repo:'owner/repo',head:c,api:p=>p.includes(PUBLISHED_BACKEND_FLOOR)?{status:'behind',behind_by:1}:p.includes('/compare/')?{status:'ahead',behind_by:0}:rows}),/published backend floor/);
 assert.throws(()=>checkLatestTestBase({repo:'owner/repo',head:c,api:p=>{if(p.includes(PUBLISHED_BACKEND_FLOOR))throw Error('API unavailable');return p.includes('/compare/')?{status:'ahead',behind_by:0}:rows}}),/API unavailable/);
+// Rejected redesign test APKs are skipped only on exact tag + source commit.
+const rejTag='education-test-46725814088',rejSha=REJECTED_TEST_RELEASES[rejTag];
+assert.equal(latestTestRelease([...rows,release(rejSha,'2026-12-01',rejTag)]).sha,b,'rejected release skipped');
+assert.equal(latestTestRelease([...rows,release(c,'2026-12-01',rejTag)]).sha,c,'same tag with another source is NOT skipped');
+assert.equal(latestTestRelease([...rows,release(rejSha,'2026-12-01','education-test-99')]).sha,rejSha,'same source with another tag is NOT skipped');
 console.log('PASS release provenance: latest signed test and backend floor, stale/diverged and missing source rejected');

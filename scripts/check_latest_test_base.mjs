@@ -9,8 +9,21 @@ import {appendFileSync} from 'node:fs';
 // live discovery: update it after every later deploy and recheck the remote.
 export const PUBLISHED_BACKEND_FLOOR='4adc1349cb61cf0a79f14ee2f4d2e0135bc3985b';
 
+// Test APKs the user explicitly rejected (2026-12-01): built from the defective
+// global-header redesign line arena/7548acf3 (57f7bf3…e1a8dcc), which the
+// correct line (caa7978e → arena/436a0587) intentionally does not contain.
+// Exact tag + source commit only; any other release is still enforced.
+export const REJECTED_TEST_RELEASES=Object.freeze({
+ 'education-test-46711869621':'0e18c51da0c53176063a8985d22b5b63c8e6c3b0',
+ 'education-test-46725814088':'e1a8dcc330ad5803c8cbdd4a1a5e89d64fbfc0e6'
+});
+export function isRejectedTestRelease(r){
+ const sha=REJECTED_TEST_RELEASES[r?.tag_name||''];if(!sha)return false;
+ const body=String(r.body||'').match(/Signed branch-test APK from ([a-f0-9]{40})\b/i)?.[1]?.toLowerCase();
+ return body===sha&&(!/^[a-f0-9]{40}$/i.test(r.target_commitish||'')||r.target_commitish.toLowerCase()===sha);
+}
 export function latestTestRelease(releases){
- const eligible=releases.filter(r=>r.prerelease&&!r.draft&&/^education-test-\d+$/.test(r.tag_name||'')&&
+ const eligible=releases.filter(r=>r.prerelease&&!r.draft&&!isRejectedTestRelease(r)&&/^education-test-\d+$/.test(r.tag_name||'')&&
    Array.isArray(r.assets)&&r.assets.some(a=>a.name==='myPocketAI-signed-education-test.apk'));
  eligible.sort((a,b)=>String(b.published_at||b.created_at).localeCompare(String(a.published_at||a.created_at)));
  if(!eligible.length)throw Error('No published signed test APK found; review provenance manually.');
