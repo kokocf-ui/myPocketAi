@@ -26776,7 +26776,60 @@ main.page:has(#view-module.my-documents-active.active){
  font-size:clamp(22px,6vw,31px)!important;
 }
 
+/* Fixed app frame (2026-12-01): the header and the bottom dock never move;
+   every screen works only inside the space between them. --pocket-dock-space
+   is measured at runtime (dock height + its bottom offset + safe area). */
+html,html body{height:100%!important;overflow:hidden!important}
+html body{height:100dvh!important;min-height:0!important;display:flex!important;flex-direction:column!important;padding-bottom:0!important}
+html body>.app-header{position:relative!important;flex:0 0 auto!important}
+html body>main.page{flex:1 1 0%!important;min-height:0!important;overflow-y:auto!important;overflow-x:clip!important;overscroll-behavior:contain!important;box-sizing:border-box!important;margin-bottom:var(--pocket-dock-space,calc(92px + env(safe-area-inset-bottom,0px)))!important;padding-bottom:10px!important;scroll-padding-bottom:10px!important}
+html body>main.page>.view.active{box-sizing:border-box!important;min-height:100%!important}
+/* Assistant: the conversation card fills the whole frame; only messages scroll. */
+html body>main.page>#view-assistant.active{display:flex!important;flex-direction:column!important;height:100%!important;max-height:none!important;min-height:0!important;overflow:hidden!important}
+html body>main.page>#view-assistant.active>*{flex:0 0 auto!important}
+html body>main.page>#view-assistant.active>.section-lead{display:none!important}
+html body>main.page>#view-assistant.active>#sharedChatShell{flex:1 1 0%!important;height:auto!important;max-height:none!important;min-height:150px!important;margin:0!important;display:flex!important;flex-direction:column!important}
+html body>main.page>#view-assistant.active>#sharedChatShell>.messages{flex:1 1 0%!important;min-height:0!important;overflow-y:auto!important}
+html body>main.page>#view-assistant.active>#chatHomePlaceholder{display:none!important}
+/* Assistant actions: New conversation on the left, a compact close (✕) on the right. */
+html body #view-assistant .assistant-actions{grid-template-columns:minmax(0,1fr) auto!important;margin-bottom:8px!important}
+html body #view-assistant .assistant-actions>#newChatBtn{order:0!important;grid-column:1!important}
+html body #view-assistant .assistant-actions>.back-btn{order:1!important;grid-column:2!important;width:58px!important;min-width:58px!important;max-width:58px!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;justify-content:center!important;align-items:center!important}
+html body #view-assistant .assistant-actions>.back-btn::before{content:'✕';font-size:24px;line-height:1;font-weight:900}
+/* Conversations: the saved-history list fills the frame, the clear button stays at the bottom. */
+html body>main.page>#view-conversations.active{display:flex!important;flex-direction:column!important;height:100%!important;min-height:min(100%,300px)!important}
+html body>main.page>#view-conversations.active>*{flex:0 0 auto!important}
+html body>main.page>#view-conversations.active>#historyList{flex:1 1 0%!important;min-height:120px!important;overflow-y:auto!important;overscroll-behavior:contain!important;margin-bottom:10px!important}
+html body>main.page>#view-conversations.active>#clearHistoryBtn{align-self:flex-start!important}
+/* Full-screen navigation hides the dock, so the frame reaches the bottom. */
+html body.pocket-navigation-fullscreen>main.page{margin-bottom:0!important}
 </style>
+<script>
+(()=>{
+ const root=document.documentElement;
+ function pocketMeasureDock(){
+  const dock=document.querySelector('.bottom-nav');
+  let space=0;
+  if(dock){
+   const rect=dock.getBoundingClientRect(),style=getComputedStyle(dock);
+   if(style.display!=='none'&&style.visibility!=='hidden'&&rect.height>0){
+    space=Math.max(0,Math.ceil(window.innerHeight-rect.top));
+   }
+  }
+  const value=space+'px';
+  if(root.style.getPropertyValue('--pocket-dock-space')!==value)root.style.setProperty('--pocket-dock-space',value);
+ }
+ const schedule=()=>requestAnimationFrame(pocketMeasureDock);
+ window.addEventListener('resize',schedule);
+ window.visualViewport?.addEventListener('resize',schedule);
+ window.addEventListener('orientationchange',schedule);
+ window.addEventListener('load',schedule);
+ const dock=document.querySelector('.bottom-nav');
+ if(dock&&'ResizeObserver' in window)new ResizeObserver(schedule).observe(dock);
+ if('MutationObserver' in window)new MutationObserver(schedule).observe(document.body,{attributes:true,attributeFilter:['class','style']});
+ pocketMeasureDock();
+})();
+</script>
 </body>
 </html>`;
 }
