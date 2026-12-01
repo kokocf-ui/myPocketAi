@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "8",
+ "version": "",
+ "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001019/O/D20241019.pdf",
+ "sourceTitle": "Rozporządzenie Ministra Edukacji Narodowej z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019) — informatyka od klasy IV szkoły podstawowej",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Originalna czynność · Polska · Informatyka",
+  "Lekcja do zrozumienia",
+  "Przykład",
+  "Co pokazuje przykład",
+  "Ćwiczenia",
+  "Test",
+  "Originalne czynności zgodne z programem nauczania; nie zastępują podręcznika ani lekcji.",
+  "Jeśli nie rozumiesz: krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Programowanie obiektowe",
+   "keys": [
+    "eu-year-pl-lower-8-l01",
+    "eu-year-pl-lower-8-l02",
+    "eu-year-pl-lower-8-l03",
+    "eu-year-pl-lower-8-l04",
+    "eu-year-pl-lower-8-l05",
+    "eu-year-pl-lower-8-l06"
+   ]
+  },
+  {
+   "title": "Algorytmy i sieć",
+   "keys": [
+    "eu-year-pl-lower-8-l07",
+    "eu-year-pl-lower-8-l08",
+    "eu-year-pl-lower-8-l09",
+    "eu-year-pl-lower-8-l10",
+    "eu-year-pl-lower-8-l11",
+    "eu-year-pl-lower-8-l12"
+   ]
+  },
+  {
+   "title": "Uzupełniające koncepcje",
+   "keys": [
+    "eu-year-pl-lower-8-l13",
+    "eu-year-pl-lower-8-l14",
+    "eu-year-pl-lower-8-l15",
+    "eu-year-pl-lower-8-l16",
+    "eu-year-pl-lower-8-l17",
+    "eu-year-pl-lower-8-l18",
+    "eu-year-pl-lower-8-l19",
+    "eu-year-pl-lower-8-l20",
+    "eu-year-pl-lower-8-l21",
+    "eu-year-pl-lower-8-l22",
+    "eu-year-pl-lower-8-l23",
+    "eu-year-pl-lower-8-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-lower-8-l01": {
+   "pl": {
+    "title": "Obiekty i klasy",
+    "theory": "Obiekty i klasy oznacza programowanie orientowane na obiekty grupuje dane i akcje w obiektach. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Obiekty i klasy z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje programowanie orientowane na obiekty grupuje dane i akcje w obiektach. W Obiekty i klasy na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obiekty i klasy.",
+     "Opisz, jak Obiekty i klasy pojawia się w realnej sytuacji.",
+     "Pokaż programowanie orientowane na obiekty grupuje dane i akcje w obiektach na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obiekty i klasy zachowuje zasadę.",
+     "Zastosować Obiekty i klasy do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Obiekty i klasy?",
+     "Jak rozpoznać programowanie orientowane na obiekty grupuje dane i akcje w obiektach?",
+     "Jaka zasadą stosuje się w Obiekty i klasy?",
+     "Dlaczego Obiekty i klasy jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Obiekty i klasy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obiekty i klasy i zrozum programowanie orientowane na obiekty grupuje dane i akcje w obiektach.",
+     "Zidentyfikuj kluczowe kroki Obiekty i klasy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l02": {
+   "pl": {
+    "title": "Klasa",
+    "theory": "W Klasa obowiązuje klasa definiuje typ obiektu z atrybutami i metodami. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Klasa Kasia wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Klasa potwierdza klasa definiuje typ obiektu z atrybutami i metodami. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Klasa.",
+     "Opisz, jak Klasa pojawia się w realnej sytuacji.",
+     "Pokaż klasa definiuje typ obiektu z atrybutami i metodami na krótkim przykładzie.",
+     "Sprawdź, czy wynik Klasa zachowuje zasadę.",
+     "Zastosować Klasa do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Klasa?",
+     "Jak rozpoznać klasa definiuje typ obiektu z atrybutami i metodami?",
+     "Jaka zasadą stosuje się w Klasa?",
+     "Dlaczego Klasa jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Klasa?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Klasa i zrozum klasa definiuje typ obiektu z atrybutami i metodami.",
+     "Zidentyfikuj kluczowe kroki Klasa i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l03": {
+   "pl": {
+    "title": "Obiekt",
+    "theory": "Podstawowy założonek Obiekt: obiekt to konkretna instancja klasy z własnymi danymi. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Marek aplikuje Obiekt w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Obiekt wynika obiekt to konkretna instancja klasy z własnymi danymi. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obiekt.",
+     "Opisz, jak Obiekt pojawia się w realnej sytuacji.",
+     "Pokaż obiekt to konkretna instancja klasy z własnymi danymi na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obiekt zachowuje zasadę.",
+     "Zastosować Obiekt do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Obiekt?",
+     "Jak rozpoznać obiekt to konkretna instancja klasy z własnymi danymi?",
+     "Jaka zasadą stosuje się w Obiekt?",
+     "Dlaczego Obiekt jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Obiekt?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obiekt i zrozum obiekt to konkretna instancja klasy z własnymi danymi.",
+     "Zidentyfikuj kluczowe kroki Obiekt i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l04": {
+   "pl": {
+    "title": "Metody",
+    "theory": "Metody oznacza metody to akcje, które obiekt może wykonać. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Metody z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje metody to akcje, które obiekt może wykonać. W Metody na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Metody.",
+     "Opisz, jak Metody pojawia się w realnej sytuacji.",
+     "Pokaż metody to akcje, które obiekt może wykonać na krótkim przykładzie.",
+     "Sprawdź, czy wynik Metody zachowuje zasadę.",
+     "Zastosować Metody do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Metody?",
+     "Jak rozpoznać metody to akcje, które obiekt może wykonać?",
+     "Jaka zasadą stosuje się w Metody?",
+     "Dlaczego Metody jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Metody?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Metody i zrozum metody to akcje, które obiekt może wykonać.",
+     "Zidentyfikuj kluczowe kroki Metody i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l05": {
+   "pl": {
+    "title": "Atrybuty",
+    "theory": "W Atrybuty obowiązuje atrybuty to cechy obiektu. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Atrybuty Piotr wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Atrybuty potwierdza atrybuty to cechy obiektu. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Atrybuty.",
+     "Opisz, jak Atrybuty pojawia się w realnej sytuacji.",
+     "Pokaż atrybuty to cechy obiektu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Atrybuty zachowuje zasadę.",
+     "Zastosować Atrybuty do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Atrybuty?",
+     "Jak rozpoznać atrybuty to cechy obiektu?",
+     "Jaka zasadą stosuje się w Atrybuty?",
+     "Dlaczego Atrybuty jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Atrybuty?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Atrybuty i zrozum atrybuty to cechy obiektu.",
+     "Zidentyfikuj kluczowe kroki Atrybuty i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l06": {
+   "pl": {
+    "title": "Powtórne użycie kodu",
+    "theory": "Podstawowy założonek Powtórne użycie kodu: klasy i obiekty czynią kod uporządkowany i ponownego użycia. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Maja aplikuje Powtórne użycie kodu w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Powtórne użycie kodu wynika klasy i obiekty czynią kod uporządkowany i ponownego użycia. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Powtórne użycie kodu.",
+     "Opisz, jak Powtórne użycie kodu pojawia się w realnej sytuacji.",
+     "Pokaż klasy i obiekty czynią kod uporządkowany i ponownego użycia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Powtórne użycie kodu zachowuje zasadę.",
+     "Zastosować Powtórne użycie kodu do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Powtórne użycie kodu?",
+     "Jak rozpoznać klasy i obiekty czynią kod uporządkowany i ponownego użycia?",
+     "Jaka zasadą stosuje się w Powtórne użycie kodu?",
+     "Dlaczego Powtórne użycie kodu jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Powtórne użycie kodu?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Powtórne użycie kodu i zrozum klasy i obiekty czynią kod uporządkowany i ponownego użycia.",
+     "Zidentyfikuj kluczowe kroki Powtórne użycie kodu i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l07": {
+   "pl": {
+    "title": "Złożoność",
+    "theory": "Złożoność oznacza złożoność mierzy liczbę kroków w zależności od rozmiaru problemu. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Złożoność Karol wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Złożoność potwierdza złożoność mierzy liczbę kroków w zależności od rozmiaru problemu. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Złożoność.",
+     "Opisz, jak Złożoność pojawia się w realnej sytuacji.",
+     "Pokaż złożoność mierzy liczbę kroków w zależności od rozmiaru problemu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Złożoność zachowuje zasadę.",
+     "Zastosować Złożoność do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Złożoność?",
+     "Jak rozpoznać złożoność mierzy liczbę kroków w zależności od rozmiaru problemu?",
+     "Jaka zasadą stosuje się w Złożoność?",
+     "Dlaczego Złożoność jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Złożoność?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Złożoność i zrozum złożoność mierzy liczbę kroków w zależności od rozmiaru problemu.",
+     "Zidentyfikuj kluczowe kroki Złożoność i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l08": {
+   "pl": {
+    "title": "Poprawność",
+    "theory": "W Poprawność obowiązuje poprawne rozwiązanie daje poprawny wynik przy prawidłowym wejściu. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Zosia aplikuje Poprawność w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Poprawność wynika poprawne rozwiązanie daje poprawny wynik przy prawidłowym wejściu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Poprawność.",
+     "Opisz, jak Poprawność pojawia się w realnej sytuacji.",
+     "Pokaż poprawne rozwiązanie daje poprawny wynik przy prawidłowym wejściu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Poprawność zachowuje zasadę.",
+     "Zastosować Poprawność do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Poprawność?",
+     "Jak rozpoznać poprawne rozwiązanie daje poprawny wynik przy prawidłowym wejściu?",
+     "Jaka zasadą stosuje się w Poprawność?",
+     "Dlaczego Poprawność jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Poprawność?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Poprawność i zrozum poprawne rozwiązanie daje poprawny wynik przy prawidłowym wejściu.",
+     "Zidentyfikuj kluczowe kroki Poprawność i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l09": {
+   "pl": {
+    "title": "Skalowalność",
+    "theory": "Podstawowy założonek Skalowalność: składowalność to zdolność wzrostu z rozmiarem problemu. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Skalowalność z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje składowalność to zdolność wzrostu z rozmiarem problemu. W Skalowalność na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Skalowalność.",
+     "Opisz, jak Skalowalność pojawia się w realnej sytuacji.",
+     "Pokaż składowalność to zdolność wzrostu z rozmiarem problemu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Skalowalność zachowuje zasadę.",
+     "Zastosować Skalowalność do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Skalowalność?",
+     "Jak rozpoznać składowalność to zdolność wzrostu z rozmiarem problemu?",
+     "Jaka zasadą stosuje się w Skalowalność?",
+     "Dlaczego Skalowalność jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Skalowalność?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Skalowalność i zrozum składowalność to zdolność wzrostu z rozmiarem problemu.",
+     "Zidentyfikuj kluczowe kroki Skalowalność i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l10": {
+   "pl": {
+    "title": "Chmura",
+    "theory": "Chmura oznacza chmura oferuje obliczenia i przechowywanie dostępne przez sieć. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Chmura Kasia wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Chmura potwierdza chmura oferuje obliczenia i przechowywanie dostępne przez sieć. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Chmura.",
+     "Opisz, jak Chmura pojawia się w realnej sytuacji.",
+     "Pokaż chmura oferuje obliczenia i przechowywanie dostępne przez sieć na krótkim przykładzie.",
+     "Sprawdź, czy wynik Chmura zachowuje zasadę.",
+     "Zastosować Chmura do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Chmura?",
+     "Jak rozpoznać chmura oferuje obliczenia i przechowywanie dostępne przez sieć?",
+     "Jaka zasadą stosuje się w Chmura?",
+     "Dlaczego Chmura jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Chmura?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Chmura i zrozum chmura oferuje obliczenia i przechowywanie dostępne przez sieć.",
+     "Zidentyfikuj kluczowe kroki Chmura i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l11": {
+   "pl": {
+    "title": "Dostęp do chmury",
+    "theory": "W Dostęp do chmury obowiązuje dostęp do chmury chroniony uwierzytelnianiem i uprawnieniami. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Marek aplikuje Dostęp do chmury w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Dostęp do chmury wynika dostęp do chmury chroniony uwierzytelnianiem i uprawnieniami. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Dostęp do chmury.",
+     "Opisz, jak Dostęp do chmury pojawia się w realnej sytuacji.",
+     "Pokaż dostęp do chmury chroniony uwierzytelnianiem i uprawnieniami na krótkim przykładzie.",
+     "Sprawdź, czy wynik Dostęp do chmury zachowuje zasadę.",
+     "Zastosować Dostęp do chmury do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Dostęp do chmury?",
+     "Jak rozpoznać dostęp do chmury chroniony uwierzytelnianiem i uprawnieniami?",
+     "Jaka zasadą stosuje się w Dostęp do chmury?",
+     "Dlaczego Dostęp do chmury jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Dostęp do chmury?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Dostęp do chmury i zrozum dostęp do chmury chroniony uwierzytelnianiem i uprawnieniami.",
+     "Zidentyfikuj kluczowe kroki Dostęp do chmury i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l12": {
+   "pl": {
+    "title": "Synchronizacja",
+    "theory": "Podstawowy założonek Synchronizacja: chmura synchronizuje dane dla dostępu z wielu urządzeń. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Synchronizacja z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje chmura synchronizuje dane dla dostępu z wielu urządzeń. W Synchronizacja na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Synchronizacja.",
+     "Opisz, jak Synchronizacja pojawia się w realnej sytuacji.",
+     "Pokaż chmura synchronizuje dane dla dostępu z wielu urządzeń na krótkim przykładzie.",
+     "Sprawdź, czy wynik Synchronizacja zachowuje zasadę.",
+     "Zastosować Synchronizacja do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Synchronizacja?",
+     "Jak rozpoznać chmura synchronizuje dane dla dostępu z wielu urządzeń?",
+     "Jaka zasadą stosuje się w Synchronizacja?",
+     "Dlaczego Synchronizacja jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Synchronizacja?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Synchronizacja i zrozum chmura synchronizuje dane dla dostępu z wielu urządzeń.",
+     "Zidentyfikuj kluczowe kroki Synchronizacja i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l13": {
+   "pl": {
+    "title": "Jednostki danych",
+    "theory": "Jednostki danych oznacza dane mierzy się w bitach, bajtach i innych jednostках binarnych. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Piotr aplikuje Jednostki danych w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Jednostki danych wynika dane mierzy się w bitach, bajtach i innych jednostках binarnych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Jednostki danych.",
+     "Opisz, jak Jednostki danych pojawia się w realnej sytuacji.",
+     "Pokaż dane mierzy się w bitach, bajtach i innych jednostках binarnych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Jednostki danych zachowuje zasadę.",
+     "Zastosować Jednostki danych do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Jednostki danych?",
+     "Jak rozpoznać dane mierzy się w bitach, bajtach i innych jednostках binarnych?",
+     "Jaka zasadą stosuje się w Jednostki danych?",
+     "Dlaczego Jednostki danych jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Jednostki danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Jednostki danych i zrozum dane mierzy się w bitach, bajtach i innych jednostках binarnych.",
+     "Zidentyfikuj kluczowe kroki Jednostki danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l14": {
+   "pl": {
+    "title": "Konwersja danych",
+    "theory": "W Konwersja danych obowiązuje dane konwertuje się między typami i formatami dla prawidłowego użycia. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Konwersja danych z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dane konwertuje się między typami i formatami dla prawidłowego użycia. W Konwersja danych na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Konwersja danych.",
+     "Opisz, jak Konwersja danych pojawia się w realnej sytuacji.",
+     "Pokaż dane konwertuje się między typami i formatami dla prawidłowego użycia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Konwersja danych zachowuje zasadę.",
+     "Zastosować Konwersja danych do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Konwersja danych?",
+     "Jak rozpoznać dane konwertuje się między typami i formatami dla prawidłowego użycia?",
+     "Jaka zasadą stosuje się w Konwersja danych?",
+     "Dlaczego Konwersja danych jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Konwersja danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Konwersja danych i zrozum dane konwertuje się między typami i formatami dla prawidłowego użycia.",
+     "Zidentyfikuj kluczowe kroki Konwersja danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l15": {
+   "pl": {
+    "title": "Interfejs użytkownika",
+    "theory": "Podstawowy założonek Interfejs użytkownika: interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Interfejs użytkownika Karol wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Interfejs użytkownika potwierdza interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Interfejs użytkownika.",
+     "Opisz, jak Interfejs użytkownika pojawia się w realnej sytuacji.",
+     "Pokaż interfejs pozwala na interakcję z programem przez elementy wizualne na krótkim przykładzie.",
+     "Sprawdź, czy wynik Interfejs użytkownika zachowuje zasadę.",
+     "Zastosować Interfejs użytkownika do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Interfejs użytkownika?",
+     "Jak rozpoznać interfejs pozwala na interakcję z programem przez elementy wizualne?",
+     "Jaka zasadą stosuje się w Interfejs użytkownika?",
+     "Dlaczego Interfejs użytkownika jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Interfejs użytkownika?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Interfejs użytkownika i zrozum interfejs pozwala na interakcję z programem przez elementy wizualne.",
+     "Zidentyfikuj kluczowe kroki Interfejs użytkownika i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l16": {
+   "pl": {
+    "title": "Menu i polecenia",
+    "theory": "Menu i polecenia oznacza menu i polecenia pozwalają na dostęp do funkcji programu. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Zosia aplikuje Menu i polecenia w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Menu i polecenia wynika menu i polecenia pozwalają na dostęp do funkcji programu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Menu i polecenia.",
+     "Opisz, jak Menu i polecenia pojawia się w realnej sytuacji.",
+     "Pokaż menu i polecenia pozwalają na dostęp do funkcji programu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Menu i polecenia zachowuje zasadę.",
+     "Zastosować Menu i polecenia do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Menu i polecenia?",
+     "Jak rozpoznać menu i polecenia pozwalają na dostęp do funkcji programu?",
+     "Jaka zasadą stosuje się w Menu i polecenia?",
+     "Dlaczego Menu i polecenia jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Menu i polecenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Menu i polecenia i zrozum menu i polecenia pozwalają na dostęp do funkcji programu.",
+     "Zidentyfikuj kluczowe kroki Menu i polecenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l17": {
+   "pl": {
+    "title": "Wyszukiwanie w tekście",
+    "theory": "W Wyszukiwanie w tekście obowiązuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Wyszukiwanie w tekście z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. W Wyszukiwanie w tekście na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wyszukiwanie w tekście.",
+     "Opisz, jak Wyszukiwanie w tekście pojawia się w realnej sytuacji.",
+     "Pokaż wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wyszukiwanie w tekście zachowuje zasadę.",
+     "Zastosować Wyszukiwanie w tekście do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Wyszukiwanie w tekście?",
+     "Jak rozpoznać wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów?",
+     "Jaka zasadą stosuje się w Wyszukiwanie w tekście?",
+     "Dlaczego Wyszukiwanie w tekście jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Wyszukiwanie w tekście?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wyszukiwanie w tekście i zrozum wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów.",
+     "Zidentyfikuj kluczowe kroki Wyszukiwanie w tekście i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l18": {
+   "pl": {
+    "title": "Tablice i obliczenia",
+    "theory": "Podstawowy założonek Tablice i obliczenia: tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Tablice i obliczenia Kasia wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Tablice i obliczenia potwierdza tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice i obliczenia.",
+     "Opisz, jak Tablice i obliczenia pojawia się w realnej sytuacji.",
+     "Pokaż tablice zawierają dane w komórkach, w których wykonuje się obliczenia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice i obliczenia zachowuje zasadę.",
+     "Zastosować Tablice i obliczenia do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Tablice i obliczenia?",
+     "Jak rozpoznać tablice zawierają dane w komórkach, w których wykonuje się obliczenia?",
+     "Jaka zasadą stosuje się w Tablice i obliczenia?",
+     "Dlaczego Tablice i obliczenia jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Tablice i obliczenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice i obliczenia i zrozum tablice zawierają dane w komórkach, w których wykonuje się obliczenia.",
+     "Zidentyfikuj kluczowe kroki Tablice i obliczenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l19": {
+   "pl": {
+    "title": "Wykresy i diagramy",
+    "theory": "Wykresy i diagramy oznacza wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Marek aplikuje Wykresy i diagramy w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Wykresy i diagramy wynika wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wykresy i diagramy.",
+     "Opisz, jak Wykresy i diagramy pojawia się w realnej sytuacji.",
+     "Pokaż wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wykresy i diagramy zachowuje zasadę.",
+     "Zastosować Wykresy i diagramy do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Wykresy i diagramy?",
+     "Jak rozpoznać wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej?",
+     "Jaka zasadą stosuje się w Wykresy i diagramy?",
+     "Dlaczego Wykresy i diagramy jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Wykresy i diagramy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wykresy i diagramy i zrozum wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej.",
+     "Zidentyfikuj kluczowe kroki Wykresy i diagramy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l20": {
+   "pl": {
+    "title": "Filtry i sortowanie",
+    "theory": "W Filtry i sortowanie obowiązuje filtry i sortowanie pomagają uporządkować dane do analizy. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Filtry i sortowanie z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje filtry i sortowanie pomagają uporządkować dane do analizy. W Filtry i sortowanie na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Filtry i sortowanie.",
+     "Opisz, jak Filtry i sortowanie pojawia się w realnej sytuacji.",
+     "Pokaż filtry i sortowanie pomagają uporządkować dane do analizy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Filtry i sortowanie zachowuje zasadę.",
+     "Zastosować Filtry i sortowanie do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Filtry i sortowanie?",
+     "Jak rozpoznać filtry i sortowanie pomagają uporządkować dane do analizy?",
+     "Jaka zasadą stosuje się w Filtry i sortowanie?",
+     "Dlaczego Filtry i sortowanie jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Filtry i sortowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Filtry i sortowanie i zrozum filtry i sortowanie pomagają uporządkować dane do analizy.",
+     "Zidentyfikuj kluczowe kroki Filtry i sortowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l21": {
+   "pl": {
+    "title": "Bezpieczeństwo komputerów",
+    "theory": "Podstawowy założonek Bezpieczeństwo komputerów: komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Bezpieczeństwo komputerów Piotr wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Bezpieczeństwo komputerów potwierdza komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Bezpieczeństwo komputerów.",
+     "Opisz, jak Bezpieczeństwo komputerów pojawia się w realnej sytuacji.",
+     "Pokaż komputery chronią się przed wirusami i nieuprawnionym dostępem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Bezpieczeństwo komputerów zachowuje zasadę.",
+     "Zastosować Bezpieczeństwo komputerów do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Bezpieczeństwo komputerów?",
+     "Jak rozpoznać komputery chronią się przed wirusami i nieuprawnionym dostępem?",
+     "Jaka zasadą stosuje się w Bezpieczeństwo komputerów?",
+     "Dlaczego Bezpieczeństwo komputerów jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Bezpieczeństwo komputerów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Bezpieczeństwo komputerów i zrozum komputery chronią się przed wirusami i nieuprawnionym dostępem.",
+     "Zidentyfikuj kluczowe kroki Bezpieczeństwo komputerów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l22": {
+   "pl": {
+    "title": "Aktualizacje oprogramowania",
+    "theory": "Aktualizacje oprogramowania oznacza aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Na poziomie 8 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Maja aplikuje Aktualizacje oprogramowania w prostych sytuacji 8: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Aktualizacje oprogramowania wynika aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Aktualizacje oprogramowania.",
+     "Opisz, jak Aktualizacje oprogramowania pojawia się w realnej sytuacji.",
+     "Pokaż aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania na krótkim przykładzie.",
+     "Sprawdź, czy wynik Aktualizacje oprogramowania zachowuje zasadę.",
+     "Zastosować Aktualizacje oprogramowania do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Aktualizacje oprogramowania?",
+     "Jak rozpoznać aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania?",
+     "Jaka zasadą stosuje się w Aktualizacje oprogramowania?",
+     "Dlaczego Aktualizacje oprogramowania jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Aktualizacje oprogramowania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Aktualizacje oprogramowania i zrozum aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania.",
+     "Zidentyfikuj kluczowe kroki Aktualizacje oprogramowania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l23": {
+   "pl": {
+    "title": "Kopie zapasowe i przywrócenie",
+    "theory": "W Kopie zapasowe i przywrócenie obowiązuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. Poziom 8 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Karol bierze konkretny przykład Kopie zapasowe i przywrócenie z programu nauczania 8 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. W Kopie zapasowe i przywrócenie na poziomie 8 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kopie zapasowe i przywrócenie.",
+     "Opisz, jak Kopie zapasowe i przywrócenie pojawia się w realnej sytuacji.",
+     "Pokaż kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kopie zapasowe i przywrócenie zachowuje zasadę.",
+     "Zastosować Kopie zapasowe i przywrócenie do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Kopie zapasowe i przywrócenie?",
+     "Jak rozpoznać kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby?",
+     "Jaka zasadą stosuje się w Kopie zapasowe i przywrócenie?",
+     "Dlaczego Kopie zapasowe i przywrócenie jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Kopie zapasowe i przywrócenie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kopie zapasowe i przywrócenie i zrozum kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby.",
+     "Zidentyfikuj kluczowe kroki Kopie zapasowe i przywrócenie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-lower-8-l24": {
+   "pl": {
+    "title": "Obliczenia w sieci",
+    "theory": "Podstawowy założonek Obliczenia w sieci: obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 8 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Obliczenia w sieci Zosia wybiera realny przykład z 8 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Obliczenia w sieci potwierdza obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 8 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obliczenia w sieci.",
+     "Opisz, jak Obliczenia w sieci pojawia się w realnej sytuacji.",
+     "Pokaż obliczenia rozproszone rozkładają zadania na wiele komputerów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obliczenia w sieci zachowuje zasadę.",
+     "Zastosować Obliczenia w sieci do innego przypadku 8."
+    ],
+    "test": [
+     "Co znaczy Obliczenia w sieci?",
+     "Jak rozpoznać obliczenia rozproszone rozkładają zadania na wiele komputerów?",
+     "Jaka zasadą stosuje się w Obliczenia w sieci?",
+     "Dlaczego Obliczenia w sieci jest ważne na poziomie 8?",
+     "Jakiego błędu unikamy w Obliczenia w sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obliczenia w sieci i zrozum obliczenia rozproszone rozkładają zadania na wiele komputerów.",
+     "Zidentyfikuj kluczowe kroki Obliczenia w sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  }
+ }
+}

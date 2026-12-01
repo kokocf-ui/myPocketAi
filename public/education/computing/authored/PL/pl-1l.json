@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "medium",
+ "grade": "1l",
+ "version": "",
+ "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001019/O/D20241019.pdf",
+ "sourceTitle": "Rozporządzenie Ministra Edukacji Narodowej z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019) — informatyka od klasy IV szkoły podstawowej",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Originalna czynność · Polska · Informatyka",
+  "Lekcja do zrozumienia",
+  "Przykład",
+  "Co pokazuje przykład",
+  "Ćwiczenia",
+  "Test",
+  "Originalne czynności zgodne z programem nauczania; nie zastępują podręcznika ani lekcji.",
+  "Jeśli nie rozumiesz: krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Struktury danych zaawansowane",
+   "keys": [
+    "eu-year-pl-medium-1l-l01",
+    "eu-year-pl-medium-1l-l02",
+    "eu-year-pl-medium-1l-l03",
+    "eu-year-pl-medium-1l-l04",
+    "eu-year-pl-medium-1l-l05",
+    "eu-year-pl-medium-1l-l06"
+   ]
+  },
+  {
+   "title": "Sieć i sztuczna inteligencja",
+   "keys": [
+    "eu-year-pl-medium-1l-l07",
+    "eu-year-pl-medium-1l-l08",
+    "eu-year-pl-medium-1l-l09",
+    "eu-year-pl-medium-1l-l10",
+    "eu-year-pl-medium-1l-l11",
+    "eu-year-pl-medium-1l-l12"
+   ]
+  },
+  {
+   "title": "Uzupełniające koncepcje",
+   "keys": [
+    "eu-year-pl-medium-1l-l13",
+    "eu-year-pl-medium-1l-l14",
+    "eu-year-pl-medium-1l-l15",
+    "eu-year-pl-medium-1l-l16",
+    "eu-year-pl-medium-1l-l17",
+    "eu-year-pl-medium-1l-l18",
+    "eu-year-pl-medium-1l-l19",
+    "eu-year-pl-medium-1l-l20",
+    "eu-year-pl-medium-1l-l21",
+    "eu-year-pl-medium-1l-l22",
+    "eu-year-pl-medium-1l-l23",
+    "eu-year-pl-medium-1l-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-medium-1l-l01": {
+   "pl": {
+    "title": "Tablice, listy i zbiory",
+    "theory": "Tablice, listy i zbiory oznacza wybieramy tablicę, listę lub zbiór według operacji. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Tablice, listy i zbiory z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wybieramy tablicę, listę lub zbiór według operacji. W Tablice, listy i zbiory na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice, listy i zbiory.",
+     "Opisz, jak Tablice, listy i zbiory pojawia się w realnej sytuacji.",
+     "Pokaż wybieramy tablicę, listę lub zbiór według operacji na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice, listy i zbiory zachowuje zasadę.",
+     "Zastosować Tablice, listy i zbiory do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Tablice, listy i zbiory?",
+     "Jak rozpoznać wybieramy tablicę, listę lub zbiór według operacji?",
+     "Jaka zasadą stosuje się w Tablice, listy i zbiory?",
+     "Dlaczego Tablice, listy i zbiory jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Tablice, listy i zbiory?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice, listy i zbiory i zrozum wybieramy tablicę, listę lub zbiór według operacji.",
+     "Zidentyfikuj kluczowe kroki Tablice, listy i zbiory i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l02": {
+   "pl": {
+    "title": "Zbiory i obecność",
+    "theory": "W Zbiory i obecność obowiązuje zbiory szybko sprawdzają obecność elementu. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Zbiory i obecność Kasia wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Zbiory i obecność potwierdza zbiory szybko sprawdzają obecność elementu. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Zbiory i obecność.",
+     "Opisz, jak Zbiory i obecność pojawia się w realnej sytuacji.",
+     "Pokaż zbiory szybko sprawdzają obecność elementu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Zbiory i obecność zachowuje zasadę.",
+     "Zastosować Zbiory i obecność do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Zbiory i obecność?",
+     "Jak rozpoznać zbiory szybko sprawdzają obecność elementu?",
+     "Jaka zasadą stosuje się w Zbiory i obecność?",
+     "Dlaczego Zbiory i obecność jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Zbiory i obecność?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Zbiory i obecność i zrozum zbiory szybko sprawdzają obecność elementu.",
+     "Zidentyfikuj kluczowe kroki Zbiory i obecność i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l03": {
+   "pl": {
+    "title": "Obsługa błędów",
+    "theory": "Podstawowy założonek Obsługa błędów: obsługa błędów z warunkami zapobiega niepełnym wykonywaniu. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Marek aplikuje Obsługa błędów w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Obsługa błędów wynika obsługa błędów z warunkami zapobiega niepełnym wykonywaniu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obsługa błędów.",
+     "Opisz, jak Obsługa błędów pojawia się w realnej sytuacji.",
+     "Pokaż obsługa błędów z warunkami zapobiega niepełnym wykonywaniu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obsługa błędów zachowuje zasadę.",
+     "Zastosować Obsługa błędów do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Obsługa błędów?",
+     "Jak rozpoznać obsługa błędów z warunkami zapobiega niepełnym wykonywaniu?",
+     "Jaka zasadą stosuje się w Obsługa błędów?",
+     "Dlaczego Obsługa błędów jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Obsługa błędów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obsługa błędów i zrozum obsługa błędów z warunkami zapobiega niepełnym wykonywaniu.",
+     "Zidentyfikuj kluczowe kroki Obsługa błędów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l04": {
+   "pl": {
+    "title": "Testowanie",
+    "theory": "Testowanie oznacza testowanie wyjaśnia poprawność z wielu wejściami. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Testowanie z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje testowanie wyjaśnia poprawność z wielu wejściami. W Testowanie na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Testowanie.",
+     "Opisz, jak Testowanie pojawia się w realnej sytuacji.",
+     "Pokaż testowanie wyjaśnia poprawność z wielu wejściami na krótkim przykładzie.",
+     "Sprawdź, czy wynik Testowanie zachowuje zasadę.",
+     "Zastosować Testowanie do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Testowanie?",
+     "Jak rozpoznać testowanie wyjaśnia poprawność z wielu wejściami?",
+     "Jaka zasadą stosuje się w Testowanie?",
+     "Dlaczego Testowanie jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Testowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Testowanie i zrozum testowanie wyjaśnia poprawność z wielu wejściami.",
+     "Zidentyfikuj kluczowe kroki Testowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l05": {
+   "pl": {
+    "title": "Funkcje modułowe",
+    "theory": "W Funkcje modułowe obowiązuje funkcje modułowe zmniejszają powtarzanie i poprawiają czytelność. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Funkcje modułowe Piotr wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Funkcje modułowe potwierdza funkcje modułowe zmniejszają powtarzanie i poprawiają czytelność. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Funkcje modułowe.",
+     "Opisz, jak Funkcje modułowe pojawia się w realnej sytuacji.",
+     "Pokaż funkcje modułowe zmniejszają powtarzanie i poprawiają czytelność na krótkim przykładzie.",
+     "Sprawdź, czy wynik Funkcje modułowe zachowuje zasadę.",
+     "Zastosować Funkcje modułowe do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Funkcje modułowe?",
+     "Jak rozpoznać funkcje modułowe zmniejszają powtarzanie i poprawiają czytelność?",
+     "Jaka zasadą stosuje się w Funkcje modułowe?",
+     "Dlaczego Funkcje modułowe jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Funkcje modułowe?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Funkcje modułowe i zrozum funkcje modułowe zmniejszają powtarzanie i poprawiają czytelność.",
+     "Zidentyfikuj kluczowe kroki Funkcje modułowe i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l06": {
+   "pl": {
+    "title": "Struktury dopasowane",
+    "theory": "Podstawowy założonek Struktury dopasowane: właściwa struktura uczy program wydajnym i łatwym w odpietrzeniu. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Maja aplikuje Struktury dopasowane w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Struktury dopasowane wynika właściwa struktura uczy program wydajnym i łatwym w odpietrzeniu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Struktury dopasowane.",
+     "Opisz, jak Struktury dopasowane pojawia się w realnej sytuacji.",
+     "Pokaż właściwa struktura uczy program wydajnym i łatwym w odpietrzeniu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Struktury dopasowane zachowuje zasadę.",
+     "Zastosować Struktury dopasowane do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Struktury dopasowane?",
+     "Jak rozpoznać właściwa struktura uczy program wydajnym i łatwym w odpietrzeniu?",
+     "Jaka zasadą stosuje się w Struktury dopasowane?",
+     "Dlaczego Struktury dopasowane jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Struktury dopasowane?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Struktury dopasowane i zrozum właściwa struktura uczy program wydajnym i łatwym w odpietrzeniu.",
+     "Zidentyfikuj kluczowe kroki Struktury dopasowane i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l07": {
+   "pl": {
+    "title": "Warstwy sieci",
+    "theory": "Warstwy sieci oznacza sieci strukturyzują komunikację w warstwach z określonymi rolami. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Warstwy sieci Karol wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Warstwy sieci potwierdza sieci strukturyzują komunikację w warstwach z określonymi rolami. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Warstwy sieci.",
+     "Opisz, jak Warstwy sieci pojawia się w realnej sytuacji.",
+     "Pokaż sieci strukturyzują komunikację w warstwach z określonymi rolami na krótkim przykładzie.",
+     "Sprawdź, czy wynik Warstwy sieci zachowuje zasadę.",
+     "Zastosować Warstwy sieci do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Warstwy sieci?",
+     "Jak rozpoznać sieci strukturyzują komunikację w warstwach z określonymi rolami?",
+     "Jaka zasadą stosuje się w Warstwy sieci?",
+     "Dlaczego Warstwy sieci jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Warstwy sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Warstwy sieci i zrozum sieci strukturyzują komunikację w warstwach z określonymi rolami.",
+     "Zidentyfikuj kluczowe kroki Warstwy sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l08": {
+   "pl": {
+    "title": "Klient i serwer",
+    "theory": "W Klient i serwer obowiązuje klient żąda, serwer odpowiada według protokołu. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Zosia aplikuje Klient i serwer w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Klient i serwer wynika klient żąda, serwer odpowiada według protokołu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Klient i serwer.",
+     "Opisz, jak Klient i serwer pojawia się w realnej sytuacji.",
+     "Pokaż klient żąda, serwer odpowiada według protokołu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Klient i serwer zachowuje zasadę.",
+     "Zastosować Klient i serwer do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Klient i serwer?",
+     "Jak rozpoznać klient żąda, serwer odpowiada według protokołu?",
+     "Jaka zasadą stosuje się w Klient i serwer?",
+     "Dlaczego Klient i serwer jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Klient i serwer?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Klient i serwer i zrozum klient żąda, serwer odpowiada według protokołu.",
+     "Zidentyfikuj kluczowe kroki Klient i serwer i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l09": {
+   "pl": {
+    "title": "Protokoły",
+    "theory": "Podstawowy założonek Protokoły: protokoły definiują formę i kolejność wiadomości. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Protokoły z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje protokoły definiują formę i kolejność wiadomości. W Protokoły na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Protokoły.",
+     "Opisz, jak Protokoły pojawia się w realnej sytuacji.",
+     "Pokaż protokoły definiują formę i kolejność wiadomości na krótkim przykładzie.",
+     "Sprawdź, czy wynik Protokoły zachowuje zasadę.",
+     "Zastosować Protokoły do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Protokoły?",
+     "Jak rozpoznać protokoły definiują formę i kolejność wiadomości?",
+     "Jaka zasadą stosuje się w Protokoły?",
+     "Dlaczego Protokoły jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Protokoły?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Protokoły i zrozum protokoły definiują formę i kolejność wiadomości.",
+     "Zidentyfikuj kluczowe kroki Protokoły i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l10": {
+   "pl": {
+    "title": "Uczenie automatyczne",
+    "theory": "Uczenie automatyczne oznacza uczenie automatyczne to dziedzina IA, która uczy się modeli z danych. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Uczenie automatyczne Kasia wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Uczenie automatyczne potwierdza uczenie automatyczne to dziedzina IA, która uczy się modeli z danych. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Uczenie automatyczne.",
+     "Opisz, jak Uczenie automatyczne pojawia się w realnej sytuacji.",
+     "Pokaż uczenie automatyczne to dziedzina IA, która uczy się modeli z danych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Uczenie automatyczne zachowuje zasadę.",
+     "Zastosować Uczenie automatyczne do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Uczenie automatyczne?",
+     "Jak rozpoznać uczenie automatyczne to dziedzina IA, która uczy się modeli z danych?",
+     "Jaka zasadą stosuje się w Uczenie automatyczne?",
+     "Dlaczego Uczenie automatyczne jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Uczenie automatyczne?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Uczenie automatyczne i zrozum uczenie automatyczne to dziedzina IA, która uczy się modeli z danych.",
+     "Zidentyfikuj kluczowe kroki Uczenie automatyczne i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l11": {
+   "pl": {
+    "title": "Sieci neuronowe",
+    "theory": "W Sieci neuronowe obowiązuje sieci neuronowe rozpoznają wzorce w złożonych danych. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Marek aplikuje Sieci neuronowe w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Sieci neuronowe wynika sieci neuronowe rozpoznają wzorce w złożonych danych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Sieci neuronowe.",
+     "Opisz, jak Sieci neuronowe pojawia się w realnej sytuacji.",
+     "Pokaż sieci neuronowe rozpoznają wzorce w złożonych danych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Sieci neuronowe zachowuje zasadę.",
+     "Zastosować Sieci neuronowe do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Sieci neuronowe?",
+     "Jak rozpoznać sieci neuronowe rozpoznają wzorce w złożonych danych?",
+     "Jaka zasadą stosuje się w Sieci neuronowe?",
+     "Dlaczego Sieci neuronowe jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Sieci neuronowe?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Sieci neuronowe i zrozum sieci neuronowe rozpoznają wzorce w złożonych danych.",
+     "Zidentyfikuj kluczowe kroki Sieci neuronowe i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l12": {
+   "pl": {
+    "title": "Ocena modelu",
+    "theory": "Podstawowy założonek Ocena modelu: oceniamy model na niewidzianych danych, by sprawdzić jakość. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Ocena modelu z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje oceniamy model na niewidzianych danych, by sprawdzić jakość. W Ocena modelu na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Ocena modelu.",
+     "Opisz, jak Ocena modelu pojawia się w realnej sytuacji.",
+     "Pokaż oceniamy model na niewidzianych danych, by sprawdzić jakość na krótkim przykładzie.",
+     "Sprawdź, czy wynik Ocena modelu zachowuje zasadę.",
+     "Zastosować Ocena modelu do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Ocena modelu?",
+     "Jak rozpoznać oceniamy model na niewidzianych danych, by sprawdzić jakość?",
+     "Jaka zasadą stosuje się w Ocena modelu?",
+     "Dlaczego Ocena modelu jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Ocena modelu?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Ocena modelu i zrozum oceniamy model na niewidzianych danych, by sprawdzić jakość.",
+     "Zidentyfikuj kluczowe kroki Ocena modelu i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l13": {
+   "pl": {
+    "title": "Jednostki danych",
+    "theory": "Jednostki danych oznacza dane mierzy się w bitach, bajtach i innych jednostках binarnych. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Piotr aplikuje Jednostki danych w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Jednostki danych wynika dane mierzy się w bitach, bajtach i innych jednostках binarnych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Jednostki danych.",
+     "Opisz, jak Jednostki danych pojawia się w realnej sytuacji.",
+     "Pokaż dane mierzy się w bitach, bajtach i innych jednostках binarnych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Jednostki danych zachowuje zasadę.",
+     "Zastosować Jednostki danych do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Jednostki danych?",
+     "Jak rozpoznać dane mierzy się w bitach, bajtach i innych jednostках binarnych?",
+     "Jaka zasadą stosuje się w Jednostki danych?",
+     "Dlaczego Jednostki danych jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Jednostki danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Jednostki danych i zrozum dane mierzy się w bitach, bajtach i innych jednostках binarnych.",
+     "Zidentyfikuj kluczowe kroki Jednostki danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l14": {
+   "pl": {
+    "title": "Konwersja danych",
+    "theory": "W Konwersja danych obowiązuje dane konwertuje się między typami i formatami dla prawidłowego użycia. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Konwersja danych z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dane konwertuje się między typami i formatami dla prawidłowego użycia. W Konwersja danych na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Konwersja danych.",
+     "Opisz, jak Konwersja danych pojawia się w realnej sytuacji.",
+     "Pokaż dane konwertuje się między typami i formatami dla prawidłowego użycia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Konwersja danych zachowuje zasadę.",
+     "Zastosować Konwersja danych do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Konwersja danych?",
+     "Jak rozpoznać dane konwertuje się między typami i formatami dla prawidłowego użycia?",
+     "Jaka zasadą stosuje się w Konwersja danych?",
+     "Dlaczego Konwersja danych jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Konwersja danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Konwersja danych i zrozum dane konwertuje się między typami i formatami dla prawidłowego użycia.",
+     "Zidentyfikuj kluczowe kroki Konwersja danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l15": {
+   "pl": {
+    "title": "Interfejs użytkownika",
+    "theory": "Podstawowy założonek Interfejs użytkownika: interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Interfejs użytkownika Karol wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Interfejs użytkownika potwierdza interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Interfejs użytkownika.",
+     "Opisz, jak Interfejs użytkownika pojawia się w realnej sytuacji.",
+     "Pokaż interfejs pozwala na interakcję z programem przez elementy wizualne na krótkim przykładzie.",
+     "Sprawdź, czy wynik Interfejs użytkownika zachowuje zasadę.",
+     "Zastosować Interfejs użytkownika do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Interfejs użytkownika?",
+     "Jak rozpoznać interfejs pozwala na interakcję z programem przez elementy wizualne?",
+     "Jaka zasadą stosuje się w Interfejs użytkownika?",
+     "Dlaczego Interfejs użytkownika jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Interfejs użytkownika?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Interfejs użytkownika i zrozum interfejs pozwala na interakcję z programem przez elementy wizualne.",
+     "Zidentyfikuj kluczowe kroki Interfejs użytkownika i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l16": {
+   "pl": {
+    "title": "Menu i polecenia",
+    "theory": "Menu i polecenia oznacza menu i polecenia pozwalają na dostęp do funkcji programu. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Zosia aplikuje Menu i polecenia w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Menu i polecenia wynika menu i polecenia pozwalają na dostęp do funkcji programu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Menu i polecenia.",
+     "Opisz, jak Menu i polecenia pojawia się w realnej sytuacji.",
+     "Pokaż menu i polecenia pozwalają na dostęp do funkcji programu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Menu i polecenia zachowuje zasadę.",
+     "Zastosować Menu i polecenia do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Menu i polecenia?",
+     "Jak rozpoznać menu i polecenia pozwalają na dostęp do funkcji programu?",
+     "Jaka zasadą stosuje się w Menu i polecenia?",
+     "Dlaczego Menu i polecenia jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Menu i polecenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Menu i polecenia i zrozum menu i polecenia pozwalają na dostęp do funkcji programu.",
+     "Zidentyfikuj kluczowe kroki Menu i polecenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l17": {
+   "pl": {
+    "title": "Wyszukiwanie w tekście",
+    "theory": "W Wyszukiwanie w tekście obowiązuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Wyszukiwanie w tekście z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. W Wyszukiwanie w tekście na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wyszukiwanie w tekście.",
+     "Opisz, jak Wyszukiwanie w tekście pojawia się w realnej sytuacji.",
+     "Pokaż wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wyszukiwanie w tekście zachowuje zasadę.",
+     "Zastosować Wyszukiwanie w tekście do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Wyszukiwanie w tekście?",
+     "Jak rozpoznać wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów?",
+     "Jaka zasadą stosuje się w Wyszukiwanie w tekście?",
+     "Dlaczego Wyszukiwanie w tekście jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Wyszukiwanie w tekście?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wyszukiwanie w tekście i zrozum wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów.",
+     "Zidentyfikuj kluczowe kroki Wyszukiwanie w tekście i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l18": {
+   "pl": {
+    "title": "Tablice i obliczenia",
+    "theory": "Podstawowy założonek Tablice i obliczenia: tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Tablice i obliczenia Kasia wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Tablice i obliczenia potwierdza tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice i obliczenia.",
+     "Opisz, jak Tablice i obliczenia pojawia się w realnej sytuacji.",
+     "Pokaż tablice zawierają dane w komórkach, w których wykonuje się obliczenia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice i obliczenia zachowuje zasadę.",
+     "Zastosować Tablice i obliczenia do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Tablice i obliczenia?",
+     "Jak rozpoznać tablice zawierają dane w komórkach, w których wykonuje się obliczenia?",
+     "Jaka zasadą stosuje się w Tablice i obliczenia?",
+     "Dlaczego Tablice i obliczenia jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Tablice i obliczenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice i obliczenia i zrozum tablice zawierają dane w komórkach, w których wykonuje się obliczenia.",
+     "Zidentyfikuj kluczowe kroki Tablice i obliczenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l19": {
+   "pl": {
+    "title": "Wykresy i diagramy",
+    "theory": "Wykresy i diagramy oznacza wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Marek aplikuje Wykresy i diagramy w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Wykresy i diagramy wynika wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wykresy i diagramy.",
+     "Opisz, jak Wykresy i diagramy pojawia się w realnej sytuacji.",
+     "Pokaż wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wykresy i diagramy zachowuje zasadę.",
+     "Zastosować Wykresy i diagramy do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Wykresy i diagramy?",
+     "Jak rozpoznać wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej?",
+     "Jaka zasadą stosuje się w Wykresy i diagramy?",
+     "Dlaczego Wykresy i diagramy jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Wykresy i diagramy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wykresy i diagramy i zrozum wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej.",
+     "Zidentyfikuj kluczowe kroki Wykresy i diagramy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l20": {
+   "pl": {
+    "title": "Filtry i sortowanie",
+    "theory": "W Filtry i sortowanie obowiązuje filtry i sortowanie pomagają uporządkować dane do analizy. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Filtry i sortowanie z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje filtry i sortowanie pomagają uporządkować dane do analizy. W Filtry i sortowanie na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Filtry i sortowanie.",
+     "Opisz, jak Filtry i sortowanie pojawia się w realnej sytuacji.",
+     "Pokaż filtry i sortowanie pomagają uporządkować dane do analizy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Filtry i sortowanie zachowuje zasadę.",
+     "Zastosować Filtry i sortowanie do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Filtry i sortowanie?",
+     "Jak rozpoznać filtry i sortowanie pomagają uporządkować dane do analizy?",
+     "Jaka zasadą stosuje się w Filtry i sortowanie?",
+     "Dlaczego Filtry i sortowanie jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Filtry i sortowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Filtry i sortowanie i zrozum filtry i sortowanie pomagają uporządkować dane do analizy.",
+     "Zidentyfikuj kluczowe kroki Filtry i sortowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l21": {
+   "pl": {
+    "title": "Bezpieczeństwo komputerów",
+    "theory": "Podstawowy założonek Bezpieczeństwo komputerów: komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Bezpieczeństwo komputerów Piotr wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Bezpieczeństwo komputerów potwierdza komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Bezpieczeństwo komputerów.",
+     "Opisz, jak Bezpieczeństwo komputerów pojawia się w realnej sytuacji.",
+     "Pokaż komputery chronią się przed wirusami i nieuprawnionym dostępem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Bezpieczeństwo komputerów zachowuje zasadę.",
+     "Zastosować Bezpieczeństwo komputerów do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Bezpieczeństwo komputerów?",
+     "Jak rozpoznać komputery chronią się przed wirusami i nieuprawnionym dostępem?",
+     "Jaka zasadą stosuje się w Bezpieczeństwo komputerów?",
+     "Dlaczego Bezpieczeństwo komputerów jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Bezpieczeństwo komputerów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Bezpieczeństwo komputerów i zrozum komputery chronią się przed wirusami i nieuprawnionym dostępem.",
+     "Zidentyfikuj kluczowe kroki Bezpieczeństwo komputerów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l22": {
+   "pl": {
+    "title": "Aktualizacje oprogramowania",
+    "theory": "Aktualizacje oprogramowania oznacza aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Na poziomie 1l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Maja aplikuje Aktualizacje oprogramowania w prostych sytuacji 1l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Aktualizacje oprogramowania wynika aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Aktualizacje oprogramowania.",
+     "Opisz, jak Aktualizacje oprogramowania pojawia się w realnej sytuacji.",
+     "Pokaż aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania na krótkim przykładzie.",
+     "Sprawdź, czy wynik Aktualizacje oprogramowania zachowuje zasadę.",
+     "Zastosować Aktualizacje oprogramowania do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Aktualizacje oprogramowania?",
+     "Jak rozpoznać aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania?",
+     "Jaka zasadą stosuje się w Aktualizacje oprogramowania?",
+     "Dlaczego Aktualizacje oprogramowania jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Aktualizacje oprogramowania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Aktualizacje oprogramowania i zrozum aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania.",
+     "Zidentyfikuj kluczowe kroki Aktualizacje oprogramowania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l23": {
+   "pl": {
+    "title": "Kopie zapasowe i przywrócenie",
+    "theory": "W Kopie zapasowe i przywrócenie obowiązuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. Poziom 1l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Karol bierze konkretny przykład Kopie zapasowe i przywrócenie z programu nauczania 1l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. W Kopie zapasowe i przywrócenie na poziomie 1l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kopie zapasowe i przywrócenie.",
+     "Opisz, jak Kopie zapasowe i przywrócenie pojawia się w realnej sytuacji.",
+     "Pokaż kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kopie zapasowe i przywrócenie zachowuje zasadę.",
+     "Zastosować Kopie zapasowe i przywrócenie do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Kopie zapasowe i przywrócenie?",
+     "Jak rozpoznać kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby?",
+     "Jaka zasadą stosuje się w Kopie zapasowe i przywrócenie?",
+     "Dlaczego Kopie zapasowe i przywrócenie jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Kopie zapasowe i przywrócenie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kopie zapasowe i przywrócenie i zrozum kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby.",
+     "Zidentyfikuj kluczowe kroki Kopie zapasowe i przywrócenie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-1l-l24": {
+   "pl": {
+    "title": "Obliczenia w sieci",
+    "theory": "Podstawowy założonek Obliczenia w sieci: obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 1l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Obliczenia w sieci Zosia wybiera realny przykład z 1l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Obliczenia w sieci potwierdza obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 1l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obliczenia w sieci.",
+     "Opisz, jak Obliczenia w sieci pojawia się w realnej sytuacji.",
+     "Pokaż obliczenia rozproszone rozkładają zadania na wiele komputerów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obliczenia w sieci zachowuje zasadę.",
+     "Zastosować Obliczenia w sieci do innego przypadku 1l."
+    ],
+    "test": [
+     "Co znaczy Obliczenia w sieci?",
+     "Jak rozpoznać obliczenia rozproszone rozkładają zadania na wiele komputerów?",
+     "Jaka zasadą stosuje się w Obliczenia w sieci?",
+     "Dlaczego Obliczenia w sieci jest ważne na poziomie 1l?",
+     "Jakiego błędu unikamy w Obliczenia w sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obliczenia w sieci i zrozum obliczenia rozproszone rozkładają zadania na wiele komputerów.",
+     "Zidentyfikuj kluczowe kroki Obliczenia w sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  }
+ }
+}

@@ -57,9 +57,9 @@ export function literatureQuickReferenceAttach(panel,options={}){
   overlay.setAttribute('role','dialog');
   overlay.setAttribute('aria-modal','true');
   overlay.setAttribute('aria-label',mode==='dictionary'?t('Dicționar','Dictionary'):t('Gramatică rapidă','Quick grammar'));
-  overlay.style.cssText='position:fixed;inset:0;z-index:22000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.58);padding:12px;box-sizing:border-box;overflow:auto';
+  overlay.style.cssText='position:fixed;top:calc(72px + env(safe-area-inset-top,0px));bottom:calc(110px + env(safe-area-inset-bottom,0px));left:0;right:0;z-index:22000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.58);padding:12px;box-sizing:border-box;overflow:auto';
   const dialog=create('section','lit-quick-dialog');
-  dialog.style.cssText='box-sizing:border-box;display:flex;flex-direction:column;gap:8px;width:min(100%,520px);height:min(65dvh,580px);max-height:calc(100dvh - 24px);min-height:270px;padding:13px;border-radius:14px;background:#fff;color:#202020;box-shadow:0 12px 38px rgba(0,0,0,.35);overflow:hidden';
+  dialog.style.cssText='box-sizing:border-box;display:flex;flex-direction:column;gap:8px;width:min(100%,520px);height:min(65dvh,580px);max-height:100%;min-height:270px;padding:13px;border-radius:14px;background:#fff;color:#202020;box-shadow:0 12px 38px rgba(0,0,0,.35);overflow:hidden';
   const head=create('div','lit-quick-head');
   head.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;flex:0 0 auto';
   const heading=create('strong','',mode==='dictionary'?t('📖 Dicționar','📖 Dictionary'):t('📚 Gramatică rapidă','📚 Quick grammar'));

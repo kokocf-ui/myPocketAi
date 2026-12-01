@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "7",
+ "version": "",
+ "source": "https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf",
+ "sourceTitle": "Programa de studiu pentru disciplina Informatică, gimnaziu, clasele VII–IX, aprobată prin Ordin MECC nr. 906/2019",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Informatică",
+  "Lecția pe înțeles",
+  "Exemplu",
+  "Ce ne arată exemplul",
+  "Exerciții",
+  "Test",
+  "Activități originale, făcute după programa școlară; nu înlocuiesc manualul sau ora de la clasă.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "units": [
+  {
+   "title": "Editoare și documente de text",
+   "keys": [
+    "eu-year-md-lower-7-l01",
+    "eu-year-md-lower-7-l02",
+    "eu-year-md-lower-7-l03",
+    "eu-year-md-lower-7-l04",
+    "eu-year-md-lower-7-l05",
+    "eu-year-md-lower-7-l06",
+    "eu-year-md-lower-7-l07"
+   ]
+  },
+  {
+   "title": "Aplicații colaborative și etică",
+   "keys": [
+    "eu-year-md-lower-7-l08",
+    "eu-year-md-lower-7-l09",
+    "eu-year-md-lower-7-l10",
+    "eu-year-md-lower-7-l11",
+    "eu-year-md-lower-7-l12"
+   ]
+  },
+  {
+   "title": "Concepte suplimentare",
+   "keys": [
+    "eu-year-md-lower-7-l13",
+    "eu-year-md-lower-7-l14",
+    "eu-year-md-lower-7-l15",
+    "eu-year-md-lower-7-l16",
+    "eu-year-md-lower-7-l17",
+    "eu-year-md-lower-7-l18",
+    "eu-year-md-lower-7-l19",
+    "eu-year-md-lower-7-l20",
+    "eu-year-md-lower-7-l21",
+    "eu-year-md-lower-7-l22",
+    "eu-year-md-lower-7-l23",
+    "eu-year-md-lower-7-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-lower-7-l01": {
+   "ro": {
+    "title": "Editorul de text: document și interfață",
+    "theory": "Editorul de text: document și interfață înseamnă un editor creează și modifică documente cu o interfață cu file, rigla și bara de stare. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Editorul de text: document și interfață din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată un editor creează și modifică documente cu o interfață cu file, rigla și bara de stare. În Editorul de text: document și interfață la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Editorul de text: document și interfață.",
+     "Descrii cum apare Editorul de text: document și interfață într-o situație reală.",
+     "Demonstrează un editor creează și modifică documente cu o interfață cu file, rigla și bara de stare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Editorul de text: document și interfață respectă regulă.",
+     "Aplică Editorul de text: document și interfață la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Editorul de text: document și interfață?",
+     "Cum recunoaștem un editor creează și modifică documente cu o interfață cu file, rigla și bara de stare?",
+     "Ce regulă aplicăm în Editorul de text: document și interfață?",
+     "De ce contează Editorul de text: document și interfață la 7?",
+     "Ce greșeală evităm în Editorul de text: document și interfață?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Editorul de text: document și interfață și înțelegeți un editor creează și modifică documente cu o interfață cu file, rigla și bara de stare.",
+     "Identificați pașii esențiali din Editorul de text: document și interfață și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l02": {
+   "ro": {
+    "title": "Salvarea și exportul documentelor",
+    "theory": "În Salvarea și exportul documentelor, salvăm cu nume clar și exportăm ca PDF pentru a păstra aspectul pe orice calculator. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Salvarea și exportul documentelor, Elena își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Salvarea și exportul documentelor confirmă salvăm cu nume clar și exportăm ca PDF pentru a păstra aspectul pe orice calculator. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Salvarea și exportul documentelor.",
+     "Descrii cum apare Salvarea și exportul documentelor într-o situație reală.",
+     "Demonstrează salvăm cu nume clar și exportăm ca PDF pentru a păstra aspectul pe orice calculator cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Salvarea și exportul documentelor respectă regulă.",
+     "Aplică Salvarea și exportul documentelor la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Salvarea și exportul documentelor?",
+     "Cum recunoaștem salvăm cu nume clar și exportăm ca PDF pentru a păstra aspectul pe orice calculator?",
+     "Ce regulă aplicăm în Salvarea și exportul documentelor?",
+     "De ce contează Salvarea și exportul documentelor la 7?",
+     "Ce greșeală evităm în Salvarea și exportul documentelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Salvarea și exportul documentelor și înțelegeți salvăm cu nume clar și exportăm ca PDF pentru a păstra aspectul pe orice calculator.",
+     "Identificați pașii esențiali din Salvarea și exportul documentelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l03": {
+   "ro": {
+    "title": "Formatarea băsica a textului",
+    "theory": "Un concept esențial în Formatarea băsica a textului: schimbăm fontul, mărimea și aliniamentul pentru a face textul citebil și clar. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Andrei aplică Formatarea băsica a textului într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Formatarea băsica a textului, schimbăm fontul, mărimea și aliniamentul pentru a face textul citebil și clar. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Formatarea băsica a textului.",
+     "Descrii cum apare Formatarea băsica a textului într-o situație reală.",
+     "Demonstrează schimbăm fontul, mărimea și aliniamentul pentru a face textul citebil și clar cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Formatarea băsica a textului respectă regulă.",
+     "Aplică Formatarea băsica a textului la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Formatarea băsica a textului?",
+     "Cum recunoaștem schimbăm fontul, mărimea și aliniamentul pentru a face textul citebil și clar?",
+     "Ce regulă aplicăm în Formatarea băsica a textului?",
+     "De ce contează Formatarea băsica a textului la 7?",
+     "Ce greșeală evităm în Formatarea băsica a textului?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Formatarea băsica a textului și înțelegeți schimbăm fontul, mărimea și aliniamentul pentru a face textul citebil și clar.",
+     "Identificați pașii esențiali din Formatarea băsica a textului și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l04": {
+   "ro": {
+    "title": "Deplasarea și selecția în text",
+    "theory": "Deplasarea și selecția în text înseamnă foloseștem tastele și mouse-ul pentru a naviga și a selecta porțiuni de text. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Deplasarea și selecția în text din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată foloseștem tastele și mouse-ul pentru a naviga și a selecta porțiuni de text. În Deplasarea și selecția în text la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Deplasarea și selecția în text.",
+     "Descrii cum apare Deplasarea și selecția în text într-o situație reală.",
+     "Demonstrează foloseștem tastele și mouse-ul pentru a naviga și a selecta porțiuni de text cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Deplasarea și selecția în text respectă regulă.",
+     "Aplică Deplasarea și selecția în text la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Deplasarea și selecția în text?",
+     "Cum recunoaștem foloseștem tastele și mouse-ul pentru a naviga și a selecta porțiuni de text?",
+     "Ce regulă aplicăm în Deplasarea și selecția în text?",
+     "De ce contează Deplasarea și selecția în text la 7?",
+     "Ce greșeală evităm în Deplasarea și selecția în text?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Deplasarea și selecția în text și înțelegeți foloseștem tastele și mouse-ul pentru a naviga și a selecta porțiuni de text.",
+     "Identificați pașii esențiali din Deplasarea și selecția în text și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l05": {
+   "ro": {
+    "title": "Operații cu documentul",
+    "theory": "În Operații cu documentul, nou, deschidere, salvare, salvare cu alt nume și export asigură munca sigura. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Operații cu documentul, Paul își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Operații cu documentul confirmă nou, deschidere, salvare, salvare cu alt nume și export asigură munca sigura. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Operații cu documentul.",
+     "Descrii cum apare Operații cu documentul într-o situație reală.",
+     "Demonstrează nou, deschidere, salvare, salvare cu alt nume și export asigură munca sigura cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Operații cu documentul respectă regulă.",
+     "Aplică Operații cu documentul la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Operații cu documentul?",
+     "Cum recunoaștem nou, deschidere, salvare, salvare cu alt nume și export asigură munca sigura?",
+     "Ce regulă aplicăm în Operații cu documentul?",
+     "De ce contează Operații cu documentul la 7?",
+     "Ce greșeală evităm în Operații cu documentul?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Operații cu documentul și înțelegeți nou, deschidere, salvare, salvare cu alt nume și export asigură munca sigura.",
+     "Identificați pașii esențiali din Operații cu documentul și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l06": {
+   "ro": {
+    "title": "Editoare audio și video",
+    "theory": "Un concept esențial în Editoare audio și video: editoarea audio/video captează, înregistrează și modifică sunetul și imaginea în motion. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Ion aplică Editoare audio și video într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Editoare audio și video, editoarea audio/video captează, înregistrează și modifică sunetul și imaginea în motion. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Editoare audio și video.",
+     "Descrii cum apare Editoare audio și video într-o situație reală.",
+     "Demonstrează editoarea audio/video captează, înregistrează și modifică sunetul și imaginea în motion cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Editoare audio și video respectă regulă.",
+     "Aplică Editoare audio și video la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Editoare audio și video?",
+     "Cum recunoaștem editoarea audio/video captează, înregistrează și modifică sunetul și imaginea în motion?",
+     "Ce regulă aplicăm în Editoare audio și video?",
+     "De ce contează Editoare audio și video la 7?",
+     "Ce greșeală evităm în Editoare audio și video?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Editoare audio și video și înțelegeți editoarea audio/video captează, înregistrează și modifică sunetul și imaginea în motion.",
+     "Identificați pașii esențiali din Editoare audio și video și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l07": {
+   "ro": {
+    "title": "Schițare și ulterior asamblare",
+    "theory": "Schițare și ulterior asamblare înseamnă se înregistrează clipuri, se tăia și se asambla pentru a obține un material coerent. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Daria ia un exemplu concret de Schițare și ulterior asamblare din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată se înregistrează clipuri, se tăia și se asambla pentru a obține un material coerent. În Schițare și ulterior asamblare la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Schițare și ulterior asamblare.",
+     "Descrii cum apare Schițare și ulterior asamblare într-o situație reală.",
+     "Demonstrează se înregistrează clipuri, se tăia și se asambla pentru a obține un material coerent cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Schițare și ulterior asamblare respectă regulă.",
+     "Aplică Schițare și ulterior asamblare la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Schițare și ulterior asamblare?",
+     "Cum recunoaștem se înregistrează clipuri, se tăia și se asambla pentru a obține un material coerent?",
+     "Ce regulă aplicăm în Schițare și ulterior asamblare?",
+     "De ce contează Schițare și ulterior asamblare la 7?",
+     "Ce greșeală evităm în Schițare și ulterior asamblare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Schițare și ulterior asamblare și înțelegeți se înregistrează clipuri, se tăia și se asambla pentru a obține un material coerent.",
+     "Identificați pașii esențiali din Schițare și ulterior asamblare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l08": {
+   "ro": {
+    "title": "Munca colaborativă pe document",
+    "theory": "În Munca colaborativă pe document, aplicațiile permit scrierea în comun și modificarea simultană a documentelor. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Ana aplică Munca colaborativă pe document într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Munca colaborativă pe document, aplicațiile permit scrierea în comun și modificarea simultană a documentelor. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Munca colaborativă pe document.",
+     "Descrii cum apare Munca colaborativă pe document într-o situație reală.",
+     "Demonstrează aplicațiile permit scrierea în comun și modificarea simultană a documentelor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Munca colaborativă pe document respectă regulă.",
+     "Aplică Munca colaborativă pe document la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Munca colaborativă pe document?",
+     "Cum recunoaștem aplicațiile permit scrierea în comun și modificarea simultană a documentelor?",
+     "Ce regulă aplicăm în Munca colaborativă pe document?",
+     "De ce contează Munca colaborativă pe document la 7?",
+     "Ce greșeală evităm în Munca colaborativă pe document?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Munca colaborativă pe document și înțelegeți aplicațiile permit scrierea în comun și modificarea simultană a documentelor.",
+     "Identificați pașii esențiali din Munca colaborativă pe document și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l09": {
+   "ro": {
+    "title": "Regulile de etică în mediul digital",
+    "theory": "Un concept esențial în Regulile de etică în mediul digital: respectăm autorul, nu publicăm date personale și verificăm informațiile. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Regulile de etică în mediul digital din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată respectăm autorul, nu publicăm date personale și verificăm informațiile. În Regulile de etică în mediul digital la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Regulile de etică în mediul digital.",
+     "Descrii cum apare Regulile de etică în mediul digital într-o situație reală.",
+     "Demonstrează respectăm autorul, nu publicăm date personale și verificăm informațiile cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Regulile de etică în mediul digital respectă regulă.",
+     "Aplică Regulile de etică în mediul digital la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Regulile de etică în mediul digital?",
+     "Cum recunoaștem respectăm autorul, nu publicăm date personale și verificăm informațiile?",
+     "Ce regulă aplicăm în Regulile de etică în mediul digital?",
+     "De ce contează Regulile de etică în mediul digital la 7?",
+     "Ce greșeală evităm în Regulile de etică în mediul digital?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Regulile de etică în mediul digital și înțelegeți respectăm autorul, nu publicăm date personale și verificăm informațiile.",
+     "Identificați pașii esențiali din Regulile de etică în mediul digital și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l10": {
+   "ro": {
+    "title": "Verificarea sursei informațiilor",
+    "theory": "Verificarea sursei informațiilor înseamnă citim cu criticitate și confirmăm sursa pentru a evita răspândirea de informații false. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Verificarea sursei informațiilor, Elena își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Verificarea sursei informațiilor confirmă citim cu criticitate și confirmăm sursa pentru a evita răspândirea de informații false. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Verificarea sursei informațiilor.",
+     "Descrii cum apare Verificarea sursei informațiilor într-o situație reală.",
+     "Demonstrează citim cu criticitate și confirmăm sursa pentru a evita răspândirea de informații false cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Verificarea sursei informațiilor respectă regulă.",
+     "Aplică Verificarea sursei informațiilor la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Verificarea sursei informațiilor?",
+     "Cum recunoaștem citim cu criticitate și confirmăm sursa pentru a evita răspândirea de informații false?",
+     "Ce regulă aplicăm în Verificarea sursei informațiilor?",
+     "De ce contează Verificarea sursei informațiilor la 7?",
+     "Ce greșeală evităm în Verificarea sursei informațiilor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Verificarea sursei informațiilor și înțelegeți citim cu criticitate și confirmăm sursa pentru a evita răspândirea de informații false.",
+     "Identificați pașii esențiali din Verificarea sursei informațiilor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l11": {
+   "ro": {
+    "title": "Mediul de programare: variabile",
+    "theory": "În Mediul de programare: variabile, datele se stochează în variabile cu nume și tip, care păstrează valori. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Andrei aplică Mediul de programare: variabile într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Mediul de programare: variabile, datele se stochează în variabile cu nume și tip, care păstrează valori. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Mediul de programare: variabile.",
+     "Descrii cum apare Mediul de programare: variabile într-o situație reală.",
+     "Demonstrează datele se stochează în variabile cu nume și tip, care păstrează valori cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Mediul de programare: variabile respectă regulă.",
+     "Aplică Mediul de programare: variabile la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Mediul de programare: variabile?",
+     "Cum recunoaștem datele se stochează în variabile cu nume și tip, care păstrează valori?",
+     "Ce regulă aplicăm în Mediul de programare: variabile?",
+     "De ce contează Mediul de programare: variabile la 7?",
+     "Ce greșeală evităm în Mediul de programare: variabile?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Mediul de programare: variabile și înțelegeți datele se stochează în variabile cu nume și tip, care păstrează valori.",
+     "Identificați pașii esențiali din Mediul de programare: variabile și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l12": {
+   "ro": {
+    "title": "Algoritmi și instrucțiuni",
+    "theory": "Un concept esențial în Algoritmi și instrucțiuni: un algoritm descrie soluția pas cu pas și se scrie într-un limbaj de programare. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Algoritmi și instrucțiuni din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată un algoritm descrie soluția pas cu pas și se scrie într-un limbaj de programare. În Algoritmi și instrucțiuni la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Algoritmi și instrucțiuni.",
+     "Descrii cum apare Algoritmi și instrucțiuni într-o situație reală.",
+     "Demonstrează un algoritm descrie soluția pas cu pas și se scrie într-un limbaj de programare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Algoritmi și instrucțiuni respectă regulă.",
+     "Aplică Algoritmi și instrucțiuni la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Algoritmi și instrucțiuni?",
+     "Cum recunoaștem un algoritm descrie soluția pas cu pas și se scrie într-un limbaj de programare?",
+     "Ce regulă aplicăm în Algoritmi și instrucțiuni?",
+     "De ce contează Algoritmi și instrucțiuni la 7?",
+     "Ce greșeală evităm în Algoritmi și instrucțiuni?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Algoritmi și instrucțiuni și înțelegeți un algoritm descrie soluția pas cu pas și se scrie într-un limbaj de programare.",
+     "Identificați pașii esențiali din Algoritmi și instrucțiuni și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l13": {
+   "ro": {
+    "title": "Clopul de date și unități",
+    "theory": "Clopul de date și unități înseamnă datele sunt măsurate în biți, octeți și alte unități binary. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Paul aplică Clopul de date și unități într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Clopul de date și unități, datele sunt măsurate în biți, octeți și alte unități binary. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Clopul de date și unități.",
+     "Descrii cum apare Clopul de date și unități într-o situație reală.",
+     "Demonstrează datele sunt măsurate în biți, octeți și alte unități binary cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Clopul de date și unități respectă regulă.",
+     "Aplică Clopul de date și unități la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Clopul de date și unități?",
+     "Cum recunoaștem datele sunt măsurate în biți, octeți și alte unități binary?",
+     "Ce regulă aplicăm în Clopul de date și unități?",
+     "De ce contează Clopul de date și unități la 7?",
+     "Ce greșeală evităm în Clopul de date și unități?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Clopul de date și unități și înțelegeți datele sunt măsurate în biți, octeți și alte unități binary.",
+     "Identificați pașii esențiali din Clopul de date și unități și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l14": {
+   "ro": {
+    "title": "Convertirea de date",
+    "theory": "În Convertirea de date, datele se convertesc între tipuri și formate pentru a fi folosite corect. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Ion ia un exemplu concret de Convertirea de date din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată datele se convertesc între tipuri și formate pentru a fi folosite corect. În Convertirea de date la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Convertirea de date.",
+     "Descrii cum apare Convertirea de date într-o situație reală.",
+     "Demonstrează datele se convertesc între tipuri și formate pentru a fi folosite corect cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Convertirea de date respectă regulă.",
+     "Aplică Convertirea de date la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Convertirea de date?",
+     "Cum recunoaștem datele se convertesc între tipuri și formate pentru a fi folosite corect?",
+     "Ce regulă aplicăm în Convertirea de date?",
+     "De ce contează Convertirea de date la 7?",
+     "Ce greșeală evităm în Convertirea de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Convertirea de date și înțelegeți datele se convertesc între tipuri și formate pentru a fi folosite corect.",
+     "Identificați pașii esențiali din Convertirea de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l15": {
+   "ro": {
+    "title": "Interfața utilizator",
+    "theory": "Un concept esențial în Interfața utilizator: interfața permite interacționarea cu programul prin elemente vizuale. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Interfața utilizator, Daria își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Interfața utilizator confirmă interfața permite interacționarea cu programul prin elemente vizuale. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Interfața utilizator.",
+     "Descrii cum apare Interfața utilizator într-o situație reală.",
+     "Demonstrează interfața permite interacționarea cu programul prin elemente vizuale cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Interfața utilizator respectă regulă.",
+     "Aplică Interfața utilizator la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Interfața utilizator?",
+     "Cum recunoaștem interfața permite interacționarea cu programul prin elemente vizuale?",
+     "Ce regulă aplicăm în Interfața utilizator?",
+     "De ce contează Interfața utilizator la 7?",
+     "Ce greșeală evităm în Interfața utilizator?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Interfața utilizator și înțelegeți interfața permite interacționarea cu programul prin elemente vizuale.",
+     "Identificați pașii esențiali din Interfața utilizator și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l16": {
+   "ro": {
+    "title": "Meniuri și comando",
+    "theory": "Meniuri și comando înseamnă meniuri și comenzi permit accesul la funcțiile programului. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ana aplică Meniuri și comando într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Meniuri și comando, meniuri și comenzi permit accesul la funcțiile programului. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Meniuri și comando.",
+     "Descrii cum apare Meniuri și comando într-o situație reală.",
+     "Demonstrează meniuri și comenzi permit accesul la funcțiile programului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Meniuri și comando respectă regulă.",
+     "Aplică Meniuri și comando la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Meniuri și comando?",
+     "Cum recunoaștem meniuri și comenzi permit accesul la funcțiile programului?",
+     "Ce regulă aplicăm în Meniuri și comando?",
+     "De ce contează Meniuri și comando la 7?",
+     "Ce greșeală evităm în Meniuri și comando?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Meniuri și comando și înțelegeți meniuri și comenzi permit accesul la funcțiile programului.",
+     "Identificați pașii esențiali din Meniuri și comando și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l17": {
+   "ro": {
+    "title": "Căutarea în text",
+    "theory": "În Căutarea în text, căutarea în text găsește și substituie fragmente conform criteriilor. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Căutarea în text din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată căutarea în text găsește și substituie fragmente conform criteriilor. În Căutarea în text la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Căutarea în text.",
+     "Descrii cum apare Căutarea în text într-o situație reală.",
+     "Demonstrează căutarea în text găsește și substituie fragmente conform criteriilor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Căutarea în text respectă regulă.",
+     "Aplică Căutarea în text la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Căutarea în text?",
+     "Cum recunoaștem căutarea în text găsește și substituie fragmente conform criteriilor?",
+     "Ce regulă aplicăm în Căutarea în text?",
+     "De ce contează Căutarea în text la 7?",
+     "Ce greșeală evităm în Căutarea în text?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Căutarea în text și înțelegeți căutarea în text găsește și substituie fragmente conform criteriilor.",
+     "Identificați pașii esențiali din Căutarea în text și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l18": {
+   "ro": {
+    "title": "Tablouri și calcule",
+    "theory": "Un concept esențial în Tablouri și calcule: tablouri înfășoară date în celule unde se execută calcule numerice. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Tablouri și calcule, Elena își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Tablouri și calcule confirmă tablouri înfășoară date în celule unde se execută calcule numerice. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Tablouri și calcule.",
+     "Descrii cum apare Tablouri și calcule într-o situație reală.",
+     "Demonstrează tablouri înfășoară date în celule unde se execută calcule numerice cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Tablouri și calcule respectă regulă.",
+     "Aplică Tablouri și calcule la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Tablouri și calcule?",
+     "Cum recunoaștem tablouri înfășoară date în celule unde se execută calcule numerice?",
+     "Ce regulă aplicăm în Tablouri și calcule?",
+     "De ce contează Tablouri și calcule la 7?",
+     "Ce greșeală evităm în Tablouri și calcule?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Tablouri și calcule și înțelegeți tablouri înfășoară date în celule unde se execută calcule numerice.",
+     "Identificați pașii esențiali din Tablouri și calcule și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l19": {
+   "ro": {
+    "title": "Grafice și diagrame",
+    "theory": "Grafice și diagrame înseamnă graficele și diagramele prezintă date numerice în formă vizuală. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Andrei aplică Grafice și diagrame într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Grafice și diagrame, graficele și diagramele prezintă date numerice în formă vizuală. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Grafice și diagrame.",
+     "Descrii cum apare Grafice și diagrame într-o situație reală.",
+     "Demonstrează graficele și diagramele prezintă date numerice în formă vizuală cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Grafice și diagrame respectă regulă.",
+     "Aplică Grafice și diagrame la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Grafice și diagrame?",
+     "Cum recunoaștem graficele și diagramele prezintă date numerice în formă vizuală?",
+     "Ce regulă aplicăm în Grafice și diagrame?",
+     "De ce contează Grafice și diagrame la 7?",
+     "Ce greșeală evităm în Grafice și diagrame?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Grafice și diagrame și înțelegeți graficele și diagramele prezintă date numerice în formă vizuală.",
+     "Identificați pașii esențiali din Grafice și diagrame și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l20": {
+   "ro": {
+    "title": "Filtre și sortare",
+    "theory": "În Filtre și sortare, filtrele și sortarea ajută la organizarea datelor pentru analiză. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Filtre și sortare din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată filtrele și sortarea ajută la organizarea datelor pentru analiză. În Filtre și sortare la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Filtre și sortare.",
+     "Descrii cum apare Filtre și sortare într-o situație reală.",
+     "Demonstrează filtrele și sortarea ajută la organizarea datelor pentru analiză cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Filtre și sortare respectă regulă.",
+     "Aplică Filtre și sortare la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Filtre și sortare?",
+     "Cum recunoaștem filtrele și sortarea ajută la organizarea datelor pentru analiză?",
+     "Ce regulă aplicăm în Filtre și sortare?",
+     "De ce contează Filtre și sortare la 7?",
+     "Ce greșeală evităm în Filtre și sortare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Filtre și sortare și înțelegeți filtrele și sortarea ajută la organizarea datelor pentru analiză.",
+     "Identificați pașii esențiali din Filtre și sortare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l21": {
+   "ro": {
+    "title": "Securitatea calculatoarelor",
+    "theory": "Un concept esențial în Securitatea calculatoarelor: calculatoarele se protejează de virusuri și acces neautorizat. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Securitatea calculatoarelor, Paul își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Securitatea calculatoarelor confirmă calculatoarele se protejează de virusuri și acces neautorizat. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea calculatoarelor.",
+     "Descrii cum apare Securitatea calculatoarelor într-o situație reală.",
+     "Demonstrează calculatoarele se protejează de virusuri și acces neautorizat cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea calculatoarelor respectă regulă.",
+     "Aplică Securitatea calculatoarelor la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea calculatoarelor?",
+     "Cum recunoaștem calculatoarele se protejează de virusuri și acces neautorizat?",
+     "Ce regulă aplicăm în Securitatea calculatoarelor?",
+     "De ce contează Securitatea calculatoarelor la 7?",
+     "Ce greșeală evităm în Securitatea calculatoarelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea calculatoarelor și înțelegeți calculatoarele se protejează de virusuri și acces neautorizat.",
+     "Identificați pașii esențiali din Securitatea calculatoarelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l22": {
+   "ro": {
+    "title": "Actualizările software",
+    "theory": "Actualizările software înseamnă actualizările software îmbunătățesc securitatea și funcționalitatea. La nivelul 7 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ion aplică Actualizările software într-o situație simplă de la 7: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Actualizările software, actualizările software îmbunătățesc securitatea și funcționalitatea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Actualizările software.",
+     "Descrii cum apare Actualizările software într-o situație reală.",
+     "Demonstrează actualizările software îmbunătățesc securitatea și funcționalitatea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Actualizările software respectă regulă.",
+     "Aplică Actualizările software la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Actualizările software?",
+     "Cum recunoaștem actualizările software îmbunătățesc securitatea și funcționalitatea?",
+     "Ce regulă aplicăm în Actualizările software?",
+     "De ce contează Actualizările software la 7?",
+     "Ce greșeală evităm în Actualizările software?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Actualizările software și înțelegeți actualizările software îmbunătățesc securitatea și funcționalitatea.",
+     "Identificați pașii esențiali din Actualizările software și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l23": {
+   "ro": {
+    "title": "Backup și restaurare",
+    "theory": "În Backup și restaurare, backup-ul păstrează copii ale datelor pentru restaurare la nevoie. Anul 7 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Daria ia un exemplu concret de Backup și restaurare din programul de clasa 7 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată backup-ul păstrează copii ale datelor pentru restaurare la nevoie. În Backup și restaurare la 7, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Backup și restaurare.",
+     "Descrii cum apare Backup și restaurare într-o situație reală.",
+     "Demonstrează backup-ul păstrează copii ale datelor pentru restaurare la nevoie cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Backup și restaurare respectă regulă.",
+     "Aplică Backup și restaurare la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Backup și restaurare?",
+     "Cum recunoaștem backup-ul păstrează copii ale datelor pentru restaurare la nevoie?",
+     "Ce regulă aplicăm în Backup și restaurare?",
+     "De ce contează Backup și restaurare la 7?",
+     "Ce greșeală evităm în Backup și restaurare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Backup și restaurare și înțelegeți backup-ul păstrează copii ale datelor pentru restaurare la nevoie.",
+     "Identificați pașii esențiali din Backup și restaurare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l24": {
+   "ro": {
+    "title": "Calcularea în rețea",
+    "theory": "Un concept esențial în Calcularea în rețea: calculul distribuit împarte sarcinile pe mai multe calculatoare. În clasa/anul 7 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Calcularea în rețea, Ana își alege un exemplu real din 7 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Calcularea în rețea confirmă calculul distribuit împarte sarcinile pe mai multe calculatoare. La clasa 7 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Calcularea în rețea.",
+     "Descrii cum apare Calcularea în rețea într-o situație reală.",
+     "Demonstrează calculul distribuit împarte sarcinile pe mai multe calculatoare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Calcularea în rețea respectă regulă.",
+     "Aplică Calcularea în rețea la un alt caz de la 7."
+    ],
+    "test": [
+     "Ce înseamnă Calcularea în rețea?",
+     "Cum recunoaștem calculul distribuit împarte sarcinile pe mai multe calculatoare?",
+     "Ce regulă aplicăm în Calcularea în rețea?",
+     "De ce contează Calcularea în rețea la 7?",
+     "Ce greșeală evităm în Calcularea în rețea?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Calcularea în rețea și înțelegeți calculul distribuit împarte sarcinile pe mai multe calculatoare.",
+     "Identificați pașii esențiali din Calcularea în rețea și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  }
+ }
+}

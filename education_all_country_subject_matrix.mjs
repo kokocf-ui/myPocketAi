@@ -15,8 +15,42 @@ import {FOREIGN_TOPICS} from './foreign_languages_curriculum.mjs';
 import {examByGrade} from './exam_curriculum_europe.mjs';
 import {mathCountryGradeAreas,mathCountryStudyYears} from './math_country_grade_areas.mjs';
 
+// Official national Informatics / Computing curriculum sources per country.
+// verified=true only where the curriculum is a national statutory framework.
+// gradeSpecific=true means the unit list is bound to the selected school year.
+export const COUNTRY_COMPUTING_CURRICULA={
+ RO:{source:'https://www.edu.ro/Ordin_ministru_3393_2017',
+  verified:true,gradeSpecific:true,
+  grades:['1','2','3','4','5','6','7','8','9','10','11','12'],
+  note:'Programa de Informatică și TIC (ord. ME 3393/2017); manuale aprobate pentru fiecare clasă.'},
+ 'GB-ENG':{source:'https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study',
+  verified:true,gradeSpecific:false,
+  grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
+  note:''},
+ MD:{source:'https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf',
+  verified:true,gradeSpecific:true,
+  grades:['7','8','9','10','11','12'],
+  note:'Ordin MECC 906/2019 — Informatică obligatorie, cl. VII-IX (gimnaziu) și X-XII (liceu).'},
+ FR:{source:'https://education.gouv.fr/content/resources/document/Annexe-programme-de-sciences-et-technologie-du-cycle-3-365166',
+  verified:true,gradeSpecific:true,
+  grades:['CM1','CM2','6','5','4','3','2nde','1re','terminale'],
+  note:'Sciences numériques et technologie (cycle 3/collège) și NSI lycée (BOEN 25/06/2023).'},
+ IT:{source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27',
+  verified:true,gradeSpecific:true,
+  grades:['1','2','3','4','5','6','7','8','1o','2o','3o'],
+  note:'DM 221/2025 (GU 27/01/2026) — Informatica nei nuclei di Tecnologia, graduale dal 2026/27.'},
+ DE:{source:'https://kultusministerium.hessen.de/sites/kultusministerium.hessen.de/files/2024-08/kerncurriculum_informatik_wahlunterricht_sek_i.pdf',
+  verified:true,gradeSpecific:true,
+  grades:['7','8','9','10','11','12','13'],
+  note:'Hessen — Kerncurriculum Informatik (Wahlunterricht Sek I, Oberstufe); Land-specific.'},
+ PL:{source:'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019',
+  verified:true,gradeSpecific:true,
+  grades:['4','5','6','7','8','1l','2l','3l'],
+  note:'Dz.U. 2024 poz.1019 — Informatika od kl. IV szkoły podstawowej (w życie 01/09/2024).'}
+};
+
 export const EDUCATION_SCHOOL_YEAR='2026/27';
-export const EDUCATION_EUROPE_COUNTRIES=Object.freeze('AD AL AT BA BE BG BY CH CY CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SK SM TR UA VA XK GB-ENG GB-SCT GB-WLS GB-NIR'.split(' '));
+export const EDUCATION_EUROPE_COUNTRIES=Object.freeze('AD AL AT BA BE BG BY CH CY CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SK SM TR UA XK GB-ENG GB-SCT GB-WLS GB-NIR'.split(' '));
 export const EDUCATION_CORE_SUBJECTS=Object.freeze(['mathematics','physics','chemistry','biology','astronomy','history','geography','computing','literature','foreign_languages','exams']);
 export const EDUCATION_SCHOOL_STAGES=Object.freeze(['beginner','lower','medium','advanced']);
 const allowedCountries=new Set(EDUCATION_EUROPE_COUNTRIES);
@@ -105,20 +139,29 @@ function subjectInventory(subject,{country,stage,grade,track}){
     'Program general de științe diferențiat pe clase; nu este manual sau programă națională verificată.'};
  }
  if(subject==='computing'){
-  // England: computing has a statutory National Curriculum programme of study
-  // for KS1-KS3 (Y1-Y9). KS3 content belongs to the secondary-level unit path.
-  // At KS4 the DfE GCSE subject content is delivered through exam boards, so
-  // Y10-Y11 remain board-dependent rather than framework-verified.
+  // National sources for each finalized country's Informatics / Computing
+  // curriculum. England: statutory National Curriculum PoS for KS1-KS3 (Y1-Y9);
+  // KS4-5 are exam-board dependent. Romania: edu.ro curriculum + manuale.
+  // Moldova: MECC ordin 906/2019 (gimnaziu VII-IX, liceu X-XII). France:
+  // sciences numériques et technologie (cycle 3/collège) + NSI lycée. Italy:
+  // DM 221/2025 nuclei di tecnologia + DM 211/2025 (liceo). Hessen: Kerncurriculum
+  // Informatik Wahlunterricht Sek I + gymnasiale Oberstufe. Poland: Dz.U. 2024
+  // poz.1019 (informatyka from class IV).
+  const national=COUNTRY_COMPUTING_CURRICULA[country];
   const eng=country==='GB-ENG';
   const ks3=eng&&stage==='lower';
   const pathLevel=stage==='advanced'?'advanced':stage==='medium'||ks3?'medium':'beginner';
   const engSource=(eng&&(stage==='beginner'||ks3))?'https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study'
    :stage==='medium'?'https://www.aqa.org.uk/subjects/computer-science-and-it/gcse/computer-science-8525':null;
+  let source=engSource;
+  if(national)source=national.source;
+  const note=(stage==='medium'&&eng)?'GCSE Computer Science depinde de awarding body: AQA 8525, Pearson Edexcel 1CP2, OCR J277.':
+   (stage==='advanced'&&eng)?'A-level Computer Science: AQA 7517, Pearson Edexcel 9COM, OCR H446.':
+   (national&&national.note)?national.note:'';
   return {units:COMPUTING_PATHS.filter(p=>p.level===pathLevel).map(p=>
    unit(p.id,p.ro,p.en,'',COMPUTING_TOPICS.filter(t=>t.path===p.id).length)),
-   verified:eng&&(stage==='beginner'||ks3),gradeSpecific:false,source:engSource,
-   note:stage==='medium'&&eng?'GCSE Computer Science depinde de awarding body: AQA 8525, Pearson Edexcel 1CP2, OCR J277.':
-    stage==='advanced'&&eng?'A-level Computer Science: AQA 7517, Pearson Edexcel 9COM, OCR H446.':''};
+   verified:Boolean(national&&national.verified)||eng&&(stage==='beginner'||ks3),
+   gradeSpecific:Boolean(national&&national.gradeSpecific),source:source||null,note:note};
  }
  if(subject==='foreign_languages'){
   // England: languages are statutory from KS2 (Y3) through KS3 (Y9); one
@@ -149,7 +192,7 @@ export function educationSubjectSchoolPlan({country,stage,grade,subject,track=''
   // ES Mathematics choices for ESO 4/Bachillerato must specify A/B or
   // the correct Bachillerato modality. Other subjects retain the original
   // national school-year IDs without any changes to their existing picker.
-  !(key==='mathematics'&&['ES','MT','VA','RO'].includes(code)&&
+  !(key==='mathematics'&&['ES','MT','RO'].includes(code)&&
     !mathsYears.some(x=>x.id===g));
  if(!valid)return {country:code,stage:st,grade:g,subject:key,status:'invalid-selection',
   units:[],schoolYear:EDUCATION_SCHOOL_YEAR,gradeStatus:school.status,verifiedManual:false};
@@ -187,7 +230,7 @@ export function educationCoverageTotals(){
  for(const code of EDUCATION_EUROPE_COUNTRIES)for(const stage of EDUCATION_SCHOOL_STAGES){
   const years=educationCountrySchoolYears(code,stage);
   if(years.status==='grade-unmapped')totals.unmappedStages++;
-  const separateMathYears=['ES','MT','VA','RO'].includes(code);
+  const separateMathYears=['ES','MT','RO'].includes(code);
   const mathYears=separateMathYears?
    mathCountryStudyYears({country:code,stage,years:years.years}):[];
   const canonicalIds=new Set(years.years.map(x=>String(x.id)));

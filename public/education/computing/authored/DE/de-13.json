@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "",
+ "source": "https://kultusministerium.hessen.de/sites/default/files/2024-06/kch_informatik.pdf",
+ "sourceTitle": "Kerncurriculum Informatik — Wahlunterricht Sekundarstufe I (Hessen), Jahrgangsstufen 7–10",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Originale Aktivität · Deutschland · Informatik",
+  "Die Lektion zum Verstehen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Test",
+  "Originale Aktivitäten nach dem Lehrplan; sie ersetzen kein Lehrbuch und keinen Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Antworten (prüfe nach dem Beenden)"
+ ],
+ "units": [
+  {
+   "title": "Projektarbeit und Zukunft",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06"
+   ]
+  },
+  {
+   "title": "Zukunft und Ethik",
+   "keys": [
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08",
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12"
+   ]
+  },
+  {
+   "title": "Ergänzende Konzepte",
+   "keys": [
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15",
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18",
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21",
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Kompetenzintegration",
+    "theory": "Kompetenzintegration bedeutet ein Abschlussprojekt integriert Analyse, Programmierung, Datenbanken und Sicherheit. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Kompetenzintegration aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt ein Abschlussprojekt integriert Analyse, Programmierung, Datenbanken und Sicherheit. In Kompetenzintegration auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Kompetenzintegration.",
+     "Beschreibe, wie Kompetenzintegration in einer wirklichen Situation vorkommt.",
+     "Zeige ein Abschlussprojekt integriert Analyse, Programmierung, Datenbanken und Sicherheit mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Kompetenzintegration die Regel beachtet.",
+     "Wende Kompetenzintegration auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Kompetenzintegration?",
+     "Wie erkennt man ein Abschlussprojekt integriert Analyse, Programmierung, Datenbanken und Sicherheit?",
+     "Welche Regel gilt in Kompetenzintegration?",
+     "Warum ist Kompetenzintegration auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Kompetenzintegration?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Kompetenzintegration aufmerksam und verstehe ein Abschlussprojekt integriert Analyse, Programmierung, Datenbanken und Sicherheit.",
+     "Identifiziere die wesentlichen Schritte von Kompetenzintegration und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Planung",
+    "theory": "Im Planung gilt Planung zerlegt das Projekt in Module und Schritte. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Planung wählt Max ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Planung bestätigt Planung zerlegt das Projekt in Module und Schritte. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Planung.",
+     "Beschreibe, wie Planung in einer wirklichen Situation vorkommt.",
+     "Zeige Planung zerlegt das Projekt in Module und Schritte mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Planung die Regel beachtet.",
+     "Wende Planung auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Planung?",
+     "Wie erkennt man Planung zerlegt das Projekt in Module und Schritte?",
+     "Welche Regel gilt in Planung?",
+     "Warum ist Planung auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Planung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Planung aufmerksam und verstehe Planung zerlegt das Projekt in Module und Schritte.",
+     "Identifiziere die wesentlichen Schritte von Planung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Jedes Modul testen",
+    "theory": "Ein wesentliches Konzept des Jedes Modul testen: man testet jedes Modul und die Integration für Korrektheit. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Emma wendet Jedes Modul testen in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Jedes Modul testen ergibt sich man testet jedes Modul und die Integration für Korrektheit. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Jedes Modul testen.",
+     "Beschreibe, wie Jedes Modul testen in einer wirklichen Situation vorkommt.",
+     "Zeige man testet jedes Modul und die Integration für Korrektheit mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Jedes Modul testen die Regel beachtet.",
+     "Wende Jedes Modul testen auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Jedes Modul testen?",
+     "Wie erkennt man man testet jedes Modul und die Integration für Korrektheit?",
+     "Welche Regel gilt in Jedes Modul testen?",
+     "Warum ist Jedes Modul testen auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Jedes Modul testen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Jedes Modul testen aufmerksam und verstehe man testet jedes Modul und die Integration für Korrektheit.",
+     "Identifiziere die wesentlichen Schritte von Jedes Modul testen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Lieferdokumentation",
+    "theory": "Lieferdokumentation bedeutet Lieferdokumentation erklärt Implementierung und Nutzung. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Lieferdokumentation aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Lieferdokumentation erklärt Implementierung und Nutzung. In Lieferdokumentation auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Lieferdokumentation.",
+     "Beschreibe, wie Lieferdokumentation in einer wirklichen Situation vorkommt.",
+     "Zeige Lieferdokumentation erklärt Implementierung und Nutzung mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Lieferdokumentation die Regel beachtet.",
+     "Wende Lieferdokumentation auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Lieferdokumentation?",
+     "Wie erkennt man Lieferdokumentation erklärt Implementierung und Nutzung?",
+     "Welche Regel gilt in Lieferdokumentation?",
+     "Warum ist Lieferdokumentation auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Lieferdokumentation?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Lieferdokumentation aufmerksam und verstehe Lieferdokumentation erklärt Implementierung und Nutzung.",
+     "Identifiziere die wesentlichen Schritte von Lieferdokumentation und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Projektlieferung",
+    "theory": "Im Projektlieferung gilt man liefert das Projekt mit Version und Bericht. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Projektlieferung wählt Clara ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Projektlieferung bestätigt man liefert das Projekt mit Version und Bericht. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Projektlieferung.",
+     "Beschreibe, wie Projektlieferung in einer wirklichen Situation vorkommt.",
+     "Zeige man liefert das Projekt mit Version und Bericht mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Projektlieferung die Regel beachtet.",
+     "Wende Projektlieferung auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Projektlieferung?",
+     "Wie erkennt man man liefert das Projekt mit Version und Bericht?",
+     "Welche Regel gilt in Projektlieferung?",
+     "Warum ist Projektlieferung auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Projektlieferung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Projektlieferung aufmerksam und verstehe man liefert das Projekt mit Version und Bericht.",
+     "Identifiziere die wesentlichen Schritte von Projektlieferung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Kompetenzsicherung",
+    "theory": "Ein wesentliches Konzept des Kompetenzsicherung: Kompetenzsicherung festigt Fähigkeiten durch Praxis. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Jonas wendet Kompetenzsicherung in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Kompetenzsicherung ergibt sich Kompetenzsicherung festigt Fähigkeiten durch Praxis. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Kompetenzsicherung.",
+     "Beschreibe, wie Kompetenzsicherung in einer wirklichen Situation vorkommt.",
+     "Zeige Kompetenzsicherung festigt Fähigkeiten durch Praxis mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Kompetenzsicherung die Regel beachtet.",
+     "Wende Kompetenzsicherung auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Kompetenzsicherung?",
+     "Wie erkennt man Kompetenzsicherung festigt Fähigkeiten durch Praxis?",
+     "Welche Regel gilt in Kompetenzsicherung?",
+     "Warum ist Kompetenzsicherung auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Kompetenzsicherung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Kompetenzsicherung aufmerksam und verstehe Kompetenzsicherung festigt Fähigkeiten durch Praxis.",
+     "Identifiziere die wesentlichen Schritte von Kompetenzsicherung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Zukunftstechnologien",
+    "theory": "Zukunftstechnologien bedeutet Zukunftstechnologien wie KI und Automatisierung verändern Arbeit und Leben. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Zukunftstechnologien wählt Lena ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Zukunftstechnologien bestätigt Zukunftstechnologien wie KI und Automatisierung verändern Arbeit und Leben. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Zukunftstechnologien.",
+     "Beschreibe, wie Zukunftstechnologien in einer wirklichen Situation vorkommt.",
+     "Zeige Zukunftstechnologien wie KI und Automatisierung verändern Arbeit und Leben mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Zukunftstechnologien die Regel beachtet.",
+     "Wende Zukunftstechnologien auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Zukunftstechnologien?",
+     "Wie erkennt man Zukunftstechnologien wie KI und Automatisierung verändern Arbeit und Leben?",
+     "Welche Regel gilt in Zukunftstechnologien?",
+     "Warum ist Zukunftstechnologien auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Zukunftstechnologien?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Zukunftstechnologien aufmerksam und verstehe Zukunftstechnologien wie KI und Automatisierung verändern Arbeit und Leben.",
+     "Identifiziere die wesentlichen Schritte von Zukunftstechnologien und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "KI und Arbeit",
+    "theory": "Im KI und Arbeit gilt KI verschiebt Arbeitsplätze und schafft neue Rollen. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Mia wendet KI und Arbeit in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum KI und Arbeit ergibt sich KI verschiebt Arbeitsplätze und schafft neue Rollen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von KI und Arbeit.",
+     "Beschreibe, wie KI und Arbeit in einer wirklichen Situation vorkommt.",
+     "Zeige KI verschiebt Arbeitsplätze und schafft neue Rollen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von KI und Arbeit die Regel beachtet.",
+     "Wende KI und Arbeit auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet KI und Arbeit?",
+     "Wie erkennt man KI verschiebt Arbeitsplätze und schafft neue Rollen?",
+     "Welche Regel gilt in KI und Arbeit?",
+     "Warum ist KI und Arbeit auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in KI und Arbeit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu KI und Arbeit aufmerksam und verstehe KI verschiebt Arbeitsplätze und schafft neue Rollen.",
+     "Identifiziere die wesentlichen Schritte von KI und Arbeit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Ethische Fragen der KI",
+    "theory": "Ein wesentliches Konzept des Ethische Fragen der KI: KI wirft Fragen nach Verantwortung, Fairness und Datenschutz auf. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Ethische Fragen der KI aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt KI wirft Fragen nach Verantwortung, Fairness und Datenschutz auf. In Ethische Fragen der KI auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Ethische Fragen der KI.",
+     "Beschreibe, wie Ethische Fragen der KI in einer wirklichen Situation vorkommt.",
+     "Zeige KI wirft Fragen nach Verantwortung, Fairness und Datenschutz auf mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Ethische Fragen der KI die Regel beachtet.",
+     "Wende Ethische Fragen der KI auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Ethische Fragen der KI?",
+     "Wie erkennt man KI wirft Fragen nach Verantwortung, Fairness und Datenschutz auf?",
+     "Welche Regel gilt in Ethische Fragen der KI?",
+     "Warum ist Ethische Fragen der KI auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Ethische Fragen der KI?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Ethische Fragen der KI aufmerksam und verstehe KI wirft Fragen nach Verantwortung, Fairness und Datenschutz auf.",
+     "Identifiziere die wesentlichen Schritte von Ethische Fragen der KI und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Bildung für Technologie",
+    "theory": "Bildung für Technologie bedeutet Bildung für neue Technologien ist wichtig für Verständnis und Anpassung. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Bildung für Technologie wählt Max ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Bildung für Technologie bestätigt Bildung für neue Technologien ist wichtig für Verständnis und Anpassung. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Bildung für Technologie.",
+     "Beschreibe, wie Bildung für Technologie in einer wirklichen Situation vorkommt.",
+     "Zeige Bildung für neue Technologien ist wichtig für Verständnis und Anpassung mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Bildung für Technologie die Regel beachtet.",
+     "Wende Bildung für Technologie auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Bildung für Technologie?",
+     "Wie erkennt man Bildung für neue Technologien ist wichtig für Verständnis und Anpassung?",
+     "Welche Regel gilt in Bildung für Technologie?",
+     "Warum ist Bildung für Technologie auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Bildung für Technologie?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Bildung für Technologie aufmerksam und verstehe Bildung für neue Technologien ist wichtig für Verständnis und Anpassung.",
+     "Identifiziere die wesentlichen Schritte von Bildung für Technologie und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Verantwortlicher Einsatz",
+    "theory": "Im Verantwortlicher Einsatz gilt verantwortlicher Einsatz betrachtet Wirkung und Folgen. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Emma wendet Verantwortlicher Einsatz in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Verantwortlicher Einsatz ergibt sich verantwortlicher Einsatz betrachtet Wirkung und Folgen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Verantwortlicher Einsatz.",
+     "Beschreibe, wie Verantwortlicher Einsatz in einer wirklichen Situation vorkommt.",
+     "Zeige verantwortlicher Einsatz betrachtet Wirkung und Folgen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Verantwortlicher Einsatz die Regel beachtet.",
+     "Wende Verantwortlicher Einsatz auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Verantwortlicher Einsatz?",
+     "Wie erkennt man verantwortlicher Einsatz betrachtet Wirkung und Folgen?",
+     "Welche Regel gilt in Verantwortlicher Einsatz?",
+     "Warum ist Verantwortlicher Einsatz auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Verantwortlicher Einsatz?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Verantwortlicher Einsatz aufmerksam und verstehe verantwortlicher Einsatz betrachtet Wirkung und Folgen.",
+     "Identifiziere die wesentlichen Schritte von Verantwortlicher Einsatz und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Ethische Reflexion",
+    "theory": "Ein wesentliches Konzept des Ethische Reflexion: ethische Reflexion begleitet den Technologieeinsatz mit Verantwortung. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Ethische Reflexion aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt ethische Reflexion begleitet den Technologieeinsatz mit Verantwortung. In Ethische Reflexion auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Ethische Reflexion.",
+     "Beschreibe, wie Ethische Reflexion in einer wirklichen Situation vorkommt.",
+     "Zeige ethische Reflexion begleitet den Technologieeinsatz mit Verantwortung mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Ethische Reflexion die Regel beachtet.",
+     "Wende Ethische Reflexion auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Ethische Reflexion?",
+     "Wie erkennt man ethische Reflexion begleitet den Technologieeinsatz mit Verantwortung?",
+     "Welche Regel gilt in Ethische Reflexion?",
+     "Warum ist Ethische Reflexion auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Ethische Reflexion?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Ethische Reflexion aufmerksam und verstehe ethische Reflexion begleitet den Technologieeinsatz mit Verantwortung.",
+     "Identifiziere die wesentlichen Schritte von Ethische Reflexion und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Dateneinheiten",
+    "theory": "Dateneinheiten bedeutet Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Clara wendet Dateneinheiten in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Dateneinheiten ergibt sich Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Dateneinheiten.",
+     "Beschreibe, wie Dateneinheiten in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden in Bits, Bytes und anderen binären Einheiten gemessen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Dateneinheiten die Regel beachtet.",
+     "Wende Dateneinheiten auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Dateneinheiten?",
+     "Wie erkennt man Daten werden in Bits, Bytes und anderen binären Einheiten gemessen?",
+     "Welche Regel gilt in Dateneinheiten?",
+     "Warum ist Dateneinheiten auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Dateneinheiten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Dateneinheiten aufmerksam und verstehe Daten werden in Bits, Bytes und anderen binären Einheiten gemessen.",
+     "Identifiziere die wesentlichen Schritte von Dateneinheiten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Datenkonvertierung",
+    "theory": "Im Datenkonvertierung gilt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Jonas ein konkretes Beispiel zum Datenkonvertierung aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. In Datenkonvertierung auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datenkonvertierung.",
+     "Beschreibe, wie Datenkonvertierung in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datenkonvertierung die Regel beachtet.",
+     "Wende Datenkonvertierung auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Datenkonvertierung?",
+     "Wie erkennt man Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt?",
+     "Welche Regel gilt in Datenkonvertierung?",
+     "Warum ist Datenkonvertierung auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Datenkonvertierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datenkonvertierung aufmerksam und verstehe Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt.",
+     "Identifiziere die wesentlichen Schritte von Datenkonvertierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Benutzeroberfläche",
+    "theory": "Ein wesentliches Konzept des Benutzeroberfläche: die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Benutzeroberfläche wählt Lena ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Benutzeroberfläche bestätigt die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Benutzeroberfläche.",
+     "Beschreibe, wie Benutzeroberfläche in einer wirklichen Situation vorkommt.",
+     "Zeige die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Benutzeroberfläche die Regel beachtet.",
+     "Wende Benutzeroberfläche auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Benutzeroberfläche?",
+     "Wie erkennt man die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente?",
+     "Welche Regel gilt in Benutzeroberfläche?",
+     "Warum ist Benutzeroberfläche auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Benutzeroberfläche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Benutzeroberfläche aufmerksam und verstehe die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente.",
+     "Identifiziere die wesentlichen Schritte von Benutzeroberfläche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Menüs und Befehle",
+    "theory": "Menüs und Befehle bedeutet Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Mia wendet Menüs und Befehle in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Menüs und Befehle ergibt sich Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Menüs und Befehle.",
+     "Beschreibe, wie Menüs und Befehle in einer wirklichen Situation vorkommt.",
+     "Zeige Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Menüs und Befehle die Regel beachtet.",
+     "Wende Menüs und Befehle auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Menüs und Befehle?",
+     "Wie erkennt man Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen?",
+     "Welche Regel gilt in Menüs und Befehle?",
+     "Warum ist Menüs und Befehle auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Menüs und Befehle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Menüs und Befehle aufmerksam und verstehe Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen.",
+     "Identifiziere die wesentlichen Schritte von Menüs und Befehle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Suche im Text",
+    "theory": "Im Suche im Text gilt die Suche im Text findet und ersetzt Fragmente nach Kriterien. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Suche im Text aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt die Suche im Text findet und ersetzt Fragmente nach Kriterien. In Suche im Text auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Suche im Text.",
+     "Beschreibe, wie Suche im Text in einer wirklichen Situation vorkommt.",
+     "Zeige die Suche im Text findet und ersetzt Fragmente nach Kriterien mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Suche im Text die Regel beachtet.",
+     "Wende Suche im Text auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Suche im Text?",
+     "Wie erkennt man die Suche im Text findet und ersetzt Fragmente nach Kriterien?",
+     "Welche Regel gilt in Suche im Text?",
+     "Warum ist Suche im Text auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Suche im Text?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Suche im Text aufmerksam und verstehe die Suche im Text findet und ersetzt Fragmente nach Kriterien.",
+     "Identifiziere die wesentlichen Schritte von Suche im Text und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Tabellen und Berechnungen",
+    "theory": "Ein wesentliches Konzept des Tabellen und Berechnungen: Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Tabellen und Berechnungen wählt Max ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Tabellen und Berechnungen bestätigt Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Tabellen und Berechnungen.",
+     "Beschreibe, wie Tabellen und Berechnungen in einer wirklichen Situation vorkommt.",
+     "Zeige Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Tabellen und Berechnungen die Regel beachtet.",
+     "Wende Tabellen und Berechnungen auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Tabellen und Berechnungen?",
+     "Wie erkennt man Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden?",
+     "Welche Regel gilt in Tabellen und Berechnungen?",
+     "Warum ist Tabellen und Berechnungen auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Tabellen und Berechnungen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Tabellen und Berechnungen aufmerksam und verstehe Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden.",
+     "Identifiziere die wesentlichen Schritte von Tabellen und Berechnungen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Diagramme und Grafiken",
+    "theory": "Diagramme und Grafiken bedeutet Diagramme und Grafiken stellen numerische Daten visuell dar. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Emma wendet Diagramme und Grafiken in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Diagramme und Grafiken ergibt sich Diagramme und Grafiken stellen numerische Daten visuell dar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Diagramme und Grafiken.",
+     "Beschreibe, wie Diagramme und Grafiken in einer wirklichen Situation vorkommt.",
+     "Zeige Diagramme und Grafiken stellen numerische Daten visuell dar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Diagramme und Grafiken die Regel beachtet.",
+     "Wende Diagramme und Grafiken auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Diagramme und Grafiken?",
+     "Wie erkennt man Diagramme und Grafiken stellen numerische Daten visuell dar?",
+     "Welche Regel gilt in Diagramme und Grafiken?",
+     "Warum ist Diagramme und Grafiken auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Diagramme und Grafiken?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Diagramme und Grafiken aufmerksam und verstehe Diagramme und Grafiken stellen numerische Daten visuell dar.",
+     "Identifiziere die wesentlichen Schritte von Diagramme und Grafiken und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Filter und Sortierung",
+    "theory": "Im Filter und Sortierung gilt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Filter und Sortierung aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. In Filter und Sortierung auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Filter und Sortierung.",
+     "Beschreibe, wie Filter und Sortierung in einer wirklichen Situation vorkommt.",
+     "Zeige Filter und Sortierung helfen, Daten zur Analyse zu organisieren mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Filter und Sortierung die Regel beachtet.",
+     "Wende Filter und Sortierung auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Filter und Sortierung?",
+     "Wie erkennt man Filter und Sortierung helfen, Daten zur Analyse zu organisieren?",
+     "Welche Regel gilt in Filter und Sortierung?",
+     "Warum ist Filter und Sortierung auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Filter und Sortierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Filter und Sortierung aufmerksam und verstehe Filter und Sortierung helfen, Daten zur Analyse zu organisieren.",
+     "Identifiziere die wesentlichen Schritte von Filter und Sortierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Computersicherheit",
+    "theory": "Ein wesentliches Konzept des Computersicherheit: Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Computersicherheit wählt Clara ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Computersicherheit bestätigt Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Computersicherheit.",
+     "Beschreibe, wie Computersicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Computer schützen sich gegen Viren und unbefugte Zugriffe mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Computersicherheit die Regel beachtet.",
+     "Wende Computersicherheit auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Computersicherheit?",
+     "Wie erkennt man Computer schützen sich gegen Viren und unbefugte Zugriffe?",
+     "Welche Regel gilt in Computersicherheit?",
+     "Warum ist Computersicherheit auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Computersicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Computersicherheit aufmerksam und verstehe Computer schützen sich gegen Viren und unbefugte Zugriffe.",
+     "Identifiziere die wesentlichen Schritte von Computersicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Software-Updates",
+    "theory": "Software-Updates bedeutet Updates verbessern Sicherheit und Funktionalität der Software. Auf Niveau 13 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Jonas wendet Software-Updates in einer einfachen Situation des 13 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Software-Updates ergibt sich Updates verbessern Sicherheit und Funktionalität der Software. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Software-Updates.",
+     "Beschreibe, wie Software-Updates in einer wirklichen Situation vorkommt.",
+     "Zeige Updates verbessern Sicherheit und Funktionalität der Software mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Software-Updates die Regel beachtet.",
+     "Wende Software-Updates auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Software-Updates?",
+     "Wie erkennt man Updates verbessern Sicherheit und Funktionalität der Software?",
+     "Welche Regel gilt in Software-Updates?",
+     "Warum ist Software-Updates auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Software-Updates?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Software-Updates aufmerksam und verstehe Updates verbessern Sicherheit und Funktionalität der Software.",
+     "Identifiziere die wesentlichen Schritte von Software-Updates und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Backup und Wiederherstellung",
+    "theory": "Im Backup und Wiederherstellung gilt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. Das Niveau 13 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Lena ein konkretes Beispiel zum Backup und Wiederherstellung aus dem Programm des 13 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. In Backup und Wiederherstellung auf 13 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Backup und Wiederherstellung.",
+     "Beschreibe, wie Backup und Wiederherstellung in einer wirklichen Situation vorkommt.",
+     "Zeige Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Backup und Wiederherstellung die Regel beachtet.",
+     "Wende Backup und Wiederherstellung auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Backup und Wiederherstellung?",
+     "Wie erkennt man Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall?",
+     "Welche Regel gilt in Backup und Wiederherstellung?",
+     "Warum ist Backup und Wiederherstellung auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Backup und Wiederherstellung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Backup und Wiederherstellung aufmerksam und verstehe Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall.",
+     "Identifiziere die wesentlichen Schritte von Backup und Wiederherstellung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Rechnung im Netzwerk",
+    "theory": "Ein wesentliches Konzept des Rechnung im Netzwerk: verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 13 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Rechnung im Netzwerk wählt Mia ein wirkliches Beispiel aus dem 13 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Rechnung im Netzwerk bestätigt verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 13 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Rechnung im Netzwerk.",
+     "Beschreibe, wie Rechnung im Netzwerk in einer wirklichen Situation vorkommt.",
+     "Zeige verteilte Berechnung teilt Aufgaben auf mehrere Computer mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Rechnung im Netzwerk die Regel beachtet.",
+     "Wende Rechnung im Netzwerk auf einen anderen Fall des 13 an."
+    ],
+    "test": [
+     "Was bedeutet Rechnung im Netzwerk?",
+     "Wie erkennt man verteilte Berechnung teilt Aufgaben auf mehrere Computer?",
+     "Welche Regel gilt in Rechnung im Netzwerk?",
+     "Warum ist Rechnung im Netzwerk auf 13 wichtig?",
+     "Welcher Fehler vermeiden wir in Rechnung im Netzwerk?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Rechnung im Netzwerk aufmerksam und verstehe verteilte Berechnung teilt Aufgaben auf mehrere Computer.",
+     "Identifiziere die wesentlichen Schritte von Rechnung im Netzwerk und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  }
+ }
+}

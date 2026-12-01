@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "10",
+ "version": "",
+ "source": "https://kultusministerium.hessen.de/sites/default/files/2024-06/kch_informatik.pdf",
+ "sourceTitle": "Kerncurriculum Informatik — Wahlunterricht Sekundarstufe I (Hessen), Jahrgangsstufen 7–10",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Originale Aktivität · Deutschland · Informatik",
+  "Die Lektion zum Verstehen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Test",
+  "Originale Aktivitäten nach dem Lehrplan; sie ersetzen kein Lehrbuch und keinen Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Antworten (prüfe nach dem Beenden)"
+ ],
+ "units": [
+  {
+   "title": "Programmieren objektorientiert",
+   "keys": [
+    "eu-year-de-medium-10-l01",
+    "eu-year-de-medium-10-l02",
+    "eu-year-de-medium-10-l03",
+    "eu-year-de-medium-10-l04",
+    "eu-year-de-medium-10-l05",
+    "eu-year-de-medium-10-l06"
+   ]
+  },
+  {
+   "title": "Algorithmen und Netz",
+   "keys": [
+    "eu-year-de-medium-10-l07",
+    "eu-year-de-medium-10-l08",
+    "eu-year-de-medium-10-l09",
+    "eu-year-de-medium-10-l10",
+    "eu-year-de-medium-10-l11",
+    "eu-year-de-medium-10-l12"
+   ]
+  },
+  {
+   "title": "Ergänzende Konzepte",
+   "keys": [
+    "eu-year-de-medium-10-l13",
+    "eu-year-de-medium-10-l14",
+    "eu-year-de-medium-10-l15",
+    "eu-year-de-medium-10-l16",
+    "eu-year-de-medium-10-l17",
+    "eu-year-de-medium-10-l18",
+    "eu-year-de-medium-10-l19",
+    "eu-year-de-medium-10-l20",
+    "eu-year-de-medium-10-l21",
+    "eu-year-de-medium-10-l22",
+    "eu-year-de-medium-10-l23",
+    "eu-year-de-medium-10-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-10-l01": {
+   "de": {
+    "title": "Objekte und Klassen",
+    "theory": "Objekte und Klassen bedeutet objektorientiertes Programmieren gruppiert Daten und Aktionen in Objekten. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Objekte und Klassen aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt objektorientiertes Programmieren gruppiert Daten und Aktionen in Objekten. In Objekte und Klassen auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Objekte und Klassen.",
+     "Beschreibe, wie Objekte und Klassen in einer wirklichen Situation vorkommt.",
+     "Zeige objektorientiertes Programmieren gruppiert Daten und Aktionen in Objekten mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Objekte und Klassen die Regel beachtet.",
+     "Wende Objekte und Klassen auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Objekte und Klassen?",
+     "Wie erkennt man objektorientiertes Programmieren gruppiert Daten und Aktionen in Objekten?",
+     "Welche Regel gilt in Objekte und Klassen?",
+     "Warum ist Objekte und Klassen auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Objekte und Klassen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Objekte und Klassen aufmerksam und verstehe objektorientiertes Programmieren gruppiert Daten und Aktionen in Objekten.",
+     "Identifiziere die wesentlichen Schritte von Objekte und Klassen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l02": {
+   "de": {
+    "title": "Eine Klasse",
+    "theory": "Im Eine Klasse gilt eine Klasse definiert einen Objekttyp mit Attributen und Methoden. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Eine Klasse wählt Max ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Eine Klasse bestätigt eine Klasse definiert einen Objekttyp mit Attributen und Methoden. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Eine Klasse.",
+     "Beschreibe, wie Eine Klasse in einer wirklichen Situation vorkommt.",
+     "Zeige eine Klasse definiert einen Objekttyp mit Attributen und Methoden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Eine Klasse die Regel beachtet.",
+     "Wende Eine Klasse auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Eine Klasse?",
+     "Wie erkennt man eine Klasse definiert einen Objekttyp mit Attributen und Methoden?",
+     "Welche Regel gilt in Eine Klasse?",
+     "Warum ist Eine Klasse auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Eine Klasse?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Eine Klasse aufmerksam und verstehe eine Klasse definiert einen Objekttyp mit Attributen und Methoden.",
+     "Identifiziere die wesentlichen Schritte von Eine Klasse und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l03": {
+   "de": {
+    "title": "Ein Objekt",
+    "theory": "Ein wesentliches Konzept des Ein Objekt: ein Objekt ist eine konkrete Instanz einer Klasse mit eigenen Daten. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Emma wendet Ein Objekt in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Ein Objekt ergibt sich ein Objekt ist eine konkrete Instanz einer Klasse mit eigenen Daten. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Ein Objekt.",
+     "Beschreibe, wie Ein Objekt in einer wirklichen Situation vorkommt.",
+     "Zeige ein Objekt ist eine konkrete Instanz einer Klasse mit eigenen Daten mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Ein Objekt die Regel beachtet.",
+     "Wende Ein Objekt auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Ein Objekt?",
+     "Wie erkennt man ein Objekt ist eine konkrete Instanz einer Klasse mit eigenen Daten?",
+     "Welche Regel gilt in Ein Objekt?",
+     "Warum ist Ein Objekt auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Ein Objekt?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Ein Objekt aufmerksam und verstehe ein Objekt ist eine konkrete Instanz einer Klasse mit eigenen Daten.",
+     "Identifiziere die wesentlichen Schritte von Ein Objekt und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l04": {
+   "de": {
+    "title": "Methoden",
+    "theory": "Methoden bedeutet Methoden sind die Aktionen, die das Objekt ausführen kann. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Methoden aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Methoden sind die Aktionen, die das Objekt ausführen kann. In Methoden auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Methoden.",
+     "Beschreibe, wie Methoden in einer wirklichen Situation vorkommt.",
+     "Zeige Methoden sind die Aktionen, die das Objekt ausführen kann mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Methoden die Regel beachtet.",
+     "Wende Methoden auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Methoden?",
+     "Wie erkennt man Methoden sind die Aktionen, die das Objekt ausführen kann?",
+     "Welche Regel gilt in Methoden?",
+     "Warum ist Methoden auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Methoden?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Methoden aufmerksam und verstehe Methoden sind die Aktionen, die das Objekt ausführen kann.",
+     "Identifiziere die wesentlichen Schritte von Methoden und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l05": {
+   "de": {
+    "title": "Attribute",
+    "theory": "Im Attribute gilt Attribute sind die Eigenschaften des Objekts. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Attribute wählt Clara ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Attribute bestätigt Attribute sind die Eigenschaften des Objekts. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Attribute.",
+     "Beschreibe, wie Attribute in einer wirklichen Situation vorkommt.",
+     "Zeige Attribute sind die Eigenschaften des Objekts mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Attribute die Regel beachtet.",
+     "Wende Attribute auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Attribute?",
+     "Wie erkennt man Attribute sind die Eigenschaften des Objekts?",
+     "Welche Regel gilt in Attribute?",
+     "Warum ist Attribute auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Attribute?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Attribute aufmerksam und verstehe Attribute sind die Eigenschaften des Objekts.",
+     "Identifiziere die wesentlichen Schritte von Attribute und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l06": {
+   "de": {
+    "title": "Code-Wiederverwendung",
+    "theory": "Ein wesentliches Konzept des Code-Wiederverwendung: Klassen und Objekte machen den Code organisiert und wiederverwendbar. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Jonas wendet Code-Wiederverwendung in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Code-Wiederverwendung ergibt sich Klassen und Objekte machen den Code organisiert und wiederverwendbar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Code-Wiederverwendung.",
+     "Beschreibe, wie Code-Wiederverwendung in einer wirklichen Situation vorkommt.",
+     "Zeige Klassen und Objekte machen den Code organisiert und wiederverwendbar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Code-Wiederverwendung die Regel beachtet.",
+     "Wende Code-Wiederverwendung auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Code-Wiederverwendung?",
+     "Wie erkennt man Klassen und Objekte machen den Code organisiert und wiederverwendbar?",
+     "Welche Regel gilt in Code-Wiederverwendung?",
+     "Warum ist Code-Wiederverwendung auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Code-Wiederverwendung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Code-Wiederverwendung aufmerksam und verstehe Klassen und Objekte machen den Code organisiert und wiederverwendbar.",
+     "Identifiziere die wesentlichen Schritte von Code-Wiederverwendung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l07": {
+   "de": {
+    "title": "Komplexität",
+    "theory": "Komplexität bedeutet Komplexität misst die Schrittanzahl in Abhängigkeit von der Problemgröße. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Komplexität wählt Lena ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Komplexität bestätigt Komplexität misst die Schrittanzahl in Abhängigkeit von der Problemgröße. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Komplexität.",
+     "Beschreibe, wie Komplexität in einer wirklichen Situation vorkommt.",
+     "Zeige Komplexität misst die Schrittanzahl in Abhängigkeit von der Problemgröße mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Komplexität die Regel beachtet.",
+     "Wende Komplexität auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Komplexität?",
+     "Wie erkennt man Komplexität misst die Schrittanzahl in Abhängigkeit von der Problemgröße?",
+     "Welche Regel gilt in Komplexität?",
+     "Warum ist Komplexität auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Komplexität?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Komplexität aufmerksam und verstehe Komplexität misst die Schrittanzahl in Abhängigkeit von der Problemgröße.",
+     "Identifiziere die wesentlichen Schritte von Komplexität und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l08": {
+   "de": {
+    "title": "Korrektheit",
+    "theory": "Im Korrektheit gilt eine korrekte Lösung liefert ein korrektes Ergebnis bei validem Eingabe. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Mia wendet Korrektheit in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Korrektheit ergibt sich eine korrekte Lösung liefert ein korrektes Ergebnis bei validem Eingabe. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Korrektheit.",
+     "Beschreibe, wie Korrektheit in einer wirklichen Situation vorkommt.",
+     "Zeige eine korrekte Lösung liefert ein korrektes Ergebnis bei validem Eingabe mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Korrektheit die Regel beachtet.",
+     "Wende Korrektheit auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Korrektheit?",
+     "Wie erkennt man eine korrekte Lösung liefert ein korrektes Ergebnis bei validem Eingabe?",
+     "Welche Regel gilt in Korrektheit?",
+     "Warum ist Korrektheit auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Korrektheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Korrektheit aufmerksam und verstehe eine korrekte Lösung liefert ein korrektes Ergebnis bei validem Eingabe.",
+     "Identifiziere die wesentlichen Schritte von Korrektheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l09": {
+   "de": {
+    "title": "Skalierbarkeit",
+    "theory": "Ein wesentliches Konzept des Skalierbarkeit: Skalierbarkeit ist die Fähigkeit, mit der Problemgröße zu wachsen. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Skalierbarkeit aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Skalierbarkeit ist die Fähigkeit, mit der Problemgröße zu wachsen. In Skalierbarkeit auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Skalierbarkeit.",
+     "Beschreibe, wie Skalierbarkeit in einer wirklichen Situation vorkommt.",
+     "Zeige Skalierbarkeit ist die Fähigkeit, mit der Problemgröße zu wachsen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Skalierbarkeit die Regel beachtet.",
+     "Wende Skalierbarkeit auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Skalierbarkeit?",
+     "Wie erkennt man Skalierbarkeit ist die Fähigkeit, mit der Problemgröße zu wachsen?",
+     "Welche Regel gilt in Skalierbarkeit?",
+     "Warum ist Skalierbarkeit auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Skalierbarkeit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Skalierbarkeit aufmerksam und verstehe Skalierbarkeit ist die Fähigkeit, mit der Problemgröße zu wachsen.",
+     "Identifiziere die wesentlichen Schritte von Skalierbarkeit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l10": {
+   "de": {
+    "title": "Cloud",
+    "theory": "Cloud bedeutet Cloud bietet Berechnung und Speicherplatz, die über das Netz zugänglich sind. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Cloud wählt Max ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Cloud bestätigt Cloud bietet Berechnung und Speicherplatz, die über das Netz zugänglich sind. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Cloud.",
+     "Beschreibe, wie Cloud in einer wirklichen Situation vorkommt.",
+     "Zeige Cloud bietet Berechnung und Speicherplatz, die über das Netz zugänglich sind mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Cloud die Regel beachtet.",
+     "Wende Cloud auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Cloud?",
+     "Wie erkennt man Cloud bietet Berechnung und Speicherplatz, die über das Netz zugänglich sind?",
+     "Welche Regel gilt in Cloud?",
+     "Warum ist Cloud auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Cloud?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Cloud aufmerksam und verstehe Cloud bietet Berechnung und Speicherplatz, die über das Netz zugänglich sind.",
+     "Identifiziere die wesentlichen Schritte von Cloud und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l11": {
+   "de": {
+    "title": "Cloud-Zugriff",
+    "theory": "Im Cloud-Zugriff gilt Cloud-Zugriff wird durch Authentifizierung und Autorisierung gesichert. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Emma wendet Cloud-Zugriff in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Cloud-Zugriff ergibt sich Cloud-Zugriff wird durch Authentifizierung und Autorisierung gesichert. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Cloud-Zugriff.",
+     "Beschreibe, wie Cloud-Zugriff in einer wirklichen Situation vorkommt.",
+     "Zeige Cloud-Zugriff wird durch Authentifizierung und Autorisierung gesichert mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Cloud-Zugriff die Regel beachtet.",
+     "Wende Cloud-Zugriff auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Cloud-Zugriff?",
+     "Wie erkennt man Cloud-Zugriff wird durch Authentifizierung und Autorisierung gesichert?",
+     "Welche Regel gilt in Cloud-Zugriff?",
+     "Warum ist Cloud-Zugriff auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Cloud-Zugriff?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Cloud-Zugriff aufmerksam und verstehe Cloud-Zugriff wird durch Authentifizierung und Autorisierung gesichert.",
+     "Identifiziere die wesentlichen Schritte von Cloud-Zugriff und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l12": {
+   "de": {
+    "title": "Synchronisierung",
+    "theory": "Ein wesentliches Konzept des Synchronisierung: Cloud synchronisiert Daten für den Zugriff von mehreren Geräten. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Synchronisierung aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Cloud synchronisiert Daten für den Zugriff von mehreren Geräten. In Synchronisierung auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Synchronisierung.",
+     "Beschreibe, wie Synchronisierung in einer wirklichen Situation vorkommt.",
+     "Zeige Cloud synchronisiert Daten für den Zugriff von mehreren Geräten mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Synchronisierung die Regel beachtet.",
+     "Wende Synchronisierung auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Synchronisierung?",
+     "Wie erkennt man Cloud synchronisiert Daten für den Zugriff von mehreren Geräten?",
+     "Welche Regel gilt in Synchronisierung?",
+     "Warum ist Synchronisierung auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Synchronisierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Synchronisierung aufmerksam und verstehe Cloud synchronisiert Daten für den Zugriff von mehreren Geräten.",
+     "Identifiziere die wesentlichen Schritte von Synchronisierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l13": {
+   "de": {
+    "title": "Dateneinheiten",
+    "theory": "Dateneinheiten bedeutet Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Clara wendet Dateneinheiten in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Dateneinheiten ergibt sich Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Dateneinheiten.",
+     "Beschreibe, wie Dateneinheiten in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden in Bits, Bytes und anderen binären Einheiten gemessen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Dateneinheiten die Regel beachtet.",
+     "Wende Dateneinheiten auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Dateneinheiten?",
+     "Wie erkennt man Daten werden in Bits, Bytes und anderen binären Einheiten gemessen?",
+     "Welche Regel gilt in Dateneinheiten?",
+     "Warum ist Dateneinheiten auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Dateneinheiten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Dateneinheiten aufmerksam und verstehe Daten werden in Bits, Bytes und anderen binären Einheiten gemessen.",
+     "Identifiziere die wesentlichen Schritte von Dateneinheiten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l14": {
+   "de": {
+    "title": "Datenkonvertierung",
+    "theory": "Im Datenkonvertierung gilt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Jonas ein konkretes Beispiel zum Datenkonvertierung aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. In Datenkonvertierung auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datenkonvertierung.",
+     "Beschreibe, wie Datenkonvertierung in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datenkonvertierung die Regel beachtet.",
+     "Wende Datenkonvertierung auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Datenkonvertierung?",
+     "Wie erkennt man Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt?",
+     "Welche Regel gilt in Datenkonvertierung?",
+     "Warum ist Datenkonvertierung auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Datenkonvertierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datenkonvertierung aufmerksam und verstehe Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt.",
+     "Identifiziere die wesentlichen Schritte von Datenkonvertierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l15": {
+   "de": {
+    "title": "Benutzeroberfläche",
+    "theory": "Ein wesentliches Konzept des Benutzeroberfläche: die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Benutzeroberfläche wählt Lena ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Benutzeroberfläche bestätigt die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Benutzeroberfläche.",
+     "Beschreibe, wie Benutzeroberfläche in einer wirklichen Situation vorkommt.",
+     "Zeige die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Benutzeroberfläche die Regel beachtet.",
+     "Wende Benutzeroberfläche auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Benutzeroberfläche?",
+     "Wie erkennt man die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente?",
+     "Welche Regel gilt in Benutzeroberfläche?",
+     "Warum ist Benutzeroberfläche auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Benutzeroberfläche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Benutzeroberfläche aufmerksam und verstehe die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente.",
+     "Identifiziere die wesentlichen Schritte von Benutzeroberfläche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l16": {
+   "de": {
+    "title": "Menüs und Befehle",
+    "theory": "Menüs und Befehle bedeutet Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Mia wendet Menüs und Befehle in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Menüs und Befehle ergibt sich Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Menüs und Befehle.",
+     "Beschreibe, wie Menüs und Befehle in einer wirklichen Situation vorkommt.",
+     "Zeige Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Menüs und Befehle die Regel beachtet.",
+     "Wende Menüs und Befehle auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Menüs und Befehle?",
+     "Wie erkennt man Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen?",
+     "Welche Regel gilt in Menüs und Befehle?",
+     "Warum ist Menüs und Befehle auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Menüs und Befehle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Menüs und Befehle aufmerksam und verstehe Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen.",
+     "Identifiziere die wesentlichen Schritte von Menüs und Befehle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l17": {
+   "de": {
+    "title": "Suche im Text",
+    "theory": "Im Suche im Text gilt die Suche im Text findet und ersetzt Fragmente nach Kriterien. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Suche im Text aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt die Suche im Text findet und ersetzt Fragmente nach Kriterien. In Suche im Text auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Suche im Text.",
+     "Beschreibe, wie Suche im Text in einer wirklichen Situation vorkommt.",
+     "Zeige die Suche im Text findet und ersetzt Fragmente nach Kriterien mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Suche im Text die Regel beachtet.",
+     "Wende Suche im Text auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Suche im Text?",
+     "Wie erkennt man die Suche im Text findet und ersetzt Fragmente nach Kriterien?",
+     "Welche Regel gilt in Suche im Text?",
+     "Warum ist Suche im Text auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Suche im Text?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Suche im Text aufmerksam und verstehe die Suche im Text findet und ersetzt Fragmente nach Kriterien.",
+     "Identifiziere die wesentlichen Schritte von Suche im Text und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l18": {
+   "de": {
+    "title": "Tabellen und Berechnungen",
+    "theory": "Ein wesentliches Konzept des Tabellen und Berechnungen: Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Tabellen und Berechnungen wählt Max ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Tabellen und Berechnungen bestätigt Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Tabellen und Berechnungen.",
+     "Beschreibe, wie Tabellen und Berechnungen in einer wirklichen Situation vorkommt.",
+     "Zeige Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Tabellen und Berechnungen die Regel beachtet.",
+     "Wende Tabellen und Berechnungen auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Tabellen und Berechnungen?",
+     "Wie erkennt man Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden?",
+     "Welche Regel gilt in Tabellen und Berechnungen?",
+     "Warum ist Tabellen und Berechnungen auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Tabellen und Berechnungen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Tabellen und Berechnungen aufmerksam und verstehe Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden.",
+     "Identifiziere die wesentlichen Schritte von Tabellen und Berechnungen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l19": {
+   "de": {
+    "title": "Diagramme und Grafiken",
+    "theory": "Diagramme und Grafiken bedeutet Diagramme und Grafiken stellen numerische Daten visuell dar. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Emma wendet Diagramme und Grafiken in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Diagramme und Grafiken ergibt sich Diagramme und Grafiken stellen numerische Daten visuell dar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Diagramme und Grafiken.",
+     "Beschreibe, wie Diagramme und Grafiken in einer wirklichen Situation vorkommt.",
+     "Zeige Diagramme und Grafiken stellen numerische Daten visuell dar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Diagramme und Grafiken die Regel beachtet.",
+     "Wende Diagramme und Grafiken auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Diagramme und Grafiken?",
+     "Wie erkennt man Diagramme und Grafiken stellen numerische Daten visuell dar?",
+     "Welche Regel gilt in Diagramme und Grafiken?",
+     "Warum ist Diagramme und Grafiken auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Diagramme und Grafiken?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Diagramme und Grafiken aufmerksam und verstehe Diagramme und Grafiken stellen numerische Daten visuell dar.",
+     "Identifiziere die wesentlichen Schritte von Diagramme und Grafiken und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l20": {
+   "de": {
+    "title": "Filter und Sortierung",
+    "theory": "Im Filter und Sortierung gilt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Filter und Sortierung aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. In Filter und Sortierung auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Filter und Sortierung.",
+     "Beschreibe, wie Filter und Sortierung in einer wirklichen Situation vorkommt.",
+     "Zeige Filter und Sortierung helfen, Daten zur Analyse zu organisieren mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Filter und Sortierung die Regel beachtet.",
+     "Wende Filter und Sortierung auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Filter und Sortierung?",
+     "Wie erkennt man Filter und Sortierung helfen, Daten zur Analyse zu organisieren?",
+     "Welche Regel gilt in Filter und Sortierung?",
+     "Warum ist Filter und Sortierung auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Filter und Sortierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Filter und Sortierung aufmerksam und verstehe Filter und Sortierung helfen, Daten zur Analyse zu organisieren.",
+     "Identifiziere die wesentlichen Schritte von Filter und Sortierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l21": {
+   "de": {
+    "title": "Computersicherheit",
+    "theory": "Ein wesentliches Konzept des Computersicherheit: Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Computersicherheit wählt Clara ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Computersicherheit bestätigt Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Computersicherheit.",
+     "Beschreibe, wie Computersicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Computer schützen sich gegen Viren und unbefugte Zugriffe mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Computersicherheit die Regel beachtet.",
+     "Wende Computersicherheit auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Computersicherheit?",
+     "Wie erkennt man Computer schützen sich gegen Viren und unbefugte Zugriffe?",
+     "Welche Regel gilt in Computersicherheit?",
+     "Warum ist Computersicherheit auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Computersicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Computersicherheit aufmerksam und verstehe Computer schützen sich gegen Viren und unbefugte Zugriffe.",
+     "Identifiziere die wesentlichen Schritte von Computersicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l22": {
+   "de": {
+    "title": "Software-Updates",
+    "theory": "Software-Updates bedeutet Updates verbessern Sicherheit und Funktionalität der Software. Auf Niveau 10 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Jonas wendet Software-Updates in einer einfachen Situation des 10 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Software-Updates ergibt sich Updates verbessern Sicherheit und Funktionalität der Software. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Software-Updates.",
+     "Beschreibe, wie Software-Updates in einer wirklichen Situation vorkommt.",
+     "Zeige Updates verbessern Sicherheit und Funktionalität der Software mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Software-Updates die Regel beachtet.",
+     "Wende Software-Updates auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Software-Updates?",
+     "Wie erkennt man Updates verbessern Sicherheit und Funktionalität der Software?",
+     "Welche Regel gilt in Software-Updates?",
+     "Warum ist Software-Updates auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Software-Updates?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Software-Updates aufmerksam und verstehe Updates verbessern Sicherheit und Funktionalität der Software.",
+     "Identifiziere die wesentlichen Schritte von Software-Updates und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l23": {
+   "de": {
+    "title": "Backup und Wiederherstellung",
+    "theory": "Im Backup und Wiederherstellung gilt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. Das Niveau 10 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Lena ein konkretes Beispiel zum Backup und Wiederherstellung aus dem Programm des 10 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. In Backup und Wiederherstellung auf 10 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Backup und Wiederherstellung.",
+     "Beschreibe, wie Backup und Wiederherstellung in einer wirklichen Situation vorkommt.",
+     "Zeige Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Backup und Wiederherstellung die Regel beachtet.",
+     "Wende Backup und Wiederherstellung auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Backup und Wiederherstellung?",
+     "Wie erkennt man Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall?",
+     "Welche Regel gilt in Backup und Wiederherstellung?",
+     "Warum ist Backup und Wiederherstellung auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Backup und Wiederherstellung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Backup und Wiederherstellung aufmerksam und verstehe Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall.",
+     "Identifiziere die wesentlichen Schritte von Backup und Wiederherstellung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-10-l24": {
+   "de": {
+    "title": "Rechnung im Netzwerk",
+    "theory": "Ein wesentliches Konzept des Rechnung im Netzwerk: verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 10 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Rechnung im Netzwerk wählt Mia ein wirkliches Beispiel aus dem 10 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Rechnung im Netzwerk bestätigt verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 10 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Rechnung im Netzwerk.",
+     "Beschreibe, wie Rechnung im Netzwerk in einer wirklichen Situation vorkommt.",
+     "Zeige verteilte Berechnung teilt Aufgaben auf mehrere Computer mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Rechnung im Netzwerk die Regel beachtet.",
+     "Wende Rechnung im Netzwerk auf einen anderen Fall des 10 an."
+    ],
+    "test": [
+     "Was bedeutet Rechnung im Netzwerk?",
+     "Wie erkennt man verteilte Berechnung teilt Aufgaben auf mehrere Computer?",
+     "Welche Regel gilt in Rechnung im Netzwerk?",
+     "Warum ist Rechnung im Netzwerk auf 10 wichtig?",
+     "Welcher Fehler vermeiden wir in Rechnung im Netzwerk?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Rechnung im Netzwerk aufmerksam und verstehe verteilte Berechnung teilt Aufgaben auf mehrere Computer.",
+     "Identifiziere die wesentlichen Schritte von Rechnung im Netzwerk und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "beginner",
+ "grade": "4",
+ "version": "",
+ "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001019/O/D20241019.pdf",
+ "sourceTitle": "Rozporządzenie Ministra Edukacji Narodowej z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019) — informatyka od klasy IV szkoły podstawowej",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Originalna czynność · Polska · Informatyka",
+  "Lekcja do zrozumienia",
+  "Przykład",
+  "Co pokazuje przykład",
+  "Ćwiczenia",
+  "Test",
+  "Originalne czynności zgodne z programem nauczania; nie zastępują podręcznika ani lekcji.",
+  "Jeśli nie rozumiesz: krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Części komputera",
+   "keys": [
+    "eu-year-pl-beginner-4-l01",
+    "eu-year-pl-beginner-4-l02",
+    "eu-year-pl-beginner-4-l03",
+    "eu-year-pl-beginner-4-l04",
+    "eu-year-pl-beginner-4-l05",
+    "eu-year-pl-beginner-4-l06"
+   ]
+  },
+  {
+   "title": "Urządzenia wejściowe",
+   "keys": [
+    "eu-year-pl-beginner-4-l07",
+    "eu-year-pl-beginner-4-l08",
+    "eu-year-pl-beginner-4-l09",
+    "eu-year-pl-beginner-4-l10",
+    "eu-year-pl-beginner-4-l11",
+    "eu-year-pl-beginner-4-l12"
+   ]
+  },
+  {
+   "title": "Urządzenia wyjściowe",
+   "keys": [
+    "eu-year-pl-beginner-4-l13",
+    "eu-year-pl-beginner-4-l14",
+    "eu-year-pl-beginner-4-l15",
+    "eu-year-pl-beginner-4-l16",
+    "eu-year-pl-beginner-4-l17",
+    "eu-year-pl-beginner-4-l18"
+   ]
+  },
+  {
+   "title": "Inne elementy",
+   "keys": [
+    "eu-year-pl-beginner-4-l19",
+    "eu-year-pl-beginner-4-l20",
+    "eu-year-pl-beginner-4-l21",
+    "eu-year-pl-beginner-4-l22",
+    "eu-year-pl-beginner-4-l23",
+    "eu-year-pl-beginner-4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-beginner-4-l01": {
+   "pl": {
+    "title": "Jednostka centralna",
+    "theory": "Jednostka centralna oznacza jednostka centralna to główna część, w której są zmontowane komponenty. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Jednostka centralna z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje jednostka centralna to główna część, w której są zmontowane komponenty. W Jednostka centralna na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Jednostka centralna.",
+     "Opisz, jak Jednostka centralna pojawia się w realnej sytuacji.",
+     "Pokaż jednostka centralna to główna część, w której są zmontowane komponenty na krótkim przykładzie.",
+     "Sprawdź, czy wynik Jednostka centralna zachowuje zasadę.",
+     "Zastosować Jednostka centralna do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Jednostka centralna?",
+     "Jak rozpoznać jednostka centralna to główna część, w której są zmontowane komponenty?",
+     "Jaka zasadą stosuje się w Jednostka centralna?",
+     "Dlaczego Jednostka centralna jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Jednostka centralna?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Jednostka centralna i zrozum jednostka centralna to główna część, w której są zmontowane komponenty.",
+     "Zidentyfikuj kluczowe kroki Jednostka centralna i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l02": {
+   "pl": {
+    "title": "Ekran",
+    "theory": "W Ekran obowiązuje ekran pokazuje obrazy i tekst generowane przez komputer. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Ekran Kasia wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Ekran potwierdza ekran pokazuje obrazy i tekst generowane przez komputer. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Ekran.",
+     "Opisz, jak Ekran pojawia się w realnej sytuacji.",
+     "Pokaż ekran pokazuje obrazy i tekst generowane przez komputer na krótkim przykładzie.",
+     "Sprawdź, czy wynik Ekran zachowuje zasadę.",
+     "Zastosować Ekran do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Ekran?",
+     "Jak rozpoznać ekran pokazuje obrazy i tekst generowane przez komputer?",
+     "Jaka zasadą stosuje się w Ekran?",
+     "Dlaczego Ekran jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Ekran?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Ekran i zrozum ekran pokazuje obrazy i tekst generowane przez komputer.",
+     "Zidentyfikuj kluczowe kroki Ekran i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l03": {
+   "pl": {
+    "title": "Klawiatura",
+    "theory": "Podstawowy założonek Klawiatura: klawiatura służy do wpisywania liter, cyfr i znaków. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Marek aplikuje Klawiatura w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Klawiatura wynika klawiatura służy do wpisywania liter, cyfr i znaków. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Klawiatura.",
+     "Opisz, jak Klawiatura pojawia się w realnej sytuacji.",
+     "Pokaż klawiatura służy do wpisywania liter, cyfr i znaków na krótkim przykładzie.",
+     "Sprawdź, czy wynik Klawiatura zachowuje zasadę.",
+     "Zastosować Klawiatura do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Klawiatura?",
+     "Jak rozpoznać klawiatura służy do wpisywania liter, cyfr i znaków?",
+     "Jaka zasadą stosuje się w Klawiatura?",
+     "Dlaczego Klawiatura jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Klawiatura?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Klawiatura i zrozum klawiatura służy do wpisywania liter, cyfr i znaków.",
+     "Zidentyfikuj kluczowe kroki Klawiatura i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l04": {
+   "pl": {
+    "title": "Mysz",
+    "theory": "Mysz oznacza mysz służy do wskazania, kliknięcia i poruszania kursorem. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Mysz z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje mysz służy do wskazania, kliknięcia i poruszania kursorem. W Mysz na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Mysz.",
+     "Opisz, jak Mysz pojawia się w realnej sytuacji.",
+     "Pokaż mysz służy do wskazania, kliknięcia i poruszania kursorem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Mysz zachowuje zasadę.",
+     "Zastosować Mysz do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Mysz?",
+     "Jak rozpoznać mysz służy do wskazania, kliknięcia i poruszania kursorem?",
+     "Jaka zasadą stosuje się w Mysz?",
+     "Dlaczego Mysz jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Mysz?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Mysz i zrozum mysz służy do wskazania, kliknięcia i poruszania kursorem.",
+     "Zidentyfikuj kluczowe kroki Mysz i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l05": {
+   "pl": {
+    "title": "Źródło zasilania",
+    "theory": "W Źródło zasilania obowiązuje źródło zasilania dostarcza prąd do komputera. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Źródło zasilania Piotr wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Źródło zasilania potwierdza źródło zasilania dostarcza prąd do komputera. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Źródło zasilania.",
+     "Opisz, jak Źródło zasilania pojawia się w realnej sytuacji.",
+     "Pokaż źródło zasilania dostarcza prąd do komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Źródło zasilania zachowuje zasadę.",
+     "Zastosować Źródło zasilania do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Źródło zasilania?",
+     "Jak rozpoznać źródło zasilania dostarcza prąd do komputera?",
+     "Jaka zasadą stosuje się w Źródło zasilania?",
+     "Dlaczego Źródło zasilania jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Źródło zasilania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Źródło zasilania i zrozum źródło zasilania dostarcza prąd do komputera.",
+     "Zidentyfikuj kluczowe kroki Źródło zasilania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l06": {
+   "pl": {
+    "title": "Tower i ekran",
+    "theory": "Podstawowy założonek Tower i ekran: komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Maja aplikuje Tower i ekran w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Tower i ekran wynika komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tower i ekran.",
+     "Opisz, jak Tower i ekran pojawia się w realnej sytuacji.",
+     "Pokaż komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tower i ekran zachowuje zasadę.",
+     "Zastosować Tower i ekran do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Tower i ekran?",
+     "Jak rozpoznać komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym?",
+     "Jaka zasadą stosuje się w Tower i ekran?",
+     "Dlaczego Tower i ekran jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Tower i ekran?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tower i ekran i zrozum komputer może mieć osobna tower i ekran lub być urządzeniem całkowicie zintegrowanym.",
+     "Zidentyfikuj kluczowe kroki Tower i ekran i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l07": {
+   "pl": {
+    "title": "Klawiatura",
+    "theory": "Klawiatura oznacza klawiatura przesyła wpisane znaki do komputera. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Klawiatura Karol wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Klawiatura potwierdza klawiatura przesyła wpisane znaki do komputera. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Klawiatura.",
+     "Opisz, jak Klawiatura pojawia się w realnej sytuacji.",
+     "Pokaż klawiatura przesyła wpisane znaki do komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Klawiatura zachowuje zasadę.",
+     "Zastosować Klawiatura do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Klawiatura?",
+     "Jak rozpoznać klawiatura przesyła wpisane znaki do komputera?",
+     "Jaka zasadą stosuje się w Klawiatura?",
+     "Dlaczego Klawiatura jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Klawiatura?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Klawiatura i zrozum klawiatura przesyła wpisane znaki do komputera.",
+     "Zidentyfikuj kluczowe kroki Klawiatura i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l08": {
+   "pl": {
+    "title": "Mysz",
+    "theory": "W Mysz obowiązuje mysz przesyła ruchy i kliknięcia do komputera. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Zosia aplikuje Mysz w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Mysz wynika mysz przesyła ruchy i kliknięcia do komputera. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Mysz.",
+     "Opisz, jak Mysz pojawia się w realnej sytuacji.",
+     "Pokaż mysz przesyła ruchy i kliknięcia do komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Mysz zachowuje zasadę.",
+     "Zastosować Mysz do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Mysz?",
+     "Jak rozpoznać mysz przesyła ruchy i kliknięcia do komputera?",
+     "Jaka zasadą stosuje się w Mysz?",
+     "Dlaczego Mysz jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Mysz?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Mysz i zrozum mysz przesyła ruchy i kliknięcia do komputera.",
+     "Zidentyfikuj kluczowe kroki Mysz i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l09": {
+   "pl": {
+    "title": "Skaner",
+    "theory": "Podstawowy założonek Skaner: skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Skaner z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy. W Skaner na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Skaner.",
+     "Opisz, jak Skaner pojawia się w realnej sytuacji.",
+     "Pokaż skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Skaner zachowuje zasadę.",
+     "Zastosować Skaner do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Skaner?",
+     "Jak rozpoznać skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy?",
+     "Jaka zasadą stosuje się w Skaner?",
+     "Dlaczego Skaner jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Skaner?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Skaner i zrozum skaner odczytuje obraz papierowy i zamienia go w obraz cyfrowy.",
+     "Zidentyfikuj kluczowe kroki Skaner i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l10": {
+   "pl": {
+    "title": "Mikrofon",
+    "theory": "Mikrofon oznacza mikrofon odbiera dźwięk i przesyła go do komputera. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Mikrofon Kasia wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Mikrofon potwierdza mikrofon odbiera dźwięk i przesyła go do komputera. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Mikrofon.",
+     "Opisz, jak Mikrofon pojawia się w realnej sytuacji.",
+     "Pokaż mikrofon odbiera dźwięk i przesyła go do komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Mikrofon zachowuje zasadę.",
+     "Zastosować Mikrofon do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Mikrofon?",
+     "Jak rozpoznać mikrofon odbiera dźwięk i przesyła go do komputera?",
+     "Jaka zasadą stosuje się w Mikrofon?",
+     "Dlaczego Mikrofon jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Mikrofon?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Mikrofon i zrozum mikrofon odbiera dźwięk i przesyła go do komputera.",
+     "Zidentyfikuj kluczowe kroki Mikrofon i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l11": {
+   "pl": {
+    "title": "Kamera",
+    "theory": "W Kamera obowiązuje kamera odbiera obraz na żywo. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Marek aplikuje Kamera w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Kamera wynika kamera odbiera obraz na żywo. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kamera.",
+     "Opisz, jak Kamera pojawia się w realnej sytuacji.",
+     "Pokaż kamera odbiera obraz na żywo na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kamera zachowuje zasadę.",
+     "Zastosować Kamera do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Kamera?",
+     "Jak rozpoznać kamera odbiera obraz na żywo?",
+     "Jaka zasadą stosuje się w Kamera?",
+     "Dlaczego Kamera jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Kamera?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kamera i zrozum kamera odbiera obraz na żywo.",
+     "Zidentyfikuj kluczowe kroki Kamera i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l12": {
+   "pl": {
+    "title": "Rozpoznawanie urządzeń wejściowych",
+    "theory": "Podstawowy założonek Rozpoznawanie urządzeń wejściowych: urządzenia wejściowe dostarczają informacje do komputera. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Rozpoznawanie urządzeń wejściowych z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje urządzenia wejściowe dostarczają informacje do komputera. W Rozpoznawanie urządzeń wejściowych na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Rozpoznawanie urządzeń wejściowych.",
+     "Opisz, jak Rozpoznawanie urządzeń wejściowych pojawia się w realnej sytuacji.",
+     "Pokaż urządzenia wejściowe dostarczają informacje do komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Rozpoznawanie urządzeń wejściowych zachowuje zasadę.",
+     "Zastosować Rozpoznawanie urządzeń wejściowych do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Rozpoznawanie urządzeń wejściowych?",
+     "Jak rozpoznać urządzenia wejściowe dostarczają informacje do komputera?",
+     "Jaka zasadą stosuje się w Rozpoznawanie urządzeń wejściowych?",
+     "Dlaczego Rozpoznawanie urządzeń wejściowych jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Rozpoznawanie urządzeń wejściowych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Rozpoznawanie urządzeń wejściowych i zrozum urządzenia wejściowe dostarczają informacje do komputera.",
+     "Zidentyfikuj kluczowe kroki Rozpoznawanie urządzeń wejściowych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l13": {
+   "pl": {
+    "title": "Ekran",
+    "theory": "Ekran oznacza ekran pokazuje wyniki wygenerowane przez komputer. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Piotr aplikuje Ekran w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Ekran wynika ekran pokazuje wyniki wygenerowane przez komputer. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Ekran.",
+     "Opisz, jak Ekran pojawia się w realnej sytuacji.",
+     "Pokaż ekran pokazuje wyniki wygenerowane przez komputer na krótkim przykładzie.",
+     "Sprawdź, czy wynik Ekran zachowuje zasadę.",
+     "Zastosować Ekran do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Ekran?",
+     "Jak rozpoznać ekran pokazuje wyniki wygenerowane przez komputer?",
+     "Jaka zasadą stosuje się w Ekran?",
+     "Dlaczego Ekran jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Ekran?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Ekran i zrozum ekran pokazuje wyniki wygenerowane przez komputer.",
+     "Zidentyfikuj kluczowe kroki Ekran i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l14": {
+   "pl": {
+    "title": "Drukarka",
+    "theory": "W Drukarka obowiązuje drukarka odtwórza na papierze dokumenty komputera. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Drukarka z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje drukarka odtwórza na papierze dokumenty komputera. W Drukarka na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Drukarka.",
+     "Opisz, jak Drukarka pojawia się w realnej sytuacji.",
+     "Pokaż drukarka odtwórza na papierze dokumenty komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Drukarka zachowuje zasadę.",
+     "Zastosować Drukarka do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Drukarka?",
+     "Jak rozpoznać drukarka odtwórza na papierze dokumenty komputera?",
+     "Jaka zasadą stosuje się w Drukarka?",
+     "Dlaczego Drukarka jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Drukarka?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Drukarka i zrozum drukarka odtwórza na papierze dokumenty komputera.",
+     "Zidentyfikuj kluczowe kroki Drukarka i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l15": {
+   "pl": {
+    "title": "Głośniki",
+    "theory": "Podstawowy założonek Głośniki: głośniki wyemitowają dźwięk komputera. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Głośniki Karol wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Głośniki potwierdza głośniki wyemitowają dźwięk komputera. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Głośniki.",
+     "Opisz, jak Głośniki pojawia się w realnej sytuacji.",
+     "Pokaż głośniki wyemitowają dźwięk komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Głośniki zachowuje zasadę.",
+     "Zastosować Głośniki do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Głośniki?",
+     "Jak rozpoznać głośniki wyemitowają dźwięk komputera?",
+     "Jaka zasadą stosuje się w Głośniki?",
+     "Dlaczego Głośniki jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Głośniki?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Głośniki i zrozum głośniki wyemitowają dźwięk komputera.",
+     "Zidentyfikuj kluczowe kroki Głośniki i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l16": {
+   "pl": {
+    "title": "Słuchawki",
+    "theory": "Słuchawki oznacza słuchawki pozwalają na słuchanie dźwięku. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Zosia aplikuje Słuchawki w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Słuchawki wynika słuchawki pozwalają na słuchanie dźwięku. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Słuchawki.",
+     "Opisz, jak Słuchawki pojawia się w realnej sytuacji.",
+     "Pokaż słuchawki pozwalają na słuchanie dźwięku na krótkim przykładzie.",
+     "Sprawdź, czy wynik Słuchawki zachowuje zasadę.",
+     "Zastosować Słuchawki do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Słuchawki?",
+     "Jak rozpoznać słuchawki pozwalają na słuchanie dźwięku?",
+     "Jaka zasadą stosuje się w Słuchawki?",
+     "Dlaczego Słuchawki jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Słuchawki?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Słuchawki i zrozum słuchawki pozwalają na słuchanie dźwięku.",
+     "Zidentyfikuj kluczowe kroki Słuchawki i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l17": {
+   "pl": {
+    "title": "Ploter",
+    "theory": "W Ploter obowiązuje plotter drukuje duże wydruki graficzne. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Ploter z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje plotter drukuje duże wydruki graficzne. W Ploter na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Ploter.",
+     "Opisz, jak Ploter pojawia się w realnej sytuacji.",
+     "Pokaż plotter drukuje duże wydruki graficzne na krótkim przykładzie.",
+     "Sprawdź, czy wynik Ploter zachowuje zasadę.",
+     "Zastosować Ploter do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Ploter?",
+     "Jak rozpoznać plotter drukuje duże wydruki graficzne?",
+     "Jaka zasadą stosuje się w Ploter?",
+     "Dlaczego Ploter jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Ploter?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Ploter i zrozum plotter drukuje duże wydruki graficzne.",
+     "Zidentyfikuj kluczowe kroki Ploter i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l18": {
+   "pl": {
+    "title": "Rozpoznawanie urządzeń wyjściowych",
+    "theory": "Podstawowy założonek Rozpoznawanie urządzeń wyjściowych: urządzenia wyjściowe prezentują wyniki komputera. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Rozpoznawanie urządzeń wyjściowych Kasia wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Rozpoznawanie urządzeń wyjściowych potwierdza urządzenia wyjściowe prezentują wyniki komputera. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Rozpoznawanie urządzeń wyjściowych.",
+     "Opisz, jak Rozpoznawanie urządzeń wyjściowych pojawia się w realnej sytuacji.",
+     "Pokaż urządzenia wyjściowe prezentują wyniki komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Rozpoznawanie urządzeń wyjściowych zachowuje zasadę.",
+     "Zastosować Rozpoznawanie urządzeń wyjściowych do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Rozpoznawanie urządzeń wyjściowych?",
+     "Jak rozpoznać urządzenia wyjściowe prezentują wyniki komputera?",
+     "Jaka zasadą stosuje się w Rozpoznawanie urządzeń wyjściowych?",
+     "Dlaczego Rozpoznawanie urządzeń wyjściowych jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Rozpoznawanie urządzeń wyjściowych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Rozpoznawanie urządzeń wyjściowych i zrozum urządzenia wyjściowe prezentują wyniki komputera.",
+     "Zidentyfikuj kluczowe kroki Rozpoznawanie urządzeń wyjściowych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l19": {
+   "pl": {
+    "title": "Kable",
+    "theory": "Kable oznacza kable łączą urządzenia z komputerem. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Marek bierze konkretny przykład Kable z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kable łączą urządzenia z komputerem. W Kable na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kable.",
+     "Opisz, jak Kable pojawia się w realnej sytuacji.",
+     "Pokaż kable łączą urządzenia z komputerem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kable zachowuje zasadę.",
+     "Zastosować Kable do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Kable?",
+     "Jak rozpoznać kable łączą urządzenia z komputerem?",
+     "Jaka zasadą stosuje się w Kable?",
+     "Dlaczego Kable jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Kable?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kable i zrozum kable łączą urządzenia z komputerem.",
+     "Zidentyfikuj kluczowe kroki Kable i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l20": {
+   "pl": {
+    "title": "Porty",
+    "theory": "W Porty obowiązuje porty to miejsca, w które wpinamy urządzenia. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Porty Ania wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Porty potwierdza porty to miejsca, w które wpinamy urządzenia. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Porty.",
+     "Opisz, jak Porty pojawia się w realnej sytuacji.",
+     "Pokaż porty to miejsca, w które wpinamy urządzenia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Porty zachowuje zasadę.",
+     "Zastosować Porty do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Porty?",
+     "Jak rozpoznać porty to miejsca, w które wpinamy urządzenia?",
+     "Jaka zasadą stosuje się w Porty?",
+     "Dlaczego Porty jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Porty?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Porty i zrozum porty to miejsca, w które wpinamy urządzenia.",
+     "Zidentyfikuj kluczowe kroki Porty i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l21": {
+   "pl": {
+    "title": "Pamięć",
+    "theory": "Podstawowy założonek Pamięć: pamięć tymczasowo przechowuje dane komputera. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Piotr aplikuje Pamięć w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Pamięć wynika pamięć tymczasowo przechowuje dane komputera. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Pamięć.",
+     "Opisz, jak Pamięć pojawia się w realnej sytuacji.",
+     "Pokaż pamięć tymczasowo przechowuje dane komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Pamięć zachowuje zasadę.",
+     "Zastosować Pamięć do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Pamięć?",
+     "Jak rozpoznać pamięć tymczasowo przechowuje dane komputera?",
+     "Jaka zasadą stosuje się w Pamięć?",
+     "Dlaczego Pamięć jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Pamięć?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Pamięć i zrozum pamięć tymczasowo przechowuje dane komputera.",
+     "Zidentyfikuj kluczowe kroki Pamięć i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l22": {
+   "pl": {
+    "title": "Dysk twardy",
+    "theory": "Dysk twardy oznacza dysk twardy przechowuje pliki na stale. Na poziomie 4 uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Dysk twardy z programu nauczania 4 i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dysk twardy przechowuje pliki na stale. W Dysk twardy na poziomie 4 potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Dysk twardy.",
+     "Opisz, jak Dysk twardy pojawia się w realnej sytuacji.",
+     "Pokaż dysk twardy przechowuje pliki na stale na krótkim przykładzie.",
+     "Sprawdź, czy wynik Dysk twardy zachowuje zasadę.",
+     "Zastosować Dysk twardy do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Dysk twardy?",
+     "Jak rozpoznać dysk twardy przechowuje pliki na stale?",
+     "Jaka zasadą stosuje się w Dysk twardy?",
+     "Dlaczego Dysk twardy jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Dysk twardy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Dysk twardy i zrozum dysk twardy przechowuje pliki na stale.",
+     "Zidentyfikuj kluczowe kroki Dysk twardy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l23": {
+   "pl": {
+    "title": "Peryferia",
+    "theory": "W Peryferia obowiązuje peryferia to urządzenia podłączone do komputera. Poziom 4 uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Peryferia Karol wybiera realny przykład z 4 i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Peryferia potwierdza peryferia to urządzenia podłączone do komputera. Na poziomie 4 sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Peryferia.",
+     "Opisz, jak Peryferia pojawia się w realnej sytuacji.",
+     "Pokaż peryferia to urządzenia podłączone do komputera na krótkim przykładzie.",
+     "Sprawdź, czy wynik Peryferia zachowuje zasadę.",
+     "Zastosować Peryferia do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Peryferia?",
+     "Jak rozpoznać peryferia to urządzenia podłączone do komputera?",
+     "Jaka zasadą stosuje się w Peryferia?",
+     "Dlaczego Peryferia jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Peryferia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Peryferia i zrozum peryferia to urządzenia podłączone do komputera.",
+     "Zidentyfikuj kluczowe kroki Peryferia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-beginner-4-l24": {
+   "pl": {
+    "title": "Identyfikacja elementów",
+    "theory": "Podstawowy założonek Identyfikacja elementów: rozpoznajemy każdy element i jego rolę. Na poziomie 4 pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Zosia aplikuje Identyfikacja elementów w prostych sytuacji 4: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Identyfikacja elementów wynika rozpoznajemy każdy element i jego rolę. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Identyfikacja elementów.",
+     "Opisz, jak Identyfikacja elementów pojawia się w realnej sytuacji.",
+     "Pokaż rozpoznajemy każdy element i jego rolę na krótkim przykładzie.",
+     "Sprawdź, czy wynik Identyfikacja elementów zachowuje zasadę.",
+     "Zastosować Identyfikacja elementów do innego przypadku 4."
+    ],
+    "test": [
+     "Co znaczy Identyfikacja elementów?",
+     "Jak rozpoznać rozpoznajemy każdy element i jego rolę?",
+     "Jaka zasadą stosuje się w Identyfikacja elementów?",
+     "Dlaczego Identyfikacja elementów jest ważne na poziomie 4?",
+     "Jakiego błędu unikamy w Identyfikacja elementów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Identyfikacja elementów i zrozum rozpoznajemy każdy element i jego rolę.",
+     "Zidentyfikuj kluczowe kroki Identyfikacja elementów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  }
+ }
+}

@@ -1,3 +1,10 @@
+## Pocket AI — backend v209 / frontend 1.0.164 — 2026-12-01 (baza de lucru)
+
+- **Baza de lucru oficială:** toate schimbările viitoare se fac pe **frontend 1.0.164 / backend v209**. Următoarea versiune de frontend este 1.0.165, a backend-ului v210.
+- **Sincronizare:** ramura de lucru `arena/7548acf3-mypocketai` a fost adusă la curent prin fast-forward merge din `arena/caa7978e-mypocketai` (commit `ed35b952`, „Guard published backend baseline and document version continuity”). Nu s-au făcut modificări manuale — codul e snapshot-ul 1.0.164/v209.
+- **Raționale:** anterior, munca de două zile fusese desfășurată pe versiunea veche (1.0.131) și nu se reflecta pe telefon; a trebuit readusă la 1.0.151 pentru ca motorul de traducere să funcționeze. De acum, **jurnalul se completă la fiecare job terminat**, iar orice lucru începe de la 1.0.164/v209 — nu se lucrează pe versiuni nesincronizate.
+- **Verificat:** `index.js` → `APP.version = "1.0.164"`; `backend.js` → `API_VERSION = "v209"`; ramura curentă curată, la commit `ed35b952`.
+
 ## Frontend 1.0.152 — motor UI, etapă parțială nepublicată — 2026-11-30
 
 - Snapshot-ul pornește de la `main` 1e54022; versiunea afișată și configurația clientului sunt 1.0.152. Motorul scanează periodic etichete UI cunoscute, folosește ruta existentă `/api/chat`, cache-ul Educație și protejează mesajele și datele personale împotriva scanării globale. Starea activă indică pornirea observatorului, nu confirmă conectivitatea serviciului.

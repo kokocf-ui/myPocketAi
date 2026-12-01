@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "9",
+ "version": "",
+ "source": "https://kultusministerium.hessen.de/sites/default/files/2024-06/kch_informatik.pdf",
+ "sourceTitle": "Kerncurriculum Informatik — Wahlunterricht Sekundarstufe I (Hessen), Jahrgangsstufen 7–10",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Originale Aktivität · Deutschland · Informatik",
+  "Die Lektion zum Verstehen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Test",
+  "Originale Aktivitäten nach dem Lehrplan; sie ersetzen kein Lehrbuch und keinen Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Antworten (prüfe nach dem Beenden)"
+ ],
+ "units": [
+  {
+   "title": "Programmieren und Algorithmen",
+   "keys": [
+    "eu-year-de-lower-9-l01",
+    "eu-year-de-lower-9-l02",
+    "eu-year-de-lower-9-l03",
+    "eu-year-de-lower-9-l04",
+    "eu-year-de-lower-9-l05",
+    "eu-year-de-lower-9-l06"
+   ]
+  },
+  {
+   "title": "Algorithmen und Netz",
+   "keys": [
+    "eu-year-de-lower-9-l07",
+    "eu-year-de-lower-9-l08",
+    "eu-year-de-lower-9-l09",
+    "eu-year-de-lower-9-l10",
+    "eu-year-de-lower-9-l11",
+    "eu-year-de-lower-9-l12"
+   ]
+  },
+  {
+   "title": "Ergänzende Konzepte",
+   "keys": [
+    "eu-year-de-lower-9-l13",
+    "eu-year-de-lower-9-l14",
+    "eu-year-de-lower-9-l15",
+    "eu-year-de-lower-9-l16",
+    "eu-year-de-lower-9-l17",
+    "eu-year-de-lower-9-l18",
+    "eu-year-de-lower-9-l19",
+    "eu-year-de-lower-9-l20",
+    "eu-year-de-lower-9-l21",
+    "eu-year-de-lower-9-l22",
+    "eu-year-de-lower-9-l23",
+    "eu-year-de-lower-9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-9-l01": {
+   "de": {
+    "title": "Programmieranweisungen",
+    "theory": "Programmieranweisungen bedeutet Programmieranweisungen leiten den Computer Schritt für Schritt an. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Programmieranweisungen aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Programmieranweisungen leiten den Computer Schritt für Schritt an. In Programmieranweisungen auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Programmieranweisungen.",
+     "Beschreibe, wie Programmieranweisungen in einer wirklichen Situation vorkommt.",
+     "Zeige Programmieranweisungen leiten den Computer Schritt für Schritt an mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Programmieranweisungen die Regel beachtet.",
+     "Wende Programmieranweisungen auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Programmieranweisungen?",
+     "Wie erkennt man Programmieranweisungen leiten den Computer Schritt für Schritt an?",
+     "Welche Regel gilt in Programmieranweisungen?",
+     "Warum ist Programmieranweisungen auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Programmieranweisungen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Programmieranweisungen aufmerksam und verstehe Programmieranweisungen leiten den Computer Schritt für Schritt an.",
+     "Identifiziere die wesentlichen Schritte von Programmieranweisungen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l02": {
+   "de": {
+    "title": "Zuweisung",
+    "theory": "Im Zuweisung gilt die Zuweisung bewahrt einen Wert in einer Variablen. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Zuweisung wählt Max ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Zuweisung bestätigt die Zuweisung bewahrt einen Wert in einer Variablen. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Zuweisung.",
+     "Beschreibe, wie Zuweisung in einer wirklichen Situation vorkommt.",
+     "Zeige die Zuweisung bewahrt einen Wert in einer Variablen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Zuweisung die Regel beachtet.",
+     "Wende Zuweisung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Zuweisung?",
+     "Wie erkennt man die Zuweisung bewahrt einen Wert in einer Variablen?",
+     "Welche Regel gilt in Zuweisung?",
+     "Warum ist Zuweisung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Zuweisung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Zuweisung aufmerksam und verstehe die Zuweisung bewahrt einen Wert in einer Variablen.",
+     "Identifiziere die wesentlichen Schritte von Zuweisung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l03": {
+   "de": {
+    "title": "Bedingungen wenn-dann",
+    "theory": "Ein wesentliches Konzept des Bedingungen wenn-dann: eine Bedingung wählt eine Aktion, wenn sie wahr ist. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Emma wendet Bedingungen wenn-dann in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Bedingungen wenn-dann ergibt sich eine Bedingung wählt eine Aktion, wenn sie wahr ist. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Bedingungen wenn-dann.",
+     "Beschreibe, wie Bedingungen wenn-dann in einer wirklichen Situation vorkommt.",
+     "Zeige eine Bedingung wählt eine Aktion, wenn sie wahr ist mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Bedingungen wenn-dann die Regel beachtet.",
+     "Wende Bedingungen wenn-dann auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Bedingungen wenn-dann?",
+     "Wie erkennt man eine Bedingung wählt eine Aktion, wenn sie wahr ist?",
+     "Welche Regel gilt in Bedingungen wenn-dann?",
+     "Warum ist Bedingungen wenn-dann auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Bedingungen wenn-dann?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Bedingungen wenn-dann aufmerksam und verstehe eine Bedingung wählt eine Aktion, wenn sie wahr ist.",
+     "Identifiziere die wesentlichen Schritte von Bedingungen wenn-dann und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l04": {
+   "de": {
+    "title": "Funktionen",
+    "theory": "Funktionen bedeutet eine Funktion gruppiert einen Codeteil und kann mehrmals aufgerufen werden. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Funktionen aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt eine Funktion gruppiert einen Codeteil und kann mehrmals aufgerufen werden. In Funktionen auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Funktionen.",
+     "Beschreibe, wie Funktionen in einer wirklichen Situation vorkommt.",
+     "Zeige eine Funktion gruppiert einen Codeteil und kann mehrmals aufgerufen werden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Funktionen die Regel beachtet.",
+     "Wende Funktionen auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Funktionen?",
+     "Wie erkennt man eine Funktion gruppiert einen Codeteil und kann mehrmals aufgerufen werden?",
+     "Welche Regel gilt in Funktionen?",
+     "Warum ist Funktionen auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Funktionen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Funktionen aufmerksam und verstehe eine Funktion gruppiert einen Codeteil und kann mehrmals aufgerufen werden.",
+     "Identifiziere die wesentlichen Schritte von Funktionen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l05": {
+   "de": {
+    "title": "Kontrollstrukturen",
+    "theory": "Im Kontrollstrukturen gilt Kontrollstrukturen (Schleife, Bedingung) organisieren die Logik des Programms. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Kontrollstrukturen wählt Clara ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Kontrollstrukturen bestätigt Kontrollstrukturen (Schleife, Bedingung) organisieren die Logik des Programms. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Kontrollstrukturen.",
+     "Beschreibe, wie Kontrollstrukturen in einer wirklichen Situation vorkommt.",
+     "Zeige Kontrollstrukturen (Schleife, Bedingung) organisieren die Logik des Programms mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Kontrollstrukturen die Regel beachtet.",
+     "Wende Kontrollstrukturen auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Kontrollstrukturen?",
+     "Wie erkennt man Kontrollstrukturen (Schleife, Bedingung) organisieren die Logik des Programms?",
+     "Welche Regel gilt in Kontrollstrukturen?",
+     "Warum ist Kontrollstrukturen auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Kontrollstrukturen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Kontrollstrukturen aufmerksam und verstehe Kontrollstrukturen (Schleife, Bedingung) organisieren die Logik des Programms.",
+     "Identifiziere die wesentlichen Schritte von Kontrollstrukturen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l06": {
+   "de": {
+    "title": "Codewiederholung",
+    "theory": "Ein wesentliches Konzept des Codewiederholung: Funktionen reduzieren die Wiederholung und verbessern die Klarheit. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Jonas wendet Codewiederholung in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Codewiederholung ergibt sich Funktionen reduzieren die Wiederholung und verbessern die Klarheit. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Codewiederholung.",
+     "Beschreibe, wie Codewiederholung in einer wirklichen Situation vorkommt.",
+     "Zeige Funktionen reduzieren die Wiederholung und verbessern die Klarheit mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Codewiederholung die Regel beachtet.",
+     "Wende Codewiederholung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Codewiederholung?",
+     "Wie erkennt man Funktionen reduzieren die Wiederholung und verbessern die Klarheit?",
+     "Welche Regel gilt in Codewiederholung?",
+     "Warum ist Codewiederholung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Codewiederholung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Codewiederholung aufmerksam und verstehe Funktionen reduzieren die Wiederholung und verbessern die Klarheit.",
+     "Identifiziere die wesentlichen Schritte von Codewiederholung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l07": {
+   "de": {
+    "title": "Sequentielle Suche",
+    "theory": "Sequentielle Suche bedeutet die sequentielle Suche prüft die Elemente einzeln. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Sequentielle Suche wählt Lena ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Sequentielle Suche bestätigt die sequentielle Suche prüft die Elemente einzeln. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Sequentielle Suche.",
+     "Beschreibe, wie Sequentielle Suche in einer wirklichen Situation vorkommt.",
+     "Zeige die sequentielle Suche prüft die Elemente einzeln mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Sequentielle Suche die Regel beachtet.",
+     "Wende Sequentielle Suche auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Sequentielle Suche?",
+     "Wie erkennt man die sequentielle Suche prüft die Elemente einzeln?",
+     "Welche Regel gilt in Sequentielle Suche?",
+     "Warum ist Sequentielle Suche auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Sequentielle Suche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Sequentielle Suche aufmerksam und verstehe die sequentielle Suche prüft die Elemente einzeln.",
+     "Identifiziere die wesentlichen Schritte von Sequentielle Suche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l08": {
+   "de": {
+    "title": "Binare Suche",
+    "theory": "Im Binare Suche gilt die binäre Suche teilt den Bereich in zwei bei einer sortierten Liste. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Mia wendet Binare Suche in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Binare Suche ergibt sich die binäre Suche teilt den Bereich in zwei bei einer sortierten Liste. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Binare Suche.",
+     "Beschreibe, wie Binare Suche in einer wirklichen Situation vorkommt.",
+     "Zeige die binäre Suche teilt den Bereich in zwei bei einer sortierten Liste mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Binare Suche die Regel beachtet.",
+     "Wende Binare Suche auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Binare Suche?",
+     "Wie erkennt man die binäre Suche teilt den Bereich in zwei bei einer sortierten Liste?",
+     "Welche Regel gilt in Binare Suche?",
+     "Warum ist Binare Suche auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Binare Suche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Binare Suche aufmerksam und verstehe die binäre Suche teilt den Bereich in zwei bei einer sortierten Liste.",
+     "Identifiziere die wesentlichen Schritte von Binare Suche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l09": {
+   "de": {
+    "title": "Computernetzwerke",
+    "theory": "Ein wesentliches Konzept des Computernetzwerke: ein Netzwerk verbindet Knoten (Computer) und Verbindungen. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Computernetzwerke aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt ein Netzwerk verbindet Knoten (Computer) und Verbindungen. In Computernetzwerke auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Computernetzwerke.",
+     "Beschreibe, wie Computernetzwerke in einer wirklichen Situation vorkommt.",
+     "Zeige ein Netzwerk verbindet Knoten (Computer) und Verbindungen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Computernetzwerke die Regel beachtet.",
+     "Wende Computernetzwerke auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Computernetzwerke?",
+     "Wie erkennt man ein Netzwerk verbindet Knoten (Computer) und Verbindungen?",
+     "Welche Regel gilt in Computernetzwerke?",
+     "Warum ist Computernetzwerke auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Computernetzwerke?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Computernetzwerke aufmerksam und verstehe ein Netzwerk verbindet Knoten (Computer) und Verbindungen.",
+     "Identifiziere die wesentlichen Schritte von Computernetzwerke und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l10": {
+   "de": {
+    "title": "IP-Adressierung",
+    "theory": "IP-Adressierung bedeutet die IP-Adresse identifiziert ein Gerät im Netzwerk. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für IP-Adressierung wählt Max ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum IP-Adressierung bestätigt die IP-Adresse identifiziert ein Gerät im Netzwerk. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von IP-Adressierung.",
+     "Beschreibe, wie IP-Adressierung in einer wirklichen Situation vorkommt.",
+     "Zeige die IP-Adresse identifiziert ein Gerät im Netzwerk mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von IP-Adressierung die Regel beachtet.",
+     "Wende IP-Adressierung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet IP-Adressierung?",
+     "Wie erkennt man die IP-Adresse identifiziert ein Gerät im Netzwerk?",
+     "Welche Regel gilt in IP-Adressierung?",
+     "Warum ist IP-Adressierung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in IP-Adressierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu IP-Adressierung aufmerksam und verstehe die IP-Adresse identifiziert ein Gerät im Netzwerk.",
+     "Identifiziere die wesentlichen Schritte von IP-Adressierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l11": {
+   "de": {
+    "title": "Datensicherheit",
+    "theory": "Im Datensicherheit gilt Sicherheit schützt Daten vor unbefugten Zugriffen. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Emma wendet Datensicherheit in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Datensicherheit ergibt sich Sicherheit schützt Daten vor unbefugten Zugriffen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datensicherheit.",
+     "Beschreibe, wie Datensicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Sicherheit schützt Daten vor unbefugten Zugriffen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datensicherheit die Regel beachtet.",
+     "Wende Datensicherheit auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Datensicherheit?",
+     "Wie erkennt man Sicherheit schützt Daten vor unbefugten Zugriffen?",
+     "Welche Regel gilt in Datensicherheit?",
+     "Warum ist Datensicherheit auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Datensicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datensicherheit aufmerksam und verstehe Sicherheit schützt Daten vor unbefugten Zugriffen.",
+     "Identifiziere die wesentlichen Schritte von Datensicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l12": {
+   "de": {
+    "title": "Authentifizierung",
+    "theory": "Ein wesentliches Konzept des Authentifizierung: Authentifizierung überprüft die Identität eines Benutzers vor dem Zugriff. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Authentifizierung aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Authentifizierung überprüft die Identität eines Benutzers vor dem Zugriff. In Authentifizierung auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Authentifizierung.",
+     "Beschreibe, wie Authentifizierung in einer wirklichen Situation vorkommt.",
+     "Zeige Authentifizierung überprüft die Identität eines Benutzers vor dem Zugriff mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Authentifizierung die Regel beachtet.",
+     "Wende Authentifizierung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Authentifizierung?",
+     "Wie erkennt man Authentifizierung überprüft die Identität eines Benutzers vor dem Zugriff?",
+     "Welche Regel gilt in Authentifizierung?",
+     "Warum ist Authentifizierung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Authentifizierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Authentifizierung aufmerksam und verstehe Authentifizierung überprüft die Identität eines Benutzers vor dem Zugriff.",
+     "Identifiziere die wesentlichen Schritte von Authentifizierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l13": {
+   "de": {
+    "title": "Dateneinheiten",
+    "theory": "Dateneinheiten bedeutet Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Clara wendet Dateneinheiten in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Dateneinheiten ergibt sich Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Dateneinheiten.",
+     "Beschreibe, wie Dateneinheiten in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden in Bits, Bytes und anderen binären Einheiten gemessen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Dateneinheiten die Regel beachtet.",
+     "Wende Dateneinheiten auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Dateneinheiten?",
+     "Wie erkennt man Daten werden in Bits, Bytes und anderen binären Einheiten gemessen?",
+     "Welche Regel gilt in Dateneinheiten?",
+     "Warum ist Dateneinheiten auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Dateneinheiten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Dateneinheiten aufmerksam und verstehe Daten werden in Bits, Bytes und anderen binären Einheiten gemessen.",
+     "Identifiziere die wesentlichen Schritte von Dateneinheiten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l14": {
+   "de": {
+    "title": "Datenkonvertierung",
+    "theory": "Im Datenkonvertierung gilt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Jonas ein konkretes Beispiel zum Datenkonvertierung aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. In Datenkonvertierung auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datenkonvertierung.",
+     "Beschreibe, wie Datenkonvertierung in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datenkonvertierung die Regel beachtet.",
+     "Wende Datenkonvertierung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Datenkonvertierung?",
+     "Wie erkennt man Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt?",
+     "Welche Regel gilt in Datenkonvertierung?",
+     "Warum ist Datenkonvertierung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Datenkonvertierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datenkonvertierung aufmerksam und verstehe Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt.",
+     "Identifiziere die wesentlichen Schritte von Datenkonvertierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l15": {
+   "de": {
+    "title": "Benutzeroberfläche",
+    "theory": "Ein wesentliches Konzept des Benutzeroberfläche: die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Benutzeroberfläche wählt Lena ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Benutzeroberfläche bestätigt die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Benutzeroberfläche.",
+     "Beschreibe, wie Benutzeroberfläche in einer wirklichen Situation vorkommt.",
+     "Zeige die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Benutzeroberfläche die Regel beachtet.",
+     "Wende Benutzeroberfläche auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Benutzeroberfläche?",
+     "Wie erkennt man die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente?",
+     "Welche Regel gilt in Benutzeroberfläche?",
+     "Warum ist Benutzeroberfläche auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Benutzeroberfläche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Benutzeroberfläche aufmerksam und verstehe die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente.",
+     "Identifiziere die wesentlichen Schritte von Benutzeroberfläche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l16": {
+   "de": {
+    "title": "Menüs und Befehle",
+    "theory": "Menüs und Befehle bedeutet Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Mia wendet Menüs und Befehle in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Menüs und Befehle ergibt sich Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Menüs und Befehle.",
+     "Beschreibe, wie Menüs und Befehle in einer wirklichen Situation vorkommt.",
+     "Zeige Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Menüs und Befehle die Regel beachtet.",
+     "Wende Menüs und Befehle auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Menüs und Befehle?",
+     "Wie erkennt man Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen?",
+     "Welche Regel gilt in Menüs und Befehle?",
+     "Warum ist Menüs und Befehle auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Menüs und Befehle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Menüs und Befehle aufmerksam und verstehe Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen.",
+     "Identifiziere die wesentlichen Schritte von Menüs und Befehle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l17": {
+   "de": {
+    "title": "Suche im Text",
+    "theory": "Im Suche im Text gilt die Suche im Text findet und ersetzt Fragmente nach Kriterien. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Suche im Text aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt die Suche im Text findet und ersetzt Fragmente nach Kriterien. In Suche im Text auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Suche im Text.",
+     "Beschreibe, wie Suche im Text in einer wirklichen Situation vorkommt.",
+     "Zeige die Suche im Text findet und ersetzt Fragmente nach Kriterien mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Suche im Text die Regel beachtet.",
+     "Wende Suche im Text auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Suche im Text?",
+     "Wie erkennt man die Suche im Text findet und ersetzt Fragmente nach Kriterien?",
+     "Welche Regel gilt in Suche im Text?",
+     "Warum ist Suche im Text auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Suche im Text?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Suche im Text aufmerksam und verstehe die Suche im Text findet und ersetzt Fragmente nach Kriterien.",
+     "Identifiziere die wesentlichen Schritte von Suche im Text und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l18": {
+   "de": {
+    "title": "Tabellen und Berechnungen",
+    "theory": "Ein wesentliches Konzept des Tabellen und Berechnungen: Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Tabellen und Berechnungen wählt Max ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Tabellen und Berechnungen bestätigt Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Tabellen und Berechnungen.",
+     "Beschreibe, wie Tabellen und Berechnungen in einer wirklichen Situation vorkommt.",
+     "Zeige Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Tabellen und Berechnungen die Regel beachtet.",
+     "Wende Tabellen und Berechnungen auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Tabellen und Berechnungen?",
+     "Wie erkennt man Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden?",
+     "Welche Regel gilt in Tabellen und Berechnungen?",
+     "Warum ist Tabellen und Berechnungen auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Tabellen und Berechnungen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Tabellen und Berechnungen aufmerksam und verstehe Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden.",
+     "Identifiziere die wesentlichen Schritte von Tabellen und Berechnungen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l19": {
+   "de": {
+    "title": "Diagramme und Grafiken",
+    "theory": "Diagramme und Grafiken bedeutet Diagramme und Grafiken stellen numerische Daten visuell dar. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Emma wendet Diagramme und Grafiken in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Diagramme und Grafiken ergibt sich Diagramme und Grafiken stellen numerische Daten visuell dar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Diagramme und Grafiken.",
+     "Beschreibe, wie Diagramme und Grafiken in einer wirklichen Situation vorkommt.",
+     "Zeige Diagramme und Grafiken stellen numerische Daten visuell dar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Diagramme und Grafiken die Regel beachtet.",
+     "Wende Diagramme und Grafiken auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Diagramme und Grafiken?",
+     "Wie erkennt man Diagramme und Grafiken stellen numerische Daten visuell dar?",
+     "Welche Regel gilt in Diagramme und Grafiken?",
+     "Warum ist Diagramme und Grafiken auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Diagramme und Grafiken?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Diagramme und Grafiken aufmerksam und verstehe Diagramme und Grafiken stellen numerische Daten visuell dar.",
+     "Identifiziere die wesentlichen Schritte von Diagramme und Grafiken und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l20": {
+   "de": {
+    "title": "Filter und Sortierung",
+    "theory": "Im Filter und Sortierung gilt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Filter und Sortierung aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. In Filter und Sortierung auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Filter und Sortierung.",
+     "Beschreibe, wie Filter und Sortierung in einer wirklichen Situation vorkommt.",
+     "Zeige Filter und Sortierung helfen, Daten zur Analyse zu organisieren mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Filter und Sortierung die Regel beachtet.",
+     "Wende Filter und Sortierung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Filter und Sortierung?",
+     "Wie erkennt man Filter und Sortierung helfen, Daten zur Analyse zu organisieren?",
+     "Welche Regel gilt in Filter und Sortierung?",
+     "Warum ist Filter und Sortierung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Filter und Sortierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Filter und Sortierung aufmerksam und verstehe Filter und Sortierung helfen, Daten zur Analyse zu organisieren.",
+     "Identifiziere die wesentlichen Schritte von Filter und Sortierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l21": {
+   "de": {
+    "title": "Computersicherheit",
+    "theory": "Ein wesentliches Konzept des Computersicherheit: Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Computersicherheit wählt Clara ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Computersicherheit bestätigt Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Computersicherheit.",
+     "Beschreibe, wie Computersicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Computer schützen sich gegen Viren und unbefugte Zugriffe mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Computersicherheit die Regel beachtet.",
+     "Wende Computersicherheit auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Computersicherheit?",
+     "Wie erkennt man Computer schützen sich gegen Viren und unbefugte Zugriffe?",
+     "Welche Regel gilt in Computersicherheit?",
+     "Warum ist Computersicherheit auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Computersicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Computersicherheit aufmerksam und verstehe Computer schützen sich gegen Viren und unbefugte Zugriffe.",
+     "Identifiziere die wesentlichen Schritte von Computersicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l22": {
+   "de": {
+    "title": "Software-Updates",
+    "theory": "Software-Updates bedeutet Updates verbessern Sicherheit und Funktionalität der Software. Auf Niveau 9 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Jonas wendet Software-Updates in einer einfachen Situation des 9 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Software-Updates ergibt sich Updates verbessern Sicherheit und Funktionalität der Software. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Software-Updates.",
+     "Beschreibe, wie Software-Updates in einer wirklichen Situation vorkommt.",
+     "Zeige Updates verbessern Sicherheit und Funktionalität der Software mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Software-Updates die Regel beachtet.",
+     "Wende Software-Updates auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Software-Updates?",
+     "Wie erkennt man Updates verbessern Sicherheit und Funktionalität der Software?",
+     "Welche Regel gilt in Software-Updates?",
+     "Warum ist Software-Updates auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Software-Updates?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Software-Updates aufmerksam und verstehe Updates verbessern Sicherheit und Funktionalität der Software.",
+     "Identifiziere die wesentlichen Schritte von Software-Updates und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l23": {
+   "de": {
+    "title": "Backup und Wiederherstellung",
+    "theory": "Im Backup und Wiederherstellung gilt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. Das Niveau 9 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Lena ein konkretes Beispiel zum Backup und Wiederherstellung aus dem Programm des 9 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. In Backup und Wiederherstellung auf 9 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Backup und Wiederherstellung.",
+     "Beschreibe, wie Backup und Wiederherstellung in einer wirklichen Situation vorkommt.",
+     "Zeige Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Backup und Wiederherstellung die Regel beachtet.",
+     "Wende Backup und Wiederherstellung auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Backup und Wiederherstellung?",
+     "Wie erkennt man Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall?",
+     "Welche Regel gilt in Backup und Wiederherstellung?",
+     "Warum ist Backup und Wiederherstellung auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Backup und Wiederherstellung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Backup und Wiederherstellung aufmerksam und verstehe Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall.",
+     "Identifiziere die wesentlichen Schritte von Backup und Wiederherstellung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l24": {
+   "de": {
+    "title": "Rechnung im Netzwerk",
+    "theory": "Ein wesentliches Konzept des Rechnung im Netzwerk: verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 9 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Rechnung im Netzwerk wählt Mia ein wirkliches Beispiel aus dem 9 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Rechnung im Netzwerk bestätigt verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 9 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Rechnung im Netzwerk.",
+     "Beschreibe, wie Rechnung im Netzwerk in einer wirklichen Situation vorkommt.",
+     "Zeige verteilte Berechnung teilt Aufgaben auf mehrere Computer mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Rechnung im Netzwerk die Regel beachtet.",
+     "Wende Rechnung im Netzwerk auf einen anderen Fall des 9 an."
+    ],
+    "test": [
+     "Was bedeutet Rechnung im Netzwerk?",
+     "Wie erkennt man verteilte Berechnung teilt Aufgaben auf mehrere Computer?",
+     "Welche Regel gilt in Rechnung im Netzwerk?",
+     "Warum ist Rechnung im Netzwerk auf 9 wichtig?",
+     "Welcher Fehler vermeiden wir in Rechnung im Netzwerk?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Rechnung im Netzwerk aufmerksam und verstehe verteilte Berechnung teilt Aufgaben auf mehrere Computer.",
+     "Identifiziere die wesentlichen Schritte von Rechnung im Netzwerk und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  }
+ }
+}

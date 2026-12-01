@@ -20,6 +20,42 @@ export const EDUCATION_SCHOOL_YEARS={
   lower:Array.from({length:3},(_,i)=>({id:'Y'+(i+7),ro:'Year '+(i+7),en:'Year '+(i+7)})),
   medium:Array.from({length:4},(_,i)=>({id:'Y'+(i+10),ro:'Year '+(i+10),en:'Year '+(i+10)})),
   advanced:UNIVERSITY_HG_YEARS['GB-ENG']
+ },
+ // Moldova — Informatică is mandatory from grade VII (ordin MECC 906/2019).
+ // National structure: primar I–IV, gimnaziu V–IX, liceu X–XII.
+ MD:{
+  beginner:Array.from({length:4},(_,i)=>({id:String(i+1),ro:'Clasa a '+(i+1)+'-a',en:'Grade '+(i+1)})),
+  lower:Array.from({length:5},(_,i)=>({id:String(i+5),ro:'Clasa a '+(i+5)+'-a',en:'Grade '+(i+5)})),
+  medium:Array.from({length:3},(_,i)=>({id:String(i+10),ro:'Clasa a '+(i+10)+'-a',en:'Grade '+(i+10)})),
+  advanced:UNIVERSITY_HG_YEARS['MD']||[]
+ },
+ // France — full national structure: cycle 2 (CP–CM2), collège (6e–3e), lycée (2nde–terminale).
+ FR:{
+  beginner:[{id:'CP',ro:'CP',en:'CP'},{id:'CE1',ro:'CE1',en:'CE1'},{id:'CE2',ro:'CE2',en:'CE2'},{id:'CM1',ro:'CM1',en:'CM1'},{id:'CM2',ro:'CM2',en:'CM2'}],
+  lower:[{id:'6',ro:'6e',en:'6e'},{id:'5',ro:'5e',en:'5e'},{id:'4',ro:'4e',en:'4e'},{id:'3',ro:'3e',en:'3e'}],
+  medium:[{id:'2nde',ro:'2nde',en:'2nde'},{id:'1re',ro:'1re',en:'1re'},{id:'terminale',ro:'terminale',en:'terminale'}],
+  advanced:UNIVERSITY_HG_YEARS['FR']||[]
+ },
+ // Italy — full national structure: primaria (1–5), secondaria I (6–8), liceo (1o–5o).
+ IT:{
+  beginner:Array.from({length:5},(_,i)=>({id:String(i+1),ro:'Classe '+(i+1),en:'Class '+(i+1)})),
+  lower:Array.from({length:3},(_,i)=>({id:String(i+6),ro:'Classe '+(i+6),en:'Class '+(i+6)})),
+  medium:[{id:'1o',ro:'1o liceo',en:'1o lyceum'},{id:'2o',ro:'2o liceo',en:'2o lyceum'},{id:'3o',ro:'3o liceo',en:'3o lyceum'},{id:'4o',ro:'4o liceo',en:'4o lyceum'},{id:'5o',ro:'5o liceo',en:'5o lyceum'}],
+  advanced:UNIVERSITY_HG_YEARS['IT']||[]
+ },
+ // Hessen (Germany) — Informatik as an elective from year 7; Oberstufe.
+ DE:{
+  beginner:Array.from({length:6},(_,i)=>({id:String(i+1),ro:'Jahrgang '+(i+1),en:'Year '+(i+1)})),
+  lower:[{id:'7',ro:'Jahrgang 7',en:'Year 7'},{id:'8',ro:'Jahrgang 8',en:'Year 8'},{id:'9',ro:'Jahrgang 9',en:'Year 9'}],
+  medium:[{id:'10',ro:'Jahrgang 10',en:'Year 10'},{id:'11',ro:'Jahrgang 11',en:'Year 11'},{id:'12',ro:'Jahrgang 12',en:'Year 12'},{id:'13',ro:'Jahrgang 13',en:'Year 13'}],
+  advanced:UNIVERSITY_HG_YEARS['DE']||[]
+ },
+ // Poland — full national structure: szkoła podstawowa (I–VIII), liceum (I–IV).
+ PL:{
+  beginner:[{id:'1',ro:'Klasa I',en:'Class I'},{id:'2',ro:'Klasa II',en:'Class II'},{id:'3',ro:'Klasa III',en:'Class III'},{id:'4',ro:'Klasa IV',en:'Class IV'}],
+  lower:[{id:'5',ro:'Klasa V',en:'Class V'},{id:'6',ro:'Klasa VI',en:'Class VI'},{id:'7',ro:'Klasa VII',en:'Class VII'},{id:'8',ro:'Klasa VIII',en:'Class VIII'}],
+  medium:[{id:'1l',ro:'Liceum klasa I',en:'Lyceum class I'},{id:'2l',ro:'Liceum klasa II',en:'Lyceum class II'},{id:'3l',ro:'Liceum klasa III',en:'Lyceum class III'},{id:'4l',ro:'Liceum klasa IV',en:'Lyceum class IV'}],
+  advanced:UNIVERSITY_HG_YEARS['PL']||[]
  }
 };
 export const HG_SCHOOL_PLANS={
@@ -791,7 +827,13 @@ export const HG_SCHOOL_SOURCES={
    gradeSources:{'9':'https://www.edu.ro/manuale-scolare','10':'https://www.edu.ro/manuale-scolare',
     '11':'https://www.edu.ro/manuale-scolare','12':'https://www.edu.ro/manuale-scolare'}},
   geography:{grades:['4','5','6','7','8','9','10','11','12'],
-   source:'https://www.edu.ro/manuale-scolare'}
+   source:'https://www.edu.ro/manuale-scolare'},
+  computing:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://www.edu.ro/Ordin_ministru_3393_2017',
+   gradeSources:{'5':'https://www.edu.ro/manuale-scolare','6':'https://www.edu.ro/manuale-scolare',
+    '7':'https://www.edu.ro/manuale-scolare','8':'https://www.edu.ro/manuale-scolare',
+    '9':'https://www.edu.ro/manuale-scolare','10':'https://www.edu.ro/manuale-scolare',
+    '11':'https://www.edu.ro/manuale-scolare','12':'https://www.edu.ro/manuale-scolare'}}
  },
  'MD':{
   history:{grades:['5','6','7','8','9','10','11','12'],
@@ -803,7 +845,15 @@ export const HG_SCHOOL_SOURCES={
    source:'https://mecc.gov.md/sites/default/files/geografie_curriculum_gimnaziu_rom.pdf',
    gradeSources:{'10':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf',
     '11':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf',
-    '12':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf'}}
+    '12':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf'}},
+  computing:{grades:['7','8','9','10','11','12'],
+   source:'https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf',
+   gradeSources:{'7':'https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf',
+    '8':'https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf',
+    '9':'https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf',
+    '10':'https://mecc.gov.md/sites/default/files/informatica_liceu_ro_0.pdf',
+    '11':'https://mecc.gov.md/sites/default/files/informatica_liceu_ro_0.pdf',
+    '12':'https://mecc.gov.md/sites/default/files/informatica_liceu_ro_0.pdf'}}
  },
  'FR':{
   history:{grades:['CM1','CM2','6e','5e','4e','3e','2nde','1re','terminale'],
@@ -821,7 +871,18 @@ export const HG_SCHOOL_SOURCES={
     '3e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
     '2nde':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
     '1re':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
-    'terminale':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf'}}
+    'terminale':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf'}},
+  computing:{grades:['CM1','CM2','6e','5e','4e','3e','2nde','1re','terminale'],
+   source:'https://education.gouv.fr/content/resources/document/Annexe-programme-de-sciences-et-technologie-du-cycle-3-365166',
+   gradeSources:{'CM1':'https://education.gouv.fr/content/resources/document/Annexe-programme-de-sciences-et-technologie-du-cycle-3-365166',
+    'CM2':'https://education.gouv.fr/content/resources/document/Annexe-programme-de-sciences-et-technologie-du-cycle-3-365166',
+    '6e':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie',
+    '5e':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie',
+    '4e':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie',
+    '3e':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie',
+    '2nde':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie',
+    '1re':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie',
+    'terminale':'https://eduscol.education.gouv.fr/3348/vademecum-sciences-numeriques-et-technologie'}}
  },
  'IT':{
   history:{grades:['P3','P4','P5','M1','M2','M3','S1','S2','S3','S4','S5'],
@@ -829,7 +890,10 @@ export const HG_SCHOOL_SOURCES={
    gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S3':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S4':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S5':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}},
   geography:{grades:['P3','P4','P5','M1','M2','M3','S1','S2'],
    source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto',
-   gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}}
+   gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}},
+  computing:{grades:['1','2','3','4','5','6','7','8','1o','2o','3o'],
+   source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto',
+   gradeSources:{'1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','6':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','7':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','8':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','1o':'https://www.indire.it/lucabas/lkmw_file/licei2010/INFORMATICA%20-%20LINEE%20GUIDA.pdf','2o':'https://www.indire.it/lucabas/lkmw_file/licei2010/INFORMATICA%20-%20LINEE%20GUIDA.pdf','3o':'https://www.indire.it/lucabas/lkmw_file/licei2010/INFORMATICA%20-%20LINEE%20GUIDA.pdf'}}
  },
  'PL':{
   // Podstawa programowa: szkoła podstawowa — Dz.U. 2017 poz. 356 (historia
@@ -839,7 +903,10 @@ export const HG_SCHOOL_SOURCES={
    gradeSources:{'L1':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L2':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L3':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L4':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469'}},
   geography:{grades:['VII','VIII','L1','L2','L3','L4'],
    source:'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170000356',
-   gradeSources:{'L1':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L2':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L3':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L4':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469'}}
+   gradeSources:{'L1':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L2':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L3':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L4':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469'}},
+  computing:{grades:['4','5','6','7','8','1l','2l','3l'],
+   source:'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019',
+   gradeSources:{'4':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','5':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','6':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','7':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','8':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','1l':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','2l':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019','3l':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019'}}
  },
  'DE':{
   // Hessen as the representative Land (regional requirement is honest: Land
@@ -851,7 +918,19 @@ export const HG_SCHOOL_SOURCES={
    gradeSources:{'6':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','7':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','8':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','9':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','10':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','11':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','12':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','13':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf'}},
   geography:{grades:['5','6','7','8','9','10','11','12','13'],
    source:'https://kultusministerium.hessen.de/Unterricht/Sekundarstufe-I-Kerncurricula',
-   gradeSources:{'11':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','12':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','13':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula'}}
+   gradeSources:{'11':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','12':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','13':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula'}},
+  // Informatică: Hessen — Wahlunterricht Sek I (Kerncurriculum Informatik,
+  // elective from year 7) and gymnasiale Oberstufe (Kerncurriculum Informatik,
+  // Grundkurs/Leistungsfach).
+  computing:{grades:['7','8','9','10','11','12','13'],
+   source:'https://kultusministerium.hessen.de/sites/kultusministerium.hessen.de/files/2024-08/kerncurriculum_informatik_wahlunterricht_sek_i.pdf',
+   gradeSources:{'7':'https://kultusministerium.hessen.de/sites/kultusministerium.hessen.de/files/2024-08/kerncurriculum_informatik_wahlunterricht_sek_i.pdf',
+    '8':'https://kultusministerium.hessen.de/sites/kultusministerium.hessen.de/files/2024-08/kerncurriculum_informatik_wahlunterricht_sek_i.pdf',
+    '9':'https://kultusministerium.hessen.de/sites/kultusministerium.hessen.de/files/2024-08/kerncurriculum_informatik_wahlunterricht_sek_i.pdf',
+    '10':'https://kultusministerium.hessen.de/sites/kultusministerium.hessen.de/files/2024-08/kerncurriculum_informatik_wahlunterricht_sek_i.pdf',
+    '11':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-08/kerncurriculum_gymnasiale_oberstufe_informatik.pdf',
+    '12':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-08/kerncurriculum_gymnasiale_oberstufe_informatik.pdf',
+    '13':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-08/kerncurriculum_gymnasiale_oberstufe_informatik.pdf'}}
  },
  'GB-ENG':{
   history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
@@ -865,7 +944,13 @@ export const HG_SCHOOL_SOURCES={
    gradeSources:{Y10:'https://www.aqa.org.uk/subjects/geography/gcse/geography-8035',
     Y11:'https://www.aqa.org.uk/subjects/geography/gcse/geography-8035',
     Y12:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037',
-    Y13:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037'}}
+    Y13:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037'}},
+  computing:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
+   source:'https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study',
+   gradeSources:{Y10:'https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8261',
+    Y11:'https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8261',
+    Y12:'https://www.aqa.org.uk/subjects/computer-science/as-and-a-level/computer-science-7361',
+    Y13:'https://www.aqa.org.uk/subjects/computer-science/as-and-a-level/computer-science-7361'}}
  }};
 
 // Teaching modules supplement the English Key Stage framework with a usable

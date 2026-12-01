@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "medium",
+ "grade": "2l",
+ "version": "",
+ "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001019/O/D20241019.pdf",
+ "sourceTitle": "Rozporządzenie Ministra Edukacji Narodowej z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019) — informatyka od klasy IV szkoły podstawowej",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Originalna czynność · Polska · Informatyka",
+  "Lekcja do zrozumienia",
+  "Przykład",
+  "Co pokazuje przykład",
+  "Ćwiczenia",
+  "Test",
+  "Originalne czynności zgodne z programem nauczania; nie zastępują podręcznika ani lekcji.",
+  "Jeśli nie rozumiesz: krok po kroku",
+  "Odpowiedzi (sprawdź po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Systemy i architektury",
+   "keys": [
+    "eu-year-pl-medium-2l-l01",
+    "eu-year-pl-medium-2l-l02",
+    "eu-year-pl-medium-2l-l03",
+    "eu-year-pl-medium-2l-l04",
+    "eu-year-pl-medium-2l-l05",
+    "eu-year-pl-medium-2l-l06"
+   ]
+  },
+  {
+   "title": "Bezpieczeństwo i IA",
+   "keys": [
+    "eu-year-pl-medium-2l-l07",
+    "eu-year-pl-medium-2l-l08",
+    "eu-year-pl-medium-2l-l09",
+    "eu-year-pl-medium-2l-l10",
+    "eu-year-pl-medium-2l-l11",
+    "eu-year-pl-medium-2l-l12"
+   ]
+  },
+  {
+   "title": "Uzupełniające koncepcje",
+   "keys": [
+    "eu-year-pl-medium-2l-l13",
+    "eu-year-pl-medium-2l-l14",
+    "eu-year-pl-medium-2l-l15",
+    "eu-year-pl-medium-2l-l16",
+    "eu-year-pl-medium-2l-l17",
+    "eu-year-pl-medium-2l-l18",
+    "eu-year-pl-medium-2l-l19",
+    "eu-year-pl-medium-2l-l20",
+    "eu-year-pl-medium-2l-l21",
+    "eu-year-pl-medium-2l-l22",
+    "eu-year-pl-medium-2l-l23",
+    "eu-year-pl-medium-2l-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-medium-2l-l01": {
+   "pl": {
+    "title": "Architektura client-server",
+    "theory": "Architektura client-server oznacza architektura client-server oddziela żądającego i odpowiadającego. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Architektura client-server z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje architektura client-server oddziela żądającego i odpowiadającego. W Architektura client-server na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Architektura client-server.",
+     "Opisz, jak Architektura client-server pojawia się w realnej sytuacji.",
+     "Pokaż architektura client-server oddziela żądającego i odpowiadającego na krótkim przykładzie.",
+     "Sprawdź, czy wynik Architektura client-server zachowuje zasadę.",
+     "Zastosować Architektura client-server do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Architektura client-server?",
+     "Jak rozpoznać architektura client-server oddziela żądającego i odpowiadającego?",
+     "Jaka zasadą stosuje się w Architektura client-server?",
+     "Dlaczego Architektura client-server jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Architektura client-server?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Architektura client-server i zrozum architektura client-server oddziela żądającego i odpowiadającego.",
+     "Zidentyfikuj kluczowe kroki Architektura client-server i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l02": {
+   "pl": {
+    "title": "Mikrousługi",
+    "theory": "W Mikrousługi obowiązuje mikrousługi rozdzielają funkcje na autonomiczne usługi. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Mikrousługi Kasia wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Mikrousługi potwierdza mikrousługi rozdzielają funkcje na autonomiczne usługi. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Mikrousługi.",
+     "Opisz, jak Mikrousługi pojawia się w realnej sytuacji.",
+     "Pokaż mikrousługi rozdzielają funkcje na autonomiczne usługi na krótkim przykładzie.",
+     "Sprawdź, czy wynik Mikrousługi zachowuje zasadę.",
+     "Zastosować Mikrousługi do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Mikrousługi?",
+     "Jak rozpoznać mikrousługi rozdzielają funkcje na autonomiczne usługi?",
+     "Jaka zasadą stosuje się w Mikrousługi?",
+     "Dlaczego Mikrousługi jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Mikrousługi?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Mikrousługi i zrozum mikrousługi rozdzielają funkcje na autonomiczne usługi.",
+     "Zidentyfikuj kluczowe kroki Mikrousługi i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l03": {
+   "pl": {
+    "title": "Architektura warstwowa",
+    "theory": "Podstawowy założonek Architektura warstwowa: architektura warstwowa organizuje odpowiedzialności w warstwach. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Marek aplikuje Architektura warstwowa w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Architektura warstwowa wynika architektura warstwowa organizuje odpowiedzialności w warstwach. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Architektura warstwowa.",
+     "Opisz, jak Architektura warstwowa pojawia się w realnej sytuacji.",
+     "Pokaż architektura warstwowa organizuje odpowiedzialności w warstwach na krótkim przykładzie.",
+     "Sprawdź, czy wynik Architektura warstwowa zachowuje zasadę.",
+     "Zastosować Architektura warstwowa do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Architektura warstwowa?",
+     "Jak rozpoznać architektura warstwowa organizuje odpowiedzialności w warstwach?",
+     "Jaka zasadą stosuje się w Architektura warstwowa?",
+     "Dlaczego Architektura warstwowa jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Architektura warstwowa?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Architektura warstwowa i zrozum architektura warstwowa organizuje odpowiedzialności w warstwach.",
+     "Zidentyfikuj kluczowe kroki Architektura warstwowa i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l04": {
+   "pl": {
+    "title": "Skalowalność i utrzymaność",
+    "theory": "Skalowalność i utrzymaność oznacza wybór architektury wpływa na skalowalność i utrzymaność. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Skalowalność i utrzymaność z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wybór architektury wpływa na skalowalność i utrzymaność. W Skalowalność i utrzymaność na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Skalowalność i utrzymaność.",
+     "Opisz, jak Skalowalność i utrzymaność pojawia się w realnej sytuacji.",
+     "Pokaż wybór architektury wpływa na skalowalność i utrzymaność na krótkim przykładzie.",
+     "Sprawdź, czy wynik Skalowalność i utrzymaność zachowuje zasadę.",
+     "Zastosować Skalowalność i utrzymaność do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Skalowalność i utrzymaność?",
+     "Jak rozpoznać wybór architektury wpływa na skalowalność i utrzymaność?",
+     "Jaka zasadą stosuje się w Skalowalność i utrzymaność?",
+     "Dlaczego Skalowalność i utrzymaność jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Skalowalność i utrzymaność?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Skalowalność i utrzymaność i zrozum wybór architektury wpływa na skalowalność i utrzymaność.",
+     "Zidentyfikuj kluczowe kroki Skalowalność i utrzymaność i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l05": {
+   "pl": {
+    "title": "Ograniczenia integralności",
+    "theory": "W Ograniczenia integralności obowiązuje ograniczenia integralności gwarantują poprawność danych. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Dla Ograniczenia integralności Piotr wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Ograniczenia integralności potwierdza ograniczenia integralności gwarantują poprawność danych. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Ograniczenia integralności.",
+     "Opisz, jak Ograniczenia integralności pojawia się w realnej sytuacji.",
+     "Pokaż ograniczenia integralności gwarantują poprawność danych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Ograniczenia integralności zachowuje zasadę.",
+     "Zastosować Ograniczenia integralności do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Ograniczenia integralności?",
+     "Jak rozpoznać ograniczenia integralności gwarantują poprawność danych?",
+     "Jaka zasadą stosuje się w Ograniczenia integralności?",
+     "Dlaczego Ograniczenia integralności jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Ograniczenia integralności?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Ograniczenia integralności i zrozum ograniczenia integralności gwarantują poprawność danych.",
+     "Zidentyfikuj kluczowe kroki Ograniczenia integralności i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l06": {
+   "pl": {
+    "title": "Transakcje",
+    "theory": "Podstawowy założonek Transakcje: transakcje protegą integralność operacji atomowych. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Maja aplikuje Transakcje w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Transakcje wynika transakcje protegą integralność operacji atomowych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Transakcje.",
+     "Opisz, jak Transakcje pojawia się w realnej sytuacji.",
+     "Pokaż transakcje protegą integralność operacji atomowych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Transakcje zachowuje zasadę.",
+     "Zastosować Transakcje do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Transakcje?",
+     "Jak rozpoznać transakcje protegą integralność operacji atomowych?",
+     "Jaka zasadą stosuje się w Transakcje?",
+     "Dlaczego Transakcje jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Transakcje?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Transakcje i zrozum transakcje protegą integralność operacji atomowych.",
+     "Zidentyfikuj kluczowe kroki Transakcje i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l07": {
+   "pl": {
+    "title": "Kryptografia symetryczna i asymetryczna",
+    "theory": "Kryptografia symetryczna i asymetryczna oznacza symetryczna używa wspólnego klucza, asymetryczna kluczy publicznego i prywatnego. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Kryptografia symetryczna i asymetryczna Karol wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Kryptografia symetryczna i asymetryczna potwierdza symetryczna używa wspólnego klucza, asymetryczna kluczy publicznego i prywatnego. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kryptografia symetryczna i asymetryczna.",
+     "Opisz, jak Kryptografia symetryczna i asymetryczna pojawia się w realnej sytuacji.",
+     "Pokaż symetryczna używa wspólnego klucza, asymetryczna kluczy publicznego i prywatnego na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kryptografia symetryczna i asymetryczna zachowuje zasadę.",
+     "Zastosować Kryptografia symetryczna i asymetryczna do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Kryptografia symetryczna i asymetryczna?",
+     "Jak rozpoznać symetryczna używa wspólnego klucza, asymetryczna kluczy publicznego i prywatnego?",
+     "Jaka zasadą stosuje się w Kryptografia symetryczna i asymetryczna?",
+     "Dlaczego Kryptografia symetryczna i asymetryczna jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Kryptografia symetryczna i asymetryczna?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kryptografia symetryczna i asymetryczna i zrozum symetryczna używa wspólnego klucza, asymetryczna kluczy publicznego i prywatnego.",
+     "Zidentyfikuj kluczowe kroki Kryptografia symetryczna i asymetryczna i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l08": {
+   "pl": {
+    "title": "Podpis cyfrowy",
+    "theory": "W Podpis cyfrowy obowiązuje podpis cyfrowy zweryfikuje autentyczność dokumentu. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Zosia aplikuje Podpis cyfrowy w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Podpis cyfrowy wynika podpis cyfrowy zweryfikuje autentyczność dokumentu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Podpis cyfrowy.",
+     "Opisz, jak Podpis cyfrowy pojawia się w realnej sytuacji.",
+     "Pokaż podpis cyfrowy zweryfikuje autentyczność dokumentu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Podpis cyfrowy zachowuje zasadę.",
+     "Zastosować Podpis cyfrowy do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Podpis cyfrowy?",
+     "Jak rozpoznać podpis cyfrowy zweryfikuje autentyczność dokumentu?",
+     "Jaka zasadą stosuje się w Podpis cyfrowy?",
+     "Dlaczego Podpis cyfrowy jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Podpis cyfrowy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Podpis cyfrowy i zrozum podpis cyfrowy zweryfikuje autentyczność dokumentu.",
+     "Zidentyfikuj kluczowe kroki Podpis cyfrowy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l09": {
+   "pl": {
+    "title": "Hash",
+    "theory": "Podstawowy założonek Hash: hash generuje unikalną i nieodwracalna wartość. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Hash z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje hash generuje unikalną i nieodwracalna wartość. W Hash na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Hash.",
+     "Opisz, jak Hash pojawia się w realnej sytuacji.",
+     "Pokaż hash generuje unikalną i nieodwracalna wartość na krótkim przykładzie.",
+     "Sprawdź, czy wynik Hash zachowuje zasadę.",
+     "Zastosować Hash do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Hash?",
+     "Jak rozpoznać hash generuje unikalną i nieodwracalna wartość?",
+     "Jaka zasadą stosuje się w Hash?",
+     "Dlaczego Hash jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Hash?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Hash i zrozum hash generuje unikalną i nieodwracalna wartość.",
+     "Zidentyfikuj kluczowe kroki Hash i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l10": {
+   "pl": {
+    "title": "Prawo o prywatności",
+    "theory": "Prawo o prywatności oznacza prawo o prywatności nakłada transparentność i zgodę. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Dla Prawo o prywatności Kasia wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Prawo o prywatności potwierdza prawo o prywatności nakłada transparentność i zgodę. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Prawo o prywatności.",
+     "Opisz, jak Prawo o prywatności pojawia się w realnej sytuacji.",
+     "Pokaż prawo o prywatności nakłada transparentność i zgodę na krótkim przykładzie.",
+     "Sprawdź, czy wynik Prawo o prywatności zachowuje zasadę.",
+     "Zastosować Prawo o prywatności do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Prawo o prywatności?",
+     "Jak rozpoznać prawo o prywatności nakłada transparentność i zgodę?",
+     "Jaka zasadą stosuje się w Prawo o prywatności?",
+     "Dlaczego Prawo o prywatności jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Prawo o prywatności?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Prawo o prywatności i zrozum prawo o prywatności nakłada transparentność i zgodę.",
+     "Zidentyfikuj kluczowe kroki Prawo o prywatności i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l11": {
+   "pl": {
+    "title": "Zgoda użytkownika",
+    "theory": "W Zgoda użytkownika obowiązuje zgoda użytkownika jest konieczna do użycia danych. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Marek aplikuje Zgoda użytkownika w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Zgoda użytkownika wynika zgoda użytkownika jest konieczna do użycia danych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Zgoda użytkownika.",
+     "Opisz, jak Zgoda użytkownika pojawia się w realnej sytuacji.",
+     "Pokaż zgoda użytkownika jest konieczna do użycia danych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Zgoda użytkownika zachowuje zasadę.",
+     "Zastosować Zgoda użytkownika do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Zgoda użytkownika?",
+     "Jak rozpoznać zgoda użytkownika jest konieczna do użycia danych?",
+     "Jaka zasadą stosuje się w Zgoda użytkownika?",
+     "Dlaczego Zgoda użytkownika jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Zgoda użytkownika?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Zgoda użytkownika i zrozum zgoda użytkownika jest konieczna do użycia danych.",
+     "Zidentyfikuj kluczowe kroki Zgoda użytkownika i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l12": {
+   "pl": {
+    "title": "Modele IA",
+    "theory": "Podstawowy założonek Modele IA: modele IA wymagają danych jakościowych i oceny. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Modele IA z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje modele IA wymagają danych jakościowych i oceny. W Modele IA na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Modele IA.",
+     "Opisz, jak Modele IA pojawia się w realnej sytuacji.",
+     "Pokaż modele IA wymagają danych jakościowych i oceny na krótkim przykładzie.",
+     "Sprawdź, czy wynik Modele IA zachowuje zasadę.",
+     "Zastosować Modele IA do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Modele IA?",
+     "Jak rozpoznać modele IA wymagają danych jakościowych i oceny?",
+     "Jaka zasadą stosuje się w Modele IA?",
+     "Dlaczego Modele IA jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Modele IA?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Modele IA i zrozum modele IA wymagają danych jakościowych i oceny.",
+     "Zidentyfikuj kluczowe kroki Modele IA i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l13": {
+   "pl": {
+    "title": "Jednostki danych",
+    "theory": "Jednostki danych oznacza dane mierzy się w bitach, bajtach i innych jednostках binarnych. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Piotr aplikuje Jednostki danych w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Jednostki danych wynika dane mierzy się w bitach, bajtach i innych jednostках binarnych. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Jednostki danych.",
+     "Opisz, jak Jednostki danych pojawia się w realnej sytuacji.",
+     "Pokaż dane mierzy się w bitach, bajtach i innych jednostках binarnych na krótkim przykładzie.",
+     "Sprawdź, czy wynik Jednostki danych zachowuje zasadę.",
+     "Zastosować Jednostki danych do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Jednostki danych?",
+     "Jak rozpoznać dane mierzy się w bitach, bajtach i innych jednostках binarnych?",
+     "Jaka zasadą stosuje się w Jednostki danych?",
+     "Dlaczego Jednostki danych jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Jednostki danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Jednostki danych i zrozum dane mierzy się w bitach, bajtach i innych jednostках binarnych.",
+     "Zidentyfikuj kluczowe kroki Jednostki danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l14": {
+   "pl": {
+    "title": "Konwersja danych",
+    "theory": "W Konwersja danych obowiązuje dane konwertuje się między typami i formatami dla prawidłowego użycia. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Maja bierze konkretny przykład Konwersja danych z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje dane konwertuje się między typami i formatami dla prawidłowego użycia. W Konwersja danych na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Konwersja danych.",
+     "Opisz, jak Konwersja danych pojawia się w realnej sytuacji.",
+     "Pokaż dane konwertuje się między typami i formatami dla prawidłowego użycia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Konwersja danych zachowuje zasadę.",
+     "Zastosować Konwersja danych do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Konwersja danych?",
+     "Jak rozpoznać dane konwertuje się między typami i formatami dla prawidłowego użycia?",
+     "Jaka zasadą stosuje się w Konwersja danych?",
+     "Dlaczego Konwersja danych jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Konwersja danych?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Konwersja danych i zrozum dane konwertuje się między typami i formatami dla prawidłowego użycia.",
+     "Zidentyfikuj kluczowe kroki Konwersja danych i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l15": {
+   "pl": {
+    "title": "Interfejs użytkownika",
+    "theory": "Podstawowy założonek Interfejs użytkownika: interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Interfejs użytkownika Karol wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Interfejs użytkownika potwierdza interfejs pozwala na interakcję z programem przez elementy wizualne. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Interfejs użytkownika.",
+     "Opisz, jak Interfejs użytkownika pojawia się w realnej sytuacji.",
+     "Pokaż interfejs pozwala na interakcję z programem przez elementy wizualne na krótkim przykładzie.",
+     "Sprawdź, czy wynik Interfejs użytkownika zachowuje zasadę.",
+     "Zastosować Interfejs użytkownika do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Interfejs użytkownika?",
+     "Jak rozpoznać interfejs pozwala na interakcję z programem przez elementy wizualne?",
+     "Jaka zasadą stosuje się w Interfejs użytkownika?",
+     "Dlaczego Interfejs użytkownika jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Interfejs użytkownika?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Interfejs użytkownika i zrozum interfejs pozwala na interakcję z programem przez elementy wizualne.",
+     "Zidentyfikuj kluczowe kroki Interfejs użytkownika i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l16": {
+   "pl": {
+    "title": "Menu i polecenia",
+    "theory": "Menu i polecenia oznacza menu i polecenia pozwalają na dostęp do funkcji programu. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Zosia aplikuje Menu i polecenia w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Menu i polecenia wynika menu i polecenia pozwalają na dostęp do funkcji programu. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Menu i polecenia.",
+     "Opisz, jak Menu i polecenia pojawia się w realnej sytuacji.",
+     "Pokaż menu i polecenia pozwalają na dostęp do funkcji programu na krótkim przykładzie.",
+     "Sprawdź, czy wynik Menu i polecenia zachowuje zasadę.",
+     "Zastosować Menu i polecenia do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Menu i polecenia?",
+     "Jak rozpoznać menu i polecenia pozwalają na dostęp do funkcji programu?",
+     "Jaka zasadą stosuje się w Menu i polecenia?",
+     "Dlaczego Menu i polecenia jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Menu i polecenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Menu i polecenia i zrozum menu i polecenia pozwalają na dostęp do funkcji programu.",
+     "Zidentyfikuj kluczowe kroki Menu i polecenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l17": {
+   "pl": {
+    "title": "Wyszukiwanie w tekście",
+    "theory": "W Wyszukiwanie w tekście obowiązuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Janek bierze konkretny przykład Wyszukiwanie w tekście z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów. W Wyszukiwanie w tekście na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wyszukiwanie w tekście.",
+     "Opisz, jak Wyszukiwanie w tekście pojawia się w realnej sytuacji.",
+     "Pokaż wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wyszukiwanie w tekście zachowuje zasadę.",
+     "Zastosować Wyszukiwanie w tekście do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Wyszukiwanie w tekście?",
+     "Jak rozpoznać wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów?",
+     "Jaka zasadą stosuje się w Wyszukiwanie w tekście?",
+     "Dlaczego Wyszukiwanie w tekście jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Wyszukiwanie w tekście?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wyszukiwanie w tekście i zrozum wyszukiwanie w tekście znajduje i zastępuje fragmenty według kryteriów.",
+     "Zidentyfikuj kluczowe kroki Wyszukiwanie w tekście i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l18": {
+   "pl": {
+    "title": "Tablice i obliczenia",
+    "theory": "Podstawowy założonek Tablice i obliczenia: tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Tablice i obliczenia Kasia wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Tablice i obliczenia potwierdza tablice zawierają dane w komórkach, w których wykonuje się obliczenia. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Tablice i obliczenia.",
+     "Opisz, jak Tablice i obliczenia pojawia się w realnej sytuacji.",
+     "Pokaż tablice zawierają dane w komórkach, w których wykonuje się obliczenia na krótkim przykładzie.",
+     "Sprawdź, czy wynik Tablice i obliczenia zachowuje zasadę.",
+     "Zastosować Tablice i obliczenia do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Tablice i obliczenia?",
+     "Jak rozpoznać tablice zawierają dane w komórkach, w których wykonuje się obliczenia?",
+     "Jaka zasadą stosuje się w Tablice i obliczenia?",
+     "Dlaczego Tablice i obliczenia jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Tablice i obliczenia?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Tablice i obliczenia i zrozum tablice zawierają dane w komórkach, w których wykonuje się obliczenia.",
+     "Zidentyfikuj kluczowe kroki Tablice i obliczenia i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l19": {
+   "pl": {
+    "title": "Wykresy i diagramy",
+    "theory": "Wykresy i diagramy oznacza wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Marek aplikuje Wykresy i diagramy w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Wykresy i diagramy wynika wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Wykresy i diagramy.",
+     "Opisz, jak Wykresy i diagramy pojawia się w realnej sytuacji.",
+     "Pokaż wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej na krótkim przykładzie.",
+     "Sprawdź, czy wynik Wykresy i diagramy zachowuje zasadę.",
+     "Zastosować Wykresy i diagramy do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Wykresy i diagramy?",
+     "Jak rozpoznać wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej?",
+     "Jaka zasadą stosuje się w Wykresy i diagramy?",
+     "Dlaczego Wykresy i diagramy jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Wykresy i diagramy?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Wykresy i diagramy i zrozum wykresy i diagramy przedstawiają dane liczbowe w formie wizualnej.",
+     "Zidentyfikuj kluczowe kroki Wykresy i diagramy i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l20": {
+   "pl": {
+    "title": "Filtry i sortowanie",
+    "theory": "W Filtry i sortowanie obowiązuje filtry i sortowanie pomagają uporządkować dane do analizy. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Ania bierze konkretny przykład Filtry i sortowanie z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje filtry i sortowanie pomagają uporządkować dane do analizy. W Filtry i sortowanie na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Filtry i sortowanie.",
+     "Opisz, jak Filtry i sortowanie pojawia się w realnej sytuacji.",
+     "Pokaż filtry i sortowanie pomagają uporządkować dane do analizy na krótkim przykładzie.",
+     "Sprawdź, czy wynik Filtry i sortowanie zachowuje zasadę.",
+     "Zastosować Filtry i sortowanie do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Filtry i sortowanie?",
+     "Jak rozpoznać filtry i sortowanie pomagają uporządkować dane do analizy?",
+     "Jaka zasadą stosuje się w Filtry i sortowanie?",
+     "Dlaczego Filtry i sortowanie jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Filtry i sortowanie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Filtry i sortowanie i zrozum filtry i sortowanie pomagają uporządkować dane do analizy.",
+     "Zidentyfikuj kluczowe kroki Filtry i sortowanie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l21": {
+   "pl": {
+    "title": "Bezpieczeństwo komputerów",
+    "theory": "Podstawowy założonek Bezpieczeństwo komputerów: komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Bezpieczeństwo komputerów Piotr wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Bezpieczeństwo komputerów potwierdza komputery chronią się przed wirusami i nieuprawnionym dostępem. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Bezpieczeństwo komputerów.",
+     "Opisz, jak Bezpieczeństwo komputerów pojawia się w realnej sytuacji.",
+     "Pokaż komputery chronią się przed wirusami i nieuprawnionym dostępem na krótkim przykładzie.",
+     "Sprawdź, czy wynik Bezpieczeństwo komputerów zachowuje zasadę.",
+     "Zastosować Bezpieczeństwo komputerów do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Bezpieczeństwo komputerów?",
+     "Jak rozpoznać komputery chronią się przed wirusami i nieuprawnionym dostępem?",
+     "Jaka zasadą stosuje się w Bezpieczeństwo komputerów?",
+     "Dlaczego Bezpieczeństwo komputerów jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Bezpieczeństwo komputerów?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Bezpieczeństwo komputerów i zrozum komputery chronią się przed wirusami i nieuprawnionym dostępem.",
+     "Zidentyfikuj kluczowe kroki Bezpieczeństwo komputerów i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l22": {
+   "pl": {
+    "title": "Aktualizacje oprogramowania",
+    "theory": "Aktualizacje oprogramowania oznacza aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Na poziomie 2l uczymy się go rozpoznawać i wykorzystywać właściwie. Lekcja przedstawia zasadę, oryginalny przykład i cztery ćwiczenia rozwiązane krok po kroku, przy zachowaniu podstawowych reguł.",
+    "sample": "Maja aplikuje Aktualizacje oprogramowania w prostych sytuacji 2l: wykonuje wyraźnie zdefiniowane kroki i sprawdza wynik.",
+    "worked": "Z przykładu Aktualizacje oprogramowania wynika aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania. Wynik potwierdza, że śledziliśmy logikę: obserwujemy kroki, aplikujemy zasadę i potwierdzamy dwiema wartościami. Trzeba uważać na częste błędy, które zmieniają wynik.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Aktualizacje oprogramowania.",
+     "Opisz, jak Aktualizacje oprogramowania pojawia się w realnej sytuacji.",
+     "Pokaż aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania na krótkim przykładzie.",
+     "Sprawdź, czy wynik Aktualizacje oprogramowania zachowuje zasadę.",
+     "Zastosować Aktualizacje oprogramowania do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Aktualizacje oprogramowania?",
+     "Jak rozpoznać aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania?",
+     "Jaka zasadą stosuje się w Aktualizacje oprogramowania?",
+     "Dlaczego Aktualizacje oprogramowania jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Aktualizacje oprogramowania?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Aktualizacje oprogramowania i zrozum aktualizacje poprawiają bezpieczeństwo i funkcjonalność oprogramowania.",
+     "Zidentyfikuj kluczowe kroki Aktualizacje oprogramowania i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l23": {
+   "pl": {
+    "title": "Kopie zapasowe i przywrócenie",
+    "theory": "W Kopie zapasowe i przywrócenie obowiązuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. Poziom 2l uczy nas aplikować tę zasadę w realnym kontekście. Wyjaśnienie jest proste: rozumiemy idea, śledzimy przykład i ćwiczmy z zróżnicowanych zadań, bez wymyślania szczegółów.",
+    "sample": "Na lekcji informatyki Karol bierze konkretny przykład Kopie zapasowe i przywrócenie z programu nauczania 2l i rozwiąża go krok po kroku.",
+    "worked": "Przykład pokazuje kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby. W Kopie zapasowe i przywrócenie na poziomie 2l potwierdzamy wynik przez porównanie: jeśli zachowujemy krok, wynik jest spójny; jeśli go przeskoczymy, pojawia się niespójność.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Kopie zapasowe i przywrócenie.",
+     "Opisz, jak Kopie zapasowe i przywrócenie pojawia się w realnej sytuacji.",
+     "Pokaż kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby na krótkim przykładzie.",
+     "Sprawdź, czy wynik Kopie zapasowe i przywrócenie zachowuje zasadę.",
+     "Zastosować Kopie zapasowe i przywrócenie do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Kopie zapasowe i przywrócenie?",
+     "Jak rozpoznać kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby?",
+     "Jaka zasadą stosuje się w Kopie zapasowe i przywrócenie?",
+     "Dlaczego Kopie zapasowe i przywrócenie jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Kopie zapasowe i przywrócenie?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Kopie zapasowe i przywrócenie i zrozum kopie zapasowe przechowują kopię danych do przywrócenia w razie potrzeby.",
+     "Zidentyfikuj kluczowe kroki Kopie zapasowe i przywrócenie i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  },
+  "eu-year-pl-medium-2l-l24": {
+   "pl": {
+    "title": "Obliczenia w sieci",
+    "theory": "Podstawowy założonek Obliczenia w sieci: obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 2l pracujemy z tym praktycznym elementem, obserwujemy jego działanie i aplikujemy go w krótkich sytuacjach. Lekcja dodaje przykład i dwa odmienne ćwiczenia z uzasadnionymi rozwiązaniami.",
+    "sample": "Dla Obliczenia w sieci Zosia wybiera realny przykład z 2l i pokazuje, jak działa zasada.",
+    "worked": "Analiza przykładu Obliczenia w sieci potwierdza obliczenia rozproszone rozkładają zadania na wiele komputerów. Na poziomie 2l sprawdzamy wynik z pomocą nauczonych reguł, krok po kroku, bez domysłów.",
+    "exercises": [
+     "Wyjaśnij podstawową zasadę Obliczenia w sieci.",
+     "Opisz, jak Obliczenia w sieci pojawia się w realnej sytuacji.",
+     "Pokaż obliczenia rozproszone rozkładają zadania na wiele komputerów na krótkim przykładzie.",
+     "Sprawdź, czy wynik Obliczenia w sieci zachowuje zasadę.",
+     "Zastosować Obliczenia w sieci do innego przypadku 2l."
+    ],
+    "test": [
+     "Co znaczy Obliczenia w sieci?",
+     "Jak rozpoznać obliczenia rozproszone rozkładają zadania na wiele komputerów?",
+     "Jaka zasadą stosuje się w Obliczenia w sieci?",
+     "Dlaczego Obliczenia w sieci jest ważne na poziomie 2l?",
+     "Jakiego błędu unikamy w Obliczenia w sieci?"
+    ],
+    "steps": [
+     "Przeczytaj uważnie wyjaśnienie o Obliczenia w sieci i zrozum obliczenia rozproszone rozkładają zadania na wiele komputerów.",
+     "Zidentyfikuj kluczowe kroki Obliczenia w sieci i zapisz je jako plan.",
+     "Zastosuj następny krok na przykładzie i sprawdź wynik za każdym razem.",
+     "Rozwiąż ćwiczenia spokojnie, krok po kroku, bez przeskukiwania etapów.",
+     "Częste błęd: pracować bez sprawdzania; powtórz kroki i napraw się."
+    ],
+    "answers": [
+     "Prawda, tak jak zdefiniowano w lekcji.",
+     "Podstawowa zasadą wymieniona w wyjaśnieniu.",
+     "Tak, wynik potwierdza zasadę.",
+     "Dla zapewnienia spójności i poprawności.",
+     "Właściwa kombinacja kroków i sprawdzeń."
+    ]
+   }
+  }
+ }
+}

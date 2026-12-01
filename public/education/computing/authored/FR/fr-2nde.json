@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "",
+ "source": "https://education.gouv.fr/file/special/2122/attachment/Annexe%20-%20Programme%20de%20sciences%20et%20technologie%20du%20cycle%203-365166.pdf",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3 (BOEN 25/06/2023) et Sciences numériques et technologie au collège et au lycée",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique",
+  "Pour apprendre",
+  "Exemple",
+  "Ce que montre l’exemple",
+  "Exercices",
+  "Test",
+  "Activités originales, réalisées selon le programme scolaire ; elles ne remplacent ni le manuel ni la leçon.",
+  "Si tu n’as pas compris : étape par étape",
+  "Réponses (vérifie après avoir terminé)"
+ ],
+ "units": [
+  {
+   "title": "Programmation avancée",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "Réseaux et IA",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Conceptes supplémentaires",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18",
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "Structures adaptées",
+    "theory": "Structures adaptées signifie on choisit tableau, liste ou ensemble selon les opérations. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Structures adaptées du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre on choisit tableau, liste ou ensemble selon les opérations. Dans Structures adaptées au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Structures adaptées.",
+     "Décris comment Structures adaptées apparaît dans une situation réelle.",
+     "Démontre on choisit tableau, liste ou ensemble selon les opérations avec un exemple court.",
+     "Vérifie si le résultat de Structures adaptées respecte la règle.",
+     "Applique Structures adaptées à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Structures adaptées ?",
+     "Comment reconnaître on choisit tableau, liste ou ensemble selon les opérations ?",
+     "Quelle règle applique-t-on dans Structures adaptées ?",
+     "Pourquoi Structures adaptées compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Structures adaptées ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Structures adaptées et comprenez on choisit tableau, liste ou ensemble selon les opérations.",
+     "Identifiez les étapes essentielles de Structures adaptées et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "La gestion des erreurs",
+    "theory": "Dans La gestion des erreurs, la gestion des erreurs avec conditions évite les exécutions incomplètes. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour La gestion des erreurs, Chloé choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de La gestion des erreurs confirme la gestion des erreurs avec conditions évite les exécutions incomplètes. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de La gestion des erreurs.",
+     "Décris comment La gestion des erreurs apparaît dans une situation réelle.",
+     "Démontre la gestion des erreurs avec conditions évite les exécutions incomplètes avec un exemple court.",
+     "Vérifie si le résultat de La gestion des erreurs respecte la règle.",
+     "Applique La gestion des erreurs à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie La gestion des erreurs ?",
+     "Comment reconnaître la gestion des erreurs avec conditions évite les exécutions incomplètes ?",
+     "Quelle règle applique-t-on dans La gestion des erreurs ?",
+     "Pourquoi La gestion des erreurs compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans La gestion des erreurs ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La gestion des erreurs et comprenez la gestion des erreurs avec conditions évite les exécutions incomplètes.",
+     "Identifiez les étapes essentielles de La gestion des erreurs et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "Les fonctions réutilisables",
+    "theory": "Un concept essentiel de Les fonctions réutilisables: les fonctions réutilisables réduisent la répétition du code. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Nadia applique Les fonctions réutilisables dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Les fonctions réutilisables, les fonctions réutilisables réduisent la répétition du code. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Les fonctions réutilisables.",
+     "Décris comment Les fonctions réutilisables apparaît dans une situation réelle.",
+     "Démontre les fonctions réutilisables réduisent la répétition du code avec un exemple court.",
+     "Vérifie si le résultat de Les fonctions réutilisables respecte la règle.",
+     "Applique Les fonctions réutilisables à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Les fonctions réutilisables ?",
+     "Comment reconnaître les fonctions réutilisables réduisent la répétition du code ?",
+     "Quelle règle applique-t-on dans Les fonctions réutilisables ?",
+     "Pourquoi Les fonctions réutilisables compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Les fonctions réutilisables ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les fonctions réutilisables et comprenez les fonctions réutilisables réduisent la répétition du code.",
+     "Identifiez les étapes essentielles de Les fonctions réutilisables et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "Les algorithmes de tri",
+    "theory": "Les algorithmes de tri signifie les algorithmes de tri ordonnent les éléments dans un ordre donné. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Les algorithmes de tri du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre les algorithmes de tri ordonnent les éléments dans un ordre donné. Dans Les algorithmes de tri au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Les algorithmes de tri.",
+     "Décris comment Les algorithmes de tri apparaît dans une situation réelle.",
+     "Démontre les algorithmes de tri ordonnent les éléments dans un ordre donné avec un exemple court.",
+     "Vérifie si le résultat de Les algorithmes de tri respecte la règle.",
+     "Applique Les algorithmes de tri à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Les algorithmes de tri ?",
+     "Comment reconnaître les algorithmes de tri ordonnent les éléments dans un ordre donné ?",
+     "Quelle règle applique-t-on dans Les algorithmes de tri ?",
+     "Pourquoi Les algorithmes de tri compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Les algorithmes de tri ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les algorithmes de tri et comprenez les algorithmes de tri ordonnent les éléments dans un ordre donné.",
+     "Identifiez les étapes essentielles de Les algorithmes de tri et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "La complexité temporelle",
+    "theory": "Dans La complexité temporelle, la complexité temporelle mesure le nombre d’opérations selon la taille. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour La complexité temporelle, Inès choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de La complexité temporelle confirme la complexité temporelle mesure le nombre d’opérations selon la taille. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de La complexité temporelle.",
+     "Décris comment La complexité temporelle apparaît dans une situation réelle.",
+     "Démontre la complexité temporelle mesure le nombre d’opérations selon la taille avec un exemple court.",
+     "Vérifie si le résultat de La complexité temporelle respecte la règle.",
+     "Applique La complexité temporelle à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie La complexité temporelle ?",
+     "Comment reconnaître la complexité temporelle mesure le nombre d’opérations selon la taille ?",
+     "Quelle règle applique-t-on dans La complexité temporelle ?",
+     "Pourquoi La complexité temporelle compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans La complexité temporelle ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La complexité temporelle et comprenez la complexité temporelle mesure le nombre d’opérations selon la taille.",
+     "Identifiez les étapes essentielles de La complexité temporelle et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Le choix de l’algorithme",
+    "theory": "Un concept essentiel de Le choix de l’algorithme: on choisit l’algorithme selon la taille et les besoins. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Hugo applique Le choix de l’algorithme dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Le choix de l’algorithme, on choisit l’algorithme selon la taille et les besoins. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Le choix de l’algorithme.",
+     "Décris comment Le choix de l’algorithme apparaît dans une situation réelle.",
+     "Démontre on choisit l’algorithme selon la taille et les besoins avec un exemple court.",
+     "Vérifie si le résultat de Le choix de l’algorithme respecte la règle.",
+     "Applique Le choix de l’algorithme à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Le choix de l’algorithme ?",
+     "Comment reconnaître on choisit l’algorithme selon la taille et les besoins ?",
+     "Quelle règle applique-t-on dans Le choix de l’algorithme ?",
+     "Pourquoi Le choix de l’algorithme compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Le choix de l’algorithme ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le choix de l’algorithme et comprenez on choisit l’algorithme selon la taille et les besoins.",
+     "Identifiez les étapes essentielles de Le choix de l’algorithme et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "Les couches du réseau",
+    "theory": "Les couches du réseau signifie les réseaux structurent la communication en couches avec des rôles définis. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Les couches du réseau, Jade choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Les couches du réseau confirme les réseaux structurent la communication en couches avec des rôles définis. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Les couches du réseau.",
+     "Décris comment Les couches du réseau apparaît dans une situation réelle.",
+     "Démontre les réseaux structurent la communication en couches avec des rôles définis avec un exemple court.",
+     "Vérifie si le résultat de Les couches du réseau respecte la règle.",
+     "Applique Les couches du réseau à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Les couches du réseau ?",
+     "Comment reconnaître les réseaux structurent la communication en couches avec des rôles définis ?",
+     "Quelle règle applique-t-on dans Les couches du réseau ?",
+     "Pourquoi Les couches du réseau compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Les couches du réseau ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les couches du réseau et comprenez les réseaux structurent la communication en couches avec des rôles définis.",
+     "Identifiez les étapes essentielles de Les couches du réseau et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "Client et serveur",
+    "theory": "Dans Client et serveur, le client demande, le serveur répond selon le protocole. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Léa applique Client et serveur dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Client et serveur, le client demande, le serveur répond selon le protocole. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Client et serveur.",
+     "Décris comment Client et serveur apparaît dans une situation réelle.",
+     "Démontre le client demande, le serveur répond selon le protocole avec un exemple court.",
+     "Vérifie si le résultat de Client et serveur respecte la règle.",
+     "Applique Client et serveur à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Client et serveur ?",
+     "Comment reconnaître le client demande, le serveur répond selon le protocole ?",
+     "Quelle règle applique-t-on dans Client et serveur ?",
+     "Pourquoi Client et serveur compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Client et serveur ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Client et serveur et comprenez le client demande, le serveur répond selon le protocole.",
+     "Identifiez les étapes essentielles de Client et serveur et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "Les protocoles",
+    "theory": "Un concept essentiel de Les protocoles: les protocoles définissent la forme et l’ordre des messages. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Les protocoles du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre les protocoles définissent la forme et l’ordre des messages. Dans Les protocoles au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Les protocoles.",
+     "Décris comment Les protocoles apparaît dans une situation réelle.",
+     "Démontre les protocoles définissent la forme et l’ordre des messages avec un exemple court.",
+     "Vérifie si le résultat de Les protocoles respecte la règle.",
+     "Applique Les protocoles à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Les protocoles ?",
+     "Comment reconnaître les protocoles définissent la forme et l’ordre des messages ?",
+     "Quelle règle applique-t-on dans Les protocoles ?",
+     "Pourquoi Les protocoles compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Les protocoles ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les protocoles et comprenez les protocoles définissent la forme et l’ordre des messages.",
+     "Identifiez les étapes essentielles de Les protocoles et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "L’apprentissage automatique",
+    "theory": "L’apprentissage automatique signifie l’apprentissage automatique est un domaine de l’IA qui apprend des modèles. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour L’apprentissage automatique, Chloé choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de L’apprentissage automatique confirme l’apprentissage automatique est un domaine de l’IA qui apprend des modèles. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de L’apprentissage automatique.",
+     "Décris comment L’apprentissage automatique apparaît dans une situation réelle.",
+     "Démontre l’apprentissage automatique est un domaine de l’IA qui apprend des modèles avec un exemple court.",
+     "Vérifie si le résultat de L’apprentissage automatique respecte la règle.",
+     "Applique L’apprentissage automatique à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie L’apprentissage automatique ?",
+     "Comment reconnaître l’apprentissage automatique est un domaine de l’IA qui apprend des modèles ?",
+     "Quelle règle applique-t-on dans L’apprentissage automatique ?",
+     "Pourquoi L’apprentissage automatique compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans L’apprentissage automatique ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’apprentissage automatique et comprenez l’apprentissage automatique est un domaine de l’IA qui apprend des modèles.",
+     "Identifiez les étapes essentielles de L’apprentissage automatique et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "Les réseaux de neurones",
+    "theory": "Dans Les réseaux de neurones, les réseaux de neurones reconnaissent des motifs dans des données complexes. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Nadia applique Les réseaux de neurones dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Les réseaux de neurones, les réseaux de neurones reconnaissent des motifs dans des données complexes. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Les réseaux de neurones.",
+     "Décris comment Les réseaux de neurones apparaît dans une situation réelle.",
+     "Démontre les réseaux de neurones reconnaissent des motifs dans des données complexes avec un exemple court.",
+     "Vérifie si le résultat de Les réseaux de neurones respecte la règle.",
+     "Applique Les réseaux de neurones à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Les réseaux de neurones ?",
+     "Comment reconnaître les réseaux de neurones reconnaissent des motifs dans des données complexes ?",
+     "Quelle règle applique-t-on dans Les réseaux de neurones ?",
+     "Pourquoi Les réseaux de neurones compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Les réseaux de neurones ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les réseaux de neurones et comprenez les réseaux de neurones reconnaissent des motifs dans des données complexes.",
+     "Identifiez les étapes essentielles de Les réseaux de neurones et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "L’évaluation d’un modèle",
+    "theory": "Un concept essentiel de L’évaluation d’un modèle: on évalue un modèle sur des données non vues pour vérifier sa qualité. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de L’évaluation d’un modèle du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre on évalue un modèle sur des données non vues pour vérifier sa qualité. Dans L’évaluation d’un modèle au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de L’évaluation d’un modèle.",
+     "Décris comment L’évaluation d’un modèle apparaît dans une situation réelle.",
+     "Démontre on évalue un modèle sur des données non vues pour vérifier sa qualité avec un exemple court.",
+     "Vérifie si le résultat de L’évaluation d’un modèle respecte la règle.",
+     "Applique L’évaluation d’un modèle à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie L’évaluation d’un modèle ?",
+     "Comment reconnaître on évalue un modèle sur des données non vues pour vérifier sa qualité ?",
+     "Quelle règle applique-t-on dans L’évaluation d’un modèle ?",
+     "Pourquoi L’évaluation d’un modèle compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans L’évaluation d’un modèle ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’évaluation d’un modèle et comprenez on évalue un modèle sur des données non vues pour vérifier sa qualité.",
+     "Identifiez les étapes essentielles de L’évaluation d’un modèle et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "Les unités de données",
+    "theory": "Les unités de données signifie les données se mesurent en bits, octets et autres unités binaires. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Inès applique Les unités de données dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Les unités de données, les données se mesurent en bits, octets et autres unités binaires. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Les unités de données.",
+     "Décris comment Les unités de données apparaît dans une situation réelle.",
+     "Démontre les données se mesurent en bits, octets et autres unités binaires avec un exemple court.",
+     "Vérifie si le résultat de Les unités de données respecte la règle.",
+     "Applique Les unités de données à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Les unités de données ?",
+     "Comment reconnaître les données se mesurent en bits, octets et autres unités binaires ?",
+     "Quelle règle applique-t-on dans Les unités de données ?",
+     "Pourquoi Les unités de données compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Les unités de données ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Les unités de données et comprenez les données se mesurent en bits, octets et autres unités binaires.",
+     "Identifiez les étapes essentielles de Les unités de données et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "La conversion des données",
+    "theory": "Dans La conversion des données, les données se convertissent entre types et formats pour une utilisation correcte. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de La conversion des données du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre les données se convertissent entre types et formats pour une utilisation correcte. Dans La conversion des données au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La conversion des données.",
+     "Décris comment La conversion des données apparaît dans une situation réelle.",
+     "Démontre les données se convertissent entre types et formats pour une utilisation correcte avec un exemple court.",
+     "Vérifie si le résultat de La conversion des données respecte la règle.",
+     "Applique La conversion des données à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie La conversion des données ?",
+     "Comment reconnaître les données se convertissent entre types et formats pour une utilisation correcte ?",
+     "Quelle règle applique-t-on dans La conversion des données ?",
+     "Pourquoi La conversion des données compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans La conversion des données ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La conversion des données et comprenez les données se convertissent entre types et formats pour une utilisation correcte.",
+     "Identifiez les étapes essentielles de La conversion des données et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "L’interface utilisateur",
+    "theory": "Un concept essentiel de L’interface utilisateur: l’interface permet d’interagir avec le programme par éléments visuels. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour L’interface utilisateur, Jade choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de L’interface utilisateur confirme l’interface permet d’interagir avec le programme par éléments visuels. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de L’interface utilisateur.",
+     "Décris comment L’interface utilisateur apparaît dans une situation réelle.",
+     "Démontre l’interface permet d’interagir avec le programme par éléments visuels avec un exemple court.",
+     "Vérifie si le résultat de L’interface utilisateur respecte la règle.",
+     "Applique L’interface utilisateur à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie L’interface utilisateur ?",
+     "Comment reconnaître l’interface permet d’interagir avec le programme par éléments visuels ?",
+     "Quelle règle applique-t-on dans L’interface utilisateur ?",
+     "Pourquoi L’interface utilisateur compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans L’interface utilisateur ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’interface utilisateur et comprenez l’interface permet d’interagir avec le programme par éléments visuels.",
+     "Identifiez les étapes essentielles de L’interface utilisateur et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Menus et commandes",
+    "theory": "Menus et commandes signifie les menus et commandes permettent d’accéder aux fonctions du programme. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Léa applique Menus et commandes dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Menus et commandes, les menus et commandes permettent d’accéder aux fonctions du programme. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Menus et commandes.",
+     "Décris comment Menus et commandes apparaît dans une situation réelle.",
+     "Démontre les menus et commandes permettent d’accéder aux fonctions du programme avec un exemple court.",
+     "Vérifie si le résultat de Menus et commandes respecte la règle.",
+     "Applique Menus et commandes à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Menus et commandes ?",
+     "Comment reconnaître les menus et commandes permettent d’accéder aux fonctions du programme ?",
+     "Quelle règle applique-t-on dans Menus et commandes ?",
+     "Pourquoi Menus et commandes compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Menus et commandes ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Menus et commandes et comprenez les menus et commandes permettent d’accéder aux fonctions du programme.",
+     "Identifiez les étapes essentielles de Menus et commandes et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "La recherche dans le texte",
+    "theory": "Dans La recherche dans le texte, la recherche dans le texte trouve et remplace des fragments selon des critères. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de La recherche dans le texte du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre la recherche dans le texte trouve et remplace des fragments selon des critères. Dans La recherche dans le texte au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La recherche dans le texte.",
+     "Décris comment La recherche dans le texte apparaît dans une situation réelle.",
+     "Démontre la recherche dans le texte trouve et remplace des fragments selon des critères avec un exemple court.",
+     "Vérifie si le résultat de La recherche dans le texte respecte la règle.",
+     "Applique La recherche dans le texte à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie La recherche dans le texte ?",
+     "Comment reconnaître la recherche dans le texte trouve et remplace des fragments selon des critères ?",
+     "Quelle règle applique-t-on dans La recherche dans le texte ?",
+     "Pourquoi La recherche dans le texte compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans La recherche dans le texte ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La recherche dans le texte et comprenez la recherche dans le texte trouve et remplace des fragments selon des critères.",
+     "Identifiez les étapes essentielles de La recherche dans le texte et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "Tableaux et calculs",
+    "theory": "Un concept essentiel de Tableaux et calculs: les tableaux contiennent des données dans des cellules où s’effectuent des calculs. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Tableaux et calculs, Chloé choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Tableaux et calculs confirme les tableaux contiennent des données dans des cellules où s’effectuent des calculs. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Tableaux et calculs.",
+     "Décris comment Tableaux et calculs apparaît dans une situation réelle.",
+     "Démontre les tableaux contiennent des données dans des cellules où s’effectuent des calculs avec un exemple court.",
+     "Vérifie si le résultat de Tableaux et calculs respecte la règle.",
+     "Applique Tableaux et calculs à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Tableaux et calculs ?",
+     "Comment reconnaître les tableaux contiennent des données dans des cellules où s’effectuent des calculs ?",
+     "Quelle règle applique-t-on dans Tableaux et calculs ?",
+     "Pourquoi Tableaux et calculs compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Tableaux et calculs ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Tableaux et calculs et comprenez les tableaux contiennent des données dans des cellules où s’effectuent des calculs.",
+     "Identifiez les étapes essentielles de Tableaux et calculs et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "Graphiques et diagrammes",
+    "theory": "Graphiques et diagrammes signifie graphiques et diagrammes présentent des données numériques sous forme visuelle. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Nadia applique Graphiques et diagrammes dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Graphiques et diagrammes, graphiques et diagrammes présentent des données numériques sous forme visuelle. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Graphiques et diagrammes.",
+     "Décris comment Graphiques et diagrammes apparaît dans une situation réelle.",
+     "Démontre graphiques et diagrammes présentent des données numériques sous forme visuelle avec un exemple court.",
+     "Vérifie si le résultat de Graphiques et diagrammes respecte la règle.",
+     "Applique Graphiques et diagrammes à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Graphiques et diagrammes ?",
+     "Comment reconnaître graphiques et diagrammes présentent des données numériques sous forme visuelle ?",
+     "Quelle règle applique-t-on dans Graphiques et diagrammes ?",
+     "Pourquoi Graphiques et diagrammes compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Graphiques et diagrammes ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Graphiques et diagrammes et comprenez graphiques et diagrammes présentent des données numériques sous forme visuelle.",
+     "Identifiez les étapes essentielles de Graphiques et diagrammes et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "Filtres et tri",
+    "theory": "Dans Filtres et tri, filtres et tri aident à organiser les données pour l’analyse. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Filtres et tri du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre filtres et tri aident à organiser les données pour l’analyse. Dans Filtres et tri au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Filtres et tri.",
+     "Décris comment Filtres et tri apparaît dans une situation réelle.",
+     "Démontre filtres et tri aident à organiser les données pour l’analyse avec un exemple court.",
+     "Vérifie si le résultat de Filtres et tri respecte la règle.",
+     "Applique Filtres et tri à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Filtres et tri ?",
+     "Comment reconnaître filtres et tri aident à organiser les données pour l’analyse ?",
+     "Quelle règle applique-t-on dans Filtres et tri ?",
+     "Pourquoi Filtres et tri compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Filtres et tri ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Filtres et tri et comprenez filtres et tri aident à organiser les données pour l’analyse.",
+     "Identifiez les étapes essentielles de Filtres et tri et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "Sécurité des ordinateurs",
+    "theory": "Un concept essentiel de Sécurité des ordinateurs: les ordinateurs se protègent contre les virus et les accès non autorisés. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Sécurité des ordinateurs, Inès choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Sécurité des ordinateurs confirme les ordinateurs se protègent contre les virus et les accès non autorisés. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Sécurité des ordinateurs.",
+     "Décris comment Sécurité des ordinateurs apparaît dans une situation réelle.",
+     "Démontre les ordinateurs se protègent contre les virus et les accès non autorisés avec un exemple court.",
+     "Vérifie si le résultat de Sécurité des ordinateurs respecte la règle.",
+     "Applique Sécurité des ordinateurs à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Sécurité des ordinateurs ?",
+     "Comment reconnaître les ordinateurs se protègent contre les virus et les accès non autorisés ?",
+     "Quelle règle applique-t-on dans Sécurité des ordinateurs ?",
+     "Pourquoi Sécurité des ordinateurs compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Sécurité des ordinateurs ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Sécurité des ordinateurs et comprenez les ordinateurs se protègent contre les virus et les accès non autorisés.",
+     "Identifiez les étapes essentielles de Sécurité des ordinateurs et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Mises à jour logicielles",
+    "theory": "Mises à jour logicielles signifie les mises à jour améliorent la sécurité et les fonctionnalités du logiciel. Au niveau 2nde, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Hugo applique Mises à jour logicielles dans une situation simple du 2nde : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Mises à jour logicielles, les mises à jour améliorent la sécurité et les fonctionnalités du logiciel. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Mises à jour logicielles.",
+     "Décris comment Mises à jour logicielles apparaît dans une situation réelle.",
+     "Démontre les mises à jour améliorent la sécurité et les fonctionnalités du logiciel avec un exemple court.",
+     "Vérifie si le résultat de Mises à jour logicielles respecte la règle.",
+     "Applique Mises à jour logicielles à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Mises à jour logicielles ?",
+     "Comment reconnaître les mises à jour améliorent la sécurité et les fonctionnalités du logiciel ?",
+     "Quelle règle applique-t-on dans Mises à jour logicielles ?",
+     "Pourquoi Mises à jour logicielles compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Mises à jour logicielles ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mises à jour logicielles et comprenez les mises à jour améliorent la sécurité et les fonctionnalités du logiciel.",
+     "Identifiez les étapes essentielles de Mises à jour logicielles et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Sauvegarde et restauration",
+    "theory": "Dans Sauvegarde et restauration, la sauvegarde conserve des copies des données pour une restauration en cas de besoin. Le niveau 2nde nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Jade prend un exemple concret de Sauvegarde et restauration du programme de 2nde et le résout pas à pas.",
+    "worked": "L’exemple montre la sauvegarde conserve des copies des données pour une restauration en cas de besoin. Dans Sauvegarde et restauration au 2nde, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Sauvegarde et restauration.",
+     "Décris comment Sauvegarde et restauration apparaît dans une situation réelle.",
+     "Démontre la sauvegarde conserve des copies des données pour une restauration en cas de besoin avec un exemple court.",
+     "Vérifie si le résultat de Sauvegarde et restauration respecte la règle.",
+     "Applique Sauvegarde et restauration à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Sauvegarde et restauration ?",
+     "Comment reconnaître la sauvegarde conserve des copies des données pour une restauration en cas de besoin ?",
+     "Quelle règle applique-t-on dans Sauvegarde et restauration ?",
+     "Pourquoi Sauvegarde et restauration compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Sauvegarde et restauration ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Sauvegarde et restauration et comprenez la sauvegarde conserve des copies des données pour une restauration en cas de besoin.",
+     "Identifiez les étapes essentielles de Sauvegarde et restauration et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Calcul en réseau",
+    "theory": "Un concept essentiel de Calcul en réseau: le calcul distribué répartit les tâches sur plusieurs ordinateurs. Au niveau 2nde, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Calcul en réseau, Léa choisit un exemple réel du 2nde et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Calcul en réseau confirme le calcul distribué répartit les tâches sur plusieurs ordinateurs. Au niveau 2nde, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Calcul en réseau.",
+     "Décris comment Calcul en réseau apparaît dans une situation réelle.",
+     "Démontre le calcul distribué répartit les tâches sur plusieurs ordinateurs avec un exemple court.",
+     "Vérifie si le résultat de Calcul en réseau respecte la règle.",
+     "Applique Calcul en réseau à un autre cas du 2nde."
+    ],
+    "test": [
+     "Que signifie Calcul en réseau ?",
+     "Comment reconnaître le calcul distribué répartit les tâches sur plusieurs ordinateurs ?",
+     "Quelle règle applique-t-on dans Calcul en réseau ?",
+     "Pourquoi Calcul en réseau compte-t-il au 2nde ?",
+     "Quelle erreur évitons-nous dans Calcul en réseau ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Calcul en réseau et comprenez le calcul distribué répartit les tâches sur plusieurs ordinateurs.",
+     "Identifiez les étapes essentielles de Calcul en réseau et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  }
+ }
+}

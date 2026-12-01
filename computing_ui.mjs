@@ -140,7 +140,7 @@ const COMPUTING_GRADE_LESSON_IDS={
   '11':['recursion','complexity','tables','sql','joins','internet','os-processes'],
   '12':['complexity','git','accessibility','internet','encryption','os-processes','projects']
  },
- 'GB-ENG':{
+  'GB-ENG':{
   Y1:['device-types','sequence','files','digital-footprint'],
   Y2:['hardware','sequence','decisions','files','passwords'],
   Y3:['software','decisions','repetition','files','search'],
@@ -154,7 +154,63 @@ const COMPUTING_GRADE_LESSON_IDS={
   Y11:['functions','collections','complexity','tables','sql','html','css','projects'],
   Y12:['functions','recursion','collections','tables','sql','internet','os-processes','projects'],
   Y13:['complexity','recursion','types','encryption','projects','git','accessibility']
- }
+  },
+  // Moldova — Informatică is mandatory from grade VII (ordin MECC 906/2019).
+  'MD':{
+  '7':['device-types','hardware','files','passwords','digital-footprint','sequence'],
+  '8':['software','decisions','repetition','search','spreadsheets','phishing'],
+  '9':['pseudocode','variables','branches','iteration','python-syntax','debugging','internet'],
+  '10':['functions','collections','tables','sql','html','css','projects'],
+  '11':['recursion','complexity','data-pipelines','neural','threat-model','iot-security'],
+  '12':['structures','graphs','ml-pipeline','secure-code','distributed','accessible-design']
+  },
+  // France — Sciences numériques et technologie (cycle 3 + collège) and NSI lycée (BOEN 2023).
+  'FR':{
+  'CM1':['device-types','files','search','passwords'],
+  'CM2':['hardware','sequence','decisions','digital-footprint'],
+  '6':['software','repetition','files','passwords','phishing'],
+  '5':['sequence','decisions','spreadsheets','search','digital-footprint'],
+  '4':['pseudocode','variables','branches','python-syntax','debugging'],
+  '3':['iteration','functions','html','css','internet','projects'],
+  '2nde':['collections','tables','sql','joins','types','os-processes'],
+  '1re':['recursion','complexity','data-pipelines','statistics','threat-model','encryption'],
+  'terminale':['structures','graphs','ml-pipeline','neural','ai-governance','cloud']
+  },
+  // Italy — DM 221/2025: Informatica in the technology nuclei, gradual from 2026/27.
+  'IT':{
+  '1':['device-types','files','passwords'],
+  '2':['hardware','sequence','files','search'],
+  '3':['software','decisions','passwords','phishing'],
+  '4':['sequence','repetition','spreadsheets','digital-footprint'],
+  '5':['decisions','repetition','search','spreadsheets'],
+  '6':['pseudocode','variables','branches','python-syntax','debugging'],
+  '7':['iteration','functions','html','css','internet'],
+  '8':['collections','tables','sql','joins','projects'],
+  '1o':['recursion','complexity','data-pipelines','statistics','encryption'],
+  '2o':['structures','graphs','ml-pipeline','neural','threat-model'],
+  '3o':['automata','optimization','ai-governance','distributed','accessible-design']
+  },
+  // Hessen (Germany) — Informatik as an elective from year 7; Oberstufe Grundkurs/Leistungsfach.
+  'DE':{
+  '7':['device-types','files','sequence','passwords','digital-footprint'],
+  '8':['hardware','software','decisions','repetition','search'],
+  '9':['pseudocode','variables','branches','iteration','python-syntax','debugging'],
+  '10':['functions','collections','tables','sql','html','css','projects'],
+  '11':['recursion','complexity','data-pipelines','statistics','threat-model'],
+  '12':['structures','graphs','ml-pipeline','neural','encryption','iot-security'],
+  '13':['automata','optimization','ai-governance','distributed','accessible-design']
+  },
+  // Poland — Informatika from class IV of primary school (Dz.U. 2024 poz.1019, from 01/09/2024).
+  'PL':{
+  '4':['device-types','files','sequence','passwords'],
+  '5':['hardware','decisions','repetition','search'],
+  '6':['software','spreadsheets','phishing','digital-footprint'],
+  '7':['pseudocode','variables','branches','python-syntax','debugging'],
+  '8':['iteration','functions','html','css','internet','projects'],
+  '1l':['collections','tables','sql','joins','data-pipelines'],
+  '2l':['recursion','complexity','statistics','threat-model','encryption'],
+  '3l':['structures','graphs','ml-pipeline','neural','ai-governance','distributed']
+  }
 };
 function computingGradeRange(level){
  const country=educationCountrySelection.code;
@@ -164,6 +220,21 @@ function computingGradeRange(level){
  }:country==='GB-ENG'?{
   beginner:['Years 1–6','Years 1–6'],lower:['Years 7–9','Years 7–9'],
   medium:['Years 10–13','Years 10–13'],advanced:['University','University']
+ }:country==='MD'?{
+  beginner:['Clasa a I-a – a VI-a','Grades 1–6'],lower:['Clasa a VII-a – a IX-a','Grades 7–9'],
+  medium:['Clasa a X-a – a XII-a','Grades 10–12'],advanced:['Universitate','University']
+ }:country==='FR'?{
+  beginner:['Cycle 3 (CM1–CM2)','Cycle 3 (CM1–CM2)'],lower:['Collège (6–3)','College (6–3)'],
+  medium:['Lycée (2nde–terminale)','Lycee (2nde–terminale)'],advanced:['Université','University']
+ }:country==='IT'?{
+  beginner:['Classi 1–5','Classes 1–5'],lower:['Classi 6–8','Classes 6–8'],
+  medium:['Liceo (1o–3o)','Lyceum (1o–3o)'],advanced:['Università','University']
+ }:country==='DE'?{
+  beginner:['Grundschule','Primary school'],lower:['Jahrgang 7–9','Years 7–9'],
+  medium:['Jahrgang 10–13','Years 10–13'],advanced:['Universität','University']
+ }:country==='PL'?{
+  beginner:['Klasa IV–VI szkoły podstawowej','Classes IV–VI of primary school'],lower:['Klasa VII–VIII szkoły podstawowej','Classes VII–VIII of primary school'],
+  medium:['Liceum (klasa I–III)','Lyceum (classes I–III)'],advanced:['Uniwersytet','University']
  }:{
   beginner:['Etapa primară','Primary stage'],lower:['Etapa secundară inferioară','Lower secondary'],
   medium:['Etapa secundară superioară','Upper secondary'],advanced:['Universitate','University']

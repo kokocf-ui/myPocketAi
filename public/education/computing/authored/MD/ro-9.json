@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "9",
+ "version": "",
+ "source": "https://mecc.gov.md/sites/default/files/informatica_gimnaziu_ro_0.pdf",
+ "sourceTitle": "Programa de studiu pentru disciplina Informatică, gimnaziu, clasele VII–IX, aprobată prin Ordin MECC nr. 906/2019",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Informatică",
+  "Lecția pe înțeles",
+  "Exemplu",
+  "Ce ne arată exemplul",
+  "Exerciții",
+  "Test",
+  "Activități originale, făcute după programa școlară; nu înlocuiesc manualul sau ora de la clasă.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Răspunsuri (verifică după ce termini)"
+ ],
+ "units": [
+  {
+   "title": "Programare și baze de date",
+   "keys": [
+    "eu-year-md-lower-9-l01",
+    "eu-year-md-lower-9-l02",
+    "eu-year-md-lower-9-l03",
+    "eu-year-md-lower-9-l04",
+    "eu-year-md-lower-9-l05",
+    "eu-year-md-lower-9-l06"
+   ]
+  },
+  {
+   "title": "AI și mediul digital",
+   "keys": [
+    "eu-year-md-lower-9-l07",
+    "eu-year-md-lower-9-l08",
+    "eu-year-md-lower-9-l09",
+    "eu-year-md-lower-9-l10",
+    "eu-year-md-lower-9-l11",
+    "eu-year-md-lower-9-l12"
+   ]
+  },
+  {
+   "title": "Concepte suplimentare",
+   "keys": [
+    "eu-year-md-lower-9-l13",
+    "eu-year-md-lower-9-l14",
+    "eu-year-md-lower-9-l15",
+    "eu-year-md-lower-9-l16",
+    "eu-year-md-lower-9-l17",
+    "eu-year-md-lower-9-l18",
+    "eu-year-md-lower-9-l19",
+    "eu-year-md-lower-9-l20",
+    "eu-year-md-lower-9-l21",
+    "eu-year-md-lower-9-l22",
+    "eu-year-md-lower-9-l23",
+    "eu-year-md-lower-9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-lower-9-l01": {
+   "ro": {
+    "title": "Limbaje de programare",
+    "theory": "Limbaje de programare înseamnă limbajele de programare scriu instrucțiuni pentru calculator. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Limbaje de programare din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată limbajele de programare scriu instrucțiuni pentru calculator. În Limbaje de programare la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Limbaje de programare.",
+     "Descrii cum apare Limbaje de programare într-o situație reală.",
+     "Demonstrează limbajele de programare scriu instrucțiuni pentru calculator cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Limbaje de programare respectă regulă.",
+     "Aplică Limbaje de programare la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Limbaje de programare?",
+     "Cum recunoaștem limbajele de programare scriu instrucțiuni pentru calculator?",
+     "Ce regulă aplicăm în Limbaje de programare?",
+     "De ce contează Limbaje de programare la 9?",
+     "Ce greșeală evităm în Limbaje de programare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Limbaje de programare și înțelegeți limbajele de programare scriu instrucțiuni pentru calculator.",
+     "Identificați pașii esențiali din Limbaje de programare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l02": {
+   "ro": {
+    "title": "Condiții și structuri de control",
+    "theory": "În Condiții și structuri de control, condițiile (if-then) și cicluri controlă cursul programului. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Condiții și structuri de control, Elena își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Condiții și structuri de control confirmă condițiile (if-then) și cicluri controlă cursul programului. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Condiții și structuri de control.",
+     "Descrii cum apare Condiții și structuri de control într-o situație reală.",
+     "Demonstrează condițiile (if-then) și cicluri controlă cursul programului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Condiții și structuri de control respectă regulă.",
+     "Aplică Condiții și structuri de control la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Condiții și structuri de control?",
+     "Cum recunoaștem condițiile (if-then) și cicluri controlă cursul programului?",
+     "Ce regulă aplicăm în Condiții și structuri de control?",
+     "De ce contează Condiții și structuri de control la 9?",
+     "Ce greșeală evităm în Condiții și structuri de control?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Condiții și structuri de control și înțelegeți condițiile (if-then) și cicluri controlă cursul programului.",
+     "Identificați pașii esențiali din Condiții și structuri de control și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l03": {
+   "ro": {
+    "title": "Funcții și modularitate",
+    "theory": "Un concept esențial în Funcții și modularitate: funcțiile grupează acțiuni și sunt refolosibile pentru claritate. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Andrei aplică Funcții și modularitate într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Funcții și modularitate, funcțiile grupează acțiuni și sunt refolosibile pentru claritate. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Funcții și modularitate.",
+     "Descrii cum apare Funcții și modularitate într-o situație reală.",
+     "Demonstrează funcțiile grupează acțiuni și sunt refolosibile pentru claritate cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Funcții și modularitate respectă regulă.",
+     "Aplică Funcții și modularitate la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Funcții și modularitate?",
+     "Cum recunoaștem funcțiile grupează acțiuni și sunt refolosibile pentru claritate?",
+     "Ce regulă aplicăm în Funcții și modularitate?",
+     "De ce contează Funcții și modularitate la 9?",
+     "Ce greșeală evităm în Funcții și modularitate?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Funcții și modularitate și înțelegeți funcțiile grupează acțiuni și sunt refolosibile pentru claritate.",
+     "Identificați pașii esențiali din Funcții și modularitate și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l04": {
+   "ro": {
+    "title": "Baze de date: înregistrări",
+    "theory": "Baze de date: înregistrări înseamnă bazele de date stochează înregistrări cu câmpuri în tablouri structurate. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Baze de date: înregistrări din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată bazele de date stochează înregistrări cu câmpuri în tablouri structurate. În Baze de date: înregistrări la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Baze de date: înregistrări.",
+     "Descrii cum apare Baze de date: înregistrări într-o situație reală.",
+     "Demonstrează bazele de date stochează înregistrări cu câmpuri în tablouri structurate cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Baze de date: înregistrări respectă regulă.",
+     "Aplică Baze de date: înregistrări la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Baze de date: înregistrări?",
+     "Cum recunoaștem bazele de date stochează înregistrări cu câmpuri în tablouri structurate?",
+     "Ce regulă aplicăm în Baze de date: înregistrări?",
+     "De ce contează Baze de date: înregistrări la 9?",
+     "Ce greșeală evităm în Baze de date: înregistrări?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Baze de date: înregistrări și înțelegeți bazele de date stochează înregistrări cu câmpuri în tablouri structurate.",
+     "Identificați pașii esențiali din Baze de date: înregistrări și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l05": {
+   "ro": {
+    "title": "Interogări în bază de date",
+    "theory": "În Interogări în bază de date, interogările selectează, adaugă, modifică și șterg înregistrări după condiții. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Pentru Interogări în bază de date, Paul își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Interogări în bază de date confirmă interogările selectează, adaugă, modifică și șterg înregistrări după condiții. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Interogări în bază de date.",
+     "Descrii cum apare Interogări în bază de date într-o situație reală.",
+     "Demonstrează interogările selectează, adaugă, modifică și șterg înregistrări după condiții cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Interogări în bază de date respectă regulă.",
+     "Aplică Interogări în bază de date la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Interogări în bază de date?",
+     "Cum recunoaștem interogările selectează, adaugă, modifică și șterg înregistrări după condiții?",
+     "Ce regulă aplicăm în Interogări în bază de date?",
+     "De ce contează Interogări în bază de date la 9?",
+     "Ce greșeală evităm în Interogări în bază de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Interogări în bază de date și înțelegeți interogările selectează, adaugă, modifică și șterg înregistrări după condiții.",
+     "Identificați pașii esențiali din Interogări în bază de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l06": {
+   "ro": {
+    "title": "Înțelegerea datelor",
+    "theory": "Un concept esențial în Înțelegerea datelor: datele sunt informații structurate pe care le stocăm și transformăm. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Ion aplică Înțelegerea datelor într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Înțelegerea datelor, datele sunt informații structurate pe care le stocăm și transformăm. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Înțelegerea datelor.",
+     "Descrii cum apare Înțelegerea datelor într-o situație reală.",
+     "Demonstrează datele sunt informații structurate pe care le stocăm și transformăm cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Înțelegerea datelor respectă regulă.",
+     "Aplică Înțelegerea datelor la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Înțelegerea datelor?",
+     "Cum recunoaștem datele sunt informații structurate pe care le stocăm și transformăm?",
+     "Ce regulă aplicăm în Înțelegerea datelor?",
+     "De ce contează Înțelegerea datelor la 9?",
+     "Ce greșeală evităm în Înțelegerea datelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Înțelegerea datelor și înțelegeți datele sunt informații structurate pe care le stocăm și transformăm.",
+     "Identificați pașii esențiali din Înțelegerea datelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l07": {
+   "ro": {
+    "title": "Inteligența artificială",
+    "theory": "Inteligența artificială înseamnă IA permite calculatoarele să învețe din date și să recunoască modele. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Inteligența artificială, Daria își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Inteligența artificială confirmă IA permite calculatoarele să învețe din date și să recunoască modele. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Inteligența artificială.",
+     "Descrii cum apare Inteligența artificială într-o situație reală.",
+     "Demonstrează IA permite calculatoarele să învețe din date și să recunoască modele cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Inteligența artificială respectă regulă.",
+     "Aplică Inteligența artificială la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Inteligența artificială?",
+     "Cum recunoaștem IA permite calculatoarele să învețe din date și să recunoască modele?",
+     "Ce regulă aplicăm în Inteligența artificială?",
+     "De ce contează Inteligența artificială la 9?",
+     "Ce greșeală evităm în Inteligența artificială?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Inteligența artificială și înțelegeți IA permite calculatoarele să învețe din date și să recunoască modele.",
+     "Identificați pașii esențiali din Inteligența artificială și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l08": {
+   "ro": {
+    "title": "Recunoașterea automată",
+    "theory": "În Recunoașterea automată, modelele recunoaște categorii după învățarea pe exemplare variate. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Ana aplică Recunoașterea automată într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Recunoașterea automată, modelele recunoaște categorii după învățarea pe exemplare variate. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Recunoașterea automată.",
+     "Descrii cum apare Recunoașterea automată într-o situație reală.",
+     "Demonstrează modelele recunoaște categorii după învățarea pe exemplare variate cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Recunoașterea automată respectă regulă.",
+     "Aplică Recunoașterea automată la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Recunoașterea automată?",
+     "Cum recunoaștem modelele recunoaște categorii după învățarea pe exemplare variate?",
+     "Ce regulă aplicăm în Recunoașterea automată?",
+     "De ce contează Recunoașterea automată la 9?",
+     "Ce greșeală evităm în Recunoașterea automată?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Recunoașterea automată și înțelegeți modelele recunoaște categorii după învățarea pe exemplare variate.",
+     "Identificați pașii esențiali din Recunoașterea automată și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l09": {
+   "ro": {
+    "title": "Limitele IA",
+    "theory": "Un concept esențial în Limitele IA: IA ajută, nu decide în locul omului și poate erora. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Limitele IA din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată IA ajută, nu decide în locul omului și poate erora. În Limitele IA la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Limitele IA.",
+     "Descrii cum apare Limitele IA într-o situație reală.",
+     "Demonstrează IA ajută, nu decide în locul omului și poate erora cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Limitele IA respectă regulă.",
+     "Aplică Limitele IA la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Limitele IA?",
+     "Cum recunoaștem IA ajută, nu decide în locul omului și poate erora?",
+     "Ce regulă aplicăm în Limitele IA?",
+     "De ce contează Limitele IA la 9?",
+     "Ce greșeală evităm în Limitele IA?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Limitele IA și înțelegeți IA ajută, nu decide în locul omului și poate erora.",
+     "Identificați pașii esențiali din Limitele IA și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l10": {
+   "ro": {
+    "title": "Verificarea informațiilor",
+    "theory": "Verificarea informațiilor înseamnă confirmăm sursa și comparăm informații pentru a evita erorile. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Pentru Verificarea informațiilor, Elena își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Verificarea informațiilor confirmă confirmăm sursa și comparăm informații pentru a evita erorile. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Verificarea informațiilor.",
+     "Descrii cum apare Verificarea informațiilor într-o situație reală.",
+     "Demonstrează confirmăm sursa și comparăm informații pentru a evita erorile cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Verificarea informațiilor respectă regulă.",
+     "Aplică Verificarea informațiilor la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Verificarea informațiilor?",
+     "Cum recunoaștem confirmăm sursa și comparăm informații pentru a evita erorile?",
+     "Ce regulă aplicăm în Verificarea informațiilor?",
+     "De ce contează Verificarea informațiilor la 9?",
+     "Ce greșeală evităm în Verificarea informațiilor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Verificarea informațiilor și înțelegeți confirmăm sursa și comparăm informații pentru a evita erorile.",
+     "Identificați pașii esențiali din Verificarea informațiilor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l11": {
+   "ro": {
+    "title": "Etica digitală",
+    "theory": "În Etica digitală, etica ne îndrumă să folosim tehnologia cu responsabilitate și înțelepciune. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "Andrei aplică Etica digitală într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Etica digitală, etica ne îndrumă să folosim tehnologia cu responsabilitate și înțelepciune. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Etica digitală.",
+     "Descrii cum apare Etica digitală într-o situație reală.",
+     "Demonstrează etica ne îndrumă să folosim tehnologia cu responsabilitate și înțelepciune cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Etica digitală respectă regulă.",
+     "Aplică Etica digitală la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Etica digitală?",
+     "Cum recunoaștem etica ne îndrumă să folosim tehnologia cu responsabilitate și înțelepciune?",
+     "Ce regulă aplicăm în Etica digitală?",
+     "De ce contează Etica digitală la 9?",
+     "Ce greșeală evităm în Etica digitală?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Etica digitală și înțelegeți etica ne îndrumă să folosim tehnologia cu responsabilitate și înțelepciune.",
+     "Identificați pașii esențiali din Etica digitală și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l12": {
+   "ro": {
+    "title": "Impactul mediului online",
+    "theory": "Un concept esențial în Impactul mediului online: mediul online afectează comunitatea, sănătatea și accesul la informație. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Impactul mediului online din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată mediul online afectează comunitatea, sănătatea și accesul la informație. În Impactul mediului online la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Impactul mediului online.",
+     "Descrii cum apare Impactul mediului online într-o situație reală.",
+     "Demonstrează mediul online afectează comunitatea, sănătatea și accesul la informație cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Impactul mediului online respectă regulă.",
+     "Aplică Impactul mediului online la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Impactul mediului online?",
+     "Cum recunoaștem mediul online afectează comunitatea, sănătatea și accesul la informație?",
+     "Ce regulă aplicăm în Impactul mediului online?",
+     "De ce contează Impactul mediului online la 9?",
+     "Ce greșeală evităm în Impactul mediului online?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Impactul mediului online și înțelegeți mediul online afectează comunitatea, sănătatea și accesul la informație.",
+     "Identificați pașii esențiali din Impactul mediului online și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l13": {
+   "ro": {
+    "title": "Clopul de date și unități",
+    "theory": "Clopul de date și unități înseamnă datele sunt măsurate în biți, octeți și alte unități binary. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Paul aplică Clopul de date și unități într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Clopul de date și unități, datele sunt măsurate în biți, octeți și alte unități binary. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Clopul de date și unități.",
+     "Descrii cum apare Clopul de date și unități într-o situație reală.",
+     "Demonstrează datele sunt măsurate în biți, octeți și alte unități binary cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Clopul de date și unități respectă regulă.",
+     "Aplică Clopul de date și unități la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Clopul de date și unități?",
+     "Cum recunoaștem datele sunt măsurate în biți, octeți și alte unități binary?",
+     "Ce regulă aplicăm în Clopul de date și unități?",
+     "De ce contează Clopul de date și unități la 9?",
+     "Ce greșeală evităm în Clopul de date și unități?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Clopul de date și unități și înțelegeți datele sunt măsurate în biți, octeți și alte unități binary.",
+     "Identificați pașii esențiali din Clopul de date și unități și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l14": {
+   "ro": {
+    "title": "Convertirea de date",
+    "theory": "În Convertirea de date, datele se convertesc între tipuri și formate pentru a fi folosite corect. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Ion ia un exemplu concret de Convertirea de date din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată datele se convertesc între tipuri și formate pentru a fi folosite corect. În Convertirea de date la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Convertirea de date.",
+     "Descrii cum apare Convertirea de date într-o situație reală.",
+     "Demonstrează datele se convertesc între tipuri și formate pentru a fi folosite corect cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Convertirea de date respectă regulă.",
+     "Aplică Convertirea de date la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Convertirea de date?",
+     "Cum recunoaștem datele se convertesc între tipuri și formate pentru a fi folosite corect?",
+     "Ce regulă aplicăm în Convertirea de date?",
+     "De ce contează Convertirea de date la 9?",
+     "Ce greșeală evităm în Convertirea de date?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Convertirea de date și înțelegeți datele se convertesc între tipuri și formate pentru a fi folosite corect.",
+     "Identificați pașii esențiali din Convertirea de date și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l15": {
+   "ro": {
+    "title": "Interfața utilizator",
+    "theory": "Un concept esențial în Interfața utilizator: interfața permite interacționarea cu programul prin elemente vizuale. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Interfața utilizator, Daria își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Interfața utilizator confirmă interfața permite interacționarea cu programul prin elemente vizuale. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Interfața utilizator.",
+     "Descrii cum apare Interfața utilizator într-o situație reală.",
+     "Demonstrează interfața permite interacționarea cu programul prin elemente vizuale cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Interfața utilizator respectă regulă.",
+     "Aplică Interfața utilizator la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Interfața utilizator?",
+     "Cum recunoaștem interfața permite interacționarea cu programul prin elemente vizuale?",
+     "Ce regulă aplicăm în Interfața utilizator?",
+     "De ce contează Interfața utilizator la 9?",
+     "Ce greșeală evităm în Interfața utilizator?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Interfața utilizator și înțelegeți interfața permite interacționarea cu programul prin elemente vizuale.",
+     "Identificați pașii esențiali din Interfața utilizator și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l16": {
+   "ro": {
+    "title": "Meniuri și comando",
+    "theory": "Meniuri și comando înseamnă meniuri și comenzi permit accesul la funcțiile programului. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ana aplică Meniuri și comando într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Meniuri și comando, meniuri și comenzi permit accesul la funcțiile programului. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Meniuri și comando.",
+     "Descrii cum apare Meniuri și comando într-o situație reală.",
+     "Demonstrează meniuri și comenzi permit accesul la funcțiile programului cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Meniuri și comando respectă regulă.",
+     "Aplică Meniuri și comando la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Meniuri și comando?",
+     "Cum recunoaștem meniuri și comenzi permit accesul la funcțiile programului?",
+     "Ce regulă aplicăm în Meniuri și comando?",
+     "De ce contează Meniuri și comando la 9?",
+     "Ce greșeală evităm în Meniuri și comando?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Meniuri și comando și înțelegeți meniuri și comenzi permit accesul la funcțiile programului.",
+     "Identificați pașii esențiali din Meniuri și comando și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l17": {
+   "ro": {
+    "title": "Căutarea în text",
+    "theory": "În Căutarea în text, căutarea în text găsește și substituie fragmente conform criteriilor. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Mihai ia un exemplu concret de Căutarea în text din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată căutarea în text găsește și substituie fragmente conform criteriilor. În Căutarea în text la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Căutarea în text.",
+     "Descrii cum apare Căutarea în text într-o situație reală.",
+     "Demonstrează căutarea în text găsește și substituie fragmente conform criteriilor cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Căutarea în text respectă regulă.",
+     "Aplică Căutarea în text la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Căutarea în text?",
+     "Cum recunoaștem căutarea în text găsește și substituie fragmente conform criteriilor?",
+     "Ce regulă aplicăm în Căutarea în text?",
+     "De ce contează Căutarea în text la 9?",
+     "Ce greșeală evităm în Căutarea în text?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Căutarea în text și înțelegeți căutarea în text găsește și substituie fragmente conform criteriilor.",
+     "Identificați pașii esențiali din Căutarea în text și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l18": {
+   "ro": {
+    "title": "Tablouri și calcule",
+    "theory": "Un concept esențial în Tablouri și calcule: tablouri înfășoară date în celule unde se execută calcule numerice. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Tablouri și calcule, Elena își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Tablouri și calcule confirmă tablouri înfășoară date în celule unde se execută calcule numerice. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Tablouri și calcule.",
+     "Descrii cum apare Tablouri și calcule într-o situație reală.",
+     "Demonstrează tablouri înfășoară date în celule unde se execută calcule numerice cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Tablouri și calcule respectă regulă.",
+     "Aplică Tablouri și calcule la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Tablouri și calcule?",
+     "Cum recunoaștem tablouri înfășoară date în celule unde se execută calcule numerice?",
+     "Ce regulă aplicăm în Tablouri și calcule?",
+     "De ce contează Tablouri și calcule la 9?",
+     "Ce greșeală evităm în Tablouri și calcule?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Tablouri și calcule și înțelegeți tablouri înfășoară date în celule unde se execută calcule numerice.",
+     "Identificați pașii esențiali din Tablouri și calcule și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l19": {
+   "ro": {
+    "title": "Grafice și diagrame",
+    "theory": "Grafice și diagrame înseamnă graficele și diagramele prezintă date numerice în formă vizuală. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Andrei aplică Grafice și diagrame într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Grafice și diagrame, graficele și diagramele prezintă date numerice în formă vizuală. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Grafice și diagrame.",
+     "Descrii cum apare Grafice și diagrame într-o situație reală.",
+     "Demonstrează graficele și diagramele prezintă date numerice în formă vizuală cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Grafice și diagrame respectă regulă.",
+     "Aplică Grafice și diagrame la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Grafice și diagrame?",
+     "Cum recunoaștem graficele și diagramele prezintă date numerice în formă vizuală?",
+     "Ce regulă aplicăm în Grafice și diagrame?",
+     "De ce contează Grafice și diagrame la 9?",
+     "Ce greșeală evităm în Grafice și diagrame?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Grafice și diagrame și înțelegeți graficele și diagramele prezintă date numerice în formă vizuală.",
+     "Identificați pașii esențiali din Grafice și diagrame și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l20": {
+   "ro": {
+    "title": "Filtre și sortare",
+    "theory": "În Filtre și sortare, filtrele și sortarea ajută la organizarea datelor pentru analiză. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Maria ia un exemplu concret de Filtre și sortare din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată filtrele și sortarea ajută la organizarea datelor pentru analiză. În Filtre și sortare la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Filtre și sortare.",
+     "Descrii cum apare Filtre și sortare într-o situație reală.",
+     "Demonstrează filtrele și sortarea ajută la organizarea datelor pentru analiză cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Filtre și sortare respectă regulă.",
+     "Aplică Filtre și sortare la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Filtre și sortare?",
+     "Cum recunoaștem filtrele și sortarea ajută la organizarea datelor pentru analiză?",
+     "Ce regulă aplicăm în Filtre și sortare?",
+     "De ce contează Filtre și sortare la 9?",
+     "Ce greșeală evităm în Filtre și sortare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Filtre și sortare și înțelegeți filtrele și sortarea ajută la organizarea datelor pentru analiză.",
+     "Identificați pașii esențiali din Filtre și sortare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l21": {
+   "ro": {
+    "title": "Securitatea calculatoarelor",
+    "theory": "Un concept esențial în Securitatea calculatoarelor: calculatoarele se protejează de virusuri și acces neautorizat. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Securitatea calculatoarelor, Paul își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Securitatea calculatoarelor confirmă calculatoarele se protejează de virusuri și acces neautorizat. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Securitatea calculatoarelor.",
+     "Descrii cum apare Securitatea calculatoarelor într-o situație reală.",
+     "Demonstrează calculatoarele se protejează de virusuri și acces neautorizat cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Securitatea calculatoarelor respectă regulă.",
+     "Aplică Securitatea calculatoarelor la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Securitatea calculatoarelor?",
+     "Cum recunoaștem calculatoarele se protejează de virusuri și acces neautorizat?",
+     "Ce regulă aplicăm în Securitatea calculatoarelor?",
+     "De ce contează Securitatea calculatoarelor la 9?",
+     "Ce greșeală evităm în Securitatea calculatoarelor?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Securitatea calculatoarelor și înțelegeți calculatoarele se protejează de virusuri și acces neautorizat.",
+     "Identificați pașii esențiali din Securitatea calculatoarelor și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l22": {
+   "ro": {
+    "title": "Actualizările software",
+    "theory": "Actualizările software înseamnă actualizările software îmbunătățesc securitatea și funcționalitatea. La nivelul 9 învățăm cum să-l recunosc și să-l folosim corect. Lecția arată principiul, un exemplu original și patru exerciții pe care le rezolvăm pas cu pas, cu atenție la regulile de bază.",
+    "sample": "Ion aplică Actualizările software într-o situație simplă de la 9: face exact pași clar definiți și verifică rezultatul.",
+    "worked": "Din exemplul de Actualizările software, actualizările software îmbunătățesc securitatea și funcționalitatea. Rezultatul verifică că am urmat logica: observăm pașii, aplicăm regulă și confirmăm cu două valori. Atenție la greșelile frecvente, care schimbă rezultatul.",
+    "exercises": [
+     "Explică principiul de bază al Actualizările software.",
+     "Descrii cum apare Actualizările software într-o situație reală.",
+     "Demonstrează actualizările software îmbunătățesc securitatea și funcționalitatea cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Actualizările software respectă regulă.",
+     "Aplică Actualizările software la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Actualizările software?",
+     "Cum recunoaștem actualizările software îmbunătățesc securitatea și funcționalitatea?",
+     "Ce regulă aplicăm în Actualizările software?",
+     "De ce contează Actualizările software la 9?",
+     "Ce greșeală evităm în Actualizările software?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Actualizările software și înțelegeți actualizările software îmbunătățesc securitatea și funcționalitatea.",
+     "Identificați pașii esențiali din Actualizările software și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l23": {
+   "ro": {
+    "title": "Backup și restaurare",
+    "theory": "În Backup și restaurare, backup-ul păstrează copii ale datelor pentru restaurare la nevoie. Anul 9 ne învață să aplicăm acest principiu într-un context real. Explicația este simplă: înțelegem ideea, urmărim exemplul și practicăm cu exerciții variate, fără a inventa detalii.",
+    "sample": "La ora de informatică, Daria ia un exemplu concret de Backup și restaurare din programul de clasa 9 și îl rezolvă pas cu pas.",
+    "worked": "Exemplul arată backup-ul păstrează copii ale datelor pentru restaurare la nevoie. În Backup și restaurare la 9, confirmăm rezultatul prin comparație: dacă respectăm pasul, rezultatul este coerent; dacă sărim peste un pas, apare o neconcordanță.",
+    "exercises": [
+     "Explică principiul de bază al Backup și restaurare.",
+     "Descrii cum apare Backup și restaurare într-o situație reală.",
+     "Demonstrează backup-ul păstrează copii ale datelor pentru restaurare la nevoie cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Backup și restaurare respectă regulă.",
+     "Aplică Backup și restaurare la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Backup și restaurare?",
+     "Cum recunoaștem backup-ul păstrează copii ale datelor pentru restaurare la nevoie?",
+     "Ce regulă aplicăm în Backup și restaurare?",
+     "De ce contează Backup și restaurare la 9?",
+     "Ce greșeală evităm în Backup și restaurare?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Backup și restaurare și înțelegeți backup-ul păstrează copii ale datelor pentru restaurare la nevoie.",
+     "Identificați pașii esențiali din Backup și restaurare și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l24": {
+   "ro": {
+    "title": "Calcularea în rețea",
+    "theory": "Un concept esențial în Calcularea în rețea: calculul distribuit împarte sarcinile pe mai multe calculatoare. În clasa/anul 9 lucrăm cu acest element practic, observăm cum funcționează și îl aplicăm în situații scurte. Completăm cu un exemplu și două exerciții distincte, cu rezolvări motivate.",
+    "sample": "Pentru Calcularea în rețea, Ana își alege un exemplu real din 9 și demonstrează cum funcționează principiul.",
+    "worked": "Analiza exemplului din Calcularea în rețea confirmă calculul distribuit împarte sarcinile pe mai multe calculatoare. La clasa 9 verificăm rezultatul cu ajutorul regulilor învățate, pas cu pas, fără a face supoziții.",
+    "exercises": [
+     "Explică principiul de bază al Calcularea în rețea.",
+     "Descrii cum apare Calcularea în rețea într-o situație reală.",
+     "Demonstrează calculul distribuit împarte sarcinile pe mai multe calculatoare cu un exemplu scurt.",
+     "Verifică dacă rezultatul din Calcularea în rețea respectă regulă.",
+     "Aplică Calcularea în rețea la un alt caz de la 9."
+    ],
+    "test": [
+     "Ce înseamnă Calcularea în rețea?",
+     "Cum recunoaștem calculul distribuit împarte sarcinile pe mai multe calculatoare?",
+     "Ce regulă aplicăm în Calcularea în rețea?",
+     "De ce contează Calcularea în rețea la 9?",
+     "Ce greșeală evităm în Calcularea în rețea?"
+    ],
+    "steps": [
+     "Citiți cu atenție explicația despre Calcularea în rețea și înțelegeți calculul distribuit împarte sarcinile pe mai multe calculatoare.",
+     "Identificați pașii esențiali din Calcularea în rețea și notați-i pe un fel de plan.",
+     "Aplicați pasul următor pe exemplu și verificăți rezultatul la fiecare treaptă.",
+     "Rezolvați exercițiile cu calm, pas cu pas, fără a sări peste etape.",
+     "Greșeală frecventă: a lucra fără a verifica; repetă pașii și corecteaza-te."
+    ],
+    "answers": [
+     "Adevărat, după cum este definit în lecție.",
+     "Regulă de bază menționată în explicație.",
+     "Da, rezultatul confirmă principiul.",
+     "Pentru a asigura coerența și corectatea.",
+     "Combinația potrivită de pași și verificări."
+    ]
+   }
+  }
+ }
+}

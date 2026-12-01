@@ -1,7 +1,9 @@
 import {EDUCATION_EUROPE_COUNTRIES,EDUCATION_SCHOOL_STAGES,
- educationCountrySchoolYears,educationSubjectSchoolPlan} from './education_all_country_subject_matrix.mjs';
+ educationCountrySchoolYears,educationSubjectSchoolPlan,COUNTRY_COMPUTING_CURRICULA} from './education_all_country_subject_matrix.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
+import {biologyCountryStageInfo} from './biology_country_alignment.mjs';
+import {ASTRONOMY_COUNTRY_EVIDENCE} from './astronomy_country_alignment.mjs';
 import {MATH_THEOREMS_UI_SCRIPT} from './math_theorems_ui.mjs';
 import {mathCountryGradeAreas,mathCountryStudyYears} from './math_country_grade_areas.mjs';
 import {mathCountryPhasePlan,MATH_COUNTRY_STAGE_LABELS} from './math_country_year_alignment_2026.mjs';
@@ -60,17 +62,136 @@ const EDU_AUTHORED_GRADE_KEYS=[];
 const EDU_UNMAPPED_STAGE_KEYS=[];
 const EDU_PHYSICS_ABSENT_YEAR_KEYS=[];
 const EDU_CHEMISTRY_ABSENT_YEAR_KEYS=[];
+const EDU_COMPUTING_ABSENT_YEAR_KEYS=[];
+const EDU_BIOLOGY_ABSENT_YEAR_KEYS=[];
+const EDU_ASTRONOMY_ABSENT_YEAR_KEYS=[];
+// Biology separate-subject start grades at lower secondary, where the subject
+// begins mid-stage (MD Biologie from class VI, FR SVT from 5e). Grades before
+// these starts are absent from the Biology selection.
+const BIOLOGY_LOWER_START_GRADES={MD:'6',FR:'5'};
+// Map astronomy evidence grade labels (national labels) to canonical school-year
+// IDs used in EDUCATION_SCHOOL_YEARS. Returns null when no mapping applies.
+function astroEvidenceToSchoolGrade(code,grade){
+ const g=String(grade);
+ // FR: 6e → 6, 5e → 5 (strip trailing "e").
+ if(code==='FR'&&/^\d+e$/.test(g))return g.slice(0,-1);
+ // IT: P1–P5 → 1–5 (primary), M1–M3 → 6–8 (lower secondary).
+ if(code==='IT'&&/^P\d+$/.test(g))return g.slice(1);
+ if(code==='IT'&&/^M\d+$/.test(g))return String(Number(g.slice(1))+5);
+ // PL: Roman numerals V,VI,VII,VIII → 5,6,7,8.
+ if(code==='PL'&&/^[IVX]+$/.test(g)){
+  const map={V:'5',VI:'6',VII:'7',VIII:'8'};
+  if(map[g])return map[g];
+ }
+ // RO, MD, GB-ENG: direct match (5, 9, Y5…).
+ return g;
+}
+// Generic per-subject absent-year registry: subject -> Set of "code|stage|grade".
+// A grade is absent for a subject when the national curriculum does not teach
+// that subject as a separate course at that school year (e.g. RO Physics starts
+// at grade 6, MD Computing at grade 7). This prevents grades where a subject
+// does not exist from appearing in that subject's selection.
+const EDU_SUBJECT_ABSENT_YEAR_KEYS={physics:new Set(),chemistry:new Set(),computing:new Set(),biology:new Set(),astronomy:new Set()};
 for(const code of EDUCATION_EUROPE_COUNTRIES)for(const stage of EDUCATION_SCHOOL_STAGES){
  const gradeTable=educationCountrySchoolYears(code,stage);
  if(gradeTable.status==='grade-unmapped')EDU_UNMAPPED_STAGE_KEYS.push(code+'|'+stage);
  if(stage==='lower'||stage==='medium')for(const year of gradeTable.years){
   const phase=stage==='medium'?'upper':'lower';
-  if(physicsCountryGradePlan({country:code,stage:phase,grade:year.id,years:gradeTable.years}).status==='not-offered')
+  if(physicsCountryGradePlan({country:code,stage:phase,grade:year.id,years:gradeTable.years}).status==='not-offered'){
    EDU_PHYSICS_ABSENT_YEAR_KEYS.push(code+'|'+stage+'|'+year.id);
-  if(phase==='lower'&&chemistryCountryGradePlan({country:code,stage:phase,grade:year.id,years:gradeTable.years}).status==='not-offered')
+   EDU_SUBJECT_ABSENT_YEAR_KEYS.physics.add(code+'|'+stage+'|'+year.id);
+  }
+  if(phase==='lower'&&chemistryCountryGradePlan({country:code,stage:phase,grade:year.id,years:gradeTable.years}).status==='not-offered'){
    EDU_CHEMISTRY_ABSENT_YEAR_KEYS.push(code+'|'+stage+'|'+year.id);
+   EDU_SUBJECT_ABSENT_YEAR_KEYS.chemistry.add(code+'|'+stage+'|'+year.id);
+  }
  }
- for(const year of gradeTable.years)for(const subject of ['literature','history','geography','exams']){
+ // Computing: a school year is absent when the national computing curriculum
+ // does not list that grade as a taught year (e.g. MD Informatică from VII,
+ // DE Informatik from year 7, PL Informatika from class IV, FR SNT from CM1).
+ // University/advanced years are excluded: computing is taught at university
+ // level (advanced packs exist) even though the curriculum grades list only
+ // covers school years.
+ const computingCurriculum=COUNTRY_COMPUTING_CURRICULA[code];
+ if(computingCurriculum?.grades&&stage!=='advanced'){
+  const offeredGrades=new Set(computingCurriculum.grades.map(g=>String(g)));
+  for(const year of gradeTable.years){
+   if(!offeredGrades.has(String(year.id))){
+    const key=code+'|'+stage+'|'+year.id;
+    EDU_COMPUTING_ABSENT_YEAR_KEYS.push(key);
+    EDU_SUBJECT_ABSENT_YEAR_KEYS.computing.add(key);
+   }
+  }
+ }
+ // Biology: at primary, Biology is never a separate subject — it is integrated
+ // into Științe / Science / Scienze. Those primary (beginner) grades must not
+ // appear in the Biology selection, exactly like RO Physics before grade 6.
+ // At lower secondary, Biology is integrated (not separate) for some countries
+ // (GB-ENG, IT) — those grades are also absent. Where Biology is a separate
+ // subject but starts mid-stage (MD from class VI, FR SVT from 5e), the
+ // pre-start grades are absent too.
+ const bioStage=stage==='beginner'?'primary':stage==='medium'?'upper':stage;
+ const bioInfo=biologyCountryStageInfo({country:code,stage:bioStage,grade:gradeTable.years[0]?.id,years:gradeTable.years});
+ if(bioInfo.kind==='integrated'||stage==='beginner'){
+  for(const year of gradeTable.years){
+   const key=code+'|'+stage+'|'+year.id;
+   EDU_BIOLOGY_ABSENT_YEAR_KEYS.push(key);
+   EDU_SUBJECT_ABSENT_YEAR_KEYS.biology.add(key);
+  }
+ }else if(BIOLOGY_LOWER_START_GRADES[code]){
+  const startId=BIOLOGY_LOWER_START_GRADES[code];
+  const startPos=gradeTable.years.findIndex(y=>String(y.id)===startId);
+  if(startPos>0){
+   for(let i=0;i<startPos;i++){
+    const key=code+'|'+stage+'|'+gradeTable.years[i].id;
+    EDU_BIOLOGY_ABSENT_YEAR_KEYS.push(key);
+    EDU_SUBJECT_ABSENT_YEAR_KEYS.biology.add(key);
+   }
+  }
+ }
+ // Astronomy: it is always integrated into another subject (Geografie / Science /
+ // Fizică / Scienze), never a standalone discipline. A grade is absent when there
+ // is NO astronomy evidence for that grade at ANY stage (e.g. RO astronomy only
+ // at grade 5 in Geografie → all other grades absent). The filter is global per
+ // grade so it also catches grades returned by the science module's hardcoded
+ // ranges that differ from a stage's actual school-year table.
+ // Evidence grade IDs use national labels (FR 6e, IT P1/M1, PL VI); map them to
+ // the canonical school-year IDs before matching.
+ const astroEvidence=ASTRONOMY_COUNTRY_EVIDENCE[code]||[];
+ if(astroEvidence.length){
+  // Build the GLOBAL set of grades that ARE taught (across all evidence stages).
+  const astroTaught=new Set();
+  for(const entry of astroEvidence){
+   if(entry.grades===null){
+    const evStageSchool=entry.stage==='primary'?'beginner':entry.stage==='upper'?'medium':entry.stage;
+    const schTable=educationCountrySchoolYears(code,evStageSchool);
+    if(schTable.years)for(const y of schTable.years)astroTaught.add(String(y.id));
+   }else{
+    for(const g of entry.grades){
+     const canonical=astroEvidenceToSchoolGrade(code,g);
+     if(canonical)astroTaught.add(canonical);
+    }
+   }
+  }
+  // Collect ALL grade IDs across every stage (union), so absent keys cover
+  // grades returned by the science module's hardcoded ranges too.
+  const allGrades=new Set();
+  for(const st of EDUCATION_SCHOOL_STAGES){
+   const t=educationCountrySchoolYears(code,st);
+   if(t.years)for(const y of t.years)allGrades.add(String(y.id));
+  }
+  for(const g of allGrades){
+   if(!astroTaught.has(g)){
+    // Mark this grade absent at EVERY stage (the filter key is stage-specific).
+    for(const st of EDUCATION_SCHOOL_STAGES){
+     const key=code+'|'+st+'|'+g;
+     EDU_ASTRONOMY_ABSENT_YEAR_KEYS.push(key);
+     EDU_SUBJECT_ABSENT_YEAR_KEYS.astronomy.add(key);
+    }
+   }
+  }
+ }
+ for(const year of gradeTable.years)for(const subject of ['literature','history','geography','computing','exams']){
   const plan=educationSubjectSchoolPlan({country:code,stage,grade:year.id,subject});
   const key=code+'|'+stage+'|'+year.id+'|'+subject;
   if(plan.status==='framework-verified')EDU_FRAMEWORK_GRADE_KEYS.push(key);
@@ -272,6 +393,10 @@ function portugalMath2026Lessons({grade,topic}={}){return eduPackTopicLessons('m
  'const EDU_UNMAPPED_STAGE_KEYS='+serializeCompactSet(EDU_UNMAPPED_STAGE_KEYS)+';\n'+
  'const EDU_PHYSICS_ABSENT_YEAR_KEYS='+serializeCompactSet(EDU_PHYSICS_ABSENT_YEAR_KEYS)+';\n'+
  'const EDU_CHEMISTRY_ABSENT_YEAR_KEYS='+serializeCompactSet(EDU_CHEMISTRY_ABSENT_YEAR_KEYS)+';\n'+
+ 'const EDU_COMPUTING_ABSENT_YEAR_KEYS='+serializeCompactSet(EDU_COMPUTING_ABSENT_YEAR_KEYS)+';\n'+
+ 'const EDU_BIOLOGY_ABSENT_YEAR_KEYS='+serializeCompactSet(EDU_BIOLOGY_ABSENT_YEAR_KEYS)+';\n'+
+ 'const EDU_ASTRONOMY_ABSENT_YEAR_KEYS='+serializeCompactSet(EDU_ASTRONOMY_ABSENT_YEAR_KEYS)+';\n'+
+ 'const EDU_SUBJECT_ABSENT_YEAR_KEYS='+JSON.stringify(Object.fromEntries(Object.entries(EDU_SUBJECT_ABSENT_YEAR_KEYS).map(([k,v])=>[k,[...v]])))+';\n'+
  String.raw`
 // Shared country-first entry for every Education category except foreign languages.
 // This is ONE editable country field, not a grid of countries.
@@ -796,9 +921,9 @@ function eduCountryFold(value){return String(value||'').normalize('NFD').replace
 const EDU_EUROPE_COUNTRY_CODES=new Set(EDU_EUROPE_COUNTRY_LIST);
 function eduCountryOptions(){
  const all=typeof HG_COUNTRY_PICKER_DATA!=='undefined'?HG_COUNTRY_PICKER_DATA:[];
- // Vatican City has no school system of its own (pupils follow the Italian
- // programme); the user asked to remove it from Education entirely.
- const hidden=new Set(['VA']);
+ // Vatican City was transferred to Italy (no separate school system); VA is
+ // no longer a European education jurisdiction and is absent from the list.
+ const hidden=new Set();
  const seen=new Set(hidden),options=all.filter(x=>x&&EDU_EUROPE_COUNTRY_CODES.has(x.id)&&!seen.has(x.id)&&seen.add(x.id));
  // The common History/Geography country catalogue can omit a legitimate
  // European education jurisdiction (Kosovo was missing). Never silently
@@ -943,17 +1068,20 @@ function educationCountryGate(moduleKey,proceed){
  else if(!lastConfirmed&&state.locationStarted&&typeof getCurrentCoordinates==='function')getCurrentCoordinates(false).then(autoDetectFromCoords).catch(savedFallback);
  else if(typeof budgetDetectedCountry==='string'&&budgetDetectedCountry)suggest(eduCountryFromCode(budgetDetectedCountry,null),'detected');
 }
-// Preserve every other subject, filtering only standalone Physics picker.
+// Preserve every subject, filtering out school years where the national
+// curriculum does not teach that subject as a separate course (e.g. RO
+// Physics starts at grade 6, MD Computing at grade 7). This applies to
+// every module so a grade where a subject does not exist never appears in
+// that subject's selection, avoiding confusion.
 function eduYearOptions(code,level,moduleKey){
  const rows=eduYearOptionsUnfiltered(code,level,moduleKey);
- if(moduleKey!=='science'||typeof scienceJourney==='undefined')return rows;
- const subject=String(scienceJourney.subject||'');
- const absent=subject==='physics'&&typeof EDU_PHYSICS_ABSENT_YEAR_KEYS!=='undefined'?EDU_PHYSICS_ABSENT_YEAR_KEYS:
-  subject==='chemistry'&&typeof EDU_CHEMISTRY_ABSENT_YEAR_KEYS!=='undefined'?EDU_CHEMISTRY_ABSENT_YEAR_KEYS:null;
- if(!absent)return rows;
  const stage=level==='intermediate'?'medium':level;
- return rows.filter(row=>!absent.has(
-  String(code).toUpperCase()+'|'+stage+'|'+String(row.id)));
+ if(typeof EDU_SUBJECT_ABSENT_YEAR_KEYS==='undefined')return rows;
+ const subject=eduActiveSubjectCode(moduleKey);
+ const absent=EDU_SUBJECT_ABSENT_YEAR_KEYS[subject];
+ if(!absent||!absent.length)return rows;
+ const key=String(code).toUpperCase()+'|'+stage+'|';
+ return rows.filter(row=>!absent.includes(key+String(row.id)));
 }
 function eduYearOptionsUnfiltered(code,level,moduleKey){
  const lv=level==='intermediate'?'medium':level;
@@ -1011,6 +1139,11 @@ function eduYearOptionsUnfiltered(code,level,moduleKey){
  if(moduleKey==='computing'){
   if(code==='RO')return lv==='beginner'?numeric(1,4):lv==='lower'?numeric(5,8):lv==='medium'?numeric(9,12):[{id:'universitate',ro:'Universitate',en:'University'}];
   if(code==='GB-ENG')return lv==='beginner'?numeric(1,6,'Y'):lv==='lower'?numeric(7,9,'Y'):lv==='medium'?numeric(10,13,'Y'):[{id:'university',ro:'Higher education',en:'Higher education'}];
+  if(code==='MD')return lv==='beginner'?numeric(1,4):lv==='lower'?numeric(5,9):lv==='medium'?numeric(10,12):[{id:'universitate',ro:'Universitate',en:'University'}];
+  if(code==='FR')return lv==='beginner'?[{id:'CM1',ro:'CM1',en:'CM1'},{id:'CM2',ro:'CM2',en:'CM2'}]:lv==='lower'?[{id:'6',ro:'6e',en:'6e'},{id:'5',ro:'5e',en:'5e'},{id:'4',ro:'4e',en:'4e'},{id:'3',ro:'3e',en:'3e'}]:lv==='medium'?[{id:'2nde',ro:'2nde',en:'2nde'},{id:'1re',ro:'1re',en:'1re'},{id:'terminale',ro:'terminale',en:'terminale'}]:[{id:'universitate',ro:'Universitate',en:'University'}];
+  if(code==='IT')return lv==='beginner'?numeric(1,5):lv==='lower'?numeric(6,8):lv==='medium'?[{id:'1o',ro:'1o liceo',en:'1o lyceum'},{id:'2o',ro:'2o liceo',en:'2o lyceum'},{id:'3o',ro:'3o liceo',en:'3o lyceum'}]:[{id:'universitate',ro:'Universitate',en:'University'}];
+  if(code==='DE')return lv==='beginner'?numeric(1,6):lv==='lower'?numeric(7,9):lv==='medium'?numeric(10,13):[{id:'universitate',ro:'Universitate',en:'University'}];
+  if(code==='PL')return lv==='beginner'?[{id:'4',ro:'Klasa IV',en:'Class IV'},{id:'5',ro:'Klasa V',en:'Class V'},{id:'6',ro:'Klasa VI',en:'Class VI'}]:lv==='lower'?[{id:'7',ro:'Klasa VII',en:'Class VII'},{id:'8',ro:'Klasa VIII',en:'Class VIII'}]:lv==='medium'?[{id:'1l',ro:'Liceum klasa I',en:'Lyceum class I'},{id:'2l',ro:'Liceum klasa II',en:'Lyceum class II'},{id:'3l',ro:'Liceum klasa III',en:'Lyceum class III'}]:[{id:'universitate',ro:'Universitate',en:'University'}];
  }
  if(source){
    if(code==='RO'){

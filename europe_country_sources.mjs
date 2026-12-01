@@ -4,7 +4,7 @@ import {OPEN_SURFACE_TRANSPORT_SOURCE} from './public_transport_sources.mjs';
 // Source inclusion != permission, working API, live data, timetable coverage or booking.
 // Every source requires a separate checked adapter and commercial-use/license review.
 export const EUROPE_COUNTRIES=Object.freeze(
- 'AL AD AT BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH TR UA GB VA BY GE AM AZ'.split(' ')
+ 'AL AD AT BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH TR UA GB BY GE AM AZ'.split(' ')
 );
 const source=(id,name,url,scope,kind='catalog',access='review_required')=>
  Object.freeze({id,name,url,scope,kind,access,status:'discovery_only'});

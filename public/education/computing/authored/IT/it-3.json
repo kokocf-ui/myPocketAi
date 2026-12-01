@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "3",
+ "version": "",
+ "source": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.minimo:2025-06-26;221",
+ "sourceTitle": "Decreto Ministeriale 221/2025 — Nuclei di Tecnologia, Indicazioni nazionali per l’Informatica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Informatica",
+  "La lezione in comprensione",
+  "Esempio",
+  "Cosa mostra l’esempio",
+  "Esercizi",
+  "Test",
+  "Attività originali, realizzate secondo il programma scolastico; non sostituiscono il libro o la lezione.",
+  "Se non hai capito: passo dopo passo",
+  "Risposte (verifica dopo aver terminato)"
+ ],
+ "units": [
+  {
+   "title": "Componenti dell’computer",
+   "keys": [
+    "eu-year-it-beginner-3-l01",
+    "eu-year-it-beginner-3-l02",
+    "eu-year-it-beginner-3-l03",
+    "eu-year-it-beginner-3-l04",
+    "eu-year-it-beginner-3-l05",
+    "eu-year-it-beginner-3-l06"
+   ]
+  },
+  {
+   "title": "Periferiche di input",
+   "keys": [
+    "eu-year-it-beginner-3-l07",
+    "eu-year-it-beginner-3-l08",
+    "eu-year-it-beginner-3-l09",
+    "eu-year-it-beginner-3-l10",
+    "eu-year-it-beginner-3-l11",
+    "eu-year-it-beginner-3-l12"
+   ]
+  },
+  {
+   "title": "Periferiche di output",
+   "keys": [
+    "eu-year-it-beginner-3-l13",
+    "eu-year-it-beginner-3-l14",
+    "eu-year-it-beginner-3-l15",
+    "eu-year-it-beginner-3-l16",
+    "eu-year-it-beginner-3-l17",
+    "eu-year-it-beginner-3-l18"
+   ]
+  },
+  {
+   "title": "Altri elementi",
+   "keys": [
+    "eu-year-it-beginner-3-l19",
+    "eu-year-it-beginner-3-l20",
+    "eu-year-it-beginner-3-l21",
+    "eu-year-it-beginner-3-l22",
+    "eu-year-it-beginner-3-l23",
+    "eu-year-it-beginner-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-3-l01": {
+   "it": {
+    "title": "L’unita centrale",
+    "theory": "L’unita centrale significa l’unita centrale è la parte principale dove sono montati i componenti. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di L’unita centrale dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra l’unita centrale è la parte principale dove sono montati i componenti. In L’unita centrale al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di L’unita centrale.",
+     "Descrivi come L’unita centrale appare in una situazione reale.",
+     "Dimostra l’unita centrale è la parte principale dove sono montati i componenti con un esempio breve.",
+     "Verifica se il risultato di L’unita centrale rispetta la regola.",
+     "Applica L’unita centrale a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa L’unita centrale?",
+     "Come riconoscere l’unita centrale è la parte principale dove sono montati i componenti?",
+     "Quale regola si applica in L’unita centrale?",
+     "Perché L’unita centrale è importante al 3?",
+     "Quale errore evitiamo in L’unita centrale?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su L’unita centrale e comprendi l’unita centrale è la parte principale dove sono montati i componenti.",
+     "Identifica i passi essenziali di L’unita centrale e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l02": {
+   "it": {
+    "title": "Lo schermo",
+    "theory": "In Lo schermo, lo schermo mostra le immagini e i testi generati dal computer. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Lo schermo, Giulia sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Lo schermo conferma lo schermo mostra le immagini e i testi generati dal computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Lo schermo.",
+     "Descrivi come Lo schermo appare in una situazione reale.",
+     "Dimostra lo schermo mostra le immagini e i testi generati dal computer con un esempio breve.",
+     "Verifica se il risultato di Lo schermo rispetta la regola.",
+     "Applica Lo schermo a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Lo schermo?",
+     "Come riconoscere lo schermo mostra le immagini e i testi generati dal computer?",
+     "Quale regola si applica in Lo schermo?",
+     "Perché Lo schermo è importante al 3?",
+     "Quale errore evitiamo in Lo schermo?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Lo schermo e comprendi lo schermo mostra le immagini e i testi generati dal computer.",
+     "Identifica i passi essenziali di Lo schermo e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l03": {
+   "it": {
+    "title": "La tastiera",
+    "theory": "Un concetto essenziale di La tastiera: la tastiera serve a scrivere lettere, numeri e simboli. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Emma applica La tastiera in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di La tastiera, la tastiera serve a scrivere lettere, numeri e simboli. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di La tastiera.",
+     "Descrivi come La tastiera appare in una situazione reale.",
+     "Dimostra la tastiera serve a scrivere lettere, numeri e simboli con un esempio breve.",
+     "Verifica se il risultato di La tastiera rispetta la regola.",
+     "Applica La tastiera a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La tastiera?",
+     "Come riconoscere la tastiera serve a scrivere lettere, numeri e simboli?",
+     "Quale regola si applica in La tastiera?",
+     "Perché La tastiera è importante al 3?",
+     "Quale errore evitiamo in La tastiera?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La tastiera e comprendi la tastiera serve a scrivere lettere, numeri e simboli.",
+     "Identifica i passi essenziali di La tastiera e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l04": {
+   "it": {
+    "title": "Il mouse",
+    "theory": "Il mouse significa il mouse serve ad accendere, cliccare e muovere il cursore su schermo. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di Il mouse dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il mouse serve ad accendere, cliccare e muovere il cursore su schermo. In Il mouse al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Il mouse.",
+     "Descrivi come Il mouse appare in una situazione reale.",
+     "Dimostra il mouse serve ad accendere, cliccare e muovere il cursore su schermo con un esempio breve.",
+     "Verifica se il risultato di Il mouse rispetta la regola.",
+     "Applica Il mouse a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Il mouse?",
+     "Come riconoscere il mouse serve ad accendere, cliccare e muovere il cursore su schermo?",
+     "Quale regola si applica in Il mouse?",
+     "Perché Il mouse è importante al 3?",
+     "Quale errore evitiamo in Il mouse?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il mouse e comprendi il mouse serve ad accendere, cliccare e muovere il cursore su schermo.",
+     "Identifica i passi essenziali di Il mouse e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l05": {
+   "it": {
+    "title": "La fonte di alimentazione",
+    "theory": "In La fonte di alimentazione, la fonte di alimentazione fornisce la corrente elettrica al computer. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per La fonte di alimentazione, Sofia sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di La fonte di alimentazione conferma la fonte di alimentazione fornisce la corrente elettrica al computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di La fonte di alimentazione.",
+     "Descrivi come La fonte di alimentazione appare in una situazione reale.",
+     "Dimostra la fonte di alimentazione fornisce la corrente elettrica al computer con un esempio breve.",
+     "Verifica se il risultato di La fonte di alimentazione rispetta la regola.",
+     "Applica La fonte di alimentazione a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La fonte di alimentazione?",
+     "Come riconoscere la fonte di alimentazione fornisce la corrente elettrica al computer?",
+     "Quale regola si applica in La fonte di alimentazione?",
+     "Perché La fonte di alimentazione è importante al 3?",
+     "Quale errore evitiamo in La fonte di alimentazione?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La fonte di alimentazione e comprendi la fonte di alimentazione fornisce la corrente elettrica al computer.",
+     "Identifica i passi essenziali di La fonte di alimentazione e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l06": {
+   "it": {
+    "title": "La torre e lo schermo",
+    "theory": "Un concetto essenziale di La torre e lo schermo: il computer può essere una torre separata dal schermo o un apparecchio unico. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Leonardo applica La torre e lo schermo in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di La torre e lo schermo, il computer può essere una torre separata dal schermo o un apparecchio unico. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di La torre e lo schermo.",
+     "Descrivi come La torre e lo schermo appare in una situazione reale.",
+     "Dimostra il computer può essere una torre separata dal schermo o un apparecchio unico con un esempio breve.",
+     "Verifica se il risultato di La torre e lo schermo rispetta la regola.",
+     "Applica La torre e lo schermo a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La torre e lo schermo?",
+     "Come riconoscere il computer può essere una torre separata dal schermo o un apparecchio unico?",
+     "Quale regola si applica in La torre e lo schermo?",
+     "Perché La torre e lo schermo è importante al 3?",
+     "Quale errore evitiamo in La torre e lo schermo?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La torre e lo schermo e comprendi il computer può essere una torre separata dal schermo o un apparecchio unico.",
+     "Identifica i passi essenziali di La torre e lo schermo e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l07": {
+   "it": {
+    "title": "La tastiera",
+    "theory": "La tastiera significa la tastiera invia i caratteri scritti al computer. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Per La tastiera, Chiara sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di La tastiera conferma la tastiera invia i caratteri scritti al computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di La tastiera.",
+     "Descrivi come La tastiera appare in una situazione reale.",
+     "Dimostra la tastiera invia i caratteri scritti al computer con un esempio breve.",
+     "Verifica se il risultato di La tastiera rispetta la regola.",
+     "Applica La tastiera a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La tastiera?",
+     "Come riconoscere la tastiera invia i caratteri scritti al computer?",
+     "Quale regola si applica in La tastiera?",
+     "Perché La tastiera è importante al 3?",
+     "Quale errore evitiamo in La tastiera?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La tastiera e comprendi la tastiera invia i caratteri scritti al computer.",
+     "Identifica i passi essenziali di La tastiera e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l08": {
+   "it": {
+    "title": "Il mouse",
+    "theory": "In Il mouse, il mouse invia i movimenti e i clic al computer. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Luca applica Il mouse in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Il mouse, il mouse invia i movimenti e i clic al computer. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Il mouse.",
+     "Descrivi come Il mouse appare in una situazione reale.",
+     "Dimostra il mouse invia i movimenti e i clic al computer con un esempio breve.",
+     "Verifica se il risultato di Il mouse rispetta la regola.",
+     "Applica Il mouse a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Il mouse?",
+     "Come riconoscere il mouse invia i movimenti e i clic al computer?",
+     "Quale regola si applica in Il mouse?",
+     "Perché Il mouse è importante al 3?",
+     "Quale errore evitiamo in Il mouse?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il mouse e comprendi il mouse invia i movimenti e i clic al computer.",
+     "Identifica i passi essenziali di Il mouse e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l09": {
+   "it": {
+    "title": "Il scanner",
+    "theory": "Un concetto essenziale di Il scanner: il scanner acquisisce un’immagine su carta e la trasforma in immagine digitale. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di Il scanner dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il scanner acquisisce un’immagine su carta e la trasforma in immagine digitale. In Il scanner al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Il scanner.",
+     "Descrivi come Il scanner appare in una situazione reale.",
+     "Dimostra il scanner acquisisce un’immagine su carta e la trasforma in immagine digitale con un esempio breve.",
+     "Verifica se il risultato di Il scanner rispetta la regola.",
+     "Applica Il scanner a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Il scanner?",
+     "Come riconoscere il scanner acquisisce un’immagine su carta e la trasforma in immagine digitale?",
+     "Quale regola si applica in Il scanner?",
+     "Perché Il scanner è importante al 3?",
+     "Quale errore evitiamo in Il scanner?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il scanner e comprendi il scanner acquisisce un’immagine su carta e la trasforma in immagine digitale.",
+     "Identifica i passi essenziali di Il scanner e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l10": {
+   "it": {
+    "title": "Il microfono",
+    "theory": "Il microfono significa il microfono acquisisce il suono e lo invia al computer. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Per Il microfono, Giulia sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Il microfono conferma il microfono acquisisce il suono e lo invia al computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Il microfono.",
+     "Descrivi come Il microfono appare in una situazione reale.",
+     "Dimostra il microfono acquisisce il suono e lo invia al computer con un esempio breve.",
+     "Verifica se il risultato di Il microfono rispetta la regola.",
+     "Applica Il microfono a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Il microfono?",
+     "Come riconoscere il microfono acquisisce il suono e lo invia al computer?",
+     "Quale regola si applica in Il microfono?",
+     "Perché Il microfono è importante al 3?",
+     "Quale errore evitiamo in Il microfono?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il microfono e comprendi il microfono acquisisce il suono e lo invia al computer.",
+     "Identifica i passi essenziali di Il microfono e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l11": {
+   "it": {
+    "title": "La webcam",
+    "theory": "In La webcam, la webcam acquisisce l’immagine in diretta. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Emma applica La webcam in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di La webcam, la webcam acquisisce l’immagine in diretta. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di La webcam.",
+     "Descrivi come La webcam appare in una situazione reale.",
+     "Dimostra la webcam acquisisce l’immagine in diretta con un esempio breve.",
+     "Verifica se il risultato di La webcam rispetta la regola.",
+     "Applica La webcam a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La webcam?",
+     "Come riconoscere la webcam acquisisce l’immagine in diretta?",
+     "Quale regola si applica in La webcam?",
+     "Perché La webcam è importante al 3?",
+     "Quale errore evitiamo in La webcam?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La webcam e comprendi la webcam acquisisce l’immagine in diretta.",
+     "Identifica i passi essenziali di La webcam e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l12": {
+   "it": {
+    "title": "Riconoscere le periferiche di input",
+    "theory": "Un concetto essenziale di Riconoscere le periferiche di input: le periferiche di input portano informazioni al computer. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "In completa di informatica, Matteo prende un esempio concreto di Riconoscere le periferiche di input dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra le periferiche di input portano informazioni al computer. In Riconoscere le periferiche di input al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Riconoscere le periferiche di input.",
+     "Descrivi come Riconoscere le periferiche di input appare in una situazione reale.",
+     "Dimostra le periferiche di input portano informazioni al computer con un esempio breve.",
+     "Verifica se il risultato di Riconoscere le periferiche di input rispetta la regola.",
+     "Applica Riconoscere le periferiche di input a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Riconoscere le periferiche di input?",
+     "Come riconoscere le periferiche di input portano informazioni al computer?",
+     "Quale regola si applica in Riconoscere le periferiche di input?",
+     "Perché Riconoscere le periferiche di input è importante al 3?",
+     "Quale errore evitiamo in Riconoscere le periferiche di input?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Riconoscere le periferiche di input e comprendi le periferiche di input portano informazioni al computer.",
+     "Identifica i passi essenziali di Riconoscere le periferiche di input e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l13": {
+   "it": {
+    "title": "Lo schermo",
+    "theory": "Lo schermo significa lo schermo mostra i risultati prodotti dal computer. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Sofia applica Lo schermo in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Lo schermo, lo schermo mostra i risultati prodotti dal computer. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Lo schermo.",
+     "Descrivi come Lo schermo appare in una situazione reale.",
+     "Dimostra lo schermo mostra i risultati prodotti dal computer con un esempio breve.",
+     "Verifica se il risultato di Lo schermo rispetta la regola.",
+     "Applica Lo schermo a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Lo schermo?",
+     "Come riconoscere lo schermo mostra i risultati prodotti dal computer?",
+     "Quale regola si applica in Lo schermo?",
+     "Perché Lo schermo è importante al 3?",
+     "Quale errore evitiamo in Lo schermo?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Lo schermo e comprendi lo schermo mostra i risultati prodotti dal computer.",
+     "Identifica i passi essenziali di Lo schermo e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l14": {
+   "it": {
+    "title": "La stampante",
+    "theory": "In La stampante, la stampante riproduce su carta i documenti del computer. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Leonardo prende un esempio concreto di La stampante dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra la stampante riproduce su carta i documenti del computer. In La stampante al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di La stampante.",
+     "Descrivi come La stampante appare in una situazione reale.",
+     "Dimostra la stampante riproduce su carta i documenti del computer con un esempio breve.",
+     "Verifica se il risultato di La stampante rispetta la regola.",
+     "Applica La stampante a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La stampante?",
+     "Come riconoscere la stampante riproduce su carta i documenti del computer?",
+     "Quale regola si applica in La stampante?",
+     "Perché La stampante è importante al 3?",
+     "Quale errore evitiamo in La stampante?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La stampante e comprendi la stampante riproduce su carta i documenti del computer.",
+     "Identifica i passi essenziali di La stampante e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l15": {
+   "it": {
+    "title": "Gli altoparlanti",
+    "theory": "Un concetto essenziale di Gli altoparlanti: gli altoparlanti diffondono il suono del computer. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Gli altoparlanti, Chiara sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Gli altoparlanti conferma gli altoparlanti diffondono il suono del computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Gli altoparlanti.",
+     "Descrivi come Gli altoparlanti appare in una situazione reale.",
+     "Dimostra gli altoparlanti diffondono il suono del computer con un esempio breve.",
+     "Verifica se il risultato di Gli altoparlanti rispetta la regola.",
+     "Applica Gli altoparlanti a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Gli altoparlanti?",
+     "Come riconoscere gli altoparlanti diffondono il suono del computer?",
+     "Quale regola si applica in Gli altoparlanti?",
+     "Perché Gli altoparlanti è importante al 3?",
+     "Quale errore evitiamo in Gli altoparlanti?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Gli altoparlanti e comprendi gli altoparlanti diffondono il suono del computer.",
+     "Identifica i passi essenziali di Gli altoparlanti e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l16": {
+   "it": {
+    "title": "Le cuffie",
+    "theory": "Le cuffie significa le cuffie permettono di ascoltare il suono. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "Luca applica Le cuffie in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Le cuffie, le cuffie permettono di ascoltare il suono. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Le cuffie.",
+     "Descrivi come Le cuffie appare in una situazione reale.",
+     "Dimostra le cuffie permettono di ascoltare il suono con un esempio breve.",
+     "Verifica se il risultato di Le cuffie rispetta la regola.",
+     "Applica Le cuffie a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Le cuffie?",
+     "Come riconoscere le cuffie permettono di ascoltare il suono?",
+     "Quale regola si applica in Le cuffie?",
+     "Perché Le cuffie è importante al 3?",
+     "Quale errore evitiamo in Le cuffie?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le cuffie e comprendi le cuffie permettono di ascoltare il suono.",
+     "Identifica i passi essenziali di Le cuffie e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l17": {
+   "it": {
+    "title": "Il plotter",
+    "theory": "In Il plotter, il plotter stampa disegni di grande formato. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "In completa di informatica, Marco prende un esempio concreto di Il plotter dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il plotter stampa disegni di grande formato. In Il plotter al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Il plotter.",
+     "Descrivi come Il plotter appare in una situazione reale.",
+     "Dimostra il plotter stampa disegni di grande formato con un esempio breve.",
+     "Verifica se il risultato di Il plotter rispetta la regola.",
+     "Applica Il plotter a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Il plotter?",
+     "Come riconoscere il plotter stampa disegni di grande formato?",
+     "Quale regola si applica in Il plotter?",
+     "Perché Il plotter è importante al 3?",
+     "Quale errore evitiamo in Il plotter?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il plotter e comprendi il plotter stampa disegni di grande formato.",
+     "Identifica i passi essenziali di Il plotter e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l18": {
+   "it": {
+    "title": "Riconoscere le periferiche di output",
+    "theory": "Un concetto essenziale di Riconoscere le periferiche di output: le periferiche di output mostrano i risultati del computer. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Per Riconoscere le periferiche di output, Giulia sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Riconoscere le periferiche di output conferma le periferiche di output mostrano i risultati del computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Riconoscere le periferiche di output.",
+     "Descrivi come Riconoscere le periferiche di output appare in una situazione reale.",
+     "Dimostra le periferiche di output mostrano i risultati del computer con un esempio breve.",
+     "Verifica se il risultato di Riconoscere le periferiche di output rispetta la regola.",
+     "Applica Riconoscere le periferiche di output a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Riconoscere le periferiche di output?",
+     "Come riconoscere le periferiche di output mostrano i risultati del computer?",
+     "Quale regola si applica in Riconoscere le periferiche di output?",
+     "Perché Riconoscere le periferiche di output è importante al 3?",
+     "Quale errore evitiamo in Riconoscere le periferiche di output?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Riconoscere le periferiche di output e comprendi le periferiche di output mostrano i risultati del computer.",
+     "Identifica i passi essenziali di Riconoscere le periferiche di output e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l19": {
+   "it": {
+    "title": "I cavi",
+    "theory": "I cavi significa i cavi collegano le periferiche al computer. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Emma prende un esempio concreto di I cavi dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra i cavi collegano le periferiche al computer. In I cavi al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di I cavi.",
+     "Descrivi come I cavi appare in una situazione reale.",
+     "Dimostra i cavi collegano le periferiche al computer con un esempio breve.",
+     "Verifica se il risultato di I cavi rispetta la regola.",
+     "Applica I cavi a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa I cavi?",
+     "Come riconoscere i cavi collegano le periferiche al computer?",
+     "Quale regola si applica in I cavi?",
+     "Perché I cavi è importante al 3?",
+     "Quale errore evitiamo in I cavi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su I cavi e comprendi i cavi collegano le periferiche al computer.",
+     "Identifica i passi essenziali di I cavi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l20": {
+   "it": {
+    "title": "Le porte",
+    "theory": "In Le porte, le porte sono gli ingressi dove si collegano le periferiche. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Le porte, Matteo sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Le porte conferma le porte sono gli ingressi dove si collegano le periferiche. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Le porte.",
+     "Descrivi come Le porte appare in una situazione reale.",
+     "Dimostra le porte sono gli ingressi dove si collegano le periferiche con un esempio breve.",
+     "Verifica se il risultato di Le porte rispetta la regola.",
+     "Applica Le porte a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Le porte?",
+     "Come riconoscere le porte sono gli ingressi dove si collegano le periferiche?",
+     "Quale regola si applica in Le porte?",
+     "Perché Le porte è importante al 3?",
+     "Quale errore evitiamo in Le porte?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le porte e comprendi le porte sono gli ingressi dove si collegano le periferiche.",
+     "Identifica i passi essenziali di Le porte e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l21": {
+   "it": {
+    "title": "La memoria",
+    "theory": "Un concetto essenziale di La memoria: la memoria conserva temporaneamente i dati del computer. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Sofia applica La memoria in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di La memoria, la memoria conserva temporaneamente i dati del computer. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di La memoria.",
+     "Descrivi come La memoria appare in una situazione reale.",
+     "Dimostra la memoria conserva temporaneamente i dati del computer con un esempio breve.",
+     "Verifica se il risultato di La memoria rispetta la regola.",
+     "Applica La memoria a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa La memoria?",
+     "Come riconoscere la memoria conserva temporaneamente i dati del computer?",
+     "Quale regola si applica in La memoria?",
+     "Perché La memoria è importante al 3?",
+     "Quale errore evitiamo in La memoria?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su La memoria e comprendi la memoria conserva temporaneamente i dati del computer.",
+     "Identifica i passi essenziali di La memoria e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l22": {
+   "it": {
+    "title": "Il disco fisso",
+    "theory": "Il disco fisso significa il disco fisso conserva i file in modo permanente. Al livello 3 impariamo a riconoscerlo e a usarlo correttamente. La lezione presenta il principio, un esempio originale e quattro esercizi risolti passo dopo passo, rispettando le regole base.",
+    "sample": "In completa di informatica, Leonardo prende un esempio concreto di Il disco fisso dal programma di 3 e lo risolve passo dopo passo.",
+    "worked": "L’esempio mostra il disco fisso conserva i file in modo permanente. In Il disco fisso al 3, confermiamo il risultato per confronto: se seguiamo l’passo, il risultato è coerente; se lo saltiamo, appare un’incoerenza.",
+    "exercises": [
+     "Spiega il principio base di Il disco fisso.",
+     "Descrivi come Il disco fisso appare in una situazione reale.",
+     "Dimostra il disco fisso conserva i file in modo permanente con un esempio breve.",
+     "Verifica se il risultato di Il disco fisso rispetta la regola.",
+     "Applica Il disco fisso a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Il disco fisso?",
+     "Come riconoscere il disco fisso conserva i file in modo permanente?",
+     "Quale regola si applica in Il disco fisso?",
+     "Perché Il disco fisso è importante al 3?",
+     "Quale errore evitiamo in Il disco fisso?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Il disco fisso e comprendi il disco fisso conserva i file in modo permanente.",
+     "Identifica i passi essenziali di Il disco fisso e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l23": {
+   "it": {
+    "title": "Le periferiche",
+    "theory": "In Le periferiche, le periferiche sono gli apparecchi attaccati al computer. Il livello 3 ci insegna a applicare questo principio in un contesto reale. La spiegazione è semplice: comprendiamo l’idea, seguiamo l’esempio e praticamo con esercizi vari, senza inventare dettagli.",
+    "sample": "Per Le periferiche, Chiara sceglie un esempio reale del 3 e mostra come funziona il principio.",
+    "worked": "L’analisi dell’esempio di Le periferiche conferma le periferiche sono gli apparecchi attaccati al computer. Al livello 3, verifichiamo il risultato con le regole apprese, passo dopo passo, senza far supposizioni.",
+    "exercises": [
+     "Spiega il principio base di Le periferiche.",
+     "Descrivi come Le periferiche appare in una situazione reale.",
+     "Dimostra le periferiche sono gli apparecchi attaccati al computer con un esempio breve.",
+     "Verifica se il risultato di Le periferiche rispetta la regola.",
+     "Applica Le periferiche a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Le periferiche?",
+     "Come riconoscere le periferiche sono gli apparecchi attaccati al computer?",
+     "Quale regola si applica in Le periferiche?",
+     "Perché Le periferiche è importante al 3?",
+     "Quale errore evitiamo in Le periferiche?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Le periferiche e comprendi le periferiche sono gli apparecchi attaccati al computer.",
+     "Identifica i passi essenziali di Le periferiche e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  },
+  "eu-year-it-beginner-3-l24": {
+   "it": {
+    "title": "Identificare gli elementi",
+    "theory": "Un concetto essenziale di Identificare gli elementi: si identificano ogni elemento e il suo ruolo sul computer. Al livello 3 lavoriamo questo elemento pratico, osserviamo come funziona e lo applichiamo in situazioni brevi. La lezione aggiunge un esempio e due esercizi distinti, con correzioni motivate.",
+    "sample": "Luca applica Identificare gli elementi in una situazione semplice del 3: esegue passi chiaramente definiti e verifica il risultato.",
+    "worked": "Dall’esempio di Identificare gli elementi, si identificano ogni elemento e il suo ruolo sul computer. Il risultato conferma che abbiamo seguito la logica: osserviamo i passi, applichiamo la regola e confermiamo con due valori. Attenzione agli errori frequenti, che cambiano il risultato.",
+    "exercises": [
+     "Spiega il principio base di Identificare gli elementi.",
+     "Descrivi come Identificare gli elementi appare in una situazione reale.",
+     "Dimostra si identificano ogni elemento e il suo ruolo sul computer con un esempio breve.",
+     "Verifica se il risultato di Identificare gli elementi rispetta la regola.",
+     "Applica Identificare gli elementi a un altro caso del 3."
+    ],
+    "test": [
+     "Che significa Identificare gli elementi?",
+     "Come riconoscere si identificano ogni elemento e il suo ruolo sul computer?",
+     "Quale regola si applica in Identificare gli elementi?",
+     "Perché Identificare gli elementi è importante al 3?",
+     "Quale errore evitiamo in Identificare gli elementi?"
+    ],
+    "steps": [
+     "Leggi attentamente la spiegazione su Identificare gli elementi e comprendi si identificano ogni elemento e il suo ruolo sul computer.",
+     "Identifica i passi essenziali di Identificare gli elementi e annotalili su un piano.",
+     "Applica il passaggio successivo sull’esempio e verifica il risultato ogni volta.",
+     "Risolvi gli esercizi con calma, passo dopo passo, senza saltare passi.",
+     "Errore frequente: lavorare senza verificare; ripeti i passi e correggiti."
+    ],
+    "answers": [
+     "Vero, come definito nella lezione.",
+     "Regola base menzionata nella spiegazione.",
+     "Sì, il risultato conferma il principio.",
+     "Per garantire coerenza e correttezza.",
+     "La combinazione corretta di passi e verifiche."
+    ]
+   }
+  }
+ }
+}

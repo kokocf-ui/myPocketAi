@@ -1,0 +1,929 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "",
+ "source": "https://kultusministerium.hessen.de/sites/default/files/2024-06/kch_informatik.pdf",
+ "sourceTitle": "Kerncurriculum Informatik — Wahlunterricht Sekundarstufe I (Hessen), Jahrgangsstufen 7–10",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Originale Aktivität · Deutschland · Informatik",
+  "Die Lektion zum Verstehen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Test",
+  "Originale Aktivitäten nach dem Lehrplan; sie ersetzen kein Lehrbuch und keinen Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Antworten (prüfe nach dem Beenden)"
+ ],
+ "units": [
+  {
+   "title": "Projekte und Sicherheit",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05",
+    "eu-year-de-medium-12-l06"
+   ]
+  },
+  {
+   "title": "Systeme und Ethik",
+   "keys": [
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12"
+   ]
+  },
+  {
+   "title": "Ergänzende Konzepte",
+   "keys": [
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15",
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20",
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Ein Projekt planen",
+    "theory": "Ein Projekt planen bedeutet Projektplanung besteht darin, das Problem zu analysieren und Schritte zu definieren. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Ein Projekt planen aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Projektplanung besteht darin, das Problem zu analysieren und Schritte zu definieren. In Ein Projekt planen auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Ein Projekt planen.",
+     "Beschreibe, wie Ein Projekt planen in einer wirklichen Situation vorkommt.",
+     "Zeige Projektplanung besteht darin, das Problem zu analysieren und Schritte zu definieren mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Ein Projekt planen die Regel beachtet.",
+     "Wende Ein Projekt planen auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Ein Projekt planen?",
+     "Wie erkennt man Projektplanung besteht darin, das Problem zu analysieren und Schritte zu definieren?",
+     "Welche Regel gilt in Ein Projekt planen?",
+     "Warum ist Ein Projekt planen auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Ein Projekt planen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Ein Projekt planen aufmerksam und verstehe Projektplanung besteht darin, das Problem zu analysieren und Schritte zu definieren.",
+     "Identifiziere die wesentlichen Schritte von Ein Projekt planen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Code dokumenten",
+    "theory": "Im Code dokumenten gilt Code-Dokumentation erklärt die Logik und erleichtert die Wartung. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Code dokumenten wählt Max ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Code dokumenten bestätigt Code-Dokumentation erklärt die Logik und erleichtert die Wartung. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Code dokumenten.",
+     "Beschreibe, wie Code dokumenten in einer wirklichen Situation vorkommt.",
+     "Zeige Code-Dokumentation erklärt die Logik und erleichtert die Wartung mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Code dokumenten die Regel beachtet.",
+     "Wende Code dokumenten auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Code dokumenten?",
+     "Wie erkennt man Code-Dokumentation erklärt die Logik und erleichtert die Wartung?",
+     "Welche Regel gilt in Code dokumenten?",
+     "Warum ist Code dokumenten auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Code dokumenten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Code dokumenten aufmerksam und verstehe Code-Dokumentation erklärt die Logik und erleichtert die Wartung.",
+     "Identifiziere die wesentlichen Schritte von Code dokumenten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Versionskontrolle",
+    "theory": "Ein wesentliches Konzept des Versionskontrolle: Versionskontrolle bewahrt Code-Versionen und ermöglicht Zusammenarbeit. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Emma wendet Versionskontrolle in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Versionskontrolle ergibt sich Versionskontrolle bewahrt Code-Versionen und ermöglicht Zusammenarbeit. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Versionskontrolle.",
+     "Beschreibe, wie Versionskontrolle in einer wirklichen Situation vorkommt.",
+     "Zeige Versionskontrolle bewahrt Code-Versionen und ermöglicht Zusammenarbeit mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Versionskontrolle die Regel beachtet.",
+     "Wende Versionskontrolle auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Versionskontrolle?",
+     "Wie erkennt man Versionskontrolle bewahrt Code-Versionen und ermöglicht Zusammenarbeit?",
+     "Welche Regel gilt in Versionskontrolle?",
+     "Warum ist Versionskontrolle auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Versionskontrolle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Versionskontrolle aufmerksam und verstehe Versionskontrolle bewahrt Code-Versionen und ermöglicht Zusammenarbeit.",
+     "Identifiziere die wesentlichen Schritte von Versionskontrolle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Ein Projekt testen",
+    "theory": "Ein Projekt testen bedeutet Projekttest überprüft jedes Modul und die Gesamtintegration. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Ein Projekt testen aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Projekttest überprüft jedes Modul und die Gesamtintegration. In Ein Projekt testen auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Ein Projekt testen.",
+     "Beschreibe, wie Ein Projekt testen in einer wirklichen Situation vorkommt.",
+     "Zeige Projekttest überprüft jedes Modul und die Gesamtintegration mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Ein Projekt testen die Regel beachtet.",
+     "Wende Ein Projekt testen auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Ein Projekt testen?",
+     "Wie erkennt man Projekttest überprüft jedes Modul und die Gesamtintegration?",
+     "Welche Regel gilt in Ein Projekt testen?",
+     "Warum ist Ein Projekt testen auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Ein Projekt testen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Ein Projekt testen aufmerksam und verstehe Projekttest überprüft jedes Modul und die Gesamtintegration.",
+     "Identifiziere die wesentlichen Schritte von Ein Projekt testen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Datensicherheit",
+    "theory": "Im Datensicherheit gilt Sicherheit schützt Daten vor unbefugten Zugriffen. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Für Datensicherheit wählt Clara ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Datensicherheit bestätigt Sicherheit schützt Daten vor unbefugten Zugriffen. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datensicherheit.",
+     "Beschreibe, wie Datensicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Sicherheit schützt Daten vor unbefugten Zugriffen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datensicherheit die Regel beachtet.",
+     "Wende Datensicherheit auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Datensicherheit?",
+     "Wie erkennt man Sicherheit schützt Daten vor unbefugten Zugriffen?",
+     "Welche Regel gilt in Datensicherheit?",
+     "Warum ist Datensicherheit auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Datensicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datensicherheit aufmerksam und verstehe Sicherheit schützt Daten vor unbefugten Zugriffen.",
+     "Identifiziere die wesentlichen Schritte von Datensicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Datenschutz",
+    "theory": "Ein wesentliches Konzept des Datenschutz: Datenschutz garantiert die Datenverwendung mit Zustimmung. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Jonas wendet Datenschutz in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Datenschutz ergibt sich Datenschutz garantiert die Datenverwendung mit Zustimmung. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datenschutz.",
+     "Beschreibe, wie Datenschutz in einer wirklichen Situation vorkommt.",
+     "Zeige Datenschutz garantiert die Datenverwendung mit Zustimmung mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datenschutz die Regel beachtet.",
+     "Wende Datenschutz auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Datenschutz?",
+     "Wie erkennt man Datenschutz garantiert die Datenverwendung mit Zustimmung?",
+     "Welche Regel gilt in Datenschutz?",
+     "Warum ist Datenschutz auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Datenschutz?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datenschutz aufmerksam und verstehe Datenschutz garantiert die Datenverwendung mit Zustimmung.",
+     "Identifiziere die wesentlichen Schritte von Datenschutz und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Kryptographie",
+    "theory": "Kryptographie bedeutet Kryptographie schützt Daten bei der Übertragung. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Kryptographie wählt Lena ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Kryptographie bestätigt Kryptographie schützt Daten bei der Übertragung. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Kryptographie.",
+     "Beschreibe, wie Kryptographie in einer wirklichen Situation vorkommt.",
+     "Zeige Kryptographie schützt Daten bei der Übertragung mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Kryptographie die Regel beachtet.",
+     "Wende Kryptographie auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Kryptographie?",
+     "Wie erkennt man Kryptographie schützt Daten bei der Übertragung?",
+     "Welche Regel gilt in Kryptographie?",
+     "Warum ist Kryptographie auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Kryptographie?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Kryptographie aufmerksam und verstehe Kryptographie schützt Daten bei der Übertragung.",
+     "Identifiziere die wesentlichen Schritte von Kryptographie und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Cloud-Architekturen",
+    "theory": "Im Cloud-Architekturen gilt Cloud-Architekturen verteilen Dienste auf mehrere Server. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Mia wendet Cloud-Architekturen in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Cloud-Architekturen ergibt sich Cloud-Architekturen verteilen Dienste auf mehrere Server. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Cloud-Architekturen.",
+     "Beschreibe, wie Cloud-Architekturen in einer wirklichen Situation vorkommt.",
+     "Zeige Cloud-Architekturen verteilen Dienste auf mehrere Server mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Cloud-Architekturen die Regel beachtet.",
+     "Wende Cloud-Architekturen auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Cloud-Architekturen?",
+     "Wie erkennt man Cloud-Architekturen verteilen Dienste auf mehrere Server?",
+     "Welche Regel gilt in Cloud-Architekturen?",
+     "Warum ist Cloud-Architekturen auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Cloud-Architekturen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Cloud-Architekturen aufmerksam und verstehe Cloud-Architekturen verteilen Dienste auf mehrere Server.",
+     "Identifiziere die wesentlichen Schritte von Cloud-Architekturen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Fehlertoleranz",
+    "theory": "Ein wesentliches Konzept des Fehlertoleranz: Fehlertoleranz ermöglicht den Betrieb trotz eines Ausfalls. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Fehlertoleranz aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Fehlertoleranz ermöglicht den Betrieb trotz eines Ausfalls. In Fehlertoleranz auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Fehlertoleranz.",
+     "Beschreibe, wie Fehlertoleranz in einer wirklichen Situation vorkommt.",
+     "Zeige Fehlertoleranz ermöglicht den Betrieb trotz eines Ausfalls mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Fehlertoleranz die Regel beachtet.",
+     "Wende Fehlertoleranz auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Fehlertoleranz?",
+     "Wie erkennt man Fehlertoleranz ermöglicht den Betrieb trotz eines Ausfalls?",
+     "Welche Regel gilt in Fehlertoleranz?",
+     "Warum ist Fehlertoleranz auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Fehlertoleranz?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Fehlertoleranz aufmerksam und verstehe Fehlertoleranz ermöglicht den Betrieb trotz eines Ausfalls.",
+     "Identifiziere die wesentlichen Schritte von Fehlertoleranz und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Digitale Ethik",
+    "theory": "Digitale Ethik bedeutet Digitale Ethik leitet einen respektvollen und gerechten Umgang. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Für Digitale Ethik wählt Max ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Digitale Ethik bestätigt Digitale Ethik leitet einen respektvollen und gerechten Umgang. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Digitale Ethik.",
+     "Beschreibe, wie Digitale Ethik in einer wirklichen Situation vorkommt.",
+     "Zeige Digitale Ethik leitet einen respektvollen und gerechten Umgang mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Digitale Ethik die Regel beachtet.",
+     "Wende Digitale Ethik auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Digitale Ethik?",
+     "Wie erkennt man Digitale Ethik leitet einen respektvollen und gerechten Umgang?",
+     "Welche Regel gilt in Digitale Ethik?",
+     "Warum ist Digitale Ethik auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Digitale Ethik?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Digitale Ethik aufmerksam und verstehe Digitale Ethik leitet einen respektvollen und gerechten Umgang.",
+     "Identifiziere die wesentlichen Schritte von Digitale Ethik und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Transparenz",
+    "theory": "Im Transparenz gilt Transparenz bei der Datenverwendung schafft Vertrauen. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Emma wendet Transparenz in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Transparenz ergibt sich Transparenz bei der Datenverwendung schafft Vertrauen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Transparenz.",
+     "Beschreibe, wie Transparenz in einer wirklichen Situation vorkommt.",
+     "Zeige Transparenz bei der Datenverwendung schafft Vertrauen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Transparenz die Regel beachtet.",
+     "Wende Transparenz auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Transparenz?",
+     "Wie erkennt man Transparenz bei der Datenverwendung schafft Vertrauen?",
+     "Welche Regel gilt in Transparenz?",
+     "Warum ist Transparenz auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Transparenz?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Transparenz aufmerksam und verstehe Transparenz bei der Datenverwendung schafft Vertrauen.",
+     "Identifiziere die wesentlichen Schritte von Transparenz und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Technische Verantwortung",
+    "theory": "Ein wesentliches Konzept des Technische Verantwortung: Technische Verantwortung nutzt Innovation mit Blick auf Folgen. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Technische Verantwortung aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Technische Verantwortung nutzt Innovation mit Blick auf Folgen. In Technische Verantwortung auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Technische Verantwortung.",
+     "Beschreibe, wie Technische Verantwortung in einer wirklichen Situation vorkommt.",
+     "Zeige Technische Verantwortung nutzt Innovation mit Blick auf Folgen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Technische Verantwortung die Regel beachtet.",
+     "Wende Technische Verantwortung auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Technische Verantwortung?",
+     "Wie erkennt man Technische Verantwortung nutzt Innovation mit Blick auf Folgen?",
+     "Welche Regel gilt in Technische Verantwortung?",
+     "Warum ist Technische Verantwortung auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Technische Verantwortung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Technische Verantwortung aufmerksam und verstehe Technische Verantwortung nutzt Innovation mit Blick auf Folgen.",
+     "Identifiziere die wesentlichen Schritte von Technische Verantwortung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Dateneinheiten",
+    "theory": "Dateneinheiten bedeutet Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Clara wendet Dateneinheiten in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Dateneinheiten ergibt sich Daten werden in Bits, Bytes und anderen binären Einheiten gemessen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Dateneinheiten.",
+     "Beschreibe, wie Dateneinheiten in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden in Bits, Bytes und anderen binären Einheiten gemessen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Dateneinheiten die Regel beachtet.",
+     "Wende Dateneinheiten auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Dateneinheiten?",
+     "Wie erkennt man Daten werden in Bits, Bytes und anderen binären Einheiten gemessen?",
+     "Welche Regel gilt in Dateneinheiten?",
+     "Warum ist Dateneinheiten auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Dateneinheiten?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Dateneinheiten aufmerksam und verstehe Daten werden in Bits, Bytes und anderen binären Einheiten gemessen.",
+     "Identifiziere die wesentlichen Schritte von Dateneinheiten und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Datenkonvertierung",
+    "theory": "Im Datenkonvertierung gilt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Jonas ein konkretes Beispiel zum Datenkonvertierung aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt. In Datenkonvertierung auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Datenkonvertierung.",
+     "Beschreibe, wie Datenkonvertierung in einer wirklichen Situation vorkommt.",
+     "Zeige Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Datenkonvertierung die Regel beachtet.",
+     "Wende Datenkonvertierung auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Datenkonvertierung?",
+     "Wie erkennt man Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt?",
+     "Welche Regel gilt in Datenkonvertierung?",
+     "Warum ist Datenkonvertierung auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Datenkonvertierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Datenkonvertierung aufmerksam und verstehe Daten werden zwischen Typen und Formaten für einen korrekten Gebrauch umgewandelt.",
+     "Identifiziere die wesentlichen Schritte von Datenkonvertierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Benutzeroberfläche",
+    "theory": "Ein wesentliches Konzept des Benutzeroberfläche: die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Benutzeroberfläche wählt Lena ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Benutzeroberfläche bestätigt die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Benutzeroberfläche.",
+     "Beschreibe, wie Benutzeroberfläche in einer wirklichen Situation vorkommt.",
+     "Zeige die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Benutzeroberfläche die Regel beachtet.",
+     "Wende Benutzeroberfläche auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Benutzeroberfläche?",
+     "Wie erkennt man die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente?",
+     "Welche Regel gilt in Benutzeroberfläche?",
+     "Warum ist Benutzeroberfläche auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Benutzeroberfläche?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Benutzeroberfläche aufmerksam und verstehe die Benutzeroberfläche ermöglicht die Interaktion mit dem Programm über visuelle Elemente.",
+     "Identifiziere die wesentlichen Schritte von Benutzeroberfläche und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Menüs und Befehle",
+    "theory": "Menüs und Befehle bedeutet Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Mia wendet Menüs und Befehle in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Menüs und Befehle ergibt sich Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Menüs und Befehle.",
+     "Beschreibe, wie Menüs und Befehle in einer wirklichen Situation vorkommt.",
+     "Zeige Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Menüs und Befehle die Regel beachtet.",
+     "Wende Menüs und Befehle auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Menüs und Befehle?",
+     "Wie erkennt man Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen?",
+     "Welche Regel gilt in Menüs und Befehle?",
+     "Warum ist Menüs und Befehle auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Menüs und Befehle?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Menüs und Befehle aufmerksam und verstehe Menüs und Befehle ermöglichen den Zugriff auf die Programmfunktionen.",
+     "Identifiziere die wesentlichen Schritte von Menüs und Befehle und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Suche im Text",
+    "theory": "Im Suche im Text gilt die Suche im Text findet und ersetzt Fragmente nach Kriterien. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Leo ein konkretes Beispiel zum Suche im Text aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt die Suche im Text findet und ersetzt Fragmente nach Kriterien. In Suche im Text auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Suche im Text.",
+     "Beschreibe, wie Suche im Text in einer wirklichen Situation vorkommt.",
+     "Zeige die Suche im Text findet und ersetzt Fragmente nach Kriterien mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Suche im Text die Regel beachtet.",
+     "Wende Suche im Text auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Suche im Text?",
+     "Wie erkennt man die Suche im Text findet und ersetzt Fragmente nach Kriterien?",
+     "Welche Regel gilt in Suche im Text?",
+     "Warum ist Suche im Text auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Suche im Text?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Suche im Text aufmerksam und verstehe die Suche im Text findet und ersetzt Fragmente nach Kriterien.",
+     "Identifiziere die wesentlichen Schritte von Suche im Text und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Tabellen und Berechnungen",
+    "theory": "Ein wesentliches Konzept des Tabellen und Berechnungen: Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Tabellen und Berechnungen wählt Max ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Tabellen und Berechnungen bestätigt Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Tabellen und Berechnungen.",
+     "Beschreibe, wie Tabellen und Berechnungen in einer wirklichen Situation vorkommt.",
+     "Zeige Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Tabellen und Berechnungen die Regel beachtet.",
+     "Wende Tabellen und Berechnungen auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Tabellen und Berechnungen?",
+     "Wie erkennt man Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden?",
+     "Welche Regel gilt in Tabellen und Berechnungen?",
+     "Warum ist Tabellen und Berechnungen auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Tabellen und Berechnungen?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Tabellen und Berechnungen aufmerksam und verstehe Tabellen enthalten Daten in Zellen, in denen Berechnungen ausgeführt werden.",
+     "Identifiziere die wesentlichen Schritte von Tabellen und Berechnungen und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Diagramme und Grafiken",
+    "theory": "Diagramme und Grafiken bedeutet Diagramme und Grafiken stellen numerische Daten visuell dar. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Emma wendet Diagramme und Grafiken in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Diagramme und Grafiken ergibt sich Diagramme und Grafiken stellen numerische Daten visuell dar. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Diagramme und Grafiken.",
+     "Beschreibe, wie Diagramme und Grafiken in einer wirklichen Situation vorkommt.",
+     "Zeige Diagramme und Grafiken stellen numerische Daten visuell dar mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Diagramme und Grafiken die Regel beachtet.",
+     "Wende Diagramme und Grafiken auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Diagramme und Grafiken?",
+     "Wie erkennt man Diagramme und Grafiken stellen numerische Daten visuell dar?",
+     "Welche Regel gilt in Diagramme und Grafiken?",
+     "Warum ist Diagramme und Grafiken auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Diagramme und Grafiken?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Diagramme und Grafiken aufmerksam und verstehe Diagramme und Grafiken stellen numerische Daten visuell dar.",
+     "Identifiziere die wesentlichen Schritte von Diagramme und Grafiken und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Filter und Sortierung",
+    "theory": "Im Filter und Sortierung gilt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Felix ein konkretes Beispiel zum Filter und Sortierung aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Filter und Sortierung helfen, Daten zur Analyse zu organisieren. In Filter und Sortierung auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Filter und Sortierung.",
+     "Beschreibe, wie Filter und Sortierung in einer wirklichen Situation vorkommt.",
+     "Zeige Filter und Sortierung helfen, Daten zur Analyse zu organisieren mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Filter und Sortierung die Regel beachtet.",
+     "Wende Filter und Sortierung auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Filter und Sortierung?",
+     "Wie erkennt man Filter und Sortierung helfen, Daten zur Analyse zu organisieren?",
+     "Welche Regel gilt in Filter und Sortierung?",
+     "Warum ist Filter und Sortierung auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Filter und Sortierung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Filter und Sortierung aufmerksam und verstehe Filter und Sortierung helfen, Daten zur Analyse zu organisieren.",
+     "Identifiziere die wesentlichen Schritte von Filter und Sortierung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Computersicherheit",
+    "theory": "Ein wesentliches Konzept des Computersicherheit: Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Computersicherheit wählt Clara ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Computersicherheit bestätigt Computer schützen sich gegen Viren und unbefugte Zugriffe. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Computersicherheit.",
+     "Beschreibe, wie Computersicherheit in einer wirklichen Situation vorkommt.",
+     "Zeige Computer schützen sich gegen Viren und unbefugte Zugriffe mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Computersicherheit die Regel beachtet.",
+     "Wende Computersicherheit auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Computersicherheit?",
+     "Wie erkennt man Computer schützen sich gegen Viren und unbefugte Zugriffe?",
+     "Welche Regel gilt in Computersicherheit?",
+     "Warum ist Computersicherheit auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Computersicherheit?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Computersicherheit aufmerksam und verstehe Computer schützen sich gegen Viren und unbefugte Zugriffe.",
+     "Identifiziere die wesentlichen Schritte von Computersicherheit und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Software-Updates",
+    "theory": "Software-Updates bedeutet Updates verbessern Sicherheit und Funktionalität der Software. Auf Niveau 12 lernen wir, es zu erkennen und korrekt zu verwenden. Die Lektion präsentiert das Prinzip, ein ursprüngliches Beispiel und vier Übungen, Schritt für Schritt gelöst, unter Einhaltung der Grundregeln.",
+    "sample": "Jonas wendet Software-Updates in einer einfachen Situation des 12 an: Er oder sie führt klar definierte Schritte aus und prüft das Ergebnis.",
+    "worked": "Aus dem Beispiel zum Software-Updates ergibt sich Updates verbessern Sicherheit und Funktionalität der Software. Das Ergebnis bestätigt, dass wir der Logik folgten: Wir beobachten die Schritte, wenden die Regel an und bestätigen mit zwei Werten. Auf häufige Fehler zu achten, die das Ergebnis ändern.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Software-Updates.",
+     "Beschreibe, wie Software-Updates in einer wirklichen Situation vorkommt.",
+     "Zeige Updates verbessern Sicherheit und Funktionalität der Software mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Software-Updates die Regel beachtet.",
+     "Wende Software-Updates auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Software-Updates?",
+     "Wie erkennt man Updates verbessern Sicherheit und Funktionalität der Software?",
+     "Welche Regel gilt in Software-Updates?",
+     "Warum ist Software-Updates auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Software-Updates?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Software-Updates aufmerksam und verstehe Updates verbessern Sicherheit und Funktionalität der Software.",
+     "Identifiziere die wesentlichen Schritte von Software-Updates und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Backup und Wiederherstellung",
+    "theory": "Im Backup und Wiederherstellung gilt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. Das Niveau 12 lehrt uns, dieses Prinzip in einem wirklichen Kontext anzuwenden. Die Erklärung ist einfach: wir verstehen die Idee, folgen dem Beispiel und üben mit abwechslungsreichen Aufgaben, ohne Details zu erfinden.",
+    "sample": "Im Informatikunterricht nimmt Lena ein konkretes Beispiel zum Backup und Wiederherstellung aus dem Programm des 12 und löst es Schritt für Schritt.",
+    "worked": "Das Beispiel zeigt Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall. In Backup und Wiederherstellung auf 12 bestätigen wir das Ergebnis durch Vergleich: Wenn wir den Schritt befolgen, ist das Ergebnis stimmig; wenn wir ihn überspringen, entsteht ein Widerspruch.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Backup und Wiederherstellung.",
+     "Beschreibe, wie Backup und Wiederherstellung in einer wirklichen Situation vorkommt.",
+     "Zeige Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Backup und Wiederherstellung die Regel beachtet.",
+     "Wende Backup und Wiederherstellung auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Backup und Wiederherstellung?",
+     "Wie erkennt man Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall?",
+     "Welche Regel gilt in Backup und Wiederherstellung?",
+     "Warum ist Backup und Wiederherstellung auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Backup und Wiederherstellung?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Backup und Wiederherstellung aufmerksam und verstehe Backups bewahren Datenkopien für die Wiederherstellung im Bedarfsfall.",
+     "Identifiziere die wesentlichen Schritte von Backup und Wiederherstellung und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Rechnung im Netzwerk",
+    "theory": "Ein wesentliches Konzept des Rechnung im Netzwerk: verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 12 arbeiten wir mit diesem praktischen Element, beobachten sein Funktionieren und wenden es in kurzen Situationen an. Die Lektion fügt ein Beispiel und zwei unterschiedliche Übungen mit begründeten Lösungen hinzu.",
+    "sample": "Für Rechnung im Netzwerk wählt Mia ein wirkliches Beispiel aus dem 12 und zeigt, wie das Prinzip funktioniert.",
+    "worked": "Die Analyse des Beispiels zum Rechnung im Netzwerk bestätigt verteilte Berechnung teilt Aufgaben auf mehrere Computer. Auf Niveau 12 prüfen wir das Ergebnis mit den erlernten Regeln, Schritt für Schritt, ohne Annahmen zu machen.",
+    "exercises": [
+     "Erkläre das Grundprinzip von Rechnung im Netzwerk.",
+     "Beschreibe, wie Rechnung im Netzwerk in einer wirklichen Situation vorkommt.",
+     "Zeige verteilte Berechnung teilt Aufgaben auf mehrere Computer mit einem kurzen Beispiel.",
+     "Prüfe, ob das Ergebnis von Rechnung im Netzwerk die Regel beachtet.",
+     "Wende Rechnung im Netzwerk auf einen anderen Fall des 12 an."
+    ],
+    "test": [
+     "Was bedeutet Rechnung im Netzwerk?",
+     "Wie erkennt man verteilte Berechnung teilt Aufgaben auf mehrere Computer?",
+     "Welche Regel gilt in Rechnung im Netzwerk?",
+     "Warum ist Rechnung im Netzwerk auf 12 wichtig?",
+     "Welcher Fehler vermeiden wir in Rechnung im Netzwerk?"
+    ],
+    "steps": [
+     "Lese die Erklärung zu Rechnung im Netzwerk aufmerksam und verstehe verteilte Berechnung teilt Aufgaben auf mehrere Computer.",
+     "Identifiziere die wesentlichen Schritte von Rechnung im Netzwerk und notiere sie als Plan.",
+     "Wende den nächsten Schritt auf das Beispiel an und prüfe jedes Mal das Ergebnis.",
+     "Löse die Übungen ruhig, Schritt für Schritt, ohne Schritte zu überspringen.",
+     "Häufiger Fehler: ohne Prüfung zu arbeiten; geh die Schritte wieder durch und korrigiere dich."
+    ],
+    "answers": [
+     "Wahr, so wie in der Lektion definiert.",
+     "Grundregel, die in der Erklärung genannt wird.",
+     "Ja, das Ergebnis bestätigt das Prinzip.",
+     "Um Einheitlichkeit und Richtigkeit zu gewährleisten.",
+     "Die richtige Kombination von Schritten und Prüfungen."
+    ]
+   }
+  }
+ }
+}

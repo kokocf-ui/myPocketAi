@@ -36,12 +36,12 @@ try{
   await firstNotice.locator('button').first().click();
   await firstNotice.waitFor({state:'detached',timeout:5000});
  }
- // 1) Header Home button must be visible on the Education home screen.
- const home=page.locator('#view-module .module-actions-row > .module-home-btn');
+ // 1) Fixed-header Home (X) button must be visible on the Education home screen.
+ const home=page.locator('.app-header [data-nav-home]');
  await home.waitFor({state:'attached',timeout:10000});
- assert.equal(await home.isVisible(),true,'The header Acasă button must be visible on the Education home screen');
+ assert.equal(await home.isVisible(),true,'The fixed-header Acasă (X) button must be visible on the Education home screen');
  const homeText=await home.innerText();
- assert.ok(/Acasă/i.test(homeText),'Header Home button must read Acasă; got '+JSON.stringify(homeText));
+ assert.ok(/Acasă|✕|X/i.test(homeText)||(await home.getAttribute('aria-label'))==='Acasă','Header Home button must be the X/Acasă control; got '+JSON.stringify(homeText));
 
  // Open Mathematics.
  await click(page.locator('#view-module .education-card').filter({hasText:'Matematică'}).first());
@@ -53,7 +53,7 @@ try{
  await page.waitForTimeout(600);
 
  // Home must remain visible inside the active Mathematics screen.
- assert.equal(await home.isVisible(),true,'The header Acasă button must stay visible in the active Mathematics screen');
+ assert.equal(await home.isVisible(),true,'The fixed-header Acasă (X) button must stay visible in the active Mathematics screen');
 
  // 2) Opening "Legi și teoreme" and selecting an item must open a full study window.
  await click(page.locator('#math-theory-quick-reference'));

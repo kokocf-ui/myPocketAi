@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "3",
+ "version": "",
+ "source": "https://education.gouv.fr/file/special/2122/attachment/Annexe%20-%20Programme%20de%20sciences%20et%20technologie%20du%20cycle%203-365166.pdf",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3 (BOEN 25/06/2023) et Sciences numériques et technologie au collège et au lycée",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique",
+  "Pour apprendre",
+  "Exemple",
+  "Ce que montre l’exemple",
+  "Exercices",
+  "Test",
+  "Activités originales, réalisées selon le programme scolaire ; elles ne remplacent ni le manuel ni la leçon.",
+  "Si tu n’as pas compris : étape par étape",
+  "Réponses (vérifie après avoir terminé)"
+ ],
+ "units": [
+  {
+   "title": "Componenti dell’computer",
+   "keys": [
+    "eu-year-fr-lower-3-l01",
+    "eu-year-fr-lower-3-l02",
+    "eu-year-fr-lower-3-l03",
+    "eu-year-fr-lower-3-l04",
+    "eu-year-fr-lower-3-l05",
+    "eu-year-fr-lower-3-l06"
+   ]
+  },
+  {
+   "title": "Periferiche di input",
+   "keys": [
+    "eu-year-fr-lower-3-l07",
+    "eu-year-fr-lower-3-l08",
+    "eu-year-fr-lower-3-l09",
+    "eu-year-fr-lower-3-l10",
+    "eu-year-fr-lower-3-l11",
+    "eu-year-fr-lower-3-l12"
+   ]
+  },
+  {
+   "title": "Periferiche di output",
+   "keys": [
+    "eu-year-fr-lower-3-l13",
+    "eu-year-fr-lower-3-l14",
+    "eu-year-fr-lower-3-l15",
+    "eu-year-fr-lower-3-l16",
+    "eu-year-fr-lower-3-l17",
+    "eu-year-fr-lower-3-l18"
+   ]
+  },
+  {
+   "title": "Altri elementi",
+   "keys": [
+    "eu-year-fr-lower-3-l19",
+    "eu-year-fr-lower-3-l20",
+    "eu-year-fr-lower-3-l21",
+    "eu-year-fr-lower-3-l22",
+    "eu-year-fr-lower-3-l23",
+    "eu-year-fr-lower-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-3-l01": {
+   "fr": {
+    "title": "L’unita centrale",
+    "theory": "L’unita centrale signifie l’unita centrale è il corpo principale del computer. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de L’unita centrale du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre l’unita centrale è il corpo principale del computer. Dans L’unita centrale au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de L’unita centrale.",
+     "Décris comment L’unita centrale apparaît dans une situation réelle.",
+     "Démontre l’unita centrale è il corpo principale del computer avec un exemple court.",
+     "Vérifie si le résultat de L’unita centrale respecte la règle.",
+     "Applique L’unita centrale à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie L’unita centrale ?",
+     "Comment reconnaître l’unita centrale è il corpo principale del computer ?",
+     "Quelle règle applique-t-on dans L’unita centrale ?",
+     "Pourquoi L’unita centrale compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans L’unita centrale ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur L’unita centrale et comprenez l’unita centrale è il corpo principale del computer.",
+     "Identifiez les étapes essentielles de L’unita centrale et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l02": {
+   "fr": {
+    "title": "Lo schermo",
+    "theory": "Dans Lo schermo, lo schermo mostra le informazioni. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Lo schermo, Chloé choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Lo schermo confirme lo schermo mostra le informazioni. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Lo schermo.",
+     "Décris comment Lo schermo apparaît dans une situation réelle.",
+     "Démontre lo schermo mostra le informazioni avec un exemple court.",
+     "Vérifie si le résultat de Lo schermo respecte la règle.",
+     "Applique Lo schermo à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Lo schermo ?",
+     "Comment reconnaître lo schermo mostra le informazioni ?",
+     "Quelle règle applique-t-on dans Lo schermo ?",
+     "Pourquoi Lo schermo compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Lo schermo ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Lo schermo et comprenez lo schermo mostra le informazioni.",
+     "Identifiez les étapes essentielles de Lo schermo et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l03": {
+   "fr": {
+    "title": "La tastiera",
+    "theory": "Un concept essentiel de La tastiera: la tastiera è il modo per scrivere. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Nadia applique La tastiera dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La tastiera, la tastiera è il modo per scrivere. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La tastiera.",
+     "Décris comment La tastiera apparaît dans une situation réelle.",
+     "Démontre la tastiera è il modo per scrivere avec un exemple court.",
+     "Vérifie si le résultat de La tastiera respecte la règle.",
+     "Applique La tastiera à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie La tastiera ?",
+     "Comment reconnaître la tastiera è il modo per scrivere ?",
+     "Quelle règle applique-t-on dans La tastiera ?",
+     "Pourquoi La tastiera compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans La tastiera ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La tastiera et comprenez la tastiera è il modo per scrivere.",
+     "Identifiez les étapes essentielles de La tastiera et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l04": {
+   "fr": {
+    "title": "Il mouse",
+    "theory": "Il mouse signifie il mouse è il modo per indicare. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Il mouse du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre il mouse è il modo per indicare. Dans Il mouse au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Il mouse.",
+     "Décris comment Il mouse apparaît dans une situation réelle.",
+     "Démontre il mouse è il modo per indicare avec un exemple court.",
+     "Vérifie si le résultat de Il mouse respecte la règle.",
+     "Applique Il mouse à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Il mouse ?",
+     "Comment reconnaître il mouse è il modo per indicare ?",
+     "Quelle règle applique-t-on dans Il mouse ?",
+     "Pourquoi Il mouse compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Il mouse ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Il mouse et comprenez il mouse è il modo per indicare.",
+     "Identifiez les étapes essentielles de Il mouse et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l05": {
+   "fr": {
+    "title": "La fonte di alimentazione",
+    "theory": "Dans La fonte di alimentazione, la fonte fornisce energia. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour La fonte di alimentazione, Inès choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de La fonte di alimentazione confirme la fonte fornisce energia. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de La fonte di alimentazione.",
+     "Décris comment La fonte di alimentazione apparaît dans une situation réelle.",
+     "Démontre la fonte fornisce energia avec un exemple court.",
+     "Vérifie si le résultat de La fonte di alimentazione respecte la règle.",
+     "Applique La fonte di alimentazione à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie La fonte di alimentazione ?",
+     "Comment reconnaître la fonte fornisce energia ?",
+     "Quelle règle applique-t-on dans La fonte di alimentazione ?",
+     "Pourquoi La fonte di alimentazione compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans La fonte di alimentazione ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La fonte di alimentazione et comprenez la fonte fornisce energia.",
+     "Identifiez les étapes essentielles de La fonte di alimentazione et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l06": {
+   "fr": {
+    "title": "I componenti principali",
+    "theory": "Un concept essentiel de I componenti principali: si identificano i componenti principali. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Hugo applique I componenti principali dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de I componenti principali, si identificano i componenti principali. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de I componenti principali.",
+     "Décris comment I componenti principali apparaît dans une situation réelle.",
+     "Démontre si identificano i componenti principali avec un exemple court.",
+     "Vérifie si le résultat de I componenti principali respecte la règle.",
+     "Applique I componenti principali à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie I componenti principali ?",
+     "Comment reconnaître si identificano i componenti principali ?",
+     "Quelle règle applique-t-on dans I componenti principali ?",
+     "Pourquoi I componenti principali compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans I componenti principali ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur I componenti principali et comprenez si identificano i componenti principali.",
+     "Identifiez les étapes essentielles de I componenti principali et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l07": {
+   "fr": {
+    "title": "La tastiera",
+    "theory": "La tastiera signifie la tastiera invia il testo. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour La tastiera, Jade choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de La tastiera confirme la tastiera invia il testo. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de La tastiera.",
+     "Décris comment La tastiera apparaît dans une situation réelle.",
+     "Démontre la tastiera invia il testo avec un exemple court.",
+     "Vérifie si le résultat de La tastiera respecte la règle.",
+     "Applique La tastiera à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie La tastiera ?",
+     "Comment reconnaître la tastiera invia il testo ?",
+     "Quelle règle applique-t-on dans La tastiera ?",
+     "Pourquoi La tastiera compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans La tastiera ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La tastiera et comprenez la tastiera invia il testo.",
+     "Identifiez les étapes essentielles de La tastiera et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l08": {
+   "fr": {
+    "title": "Il mouse",
+    "theory": "Dans Il mouse, il mouse invia i clic e i movimenti. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Léa applique Il mouse dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Il mouse, il mouse invia i clic e i movimenti. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Il mouse.",
+     "Décris comment Il mouse apparaît dans une situation réelle.",
+     "Démontre il mouse invia i clic e i movimenti avec un exemple court.",
+     "Vérifie si le résultat de Il mouse respecte la règle.",
+     "Applique Il mouse à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Il mouse ?",
+     "Comment reconnaître il mouse invia i clic e i movimenti ?",
+     "Quelle règle applique-t-on dans Il mouse ?",
+     "Pourquoi Il mouse compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Il mouse ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Il mouse et comprenez il mouse invia i clic e i movimenti.",
+     "Identifiez les étapes essentielles de Il mouse et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l09": {
+   "fr": {
+    "title": "Il scanner",
+    "theory": "Un concept essentiel de Il scanner: il scanner acquisisce immagini su carta. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Il scanner du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre il scanner acquisisce immagini su carta. Dans Il scanner au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Il scanner.",
+     "Décris comment Il scanner apparaît dans une situation réelle.",
+     "Démontre il scanner acquisisce immagini su carta avec un exemple court.",
+     "Vérifie si le résultat de Il scanner respecte la règle.",
+     "Applique Il scanner à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Il scanner ?",
+     "Comment reconnaître il scanner acquisisce immagini su carta ?",
+     "Quelle règle applique-t-on dans Il scanner ?",
+     "Pourquoi Il scanner compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Il scanner ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Il scanner et comprenez il scanner acquisisce immagini su carta.",
+     "Identifiez les étapes essentielles de Il scanner et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l10": {
+   "fr": {
+    "title": "Il microfono",
+    "theory": "Il microfono signifie il microfono acquisisce la voce. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Il microfono, Chloé choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Il microfono confirme il microfono acquisisce la voce. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Il microfono.",
+     "Décris comment Il microfono apparaît dans une situation réelle.",
+     "Démontre il microfono acquisisce la voce avec un exemple court.",
+     "Vérifie si le résultat de Il microfono respecte la règle.",
+     "Applique Il microfono à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Il microfono ?",
+     "Comment reconnaître il microfono acquisisce la voce ?",
+     "Quelle règle applique-t-on dans Il microfono ?",
+     "Pourquoi Il microfono compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Il microfono ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Il microfono et comprenez il microfono acquisisce la voce.",
+     "Identifiez les étapes essentielles de Il microfono et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l11": {
+   "fr": {
+    "title": "La webcam",
+    "theory": "Dans La webcam, la webcam acquisisce l’immagine. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Nadia applique La webcam dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La webcam, la webcam acquisisce l’immagine. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La webcam.",
+     "Décris comment La webcam apparaît dans une situation réelle.",
+     "Démontre la webcam acquisisce l’immagine avec un exemple court.",
+     "Vérifie si le résultat de La webcam respecte la règle.",
+     "Applique La webcam à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie La webcam ?",
+     "Comment reconnaître la webcam acquisisce l’immagine ?",
+     "Quelle règle applique-t-on dans La webcam ?",
+     "Pourquoi La webcam compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans La webcam ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La webcam et comprenez la webcam acquisisce l’immagine.",
+     "Identifiez les étapes essentielles de La webcam et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l12": {
+   "fr": {
+    "title": "Le periferiche di input",
+    "theory": "Un concept essentiel de Le periferiche di input: acquisiscono informazioni per il computer. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Le periferiche di input du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre acquisiscono informazioni per il computer. Dans Le periferiche di input au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Le periferiche di input.",
+     "Décris comment Le periferiche di input apparaît dans une situation réelle.",
+     "Démontre acquisiscono informazioni per il computer avec un exemple court.",
+     "Vérifie si le résultat de Le periferiche di input respecte la règle.",
+     "Applique Le periferiche di input à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Le periferiche di input ?",
+     "Comment reconnaître acquisiscono informazioni per il computer ?",
+     "Quelle règle applique-t-on dans Le periferiche di input ?",
+     "Pourquoi Le periferiche di input compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Le periferiche di input ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le periferiche di input et comprenez acquisiscono informazioni per il computer.",
+     "Identifiez les étapes essentielles de Le periferiche di input et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l13": {
+   "fr": {
+    "title": "Lo schermo",
+    "theory": "Lo schermo signifie lo schermo mostra i risultati. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Inès applique Lo schermo dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Lo schermo, lo schermo mostra i risultati. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Lo schermo.",
+     "Décris comment Lo schermo apparaît dans une situation réelle.",
+     "Démontre lo schermo mostra i risultati avec un exemple court.",
+     "Vérifie si le résultat de Lo schermo respecte la règle.",
+     "Applique Lo schermo à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Lo schermo ?",
+     "Comment reconnaître lo schermo mostra i risultati ?",
+     "Quelle règle applique-t-on dans Lo schermo ?",
+     "Pourquoi Lo schermo compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Lo schermo ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Lo schermo et comprenez lo schermo mostra i risultati.",
+     "Identifiez les étapes essentielles de Lo schermo et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l14": {
+   "fr": {
+    "title": "La stampante",
+    "theory": "Dans La stampante, la stampante riproduce su carta. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de La stampante du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre la stampante riproduce su carta. Dans La stampante au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de La stampante.",
+     "Décris comment La stampante apparaît dans une situation réelle.",
+     "Démontre la stampante riproduce su carta avec un exemple court.",
+     "Vérifie si le résultat de La stampante respecte la règle.",
+     "Applique La stampante à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie La stampante ?",
+     "Comment reconnaître la stampante riproduce su carta ?",
+     "Quelle règle applique-t-on dans La stampante ?",
+     "Pourquoi La stampante compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans La stampante ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La stampante et comprenez la stampante riproduce su carta.",
+     "Identifiez les étapes essentielles de La stampante et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l15": {
+   "fr": {
+    "title": "Gli altoparlanti",
+    "theory": "Un concept essentiel de Gli altoparlanti: diffondono il suono. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Gli altoparlanti, Jade choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Gli altoparlanti confirme diffondono il suono. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Gli altoparlanti.",
+     "Décris comment Gli altoparlanti apparaît dans une situation réelle.",
+     "Démontre diffondono il suono avec un exemple court.",
+     "Vérifie si le résultat de Gli altoparlanti respecte la règle.",
+     "Applique Gli altoparlanti à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Gli altoparlanti ?",
+     "Comment reconnaître diffondono il suono ?",
+     "Quelle règle applique-t-on dans Gli altoparlanti ?",
+     "Pourquoi Gli altoparlanti compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Gli altoparlanti ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Gli altoparlanti et comprenez diffondono il suono.",
+     "Identifiez les étapes essentielles de Gli altoparlanti et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l16": {
+   "fr": {
+    "title": "Le cuffie",
+    "theory": "Le cuffie signifie permettono l’ascolto. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Léa applique Le cuffie dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Le cuffie, permettono l’ascolto. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Le cuffie.",
+     "Décris comment Le cuffie apparaît dans une situation réelle.",
+     "Démontre permettono l’ascolto avec un exemple court.",
+     "Vérifie si le résultat de Le cuffie respecte la règle.",
+     "Applique Le cuffie à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Le cuffie ?",
+     "Comment reconnaître permettono l’ascolto ?",
+     "Quelle règle applique-t-on dans Le cuffie ?",
+     "Pourquoi Le cuffie compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Le cuffie ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le cuffie et comprenez permettono l’ascolto.",
+     "Identifiez les étapes essentielles de Le cuffie et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l17": {
+   "fr": {
+    "title": "Il plotter",
+    "theory": "Dans Il plotter, stampa disegni grandi. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Il plotter du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre stampa disegni grandi. Dans Il plotter au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Il plotter.",
+     "Décris comment Il plotter apparaît dans une situation réelle.",
+     "Démontre stampa disegni grandi avec un exemple court.",
+     "Vérifie si le résultat de Il plotter respecte la règle.",
+     "Applique Il plotter à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Il plotter ?",
+     "Comment reconnaître stampa disegni grandi ?",
+     "Quelle règle applique-t-on dans Il plotter ?",
+     "Pourquoi Il plotter compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Il plotter ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Il plotter et comprenez stampa disegni grandi.",
+     "Identifiez les étapes essentielles de Il plotter et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l18": {
+   "fr": {
+    "title": "Le periferiche di output",
+    "theory": "Un concept essentiel de Le periferiche di output: presentano i risultati del computer. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Le periferiche di output, Chloé choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Le periferiche di output confirme presentano i risultati del computer. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Le periferiche di output.",
+     "Décris comment Le periferiche di output apparaît dans une situation réelle.",
+     "Démontre presentano i risultati del computer avec un exemple court.",
+     "Vérifie si le résultat de Le periferiche di output respecte la règle.",
+     "Applique Le periferiche di output à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Le periferiche di output ?",
+     "Comment reconnaître presentano i risultati del computer ?",
+     "Quelle règle applique-t-on dans Le periferiche di output ?",
+     "Pourquoi Le periferiche di output compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Le periferiche di output ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le periferiche di output et comprenez presentano i risultati del computer.",
+     "Identifiez les étapes essentielles de Le periferiche di output et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l19": {
+   "fr": {
+    "title": "I cavi",
+    "theory": "I cavi signifie i cavi collegano i dispositivi. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Nadia prend un exemple concret de I cavi du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre i cavi collegano i dispositivi. Dans I cavi au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de I cavi.",
+     "Décris comment I cavi apparaît dans une situation réelle.",
+     "Démontre i cavi collegano i dispositivi avec un exemple court.",
+     "Vérifie si le résultat de I cavi respecte la règle.",
+     "Applique I cavi à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie I cavi ?",
+     "Comment reconnaître i cavi collegano i dispositivi ?",
+     "Quelle règle applique-t-on dans I cavi ?",
+     "Pourquoi I cavi compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans I cavi ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur I cavi et comprenez i cavi collegano i dispositivi.",
+     "Identifiez les étapes essentielles de I cavi et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l20": {
+   "fr": {
+    "title": "Le porte",
+    "theory": "Dans Le porte, le porte accolgono le connessioni. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Le porte, Lucas choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Le porte confirme le porte accolgono le connessioni. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Le porte.",
+     "Décris comment Le porte apparaît dans une situation réelle.",
+     "Démontre le porte accolgono le connessioni avec un exemple court.",
+     "Vérifie si le résultat de Le porte respecte la règle.",
+     "Applique Le porte à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Le porte ?",
+     "Comment reconnaître le porte accolgono le connessioni ?",
+     "Quelle règle applique-t-on dans Le porte ?",
+     "Pourquoi Le porte compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Le porte ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le porte et comprenez le porte accolgono le connessioni.",
+     "Identifiez les étapes essentielles de Le porte et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l21": {
+   "fr": {
+    "title": "La memoria",
+    "theory": "Un concept essentiel de La memoria: la memoria conserva i dati temporanei. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Inès applique La memoria dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de La memoria, la memoria conserva i dati temporanei. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de La memoria.",
+     "Décris comment La memoria apparaît dans une situation réelle.",
+     "Démontre la memoria conserva i dati temporanei avec un exemple court.",
+     "Vérifie si le résultat de La memoria respecte la règle.",
+     "Applique La memoria à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie La memoria ?",
+     "Comment reconnaître la memoria conserva i dati temporanei ?",
+     "Quelle règle applique-t-on dans La memoria ?",
+     "Pourquoi La memoria compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans La memoria ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur La memoria et comprenez la memoria conserva i dati temporanei.",
+     "Identifiez les étapes essentielles de La memoria et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l22": {
+   "fr": {
+    "title": "Il disco fisso",
+    "theory": "Il disco fisso signifie il disco fisso conserva i file. Au niveau 3, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de Il disco fisso du programme de 3 et le résout pas à pas.",
+    "worked": "L’exemple montre il disco fisso conserva i file. Dans Il disco fisso au 3, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Il disco fisso.",
+     "Décris comment Il disco fisso apparaît dans une situation réelle.",
+     "Démontre il disco fisso conserva i file avec un exemple court.",
+     "Vérifie si le résultat de Il disco fisso respecte la règle.",
+     "Applique Il disco fisso à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Il disco fisso ?",
+     "Comment reconnaître il disco fisso conserva i file ?",
+     "Quelle règle applique-t-on dans Il disco fisso ?",
+     "Pourquoi Il disco fisso compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Il disco fisso ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Il disco fisso et comprenez il disco fisso conserva i file.",
+     "Identifiez les étapes essentielles de Il disco fisso et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l23": {
+   "fr": {
+    "title": "Le periferiche",
+    "theory": "Dans Le periferiche, le periferiche sono collegate al computer. Le niveau 3 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Le periferiche, Jade choisit un exemple réel du 3 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Le periferiche confirme le periferiche sono collegate al computer. Au niveau 3, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Le periferiche.",
+     "Décris comment Le periferiche apparaît dans une situation réelle.",
+     "Démontre le periferiche sono collegate al computer avec un exemple court.",
+     "Vérifie si le résultat de Le periferiche respecte la règle.",
+     "Applique Le periferiche à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Le periferiche ?",
+     "Comment reconnaître le periferiche sono collegate al computer ?",
+     "Quelle règle applique-t-on dans Le periferiche ?",
+     "Pourquoi Le periferiche compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Le periferiche ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Le periferiche et comprenez le periferiche sono collegate al computer.",
+     "Identifiez les étapes essentielles de Le periferiche et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-3-l24": {
+   "fr": {
+    "title": "Identificare gli elementi",
+    "theory": "Un concept essentiel de Identificare gli elementi: si identificano gli elementi e le funzioni. Au niveau 3, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Léa applique Identificare gli elementi dans une situation simple du 3 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Identificare gli elementi, si identificano gli elementi e le funzioni. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Identificare gli elementi.",
+     "Décris comment Identificare gli elementi apparaît dans une situation réelle.",
+     "Démontre si identificano gli elementi e le funzioni avec un exemple court.",
+     "Vérifie si le résultat de Identificare gli elementi respecte la règle.",
+     "Applique Identificare gli elementi à un autre cas du 3."
+    ],
+    "test": [
+     "Que signifie Identificare gli elementi ?",
+     "Comment reconnaître si identificano gli elementi e le funzioni ?",
+     "Quelle règle applique-t-on dans Identificare gli elementi ?",
+     "Pourquoi Identificare gli elementi compte-t-il au 3 ?",
+     "Quelle erreur évitons-nous dans Identificare gli elementi ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Identificare gli elementi et comprenez si identificano gli elementi e le funzioni.",
+     "Identifiez les étapes essentielles de Identificare gli elementi et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  }
+ }
+}

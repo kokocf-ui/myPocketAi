@@ -37,7 +37,16 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
  // Computing (Informatics): RO from grade 5 (Informatică și TIC); high school has
  // two national tracks per year: mate-info intensive Informatics (9..12) and
  // TIC for the other profiles (tic-9..tic-12); university = Licență I–III.
- computing:{'RO':{lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ // MD: Informatică obligatorie din cl. VII (MECC 906/2019); FR: cycle 3/collège
+ // și lycée (SNT/NSI); IT: DM 221/2025 (nuclei di tecnologia, liceo); DE:
+ // Hessen Wahlunterricht Sek I (Jg 7) și Oberstufe; PL: Informatika de la
+ // kl. IV SP (Dz.U. 2024 poz.1019).
+ computing:{'RO':{lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  'MD':{lower:['7','8','9'],medium:['10','11','12']},
+  'FR':{beginner:['CM1','CM2'],lower:['6','5','4','3'],medium:['2nde','1re','terminale']},
+  'IT':{beginner:['1','2','3','4','5'],lower:['6','7','8'],medium:['1o','2o','3o']},
+  'DE':{lower:['7','8','9'],medium:['10','11','12','13']},
+  'PL':{beginner:['4','5','6'],lower:['7','8'],medium:['1l','2l','3l']}},
  // Mathematics: RO primary 1-4, high school 9-12 (mathematics-informatics;
  // 9-SCI keeps its own course), university Licență I-III (selector years
  // 1..3 are mapped to uni-ba-1..3 by math_national_packs.mjs). Gimnaziu 5-8

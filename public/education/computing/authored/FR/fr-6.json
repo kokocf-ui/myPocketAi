@@ -1,0 +1,934 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "6",
+ "version": "",
+ "source": "https://education.gouv.fr/file/special/2122/attachment/Annexe%20-%20Programme%20de%20sciences%20et%20technologie%20du%20cycle%203-365166.pdf",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3 (BOEN 25/06/2023) et Sciences numériques et technologie au collège et au lycée",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique",
+  "Pour apprendre",
+  "Exemple",
+  "Ce que montre l’exemple",
+  "Exercices",
+  "Test",
+  "Activités originales, réalisées selon le programme scolaire ; elles ne remplacent ni le manuel ni la leçon.",
+  "Si tu n’as pas compris : étape par étape",
+  "Réponses (vérifie après avoir terminé)"
+ ],
+ "units": [
+  {
+   "title": "Części komputera",
+   "keys": [
+    "eu-year-fr-lower-6-l01",
+    "eu-year-fr-lower-6-l02",
+    "eu-year-fr-lower-6-l03",
+    "eu-year-fr-lower-6-l04",
+    "eu-year-fr-lower-6-l05",
+    "eu-year-fr-lower-6-l06"
+   ]
+  },
+  {
+   "title": "Urządzenia wejściowe",
+   "keys": [
+    "eu-year-fr-lower-6-l07",
+    "eu-year-fr-lower-6-l08",
+    "eu-year-fr-lower-6-l09",
+    "eu-year-fr-lower-6-l10",
+    "eu-year-fr-lower-6-l11",
+    "eu-year-fr-lower-6-l12"
+   ]
+  },
+  {
+   "title": "Urządzenia wyjściowe",
+   "keys": [
+    "eu-year-fr-lower-6-l13",
+    "eu-year-fr-lower-6-l14",
+    "eu-year-fr-lower-6-l15",
+    "eu-year-fr-lower-6-l16",
+    "eu-year-fr-lower-6-l17",
+    "eu-year-fr-lower-6-l18"
+   ]
+  },
+  {
+   "title": "Inne elementy",
+   "keys": [
+    "eu-year-fr-lower-6-l19",
+    "eu-year-fr-lower-6-l20",
+    "eu-year-fr-lower-6-l21",
+    "eu-year-fr-lower-6-l22",
+    "eu-year-fr-lower-6-l23",
+    "eu-year-fr-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-6-l01": {
+   "fr": {
+    "title": "Jednostka centralna",
+    "theory": "Jednostka centralna signifie jednostka centralna to główna część komputera. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Jednostka centralna du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre jednostka centralna to główna część komputera. Dans Jednostka centralna au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Jednostka centralna.",
+     "Décris comment Jednostka centralna apparaît dans une situation réelle.",
+     "Démontre jednostka centralna to główna część komputera avec un exemple court.",
+     "Vérifie si le résultat de Jednostka centralna respecte la règle.",
+     "Applique Jednostka centralna à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Jednostka centralna ?",
+     "Comment reconnaître jednostka centralna to główna część komputera ?",
+     "Quelle règle applique-t-on dans Jednostka centralna ?",
+     "Pourquoi Jednostka centralna compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Jednostka centralna ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Jednostka centralna et comprenez jednostka centralna to główna część komputera.",
+     "Identifiez les étapes essentielles de Jednostka centralna et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l02": {
+   "fr": {
+    "title": "Ekran",
+    "theory": "Dans Ekran, ekran pokazuje informacje. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Ekran, Chloé choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Ekran confirme ekran pokazuje informacje. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Ekran.",
+     "Décris comment Ekran apparaît dans une situation réelle.",
+     "Démontre ekran pokazuje informacje avec un exemple court.",
+     "Vérifie si le résultat de Ekran respecte la règle.",
+     "Applique Ekran à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Ekran ?",
+     "Comment reconnaître ekran pokazuje informacje ?",
+     "Quelle règle applique-t-on dans Ekran ?",
+     "Pourquoi Ekran compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Ekran ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Ekran et comprenez ekran pokazuje informacje.",
+     "Identifiez les étapes essentielles de Ekran et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l03": {
+   "fr": {
+    "title": "Klawiatura",
+    "theory": "Un concept essentiel de Klawiatura: klawiatura służy do wpisywania. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Nadia applique Klawiatura dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Klawiatura, klawiatura służy do wpisywania. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Klawiatura.",
+     "Décris comment Klawiatura apparaît dans une situation réelle.",
+     "Démontre klawiatura służy do wpisywania avec un exemple court.",
+     "Vérifie si le résultat de Klawiatura respecte la règle.",
+     "Applique Klawiatura à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Klawiatura ?",
+     "Comment reconnaître klawiatura służy do wpisywania ?",
+     "Quelle règle applique-t-on dans Klawiatura ?",
+     "Pourquoi Klawiatura compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Klawiatura ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Klawiatura et comprenez klawiatura służy do wpisywania.",
+     "Identifiez les étapes essentielles de Klawiatura et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l04": {
+   "fr": {
+    "title": "Mysz",
+    "theory": "Mysz signifie mysz służy do wskazywania. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Mysz du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre mysz służy do wskazywania. Dans Mysz au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Mysz.",
+     "Décris comment Mysz apparaît dans une situation réelle.",
+     "Démontre mysz służy do wskazywania avec un exemple court.",
+     "Vérifie si le résultat de Mysz respecte la règle.",
+     "Applique Mysz à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Mysz ?",
+     "Comment reconnaître mysz służy do wskazywania ?",
+     "Quelle règle applique-t-on dans Mysz ?",
+     "Pourquoi Mysz compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Mysz ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mysz et comprenez mysz służy do wskazywania.",
+     "Identifiez les étapes essentielles de Mysz et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l05": {
+   "fr": {
+    "title": "Źródło zasilania",
+    "theory": "Dans Źródło zasilania, źródło zasilania dostarcza energię. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Źródło zasilania, Inès choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Źródło zasilania confirme źródło zasilania dostarcza energię. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Źródło zasilania.",
+     "Décris comment Źródło zasilania apparaît dans une situation réelle.",
+     "Démontre źródło zasilania dostarcza energię avec un exemple court.",
+     "Vérifie si le résultat de Źródło zasilania respecte la règle.",
+     "Applique Źródło zasilania à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Źródło zasilania ?",
+     "Comment reconnaître źródło zasilania dostarcza energię ?",
+     "Quelle règle applique-t-on dans Źródło zasilania ?",
+     "Pourquoi Źródło zasilania compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Źródło zasilania ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Źródło zasilania et comprenez źródło zasilania dostarcza energię.",
+     "Identifiez les étapes essentielles de Źródło zasilania et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l06": {
+   "fr": {
+    "title": "Główne części",
+    "theory": "Un concept essentiel de Główne części: rozpoznajemy główne części komputera. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Hugo applique Główne części dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Główne części, rozpoznajemy główne części komputera. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Główne części.",
+     "Décris comment Główne części apparaît dans une situation réelle.",
+     "Démontre rozpoznajemy główne części komputera avec un exemple court.",
+     "Vérifie si le résultat de Główne części respecte la règle.",
+     "Applique Główne części à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Główne części ?",
+     "Comment reconnaître rozpoznajemy główne części komputera ?",
+     "Quelle règle applique-t-on dans Główne części ?",
+     "Pourquoi Główne części compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Główne części ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Główne części et comprenez rozpoznajemy główne części komputera.",
+     "Identifiez les étapes essentielles de Główne części et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l07": {
+   "fr": {
+    "title": "Klawiatura",
+    "theory": "Klawiatura signifie klawiatura przesyła tekst. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Klawiatura, Jade choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Klawiatura confirme klawiatura przesyła tekst. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Klawiatura.",
+     "Décris comment Klawiatura apparaît dans une situation réelle.",
+     "Démontre klawiatura przesyła tekst avec un exemple court.",
+     "Vérifie si le résultat de Klawiatura respecte la règle.",
+     "Applique Klawiatura à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Klawiatura ?",
+     "Comment reconnaître klawiatura przesyła tekst ?",
+     "Quelle règle applique-t-on dans Klawiatura ?",
+     "Pourquoi Klawiatura compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Klawiatura ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Klawiatura et comprenez klawiatura przesyła tekst.",
+     "Identifiez les étapes essentielles de Klawiatura et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l08": {
+   "fr": {
+    "title": "Mysz",
+    "theory": "Dans Mysz, mysz przesyła kliknięcia i ruchy. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Léa applique Mysz dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Mysz, mysz przesyła kliknięcia i ruchy. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Mysz.",
+     "Décris comment Mysz apparaît dans une situation réelle.",
+     "Démontre mysz przesyła kliknięcia i ruchy avec un exemple court.",
+     "Vérifie si le résultat de Mysz respecte la règle.",
+     "Applique Mysz à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Mysz ?",
+     "Comment reconnaître mysz przesyła kliknięcia i ruchy ?",
+     "Quelle règle applique-t-on dans Mysz ?",
+     "Pourquoi Mysz compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Mysz ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mysz et comprenez mysz przesyła kliknięcia i ruchy.",
+     "Identifiez les étapes essentielles de Mysz et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l09": {
+   "fr": {
+    "title": "Skaner",
+    "theory": "Un concept essentiel de Skaner: skaner odbiera obrazy papierowe. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Skaner du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre skaner odbiera obrazy papierowe. Dans Skaner au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Skaner.",
+     "Décris comment Skaner apparaît dans une situation réelle.",
+     "Démontre skaner odbiera obrazy papierowe avec un exemple court.",
+     "Vérifie si le résultat de Skaner respecte la règle.",
+     "Applique Skaner à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Skaner ?",
+     "Comment reconnaître skaner odbiera obrazy papierowe ?",
+     "Quelle règle applique-t-on dans Skaner ?",
+     "Pourquoi Skaner compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Skaner ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Skaner et comprenez skaner odbiera obrazy papierowe.",
+     "Identifiez les étapes essentielles de Skaner et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l10": {
+   "fr": {
+    "title": "Mikrofon",
+    "theory": "Mikrofon signifie mikrofon odbiera głos. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Pour Mikrofon, Chloé choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Mikrofon confirme mikrofon odbiera głos. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Mikrofon.",
+     "Décris comment Mikrofon apparaît dans une situation réelle.",
+     "Démontre mikrofon odbiera głos avec un exemple court.",
+     "Vérifie si le résultat de Mikrofon respecte la règle.",
+     "Applique Mikrofon à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Mikrofon ?",
+     "Comment reconnaître mikrofon odbiera głos ?",
+     "Quelle règle applique-t-on dans Mikrofon ?",
+     "Pourquoi Mikrofon compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Mikrofon ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Mikrofon et comprenez mikrofon odbiera głos.",
+     "Identifiez les étapes essentielles de Mikrofon et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l11": {
+   "fr": {
+    "title": "Kamera",
+    "theory": "Dans Kamera, kamera odbiera obraz. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Nadia applique Kamera dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Kamera, kamera odbiera obraz. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Kamera.",
+     "Décris comment Kamera apparaît dans une situation réelle.",
+     "Démontre kamera odbiera obraz avec un exemple court.",
+     "Vérifie si le résultat de Kamera respecte la règle.",
+     "Applique Kamera à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Kamera ?",
+     "Comment reconnaître kamera odbiera obraz ?",
+     "Quelle règle applique-t-on dans Kamera ?",
+     "Pourquoi Kamera compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Kamera ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Kamera et comprenez kamera odbiera obraz.",
+     "Identifiez les étapes essentielles de Kamera et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l12": {
+   "fr": {
+    "title": "Urządzenia wejściowe",
+    "theory": "Un concept essentiel de Urządzenia wejściowe: odbierają informacje dla komputera. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "En cours d’informatique, Lucas prend un exemple concret de Urządzenia wejściowe du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre odbierają informacje dla komputera. Dans Urządzenia wejściowe au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Urządzenia wejściowe.",
+     "Décris comment Urządzenia wejściowe apparaît dans une situation réelle.",
+     "Démontre odbierają informacje dla komputera avec un exemple court.",
+     "Vérifie si le résultat de Urządzenia wejściowe respecte la règle.",
+     "Applique Urządzenia wejściowe à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Urządzenia wejściowe ?",
+     "Comment reconnaître odbierają informacje dla komputera ?",
+     "Quelle règle applique-t-on dans Urządzenia wejściowe ?",
+     "Pourquoi Urządzenia wejściowe compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Urządzenia wejściowe ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Urządzenia wejściowe et comprenez odbierają informacje dla komputera.",
+     "Identifiez les étapes essentielles de Urządzenia wejściowe et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l13": {
+   "fr": {
+    "title": "Ekran",
+    "theory": "Ekran signifie ekran pokazuje wyniki. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Inès applique Ekran dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Ekran, ekran pokazuje wyniki. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Ekran.",
+     "Décris comment Ekran apparaît dans une situation réelle.",
+     "Démontre ekran pokazuje wyniki avec un exemple court.",
+     "Vérifie si le résultat de Ekran respecte la règle.",
+     "Applique Ekran à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Ekran ?",
+     "Comment reconnaître ekran pokazuje wyniki ?",
+     "Quelle règle applique-t-on dans Ekran ?",
+     "Pourquoi Ekran compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Ekran ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Ekran et comprenez ekran pokazuje wyniki.",
+     "Identifiez les étapes essentielles de Ekran et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l14": {
+   "fr": {
+    "title": "Drukarka",
+    "theory": "Dans Drukarka, drukarka odtwórza na papierze. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de Drukarka du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre drukarka odtwórza na papierze. Dans Drukarka au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Drukarka.",
+     "Décris comment Drukarka apparaît dans une situation réelle.",
+     "Démontre drukarka odtwórza na papierze avec un exemple court.",
+     "Vérifie si le résultat de Drukarka respecte la règle.",
+     "Applique Drukarka à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Drukarka ?",
+     "Comment reconnaître drukarka odtwórza na papierze ?",
+     "Quelle règle applique-t-on dans Drukarka ?",
+     "Pourquoi Drukarka compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Drukarka ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Drukarka et comprenez drukarka odtwórza na papierze.",
+     "Identifiez les étapes essentielles de Drukarka et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l15": {
+   "fr": {
+    "title": "Głośniki",
+    "theory": "Un concept essentiel de Głośniki: głośniki emitują dźwięk. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Głośniki, Jade choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Głośniki confirme głośniki emitują dźwięk. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Głośniki.",
+     "Décris comment Głośniki apparaît dans une situation réelle.",
+     "Démontre głośniki emitują dźwięk avec un exemple court.",
+     "Vérifie si le résultat de Głośniki respecte la règle.",
+     "Applique Głośniki à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Głośniki ?",
+     "Comment reconnaître głośniki emitują dźwięk ?",
+     "Quelle règle applique-t-on dans Głośniki ?",
+     "Pourquoi Głośniki compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Głośniki ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Głośniki et comprenez głośniki emitują dźwięk.",
+     "Identifiez les étapes essentielles de Głośniki et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l16": {
+   "fr": {
+    "title": "Słuchawki",
+    "theory": "Słuchawki signifie słuchawki pozwalają na słuchanie. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "Léa applique Słuchawki dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Słuchawki, słuchawki pozwalają na słuchanie. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Słuchawki.",
+     "Décris comment Słuchawki apparaît dans une situation réelle.",
+     "Démontre słuchawki pozwalają na słuchanie avec un exemple court.",
+     "Vérifie si le résultat de Słuchawki respecte la règle.",
+     "Applique Słuchawki à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Słuchawki ?",
+     "Comment reconnaître słuchawki pozwalają na słuchanie ?",
+     "Quelle règle applique-t-on dans Słuchawki ?",
+     "Pourquoi Słuchawki compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Słuchawki ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Słuchawki et comprenez słuchawki pozwalają na słuchanie.",
+     "Identifiez les étapes essentielles de Słuchawki et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l17": {
+   "fr": {
+    "title": "Ploter",
+    "theory": "Dans Ploter, plotter drukuje duże wydruki. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "En cours d’informatique, Tom prend un exemple concret de Ploter du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre plotter drukuje duże wydruki. Dans Ploter au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Ploter.",
+     "Décris comment Ploter apparaît dans une situation réelle.",
+     "Démontre plotter drukuje duże wydruki avec un exemple court.",
+     "Vérifie si le résultat de Ploter respecte la règle.",
+     "Applique Ploter à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Ploter ?",
+     "Comment reconnaître plotter drukuje duże wydruki ?",
+     "Quelle règle applique-t-on dans Ploter ?",
+     "Pourquoi Ploter compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Ploter ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Ploter et comprenez plotter drukuje duże wydruki.",
+     "Identifiez les étapes essentielles de Ploter et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l18": {
+   "fr": {
+    "title": "Urządzenia wyjściowe",
+    "theory": "Un concept essentiel de Urządzenia wyjściowe: prezentują wyniki komputera. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Pour Urządzenia wyjściowe, Chloé choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Urządzenia wyjściowe confirme prezentują wyniki komputera. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Urządzenia wyjściowe.",
+     "Décris comment Urządzenia wyjściowe apparaît dans une situation réelle.",
+     "Démontre prezentują wyniki komputera avec un exemple court.",
+     "Vérifie si le résultat de Urządzenia wyjściowe respecte la règle.",
+     "Applique Urządzenia wyjściowe à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Urządzenia wyjściowe ?",
+     "Comment reconnaître prezentują wyniki komputera ?",
+     "Quelle règle applique-t-on dans Urządzenia wyjściowe ?",
+     "Pourquoi Urządzenia wyjściowe compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Urządzenia wyjściowe ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Urządzenia wyjściowe et comprenez prezentują wyniki komputera.",
+     "Identifiez les étapes essentielles de Urządzenia wyjściowe et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l19": {
+   "fr": {
+    "title": "Kable",
+    "theory": "Kable signifie kable łączą urządzenia. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Nadia prend un exemple concret de Kable du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre kable łączą urządzenia. Dans Kable au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Kable.",
+     "Décris comment Kable apparaît dans une situation réelle.",
+     "Démontre kable łączą urządzenia avec un exemple court.",
+     "Vérifie si le résultat de Kable respecte la règle.",
+     "Applique Kable à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Kable ?",
+     "Comment reconnaître kable łączą urządzenia ?",
+     "Quelle règle applique-t-on dans Kable ?",
+     "Pourquoi Kable compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Kable ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Kable et comprenez kable łączą urządzenia.",
+     "Identifiez les étapes essentielles de Kable et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l20": {
+   "fr": {
+    "title": "Porty",
+    "theory": "Dans Porty, porty przyjmują łączenia. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Porty, Lucas choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Porty confirme porty przyjmują łączenia. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Porty.",
+     "Décris comment Porty apparaît dans une situation réelle.",
+     "Démontre porty przyjmują łączenia avec un exemple court.",
+     "Vérifie si le résultat de Porty respecte la règle.",
+     "Applique Porty à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Porty ?",
+     "Comment reconnaître porty przyjmują łączenia ?",
+     "Quelle règle applique-t-on dans Porty ?",
+     "Pourquoi Porty compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Porty ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Porty et comprenez porty przyjmują łączenia.",
+     "Identifiez les étapes essentielles de Porty et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l21": {
+   "fr": {
+    "title": "Pamięć",
+    "theory": "Un concept essentiel de Pamięć: pamięć przechowuje dane tymczasowe. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Inès applique Pamięć dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Pamięć, pamięć przechowuje dane tymczasowe. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Pamięć.",
+     "Décris comment Pamięć apparaît dans une situation réelle.",
+     "Démontre pamięć przechowuje dane tymczasowe avec un exemple court.",
+     "Vérifie si le résultat de Pamięć respecte la règle.",
+     "Applique Pamięć à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Pamięć ?",
+     "Comment reconnaître pamięć przechowuje dane tymczasowe ?",
+     "Quelle règle applique-t-on dans Pamięć ?",
+     "Pourquoi Pamięć compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Pamięć ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Pamięć et comprenez pamięć przechowuje dane tymczasowe.",
+     "Identifiez les étapes essentielles de Pamięć et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l22": {
+   "fr": {
+    "title": "Dysk twardy",
+    "theory": "Dysk twardy signifie dysk twardy przechowuje pliki. Au niveau 6, nous apprenons à le reconnaître et à l’utiliser correctement. La leçon présente le principe, un exemple original et quatre exercices résolus pas à pas, en respectant les règles de base.",
+    "sample": "En cours d’informatique, Hugo prend un exemple concret de Dysk twardy du programme de 6 et le résout pas à pas.",
+    "worked": "L’exemple montre dysk twardy przechowuje pliki. Dans Dysk twardy au 6, nous confirmons le résultat par comparaison : si nous respectons l’étape, le résultat est cohérent ; si nous la sautons, une incohérence apparaît.",
+    "exercises": [
+     "Explique le principe de base de Dysk twardy.",
+     "Décris comment Dysk twardy apparaît dans une situation réelle.",
+     "Démontre dysk twardy przechowuje pliki avec un exemple court.",
+     "Vérifie si le résultat de Dysk twardy respecte la règle.",
+     "Applique Dysk twardy à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Dysk twardy ?",
+     "Comment reconnaître dysk twardy przechowuje pliki ?",
+     "Quelle règle applique-t-on dans Dysk twardy ?",
+     "Pourquoi Dysk twardy compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Dysk twardy ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Dysk twardy et comprenez dysk twardy przechowuje pliki.",
+     "Identifiez les étapes essentielles de Dysk twardy et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l23": {
+   "fr": {
+    "title": "Peryferia",
+    "theory": "Dans Peryferia, peryferia jest podłączone. Le niveau 6 nous apprend à appliquer ce principe dans un contexte réel. L’explication est simple : nous comprenons l’idée, suivons l’exemple et pratiquons avec des exercices variés, sans inventer de détails.",
+    "sample": "Pour Peryferia, Jade choisit un exemple réel du 6 et montre comment le principe fonctionne.",
+    "worked": "L’analyse de l’exemple de Peryferia confirme peryferia jest podłączone. Au niveau 6, nous vérifions le résultat à l’aide des règles apprises, pas à pas, sans faire de suppositions.",
+    "exercises": [
+     "Explique le principe de base de Peryferia.",
+     "Décris comment Peryferia apparaît dans une situation réelle.",
+     "Démontre peryferia jest podłączone avec un exemple court.",
+     "Vérifie si le résultat de Peryferia respecte la règle.",
+     "Applique Peryferia à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Peryferia ?",
+     "Comment reconnaître peryferia jest podłączone ?",
+     "Quelle règle applique-t-on dans Peryferia ?",
+     "Pourquoi Peryferia compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Peryferia ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Peryferia et comprenez peryferia jest podłączone.",
+     "Identifiez les étapes essentielles de Peryferia et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  },
+  "eu-year-fr-lower-6-l24": {
+   "fr": {
+    "title": "Identyfikacja elementów",
+    "theory": "Un concept essentiel de Identyfikacja elementów: identyfikujemy elementy i funkcje. Au niveau 6, nous travaillons cet élément pratique, nous observons son fonctionnement et nous l’appliquons dans des situations courtes. La leçon ajoute un exemple et deux exercices distincts, avec des corrections motivées.",
+    "sample": "Léa applique Identyfikacja elementów dans une situation simple du 6 : il effectue des étapes clairement définies et vérifie le résultat.",
+    "worked": "D’après l’exemple de Identyfikacja elementów, identyfikujemy elementy i funkcje. Le résultat confirme que nous avons suivi la logique : nous observons les étapes, appliquons la règle et confirmons avec deux valeurs. Attention aux erreurs fréquentes, qui changent le résultat.",
+    "exercises": [
+     "Explique le principe de base de Identyfikacja elementów.",
+     "Décris comment Identyfikacja elementów apparaît dans une situation réelle.",
+     "Démontre identyfikujemy elementy i funkcje avec un exemple court.",
+     "Vérifie si le résultat de Identyfikacja elementów respecte la règle.",
+     "Applique Identyfikacja elementów à un autre cas du 6."
+    ],
+    "test": [
+     "Que signifie Identyfikacja elementów ?",
+     "Comment reconnaître identyfikujemy elementy i funkcje ?",
+     "Quelle règle applique-t-on dans Identyfikacja elementów ?",
+     "Pourquoi Identyfikacja elementów compte-t-il au 6 ?",
+     "Quelle erreur évitons-nous dans Identyfikacja elementów ?"
+    ],
+    "steps": [
+     "Lisez attentivement l’explication sur Identyfikacja elementów et comprenez identyfikujemy elementy i funkcje.",
+     "Identifiez les étapes essentielles de Identyfikacja elementów et notez-les sur un plan.",
+     "Appliquez l’étape suivante sur l’exemple et vérifiez le résultat à chaque fois.",
+     "Résolvez les exercices calmement, pas à pas, sans sauter d’étapes.",
+     "Erreur fréquente : travailler sans vérifier ; reprenez les étapes et corrigez-vous."
+    ],
+    "answers": [
+     "Vrai, tel que défini dans la leçon.",
+     "Règle de base mentionnée dans l’explication.",
+     "Oui, le résultat confirme le principe.",
+     "Pour assurer la cohérence et la correction.",
+     "La combinaison propre d’étapes et de vérifications."
+    ]
+   }
+  }
+ }
+}
