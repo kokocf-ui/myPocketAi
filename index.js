@@ -3812,7 +3812,7 @@ ${COMMUNICATION_HTML}
 ${ACCOUNT_HTML}
 <div class="module-quick-layer" id="moduleQuickLayer" aria-hidden="true">
  <section class="module-quick-sheet" role="dialog" aria-modal="true" aria-labelledby="moduleLayerTitle">
-  <header class="module-quick-header"><button type="button" class="back-btn" id="moduleLayerBack">← Anterior</button><h2 id="moduleLayerTitle">Opțiuni</h2></header>
+  <header class="module-quick-header"><button type="button" class="back-btn pocket-step-back" id="moduleLayerBack" aria-label="Înapoi" title="Înapoi">← Anterior</button><h2 id="moduleLayerTitle">Opțiuni</h2></header>
   <div id="moduleLayerBody" class="module-quick-body"></div>
  </section>
 </div>
@@ -4114,7 +4114,7 @@ function dismissNotice(){clearTimeout(state.noticeTimer);$('notice').classList.r
 function notify(message){const el=$('notice');dismissNotice();el.textContent=message;el.classList.add('show');state.noticeTimer=setTimeout(dismissNotice,1800)}
 inputEl.addEventListener('focus',dismissNotice);
 function setStatus(message){chatStatus.textContent=message}
-function showView(name){document.getElementById('pocketStandaloneChoices')?.remove();state.assistantStructuredDestination=false;closeLongChoice();cancelTransitAccess(true);closeRouteMap(false);closeAnswerReader(false);if(name!=='module'){finishRouteSearchLoading();clearDedicatedRouteResults();}if(name!=='module')document.getElementById('mathEducationReturn')?.remove();if(shoppingVoiceSession?.active&&name!=='module')shopVoiceStop();const quickLayer=$('moduleQuickLayer');if(quickLayer){quickLayer.classList.remove('open');quickLayer.setAttribute('aria-hidden','true');document.querySelector('.module-quick-sheet')?.classList.remove('results-mode');}const leavingChat=(state.currentView==='assistant'||state.currentView==='module')&&name!=='assistant'&&name!=='module';if(leavingChat){if(state.messages.length)archiveCurrentConversation();resetChat()}const voiceButtons=[ $('dictationBtn'),$('voiceBtn'),$('listenBtn') ];if(name==='assistant'){voiceButtons.forEach(b=>chatControlsHome.append(b));moduleChatControls.remove();chatHomePlaceholder.before(sharedChatShell);$('view-assistant').querySelector('.assistant-actions').append(newChatBtn);newChatBtn.style.display='';}else if(name==='module'){voiceButtons.forEach(b=>moduleChatControls.append(b));$('chatForm').after(moduleChatControls);$('moduleChatHost').append(sharedChatShell);newChatBtn.style.display='';chatControlsHome.append(newChatBtn);chatControlsHome.style.flexWrap='nowrap';newChatBtn.style.margin='0 0 0 auto';newChatBtn.style.fontSize='12px';newChatBtn.style.padding='7px 9px';newChatBtn.style.flexShrink='0';}state.currentView=name;views.forEach(v=>v.classList.toggle('active',v.id==='view-'+name));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.nav===name));window.scrollTo({top:0,behavior:'smooth'});if(name==='conversations')renderHistory();if(name==='module')requestAnimationFrame(ensureVisibleRouteModule);if(name==='assistant'||name==='module')requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})}
+function showView(name){document.getElementById('pocketStandaloneChoices')?.remove();state.assistantStructuredDestination=false;closeLongChoice();cancelTransitAccess(true);closeRouteMap(false);closeAnswerReader(false);if(name!=='module'){finishRouteSearchLoading();clearDedicatedRouteResults();}if(name!=='module')document.getElementById('mathEducationReturn')?.remove();if(shoppingVoiceSession?.active&&name!=='module')shopVoiceStop();const quickLayer=$('moduleQuickLayer');if(quickLayer){quickLayer.classList.remove('open');quickLayer.setAttribute('aria-hidden','true');document.querySelector('.module-quick-sheet')?.classList.remove('results-mode');}const leavingChat=(state.currentView==='assistant'||state.currentView==='module')&&name!=='assistant'&&name!=='module';if(leavingChat){if(state.messages.length)archiveCurrentConversation();resetChat()}const voiceButtons=[ $('dictationBtn'),$('voiceBtn'),$('listenBtn') ];if(name==='assistant'){voiceButtons.forEach(b=>chatControlsHome.append(b));moduleChatControls.remove();chatHomePlaceholder.before(sharedChatShell);$('view-assistant').querySelector('.assistant-actions').append(newChatBtn);newChatBtn.style.display='';}else if(name==='module'){voiceButtons.forEach(b=>moduleChatControls.append(b));$('chatForm').after(moduleChatControls);$('moduleChatHost').append(sharedChatShell);newChatBtn.style.display='';chatControlsHome.append(newChatBtn);chatControlsHome.style.flexWrap='nowrap';newChatBtn.style.margin='0 0 0 auto';newChatBtn.style.fontSize='12px';newChatBtn.style.padding='7px 9px';newChatBtn.style.flexShrink='0';}state.currentView=name;views.forEach(v=>v.classList.toggle('active',v.id==='view-'+name));$('view-module')?.classList.toggle('pocket-xnav',name==='module'&&['maps','travel'].includes(state.currentModule));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.nav===name));window.scrollTo({top:0,behavior:'smooth'});if(name==='conversations')renderHistory();if(name==='module')requestAnimationFrame(ensureVisibleRouteModule);if(name==='assistant'||name==='module')requestAnimationFrame(()=>{messagesEl.scrollTop=messagesEl.scrollHeight})}
 // Change the shared chat host without archiving, clearing GPS or starting a new conversation.
 function switchConversationModule(key){
  if(!['assistant','maps','travel'].includes(key))return;
@@ -4136,7 +4136,11 @@ function rememberNavigationSource(place=null){
   choice:state.moduleSearchCategory||null,details:place||null,reply:state.moduleSearchReply||'',routeContext:state.routeSearchContext||null};
 }
 function returnToNavigationSource(){
+ const options=arguments[0]||{};
  const source=state.navigationReturnContext;if(!source)return;
+ // Step-by-step Back (arrow): a route started from a selected place returns to
+ // "Cum dorești să ajungi?" for that place, not directly to the results list.
+ const toModeChoice=options?.toModeChoice===true&&source.details&&Number.isFinite(Number(source.details.latitude))&&Number.isFinite(Number(source.details.longitude));
  finishRouteSearchLoading();clearDedicatedRouteResults();
  document.getElementById('returnToSearchSource')?.remove();
  if(state.busy){state.conversationGeneration++;state.busy=false}
@@ -4148,6 +4152,14 @@ function returnToNavigationSource(){
  switchConversationModule(source.module);
  // A route started from the one-field Deplasare spre… selector must return
  // to that selector with the destination preserved, never to app Home.
+ // Step-by-step Back from a Maps walking route returns to its destination entry.
+ if(options?.toModeChoice===true&&!source.details&&source.choice?.kind==='walking'){
+  openModuleLandingAction(source.choice);
+  const field=$('moduleLayerBody')?.querySelector('.pocket-walk-destination-input');
+  const previousQuery=String(source.walkQuery||source.routeContext?.destination_query||'');
+  if(field&&previousQuery&&!field.value)field.value=previousQuery;
+  return;
+ }
  if(source.module==='maps'&&source.choice?.mixedJourney&&source.routeContext?.destination){
   oneFieldJourneyIncoming={raw:String(source.routeContext.destination_query||''),
    selected_destination:source.routeContext.destination,
@@ -4161,6 +4173,10 @@ function returnToNavigationSource(){
  if(state.moduleSearchResults.length){
   $('moduleQuickLayer').classList.add('open');$('moduleQuickLayer').setAttribute('aria-hidden','false');
   renderModulePlaces(state.moduleSearchResults);
+  if(toModeChoice){state.lastQuickPlace=source.details;offerPlaceTravelModes(source.details)}
+ }else if(toModeChoice){
+  $('moduleQuickLayer').classList.add('open');$('moduleQuickLayer').setAttribute('aria-hidden','false');
+  state.lastQuickPlace=source.details;offerPlaceTravelModes(source.details);
  }else{
   $('moduleQuickLayer').classList.remove('open');$('moduleQuickLayer').setAttribute('aria-hidden','true');
   state.moduleSearchCategory=null;renderModuleLandingChoices();
@@ -4171,10 +4187,9 @@ function showNavigationReturn(){
  if(!state.navigationReturnContext)return;
  // Return belongs opposite Acasă, not next to the module title.
  const host=$('view-module')?.querySelector('.module-actions-row');if(!host)return;
- const back=document.createElement('button');back.id='returnToSearchSource';back.type='button';back.className='transit-choice-action pocket-nav-return';
- back.textContent=dialogText("Revenire","Return");
- back.style.cssText='width:auto;flex:0 0 auto;min-width:112px;min-height:50px;margin:0;padding:9px 14px;font-size:clamp(14px,3.6vw,17px)';
- back.onclick=()=>returnToNavigationSource();host.append(back);
+ const back=document.createElement('button');back.id='returnToSearchSource';back.type='button';back.className='transit-choice-action pocket-nav-return pocket-step-back';
+ back.textContent=dialogText("Revenire","Return");back.title=back.textContent;back.ariaLabel=back.textContent;
+ back.onclick=()=>returnToNavigationSource({toModeChoice:true});host.append(back);
 }
 function enterModuleRouteConversation(){
  if(state.currentView!=='module'||!['maps','travel'].includes(state.currentModule))return;
@@ -8157,7 +8172,7 @@ window.pocketAndroidBack=function(){
   handleModuleLayerBack();return;
  }
  if(state.currentView==='module'&&state.currentModule==='maps'&&state.navigationReturnContext?.module==='travel'){
-  returnToNavigationSource();return;
+  returnToNavigationSource({toModeChoice:true});return;
  }
  if(state.currentView==='module'&&pocketBackInsideModule())return;
  if(state.currentView!=='home'){showView('home');return}
@@ -19939,7 +19954,7 @@ function quickPlaceDisplayName(place,allPlaces){
  const postcode=String(place.postcode||'').trim();
  return raw+(placeLabel?' ('+placeLabel+')':postcode?' ('+postcode+')':'');
 }
-function renderModulePlaces(places){document.querySelector('.module-quick-sheet')?.classList.remove('details-mode','mode-choice-screen');state.moduleSearchReturnMode='list';const body=$('moduleLayerBody');body.style.cssText='';body.innerHTML='';if(!Array.isArray(places)||!places.length){const status=document.createElement('div');status.className='module-search-status';status.textContent=state.moduleSearchReply||quickUiText().notFound;body.append(status);return}document.querySelector('.module-quick-sheet')?.classList.add('results-mode');const panel=document.createElement('section');panel.className='module-places-results';panel.setAttribute('aria-label',quickUiText().found);const header=document.createElement('header');header.className='module-places-results-head';const heading=document.createElement('div');heading.className='module-places-results-heading';const title=document.createElement('h3');title.textContent=quickUiText().found;const subtitle=document.createElement('p');subtitle.textContent=places.length+' '+quickUiText().results;heading.append(title,subtitle);const back=document.createElement('button');back.type='button';back.className='module-results-back';back.setAttribute('aria-label',quickUiText().back);back.textContent='‹';back.addEventListener('click',handleModuleLayerBack);header.append(heading,back);const list=document.createElement('div');list.className='module-place-results-list';list.setAttribute('role','list');places.forEach((place,index)=>{const item=document.createElement('button');item.type='button';item.className='module-place-result';item.setAttribute('role','listitem');const icon=document.createElement('span');icon.className='module-place-result-icon';icon.setAttribute('aria-hidden','true');mountPlaceThumbnail(icon,place);const copy=document.createElement('span');copy.className='module-place-result-copy';const name=document.createElement('strong');name.className='module-place-result-name';name.textContent=(index+1)+'. '+(quickPlaceDisplayName(place,places)||(quickUiText().location+' '+(index+1)));const meta=document.createElement('span');meta.className='module-place-result-meta';meta.textContent=localizedPlaceCategory(place.type)+' · '+formatDistance(place.distance_meters)+' · '+quickUiText().details;copy.append(name,meta);const arrow=document.createElement('span');arrow.className='module-place-result-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='›';item.append(icon,copy,arrow);item.addEventListener('click',()=>{state.moduleSearchScrollTop=list.scrollTop;state.moduleSearchBodyScrollTop=body.scrollTop;renderModulePlaceDetails(place)});list.append(item)});panel.append(header,list);body.append(panel);$('moduleLayerTitle').textContent=quickUiText().found;requestAnimationFrame(()=>{if(list.isConnected&&state.moduleSearchReturnMode==='list'){list.scrollTop=Number(state.moduleSearchScrollTop||0);body.scrollTop=Number(state.moduleSearchBodyScrollTop||0)}})}
+function renderModulePlaces(places){document.querySelector('.module-quick-sheet')?.classList.remove('details-mode','mode-choice-screen');state.moduleSearchReturnMode='list';const body=$('moduleLayerBody');body.style.cssText='';body.innerHTML='';if(!Array.isArray(places)||!places.length){const status=document.createElement('div');status.className='module-search-status';status.textContent=state.moduleSearchReply||quickUiText().notFound;body.append(status);return}document.querySelector('.module-quick-sheet')?.classList.add('results-mode');const panel=document.createElement('section');panel.className='module-places-results';panel.setAttribute('aria-label',quickUiText().found);const header=document.createElement('header');header.className='module-places-results-head';const heading=document.createElement('div');heading.className='module-places-results-heading';const title=document.createElement('h3');title.textContent=quickUiText().found;const subtitle=document.createElement('p');subtitle.textContent=places.length+' '+quickUiText().results;heading.append(title,subtitle);const back=document.createElement('button');back.type='button';back.className='module-results-back pocket-step-back';back.setAttribute('aria-label',quickUiText().back);back.textContent='‹';back.addEventListener('click',handleModuleLayerBack);header.append(back,heading);const list=document.createElement('div');list.className='module-place-results-list';list.setAttribute('role','list');places.forEach((place,index)=>{const item=document.createElement('button');item.type='button';item.className='module-place-result';item.setAttribute('role','listitem');const icon=document.createElement('span');icon.className='module-place-result-icon';icon.setAttribute('aria-hidden','true');mountPlaceThumbnail(icon,place);const copy=document.createElement('span');copy.className='module-place-result-copy';const name=document.createElement('strong');name.className='module-place-result-name';name.textContent=(index+1)+'. '+(quickPlaceDisplayName(place,places)||(quickUiText().location+' '+(index+1)));const meta=document.createElement('span');meta.className='module-place-result-meta';meta.textContent=localizedPlaceCategory(place.type)+' · '+formatDistance(place.distance_meters)+' · '+quickUiText().details;copy.append(name,meta);const arrow=document.createElement('span');arrow.className='module-place-result-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='›';item.append(icon,copy,arrow);item.addEventListener('click',()=>{state.moduleSearchScrollTop=list.scrollTop;state.moduleSearchBodyScrollTop=body.scrollTop;renderModulePlaceDetails(place)});list.append(item)});panel.append(header,list);body.append(panel);$('moduleLayerTitle').textContent=quickUiText().found;requestAnimationFrame(()=>{if(list.isConnected&&state.moduleSearchReturnMode==='list'){list.scrollTop=Number(state.moduleSearchScrollTop||0);body.scrollTop=Number(state.moduleSearchBodyScrollTop||0)}})}
 
 const DETAIL_LABELS={"ro": {"address": "Adresă", "phone": "Telefon", "website": "Website", "photos": "Fotografii", "close": "Închide fotografia", "price": "Preț", "rooms": "Camere"}, "en": {"address": "Address", "phone": "Phone", "website": "Website", "photos": "Photos", "close": "Close photo", "price": "Price", "rooms": "Rooms"}, "fr": {"address": "Adresse", "phone": "Téléphone", "website": "Site web", "photos": "Photos", "close": "Fermer la photo", "price": "Prix", "rooms": "Chambres"}, "de": {"address": "Adresse", "phone": "Telefon", "website": "Webseite", "photos": "Fotos", "close": "Foto schließen", "price": "Preis", "rooms": "Zimmer"}, "it": {"address": "Indirizzo", "phone": "Telefono", "website": "Sito web", "photos": "Foto", "close": "Chiudi foto", "price": "Prezzo", "rooms": "Camere"}, "es": {"address": "Dirección", "phone": "Teléfono", "website": "Sitio web", "photos": "Fotos", "close": "Cerrar foto", "price": "Precio", "rooms": "Habitaciones"}, "pt": {"address": "Morada", "phone": "Telefone", "website": "Website", "photos": "Fotografias", "close": "Fechar fotografia", "price": "Preço", "rooms": "Quartos"}, "nl": {"address": "Adres", "phone": "Telefoon", "website": "Website", "photos": "Foto’s", "close": "Foto sluiten", "price": "Prijs", "rooms": "Kamers"}, "ru": {"address": "Адрес", "phone": "Телефон", "website": "Сайт", "photos": "Фотографии", "close": "Закрыть фото", "price": "Цена", "rooms": "Номера"}, "pl": {"address": "Adres", "phone": "Telefon", "website": "Strona internetowa", "photos": "Zdjęcia", "close": "Zamknij zdjęcie", "price": "Cena", "rooms": "Pokoje"}};
 function detailLabels(){return DETAIL_LABELS[state.language]||DETAIL_LABELS.en}
@@ -20927,7 +20942,7 @@ function showWalkingQuickDestination(choice){
   const destination=field.value.trim();if(!destination){field.setAttribute('aria-invalid','true');return;}
   state.pendingTravelMode='walk';state.pendingRouteStart=false;
   state.pendingRouteDestination=null;state.routeSearchContext=null;
-  rememberNavigationSource();enterModuleRouteConversation();
+  rememberNavigationSource();if(state.navigationReturnContext)state.navigationReturnContext.walkQuery=destination;enterModuleRouteConversation();
   inputEl.value=routeActionsText().prompt+destination;
   void submitMessage();
  };
@@ -22864,6 +22879,22 @@ function returnFromMixedJourneyResults(){
 function handleModuleLayerBack(){
  if(oneFieldJourneySession?.back?.())return;
  if(returnFromMixedJourneyResults())return;
+ {
+  // Transit/route steps opened from a selected place (Hotels or Maps):
+  // journey details → alternatives → "Cum dorești să ajungi?" → details → list.
+  const sheet=document.querySelector('.module-quick-sheet'),source=state.navigationReturnContext;
+  const placeStep=source?.details&&state.currentModule==='maps'&&
+   !sheet?.classList.contains('mode-choice-screen')&&!sheet?.classList.contains('details-mode')&&
+   !$('moduleLayerBody')?.querySelector('.module-places-results');
+  if(placeStep){
+   if($('moduleLayerBody')?.querySelector('.transit-steps')&&state.selectedTransitJourney?.options?.length){
+    renderTransitChoices(state.selectedTransitJourney.options);return;
+   }
+   cancelTransitAccess(true);
+   if(state.moduleSearchBusy){state.moduleSearchGeneration++;state.moduleSearchBusy=false}
+   returnToNavigationSource({toModeChoice:true});return;
+  }
+ }
  cancelTransitAccess(true);
  if(state.moduleSearchBusy){state.moduleSearchGeneration++;state.moduleSearchBusy=false}
  if(state.moduleSearchReturnMode==='mode'&&state.lastQuickPlace){renderModulePlaceDetails(state.lastQuickPlace);return}
@@ -23132,7 +23163,7 @@ async function openRouteMap(route,origin,options=state.lastRouteOptions,startNav
  dismissSelectionKeyboard();
  if(!validMapRoute(route))return;state.lastRoute=route;closeAnswerReader(false);closeRouteMap(false);inputEl.blur();const t=routeMapText();
  const layer=document.createElement('section');layer.className='route-map-window';layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-label',t.title);
- const header=document.createElement('div');header.className='route-map-header';const title=document.createElement('h2');title.textContent=t.title;const previous=document.createElement('button');previous.type='button';previous.className='route-header-action';previous.textContent=dialogText("Anterior","Previous");previous.onclick=()=>{const transitOptions=transitOptionsForRoute(route);closeRouteMap(false);if(transitOptions?.length)showTransitChoices(transitOptions);else openWalkingRouteChoices(route,options)};const returning=document.createElement('button');returning.type='button';returning.className='route-header-action';returning.textContent=dialogText("Închide harta","Close map");returning.onclick=()=>{if(state.navigationReturnContext)returnToNavigationSource();else{closeRouteMap(false);if(state.currentView==='module')showView('module');else showView('home')}};header.append(previous,title,returning)
+ const header=document.createElement('div');header.className='route-map-header';const title=document.createElement('h2');title.textContent=t.title;const previous=document.createElement('button');previous.type='button';previous.className='route-header-action pocket-step-back';previous.textContent=dialogText("Anterior","Previous");previous.setAttribute('aria-label',previous.textContent);previous.title=previous.textContent;previous.onclick=()=>{const transitOptions=transitOptionsForRoute(route);closeRouteMap(false);if(transitOptions?.length)showTransitChoices(transitOptions);else openWalkingRouteChoices(route,options)};const returning=document.createElement('button');returning.type='button';returning.className='route-header-action';returning.textContent=dialogText("Închide harta","Close map");returning.onclick=()=>{if(state.navigationReturnContext)returnToNavigationSource();else{closeRouteMap(false);if(state.currentView==='module')showView('module');else showView('home')}};header.append(previous,title,returning)
  const status=document.createElement('p');status.className='route-map-status';status.textContent=t.loading;
  const external=document.createElement('a');external.target='_blank';external.rel='noopener noreferrer';external.textContent=routeLiveText()[10];
  external.href=routeNavigationUrl(route);
@@ -23188,7 +23219,7 @@ function openWalkingRouteChoices(route,options=state.lastRouteOptions){
  const layer=document.createElement('section');layer.className='answer-reader route-choice-screen';layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');
  const header=document.createElement('div');header.className='answer-reader-header';
  const title=document.createElement('h2');title.textContent=routeOptionsText()[0];header.append(title);
- const back=document.createElement('button');back.type='button';back.className='route-header-action';back.textContent=dialogText("Revenire","Return");back.style.cssText='width:auto;min-width:95px;font-size:14px;padding:6px';back.onclick=()=>{layer.remove();if(state.navigationReturnContext)returnToNavigationSource();else if(state.currentView==='module')returnToModuleLanding()};header.append(back);
+ const back=document.createElement('button');back.type='button';back.className='route-header-action pocket-step-back';back.textContent=dialogText("Revenire","Return");back.setAttribute('aria-label',back.textContent);back.title=back.textContent;back.onclick=()=>{layer.remove();if(state.navigationReturnContext)returnToNavigationSource({toModeChoice:true});else if(state.currentView==='module')returnToModuleLanding()};header.prepend(back);
  const body=document.createElement('div');body.className='answer-reader-body';body.style.cssText='white-space:normal;scroll-behavior:auto';
  const list=document.createElement('div');list.className='route-options';
  for(const [i,v] of (usable.length?usable:[route]).entries()){
@@ -26803,6 +26834,39 @@ html body>main.page>#view-conversations.active>#historyList{flex:1 1 0%!importan
 html body>main.page>#view-conversations.active>#clearHistoryBtn{align-self:flex-start!important}
 /* Full-screen navigation hides the dock, so the frame reaches the bottom. */
 html body.pocket-navigation-fullscreen>main.page{margin-bottom:0!important}
+/* Older per-screen rules reserved ~100px for the dock inside the page; the
+   frame already ends at the dock, so only a small inner gap remains. */
+html body>main.page:not(.science-keyboard-visible):not(.math-keyboard-visible):not(#pocket-frame-a):not(#pocket-frame-b){padding-bottom:10px!important}
+/* Floating windows (answer reader, route alternatives, route map) stay inside
+   the frame too; live turn-by-turn navigation keeps its full-screen map. */
+html body .answer-reader:not(#pocket-frame-a):not(#pocket-frame-b){top:var(--pocket-header-space,84px)!important;bottom:calc(var(--pocket-dock-space,92px) + 6px)!important;max-height:none!important}
+html body .route-map-window:not(.navigating):not(#pocket-frame-a):not(#pocket-frame-b){top:var(--pocket-header-space,84px)!important;bottom:calc(var(--pocket-dock-space,92px) + 6px)!important;left:8px!important;right:8px!important}
+
+/* Step-by-step Back: one compact arrow button, always on the left. */
+html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b){flex:0 0 auto!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:50px!important;min-height:50px!important;max-height:50px!important;margin:0!important;padding:0!important;display:inline-grid!important;place-items:center!important;box-sizing:border-box!important;border:1px solid #eab3c1!important;border-radius:17px!important;background:linear-gradient(145deg,#913653,#63213c)!important;color:#fff!important;box-shadow:inset 0 2px 0 rgba(255,255,255,.125),0 4px 0 #331323,0 8px 15px rgba(0,0,0,.4)!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;text-indent:0!important;overflow:hidden!important;white-space:nowrap!important;order:-1!important;align-self:center!important}
+html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b)::before{content:'‹';font-size:34px;line-height:1;font-weight:800;transform:translate(-1px,-2px)}
+html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b):active{transform:translateY(3px)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 1px 0 #331323,0 3px 6px rgba(0,0,0,.25)!important}
+html body .module-quick-header:not(#pocket-frame-a):not(#pocket-frame-b){justify-content:flex-start!important}
+html body .module-quick-header:not(#pocket-frame-a):not(#pocket-frame-b)>h2{flex:1 1 0!important;min-width:0!important;text-align:left!important}
+/* Place details: the bottom "Back to results" is the only Back. */
+html body .module-quick-sheet.details-mode #moduleLayerBack:not(#pocket-frame-a):not(#pocket-frame-b){display:none!important}
+html body .module-places-results-head:not(#pocket-frame-a):not(#pocket-frame-b)>.pocket-step-back{order:-1!important}
+html body .route-choice-screen .answer-reader-header:not(#pocket-frame-a):not(#pocket-frame-b){display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important}
+html body .route-choice-screen .answer-reader-header:not(#pocket-frame-a):not(#pocket-frame-b)>h2{flex:1 1 0!important;min-width:0!important;text-align:left!important}
+html body .route-map-header:not(#pocket-frame-a):not(#pocket-frame-b){grid-template-columns:auto minmax(0,1fr) auto!important}
+
+/* Maps and Hotels header: [‹ step back] [title] [✕ close to main screen]. */
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b){display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;grid-auto-rows:auto!important;column-gap:10px!important;row-gap:8px!important;align-content:start!important;align-items:center!important}
+html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.route-results-active):not(#pocket-frame-a):not(#pocket-frame-b){grid-template-rows:auto minmax(0,1fr)!important;align-content:stretch!important;height:100%!important;max-height:100%!important;overflow:hidden!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b)>*{grid-column:1/-1!important;min-width:0!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b)>.module-actions-row{display:contents!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b)>.module-heading-row{grid-column:1/3!important;grid-row:1!important;display:flex!important;align-items:center!important;min-height:52px!important;margin:0!important;padding:0!important}
+html body #view-module.pocket-xnav.active:has(#returnToSearchSource):not(#pocket-frame-a):not(#pocket-frame-b)>.module-heading-row{grid-column:2/3!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-heading-row>.section-title{margin:0!important;text-align:left!important;font-size:clamp(17px,4.6vw,23px)!important;line-height:1.15!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>#returnToSearchSource{grid-column:1!important;grid-row:1!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn{grid-column:3!important;grid-row:1!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:50px!important;min-height:50px!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{content:'✕';font-size:24px;line-height:1;font-weight:900}
+html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.route-results-active):not(#pocket-frame-a):not(#pocket-frame-b)>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow-y:auto!important;overscroll-behavior:contain!important}
 </style>
 <script>
 (()=>{
@@ -26818,6 +26882,10 @@ html body.pocket-navigation-fullscreen>main.page{margin-bottom:0!important}
   }
   const value=space+'px';
   if(root.style.getPropertyValue('--pocket-dock-space')!==value)root.style.setProperty('--pocket-dock-space',value);
+  const header=document.querySelector('.app-header');
+  const headerBottom=header?Math.max(0,Math.ceil(header.getBoundingClientRect().bottom)):0;
+  const headerValue=(headerBottom+6)+'px';
+  if(root.style.getPropertyValue('--pocket-header-space')!==headerValue)root.style.setProperty('--pocket-header-space',headerValue);
  }
  const schedule=()=>requestAnimationFrame(pocketMeasureDock);
  window.addEventListener('resize',schedule);
