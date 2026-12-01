@@ -898,7 +898,7 @@ return `<!doctype html>
 .module-quick-sheet.details-mode .module-place-details p{margin:2px 0}
 
 .module-quick-body .primary-btn{width:100%;min-height:48px}
-.notice{position:fixed;z-index:40;left:18px;right:18px;bottom:calc(100px + env(safe-area-inset-bottom));padding:12px 14px;border-radius:14px;border:1px solid #437286;background:#102d40;box-shadow:0 10px 30px #0008;display:none}.notice.show{display:block}.notice{top:calc(8px + env(safe-area-inset-top));bottom:auto!important;pointer-events:none;font-size:14px;max-height:90px;overflow:hidden}.muted{color:var(--muted)}.small{font-size:13px}
+.notice{position:fixed;z-index:40;left:18px;right:18px;bottom:calc(100px + env(safe-area-inset-bottom));padding:12px 14px;border-radius:14px;border:1px solid #437286;background:#102d40;box-shadow:0 10px 30px #0008;display:none}.notice.show{display:block}.notice{top:calc(72px + env(safe-area-inset-top));bottom:auto!important;pointer-events:none;font-size:14px;max-height:90px;overflow:hidden}.muted{color:var(--muted)}.small{font-size:13px}
 @media(max-width:390px){.page{padding:10px}.card-grid{gap:8px}.feature-card{min-height:clamp(128px,17.5vh,148px)}.card-art{height:clamp(45px,6vh,54px);font-size:30px}.card-body{padding:7px 8px}.app-header{padding:12px}.brand-mark{width:54px;height:54px}.nav-btn{font-size:11px}}
 @media(max-height:760px) and (max-width:699px){.home-heading{font-size:24px}.lead{font-size:14px;margin-bottom:10px}.feature-card{min-height:clamp(120px,17vh,140px)}.card-art{height:46px}.card-title{font-size:14px}.card-description{font-size:11px}.view#view-assistant.active{height:calc(100dvh - 225px)}.view#view-assistant .chat-shell{min-height:0}}
 @media(min-width:700px){.page{max-width:900px;margin:auto}.app-header{padding-left:max(18px,calc((100vw - 900px)/2));padding-right:max(18px,calc((100vw - 900px)/2))}.card-grid{gap:16px}.feature-card{min-height:245px}.card-art{height:110px;font-size:50px}}
@@ -1285,7 +1285,7 @@ main.page:has(#view-tools.active){overflow:hidden!important;padding-bottom:calc(
 .module-quick-sheet.results-mode .module-place-result{position:relative!important;display:grid!important;visibility:visible!important;opacity:1!important}
 
 /* v1.0.63: quick sheets use all free area between browser top and fixed nav. */
-.module-quick-layer.open{position:fixed!important;top:calc(8px + env(safe-area-inset-top,0px))!important;bottom:calc(104px + env(safe-area-inset-bottom,0px))!important;left:0!important;right:0!important;height:auto!important;max-height:none!important;min-height:0!important;padding:0 10px 0!important;align-items:stretch!important;overflow:hidden!important}
+.module-quick-layer.open{position:fixed!important;top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(104px + env(safe-area-inset-bottom,0px))!important;left:0!important;right:0!important;height:auto!important;max-height:none!important;min-height:0!important;padding:0 10px 0!important;align-items:stretch!important;overflow:hidden!important}
 .module-quick-layer.open>.module-quick-sheet{height:100%!important;max-height:100%!important;min-height:0!important;display:flex!important;flex-direction:column!important;overflow:hidden!important}
 .module-quick-sheet.results-mode>.module-quick-body{flex:1 1 auto!important;min-height:0!important;height:auto!important;padding:8px!important}
 .module-quick-sheet.results-mode .module-places-results{flex:1 1 auto!important;min-height:0!important;height:auto!important;max-height:none!important}
@@ -1335,7 +1335,7 @@ main.page:has(#view-tools.active){overflow:hidden!important;padding-bottom:calc(
 .bubble-text.answer-preview{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .bubble-text a,.answer-reader-body a{color:var(--cyan);text-decoration:underline;overflow-wrap:anywhere}
 .answer-reader-open{display:block;margin:10px 0 0;min-height:40px;border:1px solid #59c3d2;border-radius:12px;background:#0b354d;color:#d7ffff;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer}
-.answer-reader{position:fixed;z-index:25;top:calc(10px + env(safe-area-inset-top,0px));left:10px;right:10px;bottom:108px;display:flex;flex-direction:column;min-height:0;overflow:hidden;border:2px solid #3b7185;border-radius:22px;background:linear-gradient(150deg,#143449,#071827);box-shadow:0 12px 45px #000b;color:#edf6fb}
+.answer-reader{position:fixed;z-index:25;top:calc(72px + env(safe-area-inset-top,0px));left:10px;right:10px;bottom:108px;display:flex;flex-direction:column;min-height:0;overflow:hidden;border:2px solid #3b7185;border-radius:22px;background:linear-gradient(150deg,#143449,#071827);box-shadow:0 12px 45px #000b;color:#edf6fb}
 .answer-reader-header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #33556b;flex:0 0 auto}
 .answer-reader-header h2{flex:1;min-width:0;margin:0;font-size:20px;line-height:1.25}
 .answer-reader-close{flex:0 0 42px;min-height:42px;border:1px solid #5597ac;border-radius:12px;background:#12354b;color:#e4ffff;font:inherit;font-size:26px}
@@ -26176,7 +26176,7 @@ setTimeout(()=>{if(pocketFirstEntrance&&!pocketGreetingActive){pocketRevealMainA
 .avatar-overlay .avatar-stage{pointer-events:auto!important;cursor:pointer}
 .avatar-overlay.exit-mode .avatar-stage{pointer-events:none!important}
 .avatar-overlay .avatar-close{z-index:10!important}
-#avatarOverlay:not(.exit-mode) #avatarClose{pointer-events:auto!important;display:grid!important;place-items:center!important;z-index:20!important;position:fixed!important;top:calc(12px + env(safe-area-inset-top))!important;right:15px!important;width:46px!important;height:46px!important}
+#avatarOverlay:not(.exit-mode) #avatarClose{pointer-events:auto!important;display:grid!important;place-items:center!important;z-index:20!important;position:fixed!important;top:calc(84px + env(safe-area-inset-top))!important;right:15px!important;width:46px!important;height:46px!important}
 .avatar-overlay .avatar-stage #avatar3dFrame{left:10%!important;top:13%!important;right:auto!important;bottom:auto!important;width:80%!important;height:73%!important;pointer-events:none!important;background:transparent!important}
 
 
@@ -27851,12 +27851,12 @@ ${ROUTE_NAVIGATION_STYLE}
 #view-home,#view-assistant.active,#view-module.active{min-height:0!important}
 #view-home.active,#view-assistant.active,#view-module.active{height:var(--pocket-frame)!important;max-height:var(--pocket-frame)!important}
 /* Chrome stays above every overlay, modal and dialog. The two deliberate
-   fullscreen modes (avatar farewell, live navigation) sit between the header
-   and the bottom-nav so their cues stay visible. */
+   fullscreen modes (avatar farewell, live navigation) are framed between the
+   header and the bottom-nav so both the chrome and their cues stay visible. */
 .app-header{z-index:2147486000!important}
 .bottom-nav{z-index:2147483900!important}
-#avatarOverlay.exit-mode{z-index:2147485000!important}
-.route-unified-preview.navigating{z-index:2147484500!important}
+#avatarOverlay.exit-mode{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important;z-index:2147485000!important}
+.route-unified-preview.navigating{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important;z-index:2147483800!important}
 /* Fixed dialogs and modals live inside the working frame, not over the chrome. */
 dialog[open]{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important}
 dialog.language-tutor-dialog[open],dialog.edu-workspace-dialog[open],dialog.edu-workspace-dialog.edu-compact-dialog[open],dialog.foreign-practice-dialog[open],dialog.foreign-resource-dialog[open],dialog.pocket-account-dialog,.pocket-account-dialog{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important}
