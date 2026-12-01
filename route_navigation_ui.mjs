@@ -38,8 +38,8 @@ export function pocketManeuverSymbol(step){
 export const ROUTE_NAVIGATION_STYLE=String.raw`
 body:has(.route-unified-preview) .extra-fun-daily-banner{display:none!important}
 .route-map-window.route-unified-preview{box-sizing:border-box;min-height:0;overflow:hidden!important}
-.route-unified-preview:not(.navigating) .route-map-canvas{flex:0 0 clamp(110px,24dvh,220px)!important;height:clamp(110px,24dvh,220px)!important;min-height:0!important;max-height:28dvh!important}
-.route-unified-preview:not(.navigating) .route-directions{display:block!important;flex:1 1 0!important;min-height:0!important;height:auto!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;padding:8px 12px!important;overscroll-behavior:contain;overflow-wrap:anywhere}
+.route-unified-preview:not(.navigating) .route-map-canvas{flex:0 1 clamp(110px,24dvh,220px)!important;height:clamp(110px,24dvh,220px)!important;min-height:0!important;max-height:28dvh!important}
+.route-unified-preview:not(.navigating) .route-directions{display:block!important;flex:1 1 0!important;min-height:45px!important;height:auto!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;padding:8px 12px!important;overscroll-behavior:contain;overflow-wrap:anywhere}
 .route-unified-preview .route-map-header{flex:none;padding:4px 6px!important;gap:4px}
 .route-unified-preview .route-map-header h2{font-size:15px!important}
 .route-unified-preview .route-map-header button{min-height:40px!important}
@@ -63,6 +63,8 @@ body:has(.route-unified-preview) .extra-fun-daily-banner{display:none!important}
 .route-directions .route-step-complete{opacity:.6}
 .route-direction-badge{display:none}
 .route-unified-preview.navigating .route-direction-badge:not([hidden]){display:flex;position:absolute;right:12px;bottom:32px;z-index:1200;flex-direction:column;align-items:center;justify-content:center;width:68px;min-height:70px;padding:5px;border:1px solid #c7f5fbbb;border-radius:13px;box-sizing:border-box;background:rgba(7,25,38,.58);backdrop-filter:blur(2px);color:#fff;text-shadow:0 1px 2px #000;pointer-events:none}
+/* Short landscape frames leave no room for the map arrow; hide it there. */
+@media(max-height:520px){.route-unified-preview.navigating .route-direction-badge:not([hidden]){display:none!important}}
 .route-direction-badge strong{font-size:36px;line-height:1.1}
 .route-direction-badge small{font-size:12px;font-weight:700}
 .route-unified-preview.navigating .pocket-drive-next-turn{display:none!important}

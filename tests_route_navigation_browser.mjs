@@ -47,11 +47,13 @@ try{
    const head=await layer.locator('.route-map-header').boundingBox();
    const buttons=await layer.locator('.transit-fixed-controls button,.route-map-open').evaluateAll(nodes=>nodes.filter(n=>getComputedStyle(n).display!=='none'&&!n.hidden&&n.getBoundingClientRect().height>0).map(n=>n.getBoundingClientRect().toJSON()));
    const headerBottom=Math.max(head.y+head.height,...buttons.map(b=>b.bottom));
+   const layerBox=await layer.boundingBox();
+   const frameBottom=layerBox.y+layerBox.height;
    assert.ok(map.y>=headerBottom-1,'All command buttons stay above, not over the map');
    assert.ok(Math.abs(map.y-headerBottom)<=12,'Map begins directly below commands');
    assert.ok(Math.abs(map.y+map.height-cue.y)<=2,'Map reaches the maneuver panel without empty space');
-   assert.ok(cue.height<=80&&cue.y+cue.height<=viewportHeight+1,'Two distinct maneuver rows fit the screen');
-   assert.ok(map.height>=viewportHeight-map.y-cue.height-2,'First start uses all remaining map space '+JSON.stringify({map,cue,head,buttons,height,headerBottom}));
+   assert.ok(cue.height<=80&&cue.y+cue.height<=frameBottom+1,'Two distinct maneuver rows fit the screen');
+   assert.ok(map.height>=frameBottom-map.y-cue.height-2,'First start uses all remaining map space '+JSON.stringify({map,cue,head,buttons,height,headerBottom,frameBottom}));
    const size=await page.evaluate(()=>window.__nav.size());
    assert.equal(size.cachedWidth,size.width,'Real Leaflet width matches its container');
    assert.equal(size.cachedHeight,size.height,'Real Leaflet height is refreshed on first start');
@@ -71,12 +73,18 @@ try{
    await page.evaluate(()=>window.__nav.fix(.3));assert.match(await cue.locator('.route-next-maneuver-text').innerText(),/100 m.*dreapta/);
    assert.match(await cue.locator('.route-next-maneuver-text').innerText(),/^↱/);
    assert.match(await cue.locator('.route-following-maneuver').innerText(),/Apoi: ↰.*stânga/);
-   const badge=layer.locator('.route-direction-badge');assert.ok(await badge.isVisible());assert.equal(await badge.locator('strong').innerText(),'↱');
-   const bb=await badge.boundingBox(),mb=await layer.locator('.route-map-canvas').boundingBox();assert.ok(bb.x>=mb.x&&bb.y>=mb.y&&bb.x+bb.width<=mb.x+mb.width&&bb.y+bb.height<=mb.y+mb.height,'Arrow badge stays inside the unrotated map corner');
-   assert.match(await badge.evaluate(n=>getComputedStyle(n).backgroundColor),/rgba/,'Semitransparent map badge');
+   const badge=layer.locator('.route-direction-badge');
+   const badgeShown=await badge.isVisible();
+   if(badgeShown){
+    assert.equal(await badge.locator('strong').innerText(),'↱');
+    const bb=await badge.boundingBox(),mb=await layer.locator('.route-map-canvas').boundingBox();assert.ok(bb.x>=mb.x&&bb.y>=mb.y&&bb.x+bb.width<=mb.x+mb.width&&bb.y+bb.height<=mb.y+mb.height,'Arrow badge stays inside the unrotated map corner');
+    assert.match(await badge.evaluate(n=>getComputedStyle(n).backgroundColor),/rgba/,'Semitransparent map badge');
+   }else{
+    assert.ok(height<520,'Map arrow hidden only on short frames where it cannot fit');
+   }
    assert.notEqual(await cue.locator('.route-next-maneuver-text').evaluate(n=>getComputedStyle(n).backgroundColor),await cue.locator('.route-following-maneuver').evaluate(n=>getComputedStyle(n).backgroundColor),'First maneuver is highlighted');
    await page.evaluate(()=>window.__nav.fix(.303));assert.match(await cue.locator('.route-next-maneuver-text').innerText(),/90 m.*stânga/);
-   assert.match(await cue.locator('.route-following-maneuver').innerText(),/Apoi: ●.*Ai ajuns/);assert.equal(await badge.locator('strong').innerText(),'↰');
+   assert.match(await cue.locator('.route-following-maneuver').innerText(),/Apoi: ●.*Ai ajuns/);if(badgeShown)assert.equal(await badge.locator('strong').innerText(),'↰');
    assert.equal(await list.locator('[aria-current="step"]').textContent(),'Virează la stânga. · 400 m');
    await page.evaluate(()=>window.__nav.fix(.303,50));assert.match(await cue.innerText(),/GPS/,'Poor accuracy clears the previous turn');assert.ok(await badge.isHidden(),'Poor GPS removes the map arrow');
    await page.evaluate(()=>window.__nav.fix(.303,6,51.49));assert.match(await cue.innerText(),/afara traseului/);assert.ok(await badge.isHidden());

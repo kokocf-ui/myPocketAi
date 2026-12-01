@@ -1429,7 +1429,7 @@ body.long-choice-active{overflow:hidden}
 .answer-reader-body .structured-results-table td,.answer-reader-body .structured-results-table th{word-break:normal;overflow-wrap:anywhere;white-space:normal}
 .answer-reader-body .structured-results-table a{display:block;max-width:100%;overflow-wrap:anywhere}
 @media(max-width:600px){
- .answer-reader{top:calc(6px + env(safe-area-inset-top,0px));left:6px;right:6px;bottom:calc(100px + env(safe-area-inset-bottom,0px));max-height:none;border-radius:18px}
+ .answer-reader{top:calc(72px + env(safe-area-inset-top,0px));left:6px;right:6px;bottom:calc(100px + env(safe-area-inset-bottom,0px));max-height:none;border-radius:18px}
  .answer-reader-header{padding:10px 12px}
  .answer-reader-header h2{font-size:18px}
  .answer-reader-controls{padding:8px 10px;gap:6px}
@@ -23277,8 +23277,8 @@ async function openTransitJourneyMap(selected,resume=null){
  };
  current.refreshSelection();
  const resize=()=>{
-  const viewport=window.visualViewport;
-  layer.style.top=(viewport?.offsetTop||0)+'px';layer.style.height=(viewport?.height||window.innerHeight)+'px';layer.style.bottom='auto';
+  const navTop=document.querySelector('.bottom-nav')?.getBoundingClientRect().top||0;
+  layer.style.bottom=(navTop>0?Math.max(12,window.innerHeight-navTop+10):110)+'px';
   current.map?.invalidateSize();
  };
  current.resize=resize;window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);
@@ -27857,6 +27857,7 @@ ${ROUTE_NAVIGATION_STYLE}
 .bottom-nav{z-index:2147483900!important}
 #avatarOverlay.exit-mode{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important;z-index:2147485000!important}
 .route-unified-preview.navigating{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important;z-index:2147483800!important}
+.route-map-window{top:calc(72px + env(safe-area-inset-top,0px));bottom:calc(110px + env(safe-area-inset-bottom,0px))}
 /* Fixed dialogs and modals live inside the working frame, not over the chrome. */
 dialog[open]{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important}
 dialog.language-tutor-dialog[open],dialog.edu-workspace-dialog[open],dialog.edu-workspace-dialog.edu-compact-dialog[open],dialog.foreign-practice-dialog[open],dialog.foreign-resource-dialog[open],dialog.pocket-account-dialog,.pocket-account-dialog{top:calc(72px + env(safe-area-inset-top,0px))!important;bottom:calc(110px + env(safe-area-inset-bottom,0px))!important;height:auto!important;max-height:none!important}
