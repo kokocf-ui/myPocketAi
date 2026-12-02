@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "66ebc0a9eb9e244f68db703ef97bdd72e5f370c1e245c4827ba7cdd2e6e812a6",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-physik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (ab 2024/25), Qualifikationsphase Q3/Q4: Quantenobjekte, Atomphysik, Kernphysik sowie Wahlthemen spezielle Relativitätstheorie und Astrophysik; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Qualifikationsphase Q3/Q4 (Klasse 13)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Quantenobjekte",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06"
+   ]
+  },
+  {
+   "title": "Atomphysik",
+   "keys": [
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08",
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12"
+   ]
+  },
+  {
+   "title": "Kernphysik",
+   "keys": [
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15",
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18"
+   ]
+  },
+  {
+   "title": "Spezielle Relativitätstheorie",
+   "keys": [
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21"
+   ]
+  },
+  {
+   "title": "Astrophysik",
+   "keys": [
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24",
+    "eu-year-de-medium-13-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Der Photoeffekt",
+    "theory": "Bestrahlt man eine Metallplatte mit Licht, können Elektronen austreten. Ob das geschieht, hängt nicht von der Intensität, sondern von der Frequenz des Lichts ab. Einstein erklärte 1905: Licht besteht aus Photonen der Energie E = h · f. Es gilt h · f = W_A + E_kin,max mit der Austrittsarbeit W_A und dem Planckschen Wirkungsquantum h ≈ 6,63 · 10⁻³⁴ J·s.",
+    "sample": "Eine Zinkplatte gibt bei UV-Licht Elektronen ab, bei sehr hellem rotem Licht nicht.",
+    "worked": "Rote Photonen haben zu wenig Energie, um die Austrittsarbeit von Zink zu überwinden. Mehr Photonen helfen nicht, weil jedes einzeln wirkt.",
+    "exercises": [
+     "Erkläre den Hallwachs-Versuch mit einer Zinkplatte.",
+     "Berechne die Energie eines Photons von 400 nm in eV.",
+     "Bestimme h aus einer Gegenfeldmessung mit verschiedenen Farben.",
+     "Warum widerspricht der Photoeffekt dem Wellenmodell?",
+     "Berechne die Grenzfrequenz für W_A = 2,3 eV."
+    ],
+    "test": [
+     "Wovon hängt das Austreten von Elektronen ab?",
+     "Wie groß ist die Energie eines Photons?",
+     "Warum löst rotes Licht bei Zink keine Elektronen aus?",
+     "Wie lautet die Einsteinsche Gleichung des Photoeffekts?",
+     "Wie groß ist das Plancksche Wirkungsquantum?"
+    ],
+    "steps": [
+     "Bestimme die Frequenz des Lichts.",
+     "Berechne die Photonenenergie h · f.",
+     "Ziehe die Austrittsarbeit ab.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "von der Frequenz",
+     "E = h · f",
+     "die Photonenenergie ist zu klein",
+     "h · f = W_A + E_kin,max",
+     "etwa 6,63 · 10⁻³⁴ J·s"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Photonen: Energie und Impuls",
+    "theory": "Photonen sind die Quantenobjekte des Lichts. Sie haben keine Ruhemasse, bewegen sich mit Lichtgeschwindigkeit und tragen die Energie E = h · f sowie den Impuls p = h : λ. Beim Comptoneffekt stoßen Röntgenphotonen mit Elektronen; die gestreuten Photonen haben eine größere Wellenlänge. Das bestätigt den Teilchenaspekt des Lichts.",
+    "sample": "Ein Photon grünen Lichts mit 530 nm hat etwa 2,3 eV.",
+    "worked": "Sein Impuls beträgt p = 6,63 · 10⁻³⁴ : 5,3 · 10⁻⁷ kg·m/s ≈ 1,25 · 10⁻²⁷ kg·m/s. Einzeln merkt man davon nichts, Sonnensegel nutzen ihn aber.",
+    "exercises": [
+     "Berechne den Impuls eines Röntgenphotons mit 0,1 nm.",
+     "Wie viele Photonen sendet ein 1-mW-Laser mit 650 nm pro Sekunde aus?",
+     "Beschreibe den Comptoneffekt.",
+     "Wie kann Licht einen Druck ausüben?",
+     "Vergleiche Photon und Elektron in einer Tabelle."
+    ],
+    "test": [
+     "Haben Photonen eine Ruhemasse?",
+     "Wie groß ist der Impuls eines Photons?",
+     "Welche Energie hat ein grünes Photon im Beispiel?",
+     "Was zeigt der Comptoneffekt?",
+     "Wie verändert sich die Wellenlänge gestreuter Comptonphotonen?"
+    ],
+    "steps": [
+     "Bestimme die Wellenlänge.",
+     "Berechne die Energie h · c : λ.",
+     "Berechne den Impuls h : λ.",
+     "Vergleiche mit Alltagsgrößen."
+    ],
+    "answers": [
+     "nein",
+     "p = h : λ",
+     "etwa 2,3 eV",
+     "den Teilchenaspekt des Lichts",
+     "sie wird größer"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Elektronenbeugung und Materiewellen",
+    "theory": "De Broglie postulierte 1924, dass auch Teilchen Welleneigenschaften haben, mit der Wellenlänge λ = h : p. Davisson und Germer bestätigten das 1927 durch Beugung von Elektronen an Kristallen. In der Elektronenbeugungsröhre entstehen auf dem Leuchtschirm Ringe, deren Durchmesser mit wachsender Beschleunigungsspannung kleiner werden.",
+    "sample": "Elektronen werden mit 150 V beschleunigt.",
+    "worked": "Ihr Impuls ist p = √(2 · m · e · U), ihre Wellenlänge etwa 0,1 nm. Das entspricht Atomabständen in Kristallen, deshalb werden sie gebeugt.",
+    "exercises": [
+     "Berechne die De-Broglie-Wellenlänge von Elektronen nach 5 kV.",
+     "Warum werden die Ringe bei höherer Spannung kleiner?",
+     "Wie groß ist die De-Broglie-Wellenlänge eines Tennisballs?",
+     "Erkläre, wie ein Elektronenmikroskop von kleinen Wellenlängen profitiert.",
+     "Bestimme Netzebenenabstände aus Ringdurchmessern."
+    ],
+    "test": [
+     "Was postulierte de Broglie?",
+     "Wie lautet die De-Broglie-Beziehung?",
+     "Welche Wellenlänge haben die Elektronen im Beispiel?",
+     "Wer bestätigte die Elektronenbeugung?",
+     "Wie ändern sich die Ringe bei höherer Spannung?"
+    ],
+    "steps": [
+     "Bestimme die Beschleunigungsspannung.",
+     "Berechne den Impuls.",
+     "Danach: Berechne λ = h : p.",
+     "Vergleiche mit dem Atomabstand."
+    ],
+    "answers": [
+     "auch Teilchen haben Welleneigenschaften",
+     "λ = h : p",
+     "etwa 0,1 nm",
+     "Davisson und Germer",
+     "sie werden kleiner"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Quantenobjekte am Doppelspalt",
+    "theory": "Schickt man einzelne Elektronen oder Photonen nacheinander durch einen Doppelspalt, erscheint jedes an einem zufälligen Ort auf dem Schirm. Nach vielen Durchgängen entsteht trotzdem ein Interferenzmuster. Quantenobjekte haben also keinen festen Weg; vorhersagbar ist nur die Wahrscheinlichkeit, sie an einem Ort zu finden. Sobald man feststellt, durch welchen Spalt sie gehen, verschwindet das Muster.",
+    "sample": "Bei sehr schwachem Licht registriert eine Kamera am Doppelspalt zuerst nur einzelne Punkte.",
+    "worked": "Nach einigen Minuten ordnen sich die Punkte zu hellen und dunklen Streifen. Jedes Photon trägt zum Muster bei.",
+    "exercises": [
+     "Beschreibe den Doppelspaltversuch mit einzelnen Elektronen.",
+     "Was bedeutet Welcher-Weg-Information?",
+     "Erkläre die Wahrscheinlichkeitsinterpretation.",
+     "Warum kann man nicht sagen, durch welchen Spalt ein Elektron geht?",
+     "Simuliere den Aufbau eines Musters mit einer App."
+    ],
+    "test": [
+     "Wo erscheint ein einzelnes Quantenobjekt auf dem Schirm?",
+     "Was entsteht nach vielen Durchgängen?",
+     "Was lässt sich für Quantenobjekte vorhersagen?",
+     "Was passiert mit dem Muster bei Welcher-Weg-Information?",
+     "Was registriert die Kamera anfangs?"
+    ],
+    "steps": [
+     "Beschreibe Einzelereignisse.",
+     "Beschreibe die Verteilung vieler Ereignisse.",
+     "Deute sie als Wahrscheinlichkeit.",
+     "Erkläre die Rolle der Messung."
+    ],
+    "answers": [
+     "an einem zufälligen Ort",
+     "ein Interferenzmuster",
+     "die Wahrscheinlichkeit",
+     "es verschwindet",
+     "einzelne Punkte"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Die Heisenbergsche Unbestimmtheitsrelation",
+    "theory": "Ort und Impuls eines Quantenobjekts lassen sich nicht gleichzeitig beliebig genau festlegen. Es gilt Δx · Δp ≥ h : (4π). Das ist keine Folge ungenauer Messgeräte, sondern eine grundlegende Eigenschaft der Natur. Wird ein Elektron durch einen engen Spalt geschickt, wird sein Ort genauer bestimmt und sein Querimpuls unbestimmter; es wird stärker gebeugt.",
+    "sample": "Ein Elektron ist in einem Atom auf etwa 10⁻¹⁰ m eingeschränkt.",
+    "worked": "Sein Impuls ist dann mindestens auf etwa 5 · 10⁻²⁵ kg·m/s unbestimmt. Ein ruhendes Elektron im Atom ist deshalb unmöglich.",
+    "exercises": [
+     "Berechne die Impulsunschärfe eines auf 1 nm lokalisierten Elektrons.",
+     "Erkläre die Unbestimmtheit am Einzelspalt.",
+     "Warum spielt die Relation im Alltag keine Rolle?",
+     "Was bedeutet: Die Unbestimmtheit ist keine Messungenauigkeit?",
+     "Warum kann ein Elektron nicht in den Kern fallen und dort ruhen?"
+    ],
+    "test": [
+     "Was besagt die Unbestimmtheitsrelation?",
+     "Wie lautet die Relation formal?",
+     "Wie groß ist die Impulsunschärfe im Beispiel?",
+     "Liegt die Unbestimmtheit an schlechten Messgeräten?",
+     "Was passiert bei einem engeren Spalt?"
+    ],
+    "steps": [
+     "Bestimme die Ortsunschärfe.",
+     "Setze in Δx · Δp ≥ h : (4π) ein.",
+     "Danach: Berechne Δp.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "Ort und Impuls sind nicht gleichzeitig scharf",
+     "Δx · Δp ≥ h : (4π)",
+     "etwa 5 · 10⁻²⁵ kg·m/s",
+     "nein",
+     "das Elektron wird stärker gebeugt"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Der Tunneleffekt",
+    "theory": "Klassisch kann ein Teilchen eine Energiebarriere nur überwinden, wenn seine Energie größer ist als die Barriere. Quantenobjekte können sie mit einer gewissen Wahrscheinlichkeit auch dann durchdringen, wenn ihre Energie kleiner ist. Die Wahrscheinlichkeit sinkt stark mit Breite und Höhe der Barriere. Der Tunneleffekt erklärt den Alphazerfall und ermöglicht das Rastertunnelmikroskop.",
+    "sample": "Im Rastertunnelmikroskop fährt eine feine Spitze in weniger als einem Nanometer Abstand über eine Oberfläche.",
+    "worked": "Elektronen tunneln durch den Spalt; der Tunnelstrom ändert sich extrem stark mit dem Abstand. So werden einzelne Atome sichtbar.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen klassischem und quantenmechanischem Verhalten an einer Barriere.",
+     "Wie erklärt der Tunneleffekt den Alphazerfall?",
+     "Beschreibe das Prinzip des Rastertunnelmikroskops.",
+     "Wie hängt die Tunnelwahrscheinlichkeit von der Barrierenbreite ab?",
+     "Wo spielt der Tunneleffekt in Flash-Speichern eine Rolle?"
+    ],
+    "test": [
+     "Was ist der Tunneleffekt?",
+     "Wovon hängt die Tunnelwahrscheinlichkeit ab?",
+     "Welcher Zerfall wird durch Tunneln erklärt?",
+     "Wie macht das Rastertunnelmikroskop Atome sichtbar?",
+     "Wie groß ist der Abstand der Spitze im Beispiel?"
+    ],
+    "steps": [
+     "Beschreibe Energie des Teilchens und Barrierenhöhe.",
+     "Vergleiche mit der klassischen Erwartung.",
+     "Schätze die Tunnelwahrscheinlichkeit qualitativ ab.",
+     "Nenne eine Anwendung."
+    ],
+    "answers": [
+     "das Durchdringen einer Barriere trotz zu kleiner Energie",
+     "von Breite und Höhe der Barriere",
+     "der Alphazerfall",
+     "über den abstandsabhängigen Tunnelstrom",
+     "weniger als ein Nanometer"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Linienspektren",
+    "theory": "Glühende feste Körper senden ein kontinuierliches Spektrum aus. Leuchtende Gase dagegen erzeugen Linienspektren mit wenigen scharfen Linien, die für jedes Element typisch sind. Durchläuft weißes Licht ein kühles Gas, fehlen genau diese Linien (Absorptionsspektrum). Fraunhofer entdeckte solche dunklen Linien im Sonnenspektrum.",
+    "sample": "Natriumdampf leuchtet gelb mit einer Linie bei 589 nm.",
+    "worked": "Schickt man weißes Licht durch kühlen Natriumdampf, fehlt im Spektrum genau diese gelbe Linie. Emissions- und Absorptionslinien stimmen überein.",
+    "exercises": [
+     "Beobachte Linienspektren von Gasentladungsröhren mit einem Handspektroskop.",
+     "Unterscheide kontinuierliches, Emissions- und Absorptionsspektrum.",
+     "Wie erkennt man Elemente in der Sonne?",
+     "Erkläre die Natrium-Flammenfärbung.",
+     "Was sind Fraunhoferlinien?"
+    ],
+    "test": [
+     "Welches Spektrum senden glühende feste Körper aus?",
+     "Was ist typisch für Linienspektren?",
+     "Bei welcher Wellenlänge leuchtet Natrium?",
+     "Was fehlt im Absorptionsspektrum?",
+     "Wer entdeckte dunkle Linien im Sonnenspektrum?"
+    ],
+    "steps": [
+     "Zerlege das Licht mit Gitter oder Prisma.",
+     "Bestimme die Lage der Linien.",
+     "Vergleiche mit Tabellen.",
+     "Ordne das Element zu."
+    ],
+    "answers": [
+     "ein kontinuierliches Spektrum",
+     "wenige scharfe Linien",
+     "589 nm",
+     "die Linien des Gases",
+     "Fraunhofer"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Der Franck-Hertz-Versuch",
+    "theory": "Franck und Hertz beschleunigten 1914 Elektronen in Quecksilberdampf. Der Strom stieg mit der Spannung, fiel aber bei etwa 4,9 V plötzlich ab und stieg dann wieder. Elektronen können Quecksilberatome nur mit genau 4,9 eV anregen. Die angeregten Atome senden UV-Licht mit 254 nm aus. Der Versuch beweist diskrete Energieniveaus.",
+    "sample": "Die Strommaxima liegen bei 4,9 V, 9,8 V und 14,7 V Abstand.",
+    "worked": "Bei 9,8 V regt jedes Elektron zweimal ein Atom an. Der gleichbleibende Abstand zeigt eine feste Anregungsenergie.",
+    "exercises": [
+     "Beschreibe Aufbau und Ergebnis des Franck-Hertz-Versuchs.",
+     "Berechne die Wellenlänge der Strahlung für 4,9 eV.",
+     "Warum fällt der Strom bei 4,9 V ab?",
+     "Was beweist der Versuch?",
+     "Wie sieht der Versuch mit Neon aus?"
+    ],
+    "test": [
+     "Welches Gas nutzten Franck und Hertz?",
+     "Bei welcher Spannung fällt der Strom erstmals ab?",
+     "Was passiert bei 9,8 V?",
+     "Welche Strahlung senden angeregte Quecksilberatome aus?",
+     "Was beweist der Franck-Hertz-Versuch?"
+    ],
+    "steps": [
+     "Lies die Abstände der Maxima ab.",
+     "Bestimme die Anregungsenergie.",
+     "Berechne die zugehörige Wellenlänge.",
+     "Vergleiche mit dem Spektrum."
+    ],
+    "answers": [
+     "Quecksilberdampf",
+     "bei etwa 4,9 V",
+     "jedes Elektron regt zweimal an",
+     "UV-Licht mit 254 nm",
+     "diskrete Energieniveaus"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Das Bohrsche Atommodell und das Wasserstoffspektrum",
+    "theory": "Bohr postulierte 1913, dass Elektronen im Atom nur bestimmte Bahnen mit festen Energien besetzen. Beim Übergang zwischen Niveaus wird ein Photon mit ΔE = h · f ausgesandt oder absorbiert. Für Wasserstoff gilt E_n = −13,6 eV : n². Übergänge auf n = 2 ergeben die sichtbare Balmer-Serie.",
+    "sample": "Ein Elektron im Wasserstoffatom springt von n = 3 auf n = 2.",
+    "worked": "Die Energiedifferenz beträgt 13,6 · (1/4 − 1/9) eV ≈ 1,89 eV. Das Photon hat 656 nm, die rote Hα-Linie.",
+    "exercises": [
+     "Berechne die Wellenlänge des Übergangs von n = 4 auf n = 2.",
+     "Welche Energie braucht man, um Wasserstoff zu ionisieren?",
+     "Erkläre die Grenzen des Bohrschen Modells.",
+     "Zeichne ein Energieniveauschema des Wasserstoffs.",
+     "Warum liegt die Lyman-Serie im UV?"
+    ],
+    "test": [
+     "Was postulierte Bohr?",
+     "Wie lauten die Energieniveaus des Wasserstoffs?",
+     "Welche Linie entsteht im Beispiel?",
+     "Welche Serie liegt im sichtbaren Bereich?",
+     "Wie groß ist die Ionisierungsenergie von Wasserstoff?"
+    ],
+    "steps": [
+     "Bestimme Anfangs- und Endniveau.",
+     "Berechne beide Energien.",
+     "Bilde die Differenz.",
+     "Berechne die Wellenlänge."
+    ],
+    "answers": [
+     "feste Bahnen mit festen Energien",
+     "E_n = −13,6 eV : n²",
+     "die rote Hα-Linie bei 656 nm",
+     "die Balmer-Serie",
+     "13,6 eV"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Das Elektron im Potentialtopf",
+    "theory": "Im quantenmechanischen Modell wird ein Elektron durch eine Wellenfunktion beschrieben. Ist es in einem eindimensionalen Kasten der Länge L eingesperrt, sind nur stehende Wellen möglich mit λ = 2L : n. Daraus folgen die Energien E_n = n² · h² : (8 · m · L²). Die Energie ist gequantelt und hat ein Minimum größer als null.",
+    "sample": "Farbstoffmoleküle mit langen Kohlenstoffketten absorbieren sichtbares Licht.",
+    "worked": "Die Elektronen bewegen sich entlang der Kette wie in einem Potentialtopf. Die Kettenlänge bestimmt die Energiedifferenz und damit die Farbe.",
+    "exercises": [
+     "Berechne die Grundzustandsenergie eines Elektrons in einem Topf mit 1 nm.",
+     "Warum gibt es keine Energie null im Potentialtopf?",
+     "Wie ändern sich die Abstände der Niveaus bei größerem L?",
+     "Erkläre die Farbe von Farbstoffen mit dem Modell.",
+     "Vergleiche Potentialtopf und schwingende Saite."
+    ],
+    "test": [
+     "Wie wird ein Elektron quantenmechanisch beschrieben?",
+     "Welche Wellenlängen sind im Potentialtopf erlaubt?",
+     "Wie lauten die Energieniveaus?",
+     "Was bestimmt die Farbe eines Farbstoffs im Beispiel?",
+     "Kann die Energie im Potentialtopf null sein?"
+    ],
+    "steps": [
+     "Bestimme die Topflänge.",
+     "Setze n und L in die Formel ein.",
+     "Berechne die Niveaus.",
+     "Berechne die Übergangsenergie."
+    ],
+    "answers": [
+     "durch eine Wellenfunktion",
+     "λ = 2L : n",
+     "E_n = n² · h² : (8 · m · L²)",
+     "die Kettenlänge",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Röntgenstrahlung und Laser",
+    "theory": "In einer Röntgenröhre werden Elektronen auf eine Anode beschleunigt. Beim Abbremsen entsteht ein kontinuierliches Bremsspektrum mit einer kurzwelligen Grenze λ_min = h · c : (e · U). Zusätzlich treten scharfe charakteristische Linien des Anodenmaterials auf. Ein Laser erzeugt durch stimulierte Emission kohärentes, monochromatisches Licht; Voraussetzung ist eine Besetzungsinversion.",
+    "sample": "Eine Röntgenröhre wird mit 25 kV betrieben.",
+    "worked": "Die kürzeste Wellenlänge ist λ_min = 6,63 · 10⁻³⁴ · 3 · 10⁸ : (1,6 · 10⁻¹⁹ · 25 000) m ≈ 50 pm.",
+    "exercises": [
+     "Berechne λ_min bei 40 kV.",
+     "Unterscheide Bremsspektrum und charakteristisches Spektrum.",
+     "Erkläre stimulierte Emission.",
+     "Was ist eine Besetzungsinversion?",
+     "Nenne Anwendungen des Lasers in Medizin und Technik."
+    ],
+    "test": [
+     "Wie entsteht das Bremsspektrum?",
+     "Wie berechnet man die Grenzwellenlänge?",
+     "Welche Grenzwellenlänge ergibt das Beispiel?",
+     "Wodurch entsteht Laserlicht?",
+     "Was ist Voraussetzung für einen Laser?"
+    ],
+    "steps": [
+     "Bestimme die Anodenspannung.",
+     "Setze e · U gleich h · c : λ.",
+     "Danach: Berechne λ_min.",
+     "Ordne das Spektrum ein."
+    ],
+    "answers": [
+     "durch Abbremsen der Elektronen",
+     "λ_min = h · c : (e · U)",
+     "etwa 50 pm",
+     "durch stimulierte Emission",
+     "eine Besetzungsinversion"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Mehrelektronenatome und das Periodensystem",
+    "theory": "In Atomen mit mehreren Elektronen werden die Zustände durch Quantenzahlen beschrieben. Nach dem Pauli-Prinzip dürfen zwei Elektronen nicht in allen Quantenzahlen übereinstimmen. Die Elektronen besetzen die Zustände von unten nach oben und bilden Schalen. Die Anordnung im Periodensystem spiegelt diesen Schalenaufbau wider und erklärt die chemischen Eigenschaften.",
+    "sample": "Natrium hat elf Elektronen: zwei in der ersten, acht in der zweiten und eines in der dritten Schale.",
+    "worked": "Das einzelne Außenelektron ist leicht abzugeben. Deshalb ist Natrium wie alle Alkalimetalle sehr reaktionsfreudig.",
+    "exercises": [
+     "Erkläre das Pauli-Prinzip.",
+     "Wie viele Elektronen passen in die zweite Schale?",
+     "Begründe die Reaktionsfreudigkeit der Alkalimetalle.",
+     "Warum sind Edelgase reaktionsträge?",
+     "Ordne Elemente nach ihrem Schalenaufbau ins Periodensystem."
+    ],
+    "test": [
+     "Was besagt das Pauli-Prinzip?",
+     "Wie werden Zustände von Elektronen beschrieben?",
+     "Wie viele Außenelektronen hat Natrium?",
+     "Warum ist Natrium reaktionsfreudig?",
+     "Was spiegelt das Periodensystem wider?"
+    ],
+    "steps": [
+     "Bestimme die Elektronenzahl.",
+     "Besetze die Schalen von innen nach außen.",
+     "Bestimme die Außenelektronen.",
+     "Leite die chemischen Eigenschaften ab."
+    ],
+    "answers": [
+     "zwei Elektronen stimmen nie in allen Quantenzahlen überein",
+     "durch Quantenzahlen",
+     "eines",
+     "es gibt sein Außenelektron leicht ab",
+     "den Schalenaufbau der Atome"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Kernkräfte, Massendefekt und Bindungsenergie",
+    "theory": "Im Kern halten starke Kernkräfte die Nukleonen trotz der elektrischen Abstoßung der Protonen zusammen; sie wirken nur auf kurze Distanz. Die Masse eines Kerns ist kleiner als die Summe der Massen seiner Nukleonen. Dieser Massendefekt Δm entspricht nach E = Δm · c² der Bindungsenergie. Eisen-56 hat die größte Bindungsenergie pro Nukleon, etwa 8,8 MeV.",
+    "sample": "Ein Heliumkern ist um etwa 0,0304 u leichter als zwei Protonen und zwei Neutronen.",
+    "worked": "Das entspricht 0,0304 · 931,5 MeV ≈ 28,3 MeV Bindungsenergie, also etwa 7,1 MeV pro Nukleon.",
+    "exercises": [
+     "Berechne die Bindungsenergie von Lithium-7 aus Massentabellen.",
+     "Warum setzen Spaltung schwerer und Fusion leichter Kerne Energie frei?",
+     "Erkläre die Kurve der Bindungsenergie pro Nukleon.",
+     "Wie groß ist die Reichweite der Kernkraft?",
+     "Rechne 1 u in MeV um."
+    ],
+    "test": [
+     "Was hält den Kern zusammen?",
+     "Was ist der Massendefekt?",
+     "Wie groß ist die Bindungsenergie des Heliumkerns?",
+     "Welcher Kern hat die größte Bindungsenergie pro Nukleon?",
+     "Wie hängen Massendefekt und Bindungsenergie zusammen?"
+    ],
+    "steps": [
+     "Addiere die Nukleonenmassen.",
+     "Subtrahiere die Kernmasse.",
+     "Rechne den Massendefekt in MeV um.",
+     "Teile durch die Nukleonenzahl."
+    ],
+    "answers": [
+     "die starke Kernkraft",
+     "die fehlende Masse gegenüber den Einzelnukleonen",
+     "etwa 28,3 MeV",
+     "Eisen-56",
+     "E = Δm · c²"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Zerfallsarten und Zerfallsreihen",
+    "theory": "Beim Alphazerfall sendet ein Kern einen Heliumkern aus; Massenzahl −4, Ordnungszahl −2. Beim Beta-minus-Zerfall wandelt sich ein Neutron in ein Proton, ein Elektron und ein Antineutrino um; die Ordnungszahl steigt um 1. Beim Beta-plus-Zerfall entsteht ein Positron. Gammastrahlung begleitet oft die Zerfälle, wenn der Tochterkern angeregt ist. Schwere Kerne zerfallen über Zerfallsreihen zu stabilen Bleiisotopen.",
+    "sample": "Radium-226 zerfällt durch Alphazerfall.",
+    "worked": "Es entsteht Radon-222: Die Massenzahl sinkt um 4, die Ordnungszahl von 88 auf 86.",
+    "exercises": [
+     "Stelle die Zerfallsgleichung für den Beta-minus-Zerfall von Kohlenstoff-14 auf.",
+     "Wie entsteht beim Betazerfall ein Elektron aus dem Kern?",
+     "Lies einen Zerfallsweg in der Nuklidkarte ab.",
+     "Warum ist Radon in Kellern ein Gesundheitsrisiko?",
+     "Was ist ein Positron?"
+    ],
+    "test": [
+     "Was sendet ein Kern beim Alphazerfall aus?",
+     "Wie ändert sich die Ordnungszahl beim Beta-minus-Zerfall?",
+     "Welcher Kern entsteht aus Radium-226?",
+     "Wann tritt Gammastrahlung auf?",
+     "Wo enden schwere Zerfallsreihen?"
+    ],
+    "steps": [
+     "Notiere den Mutterkern mit A und Z.",
+     "Wähle die Zerfallsart.",
+     "Berechne A und Z des Tochterkerns.",
+     "Bestimme das Element."
+    ],
+    "answers": [
+     "einen Heliumkern",
+     "sie steigt um 1",
+     "Radon-222",
+     "wenn der Tochterkern angeregt ist",
+     "bei stabilen Bleiisotopen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Das Zerfallsgesetz und die Aktivität",
+    "theory": "Die Anzahl der noch nicht zerfallenen Kerne nimmt exponentiell ab: N(t) = N₀ · e^(−λ · t) mit der Zerfallskonstanten λ. Die Halbwertszeit ist T½ = ln 2 : λ. Die Aktivität A = λ · N gibt die Zerfälle pro Sekunde an, Einheit Becquerel. Mit der C-14-Methode bestimmt man das Alter organischer Funde bis etwa 50 000 Jahre.",
+    "sample": "In einem Holzfund ist nur noch ein Viertel des ursprünglichen C-14 enthalten.",
+    "worked": "Es sind zwei Halbwertszeiten vergangen, also etwa 2 · 5730 = 11 460 Jahre.",
+    "exercises": [
+     "Berechne λ für Iod-131 mit T½ = 8 d.",
+     "Wie alt ist ein Fund mit 10 % des ursprünglichen C-14?",
+     "Bestimme die Halbwertszeit aus einer Messreihe mit logarithmischer Darstellung.",
+     "Berechne die Aktivität von 1 g Radium-226.",
+     "Warum funktioniert die C-14-Methode nur bis etwa 50 000 Jahre?"
+    ],
+    "test": [
+     "Wie lautet das Zerfallsgesetz?",
+     "Wie hängen λ und T½ zusammen?",
+     "Wie alt ist der Holzfund im Beispiel?",
+     "Was gibt die Aktivität an?",
+     "Wie weit reicht die C-14-Methode zurück?"
+    ],
+    "steps": [
+     "Bestimme den Restanteil N : N₀.",
+     "Logarithmiere die Gleichung.",
+     "Danach: Löse nach t auf.",
+     "Prüfe mit der Halbwertszeit."
+    ],
+    "answers": [
+     "N(t) = N₀ · e^(−λ · t)",
+     "T½ = ln 2 : λ",
+     "etwa 11 460 Jahre",
+     "die Zerfälle pro Sekunde",
+     "bis etwa 50 000 Jahre"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Kernreaktionen und Kernenergie",
+    "theory": "Bei der Spaltung eines Uran-235-Kerns durch ein langsames Neutron werden etwa 200 MeV frei, überwiegend als Bewegungsenergie der Spaltprodukte. Moderatoren bremsen schnelle Neutronen ab, damit sie weitere Spaltungen auslösen. Bei der Fusion von Deuterium und Tritium zu Helium werden 17,6 MeV frei. Energiebilanzen berechnet man über den Massendefekt der Reaktion.",
+    "sample": "1 kg Uran-235 enthält etwa 2,56 · 10²⁴ Kerne.",
+    "worked": "Bei vollständiger Spaltung werden rund 8 · 10¹³ J frei, so viel wie bei der Verbrennung von etwa 2700 t Steinkohle.",
+    "exercises": [
+     "Berechne die Energie einer D-T-Fusion aus den Kernmassen.",
+     "Welche Aufgabe hat der Moderator?",
+     "Vergleiche die Energiedichte von Uran und Kohle.",
+     "Stelle eine mögliche Spaltgleichung von Uran-235 auf.",
+     "Warum ist Fusion technisch so schwierig?"
+    ],
+    "test": [
+     "Wie viel Energie setzt eine U-235-Spaltung frei?",
+     "Was bewirkt ein Moderator?",
+     "Wie viel Energie liefert die D-T-Fusion?",
+     "Wie viel Steinkohle entspricht 1 kg Uran-235 im Beispiel?",
+     "Wie berechnet man Energiebilanzen von Kernreaktionen?"
+    ],
+    "steps": [
+     "Stelle die Reaktionsgleichung auf.",
+     "Bilde die Massenbilanz.",
+     "Berechne den Massendefekt.",
+     "Rechne in Energie um."
+    ],
+    "answers": [
+     "etwa 200 MeV",
+     "er bremst Neutronen ab",
+     "17,6 MeV",
+     "etwa 2700 t",
+     "über den Massendefekt"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Dosimetrie und biologische Strahlenwirkung",
+    "theory": "Die Energiedosis D ist die absorbierte Strahlungsenergie pro Masse, Einheit Gray (Gy). Die Äquivalentdosis berücksichtigt die biologische Wirksamkeit der Strahlungsart: Alphastrahlung wirkt etwa 20-mal stärker als Gamma. Die Einheit ist Sievert. Hohe Dosen führen zu akuten Schäden, kleine Dosen erhöhen das Krebsrisiko statistisch.",
+    "sample": "Eine Person mit 70 kg absorbiert 0,7 J Gammastrahlung.",
+    "worked": "Die Energiedosis ist 0,01 Gy, die Äquivalentdosis 10 mSv. Das ist etwa das Fünffache der natürlichen Jahresdosis.",
+    "exercises": [
+     "Berechne die Äquivalentdosis bei 1 mGy Alphastrahlung.",
+     "Unterscheide deterministische und stochastische Strahlenschäden.",
+     "Wie hoch ist die natürliche Jahresdosis in Deutschland?",
+     "Welche Dosis erhält man bei einem Transatlantikflug?",
+     "Warum ist inkorporierte Alphastrahlung besonders gefährlich?"
+    ],
+    "test": [
+     "Wie ist die Energiedosis definiert?",
+     "Was berücksichtigt die Äquivalentdosis?",
+     "Welche Äquivalentdosis erhält die Person im Beispiel?",
+     "Um welchen Faktor wirkt Alphastrahlung stärker?",
+     "Was bewirken kleine Dosen?"
+    ],
+    "steps": [
+     "Bestimme die absorbierte Energie.",
+     "Teile durch die Masse.",
+     "Multipliziere mit dem Wichtungsfaktor.",
+     "Vergleiche mit Referenzwerten."
+    ],
+    "answers": [
+     "absorbierte Energie pro Masse",
+     "die biologische Wirksamkeit",
+     "10 mSv",
+     "etwa 20",
+     "sie erhöhen das Krebsrisiko statistisch"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Nachweisgeräte für ionisierende Strahlung",
+    "theory": "Im Geiger-Müller-Zählrohr ionisiert ein eintretendes Teilchen das Füllgas; durch die hohe Spannung entsteht eine Elektronenlawine und ein messbarer Impuls. In der Nebelkammer kondensiert übersättigter Alkoholdampf an Ionen und macht Teilchenspuren sichtbar. Halbleiterdetektoren und Szintillationszähler messen zusätzlich die Energie der Strahlung.",
+    "sample": "In einer Nebelkammer erscheinen kurze dicke und lange dünne Spuren.",
+    "worked": "Kurze dicke Spuren stammen von Alphateilchen, die stark ionisieren. Lange dünne Spuren stammen von Elektronen oder Myonen.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Geiger-Müller-Zählrohrs.",
+     "Baue eine einfache Nebelkammer mit Trockeneis.",
+     "Wie unterscheidet man Strahlungsarten in der Nebelkammer?",
+     "Warum misst man vor jedem Versuch die Nullrate?",
+     "Was ist der Vorteil eines Szintillationszählers?"
+    ],
+    "test": [
+     "Was passiert im Zählrohr beim Eintritt eines Teilchens?",
+     "Wodurch werden Spuren in der Nebelkammer sichtbar?",
+     "Welche Spuren stammen von Alphateilchen?",
+     "Welche Detektoren messen die Energie der Strahlung?",
+     "Was ist die Nullrate?"
+    ],
+    "steps": [
+     "Wähle das passende Nachweisgerät.",
+     "Danach: Miss die Nullrate.",
+     "Miss mit dem Präparat.",
+     "Ziehe die Nullrate ab und deute."
+    ],
+    "answers": [
+     "das Gas wird ionisiert und eine Lawine entsteht",
+     "durch Kondensation an Ionen",
+     "die kurzen dicken",
+     "Halbleiter- und Szintillationsdetektoren",
+     "die Zählrate ohne Präparat"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Die Postulate Einsteins",
+    "theory": "Einstein formulierte 1905 zwei Postulate: Die physikalischen Gesetze gelten in allen Inertialsystemen gleich, und die Lichtgeschwindigkeit im Vakuum ist in allen Inertialsystemen gleich groß. Das Michelson-Morley-Experiment hatte keinen Äther gefunden. Aus den Postulaten folgt, dass Zeit und Raum relativ sind.",
+    "sample": "Ein Raumschiff fliegt mit halber Lichtgeschwindigkeit und sendet einen Lichtblitz nach vorn.",
+    "worked": "Die Besatzung misst c, ein Beobachter auf der Erde ebenfalls c, nicht 1,5 c. Geschwindigkeiten addieren sich nicht einfach.",
+    "exercises": [
+     "Formuliere die beiden Postulate Einsteins.",
+     "Beschreibe das Michelson-Morley-Experiment.",
+     "Warum widersprechen die Postulate der klassischen Geschwindigkeitsaddition?",
+     "Was bedeutet Relativität der Gleichzeitigkeit?",
+     "Nenne Belege für die Konstanz der Lichtgeschwindigkeit."
+    ],
+    "test": [
+     "Wie lautet das erste Postulat?",
+     "Wie lautet das zweite Postulat?",
+     "Welche Lichtgeschwindigkeit misst der Erdbeobachter im Beispiel?",
+     "Was fand das Michelson-Morley-Experiment nicht?",
+     "Was folgt aus den Postulaten für Raum und Zeit?"
+    ],
+    "steps": [
+     "Lege die Bezugssysteme fest.",
+     "Wende die Postulate an.",
+     "Vergleiche mit der klassischen Erwartung.",
+     "Zum Schluss: Ziehe Folgerungen."
+    ],
+    "answers": [
+     "Physikgesetze gelten in allen Inertialsystemen gleich",
+     "c ist in allen Inertialsystemen gleich",
+     "c",
+     "einen Äther",
+     "sie sind relativ"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Zeitdilatation und Längenkontraktion",
+    "theory": "Bewegte Uhren gehen langsamer: Δt = γ · Δt₀ mit γ = 1 : √(1 − v²/c²). Bewegte Maßstäbe sind in Bewegungsrichtung verkürzt: l = l₀ : γ. Myonen aus der oberen Atmosphäre erreichen den Erdboden nur, weil ihre Lebensdauer im Erdsystem gedehnt ist. GPS-Satelliten müssen relativistische Effekte korrigieren.",
+    "sample": "Myonen entstehen in 10 km Höhe und fliegen mit 0,998 c; ihre Eigenlebensdauer beträgt 2,2 µs.",
+    "worked": "Mit γ ≈ 15,8 leben sie im Erdsystem etwa 35 µs und kommen über 10 km weit. Klassisch wären es nur etwa 660 m.",
+    "exercises": [
+     "Berechne γ für v = 0,8 c.",
+     "Wie lang erscheint ein 100-m-Raumschiff bei 0,6 c?",
+     "Erkläre den Myonenzerfall aus Sicht des Myons.",
+     "Warum muss GPS relativistisch korrigiert werden?",
+     "Diskutiere das Zwillingsparadoxon."
+    ],
+    "test": [
+     "Wie lautet die Formel der Zeitdilatation?",
+     "Wie berechnet man den Lorentzfaktor?",
+     "Wie lange leben die Myonen im Erdsystem im Beispiel?",
+     "Was passiert mit bewegten Maßstäben?",
+     "Welches technische System muss Relativität berücksichtigen?"
+    ],
+    "steps": [
+     "Bestimme die Geschwindigkeit.",
+     "Danach: Berechne den Lorentzfaktor γ.",
+     "Wende Zeitdilatation oder Längenkontraktion an.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "Δt = γ · Δt₀",
+     "γ = 1 : √(1 − v²/c²)",
+     "etwa 35 µs",
+     "sie sind in Bewegungsrichtung verkürzt",
+     "GPS"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Masse und Energie",
+    "theory": "Aus der Relativitätstheorie folgt die Äquivalenz von Masse und Energie: E = m · c². Ein ruhender Körper hat die Ruheenergie m₀ · c². Seine Gesamtenergie bei Bewegung ist γ · m₀ · c². Kein massebehafteter Körper kann die Lichtgeschwindigkeit erreichen, weil seine Energie dabei über alle Grenzen wachsen müsste.",
+    "sample": "Die Sonne strahlt pro Sekunde etwa 3,8 · 10²⁶ J ab.",
+    "worked": "Das entspricht einem Massenverlust von 3,8 · 10²⁶ : (9 · 10¹⁶) kg ≈ 4,2 Millionen Tonnen pro Sekunde.",
+    "exercises": [
+     "Berechne die Ruheenergie eines Elektrons in MeV.",
+     "Wie viel Energie steckt in 1 g Masse?",
+     "Warum kann ein Teilchen nicht auf Lichtgeschwindigkeit beschleunigt werden?",
+     "Berechne die Gesamtenergie eines Protons bei 0,9 c.",
+     "Erkläre den Massendefekt mit E = m · c²."
+    ],
+    "test": [
+     "Wie lautet Einsteins Masse-Energie-Beziehung?",
+     "Was ist die Ruheenergie?",
+     "Wie viel Masse verliert die Sonne pro Sekunde?",
+     "Kann ein massebehafteter Körper c erreichen?",
+     "Wie groß ist die Gesamtenergie eines bewegten Körpers?"
+    ],
+    "steps": [
+     "Bestimme Masse oder Energie.",
+     "Wende E = m · c² an.",
+     "Rechne die Einheiten um.",
+     "Deute die Größenordnung."
+    ],
+    "answers": [
+     "E = m · c²",
+     "m₀ · c²",
+     "etwa 4,2 Millionen Tonnen",
+     "nein",
+     "γ · m₀ · c²"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Sterne: Helligkeit, Temperatur und Spektralklassen",
+    "theory": "Die Oberflächentemperatur eines Sterns bestimmt seine Farbe: Nach dem Wienschen Verschiebungsgesetz ist λ_max · T ≈ 2,9 · 10⁻³ m·K. Die Leuchtkraft L = 4π · R² · σ · T⁴ hängt von Radius und Temperatur ab. Im Hertzsprung-Russell-Diagramm trägt man Leuchtkraft gegen Temperatur auf; die meisten Sterne liegen auf der Hauptreihe.",
+    "sample": "Die Sonne hat ihr Strahlungsmaximum bei etwa 500 nm.",
+    "worked": "Daraus folgt T ≈ 2,9 · 10⁻³ : 5 · 10⁻⁷ K ≈ 5800 K. Rote Sterne sind kühler, blaue heißer.",
+    "exercises": [
+     "Bestimme die Temperatur eines Sterns mit λ_max = 300 nm.",
+     "Erkläre den Aufbau des Hertzsprung-Russell-Diagramms.",
+     "Warum leuchten Riesensterne trotz geringer Temperatur hell?",
+     "Was sind Spektralklassen?",
+     "Wo liegt die Sonne im HRD?"
+    ],
+    "test": [
+     "Was bestimmt die Farbe eines Sterns?",
+     "Wie lautet das Wiensche Verschiebungsgesetz?",
+     "Welche Temperatur hat die Sonnenoberfläche im Beispiel?",
+     "Wovon hängt die Leuchtkraft ab?",
+     "Wo liegen die meisten Sterne im HRD?"
+    ],
+    "steps": [
+     "Bestimme λ_max aus dem Spektrum.",
+     "Berechne T mit dem Wienschen Gesetz.",
+     "Danach: Ordne die Farbe zu.",
+     "Verorte den Stern im HRD."
+    ],
+    "answers": [
+     "seine Oberflächentemperatur",
+     "λ_max · T ≈ 2,9 · 10⁻³ m·K",
+     "etwa 5800 K",
+     "von Radius und Temperatur",
+     "auf der Hauptreihe"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Sternentwicklung",
+    "theory": "Sterne entstehen aus kollabierenden Gas- und Staubwolken. Auf der Hauptreihe fusionieren sie Wasserstoff zu Helium. Ist der Wasserstoff im Kern verbraucht, blähen sie sich zu Roten Riesen auf. Sonnenähnliche Sterne enden als Weiße Zwerge, massereiche Sterne explodieren als Supernova und hinterlassen Neutronensterne oder Schwarze Löcher. Elemente schwerer als Eisen entstehen in Supernovae und Neutronensternverschmelzungen.",
+    "sample": "Die Sonne ist etwa 4,6 Milliarden Jahre alt und wird noch etwa 5 Milliarden Jahre auf der Hauptreihe bleiben.",
+    "worked": "Danach wird sie zum Roten Riesen und endet als Weißer Zwerg. Für eine Supernova ist sie zu massearm.",
+    "exercises": [
+     "Beschreibe die Entwicklung eines sonnenähnlichen Sterns.",
+     "Was passiert bei einer Supernova?",
+     "Woher stammen die Elemente in unserem Körper?",
+     "Was ist ein Neutronenstern?",
+     "Zeichne den Entwicklungsweg der Sonne im HRD."
+    ],
+    "test": [
+     "Woraus entstehen Sterne?",
+     "Was fusionieren Hauptreihensterne?",
+     "Wie wird die Sonne enden?",
+     "Was hinterlassen massereiche Sterne?",
+     "Wo entstehen Elemente schwerer als Eisen?"
+    ],
+    "steps": [
+     "Bestimme die Sternmasse.",
+     "Beschreibe die Hauptreihenphase.",
+     "Beschreibe die Spätphase.",
+     "Nenne das Endstadium."
+    ],
+    "answers": [
+     "aus kollabierenden Gas- und Staubwolken",
+     "Wasserstoff zu Helium",
+     "als Weißer Zwerg",
+     "Neutronensterne oder Schwarze Löcher",
+     "in Supernovae und Neutronensternverschmelzungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Das expandierende Universum",
+    "theory": "Hubble stellte 1929 fest, dass sich ferne Galaxien von uns entfernen, und zwar umso schneller, je weiter sie entfernt sind: v = H₀ · d mit H₀ ≈ 70 km/s pro Megaparsec. Die Rotverschiebung ihrer Spektrallinien zeigt die Expansion des Raums. Rechnet man zurück, ergibt sich ein Alter des Universums von etwa 13,8 Milliarden Jahren. Die kosmische Hintergrundstrahlung ist ein Nachhall des heißen Urknalls.",
+    "sample": "Eine Galaxie entfernt sich mit 7000 km/s von uns.",
+    "worked": "Nach dem Hubble-Gesetz ist sie etwa 100 Megaparsec, also rund 326 Millionen Lichtjahre entfernt.",
+    "exercises": [
+     "Berechne die Entfernung einer Galaxie mit 21 000 km/s.",
+     "Erkläre die kosmologische Rotverschiebung.",
+     "Schätze das Weltalter aus 1 : H₀ ab.",
+     "Was ist die kosmische Hintergrundstrahlung?",
+     "Welche Belege gibt es für den Urknall?"
+    ],
+    "test": [
+     "Was entdeckte Hubble 1929?",
+     "Wie lautet das Hubble-Gesetz?",
+     "Wie weit ist die Galaxie im Beispiel entfernt?",
+     "Wie alt ist das Universum etwa?",
+     "Was ist die Hintergrundstrahlung?"
+    ],
+    "steps": [
+     "Bestimme die Fluchtgeschwindigkeit aus der Rotverschiebung.",
+     "Setze in v = H₀ · d ein.",
+     "Danach: Löse nach d auf.",
+     "Rechne in Lichtjahre um."
+    ],
+    "answers": [
+     "ferne Galaxien entfernen sich von uns",
+     "v = H₀ · d",
+     "etwa 100 Megaparsec",
+     "etwa 13,8 Milliarden Jahre",
+     "ein Nachhall des heißen Urknalls"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l25": {
+   "de": {
+    "title": "Schwarze Löcher und Gravitationswellen",
+    "theory": "Ein Schwarzes Loch ist ein Gebiet, aus dem wegen der extrem starken Gravitation nicht einmal Licht entkommen kann. Seine Grenze ist der Ereignishorizont mit dem Schwarzschildradius r_S = 2 · G · M : c². Verschmelzen zwei Schwarze Löcher, entstehen Gravitationswellen, Schwingungen der Raumzeit, die Einstein vorhergesagt hatte. Sie wurden 2015 erstmals mit den LIGO-Detektoren nachgewiesen.",
+    "sample": "Für die Sonne ergäbe sich ein Schwarzschildradius von etwa 3 km.",
+    "worked": "Man müsste die ganze Sonnenmasse auf eine Kugel mit 3 km Radius zusammendrücken. Die Sonne wird aber kein Schwarzes Loch, sie ist zu massearm.",
+    "exercises": [
+     "Berechne den Schwarzschildradius der Erde.",
+     "Wie wurden Gravitationswellen nachgewiesen?",
+     "Was zeigt das erste Bild eines Schwarzen Lochs von 2019?",
+     "Warum kann Licht einem Schwarzen Loch nicht entkommen?",
+     "Was befindet sich im Zentrum der Milchstraße?"
+    ],
+    "test": [
+     "Was ist ein Schwarzes Loch?",
+     "Wie berechnet man den Schwarzschildradius?",
+     "Wie groß wäre der Schwarzschildradius der Sonne?",
+     "Wann wurden Gravitationswellen erstmals gemessen?",
+     "Was sind Gravitationswellen?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Masse.",
+     "Setze in r_S = 2 · G · M : c² ein.",
+     "Berechne den Radius.",
+     "Vergleiche mit dem wirklichen Radius."
+    ],
+    "answers": [
+     "ein Gebiet, aus dem kein Licht entkommt",
+     "r_S = 2 · G · M : c²",
+     "etwa 3 km",
+     "2015",
+     "Schwingungen der Raumzeit"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "d91711bcf31f9b5eed01c638957eec072f849201df60ffe519588fbdc6d8956a",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-physik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (ab 2024/25), Qualifikationsphase Q1/Q2: elektrisches und magnetisches Feld, Bewegung geladener Teilchen, elektromagnetische Induktion, Schwingungen und Wellen, Interferenz; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Qualifikationsphase Q1/Q2 (Klasse 12)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Das elektrische Feld",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05"
+   ]
+  },
+  {
+   "title": "Geladene Teilchen in Feldern",
+   "keys": [
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11"
+   ]
+  },
+  {
+   "title": "Elektromagnetische Induktion",
+   "keys": [
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15"
+   ]
+  },
+  {
+   "title": "Schwingungen",
+   "keys": [
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18"
+   ]
+  },
+  {
+   "title": "Wellen",
+   "keys": [
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20",
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24",
+    "eu-year-de-medium-12-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Ladung und Coulombsches Gesetz",
+    "theory": "Elektrische Ladung ist gequantelt: Jede Ladung ist ein ganzzahliges Vielfaches der Elementarladung e ≈ 1,602 · 10⁻¹⁹ C. Zwei Punktladungen üben aufeinander die Kraft F = Q₁ · Q₂ : (4π · ε₀ · r²) aus, mit ε₀ ≈ 8,85 · 10⁻¹² C²/(N·m²). Die Kraft ist abstoßend bei gleichen und anziehend bei ungleichen Vorzeichen.",
+    "sample": "Zwei Kugeln mit je 10 nC sind 10 cm voneinander entfernt.",
+    "worked": "Die Kraft beträgt etwa 9 · 10⁹ · 10⁻⁸ · 10⁻⁸ : 0,01 N ≈ 9 · 10⁻⁵ N. Sie ist abstoßend.",
+    "exercises": [
+     "Berechne die Kraft zwischen Proton und Elektron im Wasserstoffatom (r ≈ 5,3 · 10⁻¹¹ m).",
+     "Vergleiche elektrische und Gravitationskraft zwischen zwei Protonen.",
+     "Wie ändert sich die Kraft bei halbem Abstand?",
+     "Wie viele Elektronen bilden eine Ladung von 1 nC?",
+     "Beschreibe den Aufbau einer Coulomb-Drehwaage."
+    ],
+    "test": [
+     "Wie groß ist die Elementarladung?",
+     "Wie lautet das Coulombsche Gesetz?",
+     "Wie groß ist die Kraft im Beispiel?",
+     "Was bedeutet: Ladung ist gequantelt?",
+     "Wie verändert sich die Kraft mit dem Abstand?"
+    ],
+    "steps": [
+     "Notiere Ladungen und Abstand in SI-Einheiten.",
+     "Setze in das Coulombsche Gesetz ein.",
+     "Rechne mit Zehnerpotenzen.",
+     "Bestimme die Richtung der Kraft."
+    ],
+    "answers": [
+     "etwa 1,602 · 10⁻¹⁹ C",
+     "F = Q₁ · Q₂ : (4π · ε₀ · r²)",
+     "etwa 9 · 10⁻⁵ N",
+     "sie ist ein Vielfaches von e",
+     "sie nimmt mit dem Quadrat des Abstands ab"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Die elektrische Feldstärke",
+    "theory": "Um eine Ladung herum besteht ein elektrisches Feld. Seine Stärke ist die Kraft auf eine positive Probeladung geteilt durch diese Ladung: E = F : q, Einheit N/C oder V/m. Feldlinien beginnen an positiven und enden an negativen Ladungen. Zwischen zwei parallelen geladenen Platten ist das Feld homogen.",
+    "sample": "Auf eine Probeladung von 2 nC wirkt im Feld eine Kraft von 6 · 10⁻⁵ N.",
+    "worked": "Die Feldstärke beträgt E = 6 · 10⁻⁵ N : 2 · 10⁻⁹ C = 30 000 N/C.",
+    "exercises": [
+     "Zeichne das Feldlinienbild zweier ungleichnamiger Punktladungen.",
+     "Berechne die Feldstärke im Abstand 1 m von 1 µC.",
+     "Wie macht man Feldlinien mit Grieß in Öl sichtbar?",
+     "Warum ist das Feld zwischen Kondensatorplatten homogen?",
+     "Welche Kraft erfährt ein Elektron bei 10⁴ V/m?"
+    ],
+    "test": [
+     "Wie ist die elektrische Feldstärke definiert?",
+     "Welche Einheit hat die Feldstärke?",
+     "Wie groß ist die Feldstärke im Beispiel?",
+     "Wo beginnen und enden Feldlinien?",
+     "Wo ist ein Feld homogen?"
+    ],
+    "steps": [
+     "Bestimme Kraft und Probeladung.",
+     "Danach: Teile F durch q.",
+     "Gib die Richtung an.",
+     "Zeichne die Feldlinien."
+    ],
+    "answers": [
+     "E = F : q",
+     "N/C bzw. V/m",
+     "30 000 N/C",
+     "an positiven und negativen Ladungen",
+     "zwischen parallelen Platten"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Spannung, Potential und Energie im Feld",
+    "theory": "Verschiebt man eine Ladung q im elektrischen Feld, wird Arbeit verrichtet. Die Spannung zwischen zwei Punkten ist diese Arbeit pro Ladung: U = W : q. Im homogenen Feld eines Plattenkondensators gilt E = U : d. Ein Elektron, das die Spannung U durchläuft, gewinnt die Energie e · U; 1 eV ≈ 1,6 · 10⁻¹⁹ J.",
+    "sample": "Ein Elektron wird aus der Ruhe mit 100 V beschleunigt.",
+    "worked": "Es gewinnt 100 eV. Aus ½ · m · v² = e · U folgt v ≈ 5,9 · 10⁶ m/s.",
+    "exercises": [
+     "Berechne die Feldstärke zwischen Platten mit 2 cm Abstand an 500 V.",
+     "Wie schnell wird ein Elektron nach 1000 V?",
+     "Rechne 5 keV in Joule um.",
+     "Was sind Äquipotentialflächen?",
+     "Warum ist das Elektronvolt in der Atomphysik praktisch?"
+    ],
+    "test": [
+     "Wie ist die Spannung definiert?",
+     "Wie hängen E, U und d im Plattenkondensator zusammen?",
+     "Welche Geschwindigkeit erreicht das Elektron im Beispiel?",
+     "Wie viel Joule sind 1 eV?",
+     "Welche Energie gewinnt ein Elektron bei der Spannung U?"
+    ],
+    "steps": [
+     "Bestimme die durchlaufene Spannung.",
+     "Berechne den Energiegewinn e · U.",
+     "Setze ihn gleich der kinetischen Energie.",
+     "Zum Schluss: Löse nach v auf."
+    ],
+    "answers": [
+     "U = W : q",
+     "E = U : d",
+     "etwa 5,9 · 10⁶ m/s",
+     "etwa 1,6 · 10⁻¹⁹ J",
+     "e · U"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Der Kondensator",
+    "theory": "Ein Kondensator speichert Ladung und Energie. Seine Kapazität ist C = Q : U, Einheit Farad (F). Für einen Plattenkondensator gilt C = ε₀ · εᵣ · A : d. Ein Dielektrikum erhöht die Kapazität um den Faktor εᵣ. Die gespeicherte Energie beträgt E = ½ · C · U².",
+    "sample": "Ein Kondensator mit 470 µF wird auf 12 V geladen.",
+    "worked": "Er trägt Q = 5,6 mC und speichert E = ½ · 470 · 10⁻⁶ · 144 J ≈ 34 mJ.",
+    "exercises": [
+     "Berechne die Kapazität eines Plattenkondensators mit 0,1 m² und 1 mm Abstand.",
+     "Wie ändert sich die Kapazität bei doppeltem Plattenabstand?",
+     "Wozu dienen Kondensatoren in Blitzgeräten?",
+     "Was bewirkt ein Dielektrikum?",
+     "Berechne die Energie in einem 1-F-Kondensator bei 5 V."
+    ],
+    "test": [
+     "Wie ist die Kapazität definiert?",
+     "Wie berechnet man die Kapazität eines Plattenkondensators?",
+     "Wie viel Energie speichert der Kondensator im Beispiel?",
+     "Um welchen Faktor ändert ein Dielektrikum die Kapazität?",
+     "In welcher Einheit misst man Kapazität?"
+    ],
+    "steps": [
+     "Bestimme Fläche und Abstand.",
+     "Berechne die Kapazität.",
+     "Berechne die Ladung Q = C · U.",
+     "Berechne die gespeicherte Energie."
+    ],
+    "answers": [
+     "C = Q : U",
+     "C = ε₀ · εᵣ · A : d",
+     "etwa 34 mJ",
+     "um den Faktor εᵣ",
+     "in Farad"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Auf- und Entladen eines Kondensators",
+    "theory": "Lädt man einen Kondensator über einen Widerstand R, steigt seine Spannung nicht sprunghaft, sondern exponentiell an. Beim Entladen fällt die Spannung exponentiell ab: U(t) = U₀ · e^(−t/τ) mit der Zeitkonstanten τ = R · C. Nach einer Zeitkonstanten ist die Spannung auf etwa 37 % gesunken.",
+    "sample": "Ein Kondensator mit 100 µF entlädt sich über 10 kΩ.",
+    "worked": "Die Zeitkonstante beträgt τ = 1 s. Nach 5 s ist er praktisch vollständig entladen.",
+    "exercises": [
+     "Berechne τ für 220 µF und 47 kΩ.",
+     "Nimm eine Entladekurve mit einem Messwerterfassungssystem auf.",
+     "Bestimme τ grafisch aus einer Entladekurve.",
+     "Wie hängt der Strom beim Entladen von der Zeit ab?",
+     "Wozu nutzt man RC-Glieder als Zeitglieder?"
+    ],
+    "test": [
+     "Wie verläuft die Spannung beim Entladen?",
+     "Wie berechnet man die Zeitkonstante?",
+     "Welche Zeitkonstante hat das Beispiel?",
+     "Auf wie viel Prozent ist U nach τ gesunken?",
+     "Wann ist ein Kondensator praktisch entladen?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme R und C.",
+     "Danach: Berechne τ = R · C.",
+     "Setze in die Exponentialfunktion ein.",
+     "Zum Schluss: Deute den Verlauf."
+    ],
+    "answers": [
+     "exponentiell abfallend",
+     "τ = R · C",
+     "1 s",
+     "auf etwa 37 %",
+     "nach etwa 5 τ"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Der Millikan-Versuch",
+    "theory": "Millikan untersuchte 1909 geladene Öltröpfchen zwischen Kondensatorplatten. Schwebt ein Tröpfchen, gleicht die elektrische Kraft q · E die Gewichtskraft m · g aus. Er fand, dass alle Ladungen Vielfache einer kleinsten Ladung sind, der Elementarladung. Damit wurde die Quantelung der Ladung experimentell bewiesen.",
+    "sample": "Ein Tröpfchen der Masse 3,3 · 10⁻¹⁵ kg schwebt bei einer Feldstärke von 1 · 10⁵ V/m.",
+    "worked": "Seine Ladung ist q = m · g : E ≈ 3,2 · 10⁻¹⁹ C, also zwei Elementarladungen.",
+    "exercises": [
+     "Berechne die Ladung eines schwebenden Tröpfchens aus gegebenen Werten.",
+     "Warum ist die Masse des Tröpfchens schwer zu bestimmen?",
+     "Was bewies Millikan?",
+     "Erkläre die Schwebemethode mit einer Kräftebilanz.",
+     "Wie bestimmt man die Masse über die Sinkgeschwindigkeit?"
+    ],
+    "test": [
+     "Was untersuchte Millikan?",
+     "Welche Kräfte sind beim Schweben im Gleichgewicht?",
+     "Wie viele Elementarladungen trägt das Beispieltröpfchen?",
+     "Was wurde mit dem Versuch bewiesen?",
+     "In welchem Jahr führte Millikan den Versuch durch?"
+    ],
+    "steps": [
+     "Stelle die Kräftebilanz auf.",
+     "Berechne q = m · g : E.",
+     "Danach: Teile durch e.",
+     "Prüfe auf Ganzzahligkeit."
+    ],
+    "answers": [
+     "geladene Öltröpfchen",
+     "elektrische Kraft und Gewichtskraft",
+     "zwei",
+     "die Quantelung der Ladung",
+     "1909"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Elektronen im Querfeld",
+    "theory": "Tritt ein Elektron mit der Geschwindigkeit v₀ senkrecht zu den Feldlinien in ein homogenes elektrisches Feld ein, bewegt es sich wie bei einem waagerechten Wurf: gleichförmig in Eintrittsrichtung und gleichmäßig beschleunigt senkrecht dazu. Die Bahn ist eine Parabel. So arbeiten Ablenkplatten in der Braunschen Röhre.",
+    "sample": "Elektronen mit 2 · 10⁷ m/s durchlaufen 5 cm lange Platten mit 2 · 10⁴ V/m.",
+    "worked": "Die Beschleunigung ist a = e · E : m ≈ 3,5 · 10¹⁵ m/s². In 2,5 ns werden sie um etwa 1,1 cm abgelenkt.",
+    "exercises": [
+     "Berechne die Ablenkung eines Elektrons in einem Querfeld.",
+     "Vergleiche die Bahn mit dem waagerechten Wurf.",
+     "Wie hängt die Ablenkung von der Eintrittsgeschwindigkeit ab?",
+     "Erkläre den Aufbau einer Braunschen Röhre.",
+     "Warum spielt die Gewichtskraft keine Rolle?"
+    ],
+    "test": [
+     "Welche Bahn beschreibt das Elektron im Querfeld?",
+     "Welcher Bewegung entspricht das?",
+     "Wie groß ist die Ablenkung im Beispiel?",
+     "Wo werden Ablenkplatten genutzt?",
+     "Warum kann man die Gewichtskraft vernachlässigen?"
+    ],
+    "steps": [
+     "Berechne die Flugzeit im Feld.",
+     "Berechne die Beschleunigung a = e · E : m.",
+     "Berechne die Ablenkung ½ · a · t².",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "eine Parabel",
+     "dem waagerechten Wurf",
+     "etwa 1,1 cm",
+     "in der Braunschen Röhre",
+     "sie ist winzig gegen die elektrische Kraft"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Das magnetische Feld und die Flussdichte",
+    "theory": "Die Stärke eines Magnetfelds beschreibt die magnetische Flussdichte B, Einheit Tesla (T). Auf einen stromdurchflossenen Leiter der Länge l senkrecht zum Feld wirkt F = I · l · B. Im Inneren einer langen Spule gilt B = µ₀ · N · I : l mit µ₀ = 4π · 10⁻⁷ T·m/A. Das Erdmagnetfeld hat etwa 50 µT.",
+    "sample": "Eine Spule mit 500 Windungen und 25 cm Länge führt 2 A.",
+    "worked": "In ihrem Inneren beträgt B = 4π · 10⁻⁷ · 500 · 2 : 0,25 T ≈ 5 mT.",
+    "exercises": [
+     "Berechne B in einer Spule mit 1000 Windungen, 50 cm und 0,5 A.",
+     "Bestimme B mit einer Stromwaage.",
+     "Wie stark ist das Erdmagnetfeld im Vergleich?",
+     "Wie hängt B von der Windungsdichte ab?",
+     "Miss B mit einer Hallsonde."
+    ],
+    "test": [
+     "Was beschreibt die Flussdichte B?",
+     "Wie groß ist die Kraft auf einen Leiter im Feld?",
+     "Wie groß ist B im Beispiel?",
+     "Welche Flussdichte hat das Erdmagnetfeld etwa?",
+     "Wie berechnet man B in einer langen Spule?"
+    ],
+    "steps": [
+     "Bestimme N, I und l.",
+     "Setze in die Spulenformel ein.",
+     "Danach: Rechne mit µ₀.",
+     "Zum Schluss: Gib B in Tesla an."
+    ],
+    "answers": [
+     "die Stärke des Magnetfelds",
+     "F = I · l · B",
+     "etwa 5 mT",
+     "etwa 50 µT",
+     "B = µ₀ · N · I : l"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Die Lorentzkraft und Elektronen im Magnetfeld",
+    "theory": "Auf eine Ladung q, die sich mit v senkrecht zu einem Magnetfeld bewegt, wirkt die Lorentzkraft F = q · v · B senkrecht zu v und B. Sie verrichtet keine Arbeit, ändert also nur die Richtung. Ein Elektron beschreibt deshalb eine Kreisbahn mit dem Radius r = m · v : (e · B). Im Fadenstrahlrohr macht man diese Bahn sichtbar.",
+    "sample": "Elektronen mit 2,1 · 10⁷ m/s bewegen sich in einem Feld von 1 mT.",
+    "worked": "Der Bahnradius beträgt r = 9,1 · 10⁻³¹ · 2,1 · 10⁷ : (1,6 · 10⁻¹⁹ · 10⁻³) m ≈ 12 cm.",
+    "exercises": [
+     "Leite r = m · v : (e · B) aus F_L = F_Z her.",
+     "Bestimme die spezifische Ladung e/m mit dem Fadenstrahlrohr.",
+     "Warum verrichtet die Lorentzkraft keine Arbeit?",
+     "Wie bestimmt man die Richtung der Lorentzkraft mit der Drei-Finger-Regel?",
+     "Erkläre, wie Polarlichter entstehen."
+    ],
+    "test": [
+     "Wie berechnet man die Lorentzkraft?",
+     "Welche Bahn beschreibt ein Elektron senkrecht zum Feld?",
+     "Welcher Bahnradius ergibt sich im Beispiel?",
+     "Ändert die Lorentzkraft den Betrag der Geschwindigkeit?",
+     "Womit macht man die Elektronenbahn sichtbar?"
+    ],
+    "steps": [
+     "Setze Lorentzkraft gleich Zentripetalkraft.",
+     "Danach: Löse nach r auf.",
+     "Setze die Werte ein.",
+     "Prüfe die Richtung mit der Drei-Finger-Regel."
+    ],
+    "answers": [
+     "F = q · v · B",
+     "eine Kreisbahn",
+     "etwa 12 cm",
+     "nein",
+     "mit dem Fadenstrahlrohr"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Anwendungen: Hall-Effekt, Massenspektrometer, Teilchenbeschleuniger",
+    "theory": "Im Hall-Effekt werden bewegte Ladungsträger in einem Leiterplättchen durch die Lorentzkraft seitlich abgelenkt; es entsteht die Hallspannung U_H = B · I : (n · e · d). Hallsonden messen so Magnetfelder. Im Massenspektrometer trennt man Ionen nach ihrer Masse über den Bahnradius. Zyklotrone und Synchrotrone beschleunigen Teilchen auf Kreisbahnen.",
+    "sample": "Zwei Kohlenstoffisotope mit gleicher Ladung und Geschwindigkeit laufen im Massenspektrometer.",
+    "worked": "C-14 hat einen um den Faktor 14/12 größeren Bahnradius als C-12. So kann man Isotope trennen und nachweisen.",
+    "exercises": [
+     "Erkläre die Entstehung der Hallspannung.",
+     "Wie trennt ein Massenspektrometer Isotope?",
+     "Beschreibe das Prinzip eines Zyklotrons.",
+     "Wofür nutzt das CERN den Large Hadron Collider?",
+     "Bestimme B mit einer kalibrierten Hallsonde."
+    ],
+    "test": [
+     "Was lenkt die Ladungsträger im Hall-Effekt ab?",
+     "Wozu dienen Hallsonden?",
+     "Wie unterscheiden sich die Bahnradien von C-12 und C-14?",
+     "Was trennt man im Massenspektrometer?",
+     "Auf welchen Bahnen beschleunigt ein Zyklotron Teilchen?"
+    ],
+    "steps": [
+     "Beschreibe die Bewegung der Ladungen.",
+     "Bestimme die Richtung der Lorentzkraft.",
+     "Danach: Erkläre die Folge.",
+     "Nenne die Anwendung."
+    ],
+    "answers": [
+     "die Lorentzkraft",
+     "zur Messung von Magnetfeldern",
+     "der von C-14 ist 14/12-mal größer",
+     "Ionen nach ihrer Masse",
+     "auf Kreis- bzw. Spiralbahnen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Der Wienfilter",
+    "theory": "In einem Wienfilter stehen ein elektrisches und ein magnetisches Feld senkrecht zueinander und zur Teilchenbahn. Die elektrische Kraft q · E und die Lorentzkraft q · v · B wirken entgegengesetzt. Nur Teilchen mit v = E : B fliegen unabgelenkt hindurch. So lassen sich Teilchen einer bestimmten Geschwindigkeit auswählen, etwa vor einem Massenspektrometer.",
+    "sample": "In einem Wienfilter gilt E = 2 · 10⁴ V/m und B = 0,01 T.",
+    "worked": "Unabgelenkt passieren nur Teilchen mit v = 2 · 10⁴ : 0,01 m/s = 2 · 10⁶ m/s, unabhängig von Masse und Ladung.",
+    "exercises": [
+     "Leite die Durchlassbedingung v = E : B her.",
+     "Was passiert mit schnelleren Teilchen?",
+     "Warum hängt die Bedingung nicht von der Ladung ab?",
+     "Wie kombiniert man Wienfilter und Massenspektrometer?",
+     "Berechne B für v = 5 · 10⁵ m/s bei E = 10⁴ V/m."
+    ],
+    "test": [
+     "Wie sind die Felder im Wienfilter angeordnet?",
+     "Welche Teilchen passieren unabgelenkt?",
+     "Welche Geschwindigkeit wird im Beispiel ausgewählt?",
+     "Hängt die Durchlassbedingung von der Masse ab?",
+     "Wozu nutzt man einen Wienfilter?"
+    ],
+    "steps": [
+     "Zeichne beide Kräfte auf das Teilchen.",
+     "Setze q · E gleich q · v · B.",
+     "Danach: Löse nach v auf.",
+     "Setze die Feldstärken ein."
+    ],
+    "answers": [
+     "senkrecht zueinander und zur Bahn",
+     "solche mit v = E : B",
+     "2 · 10⁶ m/s",
+     "nein",
+     "zur Auswahl einer Geschwindigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Magnetischer Fluss und Induktionsgesetz",
+    "theory": "Der magnetische Fluss durch eine Fläche ist Φ = B · A · cos φ. Ändert sich der Fluss durch eine Spule mit N Windungen, wird die Spannung U_ind = −N · dΦ/dt induziert. Die Änderung kann durch Ändern von B, der Fläche A oder des Winkels entstehen. Das Minuszeichen drückt die Lenzsche Regel aus.",
+    "sample": "Das Feld in einer Spule mit 200 Windungen und 10 cm² steigt in 0,1 s gleichmäßig von 0 auf 0,5 T.",
+    "worked": "Die Flussänderung ist 5 · 10⁻⁴ Wb in 0,1 s. Die induzierte Spannung beträgt 200 · 5 · 10⁻³ V = 1 V.",
+    "exercises": [
+     "Berechne die Induktionsspannung bei 500 Windungen, 20 cm² und 0,2 T in 0,05 s.",
+     "Nenne drei Möglichkeiten, den Fluss zu ändern.",
+     "Erkläre das Minuszeichen im Induktionsgesetz.",
+     "Untersuche die Induktion mit einer Feldspule und einer Induktionsspule.",
+     "Wie hängt U_ind von der Änderungsgeschwindigkeit ab?"
+    ],
+    "test": [
+     "Wie ist der magnetische Fluss definiert?",
+     "Wie lautet das Induktionsgesetz?",
+     "Welche Spannung wird im Beispiel induziert?",
+     "Was bedeutet das Minuszeichen?",
+     "Was muss sich ändern, damit Spannung induziert wird?"
+    ],
+    "steps": [
+     "Bestimme den Fluss am Anfang und Ende.",
+     "Berechne die Flussänderung.",
+     "Teile durch die Zeit.",
+     "Multipliziere mit N."
+    ],
+    "answers": [
+     "Φ = B · A · cos φ",
+     "U_ind = −N · dΦ/dt",
+     "1 V",
+     "die Lenzsche Regel",
+     "der magnetische Fluss"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Wechselspannung und Generatorprinzip",
+    "theory": "Dreht sich eine Spule mit der Winkelgeschwindigkeit ω in einem homogenen Magnetfeld, ändert sich der Fluss sinusförmig. Es entsteht die Wechselspannung U(t) = Û · sin(ω · t) mit Û = N · B · A · ω. Der Effektivwert ist U_eff = Û : √2; beim Netz beträgt er 230 V bei einem Scheitelwert von etwa 325 V.",
+    "sample": "Eine Spule mit 100 Windungen und 50 cm² dreht sich 50-mal pro Sekunde in 0,2 T.",
+    "worked": "Mit ω = 314 1/s ergibt sich Û = 100 · 0,2 · 0,005 · 314 V ≈ 31 V.",
+    "exercises": [
+     "Berechne den Scheitelwert bei doppelter Drehzahl.",
+     "Warum ist die Spannung sinusförmig?",
+     "Berechne den Scheitelwert der Netzspannung.",
+     "Was bedeutet der Effektivwert?",
+     "Stelle U(t) mit einem Oszilloskop dar."
+    ],
+    "test": [
+     "Wie verläuft die Spannung einer rotierenden Spule?",
+     "Wie berechnet man den Scheitelwert?",
+     "Welchen Scheitelwert ergibt das Beispiel?",
+     "Wie hängen Effektivwert und Scheitelwert zusammen?",
+     "Welchen Scheitelwert hat die Netzspannung?"
+    ],
+    "steps": [
+     "Bestimme ω aus der Drehzahl.",
+     "Setze N, B, A und ω ein.",
+     "Danach: Berechne den Scheitelwert Û.",
+     "Berechne den Effektivwert."
+    ],
+    "answers": [
+     "sinusförmig",
+     "Û = N · B · A · ω",
+     "etwa 31 V",
+     "U_eff = Û : √2",
+     "etwa 325 V"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Selbstinduktion",
+    "theory": "Ändert sich der Strom in einer Spule, ändert sich auch ihr eigenes Magnetfeld, und sie induziert in sich selbst eine Spannung, die der Stromänderung entgegenwirkt. Es gilt U = −L · dI/dt mit der Induktivität L in Henry (H). Beim Einschalten steigt der Strom deshalb verzögert, beim Ausschalten können hohe Spannungsspitzen auftreten.",
+    "sample": "Eine Glimmlampe parallel zu einer Spule leuchtet beim Ausschalten kurz auf, obwohl die Batterie nur 4,5 V hat.",
+    "worked": "Der schnell sinkende Strom induziert in der Spule eine Spannung von über 100 V. Sie zündet die Glimmlampe.",
+    "exercises": [
+     "Erkläre das verzögerte Aufleuchten einer Lampe in Reihe mit einer Spule.",
+     "Berechne die Selbstinduktionsspannung bei L = 0,5 H und 2 A in 10 ms.",
+     "Wie wird in Zündanlagen Hochspannung erzeugt?",
+     "Wovon hängt die Induktivität einer Spule ab?",
+     "Berechne die Energie im Magnetfeld E = ½ · L · I²."
+    ],
+    "test": [
+     "Was ist Selbstinduktion?",
+     "Wie lautet die Gleichung der Selbstinduktion?",
+     "Warum leuchtet die Glimmlampe im Beispiel auf?",
+     "In welcher Einheit misst man die Induktivität?",
+     "Was passiert beim Einschalten mit dem Strom?"
+    ],
+    "steps": [
+     "Bestimme die Stromänderung.",
+     "Danach: Bestimme die Zeit.",
+     "Berechne U = L · ΔI : Δt.",
+     "Zum Schluss: Deute die Richtung."
+    ],
+    "answers": [
+     "Induktion einer Spule in sich selbst",
+     "U = −L · dI/dt",
+     "eine hohe Induktionsspannung entsteht",
+     "in Henry",
+     "er steigt verzögert an"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Wirbelströme und der Transformator",
+    "theory": "Ändert sich der magnetische Fluss in einem massiven Metallstück, entstehen darin kreisförmige Induktionsströme, die Wirbelströme. Nach Lenz bremsen sie Bewegungen und erwärmen das Metall; genutzt wird das in Wirbelstrombremsen und Induktionsherden. Transformatorkerne werden aus isolierten Blechen geschichtet, um Wirbelstromverluste klein zu halten. Beim idealen Trafo gilt U₁ : U₂ = N₁ : N₂ und I₁ : I₂ = N₂ : N₁.",
+    "sample": "Ein Waltenhofensches Pendel aus massivem Aluminium schwingt durch ein Magnetfeld und kommt sofort zur Ruhe; ein geschlitztes Pendel schwingt weiter.",
+    "worked": "Im massiven Blech bilden sich große Wirbelströme, die die Bewegung bremsen. Die Schlitze unterbrechen die Strombahnen.",
+    "exercises": [
+     "Erkläre das Waltenhofensche Pendel.",
+     "Wie funktioniert ein Induktionsherd?",
+     "Warum bestehen Trafokerne aus geschichteten Blechen?",
+     "Berechne den Sekundärstrom eines idealen Trafos mit N₁ : N₂ = 20 : 1 und I₁ = 0,5 A.",
+     "Wo werden Wirbelstrombremsen eingesetzt?"
+    ],
+    "test": [
+     "Was sind Wirbelströme?",
+     "Warum stoppt das massive Pendel sofort?",
+     "Wie verringert man Wirbelstromverluste im Trafo?",
+     "Wie verhalten sich die Ströme beim idealen Trafo?",
+     "Welches Küchengerät nutzt Wirbelströme?"
+    ],
+    "steps": [
+     "Bestimme, wo sich der Fluss ändert.",
+     "Beschreibe die entstehenden Ströme.",
+     "Wende die Lenzsche Regel an.",
+     "Nenne Nutzen oder Verluste."
+    ],
+    "answers": [
+     "kreisförmige Induktionsströme im Metall",
+     "Wirbelströme bremsen es",
+     "durch geschichtete isolierte Bleche",
+     "I₁ : I₂ = N₂ : N₁",
+     "der Induktionsherd"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Harmonische Schwingungen",
+    "theory": "Eine Schwingung heißt harmonisch, wenn die rücktreibende Kraft proportional zur Auslenkung ist, F = −D · s. Dann gilt s(t) = ŝ · sin(ω · t) mit ω = √(D : m). Die Periodendauer eines Federpendels ist T = 2π · √(m : D), die eines Fadenpendels bei kleinen Auslenkungen T = 2π · √(l : g).",
+    "sample": "Ein Körper mit 0,5 kg hängt an einer Feder mit D = 50 N/m.",
+    "worked": "Die Periodendauer ist T = 2π · √(0,5 kg : 50 N/m) = 2π · 0,1 s ≈ 0,63 s, die Frequenz also etwa 1,6 Hz.",
+    "exercises": [
+     "Bestimme D aus der statischen Dehnung und berechne T.",
+     "Wie lang muss ein Fadenpendel für T = 2 s sein?",
+     "Zeige, dass die Periodendauer nicht von der Amplitude abhängt.",
+     "Untersuche die Abhängigkeit T(m) experimentell.",
+     "Stelle s(t), v(t) und a(t) in einem Diagramm dar."
+    ],
+    "test": [
+     "Wann heißt eine Schwingung harmonisch?",
+     "Wie lautet die Periodendauer eines Federpendels?",
+     "Welche Periodendauer ergibt das Beispiel?",
+     "Wie lautet die Periodendauer des Fadenpendels?",
+     "Hängt T von der Amplitude ab?"
+    ],
+    "steps": [
+     "Prüfe das lineare Kraftgesetz.",
+     "Danach: Bestimme D und m.",
+     "Danach: Berechne ω und T.",
+     "Vergleiche mit der Messung."
+    ],
+    "answers": [
+     "wenn die Rückstellkraft proportional zur Auslenkung ist",
+     "T = 2π · √(m : D)",
+     "etwa 0,63 s",
+     "T = 2π · √(l : g)",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Gedämpfte und erzwungene Schwingungen",
+    "theory": "Durch Reibung verliert ein schwingendes System Energie; die Amplitude nimmt ab, die Schwingung ist gedämpft. Wird ein System periodisch angeregt, schwingt es nach einer Einschwingzeit mit der Erregerfrequenz. Stimmt diese mit der Eigenfrequenz überein, tritt Resonanz auf; bei geringer Dämpfung wird die Amplitude sehr groß.",
+    "sample": "Die Tacoma-Narrows-Brücke stürzte 1940 bei Wind ein.",
+    "worked": "Der Wind regte die Brücke zu immer stärkeren Schwingungen an, bis sie zerbrach. Heute berücksichtigt man solche Effekte bei der Konstruktion.",
+    "exercises": [
+     "Nimm eine Resonanzkurve mit dem Pohlschen Rad auf.",
+     "Wie beeinflusst die Dämpfung die Resonanzkurve?",
+     "Wie verhindern Schwingungstilger in Hochhäusern Resonanz?",
+     "Erkläre die Einschwingzeit.",
+     "Nenne erwünschte und unerwünschte Resonanzen."
+    ],
+    "test": [
+     "Was passiert bei einer gedämpften Schwingung?",
+     "Mit welcher Frequenz schwingt ein erzwungenes System?",
+     "Wann tritt Resonanz auf?",
+     "Was geschah mit der Tacoma-Brücke?",
+     "Wie wirkt geringe Dämpfung auf die Resonanzamplitude?"
+    ],
+    "steps": [
+     "Bestimme die Eigenfrequenz.",
+     "Variiere die Erregerfrequenz.",
+     "Danach: Miss die Amplitude.",
+     "Zeichne die Resonanzkurve."
+    ],
+    "answers": [
+     "die Amplitude nimmt ab",
+     "mit der Erregerfrequenz",
+     "wenn Erreger- und Eigenfrequenz übereinstimmen",
+     "sie stürzte durch Schwingungen ein",
+     "sie wird sehr groß"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Der elektromagnetische Schwingkreis",
+    "theory": "Ein Kondensator und eine Spule bilden einen Schwingkreis. Die Energie pendelt zwischen dem elektrischen Feld des Kondensators und dem magnetischen Feld der Spule. Ohne Verluste ergibt sich die Thomsonsche Schwingungsgleichung T = 2π · √(L · C). Durch Ohmsche Verluste ist die Schwingung gedämpft; eine Rückkopplung kann sie ungedämpft erhalten.",
+    "sample": "Ein Schwingkreis besteht aus L = 10 mH und C = 1 µF.",
+    "worked": "Die Eigenfrequenz beträgt f = 1 : (2π · √(10⁻⁸)) Hz ≈ 1,6 kHz.",
+    "exercises": [
+     "Berechne die Eigenfrequenz für 0,1 H und 10 µF.",
+     "Vergleiche den Schwingkreis mit dem Federpendel.",
+     "Beschreibe die Energieumwandlung während einer Periode.",
+     "Warum ist die Schwingung gedämpft?",
+     "Wie stellt man einen Radioempfänger auf einen Sender ein?"
+    ],
+    "test": [
+     "Woraus besteht ein Schwingkreis?",
+     "Zwischen welchen Feldern pendelt die Energie?",
+     "Welche Frequenz hat der Schwingkreis im Beispiel?",
+     "Wie lautet die Thomsonsche Gleichung?",
+     "Was erhält die Schwingung ungedämpft?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme L und C.",
+     "Setze in die Thomsonsche Gleichung ein.",
+     "Danach: Berechne T und f.",
+     "Vergleiche mit der Messung."
+    ],
+    "answers": [
+     "aus Kondensator und Spule",
+     "zwischen elektrischem und magnetischem Feld",
+     "etwa 1,6 kHz",
+     "T = 2π · √(L · C)",
+     "eine Rückkopplung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Mechanische Wellen",
+    "theory": "Eine Welle ist die Ausbreitung einer Schwingung im Raum, bei der Energie, aber keine Materie transportiert wird. Bei Transversalwellen schwingen die Teilchen senkrecht, bei Longitudinalwellen parallel zur Ausbreitungsrichtung. Für die Ausbreitungsgeschwindigkeit gilt c = λ · f. Schall ist eine Longitudinalwelle.",
+    "sample": "Eine Wasserwelle hat eine Wellenlänge von 2 m und eine Frequenz von 0,5 Hz.",
+    "worked": "Sie breitet sich mit c = 2 m · 0,5 Hz = 1 m/s aus. Ein schwimmender Korken bewegt sich dabei nur auf und ab.",
+    "exercises": [
+     "Unterscheide Transversal- und Longitudinalwellen an Beispielen.",
+     "Berechne die Wellenlänge eines Tons von 440 Hz in Luft.",
+     "Erzeuge mit einer Schraubenfeder beide Wellenarten.",
+     "Warum transportiert eine Welle keine Materie?",
+     "Was ist eine stehende Welle?"
+    ],
+    "test": [
+     "Was transportiert eine Welle?",
+     "Wie schwingen Teilchen bei einer Transversalwelle?",
+     "Wie schnell ist die Wasserwelle im Beispiel?",
+     "Welche Art Welle ist Schall?",
+     "Wie lautet die Grundgleichung der Wellenausbreitung?"
+    ],
+    "steps": [
+     "Bestimme Wellenlänge und Frequenz.",
+     "Danach: Wende c = λ · f an.",
+     "Bestimme die Schwingungsrichtung.",
+     "Ordne die Wellenart zu."
+    ],
+    "answers": [
+     "Energie",
+     "senkrecht zur Ausbreitung",
+     "1 m/s",
+     "eine Longitudinalwelle",
+     "c = λ · f"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Interferenz und Beugung",
+    "theory": "Treffen Wellen aufeinander, überlagern sie sich ungestört (Superposition). Treffen Berg auf Berg, verstärken sie sich (konstruktive Interferenz); treffen Berg auf Tal, löschen sie sich aus (destruktive Interferenz). An Hindernissen und Öffnungen breiten sich Wellen auch in den Schattenraum aus; diese Beugung ist umso deutlicher, je kleiner die Öffnung im Vergleich zur Wellenlänge ist.",
+    "sample": "Zwei Lautsprecher senden den gleichen Ton aus; an manchen Stellen im Raum ist es fast still.",
+    "worked": "Dort ist der Gangunterschied eine halbe Wellenlänge, die Wellen löschen sich aus. An anderen Stellen verstärken sie sich.",
+    "exercises": [
+     "Untersuche Interferenz in der Wellenwanne mit zwei Erregern.",
+     "Wann tritt destruktive Interferenz auf?",
+     "Erkläre, warum man um Ecken hören, aber nicht sehen kann.",
+     "Wie funktionieren Kopfhörer mit Geräuschunterdrückung?",
+     "Zeichne das Interferenzmuster zweier Kreiswellen."
+    ],
+    "test": [
+     "Was ist Superposition?",
+     "Wann verstärken sich Wellen?",
+     "Welcher Gangunterschied führt zur Auslöschung?",
+     "Wann ist Beugung besonders deutlich?",
+     "Warum ist es im Beispiel an manchen Stellen still?"
+    ],
+    "steps": [
+     "Bestimme die Wege beider Wellen.",
+     "Berechne den Gangunterschied.",
+     "Vergleiche mit Vielfachen von λ/2.",
+     "Entscheide über Verstärkung oder Auslöschung."
+    ],
+    "answers": [
+     "die ungestörte Überlagerung",
+     "bei Gangunterschied k · λ",
+     "eine halbe Wellenlänge",
+     "wenn die Öffnung klein gegen λ ist",
+     "die Wellen löschen sich aus"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Licht am Doppelspalt",
+    "theory": "Young zeigte 1802 mit dem Doppelspalt, dass Licht Welleneigenschaften hat. Hinter zwei engen Spalten entsteht auf einem Schirm ein Muster aus hellen und dunklen Streifen. Für helle Streifen gilt der Gangunterschied Δs = k · λ; für kleine Winkel folgt λ = d · a_k : (k · e), mit Spaltabstand d, Streifenabstand a_k und Schirmabstand e.",
+    "sample": "Rotes Laserlicht fällt auf einen Doppelspalt mit d = 0,2 mm; der Schirm ist 3 m entfernt, der erste helle Streifen liegt 1 cm neben der Mitte.",
+    "worked": "Es ergibt sich λ = 0,2 · 10⁻³ · 0,01 : 3 m ≈ 667 nm. Das passt zu rotem Licht.",
+    "exercises": [
+     "Bestimme die Wellenlänge eines grünen Lasers aus Messdaten.",
+     "Wie ändert sich das Muster bei kleinerem Spaltabstand?",
+     "Leite die Bedingung für helle Streifen her.",
+     "Warum braucht man kohärentes Licht?",
+     "Was bewies Youngs Experiment historisch?"
+    ],
+    "test": [
+     "Wer führte den Doppelspaltversuch zuerst durch?",
+     "Welches Muster entsteht am Doppelspalt?",
+     "Welche Wellenlänge ergibt das Beispiel?",
+     "Welche Bedingung gilt für helle Streifen?",
+     "Was zeigte der Versuch über die Natur des Lichts?"
+    ],
+    "steps": [
+     "Miss Spaltabstand, Schirmabstand und Streifenabstand.",
+     "Wende die Näherung für kleine Winkel an.",
+     "Danach: Berechne die Wellenlänge λ.",
+     "Zum Schluss: Ordne die Farbe zu."
+    ],
+    "answers": [
+     "Thomas Young",
+     "helle und dunkle Streifen",
+     "etwa 667 nm",
+     "Δs = k · λ",
+     "es hat Welleneigenschaften"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Das optische Gitter und Spektren",
+    "theory": "Ein optisches Gitter besteht aus sehr vielen äquidistanten Spalten. Die hellen Maxima sind schärfer und heller als beim Doppelspalt. Es gilt d · sin α_k = k · λ. Weißes Licht wird in ein Spektrum zerlegt, weil jede Wellenlänge unter einem anderen Winkel abgelenkt wird. Gitterspektrometer bestimmen so Wellenlängen sehr genau.",
+    "sample": "Ein Gitter mit 500 Strichen pro mm wird mit Licht von 589 nm beleuchtet.",
+    "worked": "Mit d = 2 µm gilt sin α₁ = 589 nm : 2000 nm ≈ 0,29, also α₁ ≈ 17°. Das zweite Maximum liegt bei etwa 36°.",
+    "exercises": [
+     "Berechne den Winkel des ersten Maximums für 450 nm an diesem Gitter.",
+     "Bis zu welcher Ordnung sieht man Maxima?",
+     "Erkläre, warum eine CD in Regenbogenfarben schimmert.",
+     "Vergleiche Gitter- und Prismenspektrum.",
+     "Bestimme die Wellenlängen einer Quecksilberdampflampe."
+    ],
+    "test": [
+     "Woraus besteht ein optisches Gitter?",
+     "Wie lautet die Gittergleichung?",
+     "Unter welchem Winkel liegt das erste Maximum im Beispiel?",
+     "Warum entsteht aus weißem Licht ein Spektrum?",
+     "Wodurch unterscheiden sich Gittermaxima von Doppelspaltmaxima?"
+    ],
+    "steps": [
+     "Bestimme die Gitterkonstante d.",
+     "Setze in d · sin α = k · λ ein.",
+     "Berechne den Winkel.",
+     "Prüfe, ob sin α kleiner als 1 ist."
+    ],
+    "answers": [
+     "aus vielen äquidistanten Spalten",
+     "d · sin α_k = k · λ",
+     "etwa 17°",
+     "jede Wellenlänge wird anders abgelenkt",
+     "sie sind schärfer und heller"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Elektromagnetische Wellen",
+    "theory": "Ein Schwingkreis mit offener Bauform, der Hertzsche Dipol, strahlt elektromagnetische Wellen ab. Elektrisches und magnetisches Feld schwingen senkrecht zueinander und zur Ausbreitungsrichtung; die Wellen sind transversal und polarisierbar. Sie breiten sich im Vakuum mit c ≈ 3 · 10⁸ m/s aus. Maxwell sagte sie theoretisch voraus, Hertz wies sie 1886 nach.",
+    "sample": "Ein UKW-Sender strahlt auf 100 MHz.",
+    "worked": "Die Wellenlänge beträgt λ = 3 · 10⁸ : 10⁸ m = 3 m. Eine passende Dipolantenne ist etwa 1,5 m lang.",
+    "exercises": [
+     "Berechne die Wellenlänge eines WLAN-Signals mit 5 GHz.",
+     "Zeige die Polarisation von Mikrowellen mit einem Gitter.",
+     "Wer sagte elektromagnetische Wellen voraus?",
+     "Warum hat eine Dipolantenne die halbe Wellenlänge?",
+     "Beschreibe stehende Mikrowellen vor einer Metallplatte."
+    ],
+    "test": [
+     "Was strahlt elektromagnetische Wellen ab?",
+     "Wie schwingen E- und B-Feld?",
+     "Welche Wellenlänge hat der UKW-Sender?",
+     "Wer wies elektromagnetische Wellen nach?",
+     "Sind elektromagnetische Wellen polarisierbar?"
+    ],
+    "steps": [
+     "Bestimme die Frequenz.",
+     "Danach: Wende λ = c : f an.",
+     "Bestimme die Antennenlänge.",
+     "Prüfe den Spektralbereich."
+    ],
+    "answers": [
+     "ein Hertzscher Dipol",
+     "senkrecht zueinander und zur Ausbreitung",
+     "3 m",
+     "Heinrich Hertz",
+     "ja, weil sie transversal sind"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Stehende Wellen und Eigenschwingungen",
+    "theory": "Überlagern sich zwei gleiche Wellen, die gegeneinander laufen, etwa eine Welle und ihre Reflexion, entsteht eine stehende Welle mit ortsfesten Knoten und Bäuchen. Der Abstand zweier Knoten ist λ/2. Eine an beiden Enden eingespannte Saite der Länge l schwingt in den Eigenfrequenzen f_n = n · c : (2l). Darauf beruhen Saiten- und Blasinstrumente.",
+    "sample": "Eine Gitarrensaite von 65 cm Länge schwingt mit dem Grundton 110 Hz.",
+    "worked": "Die Wellenlänge des Grundtons ist 1,3 m, also ist c = 1,3 m · 110 Hz = 143 m/s. Die Obertöne liegen bei 220 Hz, 330 Hz usw.",
+    "exercises": [
+     "Erzeuge stehende Wellen auf einem Gummiseil und miss den Knotenabstand.",
+     "Berechne die ersten drei Eigenfrequenzen einer Saite mit 50 cm und c = 200 m/s.",
+     "Warum wird ein Ton höher, wenn man die Saite verkürzt?",
+     "Bestimme die Schallgeschwindigkeit mit einer Resonanzröhre.",
+     "Was unterscheidet stehende von fortschreitenden Wellen?"
+    ],
+    "test": [
+     "Wie entsteht eine stehende Welle?",
+     "Wie groß ist der Abstand zweier Knoten?",
+     "Welche Ausbreitungsgeschwindigkeit hat die Welle auf der Beispielsaite?",
+     "Wie lauten die Eigenfrequenzen einer eingespannten Saite?",
+     "Wo liegen die Obertöne im Beispiel?"
+    ],
+    "steps": [
+     "Bestimme die Randbedingungen.",
+     "Bestimme die möglichen Wellenlängen.",
+     "Berechne die Eigenfrequenzen.",
+     "Vergleiche mit der Messung."
+    ],
+    "answers": [
+     "durch Überlagerung gegenläufiger Wellen",
+     "λ/2",
+     "143 m/s",
+     "f_n = n · c : (2l)",
+     "bei 220 Hz, 330 Hz usw."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l25": {
+   "de": {
+    "title": "Interferenz an dünnen Schichten",
+    "theory": "Fällt Licht auf eine dünne Schicht, etwa eine Seifenhaut oder einen Ölfilm, wird es an der Ober- und an der Unterseite reflektiert. Die beiden Teilwellen haben einen Gangunterschied, der von Schichtdicke, Brechzahl und Wellenlänge abhängt. Je nach Dicke verstärken oder schwächen sich bestimmte Farben. Entspiegelte Brillengläser nutzen destruktive Interferenz.",
+    "sample": "Eine Seifenblase schillert in wechselnden Farben, kurz vor dem Platzen wird sie oben dunkel.",
+    "worked": "Die Schichtdicke ändert sich ständig, damit auch die verstärkten Farben. Ist sie sehr dünn, löschen sich die reflektierten Wellen aus.",
+    "exercises": [
+     "Erkläre die Farben einer Seifenhaut.",
+     "Warum schillert ein Ölfilm auf einer Pfütze?",
+     "Wie funktioniert eine Entspiegelungsschicht?",
+     "Wie dick muss eine Schicht mit n = 1,38 für 550 nm Entspiegelung sein?",
+     "Untersuche Interferenzfarben an einer Seifenhaut im Drahtrahmen."
+    ],
+    "test": [
+     "Wo wird das Licht an einer dünnen Schicht reflektiert?",
+     "Wovon hängt der Gangunterschied ab?",
+     "Warum wird die Seifenblase kurz vor dem Platzen dunkel?",
+     "Welche Interferenz nutzt eine Entspiegelung?",
+     "Warum ändern sich die Farben der Seifenblase?"
+    ],
+    "steps": [
+     "Bestimme Schichtdicke und Brechzahl.",
+     "Berechne den Gangunterschied.",
+     "Berücksichtige Phasensprünge bei der Reflexion.",
+     "Entscheide über Verstärkung oder Auslöschung."
+    ],
+    "answers": [
+     "an der Ober- und Unterseite",
+     "von Dicke, Brechzahl und Wellenlänge",
+     "die Wellen löschen sich aus",
+     "destruktive Interferenz",
+     "die Schichtdicke ändert sich"
+    ]
+   }
+  }
+ }
+}

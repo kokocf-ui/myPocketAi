@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "adf701e900e3b67333b1b2346b9e851272b375324fbc7ba95f1683267370defc",
+ "source": "https://www.uni-frankfurt.de/de/fachbereich-13/studium-lehre/studium/bachelor-physik/studienordnung",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Physik (Prüfungsordnung 2020, Studienverlaufsplan): 1. Studienjahr – Experimentalphysik 1 und 2, Mathematik für Physiker, Theoretische Physik 1 (Mechanik), Einführung in die Programmierung und Datenanalyse; eigene Materialien nach den Modulbeschreibungen",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Bachelor Physik, 1. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Experimentalphysik 1: Mechanik und Wärme",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04",
+    "eu-year-de-advanced-uni-ba-1-l05",
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07",
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09"
+   ]
+  },
+  {
+   "title": "Experimentalphysik 2: Elektrizität und Magnetismus",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l10",
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12",
+    "eu-year-de-advanced-uni-ba-1-l13",
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15",
+    "eu-year-de-advanced-uni-ba-1-l16"
+   ]
+  },
+  {
+   "title": "Mathematik für Physiker",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l17",
+    "eu-year-de-advanced-uni-ba-1-l18",
+    "eu-year-de-advanced-uni-ba-1-l19",
+    "eu-year-de-advanced-uni-ba-1-l20",
+    "eu-year-de-advanced-uni-ba-1-l21"
+   ]
+  },
+  {
+   "title": "Theoretische Physik 1 und Programmierung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l22",
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24",
+    "eu-year-de-advanced-uni-ba-1-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Messen, Einheiten und Fehlerrechnung",
+    "theory": "Physikalische Größen bestehen aus Zahlenwert und Einheit; das SI-System definiert seit 2019 alle Basiseinheiten über Naturkonstanten. Jede Messung hat eine Unsicherheit. Zufällige Fehler schätzt man über die Standardabweichung des Mittelwerts ab, bei abgeleiteten Größen nutzt man die Gaußsche Fehlerfortpflanzung: Relative Unsicherheiten addieren sich bei Produkten quadratisch.",
+    "sample": "Ein Pendel wird zehnmal gemessen: Mittelwert der Periodendauer 2,006 s, Standardabweichung 0,012 s.",
+    "worked": "Die Unsicherheit des Mittelwerts ist 0,012 : √10 ≈ 0,004 s. Das Ergebnis lautet T = (2,006 ± 0,004) s.",
+    "exercises": [
+     "Berechne die Standardabweichung des Mittelwerts aus fünf Messwerten.",
+     "Bestimme die Unsicherheit von g = 4π²l : T² aus Δl und ΔT.",
+     "Nenne die sieben SI-Basiseinheiten und ihre definierenden Konstanten.",
+     "Unterscheide systematische und zufällige Unsicherheiten.",
+     "Wie gibt man ein Messergebnis mit sinnvollen Stellen an?"
+    ],
+    "test": [
+     "Worüber sind die SI-Einheiten seit 2019 definiert?",
+     "Wie berechnet man die Unsicherheit des Mittelwerts?",
+     "Wie lautet das Ergebnis im Beispiel?",
+     "Wie verhalten sich relative Unsicherheiten bei Produkten?",
+     "Was beschreibt die Standardabweichung?"
+    ],
+    "steps": [
+     "Bilde den Mittelwert der Messreihe.",
+     "Berechne die Standardabweichung.",
+     "Teile durch die Wurzel der Anzahl.",
+     "Runde Ergebnis und Unsicherheit konsistent."
+    ],
+    "answers": [
+     "über Naturkonstanten",
+     "Standardabweichung geteilt durch √n",
+     "T = (2,006 ± 0,004) s",
+     "sie addieren sich quadratisch",
+     "die Streuung der Einzelwerte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Kinematik in drei Dimensionen",
+    "theory": "Der Ort eines Massenpunkts wird durch den Ortsvektor r(t) beschrieben. Geschwindigkeit und Beschleunigung sind seine erste und zweite Zeitableitung: v = dr/dt, a = d²r/dt². Bei krummlinigen Bahnen zerlegt man die Beschleunigung in eine Tangential- und eine Normalkomponente; letztere ist v² : ρ mit dem Krümmungsradius ρ.",
+    "sample": "Ein Teilchen bewegt sich auf r(t) = (R cos ωt, R sin ωt, ct).",
+    "worked": "Das ist eine Schraubenlinie. Die Geschwindigkeit hat den konstanten Betrag √(R²ω² + c²), die Beschleunigung zeigt mit Betrag Rω² zur z-Achse.",
+    "exercises": [
+     "Berechne v(t) und a(t) für r(t) = (t², 2t, 0).",
+     "Zerlege die Beschleunigung einer Kurvenfahrt in Tangential- und Normalanteil.",
+     "Bestimme den Krümmungsradius der Schraubenlinie.",
+     "Beschreibe die Kreisbewegung in Polarkoordinaten.",
+     "Zeige, dass bei konstantem Geschwindigkeitsbetrag a senkrecht zu v steht."
+    ],
+    "test": [
+     "Wie hängen Ort, Geschwindigkeit und Beschleunigung zusammen?",
+     "Welche Bahn beschreibt das Beispiel?",
+     "Wie groß ist die Normalbeschleunigung?",
+     "Welchen Betrag hat die Geschwindigkeit im Beispiel?",
+     "Wohin zeigt die Beschleunigung der Schraubenbewegung?"
+    ],
+    "steps": [
+     "Schreibe den Ortsvektor auf.",
+     "Leite komponentenweise ab.",
+     "Berechne die Beträge.",
+     "Deute die Richtungen."
+    ],
+    "answers": [
+     "durch zeitliche Ableitungen",
+     "eine Schraubenlinie",
+     "v² : ρ",
+     "√(R²ω² + c²)",
+     "zur z-Achse"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Newtonsche Mechanik und Bewegungsgleichungen",
+    "theory": "Die Newtonschen Axiome verknüpfen Kräfte mit Bewegungen: F = dp/dt. Mit bekannten Kräften erhält man eine Differentialgleichung zweiter Ordnung, die Bewegungsgleichung. Zusammen mit Anfangsort und Anfangsgeschwindigkeit ist die Bahn eindeutig bestimmt. Wichtige Kraftgesetze sind Gravitation, Federkraft, Reibung und geschwindigkeitsproportionale Dämpfung.",
+    "sample": "Ein Körper fällt mit Luftreibung F_R = −k · v.",
+    "worked": "Die Bewegungsgleichung m · dv/dt = m · g − k · v hat die Lösung v(t) = (m·g/k)(1 − e^(−kt/m)). Die Endgeschwindigkeit ist m·g/k.",
+    "exercises": [
+     "Löse die Bewegungsgleichung des freien Falls ohne Reibung.",
+     "Bestimme die Endgeschwindigkeit bei quadratischer Reibung.",
+     "Stelle die Bewegungsgleichung eines Federpendels auf.",
+     "Warum braucht man zwei Anfangsbedingungen?",
+     "Löse die Gleichung mit linearer Reibung durch Trennung der Variablen."
+    ],
+    "test": [
+     "Wie lautet das zweite Newtonsche Axiom allgemein?",
+     "Was ist eine Bewegungsgleichung?",
+     "Welche Endgeschwindigkeit ergibt sich im Beispiel?",
+     "Wodurch ist die Bahn eindeutig bestimmt?",
+     "Wie heißt die Lösungsmethode für die lineare Reibung?"
+    ],
+    "steps": [
+     "Bestimme alle Kräfte.",
+     "Stelle m · a = ΣF auf.",
+     "Löse die Differentialgleichung.",
+     "Setze die Anfangsbedingungen ein."
+    ],
+    "answers": [
+     "F = dp/dt",
+     "eine Differentialgleichung für die Bahn",
+     "m·g/k",
+     "durch Anfangsort und Anfangsgeschwindigkeit",
+     "Trennung der Variablen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Arbeit, Energie und konservative Kräfte",
+    "theory": "Die Arbeit einer Kraft längs eines Weges ist das Linienintegral W = ∫F · dr. Ist dieses Integral wegunabhängig, heißt die Kraft konservativ; dann gibt es eine potentielle Energie mit F = −grad E_pot. Ein Kraftfeld ist genau dann konservativ, wenn seine Rotation verschwindet (auf einfach zusammenhängenden Gebieten). In konservativen Systemen ist die mechanische Energie erhalten.",
+    "sample": "Das Kraftfeld F = (2xy, x², 0) soll auf Konservativität geprüft werden.",
+    "worked": "Die Rotation ist (0, 0, 2x − 2x) = 0. Ein Potential ist E_pot = −x²y; die Kraft ist konservativ.",
+    "exercises": [
+     "Prüfe F = (y, −x, 0) auf Konservativität.",
+     "Berechne die Arbeit der Gravitation von r₁ nach r₂.",
+     "Bestimme das Potential einer Federkraft.",
+     "Warum ist Reibung nicht konservativ?",
+     "Leite die Energieerhaltung aus F = −grad E_pot her."
+    ],
+    "test": [
+     "Wie ist die Arbeit allgemein definiert?",
+     "Wann heißt eine Kraft konservativ?",
+     "Welches Potential hat das Beispielfeld?",
+     "Welches Kriterium nutzt man für Konservativität?",
+     "Was bleibt in konservativen Systemen erhalten?"
+    ],
+    "steps": [
+     "Berechne die Rotation des Feldes.",
+     "Prüfe, ob sie null ist.",
+     "Integriere zum Potential.",
+     "Prüfe durch Gradientenbildung."
+    ],
+    "answers": [
+     "als Linienintegral ∫F · dr",
+     "wenn die Arbeit wegunabhängig ist",
+     "E_pot = −x²y",
+     "die Rotation verschwindet",
+     "die mechanische Energie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Impuls, Drehimpuls und Systeme von Massenpunkten",
+    "theory": "Für ein System von Massenpunkten bewegt sich der Schwerpunkt so, als ob die gesamte äußere Kraft an der Gesamtmasse angriffe. Ohne äußere Kräfte ist der Gesamtimpuls erhalten. Der Drehimpuls L = r × p ändert sich durch das Drehmoment M = r × F; ohne äußeres Drehmoment ist er erhalten. Bei Zentralkräften bleibt der Drehimpuls stets erhalten.",
+    "sample": "Eine Eiskunstläuferin zieht bei einer Pirouette die Arme an.",
+    "worked": "Ihr Trägheitsmoment sinkt, der Drehimpuls bleibt erhalten. Deshalb steigt ihre Winkelgeschwindigkeit deutlich.",
+    "exercises": [
+     "Berechne den Schwerpunkt eines Systems aus drei Massenpunkten.",
+     "Zeige, dass bei Zentralkräften der Drehimpuls erhalten ist.",
+     "Erkläre die Pirouette quantitativ mit L = I · ω.",
+     "Behandle einen elastischen Stoß im Schwerpunktsystem.",
+     "Warum folgt aus der Drehimpulserhaltung das zweite Keplersche Gesetz?"
+    ],
+    "test": [
+     "Wie bewegt sich der Schwerpunkt?",
+     "Wann ist der Gesamtimpuls erhalten?",
+     "Wie ist der Drehimpuls definiert?",
+     "Warum dreht sich die Läuferin schneller?",
+     "Wann bleibt der Drehimpuls immer erhalten?"
+    ],
+    "steps": [
+     "Bestimme die äußeren Kräfte und Momente.",
+     "Prüfe die Erhaltungsbedingungen.",
+     "Stelle die Erhaltungssätze auf.",
+     "Löse nach der gesuchten Größe."
+    ],
+    "answers": [
+     "wie ein Massenpunkt mit Gesamtmasse",
+     "ohne äußere Kräfte",
+     "L = r × p",
+     "ihr Trägheitsmoment sinkt",
+     "bei Zentralkräften"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Starre Körper und Rotation",
+    "theory": "Ein starrer Körper rotiert um eine Achse mit der Winkelgeschwindigkeit ω. Sein Trägheitsmoment I = ∫r² dm hängt von der Massenverteilung und der Achse ab; der Satz von Steiner verschiebt die Achse: I = I_S + m · d². Die Rotationsenergie ist ½ · I · ω², die Bewegungsgleichung M = I · dω/dt. Bei beliebigen Achsen tritt der Trägheitstensor an die Stelle von I.",
+    "sample": "Ein Vollzylinder und ein Hohlzylinder gleicher Masse rollen eine schiefe Ebene hinab.",
+    "worked": "Der Vollzylinder hat I = ½mR², der Hohlzylinder mR². Der Vollzylinder steckt weniger Energie in Rotation und kommt zuerst unten an.",
+    "exercises": [
+     "Berechne das Trägheitsmoment einer Vollkugel.",
+     "Wende den Satz von Steiner auf einen Stab an, der um sein Ende rotiert.",
+     "Bestimme die Beschleunigung eines rollenden Vollzylinders auf der schiefen Ebene.",
+     "Erkläre die Präzession eines Kreisels.",
+     "Was ist der Trägheitstensor?"
+    ],
+    "test": [
+     "Wie ist das Trägheitsmoment definiert?",
+     "Was besagt der Satz von Steiner?",
+     "Welcher Zylinder kommt zuerst unten an?",
+     "Wie groß ist die Rotationsenergie?",
+     "Wie lautet die Bewegungsgleichung der Rotation?"
+    ],
+    "steps": [
+     "Wähle die Drehachse.",
+     "Berechne das Trägheitsmoment.",
+     "Stelle die Energie- oder Momentenbilanz auf.",
+     "Löse nach der gesuchten Größe."
+    ],
+    "answers": [
+     "I = ∫r² dm",
+     "I = I_S + m · d²",
+     "der Vollzylinder",
+     "½ · I · ω²",
+     "M = I · dω/dt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Schwingungen und Resonanz",
+    "theory": "Der harmonische Oszillator gehorcht ẍ + ω₀² · x = 0. Mit Dämpfung kommt der Term 2γẋ hinzu; je nach Verhältnis von γ und ω₀ unterscheidet man Schwingfall, aperiodischen Grenzfall und Kriechfall. Bei periodischer Anregung schwingt das System im eingeschwungenen Zustand mit der Erregerfrequenz; Amplitude und Phase hängen von der Frequenz ab, nahe ω₀ tritt Resonanz auf.",
+    "sample": "Ein Stoßdämpfer eines Autos soll nach einer Bodenwelle möglichst schnell ohne Nachschwingen zur Ruhe kommen.",
+    "worked": "Man legt ihn auf den aperiodischen Grenzfall γ = ω₀ aus. Dann kehrt das System am schnellsten ohne Überschwingen zurück.",
+    "exercises": [
+     "Löse die Gleichung des gedämpften Oszillators mit einem Exponentialansatz.",
+     "Skizziere Amplitude und Phase der erzwungenen Schwingung.",
+     "Bestimme die Güte eines Oszillators aus der Resonanzbreite.",
+     "Warum liegt die Phasenverschiebung bei Resonanz bei 90°?",
+     "Untersuche das Pohlsche Rad experimentell."
+    ],
+    "test": [
+     "Wie lautet die Gleichung des harmonischen Oszillators?",
+     "Welche Fälle der Dämpfung gibt es?",
+     "Welcher Fall ist für Stoßdämpfer ideal?",
+     "Mit welcher Frequenz schwingt ein angeregtes System im eingeschwungenen Zustand?",
+     "Wann tritt Resonanz auf?"
+    ],
+    "steps": [
+     "Stelle die Bewegungsgleichung auf.",
+     "Wähle den Exponentialansatz.",
+     "Löse die charakteristische Gleichung.",
+     "Unterscheide die Dämpfungsfälle."
+    ],
+    "answers": [
+     "ẍ + ω₀² · x = 0",
+     "Schwingfall, Grenzfall und Kriechfall",
+     "der aperiodische Grenzfall",
+     "mit der Erregerfrequenz",
+     "wenn die Erregerfrequenz nahe ω₀ liegt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Wärme, Temperatur und Hauptsätze",
+    "theory": "Die Temperatur ist ein Maß für die mittlere kinetische Energie der Teilchen; das ideale Gas gehorcht p · V = n · R · T. Der erste Hauptsatz lautet dU = δQ + δW: Innere Energie ändert sich durch Wärme und Arbeit. Der zweite Hauptsatz besagt, dass die Entropie eines abgeschlossenen Systems nicht abnimmt. Kein Wärmekraftwerk ist effizienter als eine Carnot-Maschine mit η = 1 − T_k : T_w.",
+    "sample": "Ein Kraftwerk arbeitet zwischen 800 K und 300 K.",
+    "worked": "Der Carnot-Wirkungsgrad beträgt 1 − 300 : 800 = 62,5 %. Reale Anlagen erreichen weniger.",
+    "exercises": [
+     "Berechne die Arbeit bei isothermer Expansion eines idealen Gases.",
+     "Formuliere den ersten Hauptsatz für einen adiabatischen Prozess.",
+     "Bestimme den Carnot-Wirkungsgrad zwischen 100 °C und 20 °C.",
+     "Erkläre Entropie anschaulich.",
+     "Warum kann eine Wärmepumpe mehr Wärme liefern, als sie elektrische Energie aufnimmt?"
+    ],
+    "test": [
+     "Wie lautet die Zustandsgleichung des idealen Gases?",
+     "Was besagt der erste Hauptsatz?",
+     "Welcher Carnot-Wirkungsgrad ergibt sich im Beispiel?",
+     "Was besagt der zweite Hauptsatz?",
+     "Was misst die Temperatur mikroskopisch?"
+    ],
+    "steps": [
+     "Bestimme den Prozesstyp.",
+     "Wende den ersten Hauptsatz an.",
+     "Berechne Arbeit und Wärme.",
+     "Prüfe die Entropiebilanz."
+    ],
+    "answers": [
+     "p · V = n · R · T",
+     "dU = δQ + δW",
+     "62,5 %",
+     "die Entropie nimmt nicht ab",
+     "die mittlere kinetische Energie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Deformierbare Körper und Fluide",
+    "theory": "Feste Körper verformen sich unter Spannung elastisch nach dem Hookeschen Gesetz σ = E · ε mit dem Elastizitätsmodul E. In ruhenden Flüssigkeiten gilt der hydrostatische Druck p = ρ · g · h, für strömende ideale Fluide die Kontinuitätsgleichung A · v = konst. und die Bernoulli-Gleichung p + ½ρv² + ρgh = konst. Reale Fluide haben eine Viskosität; ob eine Strömung laminar oder turbulent ist, entscheidet die Reynoldszahl.",
+    "sample": "In einer Rohrverengung auf den halben Querschnitt verdoppelt sich die Strömungsgeschwindigkeit.",
+    "worked": "Nach Bernoulli sinkt dort der statische Druck um ½ρ(4v² − v²) = 1,5ρv². Das nutzt man in Venturi-Düsen und Zerstäubern.",
+    "exercises": [
+     "Berechne die Dehnung eines Stahldrahts unter Last mit E = 210 GPa.",
+     "Erkläre den dynamischen Auftrieb an einer Tragfläche qualitativ.",
+     "Bestimme die Ausflussgeschwindigkeit aus einem Behälter nach Torricelli.",
+     "Berechne die Reynoldszahl für Wasser in einem Rohr.",
+     "Was beschreibt das Gesetz von Hagen-Poiseuille?"
+    ],
+    "test": [
+     "Wie lautet das Hookesche Gesetz für Festkörper?",
+     "Was besagt die Kontinuitätsgleichung?",
+     "Wie ändert sich der Druck in der Verengung?",
+     "Wie lautet die Bernoulli-Gleichung?",
+     "Was entscheidet die Reynoldszahl?"
+    ],
+    "steps": [
+     "Bestimme die Querschnitte.",
+     "Wende die Kontinuitätsgleichung an.",
+     "Setze in die Bernoulli-Gleichung ein.",
+     "Berechne die Druckdifferenz."
+    ],
+    "answers": [
+     "σ = E · ε",
+     "A · v ist konstant",
+     "er sinkt um 1,5ρv²",
+     "p + ½ρv² + ρgh = konst.",
+     "ob die Strömung laminar oder turbulent ist"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Elektrostatik und Gaußsches Gesetz",
+    "theory": "Das elektrische Feld einer Ladungsverteilung folgt aus dem Coulombgesetz durch Superposition. Das Gaußsche Gesetz verknüpft den Fluss durch eine geschlossene Fläche mit der eingeschlossenen Ladung: ∮E · dA = Q : ε₀. Bei symmetrischen Verteilungen erlaubt es eine schnelle Berechnung des Feldes. Im Innern eines Leiters ist das elektrostatische Feld null.",
+    "sample": "Eine unendlich lange Linie trägt die Ladungsdichte λ.",
+    "worked": "Mit einem Zylinder als Gaußfläche folgt E · 2πrl = λl : ε₀, also E = λ : (2π · ε₀ · r).",
+    "exercises": [
+     "Berechne das Feld einer homogen geladenen Kugel innen und außen.",
+     "Bestimme das Feld einer unendlich ausgedehnten Ebene.",
+     "Warum ist das Feld im Leiterinnern null?",
+     "Erkläre den Faradayschen Käfig.",
+     "Leite das Coulombgesetz aus dem Gaußschen Gesetz her."
+    ],
+    "test": [
+     "Wie lautet das Gaußsche Gesetz?",
+     "Welches Feld hat eine geladene Linie?",
+     "Wann ist das Gaußsche Gesetz besonders nützlich?",
+     "Wie groß ist das Feld im Leiterinnern?",
+     "Welche Gaußfläche wählt man im Beispiel?"
+    ],
+    "steps": [
+     "Erkenne die Symmetrie.",
+     "Wähle eine passende Gaußfläche.",
+     "Berechne Fluss und eingeschlossene Ladung.",
+     "Zum Schluss: Löse nach E auf."
+    ],
+    "answers": [
+     "∮E · dA = Q : ε₀",
+     "E = λ : (2π · ε₀ · r)",
+     "bei symmetrischen Ladungsverteilungen",
+     "null",
+     "einen Zylinder"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Potential, Kapazität und Dielektrika",
+    "theory": "Das elektrische Potential φ ist die potentielle Energie pro Ladung; E = −grad φ. Leiter sind Äquipotentialflächen. Die Kapazität einer Leiteranordnung ist C = Q : U. Dielektrika werden im Feld polarisiert und schwächen es um den Faktor εᵣ. Die Energiedichte des elektrischen Feldes beträgt w = ½ · ε₀ · εᵣ · E².",
+    "sample": "Ein Kugelkondensator besteht aus zwei konzentrischen Kugeln mit Radien a und b.",
+    "worked": "Aus dem Feld zwischen den Kugeln folgt U = Q/(4πε₀) · (1/a − 1/b) und C = 4πε₀ · ab : (b − a).",
+    "exercises": [
+     "Berechne die Kapazität eines Zylinderkondensators.",
+     "Bestimme die Energie im Feld eines Plattenkondensators über die Energiedichte.",
+     "Erkläre die Polarisation eines Dielektrikums.",
+     "Wie verhält sich die Kapazität bei Reihen- und Parallelschaltung?",
+     "Berechne das Potential einer Punktladung."
+    ],
+    "test": [
+     "Wie hängen Feld und Potential zusammen?",
+     "Wie ist die Kapazität definiert?",
+     "Welche Kapazität hat der Kugelkondensator?",
+     "Was bewirkt ein Dielektrikum im Feld?",
+     "Wie groß ist die Energiedichte des elektrischen Feldes?"
+    ],
+    "steps": [
+     "Bestimme das Feld zwischen den Leitern.",
+     "Integriere zum Potentialunterschied.",
+     "Danach: Berechne C = Q : U.",
+     "Zum Schluss: Prüfe Grenzfälle."
+    ],
+    "answers": [
+     "E = −grad φ",
+     "C = Q : U",
+     "C = 4πε₀ · ab : (b − a)",
+     "es wird polarisiert und schwächt das Feld",
+     "w = ½ · ε₀ · εᵣ · E²"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Stromkreise und Kirchhoffsche Regeln",
+    "theory": "Elektrischer Strom ist die pro Zeit transportierte Ladung, I = dQ/dt; die Stromdichte j hängt über j = σ · E mit dem Feld zusammen. In Netzwerken gelten die Kirchhoffschen Regeln: Die Summe der Ströme an einem Knoten ist null, die Summe der Spannungen in einer Masche ist null. Damit lassen sich beliebige Gleichstromnetze berechnen.",
+    "sample": "Eine Brückenschaltung (Wheatstone-Brücke) ist abgeglichen, wenn durch den Querzweig kein Strom fließt.",
+    "worked": "Dann gilt R₁ : R₂ = R₃ : R₄. So bestimmt man unbekannte Widerstände sehr genau.",
+    "exercises": [
+     "Berechne die Ströme in einem Netzwerk mit zwei Maschen.",
+     "Leite die Abgleichbedingung der Wheatstone-Brücke her.",
+     "Erkläre den Zusammenhang j = σ · E.",
+     "Bestimme den Innenwiderstand einer Batterie aus zwei Messungen.",
+     "Warum ist die Knotenregel Ausdruck der Ladungserhaltung?"
+    ],
+    "test": [
+     "Wie ist der Strom definiert?",
+     "Wie lautet die Knotenregel?",
+     "Wann ist die Wheatstone-Brücke abgeglichen?",
+     "Wie lautet die Maschenregel?",
+     "Welcher Zusammenhang gilt zwischen Stromdichte und Feld?"
+    ],
+    "steps": [
+     "Wähle Stromrichtungen in allen Zweigen.",
+     "Stelle Knoten- und Maschengleichungen auf.",
+     "Löse das lineare Gleichungssystem.",
+     "Deute negative Ergebnisse als umgekehrte Richtung."
+    ],
+    "answers": [
+     "I = dQ/dt",
+     "die Summe der Ströme an einem Knoten ist null",
+     "wenn kein Strom durch den Querzweig fließt",
+     "die Summe der Spannungen in einer Masche ist null",
+     "j = σ · E"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Magnetostatik: Biot-Savart und Ampère",
+    "theory": "Ströme erzeugen Magnetfelder. Das Gesetz von Biot-Savart liefert das Feld eines Leiterelements, das Ampèresche Gesetz ∮B · dl = µ₀ · I den Zusammenhang zwischen Umlaufintegral und eingeschlossenem Strom. Magnetfelder sind quellenfrei: div B = 0, es gibt keine magnetischen Monopole. Auf bewegte Ladungen wirkt die Lorentzkraft F = q · v × B.",
+    "sample": "Ein langer gerader Draht führt den Strom I.",
+    "worked": "Mit einem Kreis als Integrationsweg folgt B · 2πr = µ₀ · I, also B = µ₀ · I : (2πr).",
+    "exercises": [
+     "Berechne das Feld im Zentrum einer Kreisschleife mit Biot-Savart.",
+     "Bestimme das Feld einer langen Spule mit dem Ampèreschen Gesetz.",
+     "Berechne die Kraft zwischen zwei parallelen Leitern.",
+     "Was bedeutet div B = 0?",
+     "Wie bewegt sich ein Elektron in einem homogenen Magnetfeld?"
+    ],
+    "test": [
+     "Was liefert das Biot-Savart-Gesetz?",
+     "Wie lautet das Ampèresche Gesetz?",
+     "Welches Feld hat ein langer gerader Draht?",
+     "Gibt es magnetische Monopole?",
+     "Wie lautet die Lorentzkraft vektoriell?"
+    ],
+    "steps": [
+     "Erkenne die Symmetrie.",
+     "Wähle einen geschlossenen Integrationsweg.",
+     "Berechne das Umlaufintegral.",
+     "Zum Schluss: Löse nach B auf."
+    ],
+    "answers": [
+     "das Feld eines Stromelements",
+     "∮B · dl = µ₀ · I",
+     "B = µ₀ · I : (2πr)",
+     "nein",
+     "F = q · v × B"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Induktion und Wechselstromkreise",
+    "theory": "Das Faradaysche Induktionsgesetz lautet ∮E · dl = −dΦ/dt. In Wechselstromkreisen beschreibt man Widerstand, Spule und Kondensator mit komplexen Impedanzen: Z_R = R, Z_L = iωL, Z_C = 1/(iωC). Ein RLC-Reihenkreis hat bei ω₀ = 1 : √(LC) Resonanz; dort ist die Impedanz minimal und rein reell.",
+    "sample": "Ein Reihenkreis hat R = 10 Ω, L = 0,1 H und C = 10 µF.",
+    "worked": "Die Resonanzkreisfrequenz ist ω₀ = 1000 1/s, also f₀ ≈ 159 Hz. Dort ist |Z| = 10 Ω.",
+    "exercises": [
+     "Berechne die Impedanz des Beispielkreises bei 100 Hz.",
+     "Erkläre die Phasenverschiebung zwischen Strom und Spannung an einer Spule.",
+     "Bestimme die Wirkleistung in einem Wechselstromkreis.",
+     "Wie funktioniert ein Hochpassfilter?",
+     "Leite das Induktionsgesetz in Integralform aus einem Versuch ab."
+    ],
+    "test": [
+     "Wie lautet das Induktionsgesetz in Integralform?",
+     "Welche Impedanz hat eine Spule?",
+     "Bei welcher Frequenz hat der Beispielkreis Resonanz?",
+     "Wie verhält sich die Impedanz bei Resonanz?",
+     "Welche Impedanz hat ein Kondensator?"
+    ],
+    "steps": [
+     "Schreibe alle Impedanzen komplex.",
+     "Addiere sie für die Reihenschaltung.",
+     "Berechne Betrag und Phase.",
+     "Deute das Frequenzverhalten."
+    ],
+    "answers": [
+     "∮E · dl = −dΦ/dt",
+     "iωL",
+     "bei etwa 159 Hz",
+     "sie ist minimal und reell",
+     "1/(iωC)"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Die Maxwellgleichungen und elektromagnetische Wellen",
+    "theory": "Die vier Maxwellgleichungen fassen Elektrodynamik zusammen: Gaußsches Gesetz, Quellenfreiheit von B, Induktionsgesetz und das Ampère-Maxwell-Gesetz mit dem Verschiebungsstrom. Aus ihnen folgt im Vakuum eine Wellengleichung mit der Ausbreitungsgeschwindigkeit c = 1 : √(µ₀ε₀). Licht ist damit eine elektromagnetische Welle; ihre Energie transportiert der Poynting-Vektor S = E × B : µ₀.",
+    "sample": "Maxwell berechnete aus elektrischen und magnetischen Labormessungen c ≈ 3 · 10⁸ m/s.",
+    "worked": "Das stimmte mit der gemessenen Lichtgeschwindigkeit überein. So wurde die Optik Teil der Elektrodynamik.",
+    "exercises": [
+     "Schreibe die vier Maxwellgleichungen in differentieller Form auf.",
+     "Erkläre die Rolle des Verschiebungsstroms.",
+     "Leite die Wellengleichung im Vakuum her.",
+     "Berechne die Intensität einer Welle mit E₀ = 100 V/m.",
+     "Was beschreibt der Poynting-Vektor?"
+    ],
+    "test": [
+     "Wie viele Maxwellgleichungen gibt es?",
+     "Was ergänzte Maxwell im Ampèreschen Gesetz?",
+     "Wie hängt c mit µ₀ und ε₀ zusammen?",
+     "Was bedeutete Maxwells Ergebnis für die Optik?",
+     "Wie lautet der Poynting-Vektor?"
+    ],
+    "steps": [
+     "Gehe von den Maxwellgleichungen im Vakuum aus.",
+     "Bilde die Rotation des Induktionsgesetzes.",
+     "Setze das Ampère-Maxwell-Gesetz ein.",
+     "Lies die Wellengleichung und c ab."
+    ],
+    "answers": [
+     "vier",
+     "den Verschiebungsstrom",
+     "c = 1 : √(µ₀ε₀)",
+     "Licht ist eine elektromagnetische Welle",
+     "S = E × B : µ₀"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Magnetismus in Materie",
+    "theory": "In Materie wird ein äußeres Magnetfeld durch atomare magnetische Momente verändert: B = µ₀ · µᵣ · H. Diamagnetische Stoffe schwächen das Feld leicht (µᵣ < 1), paramagnetische verstärken es leicht (µᵣ > 1). Ferromagnetika wie Eisen haben Weißsche Bezirke und sehr große, feldabhängige Permeabilitäten; sie zeigen Hysterese und verlieren den Ferromagnetismus oberhalb der Curie-Temperatur.",
+    "sample": "Ein Eisenkern in einer Spule erhöht das Feld um den Faktor mehrere Tausend.",
+    "worked": "Die Weißschen Bezirke richten sich im Feld aus. Nach dem Abschalten bleibt eine Remanenz, die man mit einem Gegenfeld, der Koerzitivfeldstärke, beseitigt.",
+    "exercises": [
+     "Unterscheide Dia-, Para- und Ferromagnetismus.",
+     "Zeichne und erkläre eine Hysteresekurve.",
+     "Was passiert bei der Curie-Temperatur?",
+     "Warum nutzt man weichmagnetische Werkstoffe für Trafokerne?",
+     "Wie schwebt ein Frosch in einem sehr starken Magnetfeld?"
+    ],
+    "test": [
+     "Wie hängen B und H in Materie zusammen?",
+     "Wie verhalten sich diamagnetische Stoffe?",
+     "Was richtet sich in Ferromagnetika aus?",
+     "Was ist die Remanenz?",
+     "Was geschieht oberhalb der Curie-Temperatur?"
+    ],
+    "steps": [
+     "Bestimme die Art des Magnetismus.",
+     "Danach: Ordne µᵣ ein.",
+     "Beschreibe das Verhalten im Feld.",
+     "Nenne eine Anwendung."
+    ],
+    "answers": [
+     "B = µ₀ · µᵣ · H",
+     "sie schwächen das Feld leicht",
+     "die Weißschen Bezirke",
+     "die verbleibende Magnetisierung",
+     "der Ferromagnetismus verschwindet"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Vektoren, Skalar- und Kreuzprodukt",
+    "theory": "Vektoren beschreiben gerichtete Größen. Das Skalarprodukt a · b = |a||b| cos φ liefert Projektionen und Arbeit, das Kreuzprodukt a × b einen Vektor senkrecht zu beiden mit Betrag |a||b| sin φ, etwa für Drehmoment und Lorentzkraft. Das Spatprodukt (a × b) · c ist das Volumen des aufgespannten Parallelepipeds.",
+    "sample": "Gegeben sind a = (1, 2, 0) und b = (0, 1, 3).",
+    "worked": "Das Skalarprodukt ist 2, das Kreuzprodukt (6, −3, 1). Es steht senkrecht auf a und b.",
+    "exercises": [
+     "Berechne den Winkel zwischen (1, 1, 0) und (1, 0, 1).",
+     "Zeige, dass a × b senkrecht auf a steht.",
+     "Berechne das Volumen eines Spats aus drei Vektoren.",
+     "Beweise die Identität a × (b × c) = b(a · c) − c(a · b) komponentenweise.",
+     "Bestimme das Drehmoment einer Kraft an einem Hebel."
+    ],
+    "test": [
+     "Wie ist das Skalarprodukt definiert?",
+     "Welche Richtung hat das Kreuzprodukt?",
+     "Welches Kreuzprodukt ergibt sich im Beispiel?",
+     "Was beschreibt das Spatprodukt?",
+     "Wo braucht man das Kreuzprodukt in der Physik?"
+    ],
+    "steps": [
+     "Schreibe die Komponenten auf.",
+     "Wende die Rechenregel an.",
+     "Prüfe Orthogonalität oder Winkel.",
+     "Deute das Ergebnis geometrisch."
+    ],
+    "answers": [
+     "a · b = |a||b| cos φ",
+     "senkrecht zu beiden Vektoren",
+     "(6, −3, 1)",
+     "das Volumen des Parallelepipeds",
+     "bei Drehmoment und Lorentzkraft"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Differential- und Integralrechnung mehrerer Variablen",
+    "theory": "Bei Funktionen mehrerer Variablen bildet man partielle Ableitungen; der Gradient zeigt in Richtung des stärksten Anstiegs. Das totale Differential df = ∂f/∂x dx + ∂f/∂y dy beschreibt kleine Änderungen. Mehrfachintegrale berechnet man iteriert; bei Symmetrie helfen Polar-, Zylinder- und Kugelkoordinaten mit der passenden Funktionaldeterminante.",
+    "sample": "Das Volumen einer Kugel soll mit Kugelkoordinaten berechnet werden.",
+    "worked": "Mit dV = r² sin θ dr dθ dφ ergibt sich ∫₀^R ∫₀^π ∫₀^2π r² sin θ dφ dθ dr = 4πR³/3.",
+    "exercises": [
+     "Berechne den Gradienten von f = x²y + yz.",
+     "Bestimme das totale Differential von V = πr²h.",
+     "Berechne die Fläche eines Kreises in Polarkoordinaten.",
+     "Bestimme das Trägheitsmoment einer Kugel mit Kugelkoordinaten.",
+     "Wie lautet die Funktionaldeterminante der Zylinderkoordinaten?"
+    ],
+    "test": [
+     "Was gibt der Gradient an?",
+     "Wie lautet das totale Differential?",
+     "Welches Volumenelement haben Kugelkoordinaten?",
+     "Welches Kugelvolumen ergibt sich?",
+     "Wann nutzt man krummlinige Koordinaten?"
+    ],
+    "steps": [
+     "Wähle passende Koordinaten.",
+     "Bestimme das Volumenelement.",
+     "Danach: Setze die Grenzen.",
+     "Integriere iteriert."
+    ],
+    "answers": [
+     "die Richtung des stärksten Anstiegs",
+     "df = ∂f/∂x dx + ∂f/∂y dy",
+     "dV = r² sin θ dr dθ dφ",
+     "4πR³/3",
+     "bei Symmetrie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Gewöhnliche Differentialgleichungen",
+    "theory": "Viele physikalische Gesetze sind Differentialgleichungen. Lineare Gleichungen erster Ordnung löst man durch Trennung der Variablen oder Variation der Konstanten. Lineare Gleichungen zweiter Ordnung mit konstanten Koeffizienten löst man mit dem Exponentialansatz; die allgemeine Lösung der inhomogenen Gleichung ist homogene Lösung plus eine partikuläre Lösung.",
+    "sample": "Gesucht ist die Lösung von ẍ + 4x = 0 mit x(0) = 1 und ẋ(0) = 0.",
+    "worked": "Der Ansatz e^(λt) liefert λ = ±2i. Die Lösung ist x(t) = cos 2t.",
+    "exercises": [
+     "Löse ẋ = −kx mit x(0) = x₀.",
+     "Löse ẍ + 2ẋ + 5x = 0.",
+     "Bestimme eine partikuläre Lösung von ẍ + x = sin 2t.",
+     "Löse die Gleichung des RC-Glieds beim Laden.",
+     "Wie viele Anfangsbedingungen braucht eine Gleichung zweiter Ordnung?"
+    ],
+    "test": [
+     "Wie löst man lineare Gleichungen erster Ordnung?",
+     "Welcher Ansatz hilft bei konstanten Koeffizienten?",
+     "Welche Lösung ergibt das Beispiel?",
+     "Wie setzt sich die allgemeine inhomogene Lösung zusammen?",
+     "Welche Werte hat λ im Beispiel?"
+    ],
+    "steps": [
+     "Bestimme Ordnung und Linearität.",
+     "Löse die homogene Gleichung.",
+     "Finde eine partikuläre Lösung.",
+     "Passe die Anfangsbedingungen an."
+    ],
+    "answers": [
+     "durch Trennung der Variablen oder Variation der Konstanten",
+     "der Exponentialansatz",
+     "x(t) = cos 2t",
+     "homogene plus partikuläre Lösung",
+     "±2i"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Lineare Algebra: Matrizen und Eigenwerte",
+    "theory": "Matrizen beschreiben lineare Abbildungen wie Drehungen oder Spiegelungen. Ein Eigenvektor v einer Matrix A wird nur gestreckt: A · v = λ · v. Die Eigenwerte sind Nullstellen des charakteristischen Polynoms det(A − λE) = 0. Symmetrische reelle Matrizen haben reelle Eigenwerte und orthogonale Eigenvektoren; das nutzt man bei gekoppelten Schwingungen und beim Trägheitstensor.",
+    "sample": "Die Matrix A = ((2, 1), (1, 2)) beschreibt zwei gekoppelte Oszillatoren.",
+    "worked": "Ihre Eigenwerte sind 1 und 3 mit den Eigenvektoren (1, −1) und (1, 1). Das sind die gegenphasige und die gleichphasige Normalschwingung.",
+    "exercises": [
+     "Bestimme Eigenwerte und Eigenvektoren von ((4, 1), (2, 3)).",
+     "Zeige, dass eine Drehmatrix die Determinante 1 hat.",
+     "Diagonalisiere eine symmetrische 2×2-Matrix.",
+     "Erkläre Normalschwingungen zweier gekoppelter Pendel.",
+     "Warum sind Eigenvektoren symmetrischer Matrizen orthogonal?"
+    ],
+    "test": [
+     "Was ist ein Eigenvektor?",
+     "Wie bestimmt man Eigenwerte?",
+     "Welche Eigenwerte hat die Beispielmatrix?",
+     "Welche Eigenschaften haben symmetrische reelle Matrizen?",
+     "Was beschreiben die Eigenvektoren im Beispiel?"
+    ],
+    "steps": [
+     "Stelle det(A − λE) = 0 auf.",
+     "Löse das charakteristische Polynom.",
+     "Bestimme zu jedem λ den Eigenvektor.",
+     "Deute die Ergebnisse physikalisch."
+    ],
+    "answers": [
+     "ein Vektor, der nur gestreckt wird",
+     "über det(A − λE) = 0",
+     "1 und 3",
+     "reelle Eigenwerte, orthogonale Eigenvektoren",
+     "die Normalschwingungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Vektoranalysis: Divergenz, Rotation und Integralsätze",
+    "theory": "Die Divergenz eines Vektorfeldes misst seine Quellstärke, die Rotation seine Wirbelstärke. Der Satz von Gauß verknüpft das Volumenintegral der Divergenz mit dem Fluss durch die Oberfläche, der Satz von Stokes das Flächenintegral der Rotation mit dem Linienintegral längs des Randes. Mit ihnen wechselt man zwischen integraler und differentieller Form der Maxwellgleichungen.",
+    "sample": "Für das Feld F = (x, y, z) soll der Fluss durch eine Kugel mit Radius R berechnet werden.",
+    "worked": "Es gilt div F = 3. Nach Gauß ist der Fluss 3 · 4πR³/3 = 4πR³, was auch die direkte Rechnung R · 4πR² ergibt, denn auf der Kugel ist F · n = R.",
+    "exercises": [
+     "Berechne Divergenz und Rotation von F = (−y, x, 0).",
+     "Prüfe den Satz von Stokes für eine Kreisscheibe.",
+     "Leite aus dem Gaußschen Gesetz div E = ρ/ε₀ her.",
+     "Zeige rot(grad f) = 0.",
+     "Was bedeutet ein divergenzfreies Feld physikalisch?"
+    ],
+    "test": [
+     "Was misst die Divergenz?",
+     "Was misst die Rotation?",
+     "Wie groß ist der Fluss im Beispiel?",
+     "Was besagt der Satz von Gauß?",
+     "Was verknüpft der Satz von Stokes?"
+    ],
+    "steps": [
+     "Berechne div oder rot des Feldes.",
+     "Wähle den passenden Integralsatz.",
+     "Berechne die einfachere Seite.",
+     "Zum Schluss: Prüfe das Ergebnis."
+    ],
+    "answers": [
+     "die Quellstärke",
+     "die Wirbelstärke",
+     "4πR³",
+     "Volumenintegral der Divergenz gleich Oberflächenfluss",
+     "Flächenintegral der Rotation mit dem Randintegral"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Lagrange-Formalismus",
+    "theory": "In der Lagrange-Mechanik beschreibt man ein System mit generalisierten Koordinaten q und der Lagrangefunktion L = T − V. Die Euler-Lagrange-Gleichungen d/dt(∂L/∂q̇) − ∂L/∂q = 0 ersetzen die Newtonschen Gleichungen und berücksichtigen Zwangsbedingungen automatisch. Sie folgen aus dem Hamiltonschen Prinzip der stationären Wirkung.",
+    "sample": "Ein ebenes Fadenpendel wird mit dem Auslenkwinkel φ beschrieben.",
+    "worked": "Mit L = ½ml²φ̇² + mgl cos φ folgt ml²φ̈ + mgl sin φ = 0. Die Fadenkraft muss man nicht berechnen.",
+    "exercises": [
+     "Stelle die Lagrangefunktion eines Federpendels auf.",
+     "Leite die Bewegungsgleichung einer Perle auf einem rotierenden Draht her.",
+     "Erkläre das Hamiltonsche Prinzip.",
+     "Wann ist eine Koordinate zyklisch und was folgt daraus?",
+     "Behandle das Doppelpendel mit generalisierten Koordinaten."
+    ],
+    "test": [
+     "Wie lautet die Lagrangefunktion?",
+     "Wie lauten die Euler-Lagrange-Gleichungen?",
+     "Welche Bewegungsgleichung ergibt das Pendelbeispiel?",
+     "Woraus folgen die Euler-Lagrange-Gleichungen?",
+     "Welchen Vorteil hat der Formalismus bei Zwangsbedingungen?"
+    ],
+    "steps": [
+     "Wähle generalisierte Koordinaten.",
+     "Schreibe T und V in diesen Koordinaten.",
+     "Danach: Bilde L = T − V.",
+     "Werte die Euler-Lagrange-Gleichungen aus."
+    ],
+    "answers": [
+     "L = T − V",
+     "d/dt(∂L/∂q̇) − ∂L/∂q = 0",
+     "ml²φ̈ + mgl sin φ = 0",
+     "aus dem Prinzip der stationären Wirkung",
+     "Zwangskräfte müssen nicht berechnet werden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Das Keplerproblem",
+    "theory": "Zwei Körper unter gegenseitiger Gravitation lassen sich auf ein Einkörperproblem mit der reduzierten Masse zurückführen. Energie und Drehimpuls sind erhalten; die Bewegung verläuft in einer Ebene. Mit dem effektiven Potential V_eff = −k/r + L²/(2µr²) unterscheidet man gebundene Ellipsenbahnen und ungebundene Hyperbelbahnen. Daraus folgen alle drei Keplerschen Gesetze.",
+    "sample": "Ein Komet hat negative Gesamtenergie.",
+    "worked": "Er ist gebunden und bewegt sich auf einer Ellipse. Mit positiver Energie würde er das Sonnensystem auf einer Hyperbel verlassen.",
+    "exercises": [
+     "Leite das effektive Potential im Keplerproblem her.",
+     "Zeige, dass aus der Drehimpulserhaltung der Flächensatz folgt.",
+     "Bestimme die Bahnform in Abhängigkeit von der Energie.",
+     "Leite das dritte Keplersche Gesetz her.",
+     "Was ist die reduzierte Masse?"
+    ],
+    "test": [
+     "Worauf reduziert man das Zweikörperproblem?",
+     "Welche Größen sind im Keplerproblem erhalten?",
+     "Welche Bahn hat ein Komet mit negativer Energie?",
+     "Wie lautet das effektive Potential?",
+     "Welche Bahn folgt aus positiver Energie?"
+    ],
+    "steps": [
+     "Führe Schwerpunkt- und Relativkoordinaten ein.",
+     "Nutze Energie- und Drehimpulserhaltung.",
+     "Stelle das effektive Potential auf.",
+     "Bestimme die Bahnform."
+    ],
+    "answers": [
+     "auf ein Einkörperproblem mit reduzierter Masse",
+     "Energie und Drehimpuls",
+     "eine Ellipse",
+     "V_eff = −k/r + L²/(2µr²)",
+     "eine Hyperbel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Programmieren und numerische Methoden",
+    "theory": "Physikalische Probleme ohne geschlossene Lösung behandelt man numerisch. Mit einer Programmiersprache wie Python integriert man Bewegungsgleichungen schrittweise, etwa mit dem Euler- oder dem Runge-Kutta-Verfahren. Die Schrittweite beeinflusst Genauigkeit und Stabilität; Energieerhaltung dient als Kontrolle. Messdaten wertet man mit Anpassungsverfahren wie der Methode der kleinsten Quadrate aus.",
+    "sample": "Ein Pendel mit großer Auslenkung wird mit dem Euler-Verfahren simuliert; die Energie wächst langsam an.",
+    "worked": "Das einfache Euler-Verfahren ist für Schwingungen instabil. Mit dem symplektischen Euler- oder einem Runge-Kutta-Verfahren bleibt die Energie nahezu konstant.",
+    "exercises": [
+     "Simuliere den schiefen Wurf mit Luftreibung in Python.",
+     "Vergleiche Euler- und Runge-Kutta-Verfahren am harmonischen Oszillator.",
+     "Passe eine Gerade mit der Methode der kleinsten Quadrate an Messdaten an.",
+     "Wie wählt man eine geeignete Schrittweite?",
+     "Stelle die Bahn eines Planeten numerisch dar."
+    ],
+    "test": [
+     "Wann braucht man numerische Methoden?",
+     "Welche Integrationsverfahren gibt es?",
+     "Warum wächst die Energie im Beispiel?",
+     "Was kontrolliert die Qualität einer Simulation?",
+     "Wie passt man Modelle an Messdaten an?"
+    ],
+    "steps": [
+     "Formuliere die Bewegungsgleichung als System erster Ordnung.",
+     "Wähle Verfahren und Schrittweite.",
+     "Integriere schrittweise.",
+     "Prüfe mit Erhaltungsgrößen."
+    ],
+    "answers": [
+     "bei Problemen ohne geschlossene Lösung",
+     "Euler- und Runge-Kutta-Verfahren",
+     "das Euler-Verfahren ist instabil",
+     "die Energieerhaltung",
+     "mit der Methode der kleinsten Quadrate"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l25": {
+   "de": {
+    "title": "Physikalisches Praktikum: Versuchsprotokoll und Auswertung",
+    "theory": "Im Anfängerpraktikum lernt man, Versuche selbstständig vorzubereiten, durchzuführen und auszuwerten. Ein Protokoll enthält Ziel, Grundlagen, Aufbau, Durchführung, Messwerte, Auswertung mit Unsicherheiten und eine Diskussion. Ergebnisse werden mit Literaturwerten verglichen; Abweichungen werden mit Unsicherheiten bewertet und auf mögliche systematische Fehler untersucht.",
+    "sample": "Bei der Bestimmung von g ergibt sich (9,72 ± 0,03) m/s², der Literaturwert ist 9,81 m/s².",
+    "worked": "Die Abweichung beträgt das Dreifache der Unsicherheit. Vermutlich liegt ein systematischer Fehler vor, etwa eine falsch gemessene Pendellänge.",
+    "exercises": [
+     "Schreibe die Gliederung eines Praktikumsprotokolls.",
+     "Bewerte eine Abweichung von 1,5 Standardunsicherheiten.",
+     "Nenne mögliche systematische Fehler beim Fadenpendel.",
+     "Erstelle ein Diagramm mit Fehlerbalken.",
+     "Warum gehört eine Diskussion in jedes Protokoll?"
+    ],
+    "test": [
+     "Welche Teile hat ein Protokoll?",
+     "Wie bewertet man Abweichungen vom Literaturwert?",
+     "Was vermutet man im Beispiel?",
+     "Womit vergleicht man Ergebnisse?",
+     "Welche Abweichung zeigt das Beispiel in Unsicherheiten?"
+    ],
+    "steps": [
+     "Bereite den Versuch theoretisch vor.",
+     "Miss sorgfältig mit Unsicherheiten.",
+     "Werte grafisch und rechnerisch aus.",
+     "Diskutiere Ergebnis und Fehlerquellen."
+    ],
+    "answers": [
+     "Ziel, Grundlagen, Aufbau, Durchführung, Messwerte, Auswertung, Diskussion",
+     "im Verhältnis zur Unsicherheit",
+     "einen systematischen Fehler",
+     "mit Literaturwerten",
+     "das Dreifache"
+    ]
+   }
+  }
+ }
+}

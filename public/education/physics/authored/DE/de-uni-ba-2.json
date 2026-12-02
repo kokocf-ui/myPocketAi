@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "024e4dc8d9542ad8cd0d698d462e12524e43a515f0828a60cd46b87501cd4b20",
+ "source": "https://www.uni-frankfurt.de/de/fachbereich-13/studium-lehre/studium/bachelor-physik/studienordnung",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Physik (Prüfungsordnung 2020, Studienverlaufsplan): 2. Studienjahr – Experimentalphysik 3 und 4 (Optik, Atom- und Quantenphysik), Theoretische Physik 2 und 3 (Elektrodynamik, Quantenmechanik), mathematische Methoden, Elektronik und Physikalisches Praktikum; eigene Materialien nach den Modulbeschreibungen",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Bachelor Physik, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Experimentalphysik 3: Optik und Wellen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04",
+    "eu-year-de-advanced-uni-ba-2-l05"
+   ]
+  },
+  {
+   "title": "Experimentalphysik 4: Atom- und Quantenphysik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07",
+    "eu-year-de-advanced-uni-ba-2-l08",
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10"
+   ]
+  },
+  {
+   "title": "Theoretische Physik 2: Elektrodynamik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12",
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15"
+   ]
+  },
+  {
+   "title": "Theoretische Physik 3: Quantenmechanik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18",
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20",
+    "eu-year-de-advanced-uni-ba-2-l21"
+   ]
+  },
+  {
+   "title": "Methoden, Elektronik und Praktikum",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24",
+    "eu-year-de-advanced-uni-ba-2-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Geometrische Optik und optische Instrumente",
+    "theory": "Ist die Wellenlänge klein gegen die Abmessungen, beschreibt man Licht durch Strahlen. Es gelten Reflexionsgesetz und Snelliussches Brechungsgesetz n₁ sin α₁ = n₂ sin α₂. Für dünne Linsen gilt die Abbildungsgleichung 1/f = 1/g + 1/b. Mikroskop und Fernrohr kombinieren Objektiv und Okular; ihre Vergrößerung ergibt sich aus Brennweiten und Tubuslänge.",
+    "sample": "Ein Gegenstand steht 30 cm vor einer Sammellinse mit f = 10 cm.",
+    "worked": "Aus 1/10 = 1/30 + 1/b folgt b = 15 cm. Das Bild ist reell, umgekehrt und halb so groß.",
+    "exercises": [
+     "Berechne die Bildweite für g = 15 cm und f = 10 cm.",
+     "Bestimme den Grenzwinkel der Totalreflexion von Glas mit n = 1,5.",
+     "Erkläre die Funktionsweise eines Lichtwellenleiters.",
+     "Berechne die Vergrößerung eines Keplerschen Fernrohrs.",
+     "Welche Abbildungsfehler treten bei Linsen auf?"
+    ],
+    "test": [
+     "Wann gilt die geometrische Optik?",
+     "Wie lautet das Snelliussche Gesetz?",
+     "Wo entsteht das Bild im Beispiel?",
+     "Wie lautet die Linsengleichung?",
+     "Wie ist das Bild im Beispiel orientiert?"
+    ],
+    "steps": [
+     "Zeichne die Hauptstrahlen.",
+     "Wende die Abbildungsgleichung an.",
+     "Bestimme den Abbildungsmaßstab.",
+     "Prüfe mit der Konstruktion."
+    ],
+    "answers": [
+     "wenn die Wellenlänge klein gegen die Abmessungen ist",
+     "n₁ sin α₁ = n₂ sin α₂",
+     "15 cm hinter der Linse",
+     "1/f = 1/g + 1/b",
+     "umgekehrt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Interferenz, Kohärenz und Interferometer",
+    "theory": "Interferenz tritt nur bei kohärentem Licht auf, also bei fester Phasenbeziehung. Die Kohärenzlänge ist mit der spektralen Breite verknüpft: Je schmaler das Spektrum, desto länger die Kohärenz. Im Michelson-Interferometer wird ein Strahl geteilt und wieder überlagert; Verschiebt man einen Spiegel um λ/2, wandert das Muster um einen Streifen. So misst man Längen auf Bruchteile der Wellenlänge genau.",
+    "sample": "Beim Verschieben eines Spiegels um 0,1 mm zählt man 316 Streifen.",
+    "worked": "Daraus folgt λ = 2 · 0,1 mm : 316 ≈ 633 nm, die Wellenlänge eines Helium-Neon-Lasers.",
+    "exercises": [
+     "Erkläre, warum Glühlampenlicht kaum interferiert.",
+     "Berechne die Spiegelverschiebung für 1000 Streifen bei 532 nm.",
+     "Beschreibe den Aufbau eines Michelson-Interferometers.",
+     "Wie funktioniert der Gravitationswellendetektor LIGO?",
+     "Was sind Fabry-Pérot-Interferometer?"
+    ],
+    "test": [
+     "Wann tritt Interferenz auf?",
+     "Wie hängen Kohärenzlänge und spektrale Breite zusammen?",
+     "Welche Wellenlänge ergibt das Beispiel?",
+     "Um wie viel wandert das Muster bei λ/2 Spiegelverschiebung?",
+     "Was misst man mit Interferometern?"
+    ],
+    "steps": [
+     "Zähle die durchlaufenden Streifen.",
+     "Bestimme die Spiegelverschiebung.",
+     "Wende 2d = N · λ an.",
+     "Zum Schluss: Berechne λ."
+    ],
+    "answers": [
+     "bei kohärentem Licht",
+     "je schmaler das Spektrum, desto länger die Kohärenz",
+     "etwa 633 nm",
+     "um einen Streifen",
+     "Längen auf Bruchteile der Wellenlänge"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Beugung und Auflösungsvermögen",
+    "theory": "Beugung an einem Spalt der Breite b liefert Minima bei b sin α = k · λ. An einer Kreisblende entsteht ein Beugungsscheibchen; nach dem Rayleigh-Kriterium sind zwei Punkte gerade noch getrennt, wenn ihr Winkelabstand 1,22 λ : D beträgt. Das begrenzt das Auflösungsvermögen von Mikroskopen und Teleskopen. Die Fraunhofer-Beugung ist mathematisch eine Fourier-Transformation der Blendenfunktion.",
+    "sample": "Ein Teleskop hat einen Spiegeldurchmesser von 2,4 m und beobachtet bei 500 nm.",
+    "worked": "Die Winkelauflösung beträgt 1,22 · 5 · 10⁻⁷ : 2,4 rad ≈ 2,5 · 10⁻⁷ rad, etwa 0,05 Bogensekunden.",
+    "exercises": [
+     "Berechne die Lage des ersten Minimums am Spalt mit b = 0,1 mm.",
+     "Bestimme die Auflösung des menschlichen Auges mit 3 mm Pupille.",
+     "Warum verbessert kürzere Wellenlänge die Auflösung?",
+     "Erkläre den Zusammenhang zwischen Beugung und Fourier-Transformation.",
+     "Wie umgeht die Fluoreszenzmikroskopie die Beugungsgrenze?"
+    ],
+    "test": [
+     "Wo liegen die Minima am Einzelspalt?",
+     "Was besagt das Rayleigh-Kriterium?",
+     "Welche Winkelauflösung hat das Teleskop im Beispiel?",
+     "Was begrenzt die Auflösung optischer Instrumente?",
+     "Welcher mathematischen Operation entspricht Fraunhofer-Beugung?"
+    ],
+    "steps": [
+     "Bestimme Wellenlänge und Öffnung.",
+     "Wende das Rayleigh-Kriterium an.",
+     "Rechne in Bogensekunden um.",
+     "Vergleiche mit atmosphärischen Grenzen."
+    ],
+    "answers": [
+     "bei b sin α = k · λ",
+     "Trennung bei 1,22 λ : D",
+     "etwa 0,05 Bogensekunden",
+     "die Beugung",
+     "einer Fourier-Transformation"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Polarisation und Licht in Materie",
+    "theory": "Licht ist eine Transversalwelle und kann linear, zirkular oder elliptisch polarisiert sein. Ein Polarisator lässt nur eine Schwingungsrichtung durch; für die Intensität gilt das Malussche Gesetz I = I₀ cos² φ. Bei Reflexion unter dem Brewster-Winkel tan α_B = n ist das reflektierte Licht vollständig polarisiert. Doppelbrechende Kristalle und Verzögerungsplatten verändern den Polarisationszustand; die Dispersion n(λ) erklärt die Farbzerlegung im Prisma.",
+    "sample": "Unpolarisiertes Licht fällt auf zwei Polarisatoren, deren Achsen um 60° gedreht sind.",
+    "worked": "Nach dem ersten ist die Intensität I₀/2, nach dem zweiten I₀/2 · cos² 60° = I₀/8.",
+    "exercises": [
+     "Berechne den Brewster-Winkel für Wasser mit n = 1,33.",
+     "Warum reduzieren Polarisationsbrillen Spiegelungen?",
+     "Erkläre die Wirkung einer λ/4-Platte.",
+     "Wie funktionieren Flüssigkristallanzeigen?",
+     "Was ist normale und anomale Dispersion?"
+    ],
+    "test": [
+     "Wie lautet das Malussche Gesetz?",
+     "Was gilt unter dem Brewster-Winkel?",
+     "Welche Intensität bleibt im Beispiel?",
+     "Welche Polarisationszustände gibt es?",
+     "Was beschreibt die Dispersion?"
+    ],
+    "steps": [
+     "Bestimme die Eingangspolarisation.",
+     "Wende Malus für jeden Polarisator an.",
+     "Multipliziere die Faktoren.",
+     "Gib die Endintensität an."
+    ],
+    "answers": [
+     "I = I₀ cos² φ",
+     "das reflektierte Licht ist vollständig polarisiert",
+     "I₀/8",
+     "linear, zirkular und elliptisch",
+     "die Wellenlängenabhängigkeit von n"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Die Wellengleichung und Akustik",
+    "theory": "Mechanische Wellen gehorchen der Wellengleichung ∂²u/∂t² = c² ∂²u/∂x². Ihre allgemeine Lösung ist eine Überlagerung von nach rechts und links laufenden Wellen f(x − ct) + g(x + ct). Die Schallgeschwindigkeit in Gasen ist c = √(κp/ρ). An Grenzflächen werden Wellen nach dem Verhältnis der Impedanzen reflektiert und transmittiert; bei bewegter Quelle oder bewegtem Beobachter tritt der Dopplereffekt auf.",
+    "sample": "Ein Krankenwagen fährt mit 20 m/s auf einen ruhenden Beobachter zu, die Sirene hat 700 Hz.",
+    "worked": "Der Beobachter hört f = 700 · 340/(340 − 20) Hz ≈ 744 Hz. Nach dem Vorbeifahren sinkt der Ton auf etwa 661 Hz.",
+    "exercises": [
+     "Zeige, dass f(x − ct) die Wellengleichung löst.",
+     "Berechne die Schallgeschwindigkeit in Luft bei 20 °C.",
+     "Bestimme die Frequenz bei bewegtem Beobachter.",
+     "Erkläre die Bildung eines Machschen Kegels.",
+     "Wie viel Schall wird an einer Wasser-Luft-Grenze reflektiert?"
+    ],
+    "test": [
+     "Wie lautet die eindimensionale Wellengleichung?",
+     "Wie sieht ihre allgemeine Lösung aus?",
+     "Welche Frequenz hört der Beobachter beim Heranfahren?",
+     "Wovon hängt die Schallgeschwindigkeit in Gasen ab?",
+     "Was bestimmt Reflexion an Grenzflächen?"
+    ],
+    "steps": [
+     "Bestimme Quellen- und Beobachtergeschwindigkeit.",
+     "Wähle die passende Dopplerformel.",
+     "Setze die Werte ein.",
+     "Vergleiche Annähern und Entfernen."
+    ],
+    "answers": [
+     "∂²u/∂t² = c² ∂²u/∂x²",
+     "f(x − ct) + g(x + ct)",
+     "etwa 744 Hz",
+     "von Druck, Dichte und Adiabatenexponent",
+     "das Verhältnis der Impedanzen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Hohlraumstrahlung und das Plancksche Strahlungsgesetz",
+    "theory": "Ein schwarzer Körper absorbiert alle Strahlung und emittiert ein nur von der Temperatur abhängiges Spektrum. Die klassische Physik sagte eine unendliche Strahlungsleistung voraus (Ultraviolettkatastrophe). Planck löste das Problem 1900 durch die Annahme, dass Energie nur in Quanten h · f ausgetauscht wird. Aus seinem Gesetz folgen das Wiensche Verschiebungsgesetz und das Stefan-Boltzmann-Gesetz P = σ · A · T⁴.",
+    "sample": "Die kosmische Hintergrundstrahlung entspricht einem schwarzen Körper mit 2,725 K.",
+    "worked": "Ihr Maximum liegt nach Wien bei etwa 1,06 mm im Mikrowellenbereich. Das Spektrum ist das genaueste bekannte Planckspektrum.",
+    "exercises": [
+     "Berechne die Strahlungsleistung eines Körpers mit 1 m² bei 1000 K.",
+     "Erkläre die Ultraviolettkatastrophe.",
+     "Leite das Wiensche Verschiebungsgesetz aus dem Planckschen Gesetz ab.",
+     "Bestimme die Temperatur eines Sterns aus seinem Spektrum.",
+     "Warum glüht Eisen erst rot, dann weiß?"
+    ],
+    "test": [
+     "Was ist ein schwarzer Körper?",
+     "Was war die Ultraviolettkatastrophe?",
+     "Was nahm Planck an?",
+     "Wo liegt das Maximum der Hintergrundstrahlung?",
+     "Wie lautet das Stefan-Boltzmann-Gesetz?"
+    ],
+    "steps": [
+     "Bestimme die Temperatur.",
+     "Wende Wien oder Stefan-Boltzmann an.",
+     "Berechne die gesuchte Größe.",
+     "Ordne den Spektralbereich zu."
+    ],
+    "answers": [
+     "ein Körper, der alle Strahlung absorbiert",
+     "die klassische Vorhersage unendlicher Strahlungsleistung",
+     "Energie wird in Quanten h · f ausgetauscht",
+     "bei etwa 1,06 mm",
+     "P = σ · A · T⁴"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Das Wasserstoffatom und der Elektronenspin",
+    "theory": "Die Quantenmechanik beschreibt das Wasserstoffatom durch Zustände mit Hauptquantenzahl n, Drehimpulsquantenzahl l und magnetischer Quantenzahl m. Zusätzlich hat das Elektron einen Spin mit s = ½, nachgewiesen im Stern-Gerlach-Versuch. Die Kopplung von Bahn- und Spindrehimpuls führt zur Feinstruktur; im Magnetfeld spalten Linien auf (Zeeman-Effekt).",
+    "sample": "Silberatome durchlaufen ein inhomogenes Magnetfeld und treffen auf eine Platte.",
+    "worked": "Statt eines verschmierten Flecks entstehen zwei getrennte Flecken. Das zeigt die Quantisierung des Spins mit zwei Einstellmöglichkeiten.",
+    "exercises": [
+     "Gib alle Zustände mit n = 2 an.",
+     "Beschreibe den Stern-Gerlach-Versuch.",
+     "Erkläre die Aufspaltung im normalen Zeeman-Effekt.",
+     "Was ist Feinstruktur?",
+     "Wie viele Elektronen passen in die Schale n = 3?"
+    ],
+    "test": [
+     "Welche Quantenzahlen beschreiben das Wasserstoffatom?",
+     "Welchen Spin hat das Elektron?",
+     "Was zeigt der Stern-Gerlach-Versuch?",
+     "Was ist der Zeeman-Effekt?",
+     "Wodurch entsteht die Feinstruktur?"
+    ],
+    "steps": [
+     "Bestimme die möglichen l-Werte zu n.",
+     "Bestimme die m-Werte zu jedem l.",
+     "Berücksichtige den Spin.",
+     "Zum Schluss: Zähle die Zustände."
+    ],
+    "answers": [
+     "n, l und m",
+     "½",
+     "die Quantisierung des Spins",
+     "die Aufspaltung von Linien im Magnetfeld",
+     "durch Spin-Bahn-Kopplung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Mehrelektronenatome und Röntgenspektren",
+    "theory": "In Mehrelektronenatomen bestimmen Pauli-Prinzip und Hundsche Regeln die Besetzung der Zustände. Die Abschirmung durch innere Elektronen hebt die Entartung bezüglich l auf. Charakteristische Röntgenlinien entstehen, wenn ein inneres Elektron herausgeschlagen wird und ein äußeres nachrückt. Das Moseleysche Gesetz √f ∝ (Z − 1) erlaubte es, die Ordnungszahlen der Elemente festzulegen.",
+    "sample": "Die Kα-Linie von Kupfer liegt bei etwa 8,0 keV, die von Molybdän bei etwa 17,4 keV.",
+    "worked": "Molybdän hat die größere Kernladung. Nach Moseley wächst die Energie etwa mit (Z − 1)².",
+    "exercises": [
+     "Schätze die Kα-Energie von Eisen mit dem Moseleyschen Gesetz.",
+     "Formuliere die Hundschen Regeln.",
+     "Warum wird die l-Entartung in Mehrelektronenatomen aufgehoben?",
+     "Wie bestimmte Moseley Ordnungszahlen?",
+     "Erkläre den Auger-Effekt."
+    ],
+    "test": [
+     "Welche Regeln bestimmen die Besetzung der Zustände?",
+     "Was hebt die l-Entartung auf?",
+     "Wie entstehen charakteristische Röntgenlinien?",
+     "Wie hängt die Kα-Energie von Z ab?",
+     "Welches Element hat im Beispiel die energiereichere Kα-Linie?"
+    ],
+    "steps": [
+     "Bestimme die Kernladungszahl.",
+     "Berücksichtige die Abschirmung.",
+     "Wende das Moseleysche Gesetz an.",
+     "Vergleiche mit Messwerten."
+    ],
+    "answers": [
+     "Pauli-Prinzip und Hundsche Regeln",
+     "die Abschirmung durch innere Elektronen",
+     "durch Nachrücken eines äußeren Elektrons in eine innere Lücke",
+     "etwa mit (Z − 1)²",
+     "Molybdän"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Moleküle und Laserphysik",
+    "theory": "In Molekülen kommen zu den elektronischen Zuständen Schwingungs- und Rotationsniveaus hinzu; ihre Übergänge liegen im Infrarot und Mikrowellenbereich. Ein Laser beruht auf stimulierter Emission in einem Medium mit Besetzungsinversion, die in Drei- oder Vierniveausystemen durch Pumpen erreicht wird. Ein optischer Resonator sorgt für Rückkopplung und bestimmt die Modenstruktur.",
+    "sample": "Ein Helium-Neon-Laser emittiert bei 632,8 nm.",
+    "worked": "Helium-Atome werden durch Elektronenstöße angeregt und übertragen ihre Energie auf Neon. Dort entsteht die Inversion für den roten Übergang.",
+    "exercises": [
+     "Erkläre das Vierniveausystem eines Lasers.",
+     "Warum ist im Zweiniveausystem keine Inversion möglich?",
+     "Bestimme den Modenabstand eines 30-cm-Resonators.",
+     "Welche Übergänge sieht man im Infrarotspektrum von CO₂?",
+     "Nenne Anwendungen von Lasern in der Forschung."
+    ],
+    "test": [
+     "Welche zusätzlichen Niveaus haben Moleküle?",
+     "Worauf beruht ein Laser?",
+     "Wie entsteht im He-Ne-Laser die Inversion?",
+     "Wozu dient der Resonator?",
+     "Wo liegen Rotationsübergänge spektral?"
+    ],
+    "steps": [
+     "Beschreibe die Niveaus des Mediums.",
+     "Erkläre den Pumpprozess.",
+     "Erkläre Inversion und stimulierte Emission.",
+     "Beschreibe die Rolle des Resonators."
+    ],
+    "answers": [
+     "Schwingungs- und Rotationsniveaus",
+     "auf stimulierter Emission",
+     "durch Energieübertragung von Helium auf Neon",
+     "für Rückkopplung und Modenauswahl",
+     "im Mikrowellenbereich"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Grundlagen der Kernphysik",
+    "theory": "Atomkerne bestehen aus Protonen und Neutronen, die durch die starke Wechselwirkung gebunden sind. Die Bindungsenergie beschreibt die Weizsäckersche Massenformel mit Volumen-, Oberflächen-, Coulomb-, Asymmetrie- und Paarungsterm. Instabile Kerne zerfallen über Alpha-, Beta- und Gammazerfall; der Alphazerfall wird durch den Tunneleffekt erklärt (Gamow).",
+    "sample": "Der Kernradius wächst etwa mit R = 1,2 fm · A^(1/3).",
+    "worked": "Das Kernvolumen ist also proportional zur Nukleonenzahl. Kernmaterie hat überall etwa dieselbe Dichte von rund 2 · 10¹⁷ kg/m³.",
+    "exercises": [
+     "Berechne den Radius eines Uran-238-Kerns.",
+     "Erkläre die Terme der Weizsäckerschen Massenformel.",
+     "Warum gibt es keine stabilen Kerne mit sehr vielen Protonen ohne Neutronenüberschuss?",
+     "Erkläre die Geiger-Nuttall-Regel mit dem Tunneleffekt.",
+     "Schätze die Dichte von Kernmaterie ab."
+    ],
+    "test": [
+     "Was bindet die Nukleonen?",
+     "Welche Formel beschreibt die Bindungsenergie?",
+     "Wie hängt der Kernradius von A ab?",
+     "Wodurch wird der Alphazerfall erklärt?",
+     "Welche Dichte hat Kernmaterie etwa?"
+    ],
+    "steps": [
+     "Bestimme Massenzahl und Ordnungszahl.",
+     "Berechne den Kernradius.",
+     "Werte die Terme der Massenformel aus.",
+     "Vergleiche mit Messwerten."
+    ],
+    "answers": [
+     "die starke Wechselwirkung",
+     "die Weizsäckersche Massenformel",
+     "R = 1,2 fm · A^(1/3)",
+     "durch den Tunneleffekt",
+     "rund 2 · 10¹⁷ kg/m³"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Elektrostatik: Poisson-Gleichung und Randwertprobleme",
+    "theory": "Aus div E = ρ/ε₀ und E = −grad φ folgt die Poisson-Gleichung Δφ = −ρ/ε₀, im ladungsfreien Raum die Laplace-Gleichung. Ihre Lösungen sind durch Randbedingungen eindeutig bestimmt. Für einfache Geometrien nutzt man die Spiegelladungsmethode, für allgemeinere Separation der Variablen. Fern von einer Ladungsverteilung beschreibt man das Potential durch eine Multipolentwicklung.",
+    "sample": "Eine Punktladung q befindet sich im Abstand d vor einer geerdeten unendlich ausgedehnten Metallplatte.",
+    "worked": "Das Feld vor der Platte ist das einer Punktladung q und einer Spiegelladung −q im Abstand d hinter der Platte. Die Ladung wird mit q²/(16πε₀d²) angezogen.",
+    "exercises": [
+     "Leite die Poisson-Gleichung aus den Maxwellgleichungen her.",
+     "Bestimme die influenzierte Flächenladung auf der Platte im Beispiel.",
+     "Berechne das Dipolmoment zweier Ladungen ±q im Abstand a.",
+     "Löse die Laplace-Gleichung in einem rechteckigen Gebiet.",
+     "Warum ist die Lösung durch Randbedingungen eindeutig?"
+    ],
+    "test": [
+     "Wie lautet die Poisson-Gleichung?",
+     "Was gilt im ladungsfreien Raum?",
+     "Wie ersetzt man die geerdete Platte im Beispiel?",
+     "Was beschreibt die Multipolentwicklung?",
+     "Welche Methode nutzt man für allgemeine Geometrien?"
+    ],
+    "steps": [
+     "Formuliere die Randbedingungen.",
+     "Wähle Spiegelladungen oder Separation.",
+     "Bestimme das Potential.",
+     "Berechne Feld und Kräfte."
+    ],
+    "answers": [
+     "Δφ = −ρ/ε₀",
+     "die Laplace-Gleichung",
+     "durch eine Spiegelladung −q",
+     "das Potential fern der Ladungen",
+     "Separation der Variablen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Maxwellgleichungen, Potentiale und Eichung",
+    "theory": "Die Maxwellgleichungen lassen sich durch das skalare Potential φ und das Vektorpotential A ausdrücken: B = rot A, E = −grad φ − ∂A/∂t. Die Potentiale sind nicht eindeutig; Eichtransformationen ändern sie, ohne die Felder zu ändern. In der Lorenz-Eichung erfüllen φ und A inhomogene Wellengleichungen, deren Lösungen die retardierten Potentiale sind.",
+    "sample": "Das Vektorpotential einer langen Spule ist außerhalb ungleich null, obwohl dort B = 0 ist.",
+    "worked": "Im Aharonov-Bohm-Effekt zeigen Elektronen, die die Spule umrunden, eine messbare Phasenverschiebung. Potentiale haben in der Quantenmechanik physikalische Bedeutung.",
+    "exercises": [
+     "Zeige, dass eine Eichtransformation die Felder unverändert lässt.",
+     "Leite die Wellengleichungen in Lorenz-Eichung her.",
+     "Was bedeutet Retardierung?",
+     "Bestimme A für ein homogenes Magnetfeld.",
+     "Beschreibe den Aharonov-Bohm-Effekt."
+    ],
+    "test": [
+     "Wie hängen B und A zusammen?",
+     "Wie erhält man E aus den Potentialen?",
+     "Was ist eine Eichtransformation?",
+     "Was zeigt der Aharonov-Bohm-Effekt?",
+     "Welche Gleichungen erfüllen die Potentiale in Lorenz-Eichung?"
+    ],
+    "steps": [
+     "Schreibe Felder durch Potentiale.",
+     "Setze in die Maxwellgleichungen ein.",
+     "Danach: Wähle eine Eichung.",
+     "Löse die entstehenden Gleichungen."
+    ],
+    "answers": [
+     "B = rot A",
+     "E = −grad φ − ∂A/∂t",
+     "eine Änderung der Potentiale ohne Feldänderung",
+     "Potentiale haben quantenmechanische Bedeutung",
+     "inhomogene Wellengleichungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Elektromagnetische Strahlung",
+    "theory": "Beschleunigte Ladungen strahlen elektromagnetische Wellen ab. Ein schwingender Dipol strahlt bevorzugt senkrecht zu seiner Achse, mit einer Leistung proportional zu ω⁴. Die Larmor-Formel gibt die Strahlungsleistung einer beschleunigten Punktladung an: P = q²a²/(6πε₀c³). Die ω⁴-Abhängigkeit erklärt über die Rayleigh-Streuung den blauen Himmel.",
+    "sample": "Blaues Licht hat eine etwa 1,7-mal höhere Frequenz als rotes.",
+    "worked": "Es wird an Luftmolekülen etwa 1,7⁴ ≈ 8-mal stärker gestreut. Deshalb erscheint der Himmel blau und die Abendsonne rot.",
+    "exercises": [
+     "Skizziere die Abstrahlcharakteristik eines Hertzschen Dipols.",
+     "Berechne mit der Larmor-Formel die Strahlungsleistung eines kreisenden Elektrons.",
+     "Erkläre den blauen Himmel und das Abendrot.",
+     "Warum strahlen Synchrotrone intensives Röntgenlicht?",
+     "Warum war das klassische Atommodell instabil?"
+    ],
+    "test": [
+     "Was strahlt elektromagnetische Wellen ab?",
+     "In welche Richtung strahlt ein Dipol bevorzugt?",
+     "Wie hängt die Dipolstrahlung von ω ab?",
+     "Um wie viel stärker wird blaues Licht gestreut?",
+     "Was gibt die Larmor-Formel an?"
+    ],
+    "steps": [
+     "Bestimme die Beschleunigung der Ladung.",
+     "Wende die Larmor- oder Dipolformel an.",
+     "Berechne die Leistung.",
+     "Deute die Frequenzabhängigkeit."
+    ],
+    "answers": [
+     "beschleunigte Ladungen",
+     "senkrecht zur Achse",
+     "proportional zu ω⁴",
+     "etwa 8-mal",
+     "die Strahlungsleistung einer beschleunigten Ladung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Kovariante Formulierung der Elektrodynamik",
+    "theory": "Die Elektrodynamik ist mit der speziellen Relativitätstheorie verträglich. In der Viererschreibweise fasst man φ und A zum Viererpotential, Ladungs- und Stromdichte zur Viererstromdichte zusammen. E und B bilden den antisymmetrischen Feldstärketensor F^µν; die Maxwellgleichungen nehmen die kompakte Form ∂_µF^µν = µ₀ j^ν an. Unter Lorentztransformationen mischen sich elektrische und magnetische Felder.",
+    "sample": "Ein ruhender Beobachter sieht nur das elektrische Feld einer Ladung; ein bewegter Beobachter misst zusätzlich ein Magnetfeld.",
+    "worked": "E und B sind keine unabhängigen Größen, sondern Komponenten eines Tensors. Was als elektrisch oder magnetisch erscheint, hängt vom Bezugssystem ab.",
+    "exercises": [
+     "Schreibe die Lorentztransformation in Matrixform.",
+     "Zeige die Ladungserhaltung in Viererschreibweise.",
+     "Transformiere das Feld einer ruhenden Ladung in ein bewegtes System.",
+     "Welche Lorentzinvarianten lassen sich aus E und B bilden?",
+     "Erkläre die Kraft zwischen parallelen Strömen relativistisch."
+    ],
+    "test": [
+     "Womit ist die Elektrodynamik verträglich?",
+     "Was bildet das Viererpotential?",
+     "Wie lautet die kovariante Maxwellgleichung?",
+     "Was misst ein bewegter Beobachter zusätzlich?",
+     "Was bilden E und B gemeinsam?"
+    ],
+    "steps": [
+     "Schreibe die Größen als Vierervektoren.",
+     "Stelle den Feldstärketensor auf.",
+     "Wende die Lorentztransformation an.",
+     "Lies die neuen Felder ab."
+    ],
+    "answers": [
+     "mit der speziellen Relativitätstheorie",
+     "φ und A",
+     "∂_µF^µν = µ₀ j^ν",
+     "ein Magnetfeld",
+     "den Feldstärketensor"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Elektrodynamik in Materie",
+    "theory": "In Materie unterscheidet man freie und gebundene Ladungen und Ströme. Man führt die dielektrische Verschiebung D = ε₀E + P und die magnetische Feldstärke H = B/µ₀ − M ein. Die makroskopischen Maxwellgleichungen enthalten dann nur noch freie Ladungen und Ströme. An Grenzflächen sind die Tangentialkomponente von E und die Normalkomponente von B stetig; daraus folgen die Fresnelschen Formeln.",
+    "sample": "Licht trifft senkrecht von Luft auf Glas mit n = 1,5.",
+    "worked": "Aus den Fresnelschen Formeln folgt eine Reflexion von ((1,5 − 1)/(1,5 + 1))² = 4 %. Der Rest wird transmittiert.",
+    "exercises": [
+     "Leite die Stetigkeitsbedingungen an Grenzflächen aus den Maxwellgleichungen her.",
+     "Berechne die Reflexion bei senkrechtem Einfall auf Diamant mit n = 2,42.",
+     "Erkläre Polarisation P und Magnetisierung M.",
+     "Wie folgt der Brewster-Winkel aus den Fresnelschen Formeln?",
+     "Was ist die Brechzahl in Abhängigkeit von ε und µ?"
+    ],
+    "test": [
+     "Wie ist die dielektrische Verschiebung definiert?",
+     "Was enthalten die makroskopischen Maxwellgleichungen?",
+     "Wie viel Licht wird im Beispiel reflektiert?",
+     "Welche Feldkomponenten sind an Grenzflächen stetig?",
+     "Was folgt aus den Stetigkeitsbedingungen für Licht?"
+    ],
+    "steps": [
+     "Schreibe die Felder beiderseits der Grenzfläche.",
+     "Wende die Stetigkeitsbedingungen an.",
+     "Löse nach Reflexions- und Transmissionsamplituden.",
+     "Berechne die Intensitäten."
+    ],
+    "answers": [
+     "D = ε₀E + P",
+     "nur freie Ladungen und Ströme",
+     "4 %",
+     "tangentiales E und normales B",
+     "die Fresnelschen Formeln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Wellenfunktion und Schrödingergleichung",
+    "theory": "Der Zustand eines Teilchens wird durch eine Wellenfunktion ψ(x, t) beschrieben; |ψ|² ist die Aufenthaltswahrscheinlichkeitsdichte. Ihre Zeitentwicklung bestimmt die Schrödingergleichung iħ ∂ψ/∂t = Ĥψ. Für zeitunabhängige Potentiale führt Separation zur stationären Gleichung Ĥψ = Eψ, einer Eigenwertgleichung. Die Wellenfunktion muss normiert sein.",
+    "sample": "Ein Teilchen im unendlich tiefen Potentialtopf der Breite L hat die Eigenfunktionen ψ_n = √(2/L) sin(nπx/L).",
+    "worked": "Die Energien sind E_n = n²π²ħ²/(2mL²). Im Grundzustand ist die Aufenthaltswahrscheinlichkeit in der Mitte am größten.",
+    "exercises": [
+     "Normiere eine gegebene Wellenfunktion.",
+     "Löse die stationäre Schrödingergleichung im unendlichen Potentialtopf.",
+     "Berechne die Wahrscheinlichkeit, das Teilchen im Grundzustand in der linken Hälfte zu finden.",
+     "Warum ist die Energie im Grundzustand nicht null?",
+     "Was bedeutet die Separation der Variablen in der Schrödingergleichung?"
+    ],
+    "test": [
+     "Was beschreibt |ψ|²?",
+     "Wie lautet die zeitabhängige Schrödingergleichung?",
+     "Welche Energien hat der Potentialtopf?",
+     "Welche Gleichung erhält man für stationäre Zustände?",
+     "Welche Bedingung muss ψ erfüllen?"
+    ],
+    "steps": [
+     "Stelle den Hamiltonoperator auf.",
+     "Löse die stationäre Gleichung.",
+     "Wende die Randbedingungen an.",
+     "Normiere die Lösungen."
+    ],
+    "answers": [
+     "die Aufenthaltswahrscheinlichkeitsdichte",
+     "iħ ∂ψ/∂t = Ĥψ",
+     "E_n = n²π²ħ²/(2mL²)",
+     "Ĥψ = Eψ",
+     "sie muss normiert sein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Operatoren, Observablen und Messung",
+    "theory": "Messgrößen werden durch hermitesche Operatoren dargestellt, deren Eigenwerte reell sind und die möglichen Messergebnisse bilden. Der Erwartungswert ist ⟨A⟩ = ⟨ψ|Â|ψ⟩. Bei einer Messung kollabiert der Zustand auf einen Eigenzustand. Vertauschen zwei Operatoren nicht, sind die Observablen nicht gleichzeitig scharf messbar; für Ort und Impuls gilt [x̂, p̂] = iħ.",
+    "sample": "Ein Zustand ist eine Überlagerung ψ = (ψ₁ + ψ₂)/√2 zweier Energieeigenzustände mit E₁ und E₂.",
+    "worked": "Eine Energiemessung liefert mit je 50 % Wahrscheinlichkeit E₁ oder E₂. Der Erwartungswert ist (E₁ + E₂)/2.",
+    "exercises": [
+     "Zeige, dass hermitesche Operatoren reelle Eigenwerte haben.",
+     "Berechne den Kommutator [x̂, p̂].",
+     "Bestimme den Erwartungswert des Ortes im Potentialtopf-Grundzustand.",
+     "Leite die Unschärferelation aus dem Kommutator her.",
+     "Was passiert bei wiederholter Messung derselben Observablen?"
+    ],
+    "test": [
+     "Wodurch werden Messgrößen dargestellt?",
+     "Wie berechnet man den Erwartungswert?",
+     "Mit welcher Wahrscheinlichkeit misst man im Beispiel E₁?",
+     "Was passiert bei einer Messung mit dem Zustand?",
+     "Wie lautet der Kommutator von Ort und Impuls?"
+    ],
+    "steps": [
+     "Zerlege den Zustand in Eigenzustände.",
+     "Bestimme die Betragsquadrate der Koeffizienten.",
+     "Berechne den Erwartungswert.",
+     "Deute das Messergebnis."
+    ],
+    "answers": [
+     "durch hermitesche Operatoren",
+     "⟨A⟩ = ⟨ψ|Â|ψ⟩",
+     "50 %",
+     "er kollabiert auf einen Eigenzustand",
+     "[x̂, p̂] = iħ"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Harmonischer Oszillator und Tunneleffekt",
+    "theory": "Der quantenmechanische harmonische Oszillator hat äquidistante Energien E_n = ħω(n + ½); die Nullpunktsenergie ½ħω ist eine Folge der Unschärferelation. Mit Auf- und Absteigeoperatoren lässt sich das Spektrum elegant bestimmen. An einer Potentialbarriere mit V₀ > E fällt die Wellenfunktion exponentiell ab; die Transmissionswahrscheinlichkeit ist näherungsweise e^(−2κd) mit κ = √(2m(V₀ − E))/ħ.",
+    "sample": "Ein Elektron mit 1 eV trifft auf eine Barriere von 2 eV Höhe und 1 nm Breite.",
+    "worked": "Mit κ ≈ 5,1 nm⁻¹ ergibt sich eine Transmission von etwa e^(−10) ≈ 4 · 10⁻⁵. Bei 0,5 nm wären es schon etwa 0,6 %.",
+    "exercises": [
+     "Bestimme das Spektrum des Oszillators mit Leiteroperatoren.",
+     "Warum hat der Oszillator eine Nullpunktsenergie?",
+     "Berechne die Tunnelwahrscheinlichkeit für eine 0,3-nm-Barriere.",
+     "Wo zeigt sich die Nullpunktsenergie in der Natur?",
+     "Erkläre das Rastertunnelmikroskop mit der Transmissionsformel."
+    ],
+    "test": [
+     "Welche Energien hat der quantenmechanische Oszillator?",
+     "Wie groß ist die Nullpunktsenergie?",
+     "Welche Transmission ergibt das Beispiel?",
+     "Wie verhält sich ψ in der Barriere?",
+     "Womit lässt sich das Oszillatorspektrum elegant bestimmen?"
+    ],
+    "steps": [
+     "Bestimme Energie und Barrierenhöhe.",
+     "Danach: Berechne die Abklingkonstante κ.",
+     "Danach: Berechne e^(−2κd).",
+     "Deute die Abhängigkeit von d."
+    ],
+    "answers": [
+     "E_n = ħω(n + ½)",
+     "½ħω",
+     "etwa 4 · 10⁻⁵",
+     "sie fällt exponentiell ab",
+     "mit Auf- und Absteigeoperatoren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Drehimpuls und das Wasserstoffatom",
+    "theory": "Der Bahndrehimpuls ist quantisiert: L̂² hat die Eigenwerte ħ²l(l + 1), L̂_z die Eigenwerte ħm mit −l ≤ m ≤ l. Die Eigenfunktionen sind die Kugelflächenfunktionen Y_lm. Für das Coulombpotential separiert die Schrödingergleichung in Kugelkoordinaten; die Radialgleichung liefert E_n = −13,6 eV/n² mit n ≥ l + 1. Jedes Niveau ist ohne Spin n²-fach entartet.",
+    "sample": "Für n = 3 gibt es die Werte l = 0, 1, 2.",
+    "worked": "Mit den zugehörigen m-Werten ergeben sich 1 + 3 + 5 = 9 Zustände, also n² = 9, mit Spin 18.",
+    "exercises": [
+     "Bestimme die Entartung des Niveaus n = 4.",
+     "Berechne den Betrag des Drehimpulses für l = 2.",
+     "Separiere die Schrödingergleichung des Wasserstoffs in Kugelkoordinaten.",
+     "Was ist der Bohrsche Radius?",
+     "Warum hängt die Energie im Wasserstoff nicht von l ab?"
+    ],
+    "test": [
+     "Welche Eigenwerte hat L̂²?",
+     "Welche Werte kann m annehmen?",
+     "Wie viele Zustände gibt es für n = 3 ohne Spin?",
+     "Wie lauten die Energien des Wasserstoffs?",
+     "Wie heißen die Eigenfunktionen des Drehimpulses?"
+    ],
+    "steps": [
+     "Bestimme die erlaubten l zu n.",
+     "Bestimme die m-Werte zu jedem l.",
+     "Addiere die Zustände.",
+     "Berücksichtige den Spin."
+    ],
+    "answers": [
+     "ħ²l(l + 1)",
+     "−l ≤ m ≤ l",
+     "9",
+     "E_n = −13,6 eV/n²",
+     "Kugelflächenfunktionen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Spin und Zweizustandssysteme",
+    "theory": "Der Spin ist ein innerer Drehimpuls ohne klassisches Gegenstück. Für Spin ½ beschreibt man ihn mit zweikomponentigen Spinoren und den Pauli-Matrizen σ_x, σ_y, σ_z; S = ħσ/2. Ein Spin im Magnetfeld präzediert mit der Larmorfrequenz. Zweizustandssysteme sind Grundlage der Kernspinresonanz und der Qubits in Quantencomputern.",
+    "sample": "Ein Elektronenspin zeigt in +x-Richtung und wird in z-Richtung gemessen.",
+    "worked": "Der Zustand ist (|↑⟩ + |↓⟩)/√2. Man misst mit je 50 % Wahrscheinlichkeit +ħ/2 oder −ħ/2.",
+    "exercises": [
+     "Schreibe die drei Pauli-Matrizen auf und bestimme ihre Eigenwerte.",
+     "Berechne den Kommutator [σ_x, σ_y].",
+     "Bestimme die Larmorfrequenz eines Protons in 1,5 T.",
+     "Erkläre das Prinzip der Kernspintomografie.",
+     "Was ist ein Qubit?"
+    ],
+    "test": [
+     "Was ist der Spin?",
+     "Womit beschreibt man Spin ½?",
+     "Was misst man im Beispiel in z-Richtung?",
+     "Was macht ein Spin im Magnetfeld?",
+     "Wofür sind Zweizustandssysteme Grundlage?"
+    ],
+    "steps": [
+     "Schreibe den Zustand als Spinor.",
+     "Zerlege in Eigenzustände der Messrichtung.",
+     "Bestimme die Wahrscheinlichkeiten.",
+     "Gib die Messwerte an."
+    ],
+    "answers": [
+     "ein innerer Drehimpuls",
+     "mit Spinoren und Pauli-Matrizen",
+     "+ħ/2 oder −ħ/2 mit je 50 %",
+     "er präzediert mit der Larmorfrequenz",
+     "für Kernspinresonanz und Qubits"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Näherungsverfahren: Störungstheorie",
+    "theory": "Die meisten Probleme der Quantenmechanik sind nicht exakt lösbar. Ist der Hamiltonoperator Ĥ = Ĥ₀ + V̂ mit kleiner Störung V̂, liefert die zeitunabhängige Störungstheorie die Energiekorrektur erster Ordnung E⁽¹⁾ = ⟨n|V̂|n⟩. Die zweite Ordnung enthält Summen über Zwischenzustände. Zeitabhängige Störungen führen zu Übergängen; Fermis Goldene Regel gibt die Übergangsrate an.",
+    "sample": "Ein Wasserstoffatom befindet sich in einem schwachen elektrischen Feld.",
+    "worked": "Der Grundzustand hat keine Energieverschiebung erster Ordnung, weil ⟨1s|z|1s⟩ = 0 ist. Erst die zweite Ordnung liefert den quadratischen Stark-Effekt.",
+    "exercises": [
+     "Berechne die Korrektur erster Ordnung für ein Teilchen im Kasten mit konstanter Störung.",
+     "Erkläre den linearen Stark-Effekt für n = 2.",
+     "Wann versagt die Störungstheorie?",
+     "Formuliere Fermis Goldene Regel.",
+     "Wende die Störungstheorie auf einen anharmonischen Oszillator an."
+    ],
+    "test": [
+     "Wann nutzt man Störungstheorie?",
+     "Wie lautet die Energiekorrektur erster Ordnung?",
+     "Warum verschwindet sie im Beispiel?",
+     "Was gibt Fermis Goldene Regel an?",
+     "Welcher Effekt tritt im Beispiel in zweiter Ordnung auf?"
+    ],
+    "steps": [
+     "Zerlege Ĥ in Ĥ₀ und Störung.",
+     "Bestimme die ungestörten Zustände.",
+     "Berechne die Matrixelemente.",
+     "Bilde die Korrekturen."
+    ],
+    "answers": [
+     "wenn Ĥ eine kleine Störung enthält",
+     "E⁽¹⁾ = ⟨n|V̂|n⟩",
+     "weil ⟨1s|z|1s⟩ = 0 ist",
+     "die Übergangsrate",
+     "der quadratische Stark-Effekt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Fourier-Analyse",
+    "theory": "Jede periodische Funktion lässt sich als Fourier-Reihe aus Sinus- und Kosinusfunktionen darstellen. Die Fourier-Transformation verallgemeinert dies auf nichtperiodische Funktionen und zerlegt ein Signal in seine Frequenzanteile. In Optik, Quantenmechanik und Signalverarbeitung ist sie zentral; ein kurzer Puls hat ein breites, ein langer ein schmales Spektrum.",
+    "sample": "Eine Rechteckschwingung wird in eine Fourier-Reihe entwickelt.",
+    "worked": "Sie enthält nur ungerade Harmonische mit Amplituden proportional zu 1/n. Schon wenige Glieder geben die Form gut wieder, an den Sprüngen bleibt ein Überschwingen.",
+    "exercises": [
+     "Berechne die Fourier-Koeffizienten einer Sägezahnfunktion.",
+     "Bestimme die Fourier-Transformierte einer Gaußfunktion.",
+     "Erkläre den Zusammenhang zwischen Pulsdauer und Bandbreite.",
+     "Was ist das Gibbs-Phänomen?",
+     "Analysiere ein Klangsignal mit einer FFT."
+    ],
+    "test": [
+     "Was stellt eine Fourier-Reihe dar?",
+     "Was leistet die Fourier-Transformation?",
+     "Welche Harmonischen enthält die Rechteckschwingung?",
+     "Welches Spektrum hat ein kurzer Puls?",
+     "Was bleibt an den Sprungstellen?"
+    ],
+    "steps": [
+     "Bestimme die Periode der Funktion.",
+     "Berechne die Koeffizienten per Integral.",
+     "Schreibe die Reihe auf.",
+     "Prüfe die Näherung grafisch."
+    ],
+    "answers": [
+     "periodische Funktionen als Sinus- und Kosinussumme",
+     "die Zerlegung in Frequenzanteile",
+     "nur ungerade",
+     "ein breites",
+     "ein Überschwingen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Elektronik: Halbleiter, Transistoren und Operationsverstärker",
+    "theory": "Halbleiterbauelemente beruhen auf dotiertem Silizium. Eine pn-Diode leitet nur in Durchlassrichtung. Transistoren verstärken oder schalten Ströme und sind Grundbausteine der Digitaltechnik. Operationsverstärker sind integrierte Verstärker mit sehr hoher Verstärkung; mit Gegenkopplung bestimmen äußere Widerstände ihr Verhalten, etwa beim invertierenden Verstärker mit V = −R₂/R₁.",
+    "sample": "Ein invertierender Verstärker hat R₁ = 1 kΩ und R₂ = 10 kΩ.",
+    "worked": "Die Spannungsverstärkung ist −10. Ein Eingangssignal von 0,2 V wird zu −2 V.",
+    "exercises": [
+     "Erkläre die Sperrschicht einer pn-Diode.",
+     "Berechne die Verstärkung eines nichtinvertierenden Verstärkers.",
+     "Baue einen Integrierer mit einem Operationsverstärker.",
+     "Wie arbeitet ein Transistor als Schalter?",
+     "Was bewirkt die Gegenkopplung?"
+    ],
+    "test": [
+     "Worauf beruhen Halbleiterbauelemente?",
+     "Was macht eine pn-Diode?",
+     "Welche Verstärkung hat das Beispiel?",
+     "Was bestimmt mit Gegenkopplung das Verhalten eines Operationsverstärkers?",
+     "Wozu dienen Transistoren?"
+    ],
+    "steps": [
+     "Zeichne die Schaltung.",
+     "Wende die Regeln für ideale Operationsverstärker an.",
+     "Berechne die Verstärkung.",
+     "Prüfe die Aussteuergrenzen."
+    ],
+    "answers": [
+     "auf dotiertem Silizium",
+     "sie leitet nur in Durchlassrichtung",
+     "−10",
+     "die äußeren Widerstände",
+     "zum Verstärken und Schalten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Statistik und Datenanalyse im Praktikum",
+    "theory": "Messwerte streuen oft normalverteilt; Zählraten folgen der Poisson-Verteilung mit der Unsicherheit √N. Modelle passt man mit der Methode der kleinsten Quadrate an; die Güte beurteilt man mit dem reduzierten χ², das bei passendem Modell etwa 1 ist. Unsicherheiten der Fitparameter folgen aus der Kovarianzmatrix.",
+    "sample": "Ein Zählrohr registriert in 100 s genau 400 Impulse.",
+    "worked": "Die Unsicherheit beträgt √400 = 20 Impulse, die Rate also (4,0 ± 0,2) 1/s.",
+    "exercises": [
+     "Berechne die Unsicherheit einer Zählrate von 2500 Impulsen in 50 s.",
+     "Passe eine Exponentialfunktion an Zerfallsdaten an.",
+     "Deute ein reduziertes χ² von 5.",
+     "Wann ist die Poisson-Verteilung durch eine Normalverteilung annäherbar?",
+     "Was sagt die Kovarianz zweier Fitparameter aus?"
+    ],
+    "test": [
+     "Welche Verteilung folgen Zählraten?",
+     "Wie groß ist die Unsicherheit einer Zählung N?",
+     "Welche Rate ergibt das Beispiel?",
+     "Welchen Wert hat das reduzierte χ² bei gutem Modell?",
+     "Woraus folgen die Unsicherheiten der Fitparameter?"
+    ],
+    "steps": [
+     "Bestimme die Verteilung der Daten.",
+     "Gewichte die Messpunkte mit ihren Unsicherheiten.",
+     "Führe den Fit durch.",
+     "Beurteile die Güte mit χ²."
+    ],
+    "answers": [
+     "der Poisson-Verteilung",
+     "√N",
+     "(4,0 ± 0,2) 1/s",
+     "etwa 1",
+     "aus der Kovarianzmatrix"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Physikalisches Praktikum 2: Optik und Atomphysik",
+    "theory": "Im zweiten Praktikumsteil werden Versuche zu Optik, Elektronik und Atomphysik durchgeführt, etwa Gitterspektrometer, Michelson-Interferometer, Franck-Hertz-Versuch, Photoeffekt und Elektronenbeugung. Dabei lernt man, Literaturwerte von Naturkonstanten selbst zu reproduzieren und Messunsicherheiten realistisch abzuschätzen.",
+    "sample": "Mit der Gegenfeldmethode werden für vier Wellenlängen die Grenzspannungen gemessen.",
+    "worked": "Trägt man e · U gegen f auf, erhält man eine Gerade. Ihre Steigung liefert h, der Achsenabschnitt die Austrittsarbeit.",
+    "exercises": [
+     "Plane die Auswertung des Photoeffekts zur Bestimmung von h.",
+     "Welche systematischen Fehler treten beim Franck-Hertz-Versuch auf?",
+     "Bestimme die Gitterkonstante aus einer Kalibriermessung.",
+     "Wie kalibriert man ein Spektrometer mit einer Quecksilberlampe?",
+     "Vergleiche deinen Wert für h mit dem Literaturwert."
+    ],
+    "test": [
+     "Welche Versuche gehören zum zweiten Praktikumsteil?",
+     "Was trägt man beim Photoeffekt auf?",
+     "Was liefert die Steigung der Geraden?",
+     "Was liefert der Achsenabschnitt?",
+     "Was lernt man über Naturkonstanten?"
+    ],
+    "steps": [
+     "Nimm die Messreihe auf.",
+     "Trage die Daten passend auf.",
+     "Bestimme Steigung und Achsenabschnitt.",
+     "Vergleiche mit Literaturwerten."
+    ],
+    "answers": [
+     "Optik-, Elektronik- und Atomphysikversuche",
+     "e · U gegen f",
+     "das Plancksche Wirkungsquantum",
+     "die Austrittsarbeit",
+     "sie selbst zu reproduzieren"
+    ]
+   }
+  }
+ }
+}

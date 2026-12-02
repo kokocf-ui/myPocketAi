@@ -11,11 +11,21 @@ import {literatureNationalYearMaterial} from './literature_national_authored_mat
 import {SCIENCE_NATIONAL_PACKS_SCRIPT} from './science_national_packs.mjs';
 const read=p=>readFile(new URL(p,import.meta.url),'utf8');
 const exists=p=>access(new URL(p,import.meta.url)).then(()=>true,()=>false);
-const allowed={
- physics:{lower:['6','7','8'],medium:['9','10','11','12']},
- chemistry:{lower:['7','8'],medium:['9','10','11','12']},
- biology:{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']}
+// Germany (Hessen G9 Stundentafel + KCGO; Bachelor years from Goethe-Universität
+// Frankfurt) — only the years in which the subject is taught.
+const allowedByCountry={
+ RO:{
+  physics:{lower:['6','7','8'],medium:['9','10','11','12']},
+  chemistry:{lower:['7','8'],medium:['9','10','11','12']},
+  biology:{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']}
+ },
+ DE:{
+  physics:{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  chemistry:{lower:['8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  biology:{lower:['5','6','7','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
+ }
 };
+const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){
  if(!await exists('./public/education/'+subject+'/authored/catalog.json'))continue;
@@ -25,21 +35,23 @@ for(const subject of Object.keys(allowed)){
  const {catalog}=await literatureLoadAuthoredCatalog({subject,storage:null,fetcher});
  assert.equal(urls[0],'/education/'+subject+'/authored/catalog.json');
  for(const entry of catalog.years){
-  assert.equal(entry.country,'RO');
-  assert.ok(allowed[subject][entry.stage]?.includes(entry.grade),subject+': unexpected year '+entry.stage+' '+entry.grade);
-  const pack=await literatureLoadNationalYear(entry,'ro',{subject,storage:null,fetcher});
-  assert.ok(urls.at(-1).startsWith('/education/'+subject+'/authored/RO/'));
-  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=30,'about 30-36 lessons per year: '+subject+' '+entry.grade);
+  const cc=entry.country,lang=cc==='RO'?'ro':'de';
+  assert.ok(allowedByCountry[cc],subject+': unexpected country '+cc);
+  assert.ok(allowedByCountry[cc][subject]?.[entry.stage]?.includes(entry.grade),subject+': unexpected year '+cc+' '+entry.stage+' '+entry.grade);
+  const pack=await literatureLoadNationalYear(entry,lang,{subject,storage:null,fetcher});
+  assert.ok(urls.at(-1).startsWith('/education/'+subject+'/authored/'+cc+'/'));
+  assert.equal(pack.language,lang);
+  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(cc==='RO'?30:24),'lessons per year: '+subject+' '+cc+' '+entry.grade);
   if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],/Științe ale naturii/);
   for(const key of Object.keys(pack.chapters)){
-   const row=pack.chapters[key].ro;lessons++;
-   assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);
-   const m=literatureNationalYearMaterial({pack,country:'RO',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
+   const row=pack.chapters[key][lang];lessons++;
+   if(cc==='RO')assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);
+   const m=literatureNationalYearMaterial({pack,country:cc,stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
    assert.ok(m.text.includes(row.answers[4]),'test shows answers');
-   const l=literatureNationalYearMaterial({pack,country:'RO',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'lesson'});
+   const l=literatureNationalYearMaterial({pack,country:cc,stage:entry.stage,grade:entry.grade,topicKey:key,mode:'lesson'});
    assert.ok(l.text.includes(row.steps[0]),'lesson shows the step-by-step explanation');
   }
-  summary.push(subject+' '+entry.grade);
+  summary.push(subject+' '+(cc==='RO'?'':cc+' ')+entry.grade);
  }
 }
 assert.ok(summary.includes('biology 3')&&summary.includes('biology 4'),'Științe ale naturii III–IV published');

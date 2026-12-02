@@ -73,7 +73,9 @@ function scienceNationalRender(stage,host){
  const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
  const subjectName={physics:['Fizică','Physics'],chemistry:['Chimie','Chemistry'],biology:['Biologie','Biology']}[key.subject];
  const discipline=key.subject==='biology'&&pack.stage==='beginner'?['Științe ale naturii','Natural sciences']:subjectName;
- const yearLabel=/^uni-ba-[1-4]$/.test(pack.grade)?scienceNationalLabel('Licență '+subjectName[0]+' · anul '+roman[Number(pack.grade.slice(-1))],subjectName[1]+' bachelor · Year '+pack.grade.slice(-1)):
+ // Outside Romania keep the country's own year wording from the pack (e.g. DE "Klasse 8").
+ const ownYear=pack.country!=='RO'&&Array.isArray(pack.labels)?String(pack.labels[0]||'').split(' · ').pop():'';
+ const yearLabel=ownYear?ownYear:/^uni-ba-[1-4]$/.test(pack.grade)?scienceNationalLabel('Licență '+subjectName[0]+' · anul '+roman[Number(pack.grade.slice(-1))],subjectName[1]+' bachelor · Year '+pack.grade.slice(-1)):
   /^\d+$/.test(pack.grade)?scienceNationalLabel((pack.grade==='1'?'Clasa I':'Clasa a '+(roman[Number(pack.grade)]||pack.grade)+'-a')+' · '+discipline[0],'Grade '+pack.grade+' · '+discipline[1]):pack.grade;
  const add=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;panel.append(n);return n};
  if(stage==='national-lesson'){
@@ -120,7 +122,7 @@ function scienceNationalRender(stage,host){
    'Lessons follow the official curriculum and textbook units, with original step-by-step explanations, exercises and tests with answers.'),'math-curriculum-status');
  if(pack.source){
   const a=document.createElement('a');a.href=pack.source;a.target='_blank';a.rel='noopener noreferrer';
-  a.textContent=university?scienceNationalLabel('Standarde ARACIS · sursă','ARACIS standards · source'):scienceNationalLabel('Programa școlară · sursă oficială','Official curriculum source');
+  a.textContent=university&&pack.country!=='RO'?scienceNationalLabel('Planul de studii · sursă oficială','Study regulations · official source'):university?scienceNationalLabel('Standarde ARACIS · sursă','ARACIS standards · source'):scienceNationalLabel('Programa școlară · sursă oficială','Official curriculum source');
   panel.append(a);
  }
  const units=Array.isArray(pack.units)&&pack.units.length?pack.units:[{title:scienceNationalLabel('Lecții','Lessons'),keys:Object.keys(pack.chapters||{})}];

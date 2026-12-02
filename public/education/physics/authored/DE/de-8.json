@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "8",
+ "version": "0d46d74310f9c7f7ae6409458be886b5d2838d94e71dcdc2c1945f7808b5d7fc",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-02/kc_physik_uesekii_201102-uea.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Physik Gymnasium Sekundarstufe I, Jahrgangsstufe 8: Mechanik – Bewegungen, Kräfte, Masse und Dichte, einfache Maschinen, Arbeit, Energie und Leistung, Druck in Flüssigkeiten und Gasen; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Klasse 8",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Bewegungen beschreiben",
+   "keys": [
+    "eu-year-de-lower-8-l01",
+    "eu-year-de-lower-8-l02",
+    "eu-year-de-lower-8-l03",
+    "eu-year-de-lower-8-l04"
+   ]
+  },
+  {
+   "title": "Kräfte",
+   "keys": [
+    "eu-year-de-lower-8-l05",
+    "eu-year-de-lower-8-l06",
+    "eu-year-de-lower-8-l07",
+    "eu-year-de-lower-8-l08",
+    "eu-year-de-lower-8-l09",
+    "eu-year-de-lower-8-l10"
+   ]
+  },
+  {
+   "title": "Masse, Volumen und Dichte",
+   "keys": [
+    "eu-year-de-lower-8-l11",
+    "eu-year-de-lower-8-l12",
+    "eu-year-de-lower-8-l13"
+   ]
+  },
+  {
+   "title": "Einfache Maschinen, Arbeit und Energie",
+   "keys": [
+    "eu-year-de-lower-8-l14",
+    "eu-year-de-lower-8-l15",
+    "eu-year-de-lower-8-l16",
+    "eu-year-de-lower-8-l17",
+    "eu-year-de-lower-8-l18",
+    "eu-year-de-lower-8-l19",
+    "eu-year-de-lower-8-l20"
+   ]
+  },
+  {
+   "title": "Druck",
+   "keys": [
+    "eu-year-de-lower-8-l21",
+    "eu-year-de-lower-8-l22",
+    "eu-year-de-lower-8-l23",
+    "eu-year-de-lower-8-l24",
+    "eu-year-de-lower-8-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-8-l01": {
+   "de": {
+    "title": "Bewegung und Ruhe",
+    "theory": "Ob ein Körper ruht oder sich bewegt, hängt vom Bezugspunkt ab. Ein Fahrgast sitzt im Zug relativ zum Zug in Ruhe, bewegt sich aber relativ zum Bahnsteig. Bewegungen unterscheidet man nach ihrer Bahn (geradlinig, kreisförmig, beliebig) und danach, ob sie gleichförmig oder ungleichförmig sind.",
+    "sample": "Ein Kind im fahrenden Bus wirft einen Ball senkrecht nach oben und fängt ihn wieder.",
+    "worked": "Für das Kind fliegt der Ball gerade hoch. Für einen Beobachter an der Straße beschreibt er einen Bogen.",
+    "exercises": [
+     "Beschreibe die Bewegung eines Fahrgasts aus zwei Bezugssystemen.",
+     "Ordne Bewegungen nach ihrer Bahn.",
+     "Nenne eine gleichförmige und eine ungleichförmige Bewegung.",
+     "Warum scheint die Sonne sich zu bewegen?",
+     "Beschreibe die Bahn eines Kettenkarussells."
+    ],
+    "test": [
+     "Wovon hängt ab, ob ein Körper ruht?",
+     "Ruht der Fahrgast relativ zum Bahnsteig?",
+     "Welche Bahn sieht der Beobachter an der Straße?",
+     "Was ist eine gleichförmige Bewegung?",
+     "Nenne eine kreisförmige Bewegung."
+    ],
+    "steps": [
+     "Lege den Bezugspunkt fest.",
+     "Beschreibe die Lageänderung.",
+     "Bestimme die Bahnform.",
+     "Prüfe, ob die Geschwindigkeit gleich bleibt."
+    ],
+    "answers": [
+     "vom Bezugspunkt",
+     "nein, er bewegt sich",
+     "einen Bogen",
+     "eine Bewegung mit gleichbleibender Geschwindigkeit",
+     "das Riesenrad"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l02": {
+   "de": {
+    "title": "Geschwindigkeit",
+    "theory": "Die Geschwindigkeit gibt an, welchen Weg ein Körper in einer bestimmten Zeit zurücklegt: v = s : t. Einheiten sind Meter pro Sekunde (m/s) und Kilometer pro Stunde (km/h); 1 m/s = 3,6 km/h. Die Durchschnittsgeschwindigkeit ist der Gesamtweg geteilt durch die Gesamtzeit.",
+    "sample": "Ein Radfahrer fährt 18 km in einer Stunde.",
+    "worked": "Seine Durchschnittsgeschwindigkeit beträgt 18 km/h, das sind 5 m/s. Unterwegs war er mal schneller, mal langsamer.",
+    "exercises": [
+     "Berechne die Geschwindigkeit eines Läufers, der 100 m in 12,5 s läuft.",
+     "Rechne 72 km/h in m/s um.",
+     "Wie lange braucht ein Zug mit 200 km/h für 500 km?",
+     "Miss deine Gehgeschwindigkeit auf dem Schulhof.",
+     "Warum ist die Durchschnittsgeschwindigkeit kleiner als die Höchstgeschwindigkeit?"
+    ],
+    "test": [
+     "Wie berechnet man die Geschwindigkeit?",
+     "Wie viele km/h sind 1 m/s?",
+     "Welche Geschwindigkeit hat der Radfahrer in m/s?",
+     "Was ist die Durchschnittsgeschwindigkeit?",
+     "In welcher Einheit misst man Geschwindigkeit physikalisch?"
+    ],
+    "steps": [
+     "Notiere Weg und Zeit.",
+     "Rechne in passende Einheiten um.",
+     "Teile den Weg durch die Zeit.",
+     "Gib das Ergebnis mit Einheit an."
+    ],
+    "answers": [
+     "v = s : t",
+     "3,6 km/h",
+     "5 m/s",
+     "Gesamtweg durch Gesamtzeit",
+     "m/s"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l03": {
+   "de": {
+    "title": "Weg-Zeit-Diagramme",
+    "theory": "Im Weg-Zeit-Diagramm trägt man die Zeit nach rechts und den Weg nach oben ab. Eine gleichförmige Bewegung ergibt eine Gerade; je steiler sie ist, desto größer ist die Geschwindigkeit. Eine waagerechte Linie bedeutet Stillstand. Aus dem Diagramm liest man Weg, Zeit und Geschwindigkeit ab.",
+    "sample": "Zwei Schüler gehen zur Schule; die Gerade von Lena ist steiler als die von Tim.",
+    "worked": "Lena ist schneller, denn sie legt in gleicher Zeit mehr Weg zurück.",
+    "exercises": [
+     "Zeichne das Diagramm für 2 m/s über 10 s.",
+     "Lies aus einem Diagramm die Geschwindigkeit ab.",
+     "Was bedeutet eine waagerechte Linie?",
+     "Vergleiche zwei Bewegungen im selben Diagramm.",
+     "Erstelle ein Diagramm aus Messwerten einer Spielzeugauto-Fahrt."
+    ],
+    "test": [
+     "Was trägt man nach oben ab?",
+     "Welche Linie ergibt eine gleichförmige Bewegung?",
+     "Was bedeutet eine steilere Gerade?",
+     "Wer ist im Beispiel schneller?",
+     "Was bedeutet eine waagerechte Linie im Diagramm?"
+    ],
+    "steps": [
+     "Lege die Achsen mit Einheiten an.",
+     "Trage die Messpunkte ein.",
+     "Verbinde sie zu einer Linie.",
+     "Lies Geschwindigkeit aus der Steigung ab."
+    ],
+    "answers": [
+     "den Weg",
+     "eine Gerade",
+     "eine größere Geschwindigkeit",
+     "Lena",
+     "Stillstand"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l04": {
+   "de": {
+    "title": "Beschleunigte Bewegungen im Alltag",
+    "theory": "Ändert sich die Geschwindigkeit, ist die Bewegung beschleunigt oder verzögert. Beim Anfahren wird ein Auto schneller, beim Bremsen langsamer. Auch eine Richtungsänderung bei gleicher Geschwindigkeit ist physikalisch eine Beschleunigung. Im Weg-Zeit-Diagramm ergibt eine beschleunigte Bewegung eine gekrümmte Kurve.",
+    "sample": "Ein Auto beschleunigt in 10 Sekunden von 0 auf 100 km/h.",
+    "worked": "Die Geschwindigkeit nimmt in jeder Sekunde um etwa 10 km/h zu. Im Diagramm wird die Kurve immer steiler.",
+    "exercises": [
+     "Nenne drei Beispiele für beschleunigte Bewegungen.",
+     "Warum ist eine Kurvenfahrt eine Beschleunigung?",
+     "Zeichne ein Weg-Zeit-Diagramm für ein anfahrendes Auto.",
+     "Wie sieht das Diagramm beim Bremsen aus?",
+     "Vergleiche Anhalteweg bei 30 und 50 km/h."
+    ],
+    "test": [
+     "Wann ist eine Bewegung beschleunigt?",
+     "Ist eine Kurvenfahrt mit gleichem Tempo beschleunigt?",
+     "Wie sieht eine beschleunigte Bewegung im Weg-Zeit-Diagramm aus?",
+     "Um wie viel nimmt die Geschwindigkeit im Beispiel pro Sekunde zu?",
+     "Wie nennt man das Langsamerwerden?"
+    ],
+    "steps": [
+     "Beobachte die Geschwindigkeit.",
+     "Prüfe Betrag und Richtung.",
+     "Entscheide: beschleunigt oder gleichförmig.",
+     "Zeichne das Diagramm."
+    ],
+    "answers": [
+     "wenn sich die Geschwindigkeit ändert",
+     "ja, weil sich die Richtung ändert",
+     "als gekrümmte Kurve",
+     "um etwa 10 km/h",
+     "Verzögerung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l05": {
+   "de": {
+    "title": "Kräfte und ihre Wirkungen",
+    "theory": "Kräfte erkennt man an ihren Wirkungen: Sie können einen Körper verformen oder seine Bewegung ändern, also schneller, langsamer machen oder die Richtung ändern. Eine Kraft hat einen Betrag, eine Richtung und einen Angriffspunkt; man zeichnet sie als Pfeil. Die Einheit der Kraft ist das Newton (N).",
+    "sample": "Ein Fußballspieler schießt den ruhenden Ball.",
+    "worked": "Die Kraft des Fußes setzt den Ball in Bewegung und verformt ihn kurz. Beide Wirkungen zeigen, dass eine Kraft wirkt.",
+    "exercises": [
+     "Nenne zu jeder Kraftwirkung ein Beispiel.",
+     "Zeichne einen Kraftpfeil von 20 N nach rechts (1 cm = 10 N).",
+     "Woran erkennt man, dass auf einen Ball eine Kraft wirkt?",
+     "Was gehört zur vollständigen Angabe einer Kraft?",
+     "Welche Kraft wirkt beim Bremsen eines Fahrrads?"
+    ],
+    "test": [
+     "Welche Wirkungen haben Kräfte?",
+     "Wie stellt man eine Kraft dar?",
+     "In welcher Einheit misst man Kraft?",
+     "Was bewirkt die Kraft des Fußes?",
+     "Was gehört zu einer Kraft außer dem Betrag?"
+    ],
+    "steps": [
+     "Beschreibe die beobachtete Wirkung.",
+     "Bestimme den Körper, der die Kraft ausübt.",
+     "Lege Richtung und Angriffspunkt fest.",
+     "Zeichne den Kraftpfeil maßstabsgerecht."
+    ],
+    "answers": [
+     "Verformung und Bewegungsänderung",
+     "als Pfeil",
+     "in Newton",
+     "sie setzt den Ball in Bewegung",
+     "Richtung und Angriffspunkt"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l06": {
+   "de": {
+    "title": "Kräfte messen: Federkraftmesser",
+    "theory": "Kräfte misst man mit einem Federkraftmesser. Die Verlängerung einer Feder ist proportional zur Kraft, solange die Feder nicht überdehnt wird (Hookesches Gesetz): F = D · s. D ist die Federkonstante und gibt an, wie hart die Feder ist.",
+    "sample": "Eine Feder verlängert sich bei 2 N um 4 cm.",
+    "worked": "Ihre Federkonstante beträgt D = 2 N : 0,04 m = 50 N/m. Bei 3 N verlängert sie sich um 6 cm.",
+    "exercises": [
+     "Miss mit einem Federkraftmesser die Gewichtskraft deiner Federmappe.",
+     "Nimm eine Messreihe zur Federverlängerung auf.",
+     "Berechne die Federkonstante aus Messwerten.",
+     "Was passiert, wenn man eine Feder überdehnt?",
+     "Zeichne ein Kraft-Verlängerungs-Diagramm."
+    ],
+    "test": [
+     "Womit misst man Kräfte?",
+     "Was besagt das Hookesche Gesetz?",
+     "Welche Federkonstante hat die Beispielfeder?",
+     "Was gibt die Federkonstante an?",
+     "Um wie viel verlängert sich die Feder bei 3 N?"
+    ],
+    "steps": [
+     "Hänge verschiedene Massen an.",
+     "Miss jeweils die Verlängerung.",
+     "Trage Kraft und Verlängerung ins Diagramm ein.",
+     "Bestimme die Federkonstante."
+    ],
+    "answers": [
+     "mit einem Federkraftmesser",
+     "Verlängerung ist proportional zur Kraft",
+     "50 N/m",
+     "wie hart die Feder ist",
+     "um 6 cm"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l07": {
+   "de": {
+    "title": "Gewichtskraft und Masse",
+    "theory": "Die Masse gibt an, wie schwer und träge ein Körper ist; sie wird in Kilogramm gemessen und ist überall gleich. Die Gewichtskraft ist die Kraft, mit der ein Körper von der Erde angezogen wird. Auf der Erde gilt F = m · g mit g ≈ 9,81 N/kg. Auf dem Mond ist g nur etwa 1,6 N/kg.",
+    "sample": "Ein Astronaut hat eine Masse von 80 kg.",
+    "worked": "Auf der Erde ist seine Gewichtskraft etwa 785 N, auf dem Mond nur etwa 130 N. Seine Masse bleibt gleich.",
+    "exercises": [
+     "Berechne die Gewichtskraft eines 5-kg-Sacks auf der Erde.",
+     "Unterscheide Masse und Gewichtskraft.",
+     "Wie groß ist deine Gewichtskraft auf dem Mond?",
+     "Warum zeigt eine Personenwaage eigentlich eine Kraft an?",
+     "Bestimme die Gewichtskraft verschiedener Gegenstände."
+    ],
+    "test": [
+     "In welcher Einheit misst man die Masse?",
+     "Wie berechnet man die Gewichtskraft?",
+     "Wie groß ist g auf der Erde?",
+     "Ändert sich die Masse des Astronauten auf dem Mond?",
+     "Wie groß ist seine Gewichtskraft auf dem Mond ungefähr?"
+    ],
+    "steps": [
+     "Notiere die Masse in kg.",
+     "Wähle den Ortsfaktor g.",
+     "Multipliziere m mit g.",
+     "Gib die Kraft in Newton an."
+    ],
+    "answers": [
+     "in Kilogramm",
+     "F = m · g",
+     "etwa 9,81 N/kg",
+     "nein",
+     "etwa 130 N"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l08": {
+   "de": {
+    "title": "Trägheit",
+    "theory": "Jeder Körper behält seinen Bewegungszustand bei, solange keine Kraft auf ihn wirkt: Er bleibt in Ruhe oder bewegt sich gleichförmig geradlinig weiter. Diese Eigenschaft heißt Trägheit; sie ist umso größer, je größer die Masse ist. Gurte und Kopfstützen im Auto schützen vor den Folgen der Trägheit.",
+    "sample": "Bei einer Vollbremsung werden die Fahrgäste nach vorn gedrückt.",
+    "worked": "Ihr Körper will sich mit der alten Geschwindigkeit weiterbewegen. Der Gurt bremst sie mit dem Auto ab.",
+    "exercises": [
+     "Erkläre, warum man sich im Auto anschnallen muss.",
+     "Ziehe ein Blatt schnell unter einem Glas weg und erkläre.",
+     "Warum fällt man im anfahrenden Bus nach hinten?",
+     "Wozu dienen Kopfstützen?",
+     "Warum ist ein voll beladener Lkw schwerer zu bremsen?"
+    ],
+    "test": [
+     "Was ist Trägheit?",
+     "Wovon hängt die Trägheit ab?",
+     "Was passiert mit Fahrgästen bei einer Vollbremsung?",
+     "Wovor schützt der Gurt?",
+     "Was macht ein Körper ohne Krafteinwirkung?"
+    ],
+    "steps": [
+     "Beschreibe den Bewegungszustand vorher.",
+     "Beschreibe die Änderung des Fahrzeugs.",
+     "Erkläre, was der träge Körper tut.",
+     "Nenne eine Schutzmaßnahme."
+    ],
+    "answers": [
+     "das Beibehalten des Bewegungszustands",
+     "von der Masse",
+     "sie werden nach vorn gedrückt",
+     "vor den Folgen der Trägheit",
+     "er bleibt in Ruhe oder bewegt sich gleichförmig weiter"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l09": {
+   "de": {
+    "title": "Kräfte addieren und zerlegen",
+    "theory": "Wirken mehrere Kräfte auf einen Körper, ergibt sich eine resultierende Kraft. Gleich gerichtete Kräfte werden addiert, entgegengesetzte subtrahiert. Wirken Kräfte in verschiedene Richtungen, bestimmt man die Resultierende zeichnerisch mit dem Kräfteparallelogramm. Sind alle Kräfte im Gleichgewicht, ist die Resultierende null.",
+    "sample": "Beim Tauziehen ziehen links 600 N und rechts 650 N.",
+    "worked": "Die Resultierende beträgt 50 N nach rechts. Die rechte Mannschaft gewinnt.",
+    "exercises": [
+     "Bestimme die Resultierende zweier gleich gerichteter Kräfte von 30 N und 20 N.",
+     "Zeichne ein Kräfteparallelogramm für 40 N und 30 N im rechten Winkel.",
+     "Wann herrscht Kräftegleichgewicht?",
+     "Erkläre, warum eine Lampe an der Decke ruht.",
+     "Zerlege die Gewichtskraft auf einer schiefen Ebene zeichnerisch."
+    ],
+    "test": [
+     "Was ist die resultierende Kraft?",
+     "Wie verrechnet man entgegengesetzte Kräfte?",
+     "Welche Resultierende ergibt sich beim Tauziehen?",
+     "Womit bestimmt man die Resultierende bei verschiedenen Richtungen?",
+     "Wie groß ist die Resultierende im Gleichgewicht?"
+    ],
+    "steps": [
+     "Zeichne alle Kräfte als Pfeile.",
+     "Prüfe die Richtungen.",
+     "Addiere oder konstruiere das Parallelogramm.",
+     "Lies die Resultierende ab."
+    ],
+    "answers": [
+     "die Gesamtwirkung aller Kräfte",
+     "man subtrahiert sie",
+     "50 N nach rechts",
+     "mit dem Kräfteparallelogramm",
+     "null"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l10": {
+   "de": {
+    "title": "Reibung",
+    "theory": "Reibung tritt auf, wenn Körper aufeinander gleiten, rollen oder haften. Haftreibung ist größer als Gleitreibung, Rollreibung ist am kleinsten. Reibung kann nützlich sein, etwa beim Gehen und Bremsen, oder störend, etwa als Verschleiß in Maschinen. Schmiermittel verringern, Profile erhöhen die Reibung.",
+    "sample": "Im Winter streut man Sand auf vereiste Gehwege.",
+    "worked": "Der Sand erhöht die Reibung zwischen Schuh und Boden. So rutscht man weniger.",
+    "exercises": [
+     "Miss Haft- und Gleitreibung eines Holzklotzes.",
+     "Nenne Beispiele für nützliche und störende Reibung.",
+     "Warum haben Autoreifen ein Profil?",
+     "Warum werden Fahrradketten geölt?",
+     "Vergleiche Reibung auf Holz, Teppich und Glas."
+    ],
+    "test": [
+     "Welche Arten der Reibung gibt es?",
+     "Welche Reibung ist am kleinsten?",
+     "Warum streut man Sand auf Eis?",
+     "Was verringert die Reibung?",
+     "Welche Reibung ist größer, Haft- oder Gleitreibung?"
+    ],
+    "steps": [
+     "Ziehe den Körper mit dem Kraftmesser.",
+     "Miss die Kraft beim Losreißen.",
+     "Miss die Kraft beim gleichmäßigen Ziehen.",
+     "Vergleiche die Werte."
+    ],
+    "answers": [
+     "Haft-, Gleit- und Rollreibung",
+     "die Rollreibung",
+     "um die Reibung zu erhöhen",
+     "Schmiermittel",
+     "die Haftreibung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l11": {
+   "de": {
+    "title": "Volumen bestimmen",
+    "theory": "Das Volumen gibt an, wie viel Raum ein Körper einnimmt; Einheiten sind Kubikmeter, Liter und Milliliter (1 l = 1 dm³, 1 ml = 1 cm³). Bei Quadern berechnet man es als Länge mal Breite mal Höhe. Unregelmäßige Körper misst man mit der Überlaufmethode oder im Messzylinder.",
+    "sample": "Ein Stein lässt den Wasserstand im Messzylinder von 50 ml auf 72 ml steigen.",
+    "worked": "Sein Volumen beträgt 22 ml, also 22 cm³. Das verdrängte Wasser entspricht dem Volumen des Steins.",
+    "exercises": [
+     "Berechne das Volumen eines Quaders mit 5 cm, 4 cm und 3 cm.",
+     "Bestimme das Volumen eines Schlüssels im Messzylinder.",
+     "Rechne 2,5 l in cm³ um.",
+     "Wie bestimmt man das Volumen eines Korkens, der schwimmt?",
+     "Wie liest man einen Messzylinder richtig ab?"
+    ],
+    "test": [
+     "Was gibt das Volumen an?",
+     "Wie viele cm³ sind 1 ml?",
+     "Welches Volumen hat der Beispielstein?",
+     "Wie berechnet man das Volumen eines Quaders?",
+     "Welche Methode nutzt man für unregelmäßige Körper?"
+    ],
+    "steps": [
+     "Lies den Anfangsstand ab.",
+     "Tauche den Körper vollständig ein.",
+     "Lies den neuen Stand ab.",
+     "Berechne die Differenz."
+    ],
+    "answers": [
+     "wie viel Raum ein Körper einnimmt",
+     "1 cm³",
+     "22 cm³",
+     "Länge mal Breite mal Höhe",
+     "die Überlaufmethode"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l12": {
+   "de": {
+    "title": "Dichte",
+    "theory": "Die Dichte gibt an, welche Masse ein bestimmtes Volumen eines Stoffes hat: ρ = m : V. Sie wird in g/cm³ oder kg/m³ angegeben und ist für jeden Stoff charakteristisch. Wasser hat 1 g/cm³, Eisen 7,9 g/cm³, Holz meist unter 1 g/cm³. Körper mit kleinerer Dichte als Wasser schwimmen.",
+    "sample": "Ein Würfel hat 27 cm³ Volumen und 73 g Masse.",
+    "worked": "Seine Dichte ist 73 g : 27 cm³ ≈ 2,7 g/cm³. Das passt zu Aluminium.",
+    "exercises": [
+     "Berechne die Dichte eines Körpers mit 100 g und 40 cm³.",
+     "Bestimme Masse und Volumen eines Radiergummis und berechne die Dichte.",
+     "Warum schwimmt Holz, aber Eisen geht unter?",
+     "Welche Masse hat 1 m³ Wasser?",
+     "Identifiziere ein Metall über seine Dichte."
+    ],
+    "test": [
+     "Wie berechnet man die Dichte?",
+     "Welche Dichte hat Wasser?",
+     "Aus welchem Stoff besteht der Beispielwürfel vermutlich?",
+     "Wann schwimmt ein Körper in Wasser?",
+     "Welche Dichte hat Eisen?"
+    ],
+    "steps": [
+     "Bestimme die Masse mit der Waage.",
+     "Bestimme das Volumen.",
+     "Teile Masse durch Volumen.",
+     "Vergleiche mit einer Dichtetabelle."
+    ],
+    "answers": [
+     "ρ = m : V",
+     "1 g/cm³",
+     "Aluminium",
+     "wenn seine Dichte kleiner als 1 g/cm³ ist",
+     "7,9 g/cm³"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l13": {
+   "de": {
+    "title": "Masse messen und Messfehler",
+    "theory": "Massen misst man mit Balkenwaagen oder elektronischen Waagen. Jede Messung hat eine Unsicherheit durch das Messgerät und die Ablesung. Man misst deshalb mehrmals, bildet den Mittelwert und gibt Ergebnisse mit sinnvoller Genauigkeit an.",
+    "sample": "Fünf Messungen einer Masse ergeben 24,1 g, 24,3 g, 24,2 g, 24,0 g und 24,4 g.",
+    "worked": "Der Mittelwert ist 24,2 g. Die Werte streuen um etwa 0,2 g; mehr Stellen wären nicht sinnvoll.",
+    "exercises": [
+     "Berechne den Mittelwert von fünf Messwerten.",
+     "Nenne Ursachen für Messfehler.",
+     "Warum misst man mehrmals?",
+     "Wie genau kann eine Küchenwaage messen?",
+     "Vergleiche Balkenwaage und elektronische Waage."
+    ],
+    "test": [
+     "Womit misst man Massen?",
+     "Welchen Mittelwert ergeben die Beispielmessungen?",
+     "Warum bildet man einen Mittelwert?",
+     "Wie groß ist die Streuung im Beispiel?",
+     "Woher kommen Messunsicherheiten?"
+    ],
+    "steps": [
+     "Zuerst: Miss mehrmals.",
+     "Danach: Notiere alle Werte.",
+     "Berechne den Mittelwert.",
+     "Gib das Ergebnis sinnvoll gerundet an."
+    ],
+    "answers": [
+     "mit Waagen",
+     "24,2 g",
+     "um zufällige Fehler auszugleichen",
+     "etwa 0,2 g",
+     "vom Messgerät und der Ablesung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l14": {
+   "de": {
+    "title": "Hebel",
+    "theory": "Ein Hebel ist ein starrer Körper, der um eine Achse drehbar ist. Es gilt das Hebelgesetz: Kraft mal Kraftarm gleich Last mal Lastarm. Mit einem langen Kraftarm braucht man weniger Kraft. Zange, Schubkarre, Wippe und Flaschenöffner sind Hebel.",
+    "sample": "An einer Wippe sitzt ein Kind mit 300 N 2 m von der Achse entfernt.",
+    "worked": "Ein Kind mit 400 N muss 1,5 m von der Achse sitzen, damit Gleichgewicht herrscht: 300 · 2 = 400 · 1,5.",
+    "exercises": [
+     "Berechne die nötige Kraft an einem Hebel mit 60 cm Kraftarm, 20 cm Lastarm und 90 N Last.",
+     "Finde Hebel im Haushalt.",
+     "Unterscheide einseitigen und zweiseitigen Hebel.",
+     "Warum lassen sich Schrauben mit einem langen Schlüssel leichter lösen?",
+     "Untersuche das Hebelgesetz mit einem Hebelmodell."
+    ],
+    "test": [
+     "Was ist ein Hebel?",
+     "Wie lautet das Hebelgesetz?",
+     "Wo muss das schwerere Kind im Beispiel sitzen?",
+     "Wodurch braucht man weniger Kraft?",
+     "Nenne einen Hebel im Alltag."
+    ],
+    "steps": [
+     "Bestimme Drehachse, Kraft und Last.",
+     "Miss Kraftarm und Lastarm.",
+     "Setze in das Hebelgesetz ein.",
+     "Berechne die gesuchte Größe."
+    ],
+    "answers": [
+     "ein drehbarer starrer Körper",
+     "Kraft mal Kraftarm gleich Last mal Lastarm",
+     "1,5 m von der Achse",
+     "durch einen längeren Kraftarm",
+     "die Zange"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l15": {
+   "de": {
+    "title": "Rollen und Flaschenzüge",
+    "theory": "Eine feste Rolle ändert nur die Richtung der Kraft. Eine lose Rolle halbiert die nötige Kraft, dafür muss man das Seil doppelt so weit ziehen. Ein Flaschenzug kombiniert mehrere Rollen: Bei n tragenden Seilstücken braucht man nur den n-ten Teil der Kraft.",
+    "sample": "Mit einem Flaschenzug mit vier tragenden Seilstücken wird eine Last von 800 N gehoben.",
+    "worked": "Man braucht nur 200 N, muss aber für 1 m Hubhöhe 4 m Seil ziehen.",
+    "exercises": [
+     "Berechne die Zugkraft bei einem Flaschenzug mit sechs Seilstücken und 1200 N.",
+     "Warum nutzt man am Fahnenmast eine feste Rolle?",
+     "Wie weit muss man bei einer losen Rolle ziehen?",
+     "Baue einen einfachen Flaschenzug.",
+     "Wo werden Flaschenzüge eingesetzt?"
+    ],
+    "test": [
+     "Was bewirkt eine feste Rolle?",
+     "Was bewirkt eine lose Rolle?",
+     "Wie viel Kraft braucht man im Beispiel?",
+     "Wie viel Seil muss man für 1 m Hubhöhe ziehen?",
+     "Wovon hängt die Kraftersparnis beim Flaschenzug ab?"
+    ],
+    "steps": [
+     "Zähle die tragenden Seilstücke.",
+     "Teile die Last durch ihre Anzahl.",
+     "Berechne die Seillänge.",
+     "Prüfe mit der goldenen Regel."
+    ],
+    "answers": [
+     "sie ändert die Kraftrichtung",
+     "sie halbiert die Kraft",
+     "200 N",
+     "4 m",
+     "von der Zahl der tragenden Seilstücke"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l16": {
+   "de": {
+    "title": "Mechanische Arbeit und die Goldene Regel",
+    "theory": "Mechanische Arbeit wird verrichtet, wenn eine Kraft einen Körper entlang eines Weges bewegt: W = F · s, Einheit Joule (J). Die Goldene Regel der Mechanik besagt: Was man an Kraft spart, muss man an Weg zusetzen. Kraftwandler sparen keine Arbeit.",
+    "sample": "Ein 50-kg-Koffer (500 N) wird 2 m hoch gehoben.",
+    "worked": "Die Hubarbeit beträgt 1000 J. Mit einer Rampe braucht man weniger Kraft, der Weg wird länger, die Arbeit bleibt gleich.",
+    "exercises": [
+     "Berechne die Arbeit beim Heben von 300 N um 1,5 m.",
+     "Erkläre die Goldene Regel an einer Rampe.",
+     "Warum sparen Flaschenzüge keine Arbeit?",
+     "Verrichtet man Arbeit, wenn man eine Tasche nur hält?",
+     "Berechne die Arbeit beim Treppensteigen."
+    ],
+    "test": [
+     "Wie berechnet man mechanische Arbeit?",
+     "In welcher Einheit misst man Arbeit?",
+     "Wie groß ist die Hubarbeit im Beispiel?",
+     "Was besagt die Goldene Regel?",
+     "Sparen Kraftwandler Arbeit?"
+    ],
+    "steps": [
+     "Bestimme Kraft und Weg in Kraftrichtung.",
+     "Rechne in N und m um.",
+     "Multipliziere F und s.",
+     "Gib die Arbeit in Joule an."
+    ],
+    "answers": [
+     "W = F · s",
+     "in Joule",
+     "1000 J",
+     "Kraftersparnis kostet mehr Weg",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l17": {
+   "de": {
+    "title": "Energie und Energieformen",
+    "theory": "Energie ist die Fähigkeit, Arbeit zu verrichten, Wärme abzugeben oder Licht auszusenden. Formen sind Lageenergie, Bewegungsenergie, Spannenergie, thermische, elektrische, chemische und Strahlungsenergie. Energie kann umgewandelt, aber nicht erzeugt oder vernichtet werden (Energieerhaltung).",
+    "sample": "Eine Achterbahn wird hochgezogen und rollt dann bergab.",
+    "worked": "Oben hat sie viel Lageenergie, unten viel Bewegungsenergie. Ein Teil wird durch Reibung zu Wärme.",
+    "exercises": [
+     "Beschreibe die Energieumwandlungen bei einer Achterbahn.",
+     "Nenne die Energieformen bei einem Fahrraddynamo.",
+     "Was bedeutet Energieerhaltung?",
+     "Zeichne ein Energieflussdiagramm für eine Glühlampe.",
+     "Warum kommt ein Pendel irgendwann zur Ruhe?"
+    ],
+    "test": [
+     "Was ist Energie?",
+     "Welche Energie hat die Achterbahn oben?",
+     "Kann Energie vernichtet werden?",
+     "Wohin geht ein Teil der Energie bei Reibung?",
+     "Nenne eine Energieform."
+    ],
+    "steps": [
+     "Bestimme die Energieform am Anfang.",
+     "Bestimme die Energieform am Ende.",
+     "Benenne die Umwandlungen.",
+     "Berücksichtige Wärmeverluste."
+    ],
+    "answers": [
+     "die Fähigkeit, Arbeit zu verrichten",
+     "Lageenergie",
+     "nein",
+     "in Wärme",
+     "die chemische Energie"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l18": {
+   "de": {
+    "title": "Leistung und Wirkungsgrad",
+    "theory": "Die Leistung gibt an, wie schnell Arbeit verrichtet wird: P = W : t, Einheit Watt (W). Der Wirkungsgrad gibt an, welcher Anteil der zugeführten Energie nutzbar wird: η = Nutzenergie : zugeführte Energie. Eine LED hat einen höheren Wirkungsgrad als eine Glühlampe.",
+    "sample": "Zwei Schüler steigen dieselbe Treppe hinauf; Anna braucht 10 s, Ben 20 s.",
+    "worked": "Beide verrichten bei gleichem Gewicht dieselbe Arbeit. Annas Leistung ist doppelt so groß.",
+    "exercises": [
+     "Berechne deine Leistung beim Treppensteigen.",
+     "Wie groß ist die Leistung, wenn 6000 J in 30 s verrichtet werden?",
+     "Berechne den Wirkungsgrad einer Lampe mit 10 J Licht von 100 J.",
+     "Warum sparen LEDs Energie?",
+     "Vergleiche die Leistung von Haushaltsgeräten."
+    ],
+    "test": [
+     "Wie berechnet man die Leistung?",
+     "In welcher Einheit misst man Leistung?",
+     "Wer hat im Beispiel die größere Leistung?",
+     "Was gibt der Wirkungsgrad an?",
+     "Welche Lampe hat den höheren Wirkungsgrad?"
+    ],
+    "steps": [
+     "Bestimme die verrichtete Arbeit.",
+     "Miss die benötigte Zeit.",
+     "Teile Arbeit durch Zeit.",
+     "Gib die Leistung in Watt an."
+    ],
+    "answers": [
+     "P = W : t",
+     "in Watt",
+     "Anna",
+     "den nutzbaren Anteil der Energie",
+     "die LED"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l19": {
+   "de": {
+    "title": "Die schiefe Ebene",
+    "theory": "Eine schiefe Ebene ist eine geneigte Fläche, auf der man Lasten mit weniger Kraft nach oben bewegt als beim senkrechten Heben. Je flacher die Ebene, desto kleiner die nötige Kraft, desto länger aber der Weg. Ohne Reibung gilt: Kraft mal Länge der Ebene gleich Gewichtskraft mal Höhe.",
+    "sample": "Ein Fass mit 600 N wird über eine 3 m lange Rampe auf eine 1 m hohe Ladefläche gerollt.",
+    "worked": "Ohne Reibung braucht man nur 200 N, denn 200 N · 3 m = 600 N · 1 m. Die Arbeit bleibt gleich.",
+    "exercises": [
+     "Berechne die nötige Kraft an einer Rampe von 4 m Länge und 1 m Höhe für 800 N.",
+     "Warum verlaufen Bergstraßen in Serpentinen?",
+     "Finde schiefe Ebenen in deiner Umgebung.",
+     "Miss die Zugkraft auf einer schiefen Ebene mit verschiedenen Neigungen.",
+     "Warum ist eine Schraube eine aufgewickelte schiefe Ebene?"
+    ],
+    "test": [
+     "Was ist eine schiefe Ebene?",
+     "Wie verändert sich die Kraft bei flacherer Ebene?",
+     "Welche Kraft braucht man im Beispiel?",
+     "Warum gibt es Serpentinen?",
+     "Was bleibt bei der schiefen Ebene gleich?"
+    ],
+    "steps": [
+     "Bestimme Gewichtskraft und Höhe.",
+     "Miss die Länge der Ebene.",
+     "Wende die Goldene Regel an.",
+     "Berechne die Zugkraft."
+    ],
+    "answers": [
+     "eine geneigte Fläche",
+     "sie wird kleiner",
+     "200 N",
+     "damit die Steigung kleiner ist",
+     "die Arbeit"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l20": {
+   "de": {
+    "title": "Lageenergie und Bewegungsenergie berechnen",
+    "theory": "Die Lageenergie eines Körpers in der Höhe h ist E = m · g · h. Die Bewegungsenergie hängt von Masse und Geschwindigkeit ab: E = ½ · m · v². Verdoppelt man die Geschwindigkeit, vervierfacht sich die Bewegungsenergie. Deshalb sind Unfälle bei hoher Geschwindigkeit so gefährlich.",
+    "sample": "Ein Ball mit 0,5 kg fällt aus 5 m Höhe.",
+    "worked": "Oben hat er 0,5 · 9,81 · 5 ≈ 25 J Lageenergie. Kurz vor dem Boden ist sie fast vollständig Bewegungsenergie.",
+    "exercises": [
+     "Berechne die Lageenergie eines 2-kg-Steins in 10 m Höhe.",
+     "Berechne die Bewegungsenergie eines Autos mit 1000 kg bei 10 m/s.",
+     "Wie verändert sich die Bewegungsenergie bei doppelter Geschwindigkeit?",
+     "Warum ist Tempo 30 vor Schulen sinnvoll?",
+     "Bestimme die Aufprallgeschwindigkeit eines fallenden Balls."
+    ],
+    "test": [
+     "Wie berechnet man die Lageenergie?",
+     "Wie berechnet man die Bewegungsenergie?",
+     "Wie viel Lageenergie hat der Ball im Beispiel?",
+     "Was passiert mit der Bewegungsenergie bei doppelter Geschwindigkeit?",
+     "In welche Energie wird die Lageenergie beim Fallen umgewandelt?"
+    ],
+    "steps": [
+     "Notiere Masse, Höhe oder Geschwindigkeit.",
+     "Wähle die passende Formel.",
+     "Setze die Werte ein.",
+     "Gib die Energie in Joule an."
+    ],
+    "answers": [
+     "E = m · g · h",
+     "E = ½ · m · v²",
+     "etwa 25 J",
+     "sie vervierfacht sich",
+     "in Bewegungsenergie"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l21": {
+   "de": {
+    "title": "Druck bei festen Körpern",
+    "theory": "Druck gibt an, wie groß die Kraft pro Fläche ist: p = F : A. Die Einheit ist Pascal (1 Pa = 1 N/m²); oft nutzt man bar (1 bar = 100 000 Pa). Eine kleine Fläche erzeugt bei gleicher Kraft großen Druck, eine große Fläche kleinen Druck.",
+    "sample": "Mit Schneeschuhen sinkt man kaum in den Schnee ein, mit Stiefeln tief.",
+    "worked": "Die Schneeschuhe verteilen die Gewichtskraft auf eine große Fläche. Der Druck auf den Schnee ist kleiner.",
+    "exercises": [
+     "Berechne den Druck einer Kiste mit 600 N auf 0,2 m².",
+     "Warum sind Messer scharf geschliffen?",
+     "Wieso haben schwere Fahrzeuge breite Reifen oder Ketten?",
+     "Berechne deinen Druck auf den Boden im Stehen.",
+     "Warum tut eine Reißzwecke dem Daumen nicht weh?"
+    ],
+    "test": [
+     "Wie berechnet man Druck?",
+     "Was ist die Einheit des Drucks?",
+     "Warum sinkt man mit Schneeschuhen kaum ein?",
+     "Wie viel Pascal sind 1 bar?",
+     "Wie wirkt eine kleine Fläche auf den Druck?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Kraft.",
+     "Bestimme die Fläche in m².",
+     "Teile Kraft durch Fläche.",
+     "Gib den Druck in Pa an."
+    ],
+    "answers": [
+     "p = F : A",
+     "das Pascal",
+     "die Kraft verteilt sich auf eine große Fläche",
+     "100 000 Pa",
+     "sie erhöht ihn"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l22": {
+   "de": {
+    "title": "Druck in Flüssigkeiten",
+    "theory": "In Flüssigkeiten breitet sich Druck nach allen Seiten gleichmäßig aus. Der Schweredruck nimmt mit der Tiefe zu: p = ρ · g · h. In 10 m Wassertiefe beträgt er etwa 1 bar zusätzlich. Hydraulische Anlagen nutzen die gleichmäßige Druckausbreitung, um mit kleiner Kraft große Kräfte zu erzeugen.",
+    "sample": "Eine hydraulische Hebebühne hat einen kleinen Kolben mit 5 cm² und einen großen mit 500 cm².",
+    "worked": "Mit 100 N am kleinen Kolben entstehen am großen 10 000 N. Dafür bewegt sich der kleine Kolben viel weiter.",
+    "exercises": [
+     "Berechne den Schweredruck in 5 m Wassertiefe.",
+     "Erkläre, warum Staumauern unten dicker sind.",
+     "Wie funktioniert eine hydraulische Bremse?",
+     "Warum tun beim Tauchen die Ohren weh?",
+     "Berechne die Kraft an einer Hebebühne."
+    ],
+    "test": [
+     "Wie breitet sich Druck in Flüssigkeiten aus?",
+     "Wovon hängt der Schweredruck ab?",
+     "Wie groß ist der zusätzliche Druck in 10 m Tiefe?",
+     "Welche Kraft entsteht am großen Kolben?",
+     "Warum sind Staumauern unten dicker?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Tiefe.",
+     "Setze Dichte und g ein.",
+     "Berechne p = ρ · g · h.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "nach allen Seiten gleichmäßig",
+     "von der Tiefe und der Dichte",
+     "etwa 1 bar",
+     "10 000 N",
+     "weil der Druck mit der Tiefe zunimmt"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l23": {
+   "de": {
+    "title": "Auftrieb und Schwimmen",
+    "theory": "Ein Körper in einer Flüssigkeit erfährt eine Auftriebskraft. Nach dem Archimedischen Prinzip ist sie so groß wie die Gewichtskraft der verdrängten Flüssigkeit. Ist die Auftriebskraft größer als die Gewichtskraft, steigt der Körper; sind beide gleich, schwebt oder schwimmt er; ist sie kleiner, sinkt er.",
+    "sample": "Ein Schiff aus Stahl schwimmt, obwohl Stahl dichter als Wasser ist.",
+    "worked": "Durch seine Form verdrängt es sehr viel Wasser. Die Auftriebskraft ist so groß wie seine Gewichtskraft.",
+    "exercises": [
+     "Miss die Auftriebskraft eines Steins mit dem Kraftmesser.",
+     "Erkläre, warum ein Stahlschiff schwimmt.",
+     "Wie taucht ein U-Boot auf und ab?",
+     "Warum schwimmt man im Toten Meer leichter?",
+     "Baue ein Boot aus Knete, das möglichst viel trägt."
+    ],
+    "test": [
+     "Was besagt das Archimedische Prinzip?",
+     "Wann sinkt ein Körper?",
+     "Warum schwimmt das Stahlschiff?",
+     "Wann schwebt ein Körper?",
+     "Warum schwimmt man im Salzwasser leichter?"
+    ],
+    "steps": [
+     "Bestimme die Gewichtskraft des Körpers.",
+     "Bestimme die Auftriebskraft.",
+     "Vergleiche beide Kräfte.",
+     "Entscheide: sinken, schweben oder steigen."
+    ],
+    "answers": [
+     "Auftrieb gleich Gewichtskraft der verdrängten Flüssigkeit",
+     "wenn der Auftrieb kleiner als die Gewichtskraft ist",
+     "es verdrängt viel Wasser",
+     "wenn Auftrieb und Gewichtskraft gleich sind",
+     "wegen der größeren Dichte des Wassers"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l24": {
+   "de": {
+    "title": "Luftdruck",
+    "theory": "Die Lufthülle der Erde übt durch ihr Gewicht einen Druck aus, den Luftdruck. Auf Meereshöhe beträgt er im Mittel etwa 1013 hPa, mit zunehmender Höhe nimmt er ab. Man misst ihn mit dem Barometer. Unterschiede im Luftdruck erzeugen Wind und prägen das Wetter.",
+    "sample": "Eine verschlossene Plastikflasche, die auf einem Berg geleert wurde, ist im Tal zusammengedrückt.",
+    "worked": "Im Tal ist der äußere Luftdruck größer als der Druck in der Flasche. Er drückt sie zusammen.",
+    "exercises": [
+     "Erkläre das Beispiel mit der Plastikflasche.",
+     "Warum knacken die Ohren beim Bergfahren?",
+     "Wie funktioniert ein Saugnapf?",
+     "Lies einen Barometerwert ab und deute ihn.",
+     "Warum kocht Wasser auf hohen Bergen unter 100 °C?"
+    ],
+    "test": [
+     "Wodurch entsteht der Luftdruck?",
+     "Wie groß ist der mittlere Luftdruck auf Meereshöhe?",
+     "Womit misst man den Luftdruck?",
+     "Wie verändert sich der Luftdruck mit der Höhe?",
+     "Was erzeugen Luftdruckunterschiede?"
+    ],
+    "steps": [
+     "Bestimme den Druck innen.",
+     "Bestimme den Druck außen.",
+     "Danach: Vergleiche beide.",
+     "Erkläre die Wirkung."
+    ],
+    "answers": [
+     "durch das Gewicht der Luft",
+     "etwa 1013 hPa",
+     "mit dem Barometer",
+     "er nimmt ab",
+     "Wind"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l25": {
+   "de": {
+    "title": "Gasdruck und Technik",
+    "theory": "In geschlossenen Behältern üben Gase Druck auf die Wände aus, weil ihre Teilchen dagegenstoßen. Wird das Volumen verkleinert oder die Temperatur erhöht, steigt der Druck. Fahrradpumpen, Druckluftbremsen und Spraydosen nutzen Gasdruck; erhitzte Spraydosen können explodieren.",
+    "sample": "Ein Fahrradreifen wird aufgepumpt.",
+    "worked": "Mehr Luftteilchen stoßen gegen die Reifenwand, der Druck steigt. Der Reifen wird hart und trägt das Fahrrad.",
+    "exercises": [
+     "Erkläre Gasdruck mit dem Teilchenmodell.",
+     "Warum darf man Spraydosen nicht erhitzen?",
+     "Wie funktioniert eine Luftpumpe?",
+     "Was passiert mit dem Reifendruck im Sommer?",
+     "Miss den Druck in einem Fahrradreifen."
+    ],
+    "test": [
+     "Wodurch entsteht Gasdruck?",
+     "Was passiert mit dem Druck, wenn das Volumen kleiner wird?",
+     "Warum wird der Reifen beim Pumpen hart?",
+     "Was passiert mit dem Druck bei Erwärmung?",
+     "Warum sind erhitzte Spraydosen gefährlich?"
+    ],
+    "steps": [
+     "Beschreibe die Teilchen im Gas.",
+     "Bestimme die Änderung von Volumen oder Temperatur.",
+     "Sage die Druckänderung voraus.",
+     "Erkläre die Anwendung."
+    ],
+    "answers": [
+     "durch Stöße der Teilchen gegen die Wände",
+     "er steigt",
+     "mehr Teilchen stoßen gegen die Wand",
+     "er steigt",
+     "sie können explodieren"
+    ]
+   }
+  }
+ }
+}

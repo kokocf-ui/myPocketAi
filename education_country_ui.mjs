@@ -221,7 +221,12 @@ async function eduEnsureCurriculumPack(subject,country,grade,stage){
 function eduAuthoredNationalYear(subject,country,grade){
  const c=String(country||'').toUpperCase(),s=subject==='mathematics'?'math':String(subject||'');
  const years=typeof EDU_AUTHORED_SCHOOL_YEARS==='object'?EDU_AUTHORED_SCHOOL_YEARS:null;
- return c!=='RO'&&!!(years?.[s]?.[c]||[]).includes(String(grade||''));
+ if(c==='RO')return false;
+ if((years?.[s]?.[c]||[]).includes(String(grade||'')))return true;
+ // University study years (Sciences: univ-N) with an authored Bachelor pack uni-ba-N.
+ const uni=/^univ-(\d)$/.exec(String(grade||''));
+ const uniYears=typeof EDU_AUTHORED_UNI_YEARS==='object'?EDU_AUTHORED_UNI_YEARS:null;
+ return !!uni&&!!(uniYears?.[s]?.[c]||[]).includes('uni-ba-'+uni[1]);
 }
 function eduRunWithCurriculumPack(subject,country,grade,proceed,stage){
  const serial=++EDU_CURRICULUM_NAVIGATION_SERIAL;
