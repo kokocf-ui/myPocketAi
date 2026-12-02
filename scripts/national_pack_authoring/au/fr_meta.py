@@ -1,0 +1,24 @@
+C2='https://www.education.gouv.fr/sites/default/files/document/Annexe%203%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20du%20cycle%202-403818.pdf'
+C3='https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A'
+C4='https://www.education.gouv.fr/les-programmes-du-college-470408'
+LY='https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm'
+LYP='https://eduscol.education.gouv.fr/5793/programmes-et-ressources-en-francais-voie-gt'
+SU='https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/arts-lettres-langues-ALL/licence-lettres-lettres-modernes-LLETT1L_603.html'
+STAGE={'CP':'beginner','CE1':'beginner','CE2':'beginner','CM1':'beginner','CM2':'beginner','6e':'lower','5e':'lower','4e':'lower','3e':'lower','2nde':'medium','1re':'medium','terminale':'medium'}
+NAMES={'CP':'CP','CE1':'CE1','CE2':'CE2','CM1':'CM1','CM2':'CM2','6e':'6e','5e':'5e','4e':'4e','3e':'3e','2nde':'Seconde','1re':'Première','terminale':'Terminale'}
+def fmeta(subject,grade,source,sourceTitle,subjName,label=None,uni=False):
+    g=str(grade)
+    stage='advanced' if g.startswith('uni-ba-') else STAGE[g]
+    lab=label or ('Licence L'+g[-1] if stage=='advanced' else NAMES[g])
+    note=('Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.' if stage=='advanced'
+          else 'Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.')
+    return dict(subject=subject,country='FR',lang='fr',stage=stage,grade=g,source=source,sourceTitle=sourceTitle,
+     labels=['Activité originale · France · '+subjName+' · '+lab,'Nous apprenons','Exemple original','Explication','Exercices','Teste-toi',
+      note,'Si tu n’as pas compris : étape par étape','Corrigés (à regarder seulement quand tu as fini)'])
+def L(t,th,s,w,ex,te,st,an):return [t,th,s,w,ex,te,st,an]
+M2='https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A'
+MLY2='https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A'
+MLY1='https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A'
+MLYT='https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt'
+SUM1='https://formations-sciences.sorbonne-universite.fr/dl/UE%20licences/UE_licence_cycle_integration/UL1MA003.pdf'
+SUM23='https://exed.alliance.sorbonne-universite.fr/nos-formations/licence-de-mathematiques-parcours-mono-disciplinaire/'

@@ -2,6 +2,20 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — Educație „7 țări”: Germania completă, Franța Français + Mathématiques (oprire de seară, fără APK)
+
+- **Cerere:** lecții după programele oficiale pentru 7 țări (DE, FR, IT, ES, PL, MD, GB-ENG), materie cu materie; un singur APK la final. Utilizatorul: „Salvează totul, ne oprim astăzi, continuăm mâine”.
+- **Ramură:** `arena/436a0587-mypocketai` (bază `main` `1e54022`), ultimul commit de conținut `3a7b38b`; nimic necomis.
+- **Cod / conținut:**
+  - **Germania (Hessen KC + Goethe-Universität), 2235 lecții:** Deutsch 1–13 + uni (412), Mathematik 1–13 + uni (397), Geschichte 6–13 + uni (264), Erdkunde 5–13 + uni (288), Informatik 11–13 + uni (150), Physik 7–13 + uni (249), Chemie 8–13 + uni (225), Biologie 5–7, 10–13 + uni (250).
+  - **Franța Français (`609eca7`):** CP–CM2, 6e–3e, 2nde, 1re + Licence Lettres modernes L1–L3; fără Terminale (nu există Français); 14 × 24 = 336 lecții.
+  - **Franța Mathématiques (`0bb3421`, `f842470`, commit 2nde/1re/Tle, `3a7b38b`):** CP–CM2 (cycle 2/3), 6e–3e (cycle 3/4), 2nde + 1re spé (BO 14/2026), Terminale spé (BO spécial 8/2019), Licence L1–L3 (Sorbonne); 15 × 24 = 360 lecții. FR adăugat în `SUBJECT_KNOWN.math`; selectorul universitar FR arată „Licence Mathématiques · L1–L3” (nu 4 ani orientativi) → pachetele `uni-ba-N` (`math_country_grade_areas.mjs`, `eduAuthoredNationalYear` acceptă anii 1–4 la matematică universitară).
+  - **Teste actualizate:** `tests_math_national_packs` (FR), `tests_math_batch2_md_uk_fr_de_2026` (FR universitar pe pachete, prag 205), `tests_math_ro_textbook_correlation_2026` (797 pachete decuplate: DE și FR au 3 ani universitari).
+  - **Surse de lucru salvate** în `scripts/national_pack_authoring/` (unelte fix/lint/mk + surse FR; README cu restaurarea în /tmp).
+- **Verificare:** poarta 107/107; browser headless: Franța → Matematică → CE2 și Licence L2/L3 deschid lecțiile franceze. Preexistente în afara porții: `tests_math_real_browser`, `tests_math_ro9_browser_2026` (timeout, pică și pe bază), `tests_math_whisper_pilot`.
+- **Backend / APK:** nimic nou; APK curent rămâne 1.0.173 (vc 501953).
+- **Deschise:** DE matematică — 3 lecții „bulk” în română după cele germane (`supplements/DE.json`, `math_depth_courses.mjs`); FR nu e afectată (suplimentul FR e gol). **Următorul pas:** FR histoire, géographie, informatique (SNT/NSI), physique-chimie, SVT; apoi IT, ES, PL, MD, GB-ENG; apoi AGENTS.md, merge, un singur APK, discuția Pregătire examene.
+
 ## 2026-12-02 — Confirmări utilizator după 1.0.173 (fără cod nou)
 
 - **1.0.172 confirmat** pe telefon (captură 14:08): cardurile Sudoku/Integrame „arată bine”.
