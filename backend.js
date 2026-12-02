@@ -5,7 +5,7 @@ import {listingPriceConstraint} from './listing_price_constraint.mjs';
 import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRelevant,sourcedCommerceRows,sourcedCommerceReply} from './sourced_commerce_listings.mjs';
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
 import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks,asksManufacturingYear} from './vehicle_listing_evidence.mjs';
-import {detectAssistantLanguage,languageGateReply} from './assistant_language_gate.mjs';
+import {detectAssistantLanguage,languageGateReply,detectLanguageChangeRequest} from './assistant_language_gate.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
 import {KEYLESS_GTFS_SOURCES} from './keyless_transport_sources.mjs';
@@ -2788,8 +2788,14 @@ async function handleBackendRequest(request, env, runtime={}) {
       const requested=String(data.language||'').toLowerCase().split(/[-_]/)[0];
       const selected=POCKET_LANGUAGE_NAMES[requested]?requested:null;
       const detected=selected?detectAssistantLanguage(data.message):null;
-      if(selected&&detected&&detected!==selected&&!listingLanguageException(data.message,selected)){
-        let reply=languageGateReply(selected,detected);
+      // An explicit "speak Romanian" / "mów po angielsku" request gets the same Settings
+      // guidance (the conversation language is changed only in Settings).
+      const wanted=selected?detectLanguageChangeRequest(data.message):null;
+      const changeRequest=Boolean(wanted&&wanted!==selected);
+      if(selected&&((detected&&detected!==selected&&!listingLanguageException(data.message,selected))||changeRequest)){
+        // Written in the language the user wrote in (or asked for), pointing to the
+        // Settings labels currently shown in the interface language.
+        let reply=languageGateReply(selected,detected,changeRequest?wanted:undefined);
         const localizedByModel=!reply;
         // No user text is sent for localizing this fixed notice.
         if(!reply&&env.AI?.run){
@@ -2799,7 +2805,10 @@ async function handleBackendRequest(request, env, runtime={}) {
           }catch{}
         }
         if(!reply)return json({status:'unavailable',error:'language_notice_unavailable'},503);
-        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:selected,reply,language_mismatch:true,detected_language:detected,ai_generated:localizedByModel,web_search_status:'not_needed'});
+        return json({app:'Pocket AI',version:API_VERSION,status:'success',language:selected,reply,language_mismatch:true,detected_language:detected,requested_language:changeRequest?wanted:undefined,ai_generated:localizedByModel,
+          // Fixed notice already written in its language: the generic reply translator must
+          // not rewrite it (it turned the Polish notice into an unrelated refusal).
+          translation_status:'localized',web_search_status:'not_needed'});
       }
       if(data.language_check_only===true)return json({status:'success',language_mismatch:false,detected_language:detected});
     }
