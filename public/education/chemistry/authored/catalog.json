@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "cb03c8ffdc40908b5c93e0033392fd7898ab589a15598e11618574d2ad0902fe",
+ "version": "ef00c54ea05b6b829351dfaa14ec99ff06d314935b759f506ba79ddc9ae41f26",
  "years": [
   {
    "country": "DE",
@@ -50,7 +50,7 @@
      "lang": "de",
      "name": "Deutsch",
      "file": "de-8",
-     "version": "c3499629a26b6f58ca89ea1407b21805b1afa1b38755a7894d719b7404760a44"
+     "version": "961d077d2f05aa53ce9823858d1c440c4cd0767802215da17a38fa44a0e5a861"
     }
    ]
   },

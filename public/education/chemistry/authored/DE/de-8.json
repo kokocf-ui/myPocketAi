@@ -3,7 +3,7 @@
  "country": "DE",
  "stage": "lower",
  "grade": "8",
- "version": "c3499629a26b6f58ca89ea1407b21805b1afa1b38755a7894d719b7404760a44",
+ "version": "961d077d2f05aa53ce9823858d1c440c4cd0767802215da17a38fa44a0e5a861",
  "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_chemie_gymnasium-1.pdf",
  "sourceTitle": "Hessisches Kerncurriculum Chemie Gymnasium Sekundarstufe I, Einstieg Jahrgangsstufe 8: Stoffe und ihre Eigenschaften, Stofftrennung, Teilchenmodell, chemische Reaktion, Luft und Verbrennung, Wasser und Wasserstoff; Basiskonzepte Stoff-Teilchen, chemische Reaktion, Energie; eigene Materialien, kein Text aus einem Schulbuch",
  "status": "partial-original-material-independent-review-pending",
@@ -865,7 +865,7 @@
     "steps": [
      "Sammle das Gas im Reagenzglas.",
      "Halte die Öffnung nach unten.",
-     "Führe die Glas an die Flamme.",
+     "Führe das Glas an die Flamme.",
      "Zum Schluss: Deute das Geräusch."
     ],
     "answers": [
