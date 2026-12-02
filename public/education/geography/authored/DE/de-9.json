@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "9",
+ "version": "61e65fc56d235b36381953980d953d57e6ca204866706208926feb9ac1bdb4bd",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Erdkunde Gymnasium (G9, Sekundarstufe I), Jahrgangsstufe 9/10: Globalisierung und weltweite Verflechtungen, Ressourcen und Konflikte, Bevölkerung und Verstädterung, Entwicklung und Disparitäten, globaler Klimawandel; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Klasse 9",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Globalisierung",
+   "keys": [
+    "eu-year-de-lower-9-l01",
+    "eu-year-de-lower-9-l02",
+    "eu-year-de-lower-9-l03",
+    "eu-year-de-lower-9-l04",
+    "eu-year-de-lower-9-l05"
+   ]
+  },
+  {
+   "title": "Ressourcen und Konflikte",
+   "keys": [
+    "eu-year-de-lower-9-l06",
+    "eu-year-de-lower-9-l07",
+    "eu-year-de-lower-9-l08",
+    "eu-year-de-lower-9-l09",
+    "eu-year-de-lower-9-l10"
+   ]
+  },
+  {
+   "title": "Bevölkerung und Verstädterung",
+   "keys": [
+    "eu-year-de-lower-9-l11",
+    "eu-year-de-lower-9-l12",
+    "eu-year-de-lower-9-l13",
+    "eu-year-de-lower-9-l14",
+    "eu-year-de-lower-9-l15"
+   ]
+  },
+  {
+   "title": "Entwicklung und Disparitäten",
+   "keys": [
+    "eu-year-de-lower-9-l16",
+    "eu-year-de-lower-9-l17",
+    "eu-year-de-lower-9-l18",
+    "eu-year-de-lower-9-l19",
+    "eu-year-de-lower-9-l20"
+   ]
+  },
+  {
+   "title": "Globaler Klimawandel",
+   "keys": [
+    "eu-year-de-lower-9-l21",
+    "eu-year-de-lower-9-l22",
+    "eu-year-de-lower-9-l23",
+    "eu-year-de-lower-9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-9-l01": {
+   "de": {
+    "title": "Was ist Globalisierung?",
+    "theory": "Globalisierung bezeichnet die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Kultur und Kommunikation. Möglich wurde sie durch billigen Transport (Container), Digitalisierung und den Abbau von Handelsschranken. Waren, Kapital, Informationen und Menschen bewegen sich schneller und in größerem Umfang als je zuvor.",
+    "sample": "Ein Smartphone wird in den USA entworfen, enthält Rohstoffe aus Afrika und Südamerika, wird in China montiert und in Europa verkauft.",
+    "worked": "Ein einziges Produkt verbindet viele Länder. An diesem Beispiel sieht man, wie eng die Weltwirtschaft verflochten ist.",
+    "exercises": [
+     "Definiere den Begriff Globalisierung.",
+     "Nenne drei Voraussetzungen der Globalisierung.",
+     "Verfolge die Herkunft eines Alltagsprodukts.",
+     "Nenne Beispiele für kulturelle Globalisierung.",
+     "Diskutiere Gewinner und Verlierer der Globalisierung."
+    ],
+    "test": [
+     "Was bezeichnet Globalisierung?",
+     "Welche Erfindung machte den Transport billig?",
+     "Was bewegt sich in der Globalisierung schneller?",
+     "Wo wird ein Smartphone oft montiert?",
+     "Nenne einen Bereich der Globalisierung außer Wirtschaft."
+    ],
+    "steps": [
+     "Definiere den Begriff genau.",
+     "Nenne die Voraussetzungen der Verflechtung.",
+     "Zeige Beispiele aus dem Alltag.",
+     "Beurteile Chancen und Risiken."
+    ],
+    "answers": [
+     "die weltweite Verflechtung",
+     "der Container",
+     "Waren, Kapital, Informationen und Menschen",
+     "in China",
+     "die Kultur"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l02": {
+   "de": {
+    "title": "Der Containerhandel und die Weltmeere",
+    "theory": "Rund 90 Prozent des Welthandels laufen über das Meer, ein Großteil in Containern. Riesige Containerschiffe transportieren über 20 000 Container. Wichtige Routen führen durch Engstellen wie den Suezkanal, den Panamakanal und die Straße von Malakka. Große Häfen sind Shanghai, Singapur, Rotterdam und Hamburg.",
+    "sample": "Als 2021 ein Containerschiff den Suezkanal blockierte, stauten sich Hunderte Schiffe.",
+    "worked": "Die Blockade zeigte, wie verletzlich globale Lieferketten an Engstellen sind. Waren kamen wochenlang verspätet an.",
+    "exercises": [
+     "Warum ist der Container so wichtig für den Welthandel?",
+     "Nenne drei Engstellen des Seehandels.",
+     "Welche Häfen gehören zu den größten der Welt?",
+     "Erkläre die Folgen der Suezkanal-Blockade.",
+     "Zeichne die Route eines Containers von Shanghai nach Hamburg."
+    ],
+    "test": [
+     "Wie viel Prozent des Welthandels laufen über das Meer?",
+     "Welcher Kanal verbindet Mittelmeer und Rotes Meer?",
+     "Nenne den größten Hafen Europas.",
+     "Wie viele Container trägt ein großes Schiff?",
+     "Was zeigte die Blockade von 2021?"
+    ],
+    "steps": [
+     "Beschreibe die Bedeutung des Seehandels.",
+     "Suche Routen und Engstellen im Atlas.",
+     "Erkläre die Verletzlichkeit der Lieferketten.",
+     "Beurteile die Abhängigkeit von Engstellen."
+    ],
+    "answers": [
+     "rund 90 Prozent",
+     "der Suezkanal",
+     "Rotterdam",
+     "über 20 000",
+     "die Verletzlichkeit von Lieferketten"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l03": {
+   "de": {
+    "title": "Globale Wertschöpfungsketten: das T-Shirt",
+    "theory": "Ein T-Shirt reist oft um die halbe Welt: Baumwolle wird in Indien oder den USA angebaut, in der Türkei oder China zu Stoff verarbeitet, in Bangladesch genäht und in Deutschland verkauft. Unternehmen verlagern arbeitsintensive Schritte in Länder mit niedrigen Löhnen. Arbeitsbedingungen sind dort oft schlecht.",
+    "sample": "Beim Einsturz der Textilfabrik Rana Plaza in Bangladesch starben 2013 über 1100 Menschen.",
+    "worked": "Das Unglück lenkte den Blick auf Sicherheit und Löhne in der Textilindustrie. Seitdem gibt es Abkommen und das deutsche Lieferkettengesetz.",
+    "exercises": [
+     "Beschreibe die Stationen eines T-Shirts.",
+     "Warum wird in Bangladesch genäht?",
+     "Was geschah in Rana Plaza?",
+     "Was regelt das Lieferkettengesetz?",
+     "Welche Siegel zeigen faire Kleidung?"
+    ],
+    "test": [
+     "Wo wird viel Baumwolle angebaut?",
+     "In welchem Land werden viele T-Shirts genäht?",
+     "Wann stürzte Rana Plaza ein?",
+     "Warum verlagern Firmen die Produktion?",
+     "Welches Gesetz gibt es in Deutschland seither?"
+    ],
+    "steps": [
+     "Verfolge die Stationen auf der Karte.",
+     "Erkläre die Standortwahl der Firmen.",
+     "Beschreibe die Arbeitsbedingungen.",
+     "Beurteile Möglichkeiten der Verbraucher."
+    ],
+    "answers": [
+     "in Indien oder den USA",
+     "in Bangladesch",
+     "2013",
+     "wegen niedriger Löhne",
+     "das Lieferkettengesetz"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l04": {
+   "de": {
+    "title": "Global Player und Global Cities",
+    "theory": "Global Player sind multinationale Konzerne mit Standorten in vielen Ländern, etwa Autohersteller oder Technologiekonzerne. Ihre Zentralen liegen in Global Cities wie New York, London, Tokio oder Paris. Diese Städte steuern die Weltwirtschaft durch Banken, Börsen, Beratung und Medien. Frankfurt zählt zu den wichtigen Finanzstandorten.",
+    "sample": "Ein deutscher Autokonzern hat Werke in China, den USA, Mexiko und Ungarn.",
+    "worked": "Er produziert nahe an den Absatzmärkten und nutzt Kostenvorteile. Entscheidungen fallen aber weiter in der Zentrale in Deutschland.",
+    "exercises": [
+     "Was ist ein Global Player?",
+     "Nenne vier Global Cities.",
+     "Warum produzieren Konzerne im Ausland?",
+     "Warum zählt Frankfurt zu den wichtigen Finanzstandorten?",
+     "Beschreibe die Standorte eines Konzerns auf einer Weltkarte."
+    ],
+    "test": [
+     "Was ist ein multinationaler Konzern?",
+     "Nenne eine Global City.",
+     "Wo fallen wichtige Entscheidungen eines Konzerns?",
+     "Warum produziert man nahe an Absatzmärkten?",
+     "Welche Funktionen haben Global Cities?"
+    ],
+    "steps": [
+     "Definiere Global Player und Global City.",
+     "Nenne Beispiele für beide.",
+     "Erkläre die Standortstrategie.",
+     "Beurteile die Macht großer Konzerne."
+    ],
+    "answers": [
+     "ein Unternehmen mit Standorten in vielen Ländern",
+     "London",
+     "in der Zentrale",
+     "wegen kurzer Wege und Zölle",
+     "sie steuern die Weltwirtschaft"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l05": {
+   "de": {
+    "title": "Digitale Globalisierung",
+    "theory": "Das Internet verbindet Milliarden Menschen. Daten fließen über Seekabel und Rechenzentren rund um die Welt. Dienstleistungen wie Software-Entwicklung oder Kundenservice werden weltweit erbracht, etwa in Indien. Frankfurt ist mit dem DE-CIX einer der größten Internetknoten. Digitale Kluft: Nicht alle haben gleichen Zugang.",
+    "sample": "Ein Callcenter in Bangalore beantwortet Anfragen für Kunden in Großbritannien.",
+    "worked": "Gute Englischkenntnisse, niedrige Löhne und schnelles Internet machen das möglich. Auch Dienstleistungen werden heute global gehandelt.",
+    "exercises": [
+     "Wie gelangen Daten von Kontinent zu Kontinent?",
+     "Warum ist Indien ein Standort für IT-Dienstleistungen?",
+     "Was ist die digitale Kluft?",
+     "Warum stehen viele Rechenzentren im Raum Frankfurt?",
+     "Untersuche, wo die Server deiner Lieblings-App stehen könnten."
+    ],
+    "test": [
+     "Wie werden Daten über Ozeane übertragen?",
+     "Welche indische Stadt ist ein IT-Zentrum?",
+     "Was bedeutet digitale Kluft?",
+     "Wie heißt der Frankfurter Internetknoten?",
+     "Welche Dienstleistungen werden global gehandelt?"
+    ],
+    "steps": [
+     "Beschreibe die Infrastruktur des Internets.",
+     "Erkläre die Verlagerung von Dienstleistungen.",
+     "Nenne Ungleichheiten im Zugang.",
+     "Beurteile Chancen für Entwicklungsländer."
+    ],
+    "answers": [
+     "über Seekabel",
+     "Bangalore",
+     "ungleicher Zugang zum Internet",
+     "DE-CIX",
+     "Software-Entwicklung und Kundenservice"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l06": {
+   "de": {
+    "title": "Rohstoffe der Erde",
+    "theory": "Rohstoffe sind Stoffe aus der Natur, die der Mensch nutzt: Energierohstoffe (Erdöl, Erdgas, Kohle), metallische Rohstoffe (Eisen, Kupfer, Lithium) und nachwachsende Rohstoffe (Holz, Baumwolle). Viele Rohstoffe sind ungleich verteilt und begrenzt. Für Elektroautos und Handys braucht man zunehmend seltene Metalle.",
+    "sample": "Ein Großteil des weltweit geförderten Kobalts stammt aus der Demokratischen Republik Kongo.",
+    "worked": "Kobalt ist für Akkus wichtig. Der Abbau erfolgt teils unter gefährlichen Bedingungen, auch mit Kinderarbeit.",
+    "exercises": [
+     "Unterscheide drei Gruppen von Rohstoffen.",
+     "Warum sind Rohstoffe ungleich verteilt?",
+     "Welche Rohstoffe stecken in einem Handy?",
+     "Erkläre die Probleme des Kobaltabbaus.",
+     "Wie kann Recycling Rohstoffe sparen?"
+    ],
+    "test": [
+     "Nenne einen Energierohstoff.",
+     "Welches Metall braucht man für Akkus?",
+     "Woher kommt viel Kobalt?",
+     "Was sind nachwachsende Rohstoffe?",
+     "Sind Rohstoffe unbegrenzt verfügbar?"
+    ],
+    "steps": [
+     "Gliedere die Rohstoffe in Gruppen.",
+     "Beschreibe ihre Verteilung auf der Erde.",
+     "Erkläre Probleme beim Abbau.",
+     "Beurteile Lösungen wie Recycling."
+    ],
+    "answers": [
+     "Erdöl",
+     "Lithium oder Kobalt",
+     "aus der DR Kongo",
+     "Rohstoffe, die nachwachsen",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l07": {
+   "de": {
+    "title": "Erdöl: Macht und Abhängigkeit",
+    "theory": "Erdöl ist der wichtigste Energierohstoff der Welt. Große Vorkommen liegen am Persischen Golf, in Russland, in den USA und Venezuela. Förderländer gewinnen Reichtum und Macht, doch viele sind einseitig abhängig vom Öl. Verbraucherländer wie Deutschland sind von Importen abhängig. Preisschwankungen wirken weltweit.",
+    "sample": "Nach dem Angriff Russlands auf die Ukraine 2022 stiegen die Energiepreise in Europa stark.",
+    "worked": "Europa war von russischem Öl und Gas abhängig. Die Krise beschleunigte die Suche nach anderen Lieferanten und erneuerbaren Energien.",
+    "exercises": [
+     "Nenne Regionen mit großen Erdölvorkommen.",
+     "Warum sind manche Förderländer einseitig abhängig?",
+     "Erkläre die Energiekrise von 2022.",
+     "Wofür wird Erdöl außer als Treibstoff verwendet?",
+     "Beurteile die Abhängigkeit Deutschlands von Importen."
+    ],
+    "test": [
+     "Wo liegen große Erdölvorkommen?",
+     "Was stieg 2022 in Europa stark an?",
+     "Von welchem Land war Europa abhängig?",
+     "Ist Deutschland ein Förder- oder Importland?",
+     "Wofür nutzt man Erdöl in der Chemie?"
+    ],
+    "steps": [
+     "Beschreibe die Lage der Vorkommen.",
+     "Erkläre Abhängigkeiten von Förder- und Verbraucherländern.",
+     "Analysiere ein aktuelles Beispiel.",
+     "Beurteile Strategien der Unabhängigkeit."
+    ],
+    "answers": [
+     "am Persischen Golf",
+     "die Energiepreise",
+     "von Russland",
+     "ein Importland",
+     "für Kunststoffe"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l08": {
+   "de": {
+    "title": "Wasser: eine knappe Ressource",
+    "theory": "Nur etwa 2,5 Prozent des Wassers auf der Erde ist Süßwasser, davon ist das meiste im Eis gebunden. Wasser ist ungleich verteilt; über zwei Milliarden Menschen haben keinen sicheren Zugang zu sauberem Trinkwasser. Die Landwirtschaft verbraucht weltweit rund 70 Prozent. Um grenzüberschreitende Flüsse gibt es Konflikte.",
+    "sample": "Äthiopien baut am Blauen Nil einen großen Staudamm; Ägypten fürchtet um sein Wasser.",
+    "worked": "Der Nil ist für Ägypten lebenswichtig. Der Fall zeigt, wie Wasser zum Gegenstand politischer Konflikte werden kann.",
+    "exercises": [
+     "Wie viel des Wassers auf der Erde ist Süßwasser?",
+     "Wer verbraucht weltweit am meisten Wasser?",
+     "Erkläre den Konflikt um den Nil-Staudamm.",
+     "Was ist virtuelles Wasser?",
+     "Nenne Maßnahmen gegen Wasserknappheit."
+    ],
+    "test": [
+     "Wie viel Prozent des Wassers ist Süßwasser?",
+     "Wie viele Menschen haben keinen sicheren Trinkwasserzugang?",
+     "Welcher Sektor verbraucht rund 70 Prozent?",
+     "Welches Land baut am Blauen Nil?",
+     "Welches Land fürchtet um sein Wasser?"
+    ],
+    "steps": [
+     "Beschreibe die Verteilung des Wassers.",
+     "Nenne die größten Verbraucher.",
+     "Erkläre einen Wasserkonflikt.",
+     "Beurteile Lösungsansätze."
+    ],
+    "answers": [
+     "etwa 2,5 Prozent",
+     "über zwei Milliarden",
+     "die Landwirtschaft",
+     "Äthiopien",
+     "Ägypten"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l09": {
+   "de": {
+    "title": "Ressourcenkonflikte und Fairer Handel",
+    "theory": "Um Rohstoffe wie Diamanten, Gold, Coltan oder Öl werden in manchen Ländern Konflikte geführt; ihre Erlöse finanzieren Bürgerkriege. Man spricht von Konfliktrohstoffen. Gegenmaßnahmen sind Zertifizierungen, Lieferkettenkontrollen und Fairer Handel, der Produzenten gerechte Preise und bessere Arbeitsbedingungen sichert.",
+    "sample": "Fair gehandelter Kakao garantiert Bauernfamilien in der Elfenbeinküste einen Mindestpreis.",
+    "worked": "Damit sind sie weniger von Preisschwankungen auf dem Weltmarkt abhängig und können in Schule und Gesundheit investieren.",
+    "exercises": [
+     "Was sind Konfliktrohstoffe?",
+     "Nenne drei Rohstoffe, um die Konflikte geführt werden.",
+     "Wie funktioniert Fairer Handel?",
+     "Erkläre das Beispiel des fairen Kakaos.",
+     "Bewerte, ob Fairer Handel die Welt gerechter macht."
+    ],
+    "test": [
+     "Was finanzieren Konfliktrohstoffe?",
+     "Nenne einen Konfliktrohstoff.",
+     "Was garantiert der Faire Handel?",
+     "Aus welchem Land kommt viel Kakao?",
+     "Was soll eine Zertifizierung zeigen?"
+    ],
+    "steps": [
+     "Definiere Konfliktrohstoffe.",
+     "Beschreibe Beispiele.",
+     "Erkläre die Idee des Fairen Handels.",
+     "Beurteile seine Wirkung."
+    ],
+    "answers": [
+     "Bürgerkriege",
+     "Coltan",
+     "einen Mindestpreis",
+     "aus der Elfenbeinküste",
+     "die saubere Herkunft"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l10": {
+   "de": {
+    "title": "Palmöl: Regenwald gegen Plantage",
+    "theory": "Palmöl steckt in vielen Lebensmitteln, Kosmetika und Biokraftstoffen. Indonesien und Malaysia sind die größten Produzenten. Für Plantagen wurden große Flächen Regenwald gerodet; Lebensräume von Orang-Utans gingen verloren, und bei Brandrodung auf Torfböden wird viel CO₂ frei. Zertifizierungen sollen nachhaltigen Anbau fördern.",
+    "sample": "In einem Supermarkt enthält etwa jedes zweite verpackte Produkt Palmöl.",
+    "worked": "Palmöl ist billig und vielseitig. Darum ist ein vollständiger Verzicht schwierig; wichtig ist die Herkunft aus nachhaltigem Anbau.",
+    "exercises": [
+     "Wofür wird Palmöl verwendet?",
+     "Welche Länder sind die größten Produzenten?",
+     "Erkläre die Folgen von Plantagen für den Regenwald.",
+     "Warum ist Brandrodung auf Torfböden besonders klimaschädlich?",
+     "Untersuche Produkte zu Hause auf Palmöl."
+    ],
+    "test": [
+     "Welches Land ist ein großer Palmölproduzent?",
+     "Welches Tier verliert Lebensraum?",
+     "Was wird bei Brandrodung frei?",
+     "Wie viele Supermarktprodukte enthalten etwa Palmöl?",
+     "Was sollen Zertifizierungen fördern?"
+    ],
+    "steps": [
+     "Beschreibe die Nutzung von Palmöl.",
+     "Erkläre die Folgen der Plantagen.",
+     "Nenne Interessen der Beteiligten.",
+     "Beurteile Lösungen wie Zertifikate."
+    ],
+    "answers": [
+     "Indonesien",
+     "der Orang-Utan",
+     "viel CO₂",
+     "etwa jedes zweite",
+     "nachhaltigen Anbau"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l11": {
+   "de": {
+    "title": "Weltbevölkerung im Wandel",
+    "theory": "Die Weltbevölkerung hat 2022 die Marke von acht Milliarden überschritten. Sie wächst vor allem in Afrika südlich der Sahara und in Teilen Asiens, während sie in Europa und Ostasien stagniert oder schrumpft. Das Modell des demographischen Übergangs beschreibt, wie Geburten- und Sterberaten mit der Entwicklung sinken.",
+    "sample": "In Niger bekommt eine Frau durchschnittlich etwa sechs Kinder, in Deutschland etwa 1,4.",
+    "worked": "Die Unterschiede hängen mit Bildung, Gesundheit, Alterssicherung und Stellung der Frau zusammen.",
+    "exercises": [
+     "Wann überschritt die Weltbevölkerung acht Milliarden?",
+     "Wo wächst die Bevölkerung am stärksten?",
+     "Erkläre das Modell des demographischen Übergangs.",
+     "Warum bekommen Frauen in Niger mehr Kinder?",
+     "Werte ein Diagramm zur Entwicklung der Weltbevölkerung aus."
+    ],
+    "test": [
+     "Wie viele Menschen leben auf der Erde?",
+     "Wie viele Kinder bekommt eine Frau in Deutschland durchschnittlich?",
+     "Wo schrumpft die Bevölkerung?",
+     "Was beschreibt der demographische Übergang?",
+     "Welcher Faktor senkt die Geburtenrate?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung der Zahlen.",
+     "Vergleiche Regionen der Erde.",
+     "Erkläre Ursachen mit dem Modell.",
+     "Beurteile Folgen für die Zukunft."
+    ],
+    "answers": [
+     "über acht Milliarden",
+     "etwa 1,4",
+     "in Europa und Ostasien",
+     "das Sinken von Geburten- und Sterberaten",
+     "Bildung von Frauen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l12": {
+   "de": {
+    "title": "Ernährung der Weltbevölkerung",
+    "theory": "Weltweit werden genug Nahrungsmittel erzeugt, trotzdem hungern rund 700 Millionen Menschen. Ursachen sind Armut, Kriege, Dürren und ungleiche Verteilung. Gleichzeitig wird ein Drittel der Lebensmittel verschwendet. Lösungen sind angepasste Landwirtschaft, weniger Verschwendung und faire Handelsbedingungen.",
+    "sample": "In Deutschland wirft jeder Mensch pro Jahr rund 80 Kilogramm Lebensmittel weg.",
+    "worked": "Das zeigt, dass Hunger kein Problem der Menge, sondern der Verteilung und des Zugangs ist.",
+    "exercises": [
+     "Warum gibt es trotz genügend Nahrung Hunger?",
+     "Nenne vier Ursachen von Hunger.",
+     "Wie viele Lebensmittel werden verschwendet?",
+     "Was kannst du gegen Lebensmittelverschwendung tun?",
+     "Erkläre den Zusammenhang zwischen Krieg und Hunger."
+    ],
+    "test": [
+     "Wie viele Menschen hungern etwa?",
+     "Wie viel der Lebensmittel wird verschwendet?",
+     "Wie viel wirft ein Deutscher pro Jahr weg?",
+     "Ist Hunger ein Mengenproblem?",
+     "Nenne eine Ursache von Hunger."
+    ],
+    "steps": [
+     "Beschreibe die Lage der Ernährung.",
+     "Nenne Ursachen des Hungers.",
+     "Erkläre die Rolle der Verteilung.",
+     "Beurteile Lösungsansätze."
+    ],
+    "answers": [
+     "rund 700 Millionen",
+     "ein Drittel",
+     "rund 80 Kilogramm",
+     "nein, ein Verteilungsproblem",
+     "Krieg"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l13": {
+   "de": {
+    "title": "Verstädterung weltweit",
+    "theory": "Seit 2007 lebt mehr als die Hälfte der Menschheit in Städten. Besonders schnell wachsen Städte in Afrika und Asien, weil Menschen vom Land auf der Suche nach Arbeit zuziehen (Landflucht). Es entstehen Megastädte mit über zehn Millionen Einwohnern wie Lagos, Delhi oder Jakarta. Oft wachsen informelle Siedlungen schneller als die Infrastruktur.",
+    "sample": "Lagos in Nigeria wächst jedes Jahr um mehrere Hunderttausend Menschen.",
+    "worked": "Wohnungen, Wasserleitungen und Verkehr können damit nicht Schritt halten. Viele Zuwanderer leben in Slums.",
+    "exercises": [
+     "Seit wann lebt die Mehrheit der Menschen in Städten?",
+     "Was ist Landflucht?",
+     "Nenne fünf Megastädte.",
+     "Welche Probleme haben schnell wachsende Städte?",
+     "Vergleiche Verstädterung in Europa und Afrika."
+    ],
+    "test": [
+     "Was ist eine Megastadt?",
+     "In welchem Land liegt Lagos?",
+     "Warum ziehen Menschen in die Städte?",
+     "Was entsteht, wenn Infrastruktur fehlt?",
+     "Auf welchen Kontinenten wachsen Städte am schnellsten?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung der Verstädterung.",
+     "Erkläre Push- und Pull-Faktoren.",
+     "Nenne Probleme der Megastädte.",
+     "Beurteile Lösungen der Stadtplanung."
+    ],
+    "answers": [
+     "eine Stadt mit über zehn Millionen Einwohnern",
+     "in Nigeria",
+     "auf der Suche nach Arbeit",
+     "informelle Siedlungen",
+     "in Afrika und Asien"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l14": {
+   "de": {
+    "title": "Leben in informellen Siedlungen",
+    "theory": "Informelle Siedlungen (Slums, Favelas) entstehen ohne Genehmigung am Stadtrand oder an Hängen. Es fehlen sauberes Wasser, Abwasser, Strom und sichere Häuser. Viele Bewohner arbeiten im informellen Sektor, etwa als Straßenhändler. Programme verbessern Siedlungen schrittweise mit Wasser, Wegen und Eigentumsrechten.",
+    "sample": "In Rio de Janeiro wurden Seilbahnen gebaut, die Favelas an den Hängen mit der Stadt verbinden.",
+    "worked": "Die Bewohner erreichen so schneller Arbeitsplätze. Die Maßnahme verbessert den Alltag, löst aber nicht alle Probleme.",
+    "exercises": [
+     "Beschreibe die Lebensbedingungen in informellen Siedlungen.",
+     "Was ist der informelle Sektor?",
+     "Erkläre das Beispiel der Seilbahnen in Rio.",
+     "Nenne Maßnahmen zur Verbesserung von Slums.",
+     "Warum entstehen Slums oft an Hängen?"
+    ],
+    "test": [
+     "Was fehlt in Slums oft?",
+     "Wie heißen Slums in Brasilien?",
+     "Was ist ein Straßenhändler im Beispiel?",
+     "Was baute Rio de Janeiro?",
+     "Was sichern Eigentumsrechte?"
+    ],
+    "steps": [
+     "Beschreibe die Merkmale der Siedlungen.",
+     "Erkläre die Ursachen ihrer Entstehung.",
+     "Nenne Verbesserungsprogramme.",
+     "Beurteile deren Wirksamkeit."
+    ],
+    "answers": [
+     "sauberes Wasser und Abwasser",
+     "Favelas",
+     "Arbeit im informellen Sektor",
+     "Seilbahnen",
+     "die Wohnung gegen Vertreibung"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l15": {
+   "de": {
+    "title": "Flucht und Migration weltweit",
+    "theory": "Über 110 Millionen Menschen sind weltweit auf der Flucht, die meisten innerhalb ihres eigenen Landes (Binnenvertriebene). Ursachen sind Krieg, Verfolgung, Armut und zunehmend Folgen des Klimawandels. Die meisten Geflüchteten leben in Nachbarländern, oft in Entwicklungsländern wie Uganda oder Bangladesch, nicht in Europa.",
+    "sample": "Im Lager Kutupalong in Bangladesch leben fast eine Million Rohingya aus Myanmar.",
+    "worked": "Das Beispiel zeigt, dass arme Nachbarländer die größte Last tragen. Versorgung mit Wasser und Bildung ist eine große Herausforderung.",
+    "exercises": [
+     "Wie viele Menschen sind weltweit auf der Flucht?",
+     "Was sind Binnenvertriebene?",
+     "Nenne vier Fluchtursachen.",
+     "Warum leben die meisten Geflüchteten in Nachbarländern?",
+     "Werte eine Karte der weltweiten Fluchtbewegungen aus."
+    ],
+    "test": [
+     "Wo leben die meisten Geflüchteten?",
+     "Wie heißen Menschen, die im eigenen Land fliehen?",
+     "Woher stammen die Rohingya?",
+     "In welchem Land liegt Kutupalong?",
+     "Nenne eine neue Fluchtursache."
+    ],
+    "steps": [
+     "Beschreibe die Zahlen und Richtungen.",
+     "Erkläre die Ursachen der Flucht.",
+     "Nenne die Folgen für Aufnahmeländer.",
+     "Beurteile die internationale Verantwortung."
+    ],
+    "answers": [
+     "in Nachbarländern",
+     "Binnenvertriebene",
+     "aus Myanmar",
+     "in Bangladesch",
+     "der Klimawandel"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l16": {
+   "de": {
+    "title": "Entwicklung messen",
+    "theory": "Wie entwickelt ein Land ist, misst man mit Indikatoren. Das BIP pro Kopf zeigt die Wirtschaftskraft, der Human Development Index (HDI) verbindet Einkommen, Bildung und Lebenserwartung. Weitere Indikatoren sind Kindersterblichkeit, Alphabetisierung oder Zugang zu Wasser. Ein einzelner Wert zeigt nie das ganze Bild.",
+    "sample": "Ein Golfstaat kann ein hohes BIP pro Kopf haben, aber bei Gleichberechtigung schlecht abschneiden.",
+    "worked": "Darum braucht man mehrere Indikatoren. Entwicklung umfasst mehr als Wirtschaft.",
+    "exercises": [
+     "Was ist ein Entwicklungsindikator?",
+     "Woraus setzt sich der HDI zusammen?",
+     "Warum reicht das BIP pro Kopf nicht aus?",
+     "Vergleiche Deutschland und Niger mit drei Indikatoren.",
+     "Werte eine Weltkarte zum HDI aus."
+    ],
+    "test": [
+     "Wofür steht HDI?",
+     "Welche drei Bereiche verbindet der HDI?",
+     "Was misst das BIP pro Kopf?",
+     "Nenne einen sozialen Indikator.",
+     "Reicht ein Indikator für ein vollständiges Bild?"
+    ],
+    "steps": [
+     "Wähle passende Indikatoren aus.",
+     "Vergleiche Werte verschiedener Länder.",
+     "Erkläre die Unterschiede.",
+     "Beurteile die Aussagekraft der Indikatoren."
+    ],
+    "answers": [
+     "Human Development Index",
+     "Einkommen, Bildung und Lebenserwartung",
+     "die Wirtschaftskraft",
+     "die Kindersterblichkeit",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l17": {
+   "de": {
+    "title": "Ursachen von Unterentwicklung",
+    "theory": "Ursachen für geringe Entwicklung sind vielfältig: koloniale Vergangenheit mit Grenzziehungen und Rohstoffausbeutung, Abhängigkeit von wenigen Exportprodukten, Kriege, schlechte Regierungsführung, Korruption, Naturgefahren und ungünstige Lage, etwa ohne Meerzugang. Innere und äußere Ursachen wirken oft zusammen.",
+    "sample": "Sambia erzielt einen großen Teil seiner Exporterlöse mit Kupfer.",
+    "worked": "Fällt der Kupferpreis, bricht das Staatseinkommen ein. Diese einseitige Abhängigkeit erschwert eine stabile Entwicklung.",
+    "exercises": [
+     "Nenne fünf Ursachen von Unterentwicklung.",
+     "Unterscheide innere und äußere Ursachen.",
+     "Erkläre die Folgen einseitiger Exportabhängigkeit.",
+     "Welche Rolle spielte der Kolonialismus?",
+     "Warum erschwert fehlender Meerzugang die Entwicklung?"
+    ],
+    "test": [
+     "Welches Produkt ist für Sambia wichtig?",
+     "Nenne eine innere Ursache.",
+     "Nenne eine äußere Ursache.",
+     "Was bedeutet Binnenlage?",
+     "Was passiert, wenn der Exportpreis fällt?"
+    ],
+    "steps": [
+     "Sammle mögliche Ursachen.",
+     "Ordne innere und äußere Ursachen.",
+     "Erkläre ein Länderbeispiel.",
+     "Beurteile das Zusammenwirken."
+    ],
+    "answers": [
+     "Kupfer",
+     "Korruption",
+     "koloniale Ausbeutung",
+     "ein Land ohne Meerzugang",
+     "das Staatseinkommen bricht ein"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l18": {
+   "de": {
+    "title": "Schwellenländer: Beispiel China",
+    "theory": "Schwellenländer sind auf dem Weg vom Entwicklungs- zum Industrieland. China ist seit den 1980er-Jahren durch Exportindustrie, Sonderwirtschaftszonen und Investitionen zur zweitgrößten Volkswirtschaft aufgestiegen. Hunderte Millionen Menschen entkamen der Armut. Probleme sind Umweltbelastung und Unterschiede zwischen Küste und Hinterland.",
+    "sample": "Shenzhen war 1980 ein Fischerdorf und ist heute eine Metropole mit über 17 Millionen Einwohnern.",
+    "worked": "Als Sonderwirtschaftszone zog Shenzhen ausländische Firmen an. Die Stadt steht für den rasanten Aufstieg Chinas.",
+    "exercises": [
+     "Was ist ein Schwellenland?",
+     "Beschreibe den wirtschaftlichen Aufstieg Chinas.",
+     "Was sind Sonderwirtschaftszonen?",
+     "Erkläre die Unterschiede zwischen Küste und Hinterland.",
+     "Nenne Umweltprobleme in China."
+    ],
+    "test": [
+     "Welche Stadt war 1980 ein Fischerdorf?",
+     "Die wievielt größte Volkswirtschaft ist China?",
+     "Seit wann wächst Chinas Wirtschaft stark?",
+     "Wo ist China besonders entwickelt?",
+     "Nenne ein Problem des Aufstiegs."
+    ],
+    "steps": [
+     "Definiere Schwellenland.",
+     "Beschreibe die Entwicklung Chinas.",
+     "Erkläre die Strategie der Öffnung.",
+     "Beurteile Erfolge und Probleme."
+    ],
+    "answers": [
+     "Shenzhen",
+     "die zweitgrößte",
+     "seit den 1980er-Jahren",
+     "an der Küste",
+     "Umweltbelastung"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l19": {
+   "de": {
+    "title": "Entwicklungszusammenarbeit",
+    "theory": "Entwicklungszusammenarbeit soll Menschen helfen, ihre Lebensbedingungen selbst zu verbessern (Hilfe zur Selbsthilfe). Staaten, internationale Organisationen und Nichtregierungsorganisationen fördern Bildung, Gesundheit, Landwirtschaft und Infrastruktur. Die UN-Ziele für nachhaltige Entwicklung (SDGs) geben 17 Ziele bis 2030 vor.",
+    "sample": "Ein Projekt in Kenia schult Bäuerinnen in Bewässerung und gründet eine Genossenschaft.",
+    "worked": "Die Frauen erzielen höhere Erträge und gemeinsam bessere Preise. Das ist nachhaltiger als reine Lebensmittelhilfe.",
+    "exercises": [
+     "Was bedeutet Hilfe zur Selbsthilfe?",
+     "Nenne Akteure der Entwicklungszusammenarbeit.",
+     "Was sind die SDGs?",
+     "Erkläre das Beispiel aus Kenia.",
+     "Vergleiche Nothilfe und langfristige Zusammenarbeit."
+    ],
+    "test": [
+     "Wie viele SDGs gibt es?",
+     "Bis wann sollen die SDGs erreicht werden?",
+     "Was ist eine Nichtregierungsorganisation?",
+     "Was gründeten die Bäuerinnen in Kenia?",
+     "Welcher Grundsatz leitet die Zusammenarbeit?"
+    ],
+    "steps": [
+     "Beschreibe die Ziele der Zusammenarbeit.",
+     "Nenne die beteiligten Akteure.",
+     "Erkläre ein Projektbeispiel.",
+     "Beurteile Wirkung und Grenzen."
+    ],
+    "answers": [
+     "17",
+     "bis 2030",
+     "eine private, nichtstaatliche Organisation",
+     "eine Genossenschaft",
+     "Hilfe zur Selbsthilfe"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l20": {
+   "de": {
+    "title": "Ferntourismus: Chance für Entwicklungsländer?",
+    "theory": "Viele Entwicklungsländer setzen auf Tourismus, etwa Kenia, Thailand oder die Dominikanische Republik. Er bringt Devisen, Arbeitsplätze und Infrastruktur. Doch oft fließt viel Geld an ausländische Reiseveranstalter und Hotelketten zurück, Einheimische erhalten geringe Löhne, und Wasser wird knapp. Nachhaltiger Tourismus beteiligt die lokale Bevölkerung.",
+    "sample": "In einem All-inclusive-Hotel in der Karibik bleibt nur ein kleiner Teil des Reisepreises im Land.",
+    "worked": "Flug, Veranstalter und importierte Lebensmittel verschlingen den größten Teil. Gemeindebasierter Tourismus versucht, das zu ändern.",
+    "exercises": [
+     "Nenne Vorteile des Tourismus für Entwicklungsländer.",
+     "Was bedeutet Sickerrate im Tourismus?",
+     "Welche Probleme bringt Massentourismus?",
+     "Erkläre gemeindebasierten Tourismus.",
+     "Plane eine nachhaltige Reise in ein Entwicklungsland."
+    ],
+    "test": [
+     "Was bringt Tourismus ins Land?",
+     "Warum bleibt in All-inclusive-Hotels wenig Geld im Land?",
+     "Welche Ressource wird durch Hotels knapp?",
+     "Wer soll beim nachhaltigen Tourismus beteiligt werden?",
+     "Nenne ein Land mit viel Ferntourismus."
+    ],
+    "steps": [
+     "Nenne wirtschaftliche Vorteile.",
+     "Erkläre den Abfluss von Einnahmen.",
+     "Beschreibe ökologische Folgen.",
+     "Beurteile nachhaltige Alternativen."
+    ],
+    "answers": [
+     "Devisen und Arbeitsplätze",
+     "weil viel an ausländische Firmen fließt",
+     "Wasser",
+     "die lokale Bevölkerung",
+     "Thailand"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l21": {
+   "de": {
+    "title": "Der Treibhauseffekt",
+    "theory": "Gase wie Kohlendioxid, Methan und Wasserdampf lassen Sonnenstrahlung durch, halten aber Wärmestrahlung der Erde zurück. Dieser natürliche Treibhauseffekt macht die Erde bewohnbar. Durch Verbrennung fossiler Energie, Abholzung und Viehhaltung steigt der Gehalt an Treibhausgasen; der zusätzliche Treibhauseffekt erwärmt die Erde.",
+    "sample": "Ohne natürlichen Treibhauseffekt läge die Durchschnittstemperatur der Erde bei etwa −18 °C statt +15 °C.",
+    "worked": "Der natürliche Effekt ist also lebenswichtig. Problematisch ist nur seine Verstärkung durch den Menschen.",
+    "exercises": [
+     "Erkläre den natürlichen Treibhauseffekt.",
+     "Nenne drei Treibhausgase.",
+     "Wodurch verstärkt der Mensch den Treibhauseffekt?",
+     "Zeichne ein Schema des Treibhauseffekts.",
+     "Wie hoch wäre die Temperatur ohne Treibhauseffekt?"
+    ],
+    "test": [
+     "Welches ist das wichtigste vom Menschen verursachte Treibhausgas?",
+     "Wie warm ist die Erde im Durchschnitt?",
+     "Welche Strahlung halten Treibhausgase zurück?",
+     "Welche Tierhaltung setzt Methan frei?",
+     "Ist der natürliche Treibhauseffekt schädlich?"
+    ],
+    "steps": [
+     "Beschreibe die Strahlung der Sonne.",
+     "Erkläre die Rolle der Treibhausgase.",
+     "Unterscheide natürlichen und zusätzlichen Effekt.",
+     "Nenne menschliche Ursachen."
+    ],
+    "answers": [
+     "Kohlendioxid",
+     "etwa +15 °C",
+     "die Wärmestrahlung",
+     "die Rinderhaltung",
+     "nein, er ist lebenswichtig"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l22": {
+   "de": {
+    "title": "Folgen des Klimawandels weltweit",
+    "theory": "Die Erde hat sich seit Beginn der Industrialisierung um etwa 1,2 °C erwärmt. Folgen sind schmelzendes Eis, steigender Meeresspiegel, häufigere Hitzewellen, Dürren und Starkregen. Besonders betroffen sind Inselstaaten, Küstenstädte, Trockengebiete und arme Länder, die am wenigsten zum Klimawandel beigetragen haben.",
+    "sample": "Inselstaaten wie Tuvalu liegen nur wenige Meter über dem Meeresspiegel.",
+    "worked": "Steigt das Meer weiter, werden sie unbewohnbar. Die Bewohner müssten ihre Heimat verlassen.",
+    "exercises": [
+     "Um wie viel hat sich die Erde erwärmt?",
+     "Nenne fünf Folgen des Klimawandels.",
+     "Warum sind arme Länder besonders betroffen?",
+     "Erkläre die Bedrohung für Tuvalu.",
+     "Werte eine Karte zu Klimarisiken aus."
+    ],
+    "test": [
+     "Wie stark hat sich die Erde erwärmt?",
+     "Welcher Inselstaat ist besonders bedroht?",
+     "Was passiert mit dem Meeresspiegel?",
+     "Wer trägt am wenigsten zum Klimawandel bei?",
+     "Nenne eine Extremwetterfolge."
+    ],
+    "steps": [
+     "Beschreibe die Erwärmung mit Zahlen.",
+     "Ordne Folgen den Regionen zu.",
+     "Erkläre die ungleiche Betroffenheit.",
+     "Beurteile die Frage der Gerechtigkeit."
+    ],
+    "answers": [
+     "um etwa 1,2 °C",
+     "Tuvalu",
+     "er steigt",
+     "arme Länder",
+     "Hitzewellen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l23": {
+   "de": {
+    "title": "Klimaschutz: Wege aus der Krise",
+    "theory": "Im Pariser Abkommen von 2015 vereinbarten fast alle Staaten, die Erwärmung auf deutlich unter 2 °C, möglichst 1,5 °C zu begrenzen. Klimaschutz (Mitigation) senkt Emissionen durch erneuerbare Energien, Effizienz und Verkehrswende. Anpassung (Adaptation) schützt vor nicht mehr vermeidbaren Folgen, etwa durch Deiche oder hitzeresistente Pflanzen.",
+    "sample": "Frankfurt pflanzt hitzeresistente Stadtbäume und schafft Frischluftschneisen.",
+    "worked": "Das ist Anpassung an heißere Sommer. Gleichzeitig baut die Stadt Radwege und Solaranlagen aus, das ist Klimaschutz.",
+    "exercises": [
+     "Was wurde im Pariser Abkommen vereinbart?",
+     "Unterscheide Klimaschutz und Anpassung.",
+     "Nenne fünf Maßnahmen des Klimaschutzes.",
+     "Erkläre die Maßnahmen Frankfurts.",
+     "Berechne mit einem CO₂-Rechner deinen Fußabdruck."
+    ],
+    "test": [
+     "In welchem Jahr wurde das Pariser Abkommen geschlossen?",
+     "Auf welche Erwärmung soll begrenzt werden?",
+     "Was bedeutet Mitigation?",
+     "Was bedeutet Adaptation?",
+     "Welche Bäume pflanzt Frankfurt?"
+    ],
+    "steps": [
+     "Nenne die internationalen Ziele.",
+     "Unterscheide Schutz und Anpassung.",
+     "Danach: Ordne Maßnahmen zu.",
+     "Beurteile ihre Umsetzbarkeit."
+    ],
+    "answers": [
+     "2015",
+     "möglichst 1,5 °C",
+     "die Senkung von Emissionen",
+     "die Anpassung an Folgen",
+     "hitzeresistente Stadtbäume"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l24": {
+   "de": {
+    "title": "Methode: Weltkarten und Diagramme für den MSA",
+    "theory": "Im Mittleren Schulabschluss werden oft Materialien kombiniert: eine Weltkarte, ein Diagramm und ein Text. Man liest zuerst die Aufgabe und die Operatoren (beschreiben, erklären, beurteilen), wertet jedes Material aus, verknüpft die Informationen und formuliert eine geordnete Antwort mit Belegen aus den Materialien.",
+    "sample": "Aufgabe: Erkläre die Verteilung der Megastädte mit einer Weltkarte und einem Diagramm zum Städtewachstum.",
+    "worked": "Die Karte zeigt die Lage, das Diagramm das Wachstum. Erst die Verbindung beider Materialien ergibt eine vollständige Erklärung.",
+    "exercises": [
+     "Nenne drei Operatoren und ihre Bedeutung.",
+     "Werte eine Weltkarte zur Bevölkerungsdichte aus.",
+     "Verknüpfe eine Karte und ein Diagramm in einer Antwort.",
+     "Warum muss man Aussagen mit Material belegen?",
+     "Schreibe eine Musterantwort zu einer Beispielaufgabe."
+    ],
+    "test": [
+     "Was bedeutet der Operator beschreiben?",
+     "Was verlangt der Operator erklären?",
+     "Was verlangt der Operator beurteilen?",
+     "Womit beginnt die Bearbeitung?",
+     "Warum verknüpft man Materialien?"
+    ],
+    "steps": [
+     "Lies die Aufgabe und den Operator.",
+     "Werte jedes Material einzeln aus.",
+     "Verknüpfe die Informationen.",
+     "Formuliere eine belegte Antwort."
+    ],
+    "answers": [
+     "Merkmale geordnet darstellen",
+     "Ursachen und Zusammenhänge darlegen",
+     "ein begründetes Urteil fällen",
+     "mit dem Lesen der Aufgabe",
+     "um eine vollständige Antwort zu geben"
+    ]
+   }
+  }
+ }
+}

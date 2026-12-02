@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "51bcb8fa27e1b04af31aacf6da515a0b2d95d6f003737a13d0c7cab69934cc96",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-erdkunde.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Erdkunde (ab 2024/25), Qualifikationsphase Q3 (Nachhaltige Raumentwicklung: Tourismus, Regionalentwicklung, Europa) und Q4 (Globale Herausforderungen: Risiken, Resilienz, Anthropozän; Vertiefung einer Region); Abiturvorbereitung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Qualifikationsphase Q3/Q4 (Klasse 13)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q3: Nachhaltigkeit in Raumkonflikten",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04"
+   ]
+  },
+  {
+   "title": "Q3: Tourismus und Regionalentwicklung",
+   "keys": [
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06",
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08"
+   ]
+  },
+  {
+   "title": "Q4: geographische Risiken und Resilienz",
+   "keys": [
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12",
+    "eu-year-de-medium-13-l13"
+   ]
+  },
+  {
+   "title": "Q4: Zukunftsfragen des Anthropozäns",
+   "keys": [
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15",
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18"
+   ]
+  },
+  {
+   "title": "Q4: Geographie einer gewählten Region",
+   "keys": [
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21"
+   ]
+  },
+  {
+   "title": "Prüfungswerkstatt",
+   "keys": [
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Nachhaltigkeitskonzepte im Vergleich",
+    "theory": "Das Drei-Säulen-Modell stellt Ökologie, Ökonomie und Soziales gleichrangig nebeneinander. Das Vorrangmodell sieht die ökologischen Grenzen als Rahmen, innerhalb dessen Wirtschaft und Gesellschaft sich entfalten. Das Konzept der planetaren Belastungsgrenzen benennt neun Prozesse; mehrere Grenzen, etwa Klima und Biodiversität, gelten als überschritten. Man unterscheidet starke und schwache Nachhaltigkeit.",
+    "sample": "Die Donut-Ökonomie verbindet ein soziales Fundament mit einer ökologischen Decke.",
+    "worked": "Zwischen beiden liegt der sichere und gerechte Raum für die Menschheit. Das Modell verdeutlicht, dass Armut und Übernutzung zugleich überwunden werden müssen.",
+    "exercises": [
+     "Vergleiche Drei-Säulen-Modell und Vorrangmodell.",
+     "Erläutere das Konzept der planetaren Belastungsgrenzen.",
+     "Unterscheide starke und schwache Nachhaltigkeit.",
+     "Beschreibe die Donut-Ökonomie.",
+     "Beurteile die Eignung der Modelle für Raumplanung."
+    ],
+    "test": [
+     "Wie viele planetare Grenzen gibt es?",
+     "Welche Grenzen gelten als überschritten?",
+     "Was ist der Rahmen im Vorrangmodell?",
+     "Was bildet die Decke im Donut-Modell?",
+     "Was erlaubt schwache Nachhaltigkeit?"
+    ],
+    "steps": [
+     "Beschreibe die Modelle.",
+     "Vergleiche ihre Annahmen.",
+     "Wende sie auf ein Beispiel an.",
+     "Beurteile ihre Aussagekraft."
+    ],
+    "answers": [
+     "neun",
+     "Klima und Biodiversität",
+     "die ökologischen Grenzen",
+     "die ökologische Decke",
+     "Ersatz von Naturkapital durch Sachkapital"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Raumkonflikt: Ausbau der A49",
+    "theory": "Für den Lückenschluss der Autobahn A49 zwischen Kassel und Gießen wurde der Dannenröder Wald teilweise gerodet. Befürworter verwiesen auf Entlastung der Ortsdurchfahrten, Erreichbarkeit und Wirtschaft Nordhessens; Gegner auf Klimaschutz, Trinkwasserschutz und alten Mischwald. 2020 räumte die Polizei ein Protestcamp. Der Konflikt zeigt die Spannung zwischen Planungsrecht und politischen Zielen.",
+    "sample": "Die Planung der A49 stammt aus den 1970er-Jahren; gebaut wurde der letzte Abschnitt erst nach 2020.",
+    "worked": "Lange Planungszeiträume führen dazu, dass Projekte auf veränderte Ziele wie Klimaschutz treffen. Das verschärft Konflikte.",
+    "exercises": [
+     "Beschreibe den Raumkonflikt um die A49.",
+     "Stelle die Argumente der Akteure gegenüber.",
+     "Erläutere die Rolle langer Planungszeiträume.",
+     "Analysiere den Konflikt mit dem Nachhaltigkeitsdreieck.",
+     "Beurteile das Projekt begründet."
+    ],
+    "test": [
+     "Welche Städte verbindet die A49?",
+     "Welcher Wald wurde gerodet?",
+     "Wann wurde das Protestcamp geräumt?",
+     "Nenne ein Argument der Befürworter.",
+     "Nenne ein Argument der Gegner."
+    ],
+    "steps": [
+     "Beschreibe das Projekt.",
+     "Analysiere die Akteure und Interessen.",
+     "Erkläre den Konfliktverlauf.",
+     "Beurteile das Projekt."
+    ],
+    "answers": [
+     "Kassel und Gießen",
+     "der Dannenröder Wald",
+     "2020",
+     "Entlastung der Ortsdurchfahrten",
+     "Klimaschutz"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Biodiversität und Flächennutzung",
+    "theory": "Die biologische Vielfalt nimmt weltweit dramatisch ab. Hauptursachen sind Landnutzungsänderungen, Übernutzung, Klimawandel, Verschmutzung und invasive Arten. In Deutschland sind Insektenbestände in Schutzgebieten stark zurückgegangen. Das Weltnaturabkommen von Montreal (2022) sieht vor, bis 2030 30 Prozent der Land- und Meeresflächen zu schützen.",
+    "sample": "Eine Langzeitstudie fand in deutschen Schutzgebieten einen Rückgang der Insektenbiomasse um über 75 Prozent in 27 Jahren.",
+    "worked": "Ursachen sind wahrscheinlich intensive Landwirtschaft im Umfeld, Pestizide und Lebensraumverlust. Schutzgebiete allein reichen nicht.",
+    "exercises": [
+     "Nenne die Hauptursachen des Biodiversitätsverlusts.",
+     "Erläutere die Ergebnisse der Insektenstudie.",
+     "Was sieht das Montreal-Abkommen vor?",
+     "Warum reichen Schutzgebiete allein nicht aus?",
+     "Beurteile Maßnahmen für mehr Biodiversität in der Agrarlandschaft."
+    ],
+    "test": [
+     "Wie stark ging die Insektenbiomasse zurück?",
+     "Wie viel Fläche soll bis 2030 geschützt werden?",
+     "Wann wurde das Abkommen geschlossen?",
+     "Was ist eine invasive Art?",
+     "Was ist die Hauptursache des Verlusts?"
+    ],
+    "steps": [
+     "Beschreibe den Verlust.",
+     "Analysiere Ursachen.",
+     "Erkläre politische Ziele.",
+     "Beurteile Maßnahmen."
+    ],
+    "answers": [
+     "um über 75 Prozent",
+     "30 Prozent",
+     "2022",
+     "eine eingeschleppte, sich stark ausbreitende Art",
+     "Landnutzungsänderungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Raumkonflikt: Flächenverbrauch und Wohnungsbau",
+    "theory": "Deutschland will den Flächenverbrauch für Siedlung und Verkehr auf unter 30 Hektar pro Tag senken. Zugleich fehlen in Ballungsräumen Wohnungen. Lösungen sind Nachverdichtung, Aufstockung, Umnutzung von Büros und Brachflächen sowie flächensparende Bauformen. Gegner der Nachverdichtung fürchten Verlust von Grün und Stadtklima.",
+    "sample": "In Frankfurt wird über einen neuen Stadtteil an der A5 diskutiert, der Wohnraum für Zehntausende schaffen, aber Ackerflächen versiegeln würde.",
+    "worked": "Der Konflikt zeigt den Zielkonflikt zwischen sozialer Wohnraumversorgung und ökologischem Flächenschutz.",
+    "exercises": [
+     "Nenne das Flächensparziel der Bundesregierung.",
+     "Erläutere Möglichkeiten der Innenentwicklung.",
+     "Analysiere den Konflikt um einen neuen Frankfurter Stadtteil.",
+     "Was spricht gegen starke Nachverdichtung?",
+     "Beurteile, wie Wohnraum und Flächenschutz vereinbar sind."
+    ],
+    "test": [
+     "Auf wie viel Hektar pro Tag soll der Verbrauch sinken?",
+     "Was ist Nachverdichtung?",
+     "Was ist Aufstockung?",
+     "Wo soll ein neuer Stadtteil in Frankfurt entstehen?",
+     "Welcher Zielkonflikt zeigt sich?"
+    ],
+    "steps": [
+     "Beschreibe das Problem.",
+     "Analysiere die Interessen.",
+     "Erkläre Lösungsansätze.",
+     "Beurteile den Zielkonflikt."
+    ],
+    "answers": [
+     "unter 30 Hektar",
+     "Bauen in bestehenden Siedlungsflächen",
+     "zusätzliche Stockwerke auf Gebäuden",
+     "an der A5",
+     "Wohnraum gegen Flächenschutz"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Tourismus als Entwicklungsfaktor",
+    "theory": "Tourismus kann Regionen wirtschaftlich stärken: Er schafft Arbeitsplätze, Einkommen und Infrastruktur, auch in peripheren Räumen. Multiplikatoreffekte entstehen, wenn Hotels lokale Produkte und Dienstleistungen nachfragen. Sickerverluste durch Importe und ausländische Eigentümer mindern den Nutzen. Abhängigkeit von Saison, Konjunktur und Krisen ist ein Risiko.",
+    "sample": "Während der Corona-Pandemie brach in tourismusabhängigen Ländern wie den Malediven die Wirtschaftsleistung massiv ein.",
+    "worked": "Die Krise zeigte die Verwundbarkeit einseitiger Abhängigkeit vom Tourismus.",
+    "exercises": [
+     "Erläutere Multiplikator- und Sickereffekte.",
+     "Nenne Chancen des Tourismus für periphere Räume.",
+     "Analysiere die Folgen der Pandemie für Tourismusländer.",
+     "Wie kann man Sickerverluste verringern?",
+     "Beurteile Tourismus als Entwicklungsstrategie."
+    ],
+    "test": [
+     "Was ist ein Multiplikatoreffekt?",
+     "Was sind Sickerverluste?",
+     "Welches Land war stark betroffen?",
+     "Nenne ein Risiko des Tourismus.",
+     "Was schafft Tourismus in peripheren Räumen?"
+    ],
+    "steps": [
+     "Beschreibe die wirtschaftlichen Effekte.",
+     "Analysiere Abflüsse und Risiken.",
+     "Erkläre ein Beispiel.",
+     "Beurteile die Strategie."
+    ],
+    "answers": [
+     "zusätzliche Nachfrage durch Folgeeffekte",
+     "Abflüsse von Einnahmen ins Ausland",
+     "die Malediven",
+     "Abhängigkeit von Krisen",
+     "Arbeitsplätze"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Regionalentwicklung im ländlichen Raum",
+    "theory": "Ländliche Räume entwickeln sich unterschiedlich. Strategien endogener Regionalentwicklung setzen auf eigene Potenziale: regionale Produkte, Tourismus, erneuerbare Energien, Vereine und Netzwerke. Das EU-Programm LEADER fördert lokale Aktionsgruppen, die Projekte von unten entwickeln. Digitalisierung und Coworking schaffen neue Möglichkeiten.",
+    "sample": "Im Biosphärenreservat Rhön vermarkten Betriebe regionale Produkte wie Rhönschaf und Apfelwein unter einer Dachmarke.",
+    "worked": "Das stärkt Wertschöpfung und Identität in der Region und verbindet Naturschutz mit Wirtschaft.",
+    "exercises": [
+     "Unterscheide endogene und exogene Regionalentwicklung.",
+     "Was ist LEADER?",
+     "Erläutere das Beispiel Rhön.",
+     "Welche Rolle spielt Digitalisierung für ländliche Räume?",
+     "Entwickle ein Konzept für eine ländliche Region in Hessen."
+    ],
+    "test": [
+     "Was ist endogene Entwicklung?",
+     "Was fördert LEADER?",
+     "Welche Produkte vermarktet die Rhön?",
+     "Was ist Coworking?",
+     "Was verbindet das Biosphärenreservat?"
+    ],
+    "steps": [
+     "Analysiere die Potenziale.",
+     "Danach: Erkläre Strategien.",
+     "Bewerte ein Beispiel.",
+     "Entwickle eigene Ideen."
+    ],
+    "answers": [
+     "Entwicklung aus eigenen Potenzialen",
+     "lokale Aktionsgruppen",
+     "Rhönschaf und Apfelwein",
+     "gemeinsam genutzte Arbeitsplätze",
+     "Naturschutz und Wirtschaft"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Q3: Europas Regionen im Umbruch",
+    "theory": "Europas Regionen stehen vor mehreren Transformationen: Dekarbonisierung, Digitalisierung, demographischer Wandel und geopolitische Verschiebungen. Kohleregionen wie die Lausitz oder Schlesien erhalten Mittel aus dem Fonds für einen gerechten Übergang. Gleichzeitig entstehen neue Industrien wie Batterie- und Halbleiterfabriken, oft gefördert durch Subventionen.",
+    "sample": "In der Lausitz sollen nach dem Kohleausstieg Forschungsinstitute, Bahnwerke und Behörden neue Arbeitsplätze schaffen.",
+    "worked": "Der Strukturwandel wird staatlich gesteuert und finanziert. Ob er gelingt, hängt von Fachkräften und Lebensqualität ab.",
+    "exercises": [
+     "Nenne vier Transformationen europäischer Regionen.",
+     "Was ist der Fonds für einen gerechten Übergang?",
+     "Analysiere den Strukturwandel in der Lausitz.",
+     "Vergleiche den Wandel in Lausitz und Ruhrgebiet.",
+     "Beurteile Subventionen für neue Industrien."
+    ],
+    "test": [
+     "Welche Region in Ostdeutschland verlässt die Kohle?",
+     "Was fördert der Just Transition Fund?",
+     "Welche Industrien werden neu angesiedelt?",
+     "Wovon hängt der Erfolg ab?",
+     "Nenne eine polnische Kohleregion."
+    ],
+    "steps": [
+     "Beschreibe die Transformationen.",
+     "Analysiere eine Region.",
+     "Erkläre politische Instrumente.",
+     "Beurteile Erfolgschancen."
+    ],
+    "answers": [
+     "die Lausitz",
+     "Kohleregionen im Wandel",
+     "Batterie- und Halbleiterfabriken",
+     "von Fachkräften und Lebensqualität",
+     "Schlesien"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Nachhaltiger Tourismus im Mittelgebirge",
+    "theory": "Mittelgebirge wie Rhön, Vogelsberg oder Taunus setzen auf naturnahen Tourismus: Wandern, Radfahren, Naturerlebnis und regionale Küche. Qualitätswege, ÖPNV-Anbindung und Besucherlenkung sollen Naturräume schützen. Der Klimawandel reduziert den Wintersport, eröffnet aber Chancen für Ganzjahresangebote.",
+    "sample": "Der Premiumwanderweg Hochrhöner verbindet Naturschutzgebiete und Gasthöfe mit regionalen Produkten.",
+    "worked": "Wanderer bringen Einkommen in kleine Orte, ohne große Infrastruktur zu benötigen. Das ist ein Beispiel für sanften Tourismus.",
+    "exercises": [
+     "Beschreibe Merkmale naturnahen Tourismus.",
+     "Erläutere Besucherlenkung in Schutzgebieten.",
+     "Analysiere den Hochrhöner als Angebot.",
+     "Wie verändert der Klimawandel den Mittelgebirgstourismus?",
+     "Beurteile Chancen des sanften Tourismus für Hessen."
+    ],
+    "test": [
+     "Wie heißt der Premiumwanderweg in der Rhön?",
+     "Was ist Besucherlenkung?",
+     "Was verliert durch den Klimawandel an Bedeutung?",
+     "Was benötigt sanfter Tourismus kaum?",
+     "Nenne ein hessisches Mittelgebirge."
+    ],
+    "steps": [
+     "Beschreibe das Angebot.",
+     "Analysiere Wirkungen.",
+     "Erkläre Anpassungen.",
+     "Zum Schluss: Beurteile Chancen."
+    ],
+    "answers": [
+     "der Hochrhöner",
+     "Steuerung von Besucherströmen",
+     "der Wintersport",
+     "große Infrastruktur",
+     "der Vogelsberg"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Hochwasserrisiko: das Ahrtal 2021",
+    "theory": "Im Juli 2021 führte ein stationäres Tief zu extremen Niederschlägen in Westdeutschland. Im engen Ahrtal stieg der Pegel auf über sieben Meter, über 130 Menschen starben. Ursachen waren extreme Regenmengen, Relief, Bebauung in Überschwemmungsgebieten und Mängel in der Warnkette. Der Wiederaufbau stellt die Frage nach Rückzug aus Gefahrenzonen.",
+    "sample": "Studien zeigen, dass der Klimawandel solche Starkregen in der Region wahrscheinlicher gemacht hat.",
+    "worked": "Attributionsforschung verbindet einzelne Ereignisse mit dem Klimawandel. Daraus folgen Anforderungen an Planung und Vorsorge.",
+    "exercises": [
+     "Beschreibe den Ablauf der Flut im Ahrtal.",
+     "Erläutere natürliche und menschliche Ursachen.",
+     "Analysiere die Schwächen der Warnkette.",
+     "Was ist Attributionsforschung?",
+     "Beurteile Wiederaufbau und Rückzug als Strategien."
+    ],
+    "test": [
+     "Wann ereignete sich die Flut?",
+     "Wie hoch stieg der Pegel an der Ahr?",
+     "Welche Wetterlage verursachte den Regen?",
+     "Was untersucht Attributionsforschung?",
+     "Was ist eine Strategie des Rückzugs?"
+    ],
+    "steps": [
+     "Beschreibe das Ereignis.",
+     "Analysiere Ursachen.",
+     "Erkläre Versäumnisse.",
+     "Beurteile Strategien."
+    ],
+    "answers": [
+     "im Juli 2021",
+     "über sieben Meter",
+     "ein stationäres Tief",
+     "den Einfluss des Klimawandels auf Ereignisse",
+     "kein Wiederaufbau in Gefahrenzonen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Dürre und Wasserstress in Mitteleuropa",
+    "theory": "Seit 2018 erlebte Deutschland mehrere Dürrejahre. Folgen waren Ernteausfälle, Waldschäden, Niedrigwasser im Rhein mit Einschränkungen der Schifffahrt und sinkende Grundwasserstände. Das Hessische Ried, wichtig für die Trinkwasserversorgung Frankfurts, wird mit aufbereitetem Rheinwasser künstlich infiltriert. Wasserkonkurrenz zwischen Landwirtschaft, Industrie und Haushalten nimmt zu.",
+    "sample": "Bei Niedrigwasser am Pegel Kaub können Binnenschiffe nur noch einen Teil ihrer Ladung transportieren.",
+    "worked": "Transportkosten steigen, Industrie am Rhein bekommt Rohstoffe verzögert. Dürre wirkt so bis in die Wirtschaft.",
+    "exercises": [
+     "Beschreibe Folgen der Dürrejahre seit 2018.",
+     "Erkläre die Bedeutung des Pegels Kaub.",
+     "Erläutere die Grundwasseranreicherung im Hessischen Ried.",
+     "Analysiere Konkurrenz um Wasser.",
+     "Beurteile Maßnahmen zur Anpassung an Dürre."
+    ],
+    "test": [
+     "Welcher Pegel ist für die Rheinschifffahrt wichtig?",
+     "Was wird im Hessischen Ried infiltriert?",
+     "Seit wann gibt es gehäuft Dürrejahre?",
+     "Wer konkurriert um Wasser?",
+     "Was passiert bei Niedrigwasser mit Transportkosten?"
+    ],
+    "steps": [
+     "Beschreibe die Dürrefolgen.",
+     "Analysiere betroffene Sektoren.",
+     "Erkläre Anpassungsmaßnahmen.",
+     "Beurteile ihre Wirksamkeit."
+    ],
+    "answers": [
+     "Kaub",
+     "aufbereitetes Rheinwasser",
+     "seit 2018",
+     "Landwirtschaft, Industrie und Haushalte",
+     "sie steigen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Vulkanische und seismische Risiken: Neapel",
+    "theory": "Rund um den Vesuv leben über 600 000 Menschen in der roten Zone, in den Phlegräischen Feldern weitere Hunderttausende. Bodenhebungen und Erdbeben (Bradyseismos) nehmen dort zu. Evakuierungspläne sehen vor, die Bevölkerung innerhalb von 72 Stunden zu verlegen. Fruchtbare Böden, Tourismus und gewachsene Siedlungen erklären, warum Menschen bleiben.",
+    "sample": "In Pozzuoli hob sich der Boden seit 2005 um über einen Meter.",
+    "worked": "Die Hebung zeigt Druck im Untergrund. Ob ein Ausbruch folgt, ist ungewiss; die Unsicherheit erschwert Vorsorge.",
+    "exercises": [
+     "Beschreibe die Gefährdung im Raum Neapel.",
+     "Was ist Bradyseismos?",
+     "Erläutere den Evakuierungsplan für den Vesuv.",
+     "Warum leben Menschen trotz Risiko am Vulkan?",
+     "Beurteile das Risikomanagement in Neapel."
+    ],
+    "test": [
+     "Wie viele Menschen leben in der roten Zone?",
+     "Wie heißt das Vulkanfeld westlich von Neapel?",
+     "In welcher Zeit soll evakuiert werden?",
+     "Um wie viel hob sich Pozzuoli?",
+     "Was ist die rote Zone?"
+    ],
+    "steps": [
+     "Beschreibe die Gefahren.",
+     "Analysiere Exposition und Verwundbarkeit.",
+     "Erkläre Vorsorgemaßnahmen.",
+     "Beurteile das Management."
+    ],
+    "answers": [
+     "über 600 000",
+     "die Phlegräischen Felder",
+     "in 72 Stunden",
+     "um über einen Meter",
+     "das am stärksten gefährdete Gebiet"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Resilienz von Städten",
+    "theory": "Resiliente Städte können Schocks wie Hitze, Hochwasser, Pandemien oder Stromausfälle abfedern und sich anpassen. Konzepte sind die Schwammstadt, die Regenwasser speichert, kritische Infrastruktur mit Redundanz, Nachbarschaftsnetzwerke und Frühwarnsysteme. Resilienz ist nicht nur technisch, sondern auch sozial: Benachteiligte Gruppen sind oft stärker betroffen.",
+    "sample": "Kopenhagen baut nach einem Starkregen 2011 Parks und Straßen, die Wasser gezielt aufnehmen und ableiten.",
+    "worked": "Die Stadt setzt auf grüne und blaue Infrastruktur statt nur auf größere Kanäle. Das ist ein Beispiel für die Schwammstadt.",
+    "exercises": [
+     "Definiere urbane Resilienz.",
+     "Erläutere das Konzept der Schwammstadt.",
+     "Analysiere den Wolkenbruchplan Kopenhagens.",
+     "Warum ist Resilienz auch eine soziale Frage?",
+     "Entwickle Maßnahmen für eine resiliente Schule."
+    ],
+    "test": [
+     "Was ist eine Schwammstadt?",
+     "Welche Stadt ist ein Beispiel?",
+     "Wann gab es dort den Starkregen?",
+     "Was bedeutet Redundanz?",
+     "Wer ist oft stärker betroffen?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Danach: Erkläre Konzepte.",
+     "Analysiere ein Beispiel.",
+     "Beurteile soziale Aspekte."
+    ],
+    "answers": [
+     "eine Stadt, die Regenwasser speichert",
+     "Kopenhagen",
+     "2011",
+     "Vorhandensein von Reserven",
+     "benachteiligte Gruppen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Hitze als Gesundheitsrisiko",
+    "theory": "Hitzewellen sind in Europa das tödlichste Naturrisiko. Im Sommer 2022 starben in Europa Schätzungen zufolge über 60 000 Menschen hitzebedingt. Gefährdet sind ältere, kranke und sozial isolierte Menschen sowie Bewohner dicht bebauter Viertel. Hitzeaktionspläne umfassen Warnsysteme, kühle Räume, Trinkbrunnen und Begrünung.",
+    "sample": "Frankfurt hat einen Hitzeaktionsplan mit Hitzewarnungen, Trinkwasserbrunnen und Hinweisen für Pflegeheime.",
+    "worked": "Der Plan verbindet kurzfristige Maßnahmen bei Hitze mit langfristiger Stadtbegrünung.",
+    "exercises": [
+     "Warum sind Hitzewellen besonders tödlich?",
+     "Welche Gruppen sind besonders gefährdet?",
+     "Was enthält ein Hitzeaktionsplan?",
+     "Analysiere Frankfurts Maßnahmen.",
+     "Beurteile die soziale Dimension des Hitzerisikos."
+    ],
+    "test": [
+     "Wie viele Hitzetote gab es 2022 in Europa etwa?",
+     "Welche Gruppen sind gefährdet?",
+     "Was ist ein Hitzeaktionsplan?",
+     "Welche Stadt im Beispiel hat einen solchen Plan?",
+     "Was verringert Hitze langfristig?"
+    ],
+    "steps": [
+     "Beschreibe das Risiko.",
+     "Analysiere Verwundbarkeiten.",
+     "Danach: Erkläre Maßnahmen.",
+     "Beurteile soziale Aspekte."
+    ],
+    "answers": [
+     "über 60 000",
+     "ältere und kranke Menschen",
+     "ein Bündel von Schutzmaßnahmen bei Hitze",
+     "Frankfurt",
+     "Stadtbegrünung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Das Anthropozän",
+    "theory": "Mit dem Begriff Anthropozän wird diskutiert, ob der Mensch zum bestimmenden geologischen Faktor geworden ist. Belege sind veränderter CO₂-Gehalt, Plastik in Sedimenten, radioaktive Spuren der Atomtests, Artensterben und massive Veränderung von Landoberflächen. Die Internationale Union der Geowissenschaften lehnte 2024 eine formale Epoche ab; als Konzept bleibt der Begriff einflussreich.",
+    "sample": "Am Crawford Lake in Kanada zeigen Sedimentschichten ab etwa 1950 deutliche Spuren menschlicher Aktivität.",
+    "worked": "Der See wurde als möglicher Referenzort vorgeschlagen. Die Diskussion zeigt, wie stark der Mensch die Erde verändert hat.",
+    "exercises": [
+     "Erkläre den Begriff Anthropozän.",
+     "Nenne fünf Belege für den Einfluss des Menschen.",
+     "Warum wurde 1950 als Beginn vorgeschlagen?",
+     "Erläutere die Entscheidung von 2024.",
+     "Beurteile den Nutzen des Begriffs für die Geographie."
+    ],
+    "test": [
+     "Was bedeutet Anthropozän?",
+     "Welcher See wurde als Referenzort vorgeschlagen?",
+     "Welches Jahr galt als möglicher Beginn?",
+     "Was entschied die Geowissenschaft 2024?",
+     "Nenne einen Beleg in Sedimenten."
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Danach: Beschreibe Belege.",
+     "Erkläre die wissenschaftliche Debatte.",
+     "Beurteile die Bedeutung."
+    ],
+    "answers": [
+     "Zeitalter des Menschen",
+     "Crawford Lake",
+     "etwa 1950",
+     "sie lehnte eine formale Epoche ab",
+     "Plastik"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Plastik in den Ozeanen",
+    "theory": "Jedes Jahr gelangen Millionen Tonnen Plastik in die Meere, vor allem über Flüsse aus Ländern mit unzureichender Abfallwirtschaft. Meeresströmungen sammeln Plastik in Müllstrudeln wie dem Great Pacific Garbage Patch. Mikroplastik gelangt in Nahrungsketten. Lösungen sind Vermeidung, Abfallmanagement, Pfandsysteme und ein internationales Plastikabkommen.",
+    "sample": "Ein großer Teil des Plastiks im Meer stammt aus wenigen großen Flüssen in Asien und Afrika.",
+    "worked": "Investitionen in Müllsammlung entlang dieser Flüsse hätten große Wirkung. Exporte von Plastikmüll aus Europa verschärfen das Problem.",
+    "exercises": [
+     "Erkläre, wie Plastik in die Ozeane gelangt.",
+     "Was ist ein Müllstrudel?",
+     "Erläutere die Folgen von Mikroplastik.",
+     "Analysiere die Rolle von Plastikmüllexporten.",
+     "Beurteile Lösungsansätze auf verschiedenen Maßstabsebenen."
+    ],
+    "test": [
+     "Wie gelangt das meiste Plastik ins Meer?",
+     "Wie heißt der große Müllstrudel im Pazifik?",
+     "Was ist Mikroplastik?",
+     "Was verschärft Europas Problembeitrag?",
+     "Nenne eine Lösung."
+    ],
+    "steps": [
+     "Beschreibe die Wege des Plastiks.",
+     "Erkläre die Akkumulation.",
+     "Analysiere Verantwortlichkeiten.",
+     "Zum Schluss: Beurteile Lösungen."
+    ],
+    "answers": [
+     "über Flüsse",
+     "Great Pacific Garbage Patch",
+     "winzige Kunststoffteilchen",
+     "Exporte von Plastikmüll",
+     "Pfandsysteme"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Geoengineering und Negativemissionen",
+    "theory": "Um Klimaziele zu erreichen, wird diskutiert, CO₂ aus der Atmosphäre zu entfernen: durch Aufforstung, Moorwiedervernässung, Bioenergie mit CO₂-Abscheidung (BECCS) oder Direct Air Capture. Solar-Geoengineering würde Sonnenstrahlung reflektieren, ist aber hoch umstritten. Risiken sind Nebenwirkungen, Kosten und das Nachlassen der Bemühungen um Emissionsminderung.",
+    "sample": "In Island filtert eine Anlage CO₂ aus der Luft und speichert es mineralisiert im Basaltgestein.",
+    "worked": "Die Technik funktioniert, ist aber bisher teuer und klein. Sie kann Emissionsminderung nicht ersetzen, nur ergänzen.",
+    "exercises": [
+     "Was sind Negativemissionen?",
+     "Vergleiche natürliche und technische Verfahren.",
+     "Erkläre Direct Air Capture am Beispiel Island.",
+     "Warum ist Solar-Geoengineering umstritten?",
+     "Beurteile die Rolle von Negativemissionen in der Klimapolitik."
+    ],
+    "test": [
+     "Was entfernt Direct Air Capture?",
+     "Wo wird CO₂ in Basalt gespeichert?",
+     "Wofür steht BECCS?",
+     "Was würde Solar-Geoengineering tun?",
+     "Nenne ein natürliches Verfahren."
+    ],
+    "steps": [
+     "Beschreibe die Verfahren.",
+     "Vergleiche Potenziale und Kosten.",
+     "Danach: Erkläre Risiken.",
+     "Beurteile ihre Rolle."
+    ],
+    "answers": [
+     "CO₂ aus der Luft",
+     "in Island",
+     "Bioenergie mit CO₂-Abscheidung",
+     "Sonnenstrahlung reflektieren",
+     "die Moorwiedervernässung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Globale Gerechtigkeit und Klimamigration",
+    "theory": "Der Klimawandel verstärkt bestehende Ungleichheiten. Länder mit geringen Emissionen sind oft am stärksten betroffen. Klimabedingte Migration geschieht meist innerhalb von Ländern und kurzfristig, etwa nach Überschwemmungen; langfristig können Meeresspiegelanstieg und Dürre ganze Regionen unbewohnbar machen. Der Begriff Klimaflüchtling ist völkerrechtlich nicht anerkannt.",
+    "sample": "Australien bietet Bürgern Tuvalus seit 2024 ein besonderes Aufenthaltsrecht an.",
+    "worked": "Das Abkommen reagiert auf die Bedrohung durch den Meeresspiegelanstieg. Es ist ein frühes Beispiel für geregelte Klimamigration.",
+    "exercises": [
+     "Erläutere den Zusammenhang von Klimawandel und Ungerechtigkeit.",
+     "Beschreibe Formen klimabedingter Migration.",
+     "Warum ist der Begriff Klimaflüchtling umstritten?",
+     "Analysiere das Abkommen zwischen Australien und Tuvalu.",
+     "Beurteile Möglichkeiten internationaler Lösungen."
+    ],
+    "test": [
+     "Wo findet Klimamigration meist statt?",
+     "Ist der Begriff Klimaflüchtling völkerrechtlich anerkannt?",
+     "Welches Land bietet Tuvalus Bürgern Aufenthalt?",
+     "Seit wann gilt dieses Angebot?",
+     "Wer ist oft am stärksten betroffen?"
+    ],
+    "steps": [
+     "Beschreibe die Ungleichheit.",
+     "Analysiere Migrationsformen.",
+     "Erkläre rechtliche Probleme.",
+     "Beurteile Lösungsansätze."
+    ],
+    "answers": [
+     "innerhalb von Ländern",
+     "nein",
+     "Australien",
+     "seit 2024",
+     "Länder mit geringen Emissionen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Digitalisierung und Raum",
+    "theory": "Die Digitalisierung verändert Raumstrukturen: Onlinehandel lässt Innenstädte veröden und Logistikzentren wachsen, Homeoffice verändert Pendlerströme und Bürobedarf, Rechenzentren entstehen an Netzknoten. Gleichzeitig entstehen neue Disparitäten zwischen gut und schlecht angebundenen Räumen. Smart-City-Konzepte versprechen effizientere Städte, werfen aber Datenschutzfragen auf.",
+    "sample": "Nach der Pandemie arbeiten viele Beschäftigte in Frankfurt zwei bis drei Tage pro Woche von zu Hause.",
+    "worked": "Bürotürme stehen teilweise leer, während Wohnungen im Umland gefragt sind. Die Stadt prüft Umnutzungen von Büros zu Wohnungen.",
+    "exercises": [
+     "Beschreibe räumliche Folgen der Digitalisierung.",
+     "Erläutere den Wandel der Innenstädte durch Onlinehandel.",
+     "Analysiere die Folgen von Homeoffice für Frankfurt.",
+     "Was ist eine Smart City?",
+     "Beurteile Chancen und Risiken der Digitalisierung für ländliche Räume."
+    ],
+    "test": [
+     "Was lässt Innenstädte veröden?",
+     "Wie verändert Homeoffice den Bürobedarf?",
+     "Was verspricht eine Smart City?",
+     "Welche Frage werfen Smart Cities auf?",
+     "Wo entstehen Rechenzentren?"
+    ],
+    "steps": [
+     "Beschreibe die Veränderungen.",
+     "Analysiere räumliche Folgen.",
+     "Erkläre neue Disparitäten.",
+     "Zum Schluss: Beurteile Konzepte."
+    ],
+    "answers": [
+     "der Onlinehandel",
+     "er sinkt",
+     "effizientere Städte durch Vernetzung",
+     "Datenschutz",
+     "an Netzknoten"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Regionalanalyse: Subsahara-Afrika",
+    "theory": "Subsahara-Afrika ist sehr vielfältig: Wachstumsländer wie Kenia, Ruanda oder die Elfenbeinküste stehen neben fragilen Staaten im Sahel. Die Bevölkerung ist jung und wächst schnell; bis 2050 könnte sie sich verdoppeln. Chancen liegen in Digitalisierung, erneuerbaren Energien und Binnenhandel (Afrikanische Freihandelszone); Risiken in Konflikten, Verschuldung und Klimafolgen.",
+    "sample": "In Kenia wickelt das mobile Bezahlsystem M-Pesa einen großen Teil des Zahlungsverkehrs ab.",
+    "worked": "Ohne flächendeckende Bankfilialen sprang Kenia direkt zu digitalen Zahlungen. Man spricht von Leapfrogging.",
+    "exercises": [
+     "Beschreibe die Vielfalt Subsahara-Afrikas.",
+     "Erläutere Chancen der jungen Bevölkerung.",
+     "Was ist Leapfrogging?",
+     "Was ist die Afrikanische Freihandelszone?",
+     "Beurteile Entwicklungsperspektiven der Region."
+    ],
+    "test": [
+     "Was ist M-Pesa?",
+     "In welchem Land wurde es entwickelt?",
+     "Wie entwickelt sich die Bevölkerung bis 2050?",
+     "Was bedeutet Leapfrogging?",
+     "Nenne ein fragiles Gebiet."
+    ],
+    "steps": [
+     "Beschreibe die Region.",
+     "Analysiere Strukturen.",
+     "Erkläre Chancen und Risiken.",
+     "Beurteile Perspektiven."
+    ],
+    "answers": [
+     "ein mobiles Bezahlsystem",
+     "in Kenia",
+     "sie könnte sich verdoppeln",
+     "Überspringen von Entwicklungsstufen",
+     "der Sahel"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Regionalanalyse: China im Wandel",
+    "theory": "China hat sich zur Werkbank der Welt und zum Technologieführer in Bereichen wie Batterien, Solar und E-Autos entwickelt. Disparitäten zwischen Küste und Westen, Stadt und Land bleiben. Der Hukou-Status bindet soziale Rechte an den Herkunftsort und benachteiligt Wanderarbeiter. Die Bevölkerung schrumpft und altert; die Initiative Neue Seidenstraße erweitert Chinas globalen Einfluss.",
+    "sample": "China installiert jährlich mehr Solarleistung als der Rest der Welt zusammen.",
+    "worked": "Das senkt die Kosten weltweit, schafft aber auch Abhängigkeiten anderer Länder von chinesischen Herstellern.",
+    "exercises": [
+     "Beschreibe Chinas wirtschaftlichen Wandel.",
+     "Erkläre das Hukou-System.",
+     "Analysiere Disparitäten zwischen Küste und Westen.",
+     "Was ist die Neue Seidenstraße?",
+     "Beurteile Chinas Rolle in der Energiewende."
+    ],
+    "test": [
+     "Was regelt der Hukou-Status?",
+     "In welchen Technologien ist China führend?",
+     "Wie entwickelt sich Chinas Bevölkerung?",
+     "Was ist die Belt and Road Initiative?",
+     "Wer ist durch Hukou benachteiligt?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung.",
+     "Analysiere Disparitäten.",
+     "Erkläre politische Steuerung.",
+     "Beurteile globale Folgen."
+    ],
+    "answers": [
+     "soziale Rechte nach Herkunftsort",
+     "Batterien, Solar und E-Autos",
+     "sie schrumpft und altert",
+     "die Neue Seidenstraße",
+     "Wanderarbeiter"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Regionalanalyse: der Alpenraum",
+    "theory": "Die Alpen sind Lebens-, Wirtschafts-, Erholungs- und Transitraum für Millionen Menschen. Der Klimawandel wirkt hier doppelt so stark wie im globalen Mittel: Gletscher schwinden, Permafrost taut, Bergstürze nehmen zu. Die Alpenkonvention verpflichtet die Alpenstaaten zu nachhaltiger Entwicklung. Konflikte bestehen zwischen Tourismus, Verkehr, Energie und Naturschutz.",
+    "sample": "Im Jahr 2023 wurde das Dorf Brienz in Graubünden wegen eines drohenden Bergsturzes evakuiert.",
+    "worked": "Tauender Permafrost und Niederschläge destabilisieren Hänge. Siedlungen müssen überwacht oder sogar aufgegeben werden.",
+    "exercises": [
+     "Beschreibe die Funktionen des Alpenraums.",
+     "Erläutere Folgen des Klimawandels in den Alpen.",
+     "Was regelt die Alpenkonvention?",
+     "Analysiere das Beispiel Brienz.",
+     "Beurteile die Zukunft des Wintertourismus."
+    ],
+    "test": [
+     "Wie stark wirkt der Klimawandel in den Alpen?",
+     "Welches Dorf wurde 2023 evakuiert?",
+     "Wozu verpflichtet die Alpenkonvention die Staaten?",
+     "Was destabilisiert Hänge?",
+     "Nenne einen Nutzungskonflikt."
+    ],
+    "steps": [
+     "Beschreibe die Region.",
+     "Analysiere Veränderungen.",
+     "Danach: Erkläre Risiken.",
+     "Beurteile Strategien."
+    ],
+    "answers": [
+     "etwa doppelt so stark",
+     "Brienz",
+     "nachhaltige Entwicklung der Alpen",
+     "tauender Permafrost",
+     "Tourismus gegen Naturschutz"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Materialgestützte Abituraufgaben",
+    "theory": "Abituraufgaben in Erdkunde bestehen aus einem Thema, drei bis vier Teilaufgaben in steigenden Anforderungsbereichen und einem Materialapparat aus Karten, Diagrammen, Tabellen und Texten. Erfolg verlangt Operatorenkenntnis, Zeitmanagement, Materialverknüpfung und Fachsprache. Atlaskarten ergänzen die Materialien und müssen gezielt genutzt werden.",
+    "sample": "Teilaufgabe 1: Lokalisieren Sie den Raum und beschreiben Sie seine naturräumliche Ausstattung. Teilaufgabe 3: Beurteilen Sie die Entwicklungsperspektiven.",
+    "worked": "Die erste Aufgabe verlangt Reproduktion, die dritte ein Urteil. Die Bearbeitung sollte die Gewichtung der Punkte berücksichtigen.",
+    "exercises": [
+     "Analysiere den Aufbau einer Abituraufgabe.",
+     "Plane die Zeit für eine fünfstündige Klausur.",
+     "Verknüpfe drei Materialien in einer Antwort.",
+     "Formuliere eine Lokalisierung mit Atlas.",
+     "Übe eine Beurteilung mit Kriterien."
+    ],
+    "test": [
+     "Wie viele Teilaufgaben hat eine Abituraufgabe meist?",
+     "Was verlangt Lokalisieren?",
+     "Was ergänzt die Materialien?",
+     "Was steigt über die Teilaufgaben?",
+     "Was verlangt die letzte Aufgabe oft?"
+    ],
+    "steps": [
+     "Lies Thema und Teilaufgaben.",
+     "Sichte die Materialien.",
+     "Plane Gliederung und Zeit.",
+     "Schreibe materialgestützt."
+    ],
+    "answers": [
+     "drei bis vier",
+     "Lagebeschreibung im Raum",
+     "der Atlas",
+     "der Anforderungsbereich",
+     "ein Urteil"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "GIS-Projekt: räumliche Analyse",
+    "theory": "In einem GIS-Projekt bearbeitet man eine räumliche Fragestellung mit digitalen Daten: Daten beschaffen (z. B. Geoportal Hessen, OpenStreetMap, Statistikämter), aufbereiten, in Layern kombinieren, analysieren (Puffer, Überlagerung, Dichte) und als Karte visualisieren. Die Methodik muss dokumentiert und kritisch reflektiert werden.",
+    "sample": "Frage: Wie viele Einwohner Frankfurts wohnen weiter als 500 m von einer Haltestelle entfernt?",
+    "worked": "Mit Pufferzonen um Haltestellen und Einwohnerdaten lässt sich die Frage beantworten. Das Ergebnis kann Planungen begründen.",
+    "exercises": [
+     "Formuliere eine Fragestellung für ein GIS-Projekt.",
+     "Beschaffe passende offene Geodaten.",
+     "Erkläre die Analyse mit Pufferzonen.",
+     "Erstelle eine Karte mit Legende und Maßstab.",
+     "Reflektiere Grenzen der Datengrundlage."
+    ],
+    "test": [
+     "Was ist eine Pufferzone?",
+     "Nenne eine offene Datenquelle.",
+     "Was gehört auf jede Karte?",
+     "Warum dokumentiert man die Methodik?",
+     "Was ist eine Überlagerung?"
+    ],
+    "steps": [
+     "Formuliere die Frage.",
+     "Beschaffe und bereite Daten auf.",
+     "Analysiere mit GIS-Werkzeugen.",
+     "Visualisiere und reflektiere."
+    ],
+    "answers": [
+     "ein Bereich in festem Abstand um ein Objekt",
+     "OpenStreetMap",
+     "Legende und Maßstab",
+     "für Nachvollziehbarkeit",
+     "Kombination mehrerer Datenebenen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Bilanz: Erdkunde für Leben und Studium",
+    "theory": "Erdkunde vermittelt räumliche Orientierung, Systemdenken und Urteilsfähigkeit in Mensch-Umwelt-Fragen. Diese Kompetenzen sind gefragt in Studiengängen wie Geographie, Umweltwissenschaften, Stadtplanung, Geoinformatik und Lehramt sowie in Berufen in Planung, Klimaanpassung, Entwicklungszusammenarbeit oder Tourismus. Geographisches Denken hilft, Nachrichten und Entscheidungen einzuordnen.",
+    "sample": "Eine Stadtplanerin nutzt Kenntnisse zu Stadtklima, Bevölkerung, Verkehr und Recht, um einen neuen Stadtteil zu planen.",
+    "worked": "Das zeigt, wie Physische und Humangeographie in der Praxis zusammenwirken.",
+    "exercises": [
+     "Nenne fünf Kompetenzen, die Erdkunde vermittelt.",
+     "Recherchiere Studiengänge mit geographischem Bezug.",
+     "Beschreibe ein Berufsfeld für Geographen.",
+     "Wende geographisches Denken auf eine aktuelle Nachricht an.",
+     "Reflektiere, welches Thema der Oberstufe dich am meisten geprägt hat."
+    ],
+    "test": [
+     "Nenne einen Studiengang mit Geographiebezug.",
+     "Welche Kompetenz ist zentral?",
+     "Was verbindet die Stadtplanung?",
+     "In welchen Berufen arbeiten Geographen?",
+     "Was hilft geographisches Denken einzuordnen?"
+    ],
+    "steps": [
+     "Sammle erworbene Kompetenzen.",
+     "Ordne Berufsfelder zu.",
+     "Wende Wissen auf Beispiele an.",
+     "Reflektiere deinen Lernweg."
+    ],
+    "answers": [
+     "Geoinformatik",
+     "Systemdenken",
+     "Physische und Humangeographie",
+     "in Planung und Klimaanpassung",
+     "Nachrichten und Entscheidungen"
+    ]
+   }
+  }
+ }
+}

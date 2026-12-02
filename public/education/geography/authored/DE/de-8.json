@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "8",
+ "version": "3af4f27b8d30029f5522c6baf0ddc1b41a77cdcc753cc5640ce6804324cc8d32",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Erdkunde Gymnasium (G9, Sekundarstufe I), Jahrgangsstufe 7/8: Europa – Naturräume, Staatenwelt und Europäische Union, Wirtschaftsräume und Disparitäten, Migration, Tourismus und Klimawandel in Europa; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Klasse 8",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Naturräume Europas",
+   "keys": [
+    "eu-year-de-lower-8-l01",
+    "eu-year-de-lower-8-l02",
+    "eu-year-de-lower-8-l03",
+    "eu-year-de-lower-8-l04",
+    "eu-year-de-lower-8-l05",
+    "eu-year-de-lower-8-l06"
+   ]
+  },
+  {
+   "title": "Staatenwelt und Europäische Union",
+   "keys": [
+    "eu-year-de-lower-8-l07",
+    "eu-year-de-lower-8-l08",
+    "eu-year-de-lower-8-l09",
+    "eu-year-de-lower-8-l10"
+   ]
+  },
+  {
+   "title": "Wirtschaftsräume und Disparitäten",
+   "keys": [
+    "eu-year-de-lower-8-l11",
+    "eu-year-de-lower-8-l12",
+    "eu-year-de-lower-8-l13",
+    "eu-year-de-lower-8-l14",
+    "eu-year-de-lower-8-l15"
+   ]
+  },
+  {
+   "title": "Menschen in Bewegung",
+   "keys": [
+    "eu-year-de-lower-8-l16",
+    "eu-year-de-lower-8-l17",
+    "eu-year-de-lower-8-l18",
+    "eu-year-de-lower-8-l19"
+   ]
+  },
+  {
+   "title": "Klimawandel und Umwelt in Europa",
+   "keys": [
+    "eu-year-de-lower-8-l20",
+    "eu-year-de-lower-8-l21",
+    "eu-year-de-lower-8-l22",
+    "eu-year-de-lower-8-l23",
+    "eu-year-de-lower-8-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-8-l01": {
+   "de": {
+    "title": "Europa im Überblick: Lage und Grenzen",
+    "theory": "Europa ist der westliche Teil der Landmasse Eurasien. Es grenzt im Norden an das Nordpolarmeer, im Westen an den Atlantik, im Süden an das Mittelmeer; im Osten bilden Uralgebirge, Uralfluss, Kaspisches Meer und Kaukasus die übliche Grenze. Mit rund 10 Millionen km² ist Europa der zweitkleinste Kontinent, aber dicht besiedelt.",
+    "sample": "Von Lissabon bis zum Ural sind es rund 5000 km, vom Nordkap bis Sizilien rund 4000 km.",
+    "worked": "Trotz seiner geringen Fläche reicht Europa von der subpolaren bis zur subtropischen Zone. Das erklärt die große natürliche Vielfalt.",
+    "exercises": [
+     "Beschreibe die Grenzen Europas in allen Himmelsrichtungen.",
+     "Warum ist die Ostgrenze Europas eine vereinbarte Grenze?",
+     "Miss die West-Ost- und Nord-Süd-Ausdehnung Europas im Atlas.",
+     "Nenne die Meere und Ozeane rund um Europa.",
+     "Vergleiche die Fläche Europas mit anderen Kontinenten."
+    ],
+    "test": [
+     "Welches Gebirge bildet die Ostgrenze?",
+     "Welches Meer liegt im Süden?",
+     "Wie groß ist Europa etwa?",
+     "Der wievielt kleinste Kontinent ist Europa?",
+     "Zu welcher Landmasse gehört Europa?"
+    ],
+    "steps": [
+     "Suche die Grenzlinien im Atlas.",
+     "Benenne Meere, Flüsse und Gebirge an den Grenzen.",
+     "Miss die Ausdehnung mit der Maßstabsleiste.",
+     "Erkläre die Folgen der großen Nord-Süd-Ausdehnung."
+    ],
+    "answers": [
+     "der Ural",
+     "das Mittelmeer",
+     "rund 10 Millionen km²",
+     "der zweitkleinste",
+     "Eurasien"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l02": {
+   "de": {
+    "title": "Großlandschaften und Gebirge Europas",
+    "theory": "Europa gliedert sich in Hochgebirge (Alpen, Pyrenäen, Karpaten, Skanden), Mittelgebirge, Tiefländer (Osteuropäisches Tiefland, Norddeutsches Tiefland) und Halbinseln (Iberische, Apenninen-, Balkan-, Skandinavische Halbinsel). Der höchste Berg der Alpen ist der Montblanc mit 4806 m. Viele Inseln wie Großbritannien und Island gehören dazu.",
+    "sample": "Das Osteuropäische Tiefland ist so flach, dass Flüsse wie die Wolga nur sehr wenig Gefälle haben.",
+    "worked": "Die Wolga fließt über 3500 km fast ohne Höhenunterschied ins Kaspische Meer. Das zeigt die Weite der Tiefländer im Osten.",
+    "exercises": [
+     "Nenne fünf Hochgebirge Europas.",
+     "Ordne die großen Halbinseln Europas zu.",
+     "Wie hoch ist der Montblanc?",
+     "Beschreibe ein Profil von den Alpen bis zur Ostsee.",
+     "Welche Inseln gehören zu Europa?"
+    ],
+    "test": [
+     "Wie heißt der höchste Berg der Alpen?",
+     "Welche Halbinsel gehört zu Spanien und Portugal?",
+     "Welches Gebirge liegt zwischen Frankreich und Spanien?",
+     "Welcher Strom fließt ins Kaspische Meer?",
+     "Nenne ein großes Tiefland Europas."
+    ],
+    "steps": [
+     "Suche die Großlandschaften auf der Karte.",
+     "Ordne Gebirge und Tiefländer zu.",
+     "Benenne Halbinseln und Inseln.",
+     "Beschreibe die Gliederung von Nord nach Süd."
+    ],
+    "answers": [
+     "der Montblanc",
+     "die Iberische Halbinsel",
+     "die Pyrenäen",
+     "die Wolga",
+     "das Osteuropäische Tiefland"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l03": {
+   "de": {
+    "title": "Klima in Europa: vom Atlantik nach Osten",
+    "theory": "Der Golfstrom bzw. Nordatlantikstrom bringt warmes Wasser an Europas Westküsten; Westwinde tragen feuchte, milde Luft ins Land. Darum ist das Klima im Westen maritim: milde Winter, kühle Sommer, Regen zu allen Jahreszeiten. Nach Osten wird es kontinentaler mit kalten Wintern und heißen Sommern. Im Süden herrscht Mittelmeerklima.",
+    "sample": "Bergen in Norwegen und Jakutsk in Sibirien liegen auf ähnlicher Breite. In Bergen liegt das Januarmittel um 0 °C, in Jakutsk unter −35 °C.",
+    "worked": "Der Unterschied ergibt sich aus der Lage am Meer und dem Golfstrom. Breitenlage allein erklärt das Klima nicht.",
+    "exercises": [
+     "Erkläre die Wirkung des Golfstroms auf Europa.",
+     "Vergleiche maritimes und kontinentales Klima mit Klimadiagrammen.",
+     "Beschreibe das Mittelmeerklima.",
+     "Warum ist es in Bergen im Winter milder als in Jakutsk?",
+     "Ordne fünf europäische Städte Klimatypen zu."
+    ],
+    "test": [
+     "Welche Meeresströmung erwärmt Westeuropa?",
+     "Aus welcher Richtung wehen die vorherrschenden Winde?",
+     "Wie sind Winter im kontinentalen Klima?",
+     "Wo herrscht Mittelmeerklima?",
+     "Wie warm ist es in Bergen im Januar etwa?"
+    ],
+    "steps": [
+     "Beschreibe die Lage am Atlantik.",
+     "Erkläre Golfstrom und Westwinde.",
+     "Vergleiche Klimadiagramme von West nach Ost.",
+     "Begründe die Klimaunterschiede."
+    ],
+    "answers": [
+     "der Golfstrom",
+     "aus Westen",
+     "kalt",
+     "im Süden Europas",
+     "um 0 °C"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l04": {
+   "de": {
+    "title": "Das Mittelmeerklima und seine Nutzung",
+    "theory": "Im Mittelmeerraum sind die Sommer heiß und trocken, die Winter mild und feucht. Typische Pflanzen wie Olivenbaum, Korkeiche und Zitrusfrüchte sind an die Sommertrockenheit angepasst. Für Gemüse und Obst wird bewässert, etwa in Südspanien. Wasserknappheit und Waldbrände sind wachsende Probleme.",
+    "sample": "In Almería in Südspanien stehen auf über 300 km² Gewächshäuser aus Plastik.",
+    "worked": "Dort wird mit Grundwasser Gemüse für ganz Europa angebaut. Das senkt den Grundwasserspiegel und belastet die Umwelt.",
+    "exercises": [
+     "Beschreibe das Mittelmeerklima mit einem Klimadiagramm.",
+     "Wie sind Pflanzen an die Sommertrockenheit angepasst?",
+     "Erkläre den Gemüseanbau in Almería.",
+     "Welche Folgen hat die Bewässerung?",
+     "Warum nehmen Waldbrände im Mittelmeerraum zu?"
+    ],
+    "test": [
+     "Wie sind die Sommer im Mittelmeerraum?",
+     "Nenne eine typische Pflanze.",
+     "Wo liegt Almería?",
+     "Woher stammt das Wasser für die Gewächshäuser?",
+     "Welches Problem nimmt zu?"
+    ],
+    "steps": [
+     "Beschreibe das Klima im Jahreslauf.",
+     "Nenne angepasste Pflanzen.",
+     "Erkläre die Bewässerungslandwirtschaft.",
+     "Beurteile die Folgen für die Umwelt."
+    ],
+    "answers": [
+     "heiß und trocken",
+     "der Olivenbaum",
+     "in Südspanien",
+     "aus dem Grundwasser",
+     "Wasserknappheit"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l05": {
+   "de": {
+    "title": "Nordeuropa: Fjorde und Eis",
+    "theory": "Skandinavien wurde in den Eiszeiten von mächtigen Gletschern geformt. Sie schürften tiefe Täler aus, die nach dem Abschmelzen vom Meer überflutet wurden: die Fjorde Norwegens. In Finnland und Schweden hinterließ das Eis Tausende Seen. Das Land hebt sich bis heute, weil die Eislast fehlt.",
+    "sample": "Der Sognefjord in Norwegen reicht über 200 km ins Land und ist über 1300 m tief.",
+    "worked": "So tief konnte nur ein Gletscher das Tal ausschürfen. Heute ist der Fjord ein Anziehungspunkt für Kreuzfahrten.",
+    "exercises": [
+     "Erkläre die Entstehung eines Fjords.",
+     "Warum hat Finnland so viele Seen?",
+     "Warum hebt sich Skandinavien?",
+     "Zeichne ein Querprofil durch einen Fjord.",
+     "Welche wirtschaftliche Nutzung haben Fjorde heute?"
+    ],
+    "test": [
+     "Wie entstanden Fjorde?",
+     "Welches Land hat viele Fjorde?",
+     "Wie lang ist der Sognefjord etwa?",
+     "Warum hebt sich das Land?",
+     "Welches Land wird Land der tausend Seen genannt?"
+    ],
+    "steps": [
+     "Beschreibe die Wirkung der Gletscher.",
+     "Erkläre das Überfluten der Täler.",
+     "Nenne weitere eiszeitliche Formen.",
+     "Beurteile die heutige Nutzung."
+    ],
+    "answers": [
+     "durch Gletscher und Überflutung",
+     "Norwegen",
+     "über 200 km",
+     "weil die Eislast fehlt",
+     "Finnland"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l06": {
+   "de": {
+    "title": "Die europäische Stadt",
+    "theory": "Viele europäische Städte haben eine lange Geschichte: einen Altstadtkern mit Marktplatz, Kirche und Rathaus, oft mit Resten einer Stadtmauer. Im 19. Jahrhundert wuchsen sie mit der Industrialisierung, im 20. Jahrhundert entstanden Großwohnsiedlungen und Vororte. Heute prägen Fußgängerzonen, ÖPNV und Grünflächen das Bild.",
+    "sample": "Die Frankfurter Altstadt wurde im Krieg zerstört und zwischen Dom und Römer teilweise rekonstruiert.",
+    "worked": "Das zeigt, wie wichtig der historische Kern für die Identität einer europäischen Stadt ist.",
+    "exercises": [
+     "Beschreibe typische Merkmale einer europäischen Stadt.",
+     "Erkläre das Wachstum der Städte seit dem 19. Jahrhundert.",
+     "Vergleiche eine europäische mit einer nordamerikanischen Stadt.",
+     "Warum wurde die Frankfurter Altstadt rekonstruiert?",
+     "Zeichne ein Modell einer europäischen Stadt."
+    ],
+    "test": [
+     "Was liegt im Zentrum einer europäischen Altstadt?",
+     "Wodurch wuchsen Städte im 19. Jahrhundert?",
+     "Was entstand im 20. Jahrhundert am Stadtrand?",
+     "Welche Gebäude liegen in Frankfurt zwischen Dom und Römer?",
+     "Was prägt Innenstädte heute?"
+    ],
+    "steps": [
+     "Beschreibe den historischen Kern.",
+     "Erkläre die Wachstumsphasen.",
+     "Vergleiche mit anderen Stadttypen.",
+     "Beurteile die heutige Stadtentwicklung."
+    ],
+    "answers": [
+     "Marktplatz, Kirche und Rathaus",
+     "durch die Industrialisierung",
+     "Großwohnsiedlungen und Vororte",
+     "die rekonstruierte Altstadt",
+     "Fußgängerzonen und ÖPNV"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l07": {
+   "de": {
+    "title": "Staaten und Hauptstädte Europas",
+    "theory": "In Europa gibt es rund 45 Staaten, von großen Flächenstaaten wie Russland, Frankreich und der Ukraine bis zu Kleinstaaten wie Monaco, San Marino oder Liechtenstein. Viele Grenzen entstanden durch Kriege und Verträge. Man gliedert Europa in Nord-, West-, Mittel-, Süd-, Südost- und Osteuropa.",
+    "sample": "Liechtenstein ist nur 160 km² groß und liegt zwischen der Schweiz und Österreich.",
+    "worked": "Kleinstaaten zeigen, wie vielfältig die historische Entwicklung Europas ist. Liechtenstein ist trotz seiner Größe wirtschaftlich stark.",
+    "exercises": [
+     "Nenne zu zehn europäischen Staaten die Hauptstadt.",
+     "Ordne Staaten den Teilräumen Europas zu.",
+     "Nenne fünf Kleinstaaten Europas.",
+     "Zeichne eine Umrisskarte mit den Nachbarländern Deutschlands.",
+     "Warum entstanden viele Grenzen durch Kriege?"
+    ],
+    "test": [
+     "Wie viele Staaten gibt es in Europa etwa?",
+     "Wie heißt die Hauptstadt Polens?",
+     "Zwischen welchen Ländern liegt Liechtenstein?",
+     "Zu welchem Teilraum gehört Griechenland?",
+     "Welches ist der flächengrößte Staat Europas?"
+    ],
+    "steps": [
+     "Suche Staaten auf der politischen Karte.",
+     "Ordne die Hauptstädte zu.",
+     "Gliedere Europa in Teilräume.",
+     "Beschreibe die Lage einzelner Staaten."
+    ],
+    "answers": [
+     "rund 45",
+     "Warschau",
+     "zwischen der Schweiz und Österreich",
+     "zu Südosteuropa",
+     "Russland"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l08": {
+   "de": {
+    "title": "Die Europäische Union",
+    "theory": "Die Europäische Union (EU) ist ein Zusammenschluss von 27 Staaten. Sie entstand aus der 1957 gegründeten Europäischen Wirtschaftsgemeinschaft. Wichtige Institutionen sind das Europäische Parlament, der Rat und die Kommission. Der Binnenmarkt erlaubt freien Verkehr von Waren, Dienstleistungen, Kapital und Personen; 20 Staaten haben den Euro.",
+    "sample": "Wer in Frankfurt lebt, kann ohne Arbeitserlaubnis in Lyon oder Krakau arbeiten.",
+    "worked": "Das ermöglicht die Freizügigkeit im Binnenmarkt. Sie gehört zu den spürbarsten Vorteilen der EU im Alltag.",
+    "exercises": [
+     "Nenne die vier Freiheiten des Binnenmarkts.",
+     "Beschreibe die wichtigsten Institutionen der EU.",
+     "Wann wurde die EWG gegründet?",
+     "Nenne Vorteile der EU für Jugendliche.",
+     "Welche Staaten haben den Euro nicht eingeführt?"
+    ],
+    "test": [
+     "Wie viele Mitgliedstaaten hat die EU?",
+     "Aus welcher Gemeinschaft ging die EU hervor?",
+     "Welche Institution wird von den Bürgern gewählt?",
+     "Wie viele Staaten haben den Euro?",
+     "Was bedeutet Freizügigkeit?"
+    ],
+    "steps": [
+     "Beschreibe die Entstehung der EU.",
+     "Nenne die wichtigsten Institutionen.",
+     "Erkläre den Binnenmarkt.",
+     "Bewerte die Vorteile für Bürger."
+    ],
+    "answers": [
+     "27",
+     "aus der EWG von 1957",
+     "das Europäische Parlament",
+     "20",
+     "man darf überall in der EU leben und arbeiten"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l09": {
+   "de": {
+    "title": "Frankfurt: Sitz der Europäischen Zentralbank",
+    "theory": "Die Europäische Zentralbank (EZB) in Frankfurt ist für die Geldpolitik der Eurozone verantwortlich. Ihr Ziel ist stabile Preise. Sie legt die Leitzinsen fest. Neben der EZB sitzen in Frankfurt die europäische Versicherungsaufsicht und viele Banken. Die Stadt ist so ein Zentrum der europäischen Finanzwirtschaft.",
+    "sample": "Wenn die EZB die Zinsen erhöht, werden Kredite für Häuser und Unternehmen teurer.",
+    "worked": "Das bremst die Nachfrage und soll die Inflation senken. Entscheidungen in Frankfurt wirken so in ganz Europa.",
+    "exercises": [
+     "Welche Aufgabe hat die EZB?",
+     "Warum ist Frankfurt ein Finanzzentrum?",
+     "Was passiert, wenn die EZB die Zinsen erhöht?",
+     "Was ist Inflation?",
+     "Welche Folgen hat die EZB für Frankfurt als Stadt?"
+    ],
+    "test": [
+     "Wo sitzt die EZB?",
+     "Was ist das Ziel der EZB?",
+     "Was legt die EZB fest?",
+     "Für welche Länder ist die EZB zuständig?",
+     "Was wird bei steigenden Zinsen teurer?"
+    ],
+    "steps": [
+     "Beschreibe die Aufgaben der EZB.",
+     "Erkläre die Wirkung der Leitzinsen.",
+     "Nenne weitere Finanzinstitutionen.",
+     "Beurteile die Bedeutung für Frankfurt."
+    ],
+    "answers": [
+     "in Frankfurt",
+     "stabile Preise",
+     "die Leitzinsen",
+     "für die Eurozone",
+     "Kredite"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l10": {
+   "de": {
+    "title": "Grenzräume und Euroregionen",
+    "theory": "An den Binnengrenzen der EU arbeiten Regionen eng zusammen, etwa in Euroregionen. Durch das Schengener Abkommen gibt es meist keine Grenzkontrollen. Viele Menschen pendeln über Grenzen zur Arbeit, zum Beispiel aus Frankreich nach Luxemburg oder Baden-Württemberg. Gemeinsame Projekte betreffen Verkehr, Umwelt und Bildung.",
+    "sample": "Täglich pendeln über 200 000 Menschen aus den Nachbarländern nach Luxemburg.",
+    "worked": "Luxemburg bietet viele gut bezahlte Arbeitsplätze, Wohnen ist in den Nachbarländern günstiger. Die Grenzräume wachsen so zusammen.",
+    "exercises": [
+     "Was ist eine Euroregion?",
+     "Erkläre das Schengener Abkommen.",
+     "Warum pendeln viele Menschen nach Luxemburg?",
+     "Nenne Probleme in Grenzregionen.",
+     "Suche eine Euroregion an der deutschen Grenze."
+    ],
+    "test": [
+     "Was regelt das Schengener Abkommen?",
+     "Wie viele Menschen pendeln täglich nach Luxemburg?",
+     "Nenne ein Ziel von Euroregionen.",
+     "Warum wohnen Pendler im Nachbarland?",
+     "Gibt es an EU-Binnengrenzen meist Kontrollen?"
+    ],
+    "steps": [
+     "Beschreibe die Lage der Grenzräume.",
+     "Erkläre die Pendlerbeziehungen.",
+     "Nenne Ziele der Zusammenarbeit.",
+     "Bewerte Chancen und Probleme."
+    ],
+    "answers": [
+     "den Wegfall von Grenzkontrollen",
+     "über 200 000",
+     "gemeinsamer Verkehr",
+     "weil Wohnen günstiger ist",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l11": {
+   "de": {
+    "title": "Wirtschaftliche Unterschiede in Europa",
+    "theory": "In Europa gibt es große regionale Unterschiede (Disparitäten) bei Einkommen, Arbeitslosigkeit und Infrastruktur. Wirtschaftsstarke Kernräume liegen in einem Band von Südengland über die Benelux-Staaten und das Rheintal bis Norditalien. Periphere Räume am Rand Europas sind oft schwächer. Gemessen wird z. B. mit dem BIP pro Kopf.",
+    "sample": "Das BIP pro Kopf in Luxemburg ist rund siebenmal so hoch wie in Bulgarien.",
+    "worked": "Der Vergleich zeigt große Wohlstandsunterschiede innerhalb der EU. Sie sind ein Grund für Wanderungen und Förderprogramme.",
+    "exercises": [
+     "Was bedeutet Disparität?",
+     "Beschreibe die Lage der wirtschaftlichen Kernräume Europas.",
+     "Was misst das BIP pro Kopf?",
+     "Werte eine Karte zum BIP pro Kopf in Europa aus.",
+     "Warum sind periphere Räume oft wirtschaftlich schwächer?"
+    ],
+    "test": [
+     "Was sind Disparitäten?",
+     "Wo liegen Europas wirtschaftliche Kernräume?",
+     "Welches EU-Land hat ein sehr hohes BIP pro Kopf?",
+     "Was ist ein peripherer Raum?",
+     "Mit welchem Wert misst man Wirtschaftskraft oft?"
+    ],
+    "steps": [
+     "Lies die Karte zum BIP pro Kopf.",
+     "Beschreibe Kern- und Randräume.",
+     "Erkläre die Ursachen der Unterschiede.",
+     "Beurteile Folgen für die EU."
+    ],
+    "answers": [
+     "Ungleichheiten zwischen Räumen",
+     "von Südengland bis Norditalien",
+     "Luxemburg",
+     "ein Raum am Rand",
+     "mit dem BIP pro Kopf"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l12": {
+   "de": {
+    "title": "Die Regionalpolitik der EU",
+    "theory": "Mit Strukturfonds fördert die EU schwächere Regionen, damit sich die Lebensverhältnisse angleichen. Gefördert werden Straßen, Schienen, Breitband, Hochschulen und Unternehmen. Nach dem Beitritt vieler osteuropäischer Staaten 2004 flossen große Summen nach Polen, Tschechien oder in die baltischen Staaten.",
+    "sample": "Polen hat mit EU-Geld Hunderte Kilometer Autobahn gebaut.",
+    "worked": "Bessere Verkehrswege ziehen Unternehmen an und schaffen Arbeitsplätze. Polens Wirtschaft ist seit dem Beitritt stark gewachsen.",
+    "exercises": [
+     "Was ist das Ziel der EU-Regionalpolitik?",
+     "Was wird mit Strukturfonds gefördert?",
+     "Wann traten viele osteuropäische Staaten bei?",
+     "Erkläre die Entwicklung Polens seit dem EU-Beitritt.",
+     "Nenne ein EU-gefördertes Projekt in Hessen."
+    ],
+    "test": [
+     "Wie heißen die Förderprogramme der EU?",
+     "Welches Ziel verfolgt die Regionalpolitik?",
+     "Wann traten Polen und Tschechien bei?",
+     "Was baute Polen mit EU-Geld?",
+     "Wer zahlt mehr ein, als er erhält?"
+    ],
+    "steps": [
+     "Nenne das Ziel der Förderung.",
+     "Beschreibe die geförderten Bereiche.",
+     "Erkläre ein Beispiel aus Osteuropa.",
+     "Bewerte den Erfolg der Regionalpolitik."
+    ],
+    "answers": [
+     "Strukturfonds",
+     "Angleichung der Lebensverhältnisse",
+     "2004",
+     "Autobahnen",
+     "wirtschaftsstarke Länder wie Deutschland"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l13": {
+   "de": {
+    "title": "Wirtschaftskerne Europas: Beispiel Paris",
+    "theory": "Paris ist mit über 12 Millionen Einwohnern in der Region Île-de-France einer der größten Ballungsräume Europas. Politik, Wirtschaft, Kultur und Verkehr sind stark auf Paris konzentriert (Zentralismus). Das TGV-Netz läuft sternförmig auf Paris zu. Andere Regionen Frankreichs haben deutlich weniger Gewicht.",
+    "sample": "Wer von Lyon nach Bordeaux mit dem Zug fährt, fährt oft über Paris.",
+    "worked": "Das zeigt die sternförmige Ausrichtung des Verkehrs auf die Hauptstadt. Dies verstärkt die Vorrangstellung von Paris.",
+    "exercises": [
+     "Beschreibe die Bedeutung von Paris für Frankreich.",
+     "Was bedeutet Zentralismus?",
+     "Vergleiche die Struktur Frankreichs mit dem föderalen Deutschland.",
+     "Erkläre das sternförmige TGV-Netz.",
+     "Welche Probleme hat ein großer Ballungsraum?"
+    ],
+    "test": [
+     "Wie viele Menschen leben in der Region Paris etwa?",
+     "Wie nennt man die Konzentration auf ein Zentrum?",
+     "Wie verläuft das TGV-Netz?",
+     "Wie heißt die Region um Paris?",
+     "Ist Deutschland zentralistisch oder föderal aufgebaut?"
+    ],
+    "steps": [
+     "Beschreibe die Lage und Größe von Paris.",
+     "Erkläre die Konzentration der Funktionen.",
+     "Vergleiche mit Deutschland.",
+     "Beurteile Vor- und Nachteile."
+    ],
+    "answers": [
+     "über 12 Millionen",
+     "Zentralismus",
+     "sternförmig auf Paris",
+     "Île-de-France",
+     "föderal"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l14": {
+   "de": {
+    "title": "Industrieraum Norditalien und der Süden",
+    "theory": "Italien zeigt ein starkes Nord-Süd-Gefälle. Norditalien mit Mailand, Turin und der Poebene ist industriell stark (Auto, Mode, Maschinenbau). Der Süden (Mezzogiorno) ist landwirtschaftlich geprägt, hat höhere Arbeitslosigkeit und mehr Abwanderung. Ursachen liegen in Geschichte, Lage und Infrastruktur.",
+    "sample": "Die Arbeitslosenquote ist in Kalabrien etwa dreimal so hoch wie in der Lombardei.",
+    "worked": "Viele junge Menschen aus dem Süden ziehen deshalb in den Norden oder ins Ausland. Das schwächt den Süden zusätzlich.",
+    "exercises": [
+     "Beschreibe das Nord-Süd-Gefälle in Italien.",
+     "Nenne Industriezweige Norditaliens.",
+     "Was ist der Mezzogiorno?",
+     "Erkläre Ursachen der Unterschiede.",
+     "Welche Folgen hat die Abwanderung aus dem Süden?"
+    ],
+    "test": [
+     "Wie heißt der Süden Italiens?",
+     "Nenne eine Industriestadt im Norden.",
+     "Welche Ebene ist ein Wirtschaftsraum im Norden?",
+     "Wo ist die Arbeitslosigkeit höher?",
+     "Was tun viele junge Menschen aus dem Süden?"
+    ],
+    "steps": [
+     "Vergleiche Nord und Süd mit Daten.",
+     "Beschreibe die Wirtschaftsstruktur.",
+     "Erkläre historische und räumliche Ursachen.",
+     "Bewerte Maßnahmen zum Ausgleich."
+    ],
+    "answers": [
+     "Mezzogiorno",
+     "Mailand",
+     "die Poebene",
+     "im Süden",
+     "sie wandern ab"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l15": {
+   "de": {
+    "title": "Landwirtschaft in Europa und die GAP",
+    "theory": "Die Gemeinsame Agrarpolitik (GAP) ist einer der größten Posten im EU-Haushalt. Sie zahlt Landwirten Direktzahlungen und fördert ländliche Entwicklung sowie Umweltmaßnahmen. Europa ist einer der größten Agrarexporteure der Welt. Kritik betrifft die Förderung großer Betriebe und Umweltschäden.",
+    "sample": "Ein Milchbauer in Bayern und ein Olivenbauer in Griechenland erhalten beide Zahlungen aus der GAP.",
+    "worked": "Die GAP soll Einkommen sichern und die Versorgung stabil halten. Zunehmend wird sie an Umweltleistungen geknüpft.",
+    "exercises": [
+     "Was ist die Gemeinsame Agrarpolitik?",
+     "Welche Ziele verfolgt die GAP?",
+     "Nenne Kritikpunkte an der GAP.",
+     "Vergleiche die Landwirtschaft Nord- und Südeuropas.",
+     "Wie könnte eine umweltfreundliche Agrarpolitik aussehen?"
+    ],
+    "test": [
+     "Wofür steht GAP?",
+     "Was erhalten Landwirte aus der GAP?",
+     "Ist die GAP ein großer oder kleiner Haushaltsposten?",
+     "Woran wird die Förderung zunehmend geknüpft?",
+     "Nenne einen Kritikpunkt."
+    ],
+    "steps": [
+     "Beschreibe Aufbau und Ziele der GAP.",
+     "Nenne Beispiele für Förderungen.",
+     "Erkläre Kritik an der Verteilung.",
+     "Beurteile Reformvorschläge."
+    ],
+    "answers": [
+     "Gemeinsame Agrarpolitik",
+     "Direktzahlungen",
+     "ein großer",
+     "an Umweltleistungen",
+     "Förderung großer Betriebe"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l16": {
+   "de": {
+    "title": "Migration in Europa",
+    "theory": "Innerhalb der EU wandern Menschen vor allem wegen Arbeit und Ausbildung, oft von Ost nach West und Süd nach Nord. Hinzu kommt Zuwanderung aus Drittstaaten, darunter Geflüchtete aus Kriegsgebieten wie Syrien oder der Ukraine. Herkunftsländer verlieren junge Fachkräfte, Zielländer gewinnen Arbeitskräfte.",
+    "sample": "In Großbritannien und Deutschland arbeiten viele Pflegekräfte aus Rumänien und Polen.",
+    "worked": "In den Herkunftsländern fehlen diese Fachkräfte dann. Man spricht von Braindrain.",
+    "exercises": [
+     "Beschreibe die Hauptrichtungen der Migration in Europa.",
+     "Was bedeutet Braindrain?",
+     "Nenne Gründe für Wanderungen innerhalb der EU.",
+     "Welche Folgen hat Migration für Herkunfts- und Zielländer?",
+     "Werte eine Karte der Migrationsströme aus."
+    ],
+    "test": [
+     "In welche Richtung wandern viele Menschen in der EU?",
+     "Was ist Braindrain?",
+     "Woher kamen zuletzt viele Geflüchtete?",
+     "Was gewinnen Zielländer?",
+     "Welche Berufsgruppe wandert häufig?"
+    ],
+    "steps": [
+     "Beschreibe die Wanderungsströme.",
+     "Erkläre Gründe der Migration.",
+     "Nenne Folgen für beide Seiten.",
+     "Beurteile die Bedeutung für Europa."
+    ],
+    "answers": [
+     "von Ost nach West",
+     "Abwanderung von Fachkräften",
+     "aus der Ukraine",
+     "Arbeitskräfte",
+     "Pflegekräfte"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l17": {
+   "de": {
+    "title": "Tourismus in Europa",
+    "theory": "Europa ist die meistbesuchte Region der Welt. Wichtige Tourismusräume sind die Mittelmeerküsten (Sonne und Strand), die Alpen (Wandern, Skifahren) und Städte wie Paris, Rom oder Barcelona. Tourismus bringt Einnahmen und Arbeitsplätze, aber auch Übernutzung, Verkehr, Wasserverbrauch und steigende Mieten.",
+    "sample": "Barcelona begrenzt Hotelneubauten und Ferienwohnungen, weil Bewohner unter Massentourismus leiden.",
+    "worked": "Man spricht von Übertourismus. Städte versuchen, Touristenströme zu lenken und Wohnraum für Einheimische zu sichern.",
+    "exercises": [
+     "Nenne drei große Tourismusräume Europas.",
+     "Welche Vorteile bringt der Tourismus?",
+     "Was ist Übertourismus?",
+     "Erkläre die Maßnahmen Barcelonas.",
+     "Entwirf Regeln für sanften Tourismus."
+    ],
+    "test": [
+     "Welche Region der Welt ist die meistbesuchte?",
+     "Wofür sind die Mittelmeerküsten beliebt?",
+     "Wie nennt man zu viele Touristen an einem Ort?",
+     "Welche Stadt begrenzt Ferienwohnungen?",
+     "Was ist sanfter Tourismus?"
+    ],
+    "steps": [
+     "Beschreibe die Tourismusräume.",
+     "Nenne wirtschaftliche Vorteile.",
+     "Erkläre ökologische und soziale Probleme.",
+     "Beurteile Strategien der Lenkung."
+    ],
+    "answers": [
+     "Europa",
+     "Sonne und Strand",
+     "Übertourismus",
+     "Barcelona",
+     "umwelt- und sozialverträglicher Tourismus"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l18": {
+   "de": {
+    "title": "Tourismus in den Alpen",
+    "theory": "In den Alpen hat der Wintertourismus Bergdörfer reich gemacht. Skigebiete brauchen Lifte, Pisten, Straßen und Kunstschnee. Das greift in die Natur ein, erhöht die Lawinen- und Erosionsgefahr und verbraucht viel Wasser und Energie. Durch den Klimawandel werden schneesichere Lagen seltener; viele Orte setzen auf Ganzjahrestourismus.",
+    "sample": "Ein Skigebiet in 1200 m Höhe muss fast jeden Winter Kunstschnee erzeugen.",
+    "worked": "Unterhalb von etwa 1500 m wird Schnee knapp. Die Beschneiung kostet viel Geld, und an warmen Tagen ist sie gar nicht möglich.",
+    "exercises": [
+     "Beschreibe die Bedeutung des Wintertourismus für die Alpen.",
+     "Nenne ökologische Folgen von Skigebieten.",
+     "Wie wirkt sich der Klimawandel aus?",
+     "Was ist Ganzjahrestourismus?",
+     "Bewerte den Bau eines neuen Skilifts."
+    ],
+    "test": [
+     "Was brauchen Skigebiete?",
+     "Was wird für Kunstschnee benötigt?",
+     "Werden schneesichere Lagen häufiger oder seltener?",
+     "Ab welcher Höhe ist Schnee eher sicher?",
+     "Was ist eine Alternative zum Skitourismus?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung des Tourismus.",
+     "Nenne Eingriffe in die Natur.",
+     "Erkläre die Folgen des Klimawandels.",
+     "Beurteile Zukunftsstrategien."
+    ],
+    "answers": [
+     "Lifte, Pisten und Straßen",
+     "Wasser und Energie",
+     "seltener",
+     "ab etwa 1500 m",
+     "Wandern im Sommer"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l19": {
+   "de": {
+    "title": "Transitverkehr durch die Alpen",
+    "theory": "Zwischen Nord- und Südeuropa müssen Waren über oder durch die Alpen. Pässe wie der Brenner sind stark belastet; Lkw-Verkehr verursacht Lärm und Abgase in engen Tälern. Die Schweiz hat mit dem Gotthard-Basistunnel (57 km, seit 2016) eine Flachbahn gebaut, um Güter auf die Schiene zu verlagern.",
+    "sample": "Im Inntal in Tirol gibt es Fahrverbote für bestimmte Lkw.",
+    "worked": "Österreich will die Bewohner vor Lärm und Abgasen schützen. Gleichzeitig führt das zu Streit mit Nachbarländern über freien Warenverkehr.",
+    "exercises": [
+     "Warum ist der Alpentransit ein Problem?",
+     "Beschreibe die Bedeutung des Gotthard-Basistunnels.",
+     "Warum werden Güter auf die Schiene verlagert?",
+     "Erkläre den Konflikt um Lkw-Fahrverbote in Tirol.",
+     "Werte eine Karte der Alpenübergänge aus."
+    ],
+    "test": [
+     "Wie lang ist der Gotthard-Basistunnel?",
+     "Seit wann ist er in Betrieb?",
+     "Welcher Pass ist stark belastet?",
+     "Wo gibt es Lkw-Fahrverbote?",
+     "Wohin sollen Güter verlagert werden?"
+    ],
+    "steps": [
+     "Beschreibe die Verkehrsströme.",
+     "Erkläre die Belastung der Täler.",
+     "Nenne Lösungen der Verlagerung.",
+     "Beurteile den Konflikt der Interessen."
+    ],
+    "answers": [
+     "57 km",
+     "seit 2016",
+     "der Brenner",
+     "im Inntal in Tirol",
+     "auf die Schiene"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l20": {
+   "de": {
+    "title": "Der Klimawandel trifft Europa",
+    "theory": "Europa erwärmt sich schneller als der weltweite Durchschnitt. Folgen sind Hitzewellen, Dürren und Waldbrände im Süden, Starkregen und Überschwemmungen in Mitteleuropa, schmelzende Gletscher in den Alpen und steigender Meeresspiegel an den Küsten. Die EU will mit dem Green Deal bis 2050 klimaneutral werden.",
+    "sample": "Die Alpengletscher haben seit 1850 mehr als die Hälfte ihres Volumens verloren.",
+    "worked": "Die Gletscher sind ein gut sichtbarer Anzeiger des Klimawandels. Ihr Rückgang gefährdet Trinkwasser und Wasserkraft.",
+    "exercises": [
+     "Nenne Folgen des Klimawandels für Nord-, Mittel- und Südeuropa.",
+     "Was ist der European Green Deal?",
+     "Warum schmelzen die Alpengletscher?",
+     "Werte eine Grafik zum Temperaturanstieg in Europa aus.",
+     "Was kann deine Schule zum Klimaschutz beitragen?"
+    ],
+    "test": [
+     "Erwärmt sich Europa schneller als der Durchschnitt?",
+     "Bis wann will die EU klimaneutral sein?",
+     "Wie viel ihres Volumens haben Alpengletscher verloren?",
+     "Welche Folge droht den Küsten?",
+     "Wo nehmen Waldbrände zu?"
+    ],
+    "steps": [
+     "Beschreibe die Erwärmung.",
+     "Ordne Folgen den Regionen zu.",
+     "Erkläre Maßnahmen der EU.",
+     "Bewerte deinen eigenen Beitrag."
+    ],
+    "answers": [
+     "ja",
+     "bis 2050",
+     "mehr als die Hälfte",
+     "steigender Meeresspiegel",
+     "im Süden"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l21": {
+   "de": {
+    "title": "Die Niederlande: Leben unter dem Meeresspiegel",
+    "theory": "Rund ein Viertel der Niederlande liegt unter dem Meeresspiegel. Seit Jahrhunderten gewinnen die Niederländer Land durch Deiche und Entwässerung (Polder). Nach der Sturmflut von 1953 wurden die Deltawerke gebaut. Mit steigendem Meeresspiegel setzen sie zusätzlich auf Raum für Flüsse und schwimmende Häuser.",
+    "sample": "In Rotterdam gibt es Plätze, die bei Starkregen bewusst als Wasserspeicher volllaufen.",
+    "worked": "Die Stadt passt sich so an den Klimawandel an. Statt nur Wasser abzuwehren, wird es gezielt gespeichert.",
+    "exercises": [
+     "Erkläre die Landgewinnung in den Niederlanden.",
+     "Was sind die Deltawerke?",
+     "Wie passt sich Rotterdam an den Klimawandel an?",
+     "Warum sind die Niederlande vom Meeresspiegelanstieg besonders bedroht?",
+     "Vergleiche den Küstenschutz der Niederlande mit Deutschland."
+    ],
+    "test": [
+     "Wie viel der Niederlande liegt unter dem Meeresspiegel?",
+     "Was ist ein Polder in den Niederlanden?",
+     "Wann war die große Sturmflut?",
+     "Welche Schutzbauten folgten?",
+     "Welche Stadt nutzt Wasserplätze?"
+    ],
+    "steps": [
+     "Beschreibe die Lage des Landes.",
+     "Erkläre Deiche und Polder.",
+     "Nenne neue Anpassungsstrategien.",
+     "Beurteile die Zukunftsfähigkeit."
+    ],
+    "answers": [
+     "rund ein Viertel",
+     "eingedeichtes, entwässertes Land",
+     "1953",
+     "die Deltawerke",
+     "Rotterdam"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l22": {
+   "de": {
+    "title": "Die Ostsee: ein gefährdetes Meer",
+    "theory": "Die Ostsee ist ein fast geschlossenes Binnenmeer mit wenig Wasseraustausch. Dünger aus der Landwirtschaft gelangt über Flüsse ins Meer und führt zu Algenblüten; in der Tiefe entstehen sauerstofffreie Zonen. Überfischung und Munitionsaltlasten kommen hinzu. Die Anrainerstaaten arbeiten im Helsinki-Übereinkommen zusammen.",
+    "sample": "Im Sommer bilden sich in der Ostsee große Teppiche aus Blaualgen.",
+    "worked": "Die Algen gedeihen dank Nährstoffen und warmem Wasser. Sterben sie ab, verbraucht ihr Abbau Sauerstoff, Fische ersticken.",
+    "exercises": [
+     "Warum ist die Ostsee besonders empfindlich?",
+     "Erkläre die Entstehung von Algenblüten.",
+     "Was sind sauerstofffreie Zonen?",
+     "Nenne Maßnahmen zum Schutz der Ostsee.",
+     "Welche Staaten grenzen an die Ostsee?"
+    ],
+    "test": [
+     "Was führt zu Algenblüten?",
+     "Ist die Ostsee offen oder fast geschlossen?",
+     "Was entsteht in der Tiefe?",
+     "Wie heißt das Abkommen der Anrainerstaaten?",
+     "Nenne eine weitere Belastung der Ostsee."
+    ],
+    "steps": [
+     "Beschreibe die Lage der Ostsee.",
+     "Erkläre die Belastung durch Dünger.",
+     "Nenne weitere Probleme.",
+     "Beurteile die Zusammenarbeit der Staaten."
+    ],
+    "answers": [
+     "Dünger aus der Landwirtschaft",
+     "fast geschlossen",
+     "sauerstofffreie Zonen",
+     "Helsinki-Übereinkommen",
+     "Überfischung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l23": {
+   "de": {
+    "title": "Methode: Fallstudien zweier Regionen vergleichen",
+    "theory": "Bei einem Raumvergleich werden zwei Regionen nach gleichen Kriterien untersucht: Lage, Naturraum, Bevölkerung, Wirtschaft und Probleme. Man stellt Daten in einer Tabelle gegenüber, beschreibt Gemeinsamkeiten und Unterschiede und erklärt sie. Am Ende steht ein begründetes Fazit.",
+    "sample": "Vergleich Rhein-Main und Region Stockholm: beide wirtschaftsstark, aber Stockholm nordischer, dünner besiedeltes Umland, viel Wasserkraft.",
+    "worked": "Gleiche Kriterien machen die Unterschiede sichtbar. Die Erklärung verbindet Naturraum und wirtschaftliche Entwicklung.",
+    "exercises": [
+     "Lege Vergleichskriterien für zwei europäische Regionen fest.",
+     "Vergleiche Rhein-Main mit einer Region deiner Wahl.",
+     "Stelle die Daten in einer Tabelle dar.",
+     "Formuliere Gemeinsamkeiten und Unterschiede.",
+     "Ziehe ein begründetes Fazit."
+    ],
+    "test": [
+     "Was ist ein Raumvergleich?",
+     "Warum braucht man gleiche Kriterien?",
+     "Wie stellt man Daten gegenüber?",
+     "Was steht am Ende eines Vergleichs?",
+     "Nenne ein Vergleichskriterium."
+    ],
+    "steps": [
+     "Wähle zwei Regionen und Kriterien.",
+     "Sammle Daten aus Atlas und Statistik.",
+     "Stelle Gemeinsamkeiten und Unterschiede dar.",
+     "Erkläre sie und ziehe ein Fazit."
+    ],
+    "answers": [
+     "die Untersuchung zweier Räume nach gleichen Kriterien",
+     "damit Ergebnisse vergleichbar sind",
+     "in einer Tabelle",
+     "ein begründetes Fazit",
+     "die Wirtschaft"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l24": {
+   "de": {
+    "title": "Energie in Europa: Norwegen und die Wasserkraft",
+    "theory": "Europas Staaten nutzen sehr unterschiedliche Energiequellen: Norwegen erzeugt fast seinen gesamten Strom aus Wasserkraft und exportiert Erdöl und Erdgas, Frankreich setzt auf Kernkraft, Polen nutzt noch viel Kohle. Über Stromleitungen wie NordLink tauschen Länder Strom aus und gleichen Schwankungen aus.",
+    "sample": "Über das Seekabel NordLink fließt bei viel Wind deutscher Strom nach Norwegen, bei Flaute norwegischer Wasserstrom nach Deutschland.",
+    "worked": "Norwegens Stauseen wirken wie eine Batterie. Der Austausch hilft, erneuerbare Energie besser zu nutzen.",
+    "exercises": [
+     "Vergleiche den Strommix Norwegens, Frankreichs und Polens.",
+     "Warum kann Norwegen so viel Wasserkraft nutzen?",
+     "Was ist NordLink?",
+     "Erkläre, warum Stauseen wie Batterien wirken.",
+     "Welche Vorteile hat ein europäisches Stromnetz?"
+    ],
+    "test": [
+     "Woher stammt Norwegens Strom fast vollständig?",
+     "Welches Land setzt stark auf Kernkraft?",
+     "Welches Land nutzt noch viel Kohle?",
+     "Was verbindet NordLink?",
+     "Was exportiert Norwegen außer Strom?"
+    ],
+    "steps": [
+     "Vergleiche die Energiequellen der Länder.",
+     "Erkläre die natürlichen Voraussetzungen.",
+     "Beschreibe den Stromaustausch.",
+     "Beurteile die europäische Zusammenarbeit."
+    ],
+    "answers": [
+     "aus Wasserkraft",
+     "Frankreich",
+     "Polen",
+     "Deutschland und Norwegen",
+     "Erdöl und Erdgas"
+    ]
+   }
+  }
+ }
+}

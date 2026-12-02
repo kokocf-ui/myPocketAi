@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "d4d05e4b4fccbc1b8617546019d06786a27b10ae4d43269ac7cbc0a924f7739a",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-erdkunde.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Erdkunde (ab 2024/25), Qualifikationsphase Q1 (Wirtschaftsräume und Raumordnung im Wandel: Strukturwandel, Raumordnung, Disparitäten) und Q2 (Ressourcen, Urbanisierung und Landnutzung in globaler Perspektive); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Qualifikationsphase Q1/Q2 (Klasse 12)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q1: Raumordnungen im Wandel",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04"
+   ]
+  },
+  {
+   "title": "Q1: wirtschaftlicher Strukturwandel",
+   "keys": [
+    "eu-year-de-medium-12-l05",
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09"
+   ]
+  },
+  {
+   "title": "Q2: Ressourcen und Geopolitik",
+   "keys": [
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12"
+   ]
+  },
+  {
+   "title": "Q2: Urbanisierung als Weltprozess",
+   "keys": [
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15",
+    "eu-year-de-medium-12-l16"
+   ]
+  },
+  {
+   "title": "Q2: Ernährungssicherheit und Landnutzung",
+   "keys": [
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Methoden und Bilanz",
+   "keys": [
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Disparitäten und gleichwertige Lebensverhältnisse",
+    "theory": "Das Grundgesetz verpflichtet zur Herstellung gleichwertiger Lebensverhältnisse. Dennoch bestehen regionale Disparitäten zwischen Ost und West, Stadt und Land, Wachstums- und Schrumpfungsregionen. Indikatoren sind Einkommen, Arbeitslosigkeit, Wanderungssaldo, Erreichbarkeit von Ärzten und Breitband. Instrumente sind Förderprogramme, Infrastrukturausbau und Behördenverlagerung.",
+    "sample": "Die Verlagerung von Bundesbehörden in strukturschwache Regionen soll Arbeitsplätze und Kaufkraft schaffen.",
+    "worked": "Ein Beispiel ist die Ansiedlung von Forschungsinstituten in den Kohleregionen. Die Wirkung hängt davon ab, ob sich Folgeeffekte einstellen.",
+    "exercises": [
+     "Erläutere den Begriff gleichwertige Lebensverhältnisse.",
+     "Analysiere eine Karte zu regionalen Disparitäten in Deutschland.",
+     "Nenne fünf Indikatoren für Lebensverhältnisse.",
+     "Beurteile die Behördenverlagerung als Instrument.",
+     "Vergleiche die Lage in Nord- und Südhessen."
+    ],
+    "test": [
+     "Wozu verpflichtet das Grundgesetz?",
+     "Nenne einen Indikator für Disparitäten.",
+     "Was ist eine Behördenverlagerung?",
+     "Wo gibt es Schrumpfungsregionen?",
+     "Was sind Folgeeffekte?"
+    ],
+    "steps": [
+     "Definiere das Leitbild.",
+     "Analysiere die Disparitäten mit Indikatoren.",
+     "Erkläre ihre Ursachen.",
+     "Beurteile die Instrumente."
+    ],
+    "answers": [
+     "zur Herstellung gleichwertiger Lebensverhältnisse",
+     "der Wanderungssaldo",
+     "Umzug von Behörden in schwache Regionen",
+     "in Teilen Ostdeutschlands",
+     "weitere wirtschaftliche Wirkungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Leitbilder der Raumordnung",
+    "theory": "Die Raumordnung in Deutschland folgt Leitbildern: Wachstum und Innovation, Daseinsvorsorge sichern, Raumnutzungen steuern und nachhaltig entwickeln, Klimawandel gestalten. Instrumente sind Raumordnungspläne, Vorrang- und Vorbehaltsgebiete, das Zentrale-Orte-System und Raumordnungsverfahren für Großprojekte.",
+    "sample": "Ein Vorranggebiet für Rohstoffabbau schließt dort konkurrierende Nutzungen wie Wohnbebauung aus.",
+    "worked": "Vorranggebiete sichern bestimmte Funktionen dauerhaft. Vorbehaltsgebiete geben einer Nutzung nur besonderes Gewicht.",
+    "exercises": [
+     "Nenne die Leitbilder der Raumordnung.",
+     "Unterscheide Vorrang- und Vorbehaltsgebiete.",
+     "Erläutere das Zentrale-Orte-System.",
+     "Analysiere einen Ausschnitt eines Regionalplans.",
+     "Beurteile die Steuerungskraft der Raumordnung."
+    ],
+    "test": [
+     "Was ist ein Vorranggebiet?",
+     "Was ist ein Vorbehaltsgebiet?",
+     "Für welche Projekte gibt es Raumordnungsverfahren?",
+     "Was sichert die Daseinsvorsorge?",
+     "Nenne ein Leitbild."
+    ],
+    "steps": [
+     "Nenne die Leitbilder.",
+     "Erkläre die Instrumente.",
+     "Wende sie auf ein Beispiel an.",
+     "Beurteile ihre Wirksamkeit."
+    ],
+    "answers": [
+     "ein Gebiet, das eine Nutzung ausschließlich sichert",
+     "ein Gebiet mit besonderem Gewicht für eine Nutzung",
+     "für Großprojekte",
+     "die Grundversorgung der Bevölkerung",
+     "Daseinsvorsorge sichern"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Metropolregion FrankfurtRheinMain",
+    "theory": "Die Metropolregion FrankfurtRheinMain umfasst Teile Hessens, Rheinland-Pfalz und Bayerns mit rund 5,8 Millionen Einwohnern. Sie ist polyzentrisch: Frankfurt, Wiesbaden, Mainz, Darmstadt, Offenbach und Hanau übernehmen unterschiedliche Funktionen. Herausforderungen sind Wohnraum, Verkehr, Flächenkonkurrenz und regionale Zusammenarbeit über Ländergrenzen.",
+    "sample": "Der Regionalverband FrankfurtRheinMain erstellt einen gemeinsamen Flächennutzungsplan für 75 Kommunen.",
+    "worked": "Das ist in Deutschland einzigartig. Er soll verhindern, dass jede Gemeinde für sich plant und Flächen konkurrieren.",
+    "exercises": [
+     "Beschreibe Ausdehnung und Struktur der Metropolregion.",
+     "Was bedeutet polyzentrisch?",
+     "Erläutere die Funktionen der Städte in der Region.",
+     "Analysiere Probleme des Wachstums.",
+     "Beurteile die regionale Zusammenarbeit."
+    ],
+    "test": [
+     "Wie viele Einwohner hat die Metropolregion etwa?",
+     "Wie nennt man eine Region mit mehreren Zentren?",
+     "Für wie viele Kommunen gilt der gemeinsame Plan?",
+     "Welche Länder umfasst die Region?",
+     "Nenne ein Problem des Wachstums."
+    ],
+    "steps": [
+     "Beschreibe die Lage und Ausdehnung.",
+     "Analysiere die Funktionsteilung.",
+     "Erkläre Herausforderungen.",
+     "Beurteile Steuerungsansätze."
+    ],
+    "answers": [
+     "rund 5,8 Millionen",
+     "polyzentrisch",
+     "75",
+     "Hessen, Rheinland-Pfalz und Bayern",
+     "Wohnraummangel"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Europäische Raumentwicklung",
+    "theory": "Die EU verfolgt das Ziel des territorialen Zusammenhalts. Mit der Kohäsionspolitik werden Regionen mit einem BIP pro Kopf unter 75 Prozent des EU-Durchschnitts besonders gefördert. Transeuropäische Netze (TEN-V) verbinden Verkehrskorridore. Kritik betrifft Mitnahmeeffekte, Bürokratie und ungleiche Wirkung.",
+    "sample": "Der Rhein-Alpen-Korridor verbindet die Nordseehäfen über Frankfurt mit Genua.",
+    "worked": "Er ist einer der wichtigsten Güterkorridore Europas. Ausbau und Engpässe betreffen auch das Rhein-Main-Gebiet.",
+    "exercises": [
+     "Erläutere das Ziel des territorialen Zusammenhalts.",
+     "Welche Regionen gelten als weniger entwickelt?",
+     "Was sind die TEN-V-Korridore?",
+     "Analysiere den Rhein-Alpen-Korridor.",
+     "Beurteile die Wirkung der Kohäsionspolitik."
+    ],
+    "test": [
+     "Welche Schwelle gilt für weniger entwickelte Regionen?",
+     "Was ist TEN-V?",
+     "Welche Häfen verbindet der Rhein-Alpen-Korridor?",
+     "Was ist ein Mitnahmeeffekt?",
+     "Welches Ziel verfolgt die Kohäsionspolitik?"
+    ],
+    "steps": [
+     "Beschreibe die Ziele der EU.",
+     "Erkläre die Förderkriterien.",
+     "Analysiere ein Netzprojekt.",
+     "Beurteile die Ergebnisse."
+    ],
+    "answers": [
+     "unter 75 Prozent des BIP-Durchschnitts",
+     "Transeuropäische Verkehrsnetze",
+     "Nordseehäfen und Genua",
+     "Förderung, die ohnehin Geplantes bezahlt",
+     "territorialer Zusammenhalt"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Theorien des Strukturwandels",
+    "theory": "Die Drei-Sektoren-Hypothese von Fourastié beschreibt den Wandel von der Agrar- über die Industrie- zur Dienstleistungsgesellschaft. Ergänzt wird sie durch einen quartären Sektor wissensintensiver Dienstleistungen. Die Theorie der langen Wellen (Kondratieff) verbindet Wachstumsphasen mit Basisinnovationen wie Dampfmaschine, Elektrizität oder Informationstechnik.",
+    "sample": "In Deutschland arbeiten heute rund 75 Prozent der Erwerbstätigen im Dienstleistungssektor, 1950 waren es etwa 33 Prozent.",
+    "worked": "Die Zahlen bestätigen die Drei-Sektoren-Hypothese. Sie verbergen aber, dass viele Dienstleistungen eng an die Industrie gebunden sind.",
+    "exercises": [
+     "Erläutere die Drei-Sektoren-Hypothese.",
+     "Was umfasst der quartäre Sektor?",
+     "Erkläre die Theorie der langen Wellen.",
+     "Werte eine Grafik zur Sektorenentwicklung aus.",
+     "Beurteile die Aussagekraft der Hypothese."
+    ],
+    "test": [
+     "Wer formulierte die Drei-Sektoren-Hypothese?",
+     "Was ist der quartäre Sektor?",
+     "Wie heißt die Theorie der langen Wellen?",
+     "Wie hoch ist der Dienstleistungsanteil heute?",
+     "Nenne eine Basisinnovation."
+    ],
+    "steps": [
+     "Beschreibe die Theorie.",
+     "Belege sie mit Daten.",
+     "Erkläre Ergänzungen.",
+     "Zum Schluss: Beurteile Grenzen."
+    ],
+    "answers": [
+     "Jean Fourastié",
+     "wissensintensive Dienstleistungen",
+     "Kondratieff-Zyklen",
+     "rund 75 Prozent",
+     "die Dampfmaschine"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Altindustrieregionen: Ruhrgebiet und Saarland",
+    "theory": "Altindustrieregionen basierten auf Kohle und Stahl. Mit der Kohlekrise ab 1958 und der Stahlkrise der 1970er-Jahre verloren sie Hunderttausende Arbeitsplätze. Lock-in-Effekte – Konzentration auf wenige Branchen, große Konzerne, fehlende Gründungskultur – erschwerten den Wandel. Strategien sind Hochschulgründungen, Flächenrecycling, Logistik und Kulturwirtschaft.",
+    "sample": "Im Ruhrgebiet wurde 1965 mit der Ruhr-Universität Bochum die erste Universität der Region gegründet.",
+    "worked": "Vorher gab es dort bewusst keine Hochschulen. Die Gründung war ein Wendepunkt für den Wandel zur Wissensregion.",
+    "exercises": [
+     "Erkläre die Ursachen der Krise in Altindustrieregionen.",
+     "Was sind Lock-in-Effekte?",
+     "Nenne Strategien des Strukturwandels.",
+     "Vergleiche Ruhrgebiet und Saarland.",
+     "Beurteile den Erfolg des Strukturwandels."
+    ],
+    "test": [
+     "Wann begann die Kohlekrise?",
+     "Wann wurde die Ruhr-Universität gegründet?",
+     "Was ist Flächenrecycling?",
+     "Was erschwert Lock-in den Wandel?",
+     "Nenne ein neues Standbein des Ruhrgebiets."
+    ],
+    "steps": [
+     "Beschreibe die frühere Struktur.",
+     "Erkläre die Krisenursachen.",
+     "Analysiere Strategien.",
+     "Beurteile die Ergebnisse."
+    ],
+    "answers": [
+     "1958",
+     "1965",
+     "Wiedernutzung alter Industrieflächen",
+     "durch Festhalten an alten Strukturen",
+     "Logistik"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Wissensökonomie und Hightech-Regionen",
+    "theory": "In der Wissensökonomie sind Forschung, Bildung und Innovation zentrale Standortfaktoren. Hightech-Regionen wie München, das Silicon Valley oder Shenzhen verbinden Hochschulen, Forschungseinrichtungen, Start-ups und Risikokapital. Kreative Milieus und Lebensqualität ziehen Fachkräfte an (weiche Standortfaktoren). Die räumliche Nähe fördert Wissensaustausch.",
+    "sample": "Darmstadt bezeichnet sich als Wissenschaftsstadt mit TU, Hochschulen, der ESA-Kontrollzentrale ESOC und dem GSI-Forschungszentrum.",
+    "worked": "Die Dichte an Forschungseinrichtungen zieht Unternehmen und Fachkräfte an. So entsteht ein Innovationscluster.",
+    "exercises": [
+     "Was kennzeichnet die Wissensökonomie?",
+     "Erläutere die Standortfaktoren von Hightech-Regionen.",
+     "Analysiere Darmstadt als Wissenschaftsstadt.",
+     "Warum ist räumliche Nähe für Innovation wichtig?",
+     "Vergleiche zwei Hightech-Regionen."
+    ],
+    "test": [
+     "Was ist ESOC?",
+     "Welche Faktoren sind in der Wissensökonomie zentral?",
+     "Was ist Risikokapital?",
+     "Warum fördert Nähe Innovation?",
+     "Nenne eine Hightech-Region außerhalb Europas."
+    ],
+    "steps": [
+     "Beschreibe die Merkmale der Region.",
+     "Erkläre die Standortfaktoren.",
+     "Analysiere ein Fallbeispiel.",
+     "Beurteile die Übertragbarkeit."
+    ],
+    "answers": [
+     "das Satellitenkontrollzentrum der ESA",
+     "Forschung, Bildung und Innovation",
+     "Geld für junge, riskante Unternehmen",
+     "durch direkten Wissensaustausch",
+     "das Silicon Valley"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Transformation der Automobilindustrie",
+    "theory": "Die Automobilindustrie ist Deutschlands wichtigste Industriebranche. Der Wechsel zur Elektromobilität verändert Wertschöpfungsketten: Batterien, Software und Rohstoffe gewinnen an Bedeutung, Verbrennungsmotoren und viele Zulieferteile verlieren. Regionen mit hoher Abhängigkeit, etwa Stuttgart, Wolfsburg oder Rüsselsheim, stehen vor großen Herausforderungen.",
+    "sample": "Ein Elektroauto hat deutlich weniger bewegliche Teile im Antrieb als ein Verbrenner.",
+    "worked": "Für Zulieferer von Getrieben oder Abgasanlagen sinkt die Nachfrage. Neue Arbeitsplätze entstehen in Batteriefabriken, aber oft an anderen Orten.",
+    "exercises": [
+     "Beschreibe die Bedeutung der Autoindustrie für Deutschland.",
+     "Erläutere Veränderungen der Wertschöpfungskette durch E-Mobilität.",
+     "Welche Regionen sind besonders betroffen?",
+     "Analysiere die Lage des Opel-Standorts Rüsselsheim.",
+     "Beurteile Chancen und Risiken der Transformation."
+    ],
+    "test": [
+     "Welche Komponenten gewinnen an Bedeutung?",
+     "Welche Zulieferer verlieren?",
+     "Nenne eine stark abhängige Region.",
+     "Hat ein E-Auto mehr oder weniger Antriebsteile?",
+     "Wo entstehen neue Arbeitsplätze?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgangslage.",
+     "Erkläre die technologischen Veränderungen.",
+     "Analysiere regionale Folgen.",
+     "Beurteile Anpassungsstrategien."
+    ],
+    "answers": [
+     "Batterien und Software",
+     "Getriebe- und Abgasanlagenhersteller",
+     "Stuttgart",
+     "weniger",
+     "in Batteriefabriken"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Dienstleistungsmetropole Frankfurt",
+    "theory": "Frankfurt ist ein Beispiel für eine Stadt, deren Wirtschaft vom tertiären und quartären Sektor geprägt ist: Banken, Börse, EZB, Versicherungsaufsicht, Messe, Flughafen und Rechenzentren. Nach dem Brexit verlagerten Banken Arbeitsplätze von London nach Frankfurt. Abhängigkeit von der Finanzbranche und hohe Mieten sind Risiken.",
+    "sample": "Rund um Frankfurt entstehen immer mehr Rechenzentren, die zusammen so viel Strom brauchen wie eine Großstadt.",
+    "worked": "Der Internetknoten DE-CIX zieht Rechenzentren an. Ihr Energie- und Flächenbedarf führt zu neuen Planungskonflikten.",
+    "exercises": [
+     "Beschreibe die Wirtschaftsstruktur Frankfurts.",
+     "Erkläre die Folgen des Brexits für Frankfurt.",
+     "Warum siedeln sich Rechenzentren um Frankfurt an?",
+     "Analysiere Risiken einer einseitigen Wirtschaftsstruktur.",
+     "Beurteile die Entwicklung Frankfurts als Global City."
+    ],
+    "test": [
+     "Welche Institutionen prägen den Finanzplatz?",
+     "Woher kamen nach dem Brexit Bankjobs?",
+     "Was zieht Rechenzentren an?",
+     "Welches Problem verursachen Rechenzentren?",
+     "Welcher Sektor dominiert?"
+    ],
+    "steps": [
+     "Beschreibe die Wirtschaftszweige.",
+     "Erkläre Standortvorteile.",
+     "Analysiere aktuelle Entwicklungen.",
+     "Beurteile Chancen und Risiken."
+    ],
+    "answers": [
+     "Banken, Börse und EZB",
+     "aus London",
+     "der Internetknoten DE-CIX",
+     "hoher Strombedarf",
+     "der Dienstleistungssektor"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Kritische Rohstoffe",
+    "theory": "Kritische Rohstoffe sind wirtschaftlich wichtig und mit Versorgungsrisiken verbunden, etwa Lithium, Kobalt, Gallium oder seltene Erden. Risiken entstehen durch Konzentration der Förderung oder Verarbeitung auf wenige Länder, politische Instabilität und Exportbeschränkungen. Die EU reagiert mit dem Critical Raw Materials Act, Diversifizierung und Recycling.",
+    "sample": "China verarbeitet einen sehr großen Teil der weltweit geförderten seltenen Erden.",
+    "worked": "Diese Marktmacht schafft Abhängigkeiten für Elektronik- und Windkraftindustrie in Europa.",
+    "exercises": [
+     "Definiere kritische Rohstoffe.",
+     "Erkläre die Ursachen von Versorgungsrisiken.",
+     "Analysiere die Rolle Chinas bei seltenen Erden.",
+     "Was regelt der Critical Raw Materials Act?",
+     "Beurteile Strategien der Diversifizierung."
+    ],
+    "test": [
+     "Nenne einen kritischen Rohstoff.",
+     "Welches Land dominiert die Verarbeitung seltener Erden?",
+     "Was bedeutet Diversifizierung?",
+     "Wofür braucht man seltene Erden?",
+     "Wie heißt das EU-Gesetz zu Rohstoffen?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Analysiere Konzentration und Risiken.",
+     "Erkläre politische Abhängigkeiten.",
+     "Beurteile Gegenstrategien."
+    ],
+    "answers": [
+     "Lithium",
+     "China",
+     "Streuung auf mehrere Lieferanten",
+     "für Magnete in Windrädern und Elektronik",
+     "Critical Raw Materials Act"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Erdgas und Energiesicherheit",
+    "theory": "Europa war lange von russischem Pipelinegas abhängig. Nach 2022 ersetzten viele Staaten es durch Flüssigerdgas (LNG) aus den USA, Katar und Norwegen, bauten LNG-Terminals und senkten den Verbrauch. Energiesicherheit umfasst Verfügbarkeit, Bezahlbarkeit und Nachhaltigkeit – Ziele, die in Konflikt geraten können.",
+    "sample": "Deutschland baute innerhalb weniger Monate schwimmende LNG-Terminals an der Nordseeküste.",
+    "worked": "Das sicherte kurzfristig die Versorgung. Langfristig steht der Ausbau fossiler Infrastruktur im Widerspruch zu Klimazielen.",
+    "exercises": [
+     "Erläutere die Abhängigkeit Europas von russischem Gas.",
+     "Was ist LNG?",
+     "Analysiere die Reaktionen nach 2022.",
+     "Erkläre das Zieldreieck der Energiepolitik.",
+     "Beurteile den Bau von LNG-Terminals."
+    ],
+    "test": [
+     "Wofür steht LNG?",
+     "Woher bezieht Europa heute LNG?",
+     "Wo wurden LNG-Terminals gebaut?",
+     "Welche drei Ziele umfasst Energiesicherheit?",
+     "Warum ist LNG-Infrastruktur umstritten?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgangslage.",
+     "Analysiere die Veränderungen.",
+     "Erkläre Zielkonflikte.",
+     "Beurteile die Strategie."
+    ],
+    "answers": [
+     "Flüssigerdgas",
+     "aus den USA, Katar und Norwegen",
+     "an der Nordseeküste",
+     "Verfügbarkeit, Bezahlbarkeit und Nachhaltigkeit",
+     "wegen der Klimaziele"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Wasserkonflikte an grenzüberschreitenden Flüssen",
+    "theory": "Rund 60 Prozent des Süßwasserabflusses der Erde stammen aus grenzüberschreitenden Flusseinzugsgebieten. Oberlieger können durch Staudämme und Bewässerung Unterliegern Wasser entziehen. Beispiele sind Nil, Euphrat und Tigris, Mekong oder Indus. Kooperationen wie die Internationale Kommission zum Schutz des Rheins zeigen Lösungswege.",
+    "sample": "Die Türkei hat am Euphrat zahlreiche Staudämme gebaut; Syrien und Irak erhalten weniger Wasser.",
+    "worked": "Der Oberlieger kontrolliert den Abfluss. In einer trockenen Region verschärft das politische Spannungen.",
+    "exercises": [
+     "Unterscheide Ober- und Unterlieger.",
+     "Analysiere den Konflikt an Euphrat und Tigris.",
+     "Vergleiche zwei Wasserkonflikte.",
+     "Erkläre, warum der Rhein ein Beispiel für Kooperation ist.",
+     "Beurteile Möglichkeiten internationaler Wasserabkommen."
+    ],
+    "test": [
+     "Was ist ein Oberlieger?",
+     "Welches Land baute Staudämme am Euphrat?",
+     "Welche Länder sind Unterlieger?",
+     "Wie viel Abfluss stammt aus grenzüberschreitenden Gebieten?",
+     "Welche Kommission schützt den Rhein?"
+    ],
+    "steps": [
+     "Beschreibe das Flusseinzugsgebiet.",
+     "Analysiere die Interessen der Staaten.",
+     "Erkläre den Konflikt.",
+     "Beurteile Lösungsansätze."
+    ],
+    "answers": [
+     "ein Staat am Oberlauf",
+     "die Türkei",
+     "Syrien und Irak",
+     "rund 60 Prozent",
+     "die Internationale Kommission zum Schutz des Rheins"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Verstädterung und Urbanisierung",
+    "theory": "Verstädterung bezeichnet die Zunahme des Anteils der Stadtbevölkerung, Urbanisierung zusätzlich die Ausbreitung städtischer Lebensweisen. Das Modell der Stadtentwicklung unterscheidet Urbanisierung, Suburbanisierung, Desurbanisierung und Reurbanisierung. In Ländern des Globalen Südens verläuft Verstädterung schneller und oft ohne ausreichende Industrialisierung.",
+    "sample": "In Afrika wird sich die Stadtbevölkerung bis 2050 voraussichtlich mehr als verdoppeln.",
+    "worked": "Städte müssen in kurzer Zeit Wohnraum, Wasser, Energie und Arbeit für Hunderte Millionen Menschen bereitstellen.",
+    "exercises": [
+     "Unterscheide Verstädterung und Urbanisierung.",
+     "Beschreibe die Phasen des Stadtentwicklungsmodells.",
+     "Vergleiche Verstädterung in Europa und Afrika.",
+     "Werte eine Grafik zum Verstädterungsgrad aus.",
+     "Beurteile die Herausforderungen schnellen Städtewachstums."
+    ],
+    "test": [
+     "Was ist Verstädterung?",
+     "Was bedeutet Urbanisierung zusätzlich?",
+     "Nenne die Phasen des Modells.",
+     "Wie entwickelt sich Afrikas Stadtbevölkerung?",
+     "Was fehlt im Globalen Süden oft?"
+    ],
+    "steps": [
+     "Definiere die Begriffe.",
+     "Beschreibe das Phasenmodell.",
+     "Vergleiche Regionen.",
+     "Zum Schluss: Beurteile Folgen."
+    ],
+    "answers": [
+     "die Zunahme des Anteils der Stadtbevölkerung",
+     "die Ausbreitung städtischer Lebensweisen",
+     "Urbanisierung bis Reurbanisierung",
+     "sie wird sich mehr als verdoppeln",
+     "ausreichende Industrialisierung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Megastädte: Chancen und Risiken",
+    "theory": "Megastädte mit mehr als zehn Millionen Einwohnern sind Motoren der Wirtschaft, aber auch Brennpunkte von Problemen: Verkehrskollaps, Luftverschmutzung, Wassermangel, informelle Siedlungen und soziale Fragmentierung. Viele liegen an Küsten und sind durch den Meeresspiegelanstieg gefährdet. Steuerung ist schwierig, weil Verwaltungsgrenzen und Wachstum auseinanderfallen.",
+    "sample": "Jakarta sinkt in Teilen um bis zu 25 Zentimeter pro Jahr, weil Grundwasser übernutzt wird.",
+    "worked": "Indonesien baut deshalb eine neue Hauptstadt auf Borneo. Das Beispiel zeigt die Grenzen der Steuerung von Megastädten.",
+    "exercises": [
+     "Nenne Chancen und Risiken von Megastädten.",
+     "Erkläre das Absinken Jakartas.",
+     "Was bedeutet soziale Fragmentierung?",
+     "Warum sind Küstenmegastädte gefährdet?",
+     "Beurteile die Verlegung der Hauptstadt Indonesiens."
+    ],
+    "test": [
+     "Wie schnell sinkt Jakarta teilweise?",
+     "Wohin wird Indonesiens Hauptstadt verlegt?",
+     "Was ist soziale Fragmentierung?",
+     "Warum ist Steuerung schwierig?",
+     "Was gefährdet Küstenmegastädte?"
+    ],
+    "steps": [
+     "Beschreibe die Merkmale der Megastadt.",
+     "Analysiere Probleme.",
+     "Danach: Erkläre Ursachen.",
+     "Zum Schluss: Beurteile Lösungen."
+    ],
+    "answers": [
+     "bis zu 25 cm pro Jahr",
+     "nach Borneo",
+     "räumliche Trennung sozialer Gruppen",
+     "Verwaltungsgrenzen und Wachstum fallen auseinander",
+     "der Meeresspiegelanstieg"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Fragmentierte Städte: Gated Communities und Slums",
+    "theory": "In vielen Städten des Globalen Südens liegen abgeschottete Wohnanlagen der Oberschicht (Gated Communities) neben informellen Siedlungen. Das Modell der fragmentierten Stadt beschreibt dieses Nebeneinander von Inseln des Reichtums und der Armut, verbunden durch Schnellstraßen und Einkaufszentren. Globalisierung verstärkt die Polarisierung.",
+    "sample": "In São Paulo fliegen wohlhabende Geschäftsleute per Hubschrauber über die Staus und Favelas hinweg.",
+    "worked": "Das Bild zeigt die extreme Fragmentierung: Verschiedene Gruppen leben in derselben Stadt, aber in getrennten Welten.",
+    "exercises": [
+     "Beschreibe das Modell der fragmentierten Stadt.",
+     "Was sind Gated Communities?",
+     "Erkläre die Ursachen der Polarisierung.",
+     "Analysiere das Beispiel São Paulo.",
+     "Beurteile Strategien für eine integrierte Stadtentwicklung."
+    ],
+    "test": [
+     "Was ist eine Gated Community?",
+     "In welcher Stadt nutzen Reiche Hubschrauber?",
+     "Was verbindet die Inseln im Modell?",
+     "Was verstärkt die Polarisierung?",
+     "Wie heißen Slums in Brasilien?"
+    ],
+    "steps": [
+     "Beschreibe die Stadtstruktur.",
+     "Danach: Erkläre das Modell.",
+     "Analysiere Ursachen.",
+     "Beurteile Folgen und Lösungen."
+    ],
+    "answers": [
+     "eine abgeschottete Wohnanlage",
+     "São Paulo",
+     "Schnellstraßen und Einkaufszentren",
+     "die Globalisierung",
+     "Favelas"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Nachhaltige Stadtentwicklung im Globalen Süden",
+    "theory": "Städte im Globalen Süden testen Wege zu nachhaltiger Entwicklung: Schnellbussysteme (BRT), Slum-Upgrading statt Räumung, Mikrokredite, dezentrale Solarenergie und partizipative Planung. Curitiba in Brasilien gilt als Vorbild für ein früh eingeführtes Bussystem und Grünflächen. Erfolge hängen von Finanzierung und Governance ab.",
+    "sample": "In Bogotá transportiert das TransMilenio-Bussystem täglich über zwei Millionen Fahrgäste auf eigenen Spuren.",
+    "worked": "Ein BRT-System ist billiger als eine U-Bahn und schnell zu bauen. Es entlastet Straßen, stößt aber an Kapazitätsgrenzen.",
+    "exercises": [
+     "Was ist ein BRT-System?",
+     "Erkläre Slum-Upgrading.",
+     "Analysiere Curitiba als Vorbild.",
+     "Vergleiche BRT und U-Bahn.",
+     "Beurteile die Übertragbarkeit solcher Konzepte."
+    ],
+    "test": [
+     "Wofür steht BRT?",
+     "Welche Stadt gilt als Vorbild?",
+     "Wie viele Fahrgäste nutzt TransMilenio täglich?",
+     "Was bedeutet Slum-Upgrading?",
+     "Wovon hängt der Erfolg ab?"
+    ],
+    "steps": [
+     "Beschreibe die Probleme.",
+     "Erkläre die Maßnahmen.",
+     "Analysiere ein Beispiel.",
+     "Beurteile die Übertragbarkeit."
+    ],
+    "answers": [
+     "Bus Rapid Transit",
+     "Curitiba",
+     "über zwei Millionen",
+     "Verbesserung bestehender Siedlungen",
+     "von Finanzierung und Governance"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Ernährungssicherheit weltweit",
+    "theory": "Ernährungssicherheit besteht, wenn alle Menschen jederzeit Zugang zu ausreichender, sicherer und nährstoffreicher Nahrung haben. Dimensionen sind Verfügbarkeit, Zugang, Nutzung und Stabilität. Hunger hat meist politische und ökonomische Ursachen: Armut, Konflikte, Preisschocks, aber auch Klimaextreme. Ernährungssouveränität betont das Recht auf eigene Agrarpolitik.",
+    "sample": "Nach dem Kriegsbeginn in der Ukraine 2022 stiegen die Weizenpreise stark, was Importländer in Nordafrika traf.",
+    "worked": "Die Ukraine ist ein großer Getreideexporteur. Das Beispiel zeigt die Abhängigkeit vieler Länder vom Weltmarkt.",
+    "exercises": [
+     "Nenne die vier Dimensionen der Ernährungssicherheit.",
+     "Erläutere Ursachen von Hunger.",
+     "Analysiere die Folgen des Ukrainekriegs für Nordafrika.",
+     "Was bedeutet Ernährungssouveränität?",
+     "Beurteile Strategien gegen Hunger."
+    ],
+    "test": [
+     "Was sind die vier Dimensionen?",
+     "Was traf Nordafrika 2022?",
+     "Was betont Ernährungssouveränität?",
+     "Welche Ursache hat Hunger meist?",
+     "Welches Land ist ein großer Getreideexporteur?"
+    ],
+    "steps": [
+     "Definiere Ernährungssicherheit.",
+     "Analysiere die Dimensionen.",
+     "Erkläre Ursachen am Beispiel.",
+     "Beurteile Strategien."
+    ],
+    "answers": [
+     "Verfügbarkeit, Zugang, Nutzung und Stabilität",
+     "steigende Weizenpreise",
+     "das Recht auf eigene Agrarpolitik",
+     "politische und ökonomische",
+     "die Ukraine"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Landgrabbing",
+    "theory": "Als Landgrabbing bezeichnet man den großflächigen Erwerb oder die Pacht von Land, meist durch Investoren aus dem Ausland oder durch Konzerne, für Exportlandwirtschaft, Biokraftstoffe oder Spekulation. Betroffen sind vor allem Afrika, Südostasien und Lateinamerika. Lokale Bauern verlieren oft ihre Nutzungsrechte, weil diese nicht formal eingetragen sind.",
+    "sample": "In Äthiopien wurden große Flächen an ausländische Investoren verpachtet, während das Land Nahrungsmittelhilfe erhielt.",
+    "worked": "Der Widerspruch zeigt, dass Investitionen nicht automatisch die lokale Ernährungslage verbessern.",
+    "exercises": [
+     "Definiere Landgrabbing.",
+     "Nenne Motive der Investoren.",
+     "Erkläre die Folgen für lokale Bevölkerung.",
+     "Analysiere das Beispiel Äthiopien.",
+     "Beurteile Leitlinien für verantwortungsvolle Landinvestitionen."
+    ],
+    "test": [
+     "Was ist Landgrabbing?",
+     "Welche Regionen sind betroffen?",
+     "Warum verlieren Bauern ihre Rechte?",
+     "Nenne ein Motiv der Investoren.",
+     "Welches Land verpachtete große Flächen?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Analysiere Akteure und Interessen.",
+     "Danach: Erkläre Folgen.",
+     "Beurteile Regulierungen."
+    ],
+    "answers": [
+     "großflächiger Erwerb oder Pacht von Land",
+     "Afrika, Südostasien und Lateinamerika",
+     "weil ihre Rechte nicht eingetragen sind",
+     "Biokraftstoffe",
+     "Äthiopien"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Landnutzungskonflikte: Teller, Tank oder Trog",
+    "theory": "Ackerflächen sind begrenzt. Sie werden für Nahrung (Teller), Bioenergie (Tank) und Tierfutter (Trog) genutzt. Etwa ein Drittel der weltweiten Getreideernte wird verfüttert, ein Teil zu Biokraftstoffen verarbeitet. Zusätzlich konkurrieren Siedlung, Naturschutz und Solarparks um Fläche. Agri-Photovoltaik will Strom und Landwirtschaft auf derselben Fläche verbinden.",
+    "sample": "In Deutschland wächst auf etwa einem Fünftel der Ackerfläche Mais, ein großer Teil davon für Biogasanlagen.",
+    "worked": "Die Förderung von Biogas führte zu Maismonokulturen. Das zeigt die Konkurrenz zwischen Energie- und Nahrungsproduktion.",
+    "exercises": [
+     "Erläutere die Konkurrenz Teller–Tank–Trog.",
+     "Analysiere den Maisanbau für Biogas.",
+     "Was ist Agri-Photovoltaik?",
+     "Werte eine Grafik zur Flächennutzung aus.",
+     "Beurteile Lösungsansätze für Flächenkonkurrenz."
+    ],
+    "test": [
+     "Wofür steht Tank?",
+     "Wie viel des Getreides wird weltweit verfüttert?",
+     "Wofür wird viel Mais in Deutschland angebaut?",
+     "Was verbindet Agri-Photovoltaik?",
+     "Nenne einen weiteren Flächenkonkurrenten."
+    ],
+    "steps": [
+     "Beschreibe die Nutzungen.",
+     "Analysiere die Konkurrenz.",
+     "Danach: Erkläre Ursachen.",
+     "Zum Schluss: Beurteile Lösungen."
+    ],
+    "answers": [
+     "Bioenergie",
+     "etwa ein Drittel",
+     "für Biogasanlagen",
+     "Strom und Landwirtschaft",
+     "Siedlung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Bodendegradation und Wasser in der Landwirtschaft",
+    "theory": "Weltweit ist ein großer Teil der Ackerböden durch Erosion, Versalzung, Verdichtung und Humusverlust geschädigt. Bewässerung steigert Erträge, kann aber bei schlechter Drainage zu Versalzung führen. Grundwasser wird vielerorts übernutzt, etwa in Indien oder Kalifornien. Konservierende Bodenbearbeitung, Tropfbewässerung und Fruchtfolgen wirken entgegen.",
+    "sample": "Im Punjab in Indien sinkt der Grundwasserspiegel jedes Jahr, weil Brunnen für Reis- und Weizenanbau pumpen.",
+    "worked": "Subventionierter Strom macht das Pumpen billig. Langfristig gefährdet die Übernutzung die Landwirtschaft der Region.",
+    "exercises": [
+     "Nenne Formen der Bodendegradation.",
+     "Erkläre die Entstehung von Versalzung.",
+     "Analysiere die Grundwasserübernutzung im Punjab.",
+     "Was ist Tropfbewässerung?",
+     "Beurteile Maßnahmen zum Bodenschutz."
+    ],
+    "test": [
+     "Was führt bei Bewässerung zur Versalzung?",
+     "Wo sinkt der Grundwasserspiegel stark?",
+     "Warum ist Pumpen im Punjab billig?",
+     "Nenne eine bodenschonende Maßnahme.",
+     "Was ist Bodenverdichtung?"
+    ],
+    "steps": [
+     "Beschreibe die Schäden.",
+     "Erkläre die Ursachen.",
+     "Analysiere ein Fallbeispiel.",
+     "Beurteile Gegenmaßnahmen."
+    ],
+    "answers": [
+     "schlechte Drainage",
+     "im Punjab",
+     "wegen subventionierten Stroms",
+     "Tropfbewässerung",
+     "das Zusammenpressen des Bodens durch schwere Maschinen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Methoden: Statistik und Modelle",
+    "theory": "Geographische Analysen nutzen statistische Kennwerte wie Mittelwert, Median, Spannweite und Korrelation sowie Modelle zur Vereinfachung komplexer Realität. Eine Korrelation zeigt einen Zusammenhang, beweist aber keine Ursache. Modelle wie das Zentrale-Orte-Modell oder Stadtmodelle sind Werkzeuge, deren Annahmen man kennen muss.",
+    "sample": "Länder mit hohem BIP pro Kopf haben meist niedrige Geburtenraten.",
+    "worked": "Die Korrelation ist stark, aber die Ursache liegt in vermittelnden Faktoren wie Bildung und Alterssicherung. Statistik braucht Interpretation.",
+    "exercises": [
+     "Unterscheide Mittelwert und Median.",
+     "Erkläre den Unterschied zwischen Korrelation und Kausalität.",
+     "Berechne Mittelwert und Spannweite einer Datenreihe.",
+     "Nenne Annahmen des Zentrale-Orte-Modells.",
+     "Beurteile Nutzen und Grenzen geographischer Modelle."
+    ],
+    "test": [
+     "Was zeigt eine Korrelation?",
+     "Was ist der Median?",
+     "Was ist die Spannweite?",
+     "Beweist Korrelation eine Ursache?",
+     "Wozu dienen Modelle?"
+    ],
+    "steps": [
+     "Wähle passende Kennwerte.",
+     "Berechne und stelle dar.",
+     "Interpretiere Zusammenhänge.",
+     "Reflektiere Grenzen."
+    ],
+    "answers": [
+     "einen statistischen Zusammenhang",
+     "der mittlere Wert einer geordneten Reihe",
+     "Differenz zwischen größtem und kleinstem Wert",
+     "nein",
+     "zur Vereinfachung der Realität"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Fallarbeit: zwei Kontinente im Vergleich",
+    "theory": "Ein Vergleich zweier Großräume, etwa Afrika und Südostasien, untersucht Bevölkerung, Wirtschaft, Urbanisierung, Ressourcen und Entwicklung nach gleichen Kriterien. Man erkennt unterschiedliche Entwicklungspfade: Südostasien wuchs durch Exportindustrialisierung, viele afrikanische Staaten bleiben rohstoffabhängig. Verallgemeinerungen müssen innere Vielfalt berücksichtigen.",
+    "sample": "Vietnam wurde in drei Jahrzehnten zu einem wichtigen Elektronikexporteur.",
+    "worked": "Investitionen, günstige Arbeitskräfte und Integration in Wertschöpfungsketten trieben die Entwicklung. Das Modell ist nicht einfach übertragbar.",
+    "exercises": [
+     "Lege Kriterien für einen Großraumvergleich fest.",
+     "Vergleiche Afrika und Südostasien nach Wirtschaftsstruktur.",
+     "Erkläre den Aufstieg Vietnams.",
+     "Warum sind Verallgemeinerungen problematisch?",
+     "Formuliere ein begründetes Fazit zum Vergleich."
+    ],
+    "test": [
+     "Wodurch wuchs Südostasien?",
+     "Was exportiert Vietnam stark?",
+     "Wovon sind viele afrikanische Staaten abhängig?",
+     "Was müssen Verallgemeinerungen beachten?",
+     "Was ist ein Entwicklungspfad?"
+    ],
+    "steps": [
+     "Lege Kriterien fest.",
+     "Sammle vergleichbare Daten.",
+     "Analysiere Unterschiede.",
+     "Zum Schluss: Ziehe ein Fazit."
+    ],
+    "answers": [
+     "durch Exportindustrialisierung",
+     "Elektronik",
+     "von Rohstoffen",
+     "die innere Vielfalt",
+     "ein typischer Verlauf der Entwicklung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Klimapolitik zwischen Staaten",
+    "theory": "Klimapolitik ist ein globales Kooperationsproblem: Emissionen wirken weltweit, Kosten der Vermeidung fallen national an. Seit dem Pariser Abkommen legen Staaten nationale Klimaziele (NDCs) fest. Streitpunkte sind historische Verantwortung, Finanzhilfen für ärmere Länder und ein Fonds für Verluste und Schäden. Der CO₂-Preis ist ein zentrales Instrument.",
+    "sample": "Die EU besteuert über einen CO₂-Grenzausgleich bestimmte Importe nach ihrem CO₂-Gehalt.",
+    "worked": "So soll verhindert werden, dass Produktion in Länder mit schwächerem Klimaschutz abwandert. Handelspartner kritisieren das Instrument.",
+    "exercises": [
+     "Erkläre, warum Klimaschutz ein Kooperationsproblem ist.",
+     "Was sind NDCs?",
+     "Erläutere die Frage historischer Verantwortung.",
+     "Was ist der CO₂-Grenzausgleich?",
+     "Beurteile die Wirksamkeit internationaler Klimapolitik."
+    ],
+    "test": [
+     "Wofür steht NDC?",
+     "Was ist ein CO₂-Preis?",
+     "Was soll der Grenzausgleich verhindern?",
+     "Welcher Fonds wurde zuletzt beschlossen?",
+     "Wer trägt historisch die größte Verantwortung?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgangslage.",
+     "Analysiere Interessen der Staaten.",
+     "Erkläre Instrumente.",
+     "Beurteile die Ergebnisse."
+    ],
+    "answers": [
+     "nationaler Klimabeitrag",
+     "ein Preis für CO₂-Ausstoß",
+     "die Abwanderung von Produktion",
+     "ein Fonds für Verluste und Schäden",
+     "die frühen Industrieländer"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Jahresbilanz: argumentative Erdkunde",
+    "theory": "Im Abitur verlangen Aufgaben im Anforderungsbereich III, Raumentwicklungen zu beurteilen oder Maßnahmen zu bewerten. Eine Erörterung stellt Pro- und Kontra-Argumente aus Materialien gegenüber, gewichtet sie nach Kriterien (ökologisch, ökonomisch, sozial, politisch) und führt zu einem eigenen, begründeten Urteil. Perspektivwechsel und Fachbegriffe sind zentral.",
+    "sample": "Aufgabe: Bewerten Sie den Bau eines Rechenzentrums im Taunus unter Nachhaltigkeitsaspekten.",
+    "worked": "Ein gutes Urteil berücksichtigt Arbeitsplätze, Steuereinnahmen, Energie- und Wasserbedarf, Flächenverbrauch und Abwärmenutzung.",
+    "exercises": [
+     "Erstelle Kriterien für eine Bewertung.",
+     "Sammle Pro- und Kontra-Argumente zu einem Raumprojekt.",
+     "Gewichte Argumente begründet.",
+     "Schreibe eine Erörterung mit Fazit.",
+     "Nimm die Perspektive verschiedener Akteure ein."
+    ],
+    "test": [
+     "Welcher AFB verlangt Urteile?",
+     "Nach welchen Kriterien gewichtet man?",
+     "Was steht am Ende einer Erörterung?",
+     "Warum ist Perspektivwechsel wichtig?",
+     "Was belastet ein Rechenzentrum?"
+    ],
+    "steps": [
+     "Kläre die Aufgabe und Kriterien.",
+     "Sammle Argumente aus Materialien.",
+     "Gewichte und vergleiche.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "AFB III",
+     "ökologisch, ökonomisch, sozial, politisch",
+     "ein begründetes Urteil",
+     "um Interessen verschiedener Gruppen zu verstehen",
+     "Energie- und Wasserbedarf"
+    ]
+   }
+  }
+ }
+}

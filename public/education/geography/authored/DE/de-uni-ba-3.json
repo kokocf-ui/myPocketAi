@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "88b951854afab592e803ef10c9f68f32cfd5ede5a1cbf21f0fa76363fba63521",
+ "source": "https://www.uni-frankfurt.de/81622621/BA_Geographie_HF_2019_09_02.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Geographie, Studien- und Prüfungsordnung 2019 i. d. F. 2024, Vertiefungsabschnitt (3. Studienjahr): BA4 Internationale Metropolregionen, BA6b Projekt III GIS in der Humangeographie, BA7 Qualifizierung und Berufspraxis; BSc4a Hydrogeographie, BSc4b Bodengeographie, BSc4c Biogeographie; BA9/BSc Abschlussmodul mit Bachelorarbeit; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Bachelor Geographie, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Seminar, Geländeübung oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "BA4 Internationale Metropolregionen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04"
+   ]
+  },
+  {
+   "title": "BA6b/BA7 GIS-Projekt und Berufspraxis",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l05",
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09",
+    "eu-year-de-advanced-uni-ba-3-l10"
+   ]
+  },
+  {
+   "title": "BSc4a Hydrogeographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13",
+    "eu-year-de-advanced-uni-ba-3-l14"
+   ]
+  },
+  {
+   "title": "BSc4b/c Boden- und Biogeographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l15",
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18",
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20"
+   ]
+  },
+  {
+   "title": "Abschlussmodul: Bachelorarbeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Metropolregionen im internationalen Vergleich",
+    "theory": "Metropolregionen wie Randstad, Île-de-France, Greater London, Rhein-Ruhr oder Rhein-Main unterscheiden sich in Größe, Struktur (mono- oder polyzentrisch), Governance und Wirtschaftsprofil. Der internationale Vergleich nutzt Indikatoren zu Bevölkerung, Wirtschaftsleistung, Erreichbarkeit, Innovation und Lebensqualität. Er macht unterschiedliche Pfade und Steuerungsmodelle sichtbar.",
+    "sample": "Die Randstad mit Amsterdam, Rotterdam, Den Haag und Utrecht ist polyzentrisch, Greater London dagegen stark monozentrisch.",
+    "worked": "Polyzentrische Regionen verteilen Funktionen und Verkehr, monozentrische bündeln Macht und Investitionen.",
+    "exercises": [
+     "Vergleiche Randstad und Greater London nach Struktur und Governance.",
+     "Wähle Indikatoren für einen Metropolenvergleich.",
+     "Ordne Rhein-Main in den europäischen Vergleich ein.",
+     "Erkläre Vor- und Nachteile polyzentrischer Strukturen.",
+     "Präsentiere eine Metropolregion im Seminar."
+    ],
+    "test": [
+     "Welche Städte bilden die Randstad?",
+     "Ist Greater London mono- oder polyzentrisch?",
+     "Nenne einen Indikator für den Vergleich.",
+     "Was bündeln monozentrische Regionen?",
+     "Welche deutsche Metropolregion ist polyzentrisch?"
+    ],
+    "steps": [
+     "Wähle Metropolregionen aus.",
+     "Lege Vergleichsindikatoren fest.",
+     "Analysiere Unterschiede und Gemeinsamkeiten.",
+     "Erkläre unterschiedliche Entwicklungspfade."
+    ],
+    "answers": [
+     "Amsterdam, Rotterdam, Den Haag und Utrecht",
+     "monozentrisch",
+     "die Erreichbarkeit",
+     "Macht und Investitionen",
+     "Rhein-Main"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Metropolen des Globalen Südens",
+    "theory": "Metropolen wie Lagos, Mumbai, São Paulo oder Jakarta wachsen schnell und sind geprägt von Informalität in Wohnen und Arbeit, Infrastrukturdefiziten und starker Ungleichheit. Postkoloniale Stadtforschung kritisiert, dass Theorien aus dem Globalen Norden diese Städte als defizitär beschreiben, statt ihre eigenen Logiken zu verstehen.",
+    "sample": "In Mumbai lebt rund die Hälfte der Bevölkerung in informellen Siedlungen wie Dharavi, das zugleich ein bedeutender Wirtschaftsstandort ist.",
+    "worked": "In Dharavi gibt es Recycling, Töpferei und Lederverarbeitung mit beträchtlichem Umsatz. Informalität ist nicht nur Mangel, sondern auch Ökonomie.",
+    "exercises": [
+     "Beschreibe Merkmale von Metropolen im Globalen Süden.",
+     "Erkläre den Begriff Informalität.",
+     "Analysiere Dharavi als Wohn- und Wirtschaftsraum.",
+     "Was kritisiert die postkoloniale Stadtforschung?",
+     "Diskutiere Strategien gegenüber informellen Siedlungen."
+    ],
+    "test": [
+     "Was ist Dharavi?",
+     "In welcher Stadt liegt es?",
+     "Was kritisiert postkoloniale Stadtforschung?",
+     "Welche Wirtschaft gibt es in Dharavi?",
+     "Was bedeutet Informalität?"
+    ],
+    "steps": [
+     "Beschreibe die Stadtstrukturen genau.",
+     "Erkläre Informalität mit Beispielen.",
+     "Analysiere theoretische Perspektiven.",
+     "Beurteile politische Strategien."
+    ],
+    "answers": [
+     "eine große informelle Siedlung",
+     "in Mumbai",
+     "die Übertragung nördlicher Theorien",
+     "Recycling und Lederverarbeitung",
+     "Tätigkeiten außerhalb staatlicher Regeln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Großprojekte und Stadtentwicklung",
+    "theory": "Großprojekte wie Olympische Spiele, Weltausstellungen, Flughäfen oder neue Stadtteile werden als Motoren der Stadtentwicklung genutzt. Sie können Infrastruktur und Image verbessern, verursachen aber oft Kostenüberschreitungen, Verdrängung und ungenutzte Bauten. Die Forschung untersucht Planungsprozesse, Akteurskoalitionen und langfristige Folgen.",
+    "sample": "Die Olympischen Spiele 2012 in London wurden zur Erneuerung des Ostens der Stadt genutzt.",
+    "worked": "Stratford erhielt neue Verkehrsanbindungen und Wohnungen, gleichzeitig stiegen Mieten und alte Bewohner zogen weg.",
+    "exercises": [
+     "Nenne Ziele von Großprojekten für Städte.",
+     "Analysiere die Olympischen Spiele 2012 in London.",
+     "Warum überschreiten Großprojekte oft ihre Kosten?",
+     "Erläutere Verdrängungseffekte durch Großprojekte.",
+     "Beurteile den Nutzen von Großprojekten für die Bevölkerung."
+    ],
+    "test": [
+     "Welcher Londoner Stadtteil wurde erneuert?",
+     "Wann fanden die Spiele in London statt?",
+     "Nenne ein typisches Problem von Großprojekten.",
+     "Was ist eine Akteurskoalition?",
+     "Was verbessern Großprojekte oft?"
+    ],
+    "steps": [
+     "Beschreibe Ziele des Projekts.",
+     "Analysiere beteiligte Akteure.",
+     "Erkläre kurz- und langfristige Folgen.",
+     "Beurteile Gewinner und Verlierer."
+    ],
+    "answers": [
+     "Stratford",
+     "2012",
+     "Kostenüberschreitungen",
+     "ein Bündnis von Akteuren mit gemeinsamen Zielen",
+     "Infrastruktur und Image"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Planetary Urbanization und Stadt-Land-Beziehungen",
+    "theory": "Neil Brenner und Christian Schmid argumentieren, dass Urbanisierung den gesamten Planeten erfasst: Auch Rohstoffgebiete, Agrarräume und Logistikkorridore sind in städtische Prozesse eingebunden. Die klassische Trennung von Stadt und Land verliert an Erklärungskraft. Kritiker wenden ein, der Begriff werde dadurch beliebig.",
+    "sample": "Kupferminen in der Atacama-Wüste versorgen Städte weltweit mit Rohstoffen für Leitungen und Elektronik.",
+    "worked": "Nach dem Ansatz sind solche Räume Teil eines erweiterten urbanen Gefüges, obwohl dort kaum jemand lebt.",
+    "exercises": [
+     "Erläutere die These der Planetary Urbanization.",
+     "Unterscheide konzentrierte und erweiterte Urbanisierung.",
+     "Analysiere ein Rohstoffgebiet als Teil urbaner Prozesse.",
+     "Diskutiere die Kritik am Ansatz.",
+     "Wende das Konzept auf das Rhein-Main-Umland an."
+    ],
+    "test": [
+     "Wer entwickelte den Ansatz?",
+     "Was ist erweiterte Urbanisierung?",
+     "Welche Wüste dient als Beispiel?",
+     "Welche Trennung verliert an Bedeutung?",
+     "Was kritisieren Gegner?"
+    ],
+    "steps": [
+     "Fasse die Kernthesen zusammen.",
+     "Erkläre zentrale Begriffe.",
+     "Wende das Konzept auf Beispiele an.",
+     "Diskutiere Stärken und Schwächen."
+    ],
+    "answers": [
+     "Neil Brenner und Christian Schmid",
+     "Einbindung entfernter Räume in städtische Prozesse",
+     "die Atacama",
+     "die von Stadt und Land",
+     "die Beliebigkeit des Begriffs"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Projektseminar: Konzeption GIS-gestützter Forschung",
+    "theory": "GIS-gestützte humangeographische Forschung verbindet räumliche Daten mit sozialwissenschaftlichen Fragen, etwa zu Erreichbarkeit, Segregation oder Umweltgerechtigkeit. Die Konzeption umfasst Fragestellung, Datenquellen (Zensus-Raster, OpenStreetMap, amtliche Statistik), räumliche Einheiten, Analyseverfahren und Visualisierung.",
+    "sample": "Fragestellung: Haben Bewohner ärmerer Frankfurter Stadtteile weniger Zugang zu Grünflächen?",
+    "worked": "Die Analyse verbindet Sozialdaten auf Stadtteilebene mit Grünflächen aus Geodaten und Fußwegdistanzen. Das ist eine Frage der Umweltgerechtigkeit.",
+    "exercises": [
+     "Formuliere eine GIS-gestützte Forschungsfrage.",
+     "Wähle Datenquellen für eine Erreichbarkeitsanalyse.",
+     "Was ist Umweltgerechtigkeit?",
+     "Diskutiere das Problem der räumlichen Bezugseinheit.",
+     "Erstelle ein Projektkonzept mit Zeitplan."
+    ],
+    "test": [
+     "Was untersucht Umweltgerechtigkeit?",
+     "Nenne eine Geodatenquelle.",
+     "Was sind räumliche Bezugseinheiten?",
+     "Welche Daten verbindet das Beispiel?",
+     "Was ist ein Zensus-Raster?"
+    ],
+    "steps": [
+     "Formuliere die Forschungsfrage.",
+     "Wähle passende Geodaten aus.",
+     "Plane die räumliche Analyse.",
+     "Lege Visualisierungen fest."
+    ],
+    "answers": [
+     "die ungleiche Verteilung von Umweltqualitäten",
+     "OpenStreetMap",
+     "Gebiete, auf die sich Daten beziehen",
+     "Sozialdaten und Grünflächen",
+     "Bevölkerungsdaten in Gitterzellen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Projektseminar: GIS-gestützte Analyse raumbezogener Daten",
+    "theory": "Die Analyse nutzt Netzwerkanalysen für Erreichbarkeit, Hotspot-Analysen (Getis-Ord) für räumliche Häufungen und Regressionsmodelle mit räumlicher Komponente. Ergebnisse werden in Karten dargestellt, die Klassenbildung und Farbwahl bewusst nutzen. Die Interpretation berücksichtigt das Modifiable Areal Unit Problem.",
+    "sample": "Eine Hotspot-Analyse zeigt Häufungen hoher Kinderarmut in wenigen Frankfurter Stadtteilen.",
+    "worked": "Die Methode prüft, ob die Häufung statistisch signifikant ist. So unterscheidet man zufällige von systematischen Mustern.",
+    "exercises": [
+     "Führe eine Netzwerkanalyse für Fußwege durch.",
+     "Erkläre die Hotspot-Analyse nach Getis-Ord.",
+     "Was ist das Modifiable Areal Unit Problem?",
+     "Erstelle eine Karte zu Erreichbarkeit von Grünflächen.",
+     "Interpretiere die Ergebnisse vorsichtig."
+    ],
+    "test": [
+     "Was zeigt eine Hotspot-Analyse?",
+     "Wofür steht MAUP?",
+     "Was berechnet eine Netzwerkanalyse?",
+     "Was prüft die Signifikanz bei Hotspots?",
+     "Welche Häufung zeigt das Beispiel?"
+    ],
+    "steps": [
+     "Bereite die Geodaten auf.",
+     "Führe räumliche Analysen durch.",
+     "Prüfe die statistische Signifikanz.",
+     "Visualisiere und interpretiere."
+    ],
+    "answers": [
+     "räumliche Häufungen",
+     "Modifiable Areal Unit Problem",
+     "Erreichbarkeiten im Wegenetz",
+     "ob die Häufung zufällig ist",
+     "hohe Kinderarmut"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Berufsfelder für Geographinnen und Geographen",
+    "theory": "Geographen arbeiten in Stadt- und Regionalplanung, Wirtschaftsförderung, Umwelt- und Klimaschutz, Geoinformatik, Verkehrsplanung, Immobilienwirtschaft, Entwicklungszusammenarbeit, Tourismus, Marktforschung und Wissenschaft. Gefragt sind Methodenkompetenzen (GIS, Statistik), Systemdenken und Kommunikationsfähigkeit.",
+    "sample": "Eine Absolventin arbeitet als Klimaanpassungsmanagerin einer Kommune und erstellt ein Hitzeschutzkonzept.",
+    "worked": "Sie nutzt Stadtklimakarten, Sozialdaten und Beteiligungsformate. Das Beispiel zeigt die Verbindung von Physischer und Humangeographie im Beruf.",
+    "exercises": [
+     "Nenne zehn Berufsfelder für Geographen.",
+     "Welche Kompetenzen sind besonders gefragt?",
+     "Beschreibe die Arbeit einer Klimaanpassungsmanagerin.",
+     "Recherchiere Stellenanzeigen für Geographen.",
+     "Erstelle ein eigenes Kompetenzprofil."
+    ],
+    "test": [
+     "Nenne ein Berufsfeld für Geographen.",
+     "Welche Methodenkompetenzen sind gefragt?",
+     "Was erstellt die Klimaanpassungsmanagerin?",
+     "Was verbindet ihr Beruf?",
+     "Was ist Systemdenken?"
+    ],
+    "steps": [
+     "Sammle mögliche Berufsfelder.",
+     "Analysiere geforderte Kompetenzen.",
+     "Vergleiche mit deinem Profil.",
+     "Plane nächste Qualifizierungsschritte."
+    ],
+    "answers": [
+     "Stadtplanung",
+     "GIS und Statistik",
+     "ein Hitzeschutzkonzept",
+     "Physische und Humangeographie",
+     "das Denken in Wechselwirkungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Berufspraktikum und Reflexion",
+    "theory": "Im Modul Qualifizierung und Berufspraxis absolvieren Studierende ein Praktikum, etwa in Planungsbüros, Behörden, Unternehmen oder NGOs. Ein Praktikumsbericht reflektiert Aufgaben, angewandte Kenntnisse, Lernerfahrungen und Berufsperspektiven. Praktika sind häufig ein Einstieg in das Berufsleben.",
+    "sample": "Ein Praktikant beim Regionalverband FrankfurtRheinMain wirkt an der Auswertung von Pendlerdaten für den Regionalplan mit.",
+    "worked": "Er wendet Statistik und GIS aus dem Studium praktisch an und lernt Abläufe der Planungsverwaltung kennen.",
+    "exercises": [
+     "Recherchiere geeignete Praktikumsstellen.",
+     "Formuliere ein Bewerbungsschreiben.",
+     "Gliedere einen Praktikumsbericht.",
+     "Reflektiere die Anwendung von Studieninhalten.",
+     "Leite Schlussfolgerungen für deine Berufswahl ab."
+    ],
+    "test": [
+     "Wo können Geographen ein Praktikum machen?",
+     "Was reflektiert ein Praktikumsbericht?",
+     "Was macht der Beispielpraktikant?",
+     "Welche Kenntnisse wendet er an?",
+     "Wofür sind Praktika oft ein Einstieg?"
+    ],
+    "steps": [
+     "Suche eine passende Stelle.",
+     "Bewirb dich mit Profil.",
+     "Dokumentiere Aufgaben im Praktikum.",
+     "Reflektiere im Bericht."
+    ],
+    "answers": [
+     "in Planungsbüros und Behörden",
+     "Aufgaben, Lernerfahrungen und Perspektiven",
+     "Auswertung von Pendlerdaten",
+     "Statistik und GIS",
+     "in das Berufsleben"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Projekt II: Konzeption qualitativer Forschung",
+    "theory": "Im Wahlpflichtprojekt zu qualitativen Verfahren entwickeln Studierende ein Forschungsdesign mit offener Fragestellung, theoretischem Vorverständnis und Fallauswahl (theoretisches Sampling). Erhebungsmethoden sind problemzentrierte und Experteninterviews, Gruppendiskussionen oder Go-Alongs, bei denen Forschende Personen auf ihren Alltagswegen begleiten.",
+    "sample": "Ein Projekt begleitet Lieferfahrer in Frankfurt auf ihren Touren, um Arbeitsbedingungen in der Plattformökonomie zu verstehen.",
+    "worked": "Die Go-Along-Methode zeigt, wie Algorithmen, Verkehr und Zeitdruck den Arbeitsalltag räumlich prägen.",
+    "exercises": [
+     "Formuliere eine offene qualitative Forschungsfrage.",
+     "Erkläre theoretisches Sampling.",
+     "Unterscheide problemzentrierte und Experteninterviews.",
+     "Was ist ein Go-Along?",
+     "Plane den Feldzugang für ein Projekt."
+    ],
+    "test": [
+     "Was ist theoretisches Sampling?",
+     "Welche Methode begleitet Personen auf Alltagswegen?",
+     "Wen begleitet das Beispielprojekt?",
+     "Was ist ein Experteninterview?",
+     "Wie ist eine qualitative Frage formuliert?"
+    ],
+    "steps": [
+     "Formuliere eine offene Frage.",
+     "Begründe die Fallauswahl.",
+     "Wähle passende Erhebungsmethoden.",
+     "Plane den Zugang zum Feld."
+    ],
+    "answers": [
+     "Fallauswahl nach theoretischer Relevanz",
+     "das Go-Along",
+     "Lieferfahrer",
+     "ein Interview mit Fachleuten",
+     "offen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Projekt II: Analyse qualitativer Daten",
+    "theory": "Qualitative Daten werden transkribiert und mit Verfahren wie qualitativer Inhaltsanalyse, Grounded Theory oder Diskursanalyse ausgewertet. Software wie MAXQDA unterstützt das Codieren. Ziel ist, Muster, Typen und Bedeutungen herauszuarbeiten und an Theorien rückzubinden. Zitate aus dem Material belegen die Interpretation.",
+    "sample": "Beim Codieren der Lieferfahrer-Interviews entsteht die Kategorie Zeitdruck durch App-Vorgaben.",
+    "worked": "Die Kategorie wird mit mehreren Interviewstellen belegt und mit Theorien zur Plattformarbeit verknüpft.",
+    "exercises": [
+     "Transkribiere einen Interviewausschnitt.",
+     "Entwickle ein Kategoriensystem.",
+     "Vergleiche Inhaltsanalyse und Grounded Theory.",
+     "Belege eine Kategorie mit Zitaten.",
+     "Binde Ergebnisse an eine Theorie zurück."
+    ],
+    "test": [
+     "Was bedeutet Transkribieren?",
+     "Wofür nutzt man MAXQDA?",
+     "Was ist Codieren?",
+     "Welche Kategorie entstand im Beispiel?",
+     "Was belegt die Interpretation?"
+    ],
+    "steps": [
+     "Transkribiere die Interviews.",
+     "Codiere das Material.",
+     "Danach: Bilde Kategorien.",
+     "Interpretiere theoriegeleitet."
+    ],
+    "answers": [
+     "Verschriftlichung von Gesprochenem",
+     "zum Codieren qualitativer Daten",
+     "Zuordnung von Textstellen zu Kategorien",
+     "Zeitdruck durch App-Vorgaben",
+     "Zitate aus dem Material"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Abflussbildung und Hochwasser",
+    "theory": "Abfluss entsteht durch Oberflächenabfluss, Zwischenabfluss und Basisabfluss aus dem Grundwasser. Welche Komponente dominiert, hängt von Niederschlag, Boden, Vorfeuchte, Relief und Landnutzung ab. Hochwasserstatistik bestimmt Jährlichkeiten (z. B. HQ100). Hochwasserrisikomanagement verbindet technischen und natürlichen Rückhalt.",
+    "sample": "Ein HQ100 tritt statistisch einmal in hundert Jahren auf, kann aber auch zwei Jahre hintereinander vorkommen.",
+    "worked": "Die Jährlichkeit ist eine Wahrscheinlichkeit, kein Zeitplan. Mit dem Klimawandel verschieben sich die Werte.",
+    "exercises": [
+     "Unterscheide die Abflusskomponenten.",
+     "Welche Faktoren steuern die Abflussbildung?",
+     "Erkläre den Begriff HQ100.",
+     "Interpretiere eine Hochwasserganglinie.",
+     "Beurteile Maßnahmen des Hochwasserrisikomanagements."
+    ],
+    "test": [
+     "Was ist Basisabfluss?",
+     "Was bedeutet HQ100?",
+     "Was beeinflusst die Vorfeuchte?",
+     "Was ist Zwischenabfluss?",
+     "Was verbindet Risikomanagement?"
+    ],
+    "steps": [
+     "Beschreibe die Komponenten.",
+     "Erkläre steuernde Faktoren.",
+     "Werte Statistiken aus.",
+     "Beurteile Maßnahmen."
+    ],
+    "answers": [
+     "Abfluss aus dem Grundwasser",
+     "Hochwasser mit Jährlichkeit 100",
+     "wie viel Wasser der Boden noch aufnehmen kann",
+     "Abfluss im Boden oberhalb des Grundwassers",
+     "technischen und natürlichen Rückhalt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Grundwasser und Wasserversorgung",
+    "theory": "Grundwasser füllt Poren und Klüfte im Untergrund (Grundwasserleiter). Neubildung erfolgt durch versickernden Niederschlag, vor allem im Winterhalbjahr. Übernutzung senkt den Grundwasserspiegel, Nitrat aus der Landwirtschaft belastet die Qualität. Im Hessischen Ried wird Grundwasser künstlich angereichert.",
+    "sample": "Trockene Winter verringern die Grundwasserneubildung, auch wenn der Sommer verregnet ist.",
+    "worked": "Im Sommer verdunstet und verbraucht die Vegetation den Großteil des Regens. Darum ist der Winter für die Neubildung entscheidend.",
+    "exercises": [
+     "Erkläre den Aufbau eines Grundwasserleiters.",
+     "Wann wird vor allem Grundwasser neu gebildet?",
+     "Erläutere die Nitratbelastung des Grundwassers.",
+     "Analysiere die Grundwasserbewirtschaftung im Hessischen Ried.",
+     "Beurteile Folgen des Klimawandels für das Grundwasser."
+    ],
+    "test": [
+     "Was ist ein Grundwasserleiter?",
+     "Wann findet die meiste Neubildung statt?",
+     "Was belastet das Grundwasser oft?",
+     "Wo wird Grundwasser künstlich angereichert?",
+     "Warum trägt Sommerregen wenig bei?"
+    ],
+    "steps": [
+     "Beschreibe den Untergrund.",
+     "Erkläre die Neubildung.",
+     "Analysiere Belastungen.",
+     "Beurteile die Bewirtschaftung."
+    ],
+    "answers": [
+     "eine wasserführende Gesteinsschicht",
+     "im Winterhalbjahr",
+     "Nitrat",
+     "im Hessischen Ried",
+     "wegen Verdunstung und Pflanzenverbrauch"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Hydrologische Modellierung",
+    "theory": "Hydrologische Modelle simulieren den Wasserhaushalt eines Einzugsgebiets. Konzeptionelle Modelle fassen Prozesse in Speichern zusammen, physikalisch basierte Modelle rechnen räumlich verteilt mit Gleichungen. Modelle werden kalibriert, validiert und für Szenarien genutzt, etwa zu Klimawandel oder Landnutzungsänderung.",
+    "sample": "Ein Modell der Nidda wird mit Abflussdaten 2000–2010 kalibriert und mit 2011–2020 validiert.",
+    "worked": "Nur wenn es die unabhängigen Jahre gut nachbildet, darf man ihm für Zukunftsszenarien vertrauen.",
+    "exercises": [
+     "Unterscheide konzeptionelle und physikalisch basierte Modelle.",
+     "Was bedeuten Kalibrierung und Validierung?",
+     "Erkläre ein einfaches Speichermodell.",
+     "Nenne Gütemaße für Modelle.",
+     "Diskutiere Unsicherheiten von Szenarien."
+    ],
+    "test": [
+     "Was ist Kalibrierung?",
+     "Was ist Validierung?",
+     "Was ist ein konzeptionelles Modell?",
+     "Welcher Fluss dient als Beispiel?",
+     "Wofür nutzt man Modelle?"
+    ],
+    "steps": [
+     "Wähle einen Modelltyp.",
+     "Kalibriere mit Messdaten.",
+     "Validiere unabhängig.",
+     "Zum Schluss: Rechne Szenarien."
+    ],
+    "answers": [
+     "Anpassung der Parameter an Messdaten",
+     "Prüfung an unabhängigen Daten",
+     "ein Modell mit vereinfachten Speichern",
+     "die Nidda",
+     "für Szenarien"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Gewässerökologie und Renaturierung",
+    "theory": "Die EU-Wasserrahmenrichtlinie verlangt einen guten ökologischen Zustand der Gewässer. Bewertet werden Gewässerstruktur, Wasserqualität und Lebensgemeinschaften. Viele deutsche Flüsse verfehlen das Ziel wegen Begradigung, Wehren und Nährstoffen. Renaturierung schafft Strukturvielfalt, Durchgängigkeit und Auenanbindung.",
+    "sample": "An der Nidda in Frankfurt wurden Wehre zurückgebaut, damit Fische wieder wandern können.",
+    "worked": "Durchgängigkeit ist eine Voraussetzung für einen guten ökologischen Zustand. Monitoring prüft den Erfolg.",
+    "exercises": [
+     "Was verlangt die Wasserrahmenrichtlinie?",
+     "Nenne Kriterien des ökologischen Zustands.",
+     "Warum verfehlen viele Flüsse das Ziel?",
+     "Erläutere Maßnahmen der Renaturierung.",
+     "Beurteile den Erfolg einer Renaturierung."
+    ],
+    "test": [
+     "Was ist das Ziel der Wasserrahmenrichtlinie?",
+     "Was ist Durchgängigkeit?",
+     "Warum wurden Wehre zurückgebaut?",
+     "Was bewertet man am Gewässer?",
+     "Was prüft das Monitoring?"
+    ],
+    "steps": [
+     "Bewerte den Ausgangszustand.",
+     "Danach: Plane Maßnahmen.",
+     "Danach: Setze sie um.",
+     "Überprüfe den Erfolg."
+    ],
+    "answers": [
+     "guter ökologischer Zustand",
+     "freie Wanderung für Gewässerorganismen",
+     "damit Fische wandern können",
+     "Struktur, Qualität und Lebensgemeinschaften",
+     "den Erfolg der Maßnahmen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Bodenklassifikation und Bodenkartierung",
+    "theory": "Böden werden in Deutschland nach der Bodenkundlichen Kartieranleitung (KA5/KA6) klassifiziert, international nach der World Reference Base (WRB). Bodenkarten entstehen aus Profilen, Bohrungen, Relief und Ausgangsgestein. Bodenfunktionen werden für Planung bewertet, etwa Ertragsfähigkeit oder Wasserspeicherung.",
+    "sample": "Eine Parabraunerde aus Löss heißt nach WRB Luvisol.",
+    "worked": "Nationale und internationale Systeme verwenden unterschiedliche Namen. Für Vergleiche muss man beide kennen.",
+    "exercises": [
+     "Vergleiche KA5 und WRB.",
+     "Ordne deutsche Bodentypen WRB-Gruppen zu.",
+     "Beschreibe den Ablauf einer Bodenkartierung.",
+     "Was ist eine Bodenfunktionsbewertung?",
+     "Erstelle eine Bodenkarte für eine Fläche."
+    ],
+    "test": [
+     "Was ist die WRB?",
+     "Wie heißt Parabraunerde nach WRB?",
+     "Was ist die KA5?",
+     "Woraus entstehen Bodenkarten?",
+     "Wofür bewertet man Bodenfunktionen?"
+    ],
+    "steps": [
+     "Zuerst: Nimm Profile auf.",
+     "Klassifiziere nach Systemen.",
+     "Kartiere die Fläche.",
+     "Bewerte Bodenfunktionen."
+    ],
+    "answers": [
+     "die internationale Bodenklassifikation",
+     "Luvisol",
+     "die deutsche Kartieranleitung",
+     "aus Profilen und Bohrungen",
+     "für die Planung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Bodendegradation und Bodenschutz",
+    "theory": "Böden werden durch Erosion, Verdichtung, Versiegelung, Humusverlust, Versalzung und Schadstoffe geschädigt. Das Bundes-Bodenschutzgesetz soll Bodenfunktionen sichern. Weltweit ist ein großer Teil der Böden degradiert. Bodenschutz umfasst konservierende Bodenbearbeitung, Zwischenfrüchte, Humusaufbau und Flächensparen.",
+    "sample": "Zwischenfrüchte wie Phacelia schützen den Boden im Winter vor Erosion und fördern das Bodenleben.",
+    "worked": "Der Boden bleibt bedeckt, Wurzeln stabilisieren ihn. Das ist eine einfache, wirksame Bodenschutzmaßnahme.",
+    "exercises": [
+     "Nenne sechs Formen der Bodendegradation.",
+     "Was regelt das Bundes-Bodenschutzgesetz?",
+     "Erkläre die Wirkung von Zwischenfrüchten.",
+     "Was ist konservierende Bodenbearbeitung?",
+     "Beurteile Humusaufbau als Klimaschutz."
+    ],
+    "test": [
+     "Welches Gesetz schützt Böden?",
+     "Was ist eine Zwischenfrucht?",
+     "Nenne eine Form der Degradation.",
+     "Was stabilisiert den Boden?",
+     "Was ist Humusaufbau?"
+    ],
+    "steps": [
+     "Erkenne die Schadensformen.",
+     "Analysiere Ursachen.",
+     "Wähle Schutzmaßnahmen.",
+     "Beurteile ihre Wirkung."
+    ],
+    "answers": [
+     "das Bundes-Bodenschutzgesetz",
+     "eine Pflanze zwischen zwei Hauptkulturen",
+     "die Verdichtung",
+     "Wurzeln",
+     "Anreicherung organischer Substanz"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Biogeographie: Arealkunde und Ausbreitung",
+    "theory": "Die Arealkunde untersucht Verbreitungsgebiete (Areale) von Arten. Ursachen sind Klima, Boden, Ausbreitungsfähigkeit, Barrieren und Geschichte. Endemiten kommen nur in einem begrenzten Gebiet vor. Durch den Klimawandel verschieben sich Areale polwärts und in die Höhe; invasive Arten breiten sich durch menschlichen Transport aus.",
+    "sample": "Die Asiatische Tigermücke breitet sich seit einigen Jahren auch in Hessen aus.",
+    "worked": "Warme Sommer und Transportwege begünstigen sie. Ihr Auftreten ist auch gesundheitlich relevant.",
+    "exercises": [
+     "Was ist ein Areal?",
+     "Nenne Faktoren der Verbreitung.",
+     "Was sind Endemiten?",
+     "Erkläre Arealverschiebungen durch den Klimawandel.",
+     "Analysiere die Ausbreitung einer invasiven Art."
+    ],
+    "test": [
+     "Was ist ein Endemit?",
+     "Welche Mücke breitet sich in Hessen aus?",
+     "In welche Richtung verschieben sich Areale?",
+     "Was ist eine Barriere?",
+     "Was begünstigt invasive Arten?"
+    ],
+    "steps": [
+     "Beschreibe das Areal.",
+     "Erkläre Verbreitungsfaktoren.",
+     "Analysiere Veränderungen.",
+     "Zum Schluss: Beurteile Folgen."
+    ],
+    "answers": [
+     "eine Art mit begrenztem Verbreitungsgebiet",
+     "die Asiatische Tigermücke",
+     "polwärts und in die Höhe",
+     "ein Hindernis für die Ausbreitung",
+     "menschlicher Transport"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Vegetationsgeographie und Naturschutz",
+    "theory": "Die Vegetationsgeographie untersucht Pflanzengesellschaften, ihre Standortbedingungen und ihre Dynamik (Sukzession). Vegetationsaufnahmen erfassen Arten und Deckungsgrade. Naturschutz nutzt diese Kenntnisse für Schutzgebiete, Pflege und Biotopverbund. In Hessen sind Magerrasen und Streuobstwiesen artenreiche Kulturlandschaften.",
+    "sample": "Eine Streuobstwiese wird nicht mehr genutzt; Gebüsch breitet sich aus und verdrängt seltene Pflanzen.",
+    "worked": "Ohne Pflege verläuft eine Sukzession zum Wald. Für Artenvielfalt muss die Wiese gemäht oder beweidet werden.",
+    "exercises": [
+     "Was ist eine Vegetationsaufnahme?",
+     "Erkläre den Begriff Sukzession.",
+     "Warum brauchen Streuobstwiesen Pflege?",
+     "Was ist ein Biotopverbund?",
+     "Führe eine Vegetationsaufnahme auf einer Wiese durch."
+    ],
+    "test": [
+     "Was ist Sukzession?",
+     "Was erfasst eine Vegetationsaufnahme?",
+     "Welche Kulturlandschaften sind in Hessen artenreich?",
+     "Was passiert ohne Pflege?",
+     "Was verbindet ein Biotopverbund?"
+    ],
+    "steps": [
+     "Nimm die Vegetation auf.",
+     "Bestimme Standortfaktoren.",
+     "Erkläre die Dynamik.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "zeitliche Abfolge von Pflanzengesellschaften",
+     "Arten und Deckungsgrade",
+     "Magerrasen und Streuobstwiesen",
+     "Verbuschung",
+     "Lebensräume"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Moore als Kohlenstoffspeicher",
+    "theory": "Moore bedecken nur einen kleinen Teil der Landfläche, speichern aber etwa doppelt so viel Kohlenstoff wie alle Wälder der Erde. In Deutschland sind über 90 Prozent der Moore entwässert und setzen CO₂ frei. Wiedervernässung und Paludikultur – Nutzung nasser Moorflächen etwa für Schilf – sollen Emissionen senken.",
+    "sample": "Entwässerte Moorböden verursachen in Deutschland einen beträchtlichen Anteil der Treibhausgasemissionen der Landwirtschaft.",
+    "worked": "Obwohl die Flächen klein sind, ist ihre Klimawirkung groß. Moorschutz ist daher ein zentrales Klimaschutzthema.",
+    "exercises": [
+     "Erkläre die Entstehung von Torf.",
+     "Warum setzen entwässerte Moore CO₂ frei?",
+     "Was ist Paludikultur?",
+     "Analysiere Zielkonflikte bei der Wiedervernässung.",
+     "Beurteile Moorschutz als Klimaschutzstrategie."
+    ],
+    "test": [
+     "Wie viel Kohlenstoff speichern Moore im Vergleich zu Wäldern?",
+     "Wie viel der deutschen Moore sind entwässert?",
+     "Wie heißt die Nutzung nasser Moorflächen?",
+     "Was entsteht in Mooren?",
+     "Was senkt die Emissionen?"
+    ],
+    "steps": [
+     "Beschreibe den Moorboden.",
+     "Erkläre den Kohlenstoffkreislauf.",
+     "Analysiere Nutzungskonflikte.",
+     "Zum Schluss: Beurteile Lösungen."
+    ],
+    "answers": [
+     "etwa doppelt so viel",
+     "über 90 Prozent",
+     "Paludikultur",
+     "Torf",
+     "die Wiedervernässung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Stadtböden und urbane Ökologie",
+    "theory": "Stadtböden sind stark vom Menschen geprägt: aufgeschüttet, verdichtet, versiegelt, mit Bauschutt und Schadstoffen durchsetzt (Technosole). Trotzdem erfüllen sie Funktionen für Versickerung, Kühlung und Stadtgrün. Die urbane Ökologie untersucht Lebensgemeinschaften in Städten, die oft überraschend artenreich sind, etwa auf Brachen.",
+    "sample": "Auf einer Industriebrache im Frankfurter Osthafen leben seltene Insekten und Pflanzen trocken-warmer Standorte.",
+    "worked": "Brachen bieten Nischen, die in der intensiv genutzten Agrarlandschaft fehlen. Ihre Bebauung ist daher auch ein Naturschutzthema.",
+    "exercises": [
+     "Was sind Technosole?",
+     "Nenne Funktionen von Stadtböden.",
+     "Warum können Städte artenreich sein?",
+     "Analysiere den ökologischen Wert einer Brache.",
+     "Beurteile Konflikte zwischen Nachverdichtung und Stadtnatur."
+    ],
+    "test": [
+     "Was kennzeichnet Stadtböden?",
+     "Wie heißen von Technik geprägte Böden?",
+     "Wo liegt die Beispielbrache?",
+     "Welche Funktionen erfüllen Stadtböden?",
+     "Was bieten Brachen?"
+    ],
+    "steps": [
+     "Beschreibe die Bodenmerkmale.",
+     "Erkläre ökologische Funktionen.",
+     "Analysiere ein Fallbeispiel.",
+     "Beurteile Planungskonflikte."
+    ],
+    "answers": [
+     "menschliche Überprägung",
+     "Technosole",
+     "im Osthafen",
+     "Versickerung und Kühlung",
+     "ökologische Nischen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Themenfindung und Exposé",
+    "theory": "Die Bachelorarbeit zeigt, dass Studierende eine geographische Fragestellung selbstständig wissenschaftlich bearbeiten können. Themen entstehen aus Seminaren, Projekten, Praktika oder Forschungsschwerpunkten der Betreuenden. Das Exposé umfasst Fragestellung, Forschungsstand, Theorie, Methoden, Gliederung und Zeitplan.",
+    "sample": "Aus einem GIS-Projekt entsteht die Frage: Wie gerecht ist der Zugang zu Grünflächen in Offenbach?",
+    "worked": "Die Frage ist überschaubar, relevant und mit verfügbaren Daten bearbeitbar. Sie passt zu Forschungsschwerpunkten des Instituts.",
+    "exercises": [
+     "Sammle drei mögliche Themen für eine Bachelorarbeit.",
+     "Prüfe die Machbarkeit eines Themas.",
+     "Schreibe ein Exposé von zwei Seiten.",
+     "Finde eine passende Betreuung.",
+     "Erstelle einen Zeitplan."
+    ],
+    "test": [
+     "Was zeigt eine Bachelorarbeit?",
+     "Woraus entstehen Themen?",
+     "Was gehört in ein Exposé?",
+     "Welche Stadt untersucht das Beispiel?",
+     "Was macht ein Thema machbar?"
+    ],
+    "steps": [
+     "Zuerst: Sammle Themenideen.",
+     "Prüfe Relevanz und Machbarkeit.",
+     "Schreibe das Exposé.",
+     "Stimme es mit der Betreuung ab."
+    ],
+    "answers": [
+     "selbstständiges wissenschaftliches Arbeiten",
+     "aus Seminaren und Projekten",
+     "Fragestellung, Methoden und Zeitplan",
+     "Offenbach",
+     "verfügbare Daten und überschaubarer Umfang"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Forschungsstand und Theorie",
+    "theory": "Der Forschungsstand ordnet die eigene Arbeit in bestehende Literatur ein und zeigt Forschungslücken. Systematische Recherche in Fachdatenbanken wie Web of Science oder Scopus und Literaturverwaltung mit Programmen wie Zotero erleichtern die Arbeit. Ein theoretischer Rahmen liefert Begriffe und Hypothesen für die Analyse.",
+    "sample": "Für die Arbeit zur Grünflächengerechtigkeit werden Studien aus der Environmental-Justice-Forschung ausgewertet.",
+    "worked": "Sie zeigen, dass benachteiligte Gruppen oft schlechteren Zugang haben. Die eigene Arbeit prüft das für Offenbach.",
+    "exercises": [
+     "Recherchiere systematisch Literatur zu deinem Thema.",
+     "Lege eine Literaturdatenbank mit Zotero an.",
+     "Fasse den Forschungsstand zusammen.",
+     "Identifiziere eine Forschungslücke.",
+     "Wähle einen theoretischen Rahmen."
+    ],
+    "test": [
+     "Was zeigt der Forschungsstand?",
+     "Nenne eine Fachdatenbank.",
+     "Wofür nutzt man Zotero?",
+     "Was ist eine Forschungslücke?",
+     "Welche Forschungsrichtung nutzt das Beispiel?"
+    ],
+    "steps": [
+     "Recherchiere systematisch.",
+     "Ordne die Literatur.",
+     "Arbeite Lücken heraus.",
+     "Begründe den Theorierahmen."
+    ],
+    "answers": [
+     "bestehende Erkenntnisse und Lücken",
+     "Scopus",
+     "zur Literaturverwaltung",
+     "eine noch nicht untersuchte Frage",
+     "Environmental Justice"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Datenerhebung und Auswertung",
+    "theory": "In der Bachelorarbeit werden Methoden aus dem Studium angewandt: Geländearbeit, Labor, GIS, Statistik, Interviews oder Dokumentenanalyse. Wichtig sind eine nachvollziehbare Dokumentation, Datenschutz, Datenmanagement und Sicherungskopien. Die Auswertung folgt dem geplanten Vorgehen, Abweichungen werden begründet.",
+    "sample": "Für die Offenbach-Studie werden Fußwegdistanzen zu Grünflächen berechnet und mit Sozialdaten auf Ebene statistischer Bezirke verknüpft.",
+    "worked": "Eine Korrelationsanalyse und Karten zeigen die Ergebnisse. Grenzen der Bezugseinheiten werden diskutiert.",
+    "exercises": [
+     "Plane die Datenerhebung für deine Arbeit.",
+     "Lege ein Datenmanagement mit Sicherungen an.",
+     "Führe die Analyse schrittweise durch.",
+     "Dokumentiere Abweichungen vom Plan.",
+     "Erstelle Karten und Diagramme der Ergebnisse."
+    ],
+    "test": [
+     "Was gehört zum Datenmanagement?",
+     "Welche Methoden kann man anwenden?",
+     "Was wird im Beispiel berechnet?",
+     "Was muss bei Abweichungen geschehen?",
+     "Was zeigt die Korrelationsanalyse?"
+    ],
+    "steps": [
+     "Erhebe die Daten sorgfältig.",
+     "Dokumentiere jeden Schritt.",
+     "Werte nach Plan aus.",
+     "Visualisiere die Ergebnisse."
+    ],
+    "answers": [
+     "Ordnung, Dokumentation und Sicherung",
+     "GIS und Statistik",
+     "Fußwegdistanzen zu Grünflächen",
+     "sie müssen begründet werden",
+     "den Zusammenhang von Sozialdaten und Zugang"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Schreiben, Abgabe und Kolloquium",
+    "theory": "Die Bachelorarbeit wird innerhalb der festgelegten Bearbeitungszeit geschrieben und abgegeben. Sie folgt der Gliederung Einleitung, Theorie und Forschungsstand, Methodik, Ergebnisse, Diskussion, Fazit. Gute wissenschaftliche Praxis, korrektes Zitieren und eine eidesstattliche Erklärung sind verpflichtend. Je nach Ordnung folgt eine Präsentation der Ergebnisse.",
+    "sample": "In der Diskussion wird erklärt, dass Grünflächenqualität nicht erfasst wurde, nur die Erreichbarkeit.",
+    "worked": "Das Benennen solcher Grenzen zeigt wissenschaftliche Reflexion und eröffnet Ansätze für weitere Forschung.",
+    "exercises": [
+     "Gliedere deine Bachelorarbeit.",
+     "Schreibe eine Diskussion mit Limitationen.",
+     "Prüfe Zitate und Literaturverzeichnis.",
+     "Bereite eine zehnminütige Präsentation vor.",
+     "Formuliere Ausblicke für weitere Forschung."
+    ],
+    "test": [
+     "Was ist eine eidesstattliche Erklärung?",
+     "Was gehört in die Diskussion?",
+     "Wie ist die Arbeit gegliedert?",
+     "Was wurde im Beispiel nicht erfasst?",
+     "Was eröffnet das Benennen von Grenzen?"
+    ],
+    "steps": [
+     "Gliedere und schreibe.",
+     "Diskutiere Ergebnisse kritisch.",
+     "Prüfe formale Anforderungen.",
+     "Präsentiere die Arbeit."
+    ],
+    "answers": [
+     "Versicherung, die Arbeit selbstständig verfasst zu haben",
+     "Einordnung und Grenzen der Ergebnisse",
+     "Einleitung bis Fazit",
+     "die Grünflächenqualität",
+     "Ansätze für weitere Forschung"
+    ]
+   }
+  }
+ }
+}

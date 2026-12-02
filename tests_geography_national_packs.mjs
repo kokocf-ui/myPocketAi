@@ -15,17 +15,20 @@ const urls=[];
 const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','./public/education/');return {ok:true,json:async()=>JSON.parse(await read(path))}};
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'geography',storage:null,fetcher});
 assert.equal(urls[0],'/education/geography/authored/catalog.json');
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','RO']);
+// Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe 11-13, Bachelor Geographie years 1-3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['10','11','12','13','5','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
 for(const entry of loaded.years){
- assert.equal(entry.country,'RO');
- if(entry.stage==='beginner')assert.equal(entry.grade,'4','RO Geography starts in grade 4');
- const pack=await literatureLoadNationalYear(entry,'ro',{subject:'geography',storage:null,fetcher});
- assert.ok(urls.at(-1).startsWith('/education/geography/authored/RO/'));
+ const RO=entry.country==='RO',lang=RO?'ro':'de';
+ if(RO&&entry.stage==='beginner')assert.equal(entry.grade,'4','RO Geography starts in grade 4');
+ const pack=await literatureLoadNationalYear(entry,lang,{subject:'geography',storage:null,fetcher});
+ assert.ok(urls.at(-1).startsWith('/education/geography/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=24);
- assert.match(pack.labels[0],/Geografie/);
+ assert.match(pack.labels[0],RO?/Geografie/:/Erdkunde|Geographie/);
  for(const key of Object.keys(pack.chapters)){
-  const row=pack.chapters[key].ro;
-  assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
-  const m=literatureNationalYearMaterial({pack,country:'RO',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
+  const row=pack.chapters[key][lang];
+  if(RO)assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
+  const m=literatureNationalYearMaterial({pack,country:entry.country,stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
   assert.ok(m.text.includes(row.answers[4]),'test shows answers');
  }
 }

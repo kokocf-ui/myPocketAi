@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "cd37d4db88874d3c3beb0ea8ea120cf1a8e1596daeb5a56a8cc7c19977342c87",
+ "source": "https://www.uni-frankfurt.de/81622621/BA_Geographie_HF_2019_09_02.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Geographie (B.A./B.Sc.), Studien- und Prüfungsordnung vom 3. Juni 2019 i. d. F. vom 21. Juni 2024, Basisabschnitt (1. Studienjahr): B1 Einführung in die Geographie, B2a/b Physische Geographie I/II, B2c Geographische Stadtforschung, B2d Wirtschaftsgeographie, B3a Kartographie, B3b Statistische Verfahren, B4 Praxisfelder der Humangeographie, B5 Vertiefung Physische Geographie; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Bachelor Geographie, 1. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Seminar, Geländeübung oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "B1 Einführung in die Geographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04",
+    "eu-year-de-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "B2 Grundlagen der Physischen und Humangeographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07",
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09",
+    "eu-year-de-advanced-uni-ba-1-l10",
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "B3 Methoden: Kartographie und Statistik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l13",
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15",
+    "eu-year-de-advanced-uni-ba-1-l16",
+    "eu-year-de-advanced-uni-ba-1-l17"
+   ]
+  },
+  {
+   "title": "B4 Praxisfelder der Humangeographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l18",
+    "eu-year-de-advanced-uni-ba-1-l19",
+    "eu-year-de-advanced-uni-ba-1-l20"
+   ]
+  },
+  {
+   "title": "B5 Vertiefung Physische Geographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l21",
+    "eu-year-de-advanced-uni-ba-1-l22",
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Geographie als Wissenschaft: Gegenstand und Geschichte",
+    "theory": "Die wissenschaftliche Geographie entstand im 19. Jahrhundert mit Alexander von Humboldt und Carl Ritter. Sie entwickelte sich von der Länderkunde über die quantitative Revolution der 1960er-Jahre (Raumwissenschaft) zu handlungs- und konstruktivistischen Ansätzen. Heute stehen Physische Geographie, Humangeographie und Mensch-Umwelt-Forschung nebeneinander und arbeiten zunehmend zusammen.",
+    "sample": "Humboldts Naturgemälde der Anden stellte Höhenstufen der Vegetation mit Temperatur, Luftdruck und Nutzung in einem Bild dar.",
+    "worked": "Das Werk verbindet physische und menschliche Faktoren und gilt als früher Ausdruck geographischen Systemdenkens.",
+    "exercises": [
+     "Skizziere die Entwicklung der Geographie seit Humboldt.",
+     "Erläutere die quantitative Revolution.",
+     "Was kritisierten handlungsorientierte Ansätze an der Raumwissenschaft?",
+     "Grenze Physische und Humangeographie voneinander ab.",
+     "Diskutiere die Einheit des Fachs Geographie."
+    ],
+    "test": [
+     "Wer gilt als Begründer der modernen Geographie?",
+     "Wann fand die quantitative Revolution statt?",
+     "Was stellte Humboldts Naturgemälde dar?",
+     "Was ist Länderkunde?",
+     "Welche drei Säulen hat das Fach heute?"
+    ],
+    "steps": [
+     "Ordne die Phasen der Fachgeschichte.",
+     "Nenne die Leitideen jeder Phase.",
+     "Vergleiche Raumverständnisse.",
+     "Reflektiere die Einheit des Fachs."
+    ],
+    "answers": [
+     "Alexander von Humboldt",
+     "in den 1960er-Jahren",
+     "Höhenstufen der Anden mit Klima und Nutzung",
+     "beschreibende Darstellung einzelner Länder",
+     "Physische, Human- und Mensch-Umwelt-Geographie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Raumbegriffe der Geographie",
+    "theory": "Die Geographie arbeitet mit mehreren Raumbegriffen: Raum als Container (physisch-materielle Ausstattung), Raum als System von Lagebeziehungen (Distanzen, Netze), Raum als Kategorie der Wahrnehmung und Raum als gesellschaftliche Konstruktion (Bedeutungen, Macht). Diese Perspektiven ergänzen sich und führen zu unterschiedlichen Fragestellungen.",
+    "sample": "Das Frankfurter Bahnhofsviertel kann als Container (Gebäude, Straßen), als Knoten im Verkehrsnetz, als wahrgenommener Angstraum oder als medial konstruierter Problemraum untersucht werden.",
+    "worked": "Je nach Raumbegriff entstehen andere Forschungsfragen und Methoden. Raum ist also nicht einfach gegeben.",
+    "exercises": [
+     "Erläutere die vier Raumbegriffe.",
+     "Wende alle vier auf einen Ort in Frankfurt an.",
+     "Was bedeutet Raum als soziale Konstruktion?",
+     "Welche Methoden passen zu welchem Raumbegriff?",
+     "Diskutiere, welcher Raumbegriff für Stadtplanung am wichtigsten ist."
+    ],
+    "test": [
+     "Was ist der Containerraum?",
+     "Was beschreibt Raum als System von Lagebeziehungen?",
+     "Was bedeutet Wahrnehmungsraum?",
+     "Welches Viertel dient als Beispiel?",
+     "Was untersucht die konstruktivistische Perspektive?"
+    ],
+    "steps": [
+     "Nenne die Raumbegriffe.",
+     "Erkläre ihre Grundannahmen.",
+     "Wende sie auf ein Beispiel an.",
+     "Leite Fragestellungen ab."
+    ],
+    "answers": [
+     "Raum als physisch-materielle Ausstattung",
+     "Distanzen und Netze",
+     "Raum, wie Menschen ihn wahrnehmen",
+     "das Bahnhofsviertel",
+     "Bedeutungen und Macht"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Geographien der Metropolregion Frankfurt/Rhein-Main",
+    "theory": "Die Metropolregion Frankfurt/Rhein-Main ist ein Labor für geographische Fragen: polyzentrische Struktur, Finanzplatz und Flughafen, Wohnungsmarkt und Segregation, Pendlerverflechtungen, Stadtklima und Grüngürtel, naturräumlich Oberrheingraben, Taunus und Mainebene. Im Grundstudium werden Exkursionen genutzt, um Theorie und Raum zu verbinden.",
+    "sample": "Auf einer Exkursion vom Bankenviertel über das Ostend bis zum Osthafen lassen sich Finanzwirtschaft, Gentrifizierung und Hafenumnutzung beobachten.",
+    "worked": "Auf wenigen Kilometern zeigen sich zentrale Prozesse der Stadtgeographie. Exkursionen schulen den geographischen Blick.",
+    "exercises": [
+     "Beschreibe die Struktur der Metropolregion.",
+     "Plane eine Exkursionsroute zu einem Thema.",
+     "Erläutere naturräumliche Grundlagen der Region.",
+     "Analysiere Pendlerverflechtungen mit Statistiken.",
+     "Erstelle ein Exkursionsprotokoll."
+    ],
+    "test": [
+     "Welcher Naturraum liegt nördlich von Frankfurt?",
+     "Welche Prozesse zeigt das Ostend?",
+     "Was wird am Osthafen umgenutzt?",
+     "Was ist eine Exkursion?",
+     "Was prägt die Metropolregion wirtschaftlich?"
+    ],
+    "steps": [
+     "Wähle ein Exkursionsthema.",
+     "Plane Route und Standorte.",
+     "Beobachte und dokumentiere.",
+     "Verknüpfe mit Theorien."
+    ],
+    "answers": [
+     "der Taunus",
+     "Gentrifizierung",
+     "Hafenflächen",
+     "eine Lehrveranstaltung im Gelände",
+     "Finanzplatz und Flughafen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten in der Geographie",
+    "theory": "Wissenschaftliches Arbeiten umfasst Literaturrecherche (Bibliothekskataloge, Fachdatenbanken), kritisches Lesen, korrektes Zitieren, Erstellen von Exposés und Hausarbeiten sowie das Präsentieren. Geographische Arbeiten verbinden Text mit Karten, Abbildungen und Daten, die eigene Quellenangaben benötigen. Plagiate verstoßen gegen die gute wissenschaftliche Praxis.",
+    "sample": "Eine Hausarbeit zur Gentrifizierung im Ostend nutzt Fachliteratur, Mietspiegeldaten und eine selbst erstellte Karte.",
+    "worked": "Alle Quellen – auch für Daten und Karte – müssen nachvollziehbar angegeben werden.",
+    "exercises": [
+     "Recherchiere drei Fachaufsätze zu einem Thema.",
+     "Erstelle ein Exposé für eine Hausarbeit.",
+     "Unterscheide direktes und indirektes Zitat.",
+     "Wie gibt man Quellen für Karten und Daten an?",
+     "Was gilt als Plagiat?"
+    ],
+    "test": [
+     "Was ist ein Exposé?",
+     "Was ist ein direktes Zitat?",
+     "Welche Quellen braucht eine Karte?",
+     "Was verletzt die gute wissenschaftliche Praxis?",
+     "Wo recherchiert man Fachliteratur?"
+    ],
+    "steps": [
+     "Recherchiere systematisch.",
+     "Lies und exzerpiere kritisch.",
+     "Gliedere und schreibe.",
+     "Belege alle Quellen."
+    ],
+    "answers": [
+     "ein Plan für eine wissenschaftliche Arbeit",
+     "wörtliche Übernahme in Anführungszeichen",
+     "Daten- und Kartengrundlagen",
+     "ein Plagiat",
+     "in Katalogen und Fachdatenbanken"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Maßstabsebenen und Mehrebenenanalyse",
+    "theory": "Geographische Phänomene wirken auf verschiedenen Maßstabsebenen: lokal, regional, national, global. Die Mehrebenenanalyse verbindet diese Ebenen, etwa wenn globale Finanzmärkte lokale Mieten beeinflussen. Der Maßstab bestimmt, welche Prozesse sichtbar werden; Fehlschlüsse entstehen, wenn Ergebnisse unkritisch zwischen Ebenen übertragen werden (ökologischer Fehlschluss).",
+    "sample": "Ein Stadtteil mit hohem Durchschnittseinkommen kann viele arme Haushalte enthalten.",
+    "worked": "Vom Durchschnitt auf Einzelne zu schließen, wäre ein ökologischer Fehlschluss. Maßstabsbewusstsein schützt davor.",
+    "exercises": [
+     "Nenne Maßstabsebenen geographischer Analyse.",
+     "Erläutere eine Mehrebenenanalyse am Beispiel Wohnungsmarkt.",
+     "Was ist ein ökologischer Fehlschluss?",
+     "Wie verändert der Maßstab die sichtbaren Prozesse?",
+     "Diskutiere das Problem veränderbarer Gebietseinheiten."
+    ],
+    "test": [
+     "Was verbindet die Mehrebenenanalyse?",
+     "Wie nennt man den Schluss vom Durchschnitt auf Einzelne?",
+     "Nenne eine Maßstabsebene.",
+     "Wie beeinflussen Finanzmärkte lokale Räume?",
+     "Was bestimmt der Maßstab?"
+    ],
+    "steps": [
+     "Bestimme die Ebenen.",
+     "Analysiere Verknüpfungen.",
+     "Prüfe Übertragbarkeit.",
+     "Vermeide Fehlschlüsse."
+    ],
+    "answers": [
+     "verschiedene Maßstabsebenen",
+     "ökologischer Fehlschluss",
+     "die regionale Ebene",
+     "über Investitionen in Immobilien",
+     "welche Prozesse sichtbar werden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Physische Geographie I: Klimageographie",
+    "theory": "Die Klimageographie untersucht Strahlungs- und Wärmehaushalt, Luftdruck und Wind, Wasserdampf und Niederschlag sowie die planetarische Zirkulation. Klimaklassifikationen ordnen Klimate: genetisch nach Ursachen (z. B. Flohn) oder effektiv nach Wirkungen auf die Vegetation (z. B. Köppen-Geiger). Klimawandel und Stadtklima sind aktuelle Forschungsfelder.",
+    "sample": "Frankfurt hat nach Köppen-Geiger ein Cfb-Klima: warmgemäßigt, vollhumid, warmer Sommer.",
+    "worked": "Die Buchstabencodes fassen Temperatur- und Niederschlagsmerkmale zusammen. Mit dem Klimawandel nähert sich Frankfurt einem Cfa-Klima mit heißem Sommer.",
+    "exercises": [
+     "Erläutere den Strahlungshaushalt der Erde.",
+     "Unterscheide genetische und effektive Klimaklassifikationen.",
+     "Bestimme die Köppen-Geiger-Klasse für drei Klimadiagramme.",
+     "Erkläre die planetarische Zirkulation mit Hadley-, Ferrel- und Polarzelle.",
+     "Diskutiere Klimawandelfolgen für Klimaklassen."
+    ],
+    "test": [
+     "Welche Klasse hat Frankfurt nach Köppen-Geiger?",
+     "Was ordnet eine effektive Klassifikation?",
+     "Wer entwickelte eine genetische Klassifikation?",
+     "Welche drei Zellen hat die Zirkulation?",
+     "Wofür steht das f in Cfb?"
+    ],
+    "steps": [
+     "Beschreibe die Grundprozesse.",
+     "Ordne Klimate einer Klassifikation zu.",
+     "Erkläre Zirkulationsmuster.",
+     "Beurteile Veränderungen."
+    ],
+    "answers": [
+     "Cfb",
+     "nach Wirkungen auf die Vegetation",
+     "Hermann Flohn",
+     "Hadley-, Ferrel- und Polarzelle",
+     "vollhumid"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Physische Geographie II: Geomorphologie und Böden",
+    "theory": "Die Geomorphologie erforscht Formen der Erdoberfläche und die formenden Prozesse: tektonisch, fluvial, glazial, äolisch, gravitativ und litoral. Die Bodengeographie untersucht Bodenbildung, Bodentypen und ihre räumliche Verbreitung. Prozess-Form-Beziehungen und Zeitskalen sind zentrale Konzepte.",
+    "sample": "Die Mainterrassen bei Frankfurt zeigen verschiedene Niveaus ehemaliger Talböden.",
+    "worked": "Sie entstanden durch Wechsel von Einschneiden und Aufschotterung in Kalt- und Warmzeiten. So lässt sich Klimageschichte im Relief lesen.",
+    "exercises": [
+     "Nenne sechs Prozessgruppen der Geomorphologie.",
+     "Erkläre die Entstehung von Flussterrassen.",
+     "Beschreibe ein Bodenprofil einer Parabraunerde.",
+     "Was bedeutet Prozess-Form-Beziehung?",
+     "Ordne Landformen Hessens Prozessen zu."
+    ],
+    "test": [
+     "Was erforscht die Geomorphologie?",
+     "Wie entstehen Flussterrassen?",
+     "Welcher Bodentyp ist auf Löss verbreitet?",
+     "Was sind äolische Prozesse?",
+     "Was ist ein Talboden?"
+    ],
+    "steps": [
+     "Beschreibe die Landform.",
+     "Danach: Ordne Prozesse zu.",
+     "Erkläre die Entstehung zeitlich.",
+     "Zum Schluss: Verbinde mit Böden."
+    ],
+    "answers": [
+     "Formen der Erdoberfläche und ihre Prozesse",
+     "durch Wechsel von Einschneiden und Aufschotterung",
+     "Parabraunerde",
+     "durch Wind verursachte Prozesse",
+     "die ebene Sohle eines Tals"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Geographische Stadtforschung",
+    "theory": "Die Stadtgeographie untersucht Entstehung, Struktur und Wandel von Städten. Klassische Modelle der Chicagoer Schule (Ringmodell von Burgess, Sektorenmodell von Hoyt, Mehrkernmodell von Harris und Ullman) erklären innerstädtische Gliederung. Aktuelle Themen sind Gentrifizierung, Segregation, Wohnungsfrage, Planetary Urbanization und Smart Cities.",
+    "sample": "Burgess beschrieb Chicago 1925 als konzentrische Ringe um den Central Business District.",
+    "worked": "Das Modell erklärt Wanderungen von Bevölkerungsgruppen nach außen. Für europäische Städte passt es nur eingeschränkt.",
+    "exercises": [
+     "Vergleiche die drei klassischen Stadtmodelle.",
+     "Erläutere den Begriff Segregation.",
+     "Wende das Sektorenmodell auf Frankfurt an.",
+     "Erkläre den Ansatz der Planetary Urbanization.",
+     "Diskutiere Grenzen der Chicagoer Modelle."
+    ],
+    "test": [
+     "Wer entwickelte das Ringmodell?",
+     "Wofür steht CBD?",
+     "Wer entwickelte das Sektorenmodell?",
+     "Was ist Segregation?",
+     "Wann beschrieb Burgess Chicago?"
+    ],
+    "steps": [
+     "Beschreibe die Modelle.",
+     "Wende sie auf eine Stadt an.",
+     "Prüfe ihre Passgenauigkeit.",
+     "Reflektiere ihre Grenzen."
+    ],
+    "answers": [
+     "Ernest Burgess",
+     "Central Business District",
+     "Homer Hoyt",
+     "räumliche Trennung sozialer Gruppen",
+     "1925"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Wirtschaftsgeographie",
+    "theory": "Die Wirtschaftsgeographie erklärt die räumliche Organisation wirtschaftlicher Aktivitäten. Klassische Standorttheorien (Thünen, Weber, Christaller) betonen Distanz und Kosten, die Neue Wirtschaftsgeographie Agglomeration und steigende Skalenerträge, die relationale Wirtschaftsgeographie Netzwerke, Institutionen und Wissen. Globale Produktionsnetzwerke verbinden Orte weltweit.",
+    "sample": "Von Thünen zeigte 1826, dass Landnutzung ringförmig um einen Markt angeordnet ist, abhängig von Transportkosten.",
+    "worked": "Das Modell erklärt, warum verderbliche Produkte nah am Markt erzeugt werden. Es ist ein Grundstein der Standorttheorie.",
+    "exercises": [
+     "Erläutere das Thünen-Modell.",
+     "Erkläre Webers industrielle Standorttheorie.",
+     "Was beschreibt Christallers Zentrale-Orte-Theorie?",
+     "Vergleiche Neue und relationale Wirtschaftsgeographie.",
+     "Analysiere ein globales Produktionsnetzwerk."
+    ],
+    "test": [
+     "Wann veröffentlichte Thünen sein Modell?",
+     "Was bestimmt im Thünen-Modell die Landnutzung?",
+     "Wer entwickelte die Zentrale-Orte-Theorie?",
+     "Was betont die relationale Wirtschaftsgeographie?",
+     "Was sind steigende Skalenerträge?"
+    ],
+    "steps": [
+     "Beschreibe die Theorie.",
+     "Erkläre ihre Annahmen.",
+     "Wende sie auf Beispiele an.",
+     "Zum Schluss: Vergleiche Ansätze."
+    ],
+    "answers": [
+     "1826",
+     "die Transportkosten",
+     "Walter Christaller",
+     "Netzwerke, Institutionen und Wissen",
+     "sinkende Stückkosten bei größerer Produktion"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Hydrogeographie: Wasserhaushalt",
+    "theory": "Die Wasserhaushaltsgleichung verbindet Niederschlag, Verdunstung, Abfluss und Speicheränderung: N = V + A + ΔS. Einzugsgebiete sind die Grundeinheit der Hydrologie. Abflussganglinien zeigen, wie ein Fluss auf Niederschlag reagiert; Versiegelung verkürzt die Reaktionszeit und erhöht Hochwasserspitzen.",
+    "sample": "In einem stark versiegelten Stadtbach steigt der Abfluss nach einem Gewitter innerhalb von Minuten an.",
+    "worked": "Regen kann nicht versickern und fließt über Kanäle direkt ab. Entsiegelung und Rückhalt mindern solche Spitzen.",
+    "exercises": [
+     "Erläutere die Wasserhaushaltsgleichung.",
+     "Was ist ein Einzugsgebiet?",
+     "Interpretiere eine Abflussganglinie.",
+     "Wie beeinflusst Versiegelung den Abfluss?",
+     "Berechne die Verdunstung aus N, A und ΔS."
+    ],
+    "test": [
+     "Wie lautet die Wasserhaushaltsgleichung?",
+     "Was ist die Grundeinheit der Hydrologie?",
+     "Was zeigt eine Abflussganglinie?",
+     "Was verkürzt die Reaktionszeit?",
+     "Was mindert Hochwasserspitzen?"
+    ],
+    "steps": [
+     "Bestimme das Einzugsgebiet.",
+     "Erfasse die Komponenten.",
+     "Stelle die Bilanz auf.",
+     "Interpretiere Veränderungen."
+    ],
+    "answers": [
+     "N = V + A + ΔS",
+     "das Einzugsgebiet",
+     "den Abfluss im Zeitverlauf",
+     "die Versiegelung",
+     "Entsiegelung und Rückhalt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Biogeographie: Vegetation und Ökosysteme",
+    "theory": "Die Biogeographie untersucht die Verbreitung von Pflanzen und Tieren und ihre Ursachen: Klima, Boden, Ausbreitungsgeschichte, Konkurrenz und menschliche Einflüsse. Zonobiome folgen den Klimazonen, Höhenstufen den Temperaturgradienten in Gebirgen. Die Inselbiogeographie erklärt Artenzahlen aus Inselgröße und Isolation.",
+    "sample": "Auf kleinen, weit vom Festland entfernten Inseln leben weniger Arten als auf großen, nahen Inseln.",
+    "worked": "Die Theorie von MacArthur und Wilson erklärt das mit Einwanderungs- und Aussterberaten. Sie wird auch auf Schutzgebiete übertragen.",
+    "exercises": [
+     "Nenne Faktoren der Verbreitung von Arten.",
+     "Erkläre den Begriff Zonobiom.",
+     "Erläutere die Inselbiogeographie.",
+     "Übertrage die Theorie auf Schutzgebiete.",
+     "Beschreibe die Höhenstufen der Alpen."
+    ],
+    "test": [
+     "Was untersucht die Biogeographie?",
+     "Wer entwickelte die Inselbiogeographie?",
+     "Was ist ein Zonobiom?",
+     "Wovon hängt die Artenzahl auf Inseln ab?",
+     "Was folgt den Temperaturgradienten?"
+    ],
+    "steps": [
+     "Beschreibe die Verbreitung.",
+     "Erkläre Einflussfaktoren.",
+     "Danach: Wende Theorien an.",
+     "Beurteile Schutzkonzepte."
+    ],
+    "answers": [
+     "die Verbreitung von Lebewesen",
+     "MacArthur und Wilson",
+     "ein klimazonaler Großlebensraum",
+     "von Größe und Isolation",
+     "die Höhenstufen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Bevölkerungs- und Sozialgeographie: Grundlagen",
+    "theory": "Die Bevölkerungsgeographie analysiert Größe, Struktur, Verteilung und Bewegung von Bevölkerungen; die Sozialgeographie fragt nach sozialen Gruppen, Ungleichheiten und alltäglichen Raumbezügen. Zentrale Datenquellen sind Zensus, Melderegister und Mikrozensus. Konzepte sind demographischer Wandel, Migration, Segregation und Lebensstile.",
+    "sample": "Der Zensus 2022 ergab für Deutschland rund 1,4 Millionen Einwohner weniger als die Fortschreibung angenommen hatte.",
+    "worked": "Fortschreibungen sammeln Fehler über Jahre an. Zensuserhebungen korrigieren die Grundlage für Planung und Finanzausgleich.",
+    "exercises": [
+     "Nenne Datenquellen der Bevölkerungsgeographie.",
+     "Was ist der Unterschied zwischen Zensus und Mikrozensus?",
+     "Erkläre die Korrektur durch den Zensus 2022.",
+     "Erläutere den Segregationsindex.",
+     "Analysiere die Bevölkerungsstruktur eines Frankfurter Stadtteils."
+    ],
+    "test": [
+     "Was ist ein Zensus?",
+     "Wie stark korrigierte der Zensus 2022 die Zahl?",
+     "Was ist ein Mikrozensus?",
+     "Was misst ein Segregationsindex?",
+     "Was fragt die Sozialgeographie?"
+    ],
+    "steps": [
+     "Zuerst: Wähle Datenquellen.",
+     "Analysiere Strukturen.",
+     "Danach: Erkläre Muster.",
+     "Reflektiere Datenqualität."
+    ],
+    "answers": [
+     "eine Vollerhebung der Bevölkerung",
+     "um rund 1,4 Millionen nach unten",
+     "eine Stichprobenerhebung",
+     "die ungleiche Verteilung von Gruppen",
+     "nach sozialen Gruppen und Ungleichheiten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Grundlagen der Kartographie",
+    "theory": "Karten sind maßstäblich verkleinerte, generalisierte und zeichenhafte Abbildungen der Erdoberfläche. Kartennetzentwürfe bilden die gekrümmte Erde auf die Ebene ab und verzerren dabei Flächen, Winkel oder Längen. Die Mercator-Projektion ist winkeltreu, aber flächenverzerrend. Koordinatensysteme wie WGS84 und UTM ermöglichen genaue Ortsangaben.",
+    "sample": "In der Mercator-Projektion erscheint Grönland etwa so groß wie Afrika, obwohl Afrika rund 14-mal größer ist.",
+    "worked": "Die Verzerrung nimmt zu den Polen hin zu. Für Weltkarten mit Flächenvergleich eignen sich flächentreue Entwürfe besser.",
+    "exercises": [
+     "Erkläre, warum jede Karte verzerrt.",
+     "Vergleiche winkeltreue und flächentreue Projektionen.",
+     "Was sind WGS84 und UTM?",
+     "Bestimme Koordinaten eines Ortes in beiden Systemen.",
+     "Diskutiere die politische Wirkung von Kartenprojektionen."
+    ],
+    "test": [
+     "Welche Eigenschaft hat die Mercator-Projektion?",
+     "Wie viel größer ist Afrika als Grönland?",
+     "Was ist WGS84?",
+     "Was ist Generalisierung?",
+     "Wo nimmt die Mercator-Verzerrung zu?"
+    ],
+    "steps": [
+     "Beschreibe das Abbildungsproblem.",
+     "Vergleiche Projektionen.",
+     "Wende Koordinatensysteme an.",
+     "Beurteile die Eignung."
+    ],
+    "answers": [
+     "sie ist winkeltreu",
+     "rund 14-mal",
+     "ein globales Koordinatensystem",
+     "Vereinfachung des Karteninhalts",
+     "zu den Polen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Thematische Kartographie und Geoinformation",
+    "theory": "Thematische Karten stellen Sachverhalte mit Signaturen, Flächenfarben (Choroplethen), Diagrammen oder Isolinien dar. Wichtig sind passende Klassenbildung, Farbwahl und die Unterscheidung absoluter und relativer Werte: Choroplethenkarten dürfen nur relative Werte zeigen. Geoinformationssysteme verbinden Geometrie und Sachdaten in Vektor- und Rastermodellen.",
+    "sample": "Eine Choroplethenkarte mit absoluten Einwohnerzahlen lässt große Landkreise dunkel erscheinen, auch wenn sie dünn besiedelt sind.",
+    "worked": "Richtig wäre die Bevölkerungsdichte als relativer Wert. Solche Fehler verfälschen die Aussage der Karte.",
+    "exercises": [
+     "Nenne Darstellungsmethoden thematischer Karten.",
+     "Warum zeigen Choroplethenkarten nur relative Werte?",
+     "Vergleiche Klassenbildungsverfahren.",
+     "Unterscheide Vektor- und Rasterdaten.",
+     "Erstelle eine Choroplethenkarte der Bevölkerungsdichte Hessens."
+    ],
+    "test": [
+     "Was ist eine Choroplethenkarte?",
+     "Welche Werte dürfen Choroplethen zeigen?",
+     "Was ist ein Rastermodell?",
+     "Was ist eine Isolinie?",
+     "Was verbindet ein GIS?"
+    ],
+    "steps": [
+     "Wähle die Darstellungsmethode.",
+     "Bilde passende Klassen.",
+     "Wähle Farben und Legende.",
+     "Prüfe die Aussagekraft."
+    ],
+    "answers": [
+     "eine Flächenfarbenkarte",
+     "relative Werte",
+     "Daten in Zellen eines Gitters",
+     "Linie gleicher Werte",
+     "Geometrie und Sachdaten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Statistische Verfahren: deskriptive Statistik",
+    "theory": "Die deskriptive Statistik beschreibt Daten: Lagemaße (Mittelwert, Median, Modus), Streuungsmaße (Spannweite, Varianz, Standardabweichung) und Verteilungsformen. Skalenniveaus (nominal, ordinal, metrisch) bestimmen, welche Verfahren zulässig sind. Häufigkeitstabellen, Histogramme und Boxplots stellen Verteilungen dar.",
+    "sample": "Bei Mietpreisen in Frankfurt liegt der Mittelwert über dem Median, weil wenige sehr teure Wohnungen ihn nach oben ziehen.",
+    "worked": "Die Verteilung ist rechtsschief. Der Median ist hier aussagekräftiger für eine typische Miete.",
+    "exercises": [
+     "Berechne Mittelwert, Median und Standardabweichung einer Datenreihe.",
+     "Ordne Merkmale Skalenniveaus zu.",
+     "Erkläre den Unterschied zwischen Mittelwert und Median bei schiefen Verteilungen.",
+     "Erstelle einen Boxplot.",
+     "Interpretiere ein Histogramm."
+    ],
+    "test": [
+     "Was ist der Modus?",
+     "Welches Skalenniveau hat Schulnoten?",
+     "Was misst die Standardabweichung?",
+     "Warum liegt der Mittelwert bei Mieten über dem Median?",
+     "Was zeigt ein Boxplot?"
+    ],
+    "steps": [
+     "Bestimme das Skalenniveau.",
+     "Wähle passende Kennwerte.",
+     "Berechne und stelle dar.",
+     "Interpretiere die Verteilung."
+    ],
+    "answers": [
+     "der häufigste Wert",
+     "ordinal",
+     "die Streuung um den Mittelwert",
+     "wegen weniger sehr teurer Wohnungen",
+     "Median, Quartile und Ausreißer"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Statistische Verfahren: Zusammenhänge und Tests",
+    "theory": "Zusammenhänge zwischen Variablen misst man mit Korrelationskoeffizienten (Pearson für metrische, Spearman für ordinale Daten) und modelliert sie mit Regression. Signifikanztests prüfen, ob Ergebnisse zufällig sein könnten. Räumliche Daten weisen oft räumliche Autokorrelation auf: Benachbarte Werte ähneln sich.",
+    "sample": "Zwischen Grünflächenanteil und Sommertemperatur in Frankfurter Stadtteilen zeigt sich ein Korrelationskoeffizient von etwa −0,7.",
+    "worked": "Der starke negative Zusammenhang spricht für die kühlende Wirkung von Grün. Kausalität muss aber zusätzlich begründet werden.",
+    "exercises": [
+     "Berechne einen Pearson-Korrelationskoeffizienten.",
+     "Wann verwendet man Spearman?",
+     "Erkläre eine einfache lineare Regression.",
+     "Was bedeutet Signifikanz?",
+     "Was ist räumliche Autokorrelation?"
+    ],
+    "test": [
+     "Was misst der Korrelationskoeffizient?",
+     "Welcher Wertebereich ist möglich?",
+     "Was prüft ein Signifikanztest?",
+     "Wann nutzt man Spearman?",
+     "Was beschreibt Regression?"
+    ],
+    "steps": [
+     "Formuliere eine Hypothese.",
+     "Wähle ein Verfahren.",
+     "Danach: Berechne und teste.",
+     "Interpretiere vorsichtig."
+    ],
+    "answers": [
+     "die Stärke eines linearen Zusammenhangs",
+     "von −1 bis +1",
+     "ob ein Ergebnis zufällig sein könnte",
+     "bei ordinalen Daten",
+     "die Abhängigkeit einer Variablen von einer anderen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Empirische Erhebung: Fragebogen und Stichprobe",
+    "theory": "Für quantitative Befragungen braucht man eine klare Grundgesamtheit, ein Stichprobenverfahren (Zufall, geschichtet, Quote) und einen getesteten Fragebogen mit eindeutigen, neutralen Fragen. Die Stichprobengröße bestimmt die Genauigkeit. Datenschutz und Einwilligung sind zu beachten.",
+    "sample": "Eine Befragung zu Wohnzufriedenheit im Gallus zieht 400 Haushalte zufällig aus dem Adressbestand.",
+    "worked": "Eine Zufallsstichprobe erlaubt Schlüsse auf alle Haushalte des Stadtteils mit bekannter Fehlertoleranz.",
+    "exercises": [
+     "Definiere Grundgesamtheit und Stichprobe.",
+     "Vergleiche Zufalls- und Quotenstichprobe.",
+     "Formuliere fünf neutrale Fragebogenfragen.",
+     "Was ist ein Pretest?",
+     "Welche Datenschutzregeln gelten für Befragungen?"
+    ],
+    "test": [
+     "Was ist eine Grundgesamtheit?",
+     "Was ist eine Quotenstichprobe?",
+     "Wozu dient ein Pretest?",
+     "Wie groß ist die Beispielstichprobe?",
+     "Was muss bei Befragungen vorliegen?"
+    ],
+    "steps": [
+     "Definiere die Grundgesamtheit.",
+     "Wähle das Stichprobenverfahren.",
+     "Entwickle und teste den Fragebogen.",
+     "Erhebe datenschutzkonform."
+    ],
+    "answers": [
+     "alle Einheiten, über die man Aussagen will",
+     "Auswahl nach festgelegten Merkmalsanteilen",
+     "zum Testen des Fragebogens",
+     "400 Haushalte",
+     "eine Einwilligung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Angewandte Stadtgeographie: Stadtentwicklungsplanung",
+    "theory": "Angewandte Stadtgeographie unterstützt Planung: Integrierte Stadtentwicklungskonzepte, Bebauungspläne, Sozialmonitoring und Bürgerbeteiligung. Instrumente des Baugesetzbuchs regeln Flächennutzung und Bebauung. Geographen arbeiten in Planungsämtern, Beratungsbüros und Projektentwicklung.",
+    "sample": "Das Frankfurter Programm Soziale Stadt förderte in benachteiligten Quartieren Gemeinschaftszentren, Wohnumfeld und Quartiersmanagement.",
+    "worked": "Das Programm verbindet bauliche und soziale Maßnahmen. Sozialmonitoring hilft, förderbedürftige Gebiete zu erkennen.",
+    "exercises": [
+     "Was ist ein integriertes Stadtentwicklungskonzept?",
+     "Unterscheide Flächennutzungsplan und Bebauungsplan.",
+     "Erläutere das Programm Soziale Stadt.",
+     "Welche Indikatoren nutzt ein Sozialmonitoring?",
+     "Diskutiere Formen der Bürgerbeteiligung."
+    ],
+    "test": [
+     "Welches Gesetz regelt die Bauleitplanung?",
+     "Was regelt ein Bebauungsplan?",
+     "Was fördert die Soziale Stadt?",
+     "Was ist Quartiersmanagement?",
+     "Wo arbeiten Geographen in der Planung?"
+    ],
+    "steps": [
+     "Analysiere den Planungsbedarf.",
+     "Wähle Instrumente aus.",
+     "Danach: Beteilige Akteure.",
+     "Bewerte die Umsetzung."
+    ],
+    "answers": [
+     "das Baugesetzbuch",
+     "die konkrete Bebauung eines Gebiets",
+     "benachteiligte Quartiere",
+     "Koordination vor Ort im Stadtteil",
+     "in Planungsämtern"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Angewandte Wirtschaftsgeographie: Standortanalyse",
+    "theory": "Standortanalysen bewerten, ob ein Ort für eine Nutzung geeignet ist, etwa für Einzelhandel, Logistik oder ein Rechenzentrum. Sie umfassen Makro- und Mikrostandort, Einzugsgebiete, Kaufkraft, Erreichbarkeit, Wettbewerb und Flächenverfügbarkeit. Wirtschaftsförderungen nutzen sie für Ansiedlungsstrategien.",
+    "sample": "Für einen Supermarkt wird das Einzugsgebiet als zehnminütige Fußweg-Isochrone berechnet.",
+    "worked": "Mit Einwohner- und Kaufkraftdaten lässt sich der mögliche Umsatz schätzen. GIS macht solche Analysen effizient.",
+    "exercises": [
+     "Unterscheide Makro- und Mikrostandort.",
+     "Erstelle ein Einzugsgebiet mit Isochronen.",
+     "Welche Daten braucht eine Einzelhandelsanalyse?",
+     "Analysiere den Standort eines Rechenzentrums.",
+     "Welche Rolle spielt Wirtschaftsförderung?"
+    ],
+    "test": [
+     "Was ist eine Isochrone?",
+     "Was ist der Mikrostandort?",
+     "Welche Daten schätzen den Umsatz?",
+     "Wer nutzt Standortanalysen?",
+     "Was beschreibt ein Einzugsgebiet?"
+    ],
+    "steps": [
+     "Definiere die Anforderungen.",
+     "Analysiere Makro- und Mikrostandort.",
+     "Berechne Einzugsgebiete.",
+     "Bewerte die Eignung."
+    ],
+    "answers": [
+     "Linie gleicher Erreichbarkeitszeit",
+     "die unmittelbare Umgebung",
+     "Einwohner- und Kaufkraftdaten",
+     "Unternehmen und Wirtschaftsförderungen",
+     "den Raum, aus dem Kunden kommen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Seminar Humangeographie: eine Forschungsfrage entwickeln",
+    "theory": "Im Seminar lernen Studierende, eine humangeographische Forschungsfrage zu entwickeln: Thema eingrenzen, Forschungsstand aufarbeiten, Theorie wählen, Frage präzisieren und Methoden planen. Eine gute Frage ist relevant, klar abgegrenzt und mit verfügbaren Daten beantwortbar.",
+    "sample": "Statt Gentrifizierung in Frankfurt lautet eine präzise Frage: Wie verändert sich die Gewerbestruktur im Ostend seit dem Bau der EZB?",
+    "worked": "Die Frage ist räumlich und zeitlich eingegrenzt und mit Kartierung und Statistik beantwortbar.",
+    "exercises": [
+     "Grenze ein breites Thema auf eine Forschungsfrage ein.",
+     "Arbeite den Forschungsstand zu einer Frage auf.",
+     "Wähle einen passenden theoretischen Rahmen.",
+     "Plane Methoden für deine Frage.",
+     "Präsentiere dein Forschungsdesign im Seminar."
+    ],
+    "test": [
+     "Was macht eine gute Forschungsfrage aus?",
+     "Was ist der Forschungsstand?",
+     "Warum braucht man eine Theorie?",
+     "Wie lautet die präzise Beispielfrage?",
+     "Womit kann man sie beantworten?"
+    ],
+    "steps": [
+     "Grenze das Thema ein.",
+     "Arbeite den Forschungsstand auf.",
+     "Präzisiere die Frage.",
+     "Zum Schluss: Plane die Methoden."
+    ],
+    "answers": [
+     "Relevanz, Klarheit und Beantwortbarkeit",
+     "bisherige Erkenntnisse zum Thema",
+     "als Rahmen für die Analyse",
+     "Gewerbestruktur im Ostend seit der EZB",
+     "mit Kartierung und Statistik"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Methoden in der Physischen Geographie",
+    "theory": "Die Physische Geographie arbeitet mit Gelände-, Labor- und Fernerkundungsmethoden: Bodenansprache nach Kartieranleitung, Bohrstock und Profilgrube, Abflussmessung, Klimastationen, Korngrößenanalyse, Datierungsverfahren (z. B. Radiokarbon, Lumineszenz) und Modellierung. Messungen müssen repräsentativ, genau und dokumentiert sein.",
+    "sample": "Mit einem Pürckhauer-Bohrstock wird an mehreren Punkten eines Hangs die Bodenabfolge erfasst.",
+    "worked": "Aus den Bohrkernen entsteht eine Catena, die zeigt, wie Böden sich mit der Hangposition verändern.",
+    "exercises": [
+     "Nenne Gelände- und Labormethoden der Physischen Geographie.",
+     "Beschreibe die Bodenansprache mit dem Bohrstock.",
+     "Was ist eine Catena?",
+     "Vergleiche Radiokarbon- und Lumineszenzdatierung.",
+     "Plane eine Messkampagne zum Stadtklima."
+    ],
+    "test": [
+     "Was ist ein Pürckhauer?",
+     "Was zeigt eine Catena?",
+     "Was datiert die Radiokarbonmethode?",
+     "Was ist Korngrößenanalyse?",
+     "Was müssen Messungen sein?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Danach: Wähle Methoden.",
+     "Erhebe Daten im Gelände.",
+     "Analysiere im Labor."
+    ],
+    "answers": [
+     "ein Bohrstock",
+     "Bodenabfolge entlang eines Hangs",
+     "organisches Material",
+     "Bestimmung der Anteile von Sand, Schluff und Ton",
+     "repräsentativ und dokumentiert"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Geländeübung: Bodenerosion im Vordertaunus",
+    "theory": "Bodenerosion durch Wasser ist auf Ackerflächen mit Hangneigung und unbedecktem Boden besonders stark. Die Allgemeine Bodenabtragsgleichung (ABAG) schätzt den Abtrag aus Regen, Bodenerodierbarkeit, Hanglänge und -neigung, Bedeckung und Schutzmaßnahmen. In einer Geländeübung werden Spuren wie Rillen, Kolluvien und Abtragsflächen kartiert.",
+    "sample": "Am Unterhang eines Lössackers findet sich ein bis zu einem Meter mächtiges Kolluvium.",
+    "worked": "Das abgetragene Bodenmaterial hat sich über Jahrhunderte am Hangfuß abgelagert. So lässt sich historische Erosion rekonstruieren.",
+    "exercises": [
+     "Erkläre die Faktoren der ABAG.",
+     "Kartiere Erosionsspuren auf einer Ackerfläche.",
+     "Was ist ein Kolluvium?",
+     "Berechne den Abtrag für ein Beispiel.",
+     "Schlage Erosionsschutzmaßnahmen vor."
+    ],
+    "test": [
+     "Wofür steht ABAG?",
+     "Wo lagert sich ein Kolluvium ab?",
+     "Wo ist Erosion besonders stark?",
+     "Welche Spuren kartiert man?",
+     "Was schützt den Boden?"
+    ],
+    "steps": [
+     "Erfasse Hang und Nutzung.",
+     "Kartiere Erosionsformen.",
+     "Berechne den Abtrag.",
+     "Entwickle Schutzmaßnahmen."
+    ],
+    "answers": [
+     "Allgemeine Bodenabtragsgleichung",
+     "am Hangfuß",
+     "auf geneigten, unbedeckten Äckern",
+     "Rillen und Kolluvien",
+     "eine dauerhafte Bodenbedeckung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Seminar: Mensch-Umwelt-Systeme im Wandel",
+    "theory": "Das Institut für Physische Geographie in Frankfurt untersucht Dynamik in terrestrischen Mensch-Umwelt-Systemen: Landnutzung und Böden, Wasserhaushalt, Biogeographie und Geomorphologie. Im Seminar werden aktuelle Studien gelesen, präsentiert und kritisch diskutiert, etwa zu Dürrefolgen, Bodendegradation in Afrika oder Klimarekonstruktion.",
+    "sample": "Eine Studie rekonstruiert aus Seesedimenten in Westafrika Vegetations- und Klimawechsel der letzten 10 000 Jahre.",
+    "worked": "Pollen und Sedimente zeigen das Ende der Grünen Sahara. Solche Daten helfen, heutige Veränderungen einzuordnen.",
+    "exercises": [
+     "Fasse eine aktuelle Studie zu Mensch-Umwelt-Systemen zusammen.",
+     "Präsentiere Methoden und Ergebnisse einer Studie.",
+     "Was war die Grüne Sahara?",
+     "Wie rekonstruiert man Klima aus Sedimenten?",
+     "Diskutiere die Übertragbarkeit von Ergebnissen."
+    ],
+    "test": [
+     "Was untersucht das Frankfurter Institut für Physische Geographie?",
+     "Welche Phase endete in der Sahara vor einigen Jahrtausenden?",
+     "Woraus rekonstruiert man Vegetation?",
+     "Was bedeutet terrestrisch?",
+     "Was diskutiert man im Seminar?"
+    ],
+    "steps": [
+     "Zuerst: Lies die Studie.",
+     "Fasse Methoden und Ergebnisse zusammen.",
+     "Präsentiere kritisch.",
+     "Diskutiere Implikationen."
+    ],
+    "answers": [
+     "Dynamik terrestrischer Mensch-Umwelt-Systeme",
+     "die Grüne Sahara",
+     "aus Pollen in Sedimenten",
+     "das Festland betreffend",
+     "aktuelle Studien"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Klausurvorbereitung Basisabschnitt",
+    "theory": "Die Modulprüfungen des ersten Studienjahres prüfen Grundbegriffe, Theorien und Methoden der Physischen und Humangeographie. Erfolgreich ist, wer Fachbegriffe präzise definiert, Modelle mit Beispielen erklärt, Abbildungen interpretiert und Zusammenhänge zwischen Teilgebieten herstellt. Lerngruppen, Karteikarten und Altklausuren helfen bei der Vorbereitung.",
+    "sample": "Eine typische Klausurfrage lautet: Erklären Sie die Entstehung der ITC und ihre Bedeutung für die Niederschläge in Westafrika.",
+    "worked": "Die Antwort verbindet Strahlung, Zirkulation und regionale Folgen. Reines Auswendiglernen reicht nicht.",
+    "exercises": [
+     "Erstelle eine Begriffsliste für Physische Geographie I und II.",
+     "Erkläre drei Stadtmodelle mit Skizzen.",
+     "Interpretiere ein Klimadiagramm unter Zeitdruck.",
+     "Verbinde eine Theorie der Wirtschaftsgeographie mit einem Beispiel.",
+     "Plane deine Lernzeit bis zur Klausur."
+    ],
+    "test": [
+     "Was prüfen die Modulklausuren?",
+     "Was hilft bei der Vorbereitung?",
+     "Was verlangt die Beispielfrage?",
+     "Warum reicht Auswendiglernen nicht?",
+     "Was sollte man präzise können?"
+    ],
+    "steps": [
+     "Sammle prüfungsrelevante Inhalte.",
+     "Wiederhole mit aktiven Methoden.",
+     "Übe an Altklausuren.",
+     "Zum Schluss: Reflektiere Lücken."
+    ],
+    "answers": [
+     "Grundbegriffe, Theorien und Methoden",
+     "Lerngruppen und Altklausuren",
+     "Verbindung von Zirkulation und regionalen Folgen",
+     "weil Zusammenhänge erklärt werden müssen",
+     "Fachbegriffe definieren"
+    ]
+   }
+  }
+ }
+}

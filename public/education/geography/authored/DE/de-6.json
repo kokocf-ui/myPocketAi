@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "6",
+ "version": "de0e755f2539ada587e8e018af406429b24f961267115b2ff589151294a757b0",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Erdkunde Gymnasium (G9, Sekundarstufe I), Jahrgangsstufe 5/6: Planet Erde, Kräfte im Erdinneren und an der Oberfläche, Klima- und Vegetationszonen, Leben in unterschiedlichen Naturräumen; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Klasse 6",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Die Erde im Sonnensystem",
+   "keys": [
+    "eu-year-de-lower-6-l01",
+    "eu-year-de-lower-6-l02",
+    "eu-year-de-lower-6-l03",
+    "eu-year-de-lower-6-l04"
+   ]
+  },
+  {
+   "title": "Kräfte im Erdinneren",
+   "keys": [
+    "eu-year-de-lower-6-l05",
+    "eu-year-de-lower-6-l06",
+    "eu-year-de-lower-6-l07",
+    "eu-year-de-lower-6-l08",
+    "eu-year-de-lower-6-l09"
+   ]
+  },
+  {
+   "title": "Kräfte an der Oberfläche",
+   "keys": [
+    "eu-year-de-lower-6-l10",
+    "eu-year-de-lower-6-l11",
+    "eu-year-de-lower-6-l12",
+    "eu-year-de-lower-6-l13"
+   ]
+  },
+  {
+   "title": "Klima- und Vegetationszonen",
+   "keys": [
+    "eu-year-de-lower-6-l14",
+    "eu-year-de-lower-6-l15",
+    "eu-year-de-lower-6-l16",
+    "eu-year-de-lower-6-l17",
+    "eu-year-de-lower-6-l18",
+    "eu-year-de-lower-6-l19",
+    "eu-year-de-lower-6-l20",
+    "eu-year-de-lower-6-l21"
+   ]
+  },
+  {
+   "title": "Der Mensch verändert Naturräume",
+   "keys": [
+    "eu-year-de-lower-6-l22",
+    "eu-year-de-lower-6-l23",
+    "eu-year-de-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-6-l01": {
+   "de": {
+    "title": "Die Erde als Planet",
+    "theory": "Die Erde ist einer von acht Planeten, die die Sonne umkreisen. Sie ist der dritte Planet von der Sonne aus, rund 150 Millionen km entfernt. Ihr Abstand sorgt für Temperaturen, bei denen Wasser flüssig ist; die Atmosphäre schützt vor Strahlung und hält Wärme. Darum ist Leben möglich. Der Mond umkreist die Erde in etwa 27 Tagen.",
+    "sample": "Die Venus ist näher an der Sonne und über 400 °C heiß, der Mars ist weiter entfernt und meist eiskalt.",
+    "worked": "Der Vergleich zeigt, wie besonders die Lage der Erde ist. Schon etwas mehr oder weniger Abstand würde Leben, wie wir es kennen, unmöglich machen.",
+    "exercises": [
+     "Nenne die acht Planeten in der Reihenfolge ihres Abstands zur Sonne.",
+     "Erkläre, warum auf der Erde Leben möglich ist.",
+     "Wie weit ist die Erde von der Sonne entfernt?",
+     "Vergleiche Erde, Venus und Mars.",
+     "Welche Aufgaben hat die Atmosphäre?"
+    ],
+    "test": [
+     "Der wievielte Planet von der Sonne ist die Erde?",
+     "Wie viele Planeten gibt es?",
+     "Wie lange braucht der Mond für einen Umlauf?",
+     "Warum ist Wasser auf der Erde flüssig?",
+     "Welcher Planet ist über 400 °C heiß?"
+    ],
+    "steps": [
+     "Ordne die Planeten nach ihrem Abstand.",
+     "Beschreibe die Lage der Erde.",
+     "Nenne Bedingungen für Leben.",
+     "Vergleiche mit Nachbarplaneten."
+    ],
+    "answers": [
+     "der dritte",
+     "acht",
+     "etwa 27 Tage",
+     "wegen des passenden Abstands zur Sonne",
+     "die Venus"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l02": {
+   "de": {
+    "title": "Tag und Nacht",
+    "theory": "Die Erde dreht sich in 24 Stunden einmal von West nach Ost um ihre Achse (Erdrotation). Die der Sonne zugewandte Hälfte hat Tag, die abgewandte Nacht. Weil sich die Erde nach Osten dreht, scheint die Sonne im Osten aufzugehen. Deshalb gibt es auch Zeitzonen: In New York ist es sechs Stunden früher als in Frankfurt.",
+    "sample": "Um 12 Uhr mittags in Frankfurt ist es in Tokio schon 20 Uhr.",
+    "worked": "Japan liegt weiter östlich und wird von der Sonne früher beschienen. Darum sind die Uhren dort acht Stunden voraus (Winterzeit).",
+    "exercises": [
+     "Erkläre die Entstehung von Tag und Nacht.",
+     "Warum scheint die Sonne im Osten aufzugehen?",
+     "Was sind Zeitzonen?",
+     "Wie spät ist es in New York, wenn es in Frankfurt 15 Uhr ist?",
+     "Führe mit Lampe und Globus einen Versuch zu Tag und Nacht durch."
+    ],
+    "test": [
+     "Wie lange dauert eine Erdumdrehung?",
+     "In welche Richtung dreht sich die Erde?",
+     "Wie heißt die Drehung der Erde um ihre Achse?",
+     "Ist es in Tokio früher oder später als in Frankfurt?",
+     "Welche Erdhälfte hat Tag?"
+    ],
+    "steps": [
+     "Beschreibe die Drehung der Erde.",
+     "Erkläre die beleuchtete Hälfte.",
+     "Leite die Richtung des Sonnenaufgangs ab.",
+     "Begründe die Zeitzonen."
+    ],
+    "answers": [
+     "24 Stunden",
+     "von West nach Ost",
+     "Erdrotation",
+     "später",
+     "die der Sonne zugewandte"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l03": {
+   "de": {
+    "title": "Die Jahreszeiten",
+    "theory": "Die Erde umrundet die Sonne in etwa 365 Tagen (Erdrevolution). Ihre Achse ist um 23,5° geneigt und zeigt immer in dieselbe Richtung. Darum ist im Juni die Nordhalbkugel der Sonne zugeneigt: Die Sonne steht höher, die Tage sind länger, es ist Sommer. Im Dezember ist es umgekehrt. Auf der Südhalbkugel sind die Jahreszeiten vertauscht.",
+    "sample": "Wenn in Frankfurt Weihnachten im Winter gefeiert wird, gehen Menschen in Sydney an den Strand.",
+    "worked": "Im Dezember ist die Südhalbkugel der Sonne zugeneigt. Dort ist Sommer, während auf der Nordhalbkugel Winter herrscht.",
+    "exercises": [
+     "Erkläre, wie Jahreszeiten entstehen.",
+     "Warum sind die Jahreszeiten auf der Südhalbkugel vertauscht?",
+     "Was bedeutet die Neigung der Erdachse?",
+     "Warum sind die Tage im Sommer länger?",
+     "Zeichne die Erde an vier Stellen ihrer Bahn um die Sonne."
+    ],
+    "test": [
+     "Wie lange dauert ein Umlauf der Erde um die Sonne?",
+     "Um wie viel Grad ist die Erdachse geneigt?",
+     "Welche Jahreszeit ist im Dezember in Australien?",
+     "Wann ist die Nordhalbkugel der Sonne zugeneigt?",
+     "Wie heißt der Umlauf der Erde um die Sonne?"
+    ],
+    "steps": [
+     "Beschreibe die Bahn der Erde.",
+     "Erkläre die Schrägstellung der Achse.",
+     "Leite den Sonnenstand ab.",
+     "Begründe die Jahreszeiten auf beiden Halbkugeln."
+    ],
+    "answers": [
+     "etwa 365 Tage",
+     "um 23,5°",
+     "Sommer",
+     "im Juni",
+     "Erdrevolution"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l04": {
+   "de": {
+    "title": "Beleuchtungszonen der Erde",
+    "theory": "Wegen der Kugelgestalt treffen die Sonnenstrahlen am Äquator steil, an den Polen flach auf. Steile Strahlen erwärmen stärker. So entstehen Beleuchtungszonen: Tropen zwischen den Wendekreisen (23,5° N und S), wo die Sonne mittags senkrecht stehen kann, gemäßigte Zonen und Polarzonen jenseits der Polarkreise (66,5°), wo es Polartag und Polarnacht gibt.",
+    "sample": "Am Nordkap geht die Sonne im Juni wochenlang nicht unter.",
+    "worked": "Das Nordkap liegt nördlich des Polarkreises. Im Sommer erlebt es den Polartag, im Winter die Polarnacht.",
+    "exercises": [
+     "Erkläre, warum es am Äquator wärmer ist als an den Polen.",
+     "Nenne die Beleuchtungszonen und ihre Grenzen.",
+     "Was sind Polartag und Polarnacht?",
+     "Leuchte mit einer Taschenlampe senkrecht und schräg auf Papier und vergleiche.",
+     "In welcher Beleuchtungszone liegt Deutschland?"
+    ],
+    "test": [
+     "Wo treffen die Sonnenstrahlen steil auf?",
+     "Bei welcher Breite liegen die Wendekreise?",
+     "Bei welcher Breite liegen die Polarkreise?",
+     "Was ist der Polartag?",
+     "In welcher Zone liegt Deutschland?"
+    ],
+    "steps": [
+     "Beschreibe den Einfallswinkel der Strahlen.",
+     "Erkläre die Erwärmung.",
+     "Grenze die Zonen ab.",
+     "Ordne Orte den Zonen zu."
+    ],
+    "answers": [
+     "am Äquator",
+     "bei 23,5°",
+     "bei 66,5°",
+     "die Sonne geht nicht unter",
+     "in der gemäßigten Zone"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l05": {
+   "de": {
+    "title": "Der Schalenbau der Erde",
+    "theory": "Die Erde ist wie eine Zwiebel in Schalen aufgebaut: außen die dünne Erdkruste (5 bis 70 km), darunter der Erdmantel aus zähflüssigem Gestein und im Inneren der Erdkern aus Eisen und Nickel, über 5000 °C heiß. Kruste und oberster Mantel bilden die Lithosphäre, die in Platten zerbrochen ist.",
+    "sample": "Würde man die Erde auf die Größe eines Apfels verkleinern, wäre die Kruste dünner als die Apfelschale.",
+    "worked": "Der Vergleich zeigt, wie dünn die feste Hülle ist, auf der wir leben. Darunter ist die Erde heiß und in Bewegung.",
+    "exercises": [
+     "Zeichne und beschrifte den Schalenbau der Erde.",
+     "Wie dick ist die Erdkruste?",
+     "Woraus besteht der Erdkern?",
+     "Was ist die Lithosphäre?",
+     "Warum kann man nicht bis zum Erdkern bohren?"
+    ],
+    "test": [
+     "Wie heißt die äußerste Schale?",
+     "Welche Metalle bilden den Erdkern?",
+     "Wie heiß ist der Erdkern etwa?",
+     "Welche Schale liegt zwischen Kruste und Kern?",
+     "Woraus besteht die Lithosphäre?"
+    ],
+    "steps": [
+     "Nenne die Schalen von außen nach innen.",
+     "Gib Dicke und Material an.",
+     "Erkläre die Lithosphäre.",
+     "Vergleiche mit einem Modell."
+    ],
+    "answers": [
+     "die Erdkruste",
+     "aus Eisen und Nickel",
+     "über 5000 °C",
+     "der Erdmantel",
+     "aus Kruste und oberstem Mantel"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l06": {
+   "de": {
+    "title": "Wandernde Kontinente: Plattentektonik",
+    "theory": "Die Lithosphäre besteht aus großen Platten, die auf dem zähen Mantel wenige Zentimeter pro Jahr wandern. An ihren Grenzen entstehen Gebirge, Vulkane und Erdbeben. Platten können auseinanderdriften (z. B. Mittelatlantischer Rücken), zusammenstoßen (z. B. Himalaya) oder aneinander vorbeigleiten (z. B. San-Andreas-Graben).",
+    "sample": "Afrika und Südamerika passen mit ihren Küsten wie Puzzleteile zusammen.",
+    "worked": "Alfred Wegener schloss daraus schon 1912, dass die Kontinente einmal verbunden waren. Heute wissen wir, dass sie sich mit den Platten bewegen.",
+    "exercises": [
+     "Erkläre, was Plattentektonik bedeutet.",
+     "Nenne drei Arten von Plattengrenzen mit Beispielen.",
+     "Wer entwickelte die Idee der Kontinentaldrift?",
+     "Wie schnell bewegen sich Platten?",
+     "Schneide Kontinente aus und setze sie wie ein Puzzle zusammen."
+    ],
+    "test": [
+     "Wie schnell wandern Platten etwa?",
+     "Was entsteht an Plattengrenzen?",
+     "Wo driften Platten auseinander?",
+     "Wie entstand der Himalaya?",
+     "Wer war Alfred Wegener?"
+    ],
+    "steps": [
+     "Beschreibe die Platten.",
+     "Erkläre ihre Bewegung.",
+     "Unterscheide die Plattengrenzen.",
+     "Zum Schluss: Ordne Beispiele zu."
+    ],
+    "answers": [
+     "wenige Zentimeter pro Jahr",
+     "Gebirge, Vulkane und Erdbeben",
+     "am Mittelatlantischen Rücken",
+     "durch Zusammenstoß zweier Platten",
+     "der Begründer der Kontinentaldrift"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l07": {
+   "de": {
+    "title": "Vulkane",
+    "theory": "Vulkane entstehen, wo Magma aus dem Erdinneren an die Oberfläche steigt, meist an Plattengrenzen oder über heißen Flecken. Ausgetretenes Magma heißt Lava. Bei explosiven Ausbrüchen werden Asche und Gase herausgeschleudert. Vulkanböden sind sehr fruchtbar, darum leben viele Menschen trotz Gefahr an Vulkanen.",
+    "sample": "Der Vogelsberg in Hessen ist ein erloschener Vulkan und das größte Vulkangebiet Mitteleuropas.",
+    "worked": "Vor rund 15 Millionen Jahren war er aktiv. Heute zeugen Basaltgestein und Quellen von seiner vulkanischen Vergangenheit.",
+    "exercises": [
+     "Erkläre, wie ein Vulkan entsteht.",
+     "Unterscheide Magma und Lava.",
+     "Warum leben Menschen an Vulkanen?",
+     "Beschreibe den Vogelsberg als ehemaligen Vulkan.",
+     "Zeichne den Aufbau eines Vulkans."
+    ],
+    "test": [
+     "Wie heißt ausgetretenes Magma?",
+     "Wo entstehen die meisten Vulkane?",
+     "Welcher hessische Berg ist ein erloschener Vulkan?",
+     "Warum sind Vulkanböden begehrt?",
+     "Was wird bei explosiven Ausbrüchen ausgestoßen?"
+    ],
+    "steps": [
+     "Beschreibe den Aufstieg des Magmas.",
+     "Erkläre den Ausbruch.",
+     "Nenne Gefahren und Nutzen.",
+     "Ordne Vulkane auf der Karte ein."
+    ],
+    "answers": [
+     "Lava",
+     "an Plattengrenzen",
+     "der Vogelsberg",
+     "weil sie sehr fruchtbar sind",
+     "Asche und Gase"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l08": {
+   "de": {
+    "title": "Erdbeben",
+    "theory": "Wenn sich Platten verhaken und die Spannung sich plötzlich löst, bebt die Erde. Der Ort im Erdinneren heißt Herd (Hypozentrum), der Punkt darüber an der Oberfläche Epizentrum. Die Stärke wird mit Seismographen gemessen und auf der Magnitudenskala angegeben. Erdbebensicheres Bauen und Warnsysteme retten Leben.",
+    "sample": "Japan baut Hochhäuser mit beweglichen Fundamenten, die Erschütterungen abfedern.",
+    "worked": "Japan liegt an mehreren Plattengrenzen und hat viele Beben. Durch besondere Bauweise stürzen Gebäude seltener ein.",
+    "exercises": [
+     "Erkläre die Entstehung von Erdbeben.",
+     "Unterscheide Hypozentrum und Epizentrum.",
+     "Womit misst man Erdbeben?",
+     "Wie kann man sich vor Erdbeben schützen?",
+     "Warum gibt es in Japan viele Erdbeben?"
+    ],
+    "test": [
+     "Was löst ein Erdbeben aus?",
+     "Wie heißt der Punkt über dem Bebenherd?",
+     "Womit misst man die Stärke?",
+     "Auf welcher Skala gibt man die Stärke an?",
+     "Wie schützt Japan seine Hochhäuser?"
+    ],
+    "steps": [
+     "Beschreibe die Spannung an Plattengrenzen.",
+     "Erkläre das plötzliche Lösen.",
+     "Unterscheide Herd und Epizentrum.",
+     "Nenne Schutzmaßnahmen."
+    ],
+    "answers": [
+     "das plötzliche Lösen von Spannung",
+     "das Epizentrum",
+     "mit Seismographen",
+     "auf der Magnitudenskala",
+     "mit beweglichen Fundamenten"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l09": {
+   "de": {
+    "title": "Der Oberrheingraben",
+    "theory": "Zwischen Basel und Frankfurt erstreckt sich der Oberrheingraben, eine rund 300 km lange Senke. Hier ist die Erdkruste vor Millionen Jahren eingebrochen, während Schwarzwald und Vogesen, Odenwald und Pfälzerwald als Ränder stehen blieben. Bis heute gibt es leichte Erdbeben; das milde Klima und fruchtbare Böden machen den Graben zu einem Gunstraum.",
+    "sample": "Bei Darmstadt grenzt die flache Rheinebene plötzlich an den steilen Odenwald.",
+    "worked": "Die Bergstraße markiert den Rand des Grabens. Dort wachsen wegen des milden Klimas früh im Jahr Obst und Wein.",
+    "exercises": [
+     "Beschreibe die Lage des Oberrheingrabens.",
+     "Erkläre, wie ein Graben entsteht.",
+     "Welche Gebirge begrenzen den Graben?",
+     "Warum ist der Oberrheingraben ein Gunstraum?",
+     "Zeichne ein Profil vom Pfälzerwald zum Odenwald."
+    ],
+    "test": [
+     "Wie lang ist der Oberrheingraben etwa?",
+     "Welches Gebirge begrenzt ihn im Osten bei Darmstadt?",
+     "Was ist ein Graben?",
+     "Gibt es dort noch Erdbeben?",
+     "Was wächst an der Bergstraße?"
+    ],
+    "steps": [
+     "Suche den Graben im Atlas.",
+     "Beschreibe Ränder und Senke.",
+     "Erkläre den Einbruch.",
+     "Zum Schluss: Nenne die Nutzung."
+    ],
+    "answers": [
+     "rund 300 km",
+     "der Odenwald",
+     "eine eingebrochene Senke",
+     "ja, leichte",
+     "Obst und Wein"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l10": {
+   "de": {
+    "title": "Verwitterung",
+    "theory": "Gesteine werden an der Oberfläche durch Verwitterung zerkleinert. Bei physikalischer Verwitterung sprengt gefrierendes Wasser das Gestein (Frostsprengung) oder Temperaturwechsel lassen es zerspringen. Bei chemischer Verwitterung löst Wasser Gestein auf, etwa Kalk. Aus verwittertem Gestein entsteht zusammen mit Pflanzenresten Boden.",
+    "sample": "Im Winter platzen Steinmauern auf, weil Wasser in Ritzen gefriert.",
+    "worked": "Eis braucht mehr Platz als Wasser. Der Druck in den Ritzen sprengt das Gestein Stück für Stück.",
+    "exercises": [
+     "Unterscheide physikalische und chemische Verwitterung.",
+     "Erkläre die Frostsprengung.",
+     "Wie entsteht Boden?",
+     "Suche Spuren von Verwitterung an Gebäuden deiner Umgebung.",
+     "Warum verwittert Kalk besonders leicht?"
+    ],
+    "test": [
+     "Was ist Frostsprengung?",
+     "Welches Gestein löst Wasser leicht auf?",
+     "Was entsteht aus verwittertem Gestein?",
+     "Braucht Eis mehr oder weniger Platz als Wasser?",
+     "Nenne eine Art der Verwitterung."
+    ],
+    "steps": [
+     "Beschreibe die Kräfte.",
+     "Unterscheide die Arten der Verwitterung.",
+     "Danach: Erkläre Beispiele.",
+     "Verbinde mit der Bodenbildung."
+    ],
+    "answers": [
+     "Sprengen von Gestein durch gefrierendes Wasser",
+     "Kalk",
+     "Boden",
+     "mehr",
+     "die physikalische Verwitterung"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l11": {
+   "de": {
+    "title": "Flüsse formen die Landschaft",
+    "theory": "Flüsse tragen Material ab (Erosion), transportieren es und lagern es ab (Akkumulation). Im Oberlauf ist das Gefälle groß, der Fluss schneidet ein Kerbtal ein. Im Mittellauf entstehen Mäander, im Unterlauf lagert er feines Material ab. Wo er ins Meer mündet, kann ein Delta entstehen.",
+    "sample": "Die Lahn schlängelt sich bei Limburg in weiten Bögen durch ihr Tal.",
+    "worked": "Diese Bögen heißen Mäander. Am Außenufer trägt der Fluss ab, am Innenufer lagert er Sand und Kies ab.",
+    "exercises": [
+     "Erkläre Erosion, Transport und Akkumulation.",
+     "Beschreibe Ober-, Mittel- und Unterlauf eines Flusses.",
+     "Was sind Mäander?",
+     "Wie entsteht ein Delta?",
+     "Zeichne ein Kerbtal und ein Sohlental."
+    ],
+    "test": [
+     "Was bedeutet Erosion?",
+     "Welches Tal entsteht im Oberlauf?",
+     "Was ist ein Mäander?",
+     "Wo trägt ein Fluss in der Kurve ab?",
+     "Was kann an einer Mündung entstehen?"
+    ],
+    "steps": [
+     "Beschreibe die Arbeit des Flusses.",
+     "Unterscheide die Abschnitte.",
+     "Danach: Ordne Talformen zu.",
+     "Erkläre Beispiele aus Hessen."
+    ],
+    "answers": [
+     "das Abtragen von Material",
+     "ein Kerbtal",
+     "eine Flussschlinge",
+     "am Außenufer",
+     "ein Delta"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l12": {
+   "de": {
+    "title": "Gletscher und Eiszeiten",
+    "theory": "In den Eiszeiten bedeckten Gletscher große Teile Nordeuropas und der Alpen. Gletscher schürfen Täler zu U-Tälern aus und schieben Schutt vor sich her (Moränen). Norddeutschland ist von Ablagerungen der Eiszeit geprägt; in Hessen wurde vom Wind feiner Staub, der Löss, abgelagert, der heute fruchtbare Böden bildet.",
+    "sample": "Die Wetterau verdankt ihre fruchtbaren Böden dem Löss aus der Eiszeit.",
+    "worked": "Der Wind blies den Staub aus vegetationsarmen Gebieten vor dem Eis heran. Er ist heute die Grundlage für ertragreichen Ackerbau.",
+    "exercises": [
+     "Erkläre, wie Gletscher Landschaften formen.",
+     "Was ist eine Moräne?",
+     "Unterscheide U-Tal und V-Tal (Kerbtal).",
+     "Wie entstand der Löss in Hessen?",
+     "Warum ziehen sich Gletscher heute zurück?"
+    ],
+    "test": [
+     "Welche Talform schürfen Gletscher?",
+     "Was sind Moränen?",
+     "Welcher eiszeitliche Staub prägt die Wetterau?",
+     "Wodurch wurde Löss abgelagert?",
+     "Wachsen oder schrumpfen Gletscher heute?"
+    ],
+    "steps": [
+     "Beschreibe Gletscher.",
+     "Erkläre ihre Abtragung.",
+     "Nenne typische Formen.",
+     "Verbinde mit Landschaften in Deutschland."
+    ],
+    "answers": [
+     "ein U-Tal",
+     "Ablagerungen aus Gesteinsschutt",
+     "der Löss",
+     "durch den Wind",
+     "sie schrumpfen"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l13": {
+   "de": {
+    "title": "Lernort: die Grube Messel",
+    "theory": "Die Grube Messel bei Darmstadt ist UNESCO-Weltnaturerbe. Vor 48 Millionen Jahren lag hier ein Maarsee, entstanden durch einen Vulkanausbruch. Im Schlamm am Grund blieben Tiere und Pflanzen außergewöhnlich gut erhalten, darunter Urpferdchen. Fossilien erzählen, wie Klima und Landschaft früher waren.",
+    "sample": "In Messel fand man Urpferdchen mit Mageninhalt und Fellumrissen.",
+    "worked": "Die Funde zeigen, dass in Hessen damals subtropisches Klima mit dichten Wäldern herrschte. So helfen Fossilien, die Erdgeschichte zu verstehen.",
+    "exercises": [
+     "Was ist die Grube Messel und wo liegt sie?",
+     "Wie entstand der See von Messel?",
+     "Was sind Fossilien?",
+     "Was verraten die Funde über das damalige Klima?",
+     "Plane einen Besuch im Senckenberg-Museum Frankfurt."
+    ],
+    "test": [
+     "Welchen Status hat die Grube Messel?",
+     "Wie alt sind die Funde etwa?",
+     "Welches berühmte Tier fand man dort?",
+     "Welches Klima herrschte damals?",
+     "Was ist ein Maar?"
+    ],
+    "steps": [
+     "Beschreibe die Lage.",
+     "Erkläre die Entstehung.",
+     "Nenne wichtige Funde.",
+     "Deute die Funde für das Klima."
+    ],
+    "answers": [
+     "UNESCO-Weltnaturerbe",
+     "rund 48 Millionen Jahre",
+     "das Urpferdchen",
+     "subtropisches Klima",
+     "ein vulkanisch entstandener See"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l14": {
+   "de": {
+    "title": "Wetter und Klima",
+    "theory": "Wetter ist der kurzfristige Zustand der Atmosphäre, Klima der durchschnittliche Verlauf des Wetters über mindestens 30 Jahre. Klima hängt von der Breitenlage, der Entfernung zum Meer, der Höhe und Meeresströmungen ab. Am Meer ist das Klima ausgeglichen (maritim), im Inneren der Kontinente gegensätzlich (kontinental).",
+    "sample": "Frankfurt hat im Juli im Mittel etwa 20 °C, auch wenn es an manchen Tagen über 35 °C heiß ist.",
+    "worked": "Der Mittelwert beschreibt das Klima, die Hitzetage das Wetter. Einzelne Tage können stark vom Durchschnitt abweichen.",
+    "exercises": [
+     "Unterscheide Wetter und Klima.",
+     "Nenne vier Faktoren, die das Klima beeinflussen.",
+     "Vergleiche maritimes und kontinentales Klima.",
+     "Warum ist es auf Bergen kühler?",
+     "Welches Klima hat Hessen?"
+    ],
+    "test": [
+     "Über wie viele Jahre betrachtet man das Klima?",
+     "Was ist Wetter?",
+     "Wie ist das Klima am Meer?",
+     "Wie ist das Klima im Inneren der Kontinente?",
+     "Nenne einen Klimafaktor."
+    ],
+    "steps": [
+     "Definiere Wetter und Klima.",
+     "Nenne Klimafaktoren.",
+     "Danach: Vergleiche Klimate.",
+     "Zum Schluss: Ordne Hessen ein."
+    ],
+    "answers": [
+     "mindestens 30 Jahre",
+     "der kurzfristige Zustand der Atmosphäre",
+     "ausgeglichen",
+     "gegensätzlich",
+     "die Breitenlage"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l15": {
+   "de": {
+    "title": "Methode: ein Klimadiagramm lesen",
+    "theory": "Ein Klimadiagramm zeigt für einen Ort die mittleren Monatstemperaturen als rote Kurve und die Niederschläge als blaue Säulen. Oben stehen Ort, Höhe, Jahresmitteltemperatur und Jahresniederschlag. Man beschreibt den Temperaturverlauf, die Niederschlagsverteilung und ordnet den Ort einer Klimazone zu.",
+    "sample": "Frankfurt: Jahresmittel etwa 11 °C, Jahresniederschlag rund 650 mm, wärmster Monat Juli, kältester Januar.",
+    "worked": "Das Diagramm zeigt Niederschlag in allen Monaten und deutliche Jahreszeiten. Frankfurt liegt in der gemäßigten Zone.",
+    "exercises": [
+     "Beschreibe Aufbau und Inhalt eines Klimadiagramms.",
+     "Lies aus einem Klimadiagramm den wärmsten und kältesten Monat ab.",
+     "Berechne die Jahresschwankung der Temperatur.",
+     "Was bedeutet ein hoher Jahresniederschlag?",
+     "Vergleiche die Klimadiagramme von Frankfurt und Rom."
+    ],
+    "test": [
+     "Wie werden Temperaturen dargestellt?",
+     "Wie werden Niederschläge dargestellt?",
+     "Welcher Monat ist in Frankfurt am wärmsten?",
+     "Was steht oben im Klimadiagramm?",
+     "Wie hoch ist der Jahresniederschlag in Frankfurt etwa?"
+    ],
+    "steps": [
+     "Lies die Kopfangaben.",
+     "Beschreibe den Temperaturverlauf.",
+     "Beschreibe die Niederschläge.",
+     "Ordne einer Klimazone zu."
+    ],
+    "answers": [
+     "als rote Kurve",
+     "als blaue Säulen",
+     "der Juli",
+     "Ort, Höhe, Mitteltemperatur, Niederschlag",
+     "rund 650 mm"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l16": {
+   "de": {
+    "title": "Klimazonen der Erde",
+    "theory": "Die Erde lässt sich in Klimazonen gliedern, die ungefähr den Breitenkreisen folgen: tropische Zone am Äquator, subtropische Zone, gemäßigte Zone und kalte Zone (Polarzone). In jeder Zone herrschen ähnliche Temperaturen und Niederschläge. Ursache ist vor allem der unterschiedliche Einfallswinkel der Sonnenstrahlen.",
+    "sample": "Kairo, Frankfurt und Spitzbergen liegen in drei verschiedenen Klimazonen.",
+    "worked": "Kairo ist subtropisch heiß und trocken, Frankfurt gemäßigt, Spitzbergen polar kalt. Die Breitenlage erklärt die Unterschiede.",
+    "exercises": [
+     "Nenne die Klimazonen der Erde von Äquator bis Pol.",
+     "Erkläre, warum Klimazonen den Breitenkreisen folgen.",
+     "Ordne Kairo, Frankfurt und Spitzbergen Klimazonen zu.",
+     "Zeichne die Klimazonen in eine Umrisskarte.",
+     "In welcher Klimazone ist es ganzjährig heiß und feucht?"
+    ],
+    "test": [
+     "Welche Klimazone liegt am Äquator?",
+     "In welcher Klimazone liegt Deutschland?",
+     "Was ist die Hauptursache der Klimazonen?",
+     "In welcher Zone liegt Kairo?",
+     "Wie heißt die Zone an den Polen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Zonen.",
+     "Erkläre die Ursache.",
+     "Danach: Ordne Orte zu.",
+     "Zeichne eine Übersichtskarte."
+    ],
+    "answers": [
+     "die tropische Zone",
+     "in der gemäßigten Zone",
+     "der Einfallswinkel der Sonnenstrahlen",
+     "in der subtropischen Zone",
+     "kalte Zone oder Polarzone"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l17": {
+   "de": {
+    "title": "Der tropische Regenwald",
+    "theory": "Am Äquator ist es ganzjährig heiß (um 26 °C) und es regnet fast täglich. Hier wächst der tropische Regenwald mit Stockwerken vom Boden bis zu über 50 m hohen Urwaldriesen. Er ist der artenreichste Lebensraum der Erde. Die Böden sind nährstoffarm; Nährstoffe stecken in den Pflanzen. Abholzung bedroht den Wald.",
+    "sample": "Nach der Rodung einer Fläche im Amazonasgebiet wächst auf dem Boden nach wenigen Jahren kaum noch etwas.",
+    "worked": "Die Nährstoffe waren im Wald gespeichert, nicht im Boden. Starke Regenfälle spülen den ungeschützten Boden schnell aus.",
+    "exercises": [
+     "Beschreibe das Klima im tropischen Regenwald.",
+     "Erkläre den Stockwerkbau des Regenwaldes.",
+     "Warum sind die Böden nährstoffarm?",
+     "Nenne Ursachen und Folgen der Abholzung.",
+     "Was kannst du zum Schutz des Regenwaldes tun?"
+    ],
+    "test": [
+     "Wie warm ist es im Regenwald etwa?",
+     "Wie oft regnet es?",
+     "Wo stecken die Nährstoffe im Regenwald?",
+     "Wie hoch werden Urwaldriesen?",
+     "Wie heißt das größte Regenwaldgebiet?"
+    ],
+    "steps": [
+     "Beschreibe das Klima.",
+     "Erkläre den Aufbau des Waldes.",
+     "Erkläre den Nährstoffkreislauf.",
+     "Bewerte die Abholzung."
+    ],
+    "answers": [
+     "um 26 °C",
+     "fast täglich",
+     "in den Pflanzen",
+     "über 50 m",
+     "das Amazonasgebiet"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l18": {
+   "de": {
+    "title": "Die Wüste",
+    "theory": "In den Wendekreiswüsten wie der Sahara regnet es kaum. Tagsüber wird es über 40 °C heiß, nachts kühlt es stark ab. Es gibt Fels-, Kies- und Sandwüsten. Pflanzen und Tiere sind angepasst: Kakteen speichern Wasser, Kamele kommen lange ohne Trinken aus. In Oasen ermöglicht Grundwasser Landwirtschaft.",
+    "sample": "Nur etwa ein Fünftel der Sahara ist Sandwüste, der größte Teil ist Fels- und Kieswüste.",
+    "worked": "Das Bild der Wüste als Sandmeer stimmt nur teilweise. Die Formen hängen von Gestein und Wind ab.",
+    "exercises": [
+     "Beschreibe das Klima in der Wüste.",
+     "Nenne drei Wüstenarten.",
+     "Wie sind Pflanzen und Tiere an die Wüste angepasst?",
+     "Was ist eine Oase?",
+     "Warum sind die Nächte in der Wüste kalt?"
+    ],
+    "test": [
+     "Wie heißt die größte Wüste Afrikas?",
+     "Wie heiß wird es tagsüber?",
+     "Welche Wüstenart ist in der Sahara am häufigsten?",
+     "Was ermöglicht Landwirtschaft in Oasen?",
+     "Welches Tier ist an die Wüste angepasst?"
+    ],
+    "steps": [
+     "Beschreibe das Klima.",
+     "Unterscheide Wüstenformen.",
+     "Erkläre Anpassungen.",
+     "Erkläre Oasenwirtschaft."
+    ],
+    "answers": [
+     "die Sahara",
+     "über 40 °C",
+     "Fels- und Kieswüste",
+     "Grundwasser",
+     "das Kamel"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l19": {
+   "de": {
+    "title": "Die Savanne",
+    "theory": "Zwischen Regenwald und Wüste liegen die Savannen mit Regenzeit und Trockenzeit. Je näher am Äquator, desto länger die Regenzeit: Feucht-, Trocken- und Dornsavanne. Typisch sind Gräser und einzelne Bäume wie der Affenbrotbaum. Große Herden von Zebras, Gnus und Elefanten wandern dem Regen nach.",
+    "sample": "In der Serengeti ziehen jedes Jahr über eine Million Gnus auf der Suche nach frischem Gras.",
+    "worked": "Die Wanderung folgt den Regenzeiten. Sie zeigt, wie stark das Leben in der Savanne vom Wechsel zwischen Regen und Trockenheit abhängt.",
+    "exercises": [
+     "Beschreibe Regen- und Trockenzeit in der Savanne.",
+     "Unterscheide Feucht-, Trocken- und Dornsavanne.",
+     "Welche Pflanzen und Tiere sind typisch?",
+     "Warum wandern die Herden?",
+     "Ordne die Savannen auf der Karte zwischen Regenwald und Wüste ein."
+    ],
+    "test": [
+     "Welche zwei Jahreszeiten hat die Savanne?",
+     "Welcher Baum ist typisch?",
+     "Warum wandern Gnus?",
+     "Welche Savanne liegt am nächsten zur Wüste?",
+     "Wo liegt die Serengeti?"
+    ],
+    "steps": [
+     "Beschreibe die Lage.",
+     "Erkläre die Jahreszeiten.",
+     "Unterscheide die Savannentypen.",
+     "Zum Schluss: Nenne Anpassungen."
+    ],
+    "answers": [
+     "Regenzeit und Trockenzeit",
+     "der Affenbrotbaum",
+     "auf der Suche nach frischem Gras",
+     "die Dornsavanne",
+     "in Ostafrika"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l20": {
+   "de": {
+    "title": "Die Tundra und die Polargebiete",
+    "theory": "In der kalten Zone sind die Sommer kurz und kühl, die Winter lang und sehr kalt. In der Tundra taut im Sommer nur die oberste Bodenschicht auf, darunter bleibt Dauerfrostboden. Es wachsen Moose, Flechten und Zwergsträucher. In Arktis und Antarktis bedecken Eis und Schnee das Land fast vollständig.",
+    "sample": "Im Norden Russlands stehen Häuser auf Stelzen über dem Dauerfrostboden.",
+    "worked": "Die Wärme der Häuser würde sonst den Boden auftauen. Er würde sumpfig, und die Gebäude könnten absacken.",
+    "exercises": [
+     "Beschreibe das Klima der Tundra.",
+     "Was ist Dauerfrostboden?",
+     "Welche Pflanzen wachsen in der Tundra?",
+     "Unterscheide Arktis und Antarktis.",
+     "Welche Folgen hat das Auftauen des Dauerfrostbodens?"
+    ],
+    "test": [
+     "Wie sind die Sommer in der Tundra?",
+     "Was bleibt unter der Sommeroberfläche gefroren?",
+     "Nenne eine Pflanze der Tundra.",
+     "Warum stehen Häuser auf Stelzen?",
+     "Welcher Kontinent liegt am Südpol?"
+    ],
+    "steps": [
+     "Beschreibe Temperaturen und Jahreszeiten.",
+     "Erkläre den Dauerfrostboden.",
+     "Danach: Nenne Pflanzen.",
+     "Beschreibe Lebensweisen."
+    ],
+    "answers": [
+     "kurz und kühl",
+     "der Dauerfrostboden",
+     "Moose",
+     "damit der Boden nicht auftaut",
+     "Antarktika"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l21": {
+   "de": {
+    "title": "Die gemäßigte Zone: unser Lebensraum",
+    "theory": "In der gemäßigten Zone gibt es vier Jahreszeiten und Niederschläge zu allen Jahreszeiten. Von Natur aus wachsen sommergrüne Laub- und Mischwälder, nach Norden und in Gebirgen Nadelwälder. Der Mensch hat die Wälder vielfach in Felder, Wiesen und Siedlungen umgewandelt. Die Böden sind fruchtbar.",
+    "sample": "Ohne den Menschen wäre Hessen zu großen Teilen von Buchenwäldern bedeckt.",
+    "worked": "Die Buche ist die natürliche Hauptbaumart Mitteleuropas. Heute ist nur noch rund ein Drittel Hessens bewaldet.",
+    "exercises": [
+     "Beschreibe das Klima der gemäßigten Zone.",
+     "Welche natürliche Vegetation herrscht vor?",
+     "Wie hat der Mensch die Landschaft verändert?",
+     "Warum sind Wälder wichtig?",
+     "Vergleiche die gemäßigte Zone mit der Tundra."
+    ],
+    "test": [
+     "Wie viele Jahreszeiten hat die gemäßigte Zone?",
+     "Welche Bäume wären natürlich verbreitet?",
+     "Welche Baumart dominiert natürlich in Hessen?",
+     "Wie viel Hessens ist etwa bewaldet?",
+     "Fällt Niederschlag zu allen Jahreszeiten?"
+    ],
+    "steps": [
+     "Beschreibe das Klima.",
+     "Nenne die natürliche Vegetation.",
+     "Erkläre den Einfluss des Menschen.",
+     "Beurteile den Wert der Wälder."
+    ],
+    "answers": [
+     "vier",
+     "sommergrüne Laub- und Mischwälder",
+     "die Buche",
+     "rund ein Drittel",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l22": {
+   "de": {
+    "title": "Leben mit Naturgefahren",
+    "theory": "Naturereignisse wie Vulkanausbrüche, Erdbeben, Überschwemmungen und Stürme werden zur Katastrophe, wenn Menschen betroffen sind. Vorsorge verringert Schäden: Frühwarnsysteme, Deiche, Rückhaltebecken, angepasstes Bauen und Notfallpläne. Arme Länder sind oft stärker betroffen, weil Geld für Schutz fehlt.",
+    "sample": "Nach starkem Regen trat 2021 die Ahr über die Ufer und zerstörte viele Orte.",
+    "worked": "Ein Naturereignis traf auf dicht bebaute Täler. Seitdem werden Warnsysteme und Bauvorschriften in Flusstälern überprüft.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Naturereignis und Naturkatastrophe.",
+     "Nenne fünf Naturgefahren.",
+     "Wie kann man sich vor Hochwasser schützen?",
+     "Warum sind arme Länder stärker betroffen?",
+     "Recherchiere, welche Naturgefahren es in Hessen gibt."
+    ],
+    "test": [
+     "Wann wird ein Naturereignis zur Katastrophe?",
+     "Nenne eine Schutzmaßnahme gegen Hochwasser.",
+     "Welcher Fluss trat 2021 über die Ufer?",
+     "Was ist ein Frühwarnsystem?",
+     "Wer ist von Katastrophen oft stärker betroffen?"
+    ],
+    "steps": [
+     "Beschreibe das Ereignis.",
+     "Erkläre die Folgen für Menschen.",
+     "Nenne Vorsorgemaßnahmen.",
+     "Beurteile die Wirksamkeit."
+    ],
+    "answers": [
+     "wenn Menschen betroffen sind",
+     "ein Deich",
+     "die Ahr",
+     "ein System, das rechtzeitig warnt",
+     "arme Länder"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l23": {
+   "de": {
+    "title": "Methode: Satellitenbilder auswerten",
+    "theory": "Satellitenbilder zeigen die Erde aus großer Höhe. Man erkennt Wälder (dunkelgrün), Felder (hell, gemustert), Städte (grau) und Gewässer (dunkelblau). Vergleicht man Bilder verschiedener Jahre, sieht man Veränderungen wie Abholzung, Stadtwachstum oder schmelzende Gletscher. Man beschreibt, ordnet und deutet.",
+    "sample": "Zwei Satellitenbilder von Frankfurt aus 1990 und 2020 zeigen neue Wohngebiete am Stadtrand.",
+    "worked": "Der Vergleich zeigt das Wachstum der Stadt. Man kann daraus Fragen nach Ursachen und Folgen ableiten.",
+    "exercises": [
+     "Beschreibe, woran man auf Satellitenbildern Wälder und Städte erkennt.",
+     "Vergleiche zwei Satellitenbilder eines Ortes aus verschiedenen Jahren.",
+     "Welche Veränderungen kann man mit Satellitenbildern beobachten?",
+     "Nenne Vor- und Nachteile von Satellitenbildern gegenüber Karten.",
+     "Suche ein Satellitenbild deines Wohnorts und beschreibe es."
+    ],
+    "test": [
+     "Welche Farbe haben Wälder auf Satellitenbildern?",
+     "Wie erkennt man Städte?",
+     "Wozu vergleicht man Bilder verschiedener Jahre?",
+     "Was zeigt das Beispiel Frankfurt?",
+     "Welche Farbe haben Gewässer?"
+    ],
+    "steps": [
+     "Zuerst: Verorte das Bild.",
+     "Beschreibe Flächen und Farben.",
+     "Vergleiche verschiedene Zeitpunkte.",
+     "Deute die Veränderungen."
+    ],
+    "answers": [
+     "dunkelgrün",
+     "grau",
+     "um Veränderungen zu erkennen",
+     "das Wachstum der Stadt",
+     "dunkelblau"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l24": {
+   "de": {
+    "title": "Eingriffe des Menschen in den Naturhaushalt",
+    "theory": "Der Naturhaushalt ist das Zusammenwirken von Gestein, Boden, Wasser, Luft, Pflanzen und Tieren. Greift der Mensch ein, etwa durch Flussbegradigung, Versiegelung von Flächen oder Monokulturen, hat das Folgen für das ganze System. Renaturierung und Schutzgebiete sollen Schäden rückgängig machen oder verhindern.",
+    "sample": "Die Nidda in Frankfurt wurde früher begradigt; heute werden Abschnitte wieder renaturiert.",
+    "worked": "Der begradigte Fluss floss schneller und führte bei Starkregen zu Hochwasser. Mit Schleifen und Auen hat das Wasser wieder Platz, und Tiere finden Lebensräume.",
+    "exercises": [
+     "Erkläre den Begriff Naturhaushalt.",
+     "Nenne drei Eingriffe des Menschen und ihre Folgen.",
+     "Was bedeutet Versiegelung?",
+     "Was ist Renaturierung?",
+     "Suche in deiner Umgebung ein Beispiel für einen Eingriff in die Natur."
+    ],
+    "test": [
+     "Was gehört zum Naturhaushalt?",
+     "Was bedeutet Flussbegradigung?",
+     "Welcher Fluss in Frankfurt wird renaturiert?",
+     "Was versteht man unter versiegelten Flächen?",
+     "Wozu dienen Schutzgebiete?"
+    ],
+    "steps": [
+     "Beschreibe die Bestandteile des Naturhaushalts.",
+     "Nenne einen Eingriff des Menschen.",
+     "Erkläre die Folgen für das System.",
+     "Bewerte mögliche Gegenmaßnahmen."
+    ],
+    "answers": [
+     "Gestein, Boden, Wasser, Luft, Pflanzen und Tiere",
+     "das Geradeziehen eines Flusslaufs",
+     "die Nidda",
+     "mit Beton oder Asphalt abgedeckter Boden",
+     "dem Schutz der Natur"
+    ]
+   }
+  }
+ }
+}

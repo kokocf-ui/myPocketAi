@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "version": "645b2d342ecde6a1f80ec017d9c3f84bde46c5457f18b41b4affe79ccf048db6",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Erdkunde Gymnasium (G9, Sekundarstufe I), Jahrgangsstufe 9/10: Mensch-Umwelt-System Erde, Nachhaltigkeit, Stadtentwicklung und Raumplanung, Naturrisiken, geographische Arbeitsweisen und Geodaten, Abschluss der Sekundarstufe I; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Klasse 10",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Das System Erde",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02",
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04"
+   ]
+  },
+  {
+   "title": "Nachhaltigkeit",
+   "keys": [
+    "eu-year-de-lower-10-l05",
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08",
+    "eu-year-de-lower-10-l09"
+   ]
+  },
+  {
+   "title": "Stadtentwicklung und Raumplanung",
+   "keys": [
+    "eu-year-de-lower-10-l10",
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13",
+    "eu-year-de-lower-10-l14"
+   ]
+  },
+  {
+   "title": "Naturrisiken und Konfliktfelder",
+   "keys": [
+    "eu-year-de-lower-10-l15",
+    "eu-year-de-lower-10-l16",
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18"
+   ]
+  },
+  {
+   "title": "Geographisch arbeiten",
+   "keys": [
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20",
+    "eu-year-de-lower-10-l21"
+   ]
+  },
+  {
+   "title": "Abschluss der Sekundarstufe I",
+   "keys": [
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-l01": {
+   "de": {
+    "title": "Die Sphären der Erde",
+    "theory": "Geographen betrachten die Erde als System aus Sphären: Lithosphäre (Gestein), Pedosphäre (Boden), Hydrosphäre (Wasser), Atmosphäre (Luft), Biosphäre (Lebewesen) und Anthroposphäre (der Mensch und seine Werke). Die Sphären sind durch Stoff- und Energieflüsse verbunden; eine Veränderung in einer Sphäre wirkt auf die anderen.",
+    "sample": "Wird ein Wald gerodet, verändert sich der Boden, der Wasserhaushalt und das lokale Klima.",
+    "worked": "Die Rodung betrifft zunächst die Biosphäre, wirkt aber über Erosion, Verdunstung und Abfluss auf alle anderen Sphären.",
+    "exercises": [
+     "Nenne die sechs Sphären der Erde.",
+     "Erkläre an einem Beispiel die Verknüpfung zweier Sphären.",
+     "Zeichne ein Wirkungsgefüge zur Abholzung.",
+     "Welche Rolle spielt die Anthroposphäre?",
+     "Ordne Beobachtungen aus deinem Wohnort den Sphären zu."
+    ],
+    "test": [
+     "Wie heißt die Sphäre des Bodens?",
+     "Was umfasst die Hydrosphäre?",
+     "Wie heißt die Sphäre des Menschen?",
+     "Wodurch sind die Sphären verbunden?",
+     "Welche Sphäre ist bei einer Rodung zuerst betroffen?"
+    ],
+    "steps": [
+     "Nenne die einzelnen Sphären.",
+     "Beschreibe ihre Bestandteile.",
+     "Erkläre Verknüpfungen durch Stoffflüsse.",
+     "Stelle ein Wirkungsgefüge dar."
+    ],
+    "answers": [
+     "Pedosphäre",
+     "das Wasser der Erde",
+     "Anthroposphäre",
+     "durch Stoff- und Energieflüsse",
+     "die Biosphäre"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l02": {
+   "de": {
+    "title": "Der Wasserkreislauf global",
+    "theory": "Wasser verdunstet über Meeren und Land, wird als Wasserdampf transportiert, kondensiert zu Wolken und fällt als Niederschlag. Ein Teil fließt oberirdisch ab, ein Teil versickert ins Grundwasser. Die Sonne treibt den Kreislauf an. Der Mensch greift durch Bewässerung, Versiegelung und Staudämme ein.",
+    "sample": "Über dem Amazonas wird ein großer Teil des Niederschlags vom Wald selbst wieder verdunstet.",
+    "worked": "Der Regenwald erzeugt so einen Teil seines Regens selbst. Wird er abgeholzt, kann das Klima der Region trockener werden.",
+    "exercises": [
+     "Beschreibe die Stationen des Wasserkreislaufs.",
+     "Was treibt den Wasserkreislauf an?",
+     "Wie greift der Mensch in den Wasserkreislauf ein?",
+     "Erkläre die Bedeutung des Regenwaldes für den Niederschlag.",
+     "Zeichne den Wasserkreislauf mit Beschriftungen."
+    ],
+    "test": [
+     "Was treibt den Kreislauf an?",
+     "Wie heißt der Übergang von Dampf zu Tröpfchen?",
+     "Wohin gelangt versickertes Wasser?",
+     "Was erzeugt der Regenwald teilweise selbst?",
+     "Nenne einen menschlichen Eingriff."
+    ],
+    "steps": [
+     "Beginne mit der Verdunstung.",
+     "Beschreibe Transport und Kondensation.",
+     "Erkläre Abfluss und Versickerung.",
+     "Beurteile menschliche Eingriffe."
+    ],
+    "answers": [
+     "die Sonne",
+     "Kondensation",
+     "ins Grundwasser",
+     "einen Teil seines Regens",
+     "Versiegelung"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l03": {
+   "de": {
+    "title": "Böden: die dünne Haut der Erde",
+    "theory": "Boden entsteht über Jahrtausende aus verwittertem Gestein, Humus, Wasser und Luft. Er ist Lebensraum, Nährstoffspeicher, Filter für Wasser und Grundlage der Landwirtschaft. Bodenprofile zeigen Horizonte. Erosion, Versiegelung, Verdichtung und Schadstoffe gefährden Böden; ein Zentimeter Boden braucht oft hundert Jahre zur Entstehung.",
+    "sample": "In Deutschland werden täglich rund 50 Hektar Fläche für Siedlung und Verkehr neu in Anspruch genommen.",
+    "worked": "Ein großer Teil davon wird versiegelt. Der Boden verliert dann seine Funktionen, oft für immer.",
+    "exercises": [
+     "Nenne vier Funktionen des Bodens.",
+     "Beschreibe ein Bodenprofil.",
+     "Warum ist Boden eine nicht erneuerbare Ressource?",
+     "Erkläre die Gefahren durch Versiegelung.",
+     "Untersuche eine Bodenprobe aus dem Schulgarten."
+    ],
+    "test": [
+     "Woraus entsteht Boden?",
+     "Wie lange braucht ein Zentimeter Boden etwa?",
+     "Was ist Humus?",
+     "Wie viel Fläche wird täglich neu beansprucht?",
+     "Nenne eine Gefahr für Böden."
+    ],
+    "steps": [
+     "Beschreibe die Bestandteile des Bodens.",
+     "Erkläre seine Funktionen.",
+     "Danach: Nenne Gefährdungen.",
+     "Beurteile Maßnahmen zum Bodenschutz."
+    ],
+    "answers": [
+     "aus verwittertem Gestein, Humus, Wasser und Luft",
+     "oft hundert Jahre",
+     "zersetzte organische Substanz",
+     "rund 50 Hektar",
+     "Erosion"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l04": {
+   "de": {
+    "title": "Atmosphäre und globale Zirkulation",
+    "theory": "Die Atmosphäre ist in Stockwerke gegliedert; das Wetter spielt sich in der untersten Schicht, der Troposphäre, ab. Durch die ungleiche Erwärmung der Erde entstehen Luftdruckunterschiede und Winde. Am Äquator steigt warme Luft auf, an den Wendekreisen sinkt sie ab; so entstehen Passatwinde und die Westwindzone der mittleren Breiten.",
+    "sample": "Die Westwinde bringen feuchte Atlantikluft nach Deutschland.",
+    "worked": "Sie sind Teil der globalen Zirkulation. Darum regnet es in Westeuropa zu allen Jahreszeiten.",
+    "exercises": [
+     "Nenne die Stockwerke der Atmosphäre.",
+     "Erkläre, wie Wind entsteht.",
+     "Beschreibe die Passatzirkulation.",
+     "Warum liegt Deutschland in der Westwindzone?",
+     "Zeichne ein vereinfachtes Modell der globalen Zirkulation."
+    ],
+    "test": [
+     "In welcher Schicht spielt sich das Wetter ab?",
+     "Was entsteht durch Luftdruckunterschiede?",
+     "Wo steigt warme Luft auf?",
+     "Wie heißen die Winde zwischen Wendekreis und Äquator?",
+     "Aus welcher Richtung kommt der Wind in Deutschland meist?"
+    ],
+    "steps": [
+     "Beschreibe die ungleiche Erwärmung.",
+     "Erkläre die Luftdruckgebiete.",
+     "Leite die Windsysteme ab.",
+     "Ordne Deutschland ein."
+    ],
+    "answers": [
+     "in der Troposphäre",
+     "Winde",
+     "am Äquator",
+     "Passatwinde",
+     "aus Westen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l05": {
+   "de": {
+    "title": "Was bedeutet Nachhaltigkeit?",
+    "theory": "Nachhaltig ist eine Entwicklung, die die Bedürfnisse der heutigen Generation befriedigt, ohne die Möglichkeiten künftiger Generationen zu gefährden. Das Nachhaltigkeitsdreieck verbindet Ökologie, Ökonomie und Soziales. Der Begriff stammt aus der Forstwirtschaft: Man soll nur so viel Holz schlagen, wie nachwächst.",
+    "sample": "Ein Unternehmen spart Energie, zahlt faire Löhne und bleibt wirtschaftlich erfolgreich.",
+    "worked": "Alle drei Dimensionen werden berücksichtigt. Nur dann spricht man von nachhaltigem Wirtschaften.",
+    "exercises": [
+     "Definiere Nachhaltigkeit.",
+     "Erkläre das Nachhaltigkeitsdreieck.",
+     "Woher stammt der Begriff Nachhaltigkeit?",
+     "Prüfe ein Produkt auf die drei Dimensionen.",
+     "Nenne Zielkonflikte zwischen den Dimensionen."
+    ],
+    "test": [
+     "Welche drei Dimensionen hat Nachhaltigkeit?",
+     "Aus welchem Bereich stammt der Begriff?",
+     "Wessen Bedürfnisse sollen geschützt werden?",
+     "Was ist ein Zielkonflikt?",
+     "Was bedeutet ökonomisch?"
+    ],
+    "steps": [
+     "Nenne die Definition.",
+     "Beschreibe die drei Dimensionen.",
+     "Danach: Prüfe ein Beispiel.",
+     "Beurteile Zielkonflikte."
+    ],
+    "answers": [
+     "Ökologie, Ökonomie und Soziales",
+     "aus der Forstwirtschaft",
+     "die künftiger Generationen",
+     "ein Widerspruch zwischen Zielen",
+     "wirtschaftlich"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l06": {
+   "de": {
+    "title": "Der ökologische Fußabdruck",
+    "theory": "Der ökologische Fußabdruck gibt an, wie viel Fläche nötig ist, um den Lebensstil eines Menschen dauerhaft zu ermöglichen. Würden alle Menschen wie in Deutschland leben, bräuchte man rund drei Erden. Den größten Anteil haben Ernährung, Wohnen, Mobilität und Konsum. Der Erdüberlastungstag zeigt, wann die Jahresressourcen verbraucht sind.",
+    "sample": "Der deutsche Erdüberlastungstag lag 2024 bereits Anfang Mai.",
+    "worked": "Ab diesem Tag lebt Deutschland rechnerisch auf Kosten künftiger Generationen und anderer Länder.",
+    "exercises": [
+     "Erkläre den ökologischen Fußabdruck.",
+     "Berechne deinen eigenen Fußabdruck mit einem Online-Rechner.",
+     "Wie viele Erden bräuchte man beim deutschen Lebensstil?",
+     "Was ist der Erdüberlastungstag?",
+     "Nenne fünf Möglichkeiten, den eigenen Fußabdruck zu verringern."
+    ],
+    "test": [
+     "Was misst der ökologische Fußabdruck?",
+     "Wie viele Planeten wären für alle bei deutschem Konsum nötig?",
+     "Wann lag der deutsche Erdüberlastungstag 2024?",
+     "Welche Bereiche tragen am meisten bei?",
+     "Was zeigt der Erdüberlastungstag?"
+    ],
+    "steps": [
+     "Erkläre das Konzept.",
+     "Berechne den eigenen Wert.",
+     "Vergleiche mit anderen Ländern.",
+     "Entwickle Maßnahmen."
+    ],
+    "answers": [
+     "die benötigte Fläche für einen Lebensstil",
+     "rund drei",
+     "Anfang Mai",
+     "Ernährung, Wohnen, Mobilität und Konsum",
+     "wann die Jahresressourcen verbraucht sind"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l07": {
+   "de": {
+    "title": "Nachhaltige Stadtentwicklung",
+    "theory": "Städte verbrauchen viel Energie und Fläche, bieten aber kurze Wege. Nachhaltige Stadtentwicklung setzt auf Innenentwicklung statt Zersiedelung, dichte und gemischte Viertel, guten ÖPNV, Rad- und Fußwege, Grünflächen und energieeffiziente Gebäude. Das Leitbild ist die Stadt der kurzen Wege.",
+    "sample": "Im Frankfurter Riedberg entstand ein neuer Stadtteil mit Universität, Wohnungen, Schulen und Straßenbahnanschluss.",
+    "worked": "Wohnen, Lernen und Einkaufen liegen nah beieinander. Das reduziert Autoverkehr, gleichzeitig wurden aber Freiflächen bebaut.",
+    "exercises": [
+     "Was ist die Stadt der kurzen Wege?",
+     "Unterscheide Innenentwicklung und Zersiedelung.",
+     "Bewerte den Stadtteil Riedberg nach Nachhaltigkeit.",
+     "Nenne fünf Merkmale einer nachhaltigen Stadt.",
+     "Entwirf einen Plan für ein nachhaltiges Wohnviertel."
+    ],
+    "test": [
+     "Was ist Zersiedelung?",
+     "Was bedeutet Innenentwicklung?",
+     "Wie heißt der neue Frankfurter Stadtteil im Beispiel?",
+     "Welches Leitbild verfolgt nachhaltige Stadtplanung?",
+     "Nenne ein Verkehrsmittel des Umweltverbunds."
+    ],
+    "steps": [
+     "Beschreibe Probleme heutiger Städte.",
+     "Nenne Merkmale nachhaltiger Planung.",
+     "Danach: Prüfe ein Beispiel.",
+     "Beurteile Zielkonflikte."
+    ],
+    "answers": [
+     "ungeordnetes Ausbreiten von Siedlungen",
+     "Bauen auf bereits genutzten Flächen",
+     "Riedberg",
+     "die Stadt der kurzen Wege",
+     "das Fahrrad"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l08": {
+   "de": {
+    "title": "Kreislaufwirtschaft und Konsum",
+    "theory": "In der linearen Wirtschaft werden Rohstoffe abgebaut, Produkte hergestellt, genutzt und weggeworfen. Die Kreislaufwirtschaft will Abfälle vermeiden, Produkte reparieren, wiederverwenden und recyceln. Deutschland trennt Abfälle seit Jahrzehnten; dennoch steigt der Verbrauch. Langlebige Produkte und Reparatur sind wichtige Schritte.",
+    "sample": "Ein Smartphone enthält Gold, Silber, Kupfer und seltene Erden, die man recyceln kann.",
+    "worked": "Wird das Gerät weggeworfen, gehen die Rohstoffe verloren. Rücknahme und Recycling schonen Ressourcen und Abbaugebiete.",
+    "exercises": [
+     "Vergleiche lineare Wirtschaft und Kreislaufwirtschaft.",
+     "Nenne die Abfallhierarchie von Vermeidung bis Beseitigung.",
+     "Welche Rohstoffe stecken in einem Smartphone?",
+     "Warum ist Reparieren nachhaltig?",
+     "Organisiere eine Sammelaktion für alte Handys."
+    ],
+    "test": [
+     "Was ist das Ziel der Kreislaufwirtschaft?",
+     "Welche Stufe hat in der Abfallhierarchie Vorrang?",
+     "Welche Edelmetalle stecken im Smartphone?",
+     "Was passiert in der linearen Wirtschaft?",
+     "Nenne eine Form der Wiederverwendung."
+    ],
+    "steps": [
+     "Beschreibe die lineare Wirtschaft.",
+     "Erkläre die Idee des Kreislaufs.",
+     "Nenne Beispiele aus dem Alltag.",
+     "Beurteile dein eigenes Konsumverhalten."
+    ],
+    "answers": [
+     "Abfälle vermeiden und Rohstoffe im Kreislauf halten",
+     "die Vermeidung",
+     "Gold und Silber",
+     "Rohstoffe werden genutzt und weggeworfen",
+     "Second-Hand-Kauf"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l09": {
+   "de": {
+    "title": "Nachhaltige Landwirtschaft und Ernährung",
+    "theory": "Die Landwirtschaft verursacht weltweit einen großen Teil der Treibhausgase, vor allem durch Tierhaltung, Dünger und Rodung. Nachhaltige Ansätze sind Humusaufbau, Agroforstsysteme, weniger Lebensmittelverschwendung, ein geringerer Fleischkonsum und regionale Kreisläufe. Sie sollen Ernährungssicherheit und Klimaschutz verbinden.",
+    "sample": "Für ein Kilogramm Rindfleisch werden ein Vielfaches an Fläche und Wasser benötigt wie für ein Kilogramm Getreide.",
+    "worked": "Darum hat die Ernährung großen Einfluss auf Fläche, Wasser und Klima. Weniger Fleisch entlastet die Ressourcen.",
+    "exercises": [
+     "Wie trägt die Landwirtschaft zum Klimawandel bei?",
+     "Was ist ein Agroforstsystem?",
+     "Vergleiche den Ressourcenbedarf von Fleisch und Getreide.",
+     "Nenne vier Ansätze nachhaltiger Landwirtschaft.",
+     "Stelle einen klimafreundlichen Speiseplan für eine Woche auf."
+    ],
+    "test": [
+     "Welche Tierhaltung verursacht viele Treibhausgase?",
+     "Was verbindet ein Agroforstsystem?",
+     "Was speichert Humus?",
+     "Was entlastet die Ressourcen?",
+     "Welche zwei Ziele sollen verbunden werden?"
+    ],
+    "steps": [
+     "Beschreibe die Emissionen der Landwirtschaft.",
+     "Erkläre nachhaltige Ansätze.",
+     "Vergleiche Ressourcenbedarfe.",
+     "Beurteile eigene Ernährungsentscheidungen."
+    ],
+    "answers": [
+     "die Rinderhaltung",
+     "Bäume und Ackerbau auf einer Fläche",
+     "Kohlenstoff",
+     "weniger Fleischkonsum",
+     "Ernährungssicherheit und Klimaschutz"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l10": {
+   "de": {
+    "title": "Raumordnung in Deutschland",
+    "theory": "Raumplanung soll Nutzungen wie Wohnen, Gewerbe, Verkehr, Landwirtschaft und Naturschutz ordnen. Das Ziel ist gleichwertige Lebensverhältnisse in allen Teilräumen. Es gibt Ebenen: Bundesraumordnung, Landesentwicklungsplan, Regionalplan und den Flächennutzungsplan der Gemeinde. Das Zentrale-Orte-Konzept gliedert Ober-, Mittel- und Grundzentren.",
+    "sample": "Im Regionalplan Südhessen ist festgelegt, wo neue Wohngebiete entstehen dürfen und welche Flächen frei bleiben.",
+    "worked": "So soll verhindert werden, dass die Region ungeordnet zusammenwächst und Grünzüge verloren gehen.",
+    "exercises": [
+     "Was ist die Aufgabe der Raumplanung?",
+     "Nenne die Ebenen der Planung.",
+     "Erkläre das Zentrale-Orte-Konzept.",
+     "Ordne Frankfurt, Bad Homburg und ein Dorf einer Stufe zu.",
+     "Warum braucht man regionale Grünzüge?"
+    ],
+    "test": [
+     "Welches Ziel hat die Raumordnung?",
+     "Welcher Plan gilt auf Gemeindeebene?",
+     "Was ist ein Oberzentrum?",
+     "Welche Region umfasst der Regionalplan Südhessen?",
+     "Was sind Grünzüge?"
+    ],
+    "steps": [
+     "Beschreibe die Nutzungskonkurrenz.",
+     "Nenne die Planungsebenen.",
+     "Erkläre das Zentrale-Orte-Konzept.",
+     "Beurteile ein Planungsbeispiel."
+    ],
+    "answers": [
+     "gleichwertige Lebensverhältnisse",
+     "der Flächennutzungsplan",
+     "eine Stadt mit Versorgung für eine große Region",
+     "das Rhein-Main-Gebiet",
+     "frei bleibende Grünflächen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Städte im Wandel: Gentrifizierung",
+    "theory": "Wenn ein günstiges Viertel attraktiv wird, ziehen zuerst Studierende und Künstler zu, danach wohlhabendere Gruppen. Sanierungen und neue Cafés steigern die Mieten, alteingesessene Bewohner werden verdrängt. Diesen Prozess nennt man Gentrifizierung. Gegenmaßnahmen sind Milieuschutz, Mietpreisbremse und sozialer Wohnungsbau.",
+    "sample": "Im Frankfurter Ostend stiegen die Mieten nach dem Bau der neuen EZB stark an.",
+    "worked": "Das Viertel wurde für Besserverdienende attraktiv. Für Menschen mit kleinem Einkommen wurde es schwierig, dort zu bleiben.",
+    "exercises": [
+     "Beschreibe die Phasen der Gentrifizierung.",
+     "Erkläre das Beispiel Frankfurt-Ostend.",
+     "Nenne Gewinner und Verlierer der Gentrifizierung.",
+     "Was ist eine Mietpreisbremse?",
+     "Diskutiere, ob Aufwertung eines Viertels gut oder schlecht ist."
+    ],
+    "test": [
+     "Was bedeutet Gentrifizierung?",
+     "Wer zieht oft zuerst in ein günstiges Viertel?",
+     "Welcher Frankfurter Stadtteil ist ein Beispiel?",
+     "Was ist Milieuschutz?",
+     "Was passiert mit den Mieten?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgangslage des Viertels.",
+     "Erkläre die Phasen des Zuzugs.",
+     "Nenne Folgen für Bewohner.",
+     "Beurteile Gegenmaßnahmen."
+    ],
+    "answers": [
+     "Aufwertung und Verdrängung in einem Viertel",
+     "Studierende und Künstler",
+     "das Ostend",
+     "Schutz der Zusammensetzung der Bevölkerung",
+     "sie steigen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Flughafenausbau: ein Raumkonflikt",
+    "theory": "Große Projekte wie Flughäfen, Autobahnen oder Gewerbegebiete führen zu Raumkonflikten, weil verschiedene Interessen aufeinandertreffen. Beim Ausbau des Frankfurter Flughafens mit der Nordwestbahn (2011) und Terminal 3 standen Arbeitsplätze und Wirtschaft gegen Fluglärm, Waldverlust und Gesundheit der Anwohner.",
+    "sample": "Nach dem Bau der Nordwestbahn protestierten Anwohner jahrelang gegen Fluglärm.",
+    "worked": "Ein Nachtflugverbot zwischen 23 und 5 Uhr wurde gerichtlich bestätigt. Es ist ein Kompromiss zwischen den Interessen.",
+    "exercises": [
+     "Was ist ein Raumkonflikt?",
+     "Nenne die Interessengruppen beim Flughafenausbau.",
+     "Welche Argumente sprechen für den Ausbau?",
+     "Welche Argumente sprechen dagegen?",
+     "Führe ein Rollenspiel zum Flughafenausbau durch."
+    ],
+    "test": [
+     "Wann wurde die Nordwestbahn eröffnet?",
+     "Wie lange gilt das Nachtflugverbot?",
+     "Nenne ein Argument für den Ausbau.",
+     "Nenne ein Argument gegen den Ausbau.",
+     "Wie heißt das neue Terminal?"
+    ],
+    "steps": [
+     "Nenne die beteiligten Akteure.",
+     "Stelle ihre Interessen gegenüber.",
+     "Erkläre den gefundenen Kompromiss.",
+     "Begründe ein eigenes Urteil."
+    ],
+    "answers": [
+     "2011",
+     "von 23 bis 5 Uhr",
+     "Arbeitsplätze",
+     "Fluglärm",
+     "Terminal 3"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Städte der Welt im Vergleich",
+    "theory": "Städte unterscheiden sich nach Kulturraum: Die europäische Stadt hat einen historischen Kern, die nordamerikanische ein Schachbrettmuster mit Hochhaus-Downtown und weiten Vororten, die orientalische Stadt eine Medina mit Basar und Moschee, die lateinamerikanische eine Plaza mit sozialer Gliederung. Modelle helfen, Strukturen zu erkennen.",
+    "sample": "Los Angeles ist stark vom Auto geprägt und dehnt sich über eine riesige Fläche aus.",
+    "worked": "Die geringe Dichte führt zu langen Wegen und viel Verkehr. Das ist typisch für nordamerikanische Städte.",
+    "exercises": [
+     "Vergleiche vier Stadttypen in einer Tabelle.",
+     "Beschreibe das Modell der nordamerikanischen Stadt.",
+     "Was ist eine Medina?",
+     "Warum ist Los Angeles so autoabhängig?",
+     "Ordne Fotos von Städten den Stadttypen zu."
+    ],
+    "test": [
+     "Wie heißt die Altstadt einer orientalischen Stadt?",
+     "Welches Straßenmuster hat die nordamerikanische Stadt?",
+     "Was liegt im Zentrum der lateinamerikanischen Stadt?",
+     "Welche Stadt ist stark vom Auto geprägt?",
+     "Was ist ein Stadtmodell?"
+    ],
+    "steps": [
+     "Wähle Merkmale für den Vergleich.",
+     "Beschreibe jeden Stadttyp.",
+     "Erkläre Ursachen der Unterschiede.",
+     "Beurteile den Nutzen von Modellen."
+    ],
+    "answers": [
+     "Medina",
+     "ein Schachbrettmuster",
+     "eine Plaza",
+     "Los Angeles",
+     "eine vereinfachte Darstellung der Stadtstruktur"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Verkehrswende in der Stadt",
+    "theory": "Der Verkehr ist in Deutschland einer der größten CO₂-Verursacher, und seine Emissionen sinken kaum. Städte fördern deshalb den Umweltverbund aus Bus, Bahn, Rad und Fuß, Carsharing und Elektromobilität. Parkraum wird teurer, Straßen werden umgestaltet. Konflikte entstehen um Platz, Kosten und Gewohnheiten.",
+    "sample": "Frankfurt hat Teile des Mainkais zeitweise für Autos gesperrt und für Fußgänger und Radfahrer geöffnet.",
+    "worked": "Die Maßnahme wurde kontrovers diskutiert. Sie zeigt, dass Verkehrswende auch eine Frage der Verteilung von Straßenraum ist.",
+    "exercises": [
+     "Warum ist eine Verkehrswende nötig?",
+     "Was gehört zum Umweltverbund?",
+     "Erkläre den Streit um den Frankfurter Mainkai.",
+     "Nenne Maßnahmen für weniger Autoverkehr.",
+     "Entwirf eine fahrradfreundliche Straße."
+    ],
+    "test": [
+     "Sinken die Emissionen des Verkehrs stark?",
+     "Was ist Carsharing?",
+     "Welcher Frankfurter Straßenabschnitt wurde gesperrt?",
+     "Worum geht es bei der Verkehrswende auch?",
+     "Nenne ein Verkehrsmittel des Umweltverbunds außer dem Rad."
+    ],
+    "steps": [
+     "Beschreibe die Emissionen des Verkehrs.",
+     "Nenne Maßnahmen der Städte.",
+     "Erkläre Konflikte um den Straßenraum.",
+     "Beurteile ein Beispiel aus Frankfurt."
+    ],
+    "answers": [
+     "nein, kaum",
+     "gemeinsame Nutzung von Autos",
+     "der Mainkai",
+     "die Verteilung von Straßenraum",
+     "die Straßenbahn"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Naturrisiken und Verwundbarkeit",
+    "theory": "Das Risiko einer Naturkatastrophe hängt von der Gefahr (z. B. Erdbeben), der Exposition (wie viele Menschen und Werte betroffen sind) und der Verwundbarkeit ab. Verwundbar sind Gesellschaften mit schlechter Bausubstanz, wenig Geld und schwachen Institutionen. Resilienz ist die Fähigkeit, Schäden zu bewältigen und sich zu erholen.",
+    "sample": "Ein Erdbeben der Stärke 7 forderte 2010 in Haiti über 200 000 Tote, ein ähnlich starkes in Neuseeland deutlich weniger.",
+    "worked": "Die Gefahr war vergleichbar, die Verwundbarkeit sehr verschieden. Bauweise und Vorsorge entscheiden über die Folgen.",
+    "exercises": [
+     "Erkläre die Begriffe Gefahr, Exposition und Verwundbarkeit.",
+     "Vergleiche die Folgen der Erdbeben in Haiti und Neuseeland.",
+     "Was bedeutet Resilienz?",
+     "Wie kann man Verwundbarkeit verringern?",
+     "Werte den WeltRisikoIndex aus."
+    ],
+    "test": [
+     "Wovon hängt das Risiko ab?",
+     "Was bedeutet Exposition?",
+     "Was ist Resilienz?",
+     "Wann bebte die Erde in Haiti?",
+     "Was entscheidet über die Folgen?"
+    ],
+    "steps": [
+     "Bestimme die Gefahr.",
+     "Prüfe die Exposition.",
+     "Bewerte die Verwundbarkeit.",
+     "Schlage Maßnahmen zur Resilienz vor."
+    ],
+    "answers": [
+     "von Gefahr, Exposition und Verwundbarkeit",
+     "wie viele Menschen betroffen sind",
+     "die Fähigkeit, sich zu erholen",
+     "2010",
+     "Bauweise und Vorsorge"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Konfliktfeld Wasser und Klima: Aralsee",
+    "theory": "Der Aralsee in Zentralasien war einst der viertgrößte See der Erde. Seit den 1960er-Jahren wurde das Wasser seiner Zuflüsse Amudarja und Syrdarja für Baumwollfelder abgeleitet. Der See schrumpfte auf einen Bruchteil, Fischerei brach zusammen, Salzstürme belasten die Gesundheit. Der Nordteil wird durch einen Damm teilweise gerettet.",
+    "sample": "Frühere Hafenstädte wie Moynaq liegen heute über 100 km vom Ufer entfernt.",
+    "worked": "Schiffswracks im Sand erinnern an die frühere Fischerei. Der Aralsee gilt als eine der größten Umweltkatastrophen.",
+    "exercises": [
+     "Beschreibe die Entwicklung des Aralsees.",
+     "Erkläre die Ursachen der Austrocknung.",
+     "Nenne Folgen für Menschen und Umwelt.",
+     "Wie wird der nördliche Teil gerettet?",
+     "Vergleiche Satellitenbilder von 1990 und heute."
+    ],
+    "test": [
+     "Wo liegt der Aralsee?",
+     "Für welche Pflanze wurde Wasser abgeleitet?",
+     "Wie heißen die Zuflüsse?",
+     "Wie weit liegt Moynaq heute vom Ufer entfernt?",
+     "Was belastet die Gesundheit?"
+    ],
+    "steps": [
+     "Beschreibe den früheren Zustand.",
+     "Erkläre die Ursachen.",
+     "Nenne Folgen für Wirtschaft und Gesundheit.",
+     "Beurteile Rettungsmaßnahmen."
+    ],
+    "answers": [
+     "in Zentralasien",
+     "für Baumwolle",
+     "Amudarja und Syrdarja",
+     "über 100 km",
+     "Salzstürme"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Konfliktfeld Arktis",
+    "theory": "Durch den Klimawandel schmilzt das Meereis der Arktis. Neue Schifffahrtswege wie die Nordostpassage verkürzen die Strecke zwischen Europa und Asien. Zugleich werden Öl-, Gas- und Rohstoffvorkommen zugänglich. Anrainerstaaten wie Russland, die USA, Kanada, Dänemark und Norwegen erheben Ansprüche. Ökosysteme und indigene Völker sind bedroht.",
+    "sample": "Über die Nordostpassage ist der Seeweg von Hamburg nach Shanghai rund 40 Prozent kürzer als durch den Suezkanal.",
+    "worked": "Das macht die Route wirtschaftlich interessant, birgt aber Risiken für die empfindliche Umwelt.",
+    "exercises": [
+     "Warum wird die Arktis wirtschaftlich interessant?",
+     "Was ist die Nordostpassage?",
+     "Welche Staaten erheben Ansprüche?",
+     "Welche Folgen hat die Erschließung für die Umwelt?",
+     "Diskutiere, ob die Arktis geschützt werden sollte wie die Antarktis."
+    ],
+    "test": [
+     "Was schmilzt in der Arktis?",
+     "Welche Route verbindet Europa und Asien im Norden?",
+     "Um wie viel kürzer ist der Weg etwa?",
+     "Nenne einen Anrainerstaat.",
+     "Wer lebt in der Arktis?"
+    ],
+    "steps": [
+     "Beschreibe die Veränderungen.",
+     "Nenne wirtschaftliche Interessen.",
+     "Erkläre ökologische Risiken.",
+     "Beurteile die Zukunft der Region."
+    ],
+    "answers": [
+     "das Meereis",
+     "die Nordostpassage",
+     "rund 40 Prozent",
+     "Russland",
+     "indigene Völker"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Hitze in der Stadt",
+    "theory": "Städte sind wärmer als ihr Umland: Beton und Asphalt speichern Wärme, es gibt wenig Verdunstung und Wind. Man spricht von der städtischen Wärmeinsel. Durch den Klimawandel nehmen Hitzetage zu, was besonders für ältere Menschen gefährlich ist. Grünflächen, Fassadenbegrünung, helle Oberflächen und Frischluftschneisen kühlen.",
+    "sample": "An einem Sommerabend kann die Frankfurter Innenstadt mehrere Grad wärmer sein als der Taunus.",
+    "worked": "Die Frischluft aus dem Taunus und dem Stadtwald ist wichtig. Darum dürfen Frischluftschneisen nicht zugebaut werden.",
+    "exercises": [
+     "Erkläre die städtische Wärmeinsel.",
+     "Warum ist Hitze für ältere Menschen gefährlich?",
+     "Nenne fünf Maßnahmen gegen Hitze in der Stadt.",
+     "Was sind Frischluftschneisen?",
+     "Miss an einem Sommertag Temperaturen an verschiedenen Orten der Schule."
+    ],
+    "test": [
+     "Was speichern Beton und Asphalt?",
+     "Wie heißt die Erwärmung der Stadt?",
+     "Woher kommt Frischluft für Frankfurt?",
+     "Was kühlt eine Stadt?",
+     "Nehmen Hitzetage zu oder ab?"
+    ],
+    "steps": [
+     "Beschreibe die Temperaturunterschiede.",
+     "Erkläre die Ursachen der Wärmeinsel.",
+     "Nenne Folgen für die Gesundheit.",
+     "Beurteile Anpassungsmaßnahmen."
+    ],
+    "answers": [
+     "Wärme",
+     "städtische Wärmeinsel",
+     "aus dem Taunus und dem Stadtwald",
+     "Grünflächen",
+     "sie nehmen zu"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Geodaten und GIS",
+    "theory": "Geographische Informationssysteme (GIS) verarbeiten Daten mit Raumbezug in Ebenen (Layern), etwa Straßen, Gebäude, Höhen oder Bevölkerung. Man kann Daten überlagern, Abstände messen und Karten erstellen. Navigations-Apps, Wetterdienste und Stadtplanung nutzen GIS. Offene Geodaten gibt es z. B. bei OpenStreetMap oder dem Geoportal Hessen.",
+    "sample": "Eine Gemeinde überlagert eine Hochwasserkarte mit einer Gebäudekarte.",
+    "worked": "So sieht man, welche Häuser bei Hochwasser gefährdet sind. GIS hilft, Planungsentscheidungen zu begründen.",
+    "exercises": [
+     "Was ist ein GIS?",
+     "Erkläre das Prinzip der Layer.",
+     "Nenne drei Anwendungen von GIS im Alltag.",
+     "Erkunde das Geoportal Hessen.",
+     "Erstelle mit einer Online-Karte eine thematische Karte deines Schulwegs."
+    ],
+    "test": [
+     "Wofür steht GIS?",
+     "Was ist ein Layer?",
+     "Nenne ein offenes Geodatenangebot.",
+     "Was kann man mit GIS messen?",
+     "Wofür nutzt eine Gemeinde Hochwasserkarten?"
+    ],
+    "steps": [
+     "Wähle eine Fragestellung.",
+     "Lade passende Datenebenen.",
+     "Überlagere und analysiere die Daten.",
+     "Stelle das Ergebnis als Karte dar."
+    ],
+    "answers": [
+     "Geographisches Informationssystem",
+     "eine Datenebene",
+     "OpenStreetMap",
+     "Abstände",
+     "um gefährdete Gebäude zu erkennen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Statistik und Diagramme",
+    "theory": "Geographische Daten werden in Tabellen und Diagrammen dargestellt: Liniendiagramme für Entwicklungen, Säulen und Balken für Vergleiche, Kreisdiagramme für Anteile. Man prüft Quelle, Zeitraum, Einheit und ob absolute oder relative Werte gezeigt werden. Achsen können manipuliert werden, um Eindrücke zu verstärken.",
+    "sample": "Ein Diagramm zur Arbeitslosigkeit beginnt die y-Achse bei 5 statt bei 0 Prozent.",
+    "worked": "Dadurch wirkt ein kleiner Anstieg dramatisch. Kritisches Lesen gehört zur Datenkompetenz.",
+    "exercises": [
+     "Ordne Diagrammtypen ihren Zwecken zu.",
+     "Unterscheide absolute und relative Werte.",
+     "Prüfe ein Diagramm auf Manipulation.",
+     "Erstelle aus einer Tabelle ein passendes Diagramm.",
+     "Warum ist die Quellenangabe wichtig?"
+    ],
+    "test": [
+     "Welches Diagramm zeigt Entwicklungen?",
+     "Welches Diagramm zeigt Anteile?",
+     "Was ist ein relativer Wert?",
+     "Wie kann eine y-Achse täuschen?",
+     "Was prüft man bei jeder Statistik zuerst?"
+    ],
+    "steps": [
+     "Prüfe Quelle und Zeitraum.",
+     "Lies Achsen und Einheiten.",
+     "Beschreibe die Kernaussage.",
+     "Beurteile die Darstellung kritisch."
+    ],
+    "answers": [
+     "das Liniendiagramm",
+     "das Kreisdiagramm",
+     "ein Anteil oder Verhältniswert",
+     "wenn sie nicht bei null beginnt",
+     "die Quelle"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Projekt: eine Geländestudie",
+    "theory": "Bei einer Geländestudie untersucht man einen Raum vor Ort: Man formuliert eine Fragestellung, plant Methoden wie Kartierung, Zählung, Befragung oder Messung, sammelt Daten, wertet sie aus und präsentiert Ergebnisse. Geländearbeit verbindet Theorie und Wirklichkeit.",
+    "sample": "Eine Klasse zählt Fußgänger und Radfahrer in einer Einkaufsstraße und befragt Passanten.",
+    "worked": "Die Daten zeigen, wann die Straße am stärksten genutzt wird und was Besucher sich wünschen. Daraus entstehen Vorschläge für die Stadtplanung.",
+    "exercises": [
+     "Formuliere eine Fragestellung für eine Geländestudie in deinem Ort.",
+     "Nenne vier Methoden der Geländearbeit.",
+     "Entwirf einen Fragebogen für Passanten.",
+     "Erstelle einen Kartierschlüssel für Nutzungen in einer Straße.",
+     "Präsentiere die Ergebnisse in Karte und Diagramm."
+    ],
+    "test": [
+     "Womit beginnt eine Geländestudie?",
+     "Was ist eine Kartierung?",
+     "Nenne eine Methode der Datenerhebung.",
+     "Wozu dient eine Befragung?",
+     "Was steht am Ende einer Studie?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Plane passende Methoden.",
+     "Erhebe und werte die Daten aus.",
+     "Präsentiere die Ergebnisse."
+    ],
+    "answers": [
+     "mit einer Fragestellung",
+     "das Eintragen von Beobachtungen in eine Karte",
+     "die Zählung",
+     "um Meinungen zu erfassen",
+     "die Präsentation"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Topographische Sicherheit: Deutschland und Europa",
+    "theory": "Topographisches Wissen ist das Grundgerüst der Geographie: Lage von Staaten, Hauptstädten, Gebirgen, Flüssen, Meeren und Großlandschaften. Wer sich orientieren kann, versteht Nachrichten und Zusammenhänge besser. Merkhilfen sind Skizzen, stumme Karten und Lernspiele.",
+    "sample": "In den Nachrichten wird über ein Hochwasser an der Oder berichtet.",
+    "worked": "Wer weiß, dass die Oder die Grenze zu Polen bildet, versteht sofort, dass zwei Staaten betroffen sind.",
+    "exercises": [
+     "Beschrifte eine stumme Karte Deutschlands mit Ländern und Flüssen.",
+     "Nenne zu zehn europäischen Staaten die Hauptstadt.",
+     "Ordne fünf Gebirge Europas auf der Karte ein.",
+     "Erstelle ein Topographie-Quiz für die Klasse.",
+     "Verorte drei aktuelle Nachrichtenereignisse auf der Karte."
+    ],
+    "test": [
+     "Welcher Fluss bildet die Grenze zu Polen?",
+     "Wie heißt die Hauptstadt der Niederlande?",
+     "Welches Gebirge trennt Spanien und Frankreich?",
+     "Welches Meer liegt nördlich von Deutschland?",
+     "Welches Bundesland liegt nördlich von Hessen?"
+    ],
+    "steps": [
+     "Wiederhole Grundlagen mit einer Karte.",
+     "Übe mit stummen Karten.",
+     "Verbinde Orte mit Nachrichten.",
+     "Kontrolliere dein Wissen im Quiz."
+    ],
+    "answers": [
+     "die Oder",
+     "Amsterdam",
+     "die Pyrenäen",
+     "die Nordsee",
+     "Niedersachsen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Präsentationsprüfung: ein Erdkunde-Thema",
+    "theory": "Für eine Präsentation wählt man eine geographische Fragestellung, recherchiert in zuverlässigen Quellen, gliedert den Vortrag (Einleitung, Hauptteil, Fazit) und unterstützt ihn mit Karten, Diagrammen und Bildern. Wichtig sind freies Sprechen, Quellenangaben und die Fähigkeit, Rückfragen zu beantworten.",
+    "sample": "Thema: Warum wird der Frankfurter Flughafen ausgebaut, und wer ist betroffen?",
+    "worked": "Die Frage verbindet Wirtschaft, Umwelt und Gesellschaft. Eine gute Präsentation zeigt mehrere Perspektiven und schließt mit einem begründeten Urteil.",
+    "exercises": [
+     "Formuliere eine geographische Leitfrage für eine Präsentation.",
+     "Gliedere eine zehnminütige Präsentation.",
+     "Wähle passende Karten und Diagramme aus.",
+     "Erstelle ein Quellenverzeichnis.",
+     "Übe Antworten auf mögliche Rückfragen."
+    ],
+    "test": [
+     "Wie gliedert man einen Vortrag?",
+     "Was gehört an das Ende einer Präsentation?",
+     "Warum gibt man Quellen an?",
+     "Wie sollte man sprechen?",
+     "Was zeigt eine gute Präsentation?"
+    ],
+    "steps": [
+     "Wähle eine Leitfrage.",
+     "Recherchiere in zuverlässigen Quellen.",
+     "Gliedere und visualisiere.",
+     "Übe den freien Vortrag."
+    ],
+    "answers": [
+     "in Einleitung, Hauptteil und Fazit",
+     "ein begründetes Fazit",
+     "damit Aussagen überprüfbar sind",
+     "möglichst frei",
+     "mehrere Perspektiven"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Übergang zur Oberstufe: geographische Fragen stellen",
+    "theory": "In der Oberstufe wird Erdkunde wissenschaftlicher. Im Mittelpunkt stehen Mensch-Umwelt-Beziehungen, Raumanalysen und Urteilskompetenz. Man lernt, Probleme mehrperspektivisch zu betrachten, Materialien zu analysieren und begründet Stellung zu nehmen. Geographische Leitfragen lauten: Was ist wo, warum dort, mit welchen Folgen und wie soll es weitergehen?",
+    "sample": "Leitfrage: Ist der Ausbau der Windkraft im Vogelsberg nachhaltig?",
+    "worked": "Die Frage verlangt Analyse von Naturraum, Wirtschaft und Interessen sowie ein begründetes Urteil. So arbeitet man in der Oberstufe.",
+    "exercises": [
+     "Formuliere fünf geographische Leitfragen zu Hessen.",
+     "Erkläre den Begriff Mehrperspektivität.",
+     "Was unterscheidet beschreiben, erklären und beurteilen?",
+     "Analysiere ein Thema mit den vier Leitfragen.",
+     "Welche Themen interessieren dich für die Oberstufe?"
+    ],
+    "test": [
+     "Was steht in der Oberstufe im Mittelpunkt?",
+     "Was bedeutet Mehrperspektivität?",
+     "Nenne eine geographische Leitfrage.",
+     "Welche Kompetenz wird wichtiger?",
+     "Wie lautet das Beispiel zur Windkraft?"
+    ],
+    "steps": [
+     "Formuliere eine Leitfrage.",
+     "Analysiere den Raum.",
+     "Betrachte mehrere Perspektiven.",
+     "Fälle ein begründetes Urteil."
+    ],
+    "answers": [
+     "Mensch-Umwelt-Beziehungen",
+     "die Betrachtung aus mehreren Blickwinkeln",
+     "Warum dort?",
+     "die Urteilskompetenz",
+     "Ist Windkraft im Vogelsberg nachhaltig?"
+    ]
+   }
+  }
+ }
+}

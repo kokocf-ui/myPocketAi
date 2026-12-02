@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "0d0664dde5f12d0748ca28ff680bf8dfec420225782fd4a1a69a44f1771e3c28",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-erdkunde.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Erdkunde (ab 2024/25), Einführungsphase: Geographie als Systemwissenschaft – physisch-geographische Systeme (Klima, Boden, Vegetation, Relief), humangeographische Systeme (Bevölkerung, Stadt, Wirtschaft), Mensch-Umwelt-Beziehungen und geographische Arbeitsmethoden; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Einführungsphase (Klasse 11)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Erdkunde als Raumwissenschaft",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02"
+   ]
+  },
+  {
+   "title": "Physische Geographie: Systeme und Prozesse",
+   "keys": [
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05",
+    "eu-year-de-medium-11-l06",
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09"
+   ]
+  },
+  {
+   "title": "Anthropogeographie: Gesellschaft und Raum",
+   "keys": [
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12",
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15"
+   ]
+  },
+  {
+   "title": "Mensch-Umwelt-Beziehungen",
+   "keys": [
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20",
+    "eu-year-de-medium-11-l21"
+   ]
+  },
+  {
+   "title": "Geographische Arbeitsmethoden",
+   "keys": [
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Geographie: Fach zwischen Natur und Gesellschaft",
+    "theory": "Die Geographie untersucht Räume und die Wechselwirkungen zwischen Natur und Mensch. Die Physische Geographie erforscht Klima, Relief, Böden, Gewässer und Vegetation, die Humangeographie Bevölkerung, Siedlungen, Wirtschaft und Politik. Die Mensch-Umwelt-Forschung verbindet beide. Zentrale Konzepte sind Raum, System, Maßstab, Struktur, Funktion und Prozess.",
+    "sample": "Die Frage, warum im Oberrheingraben früh Wein und Obst wachsen und dort zugleich viele Menschen leben, braucht beide Teilbereiche.",
+    "worked": "Klima und Böden erklären die Gunst, Verkehrsachsen und Städte die Besiedlung. Erst die Verknüpfung ergibt eine geographische Erklärung.",
+    "exercises": [
+     "Erläutere die Teilbereiche der Geographie mit Beispielen.",
+     "Erkläre den Systembegriff an einem geographischen Beispiel.",
+     "Ordne zehn Forschungsfragen der Physischen oder Humangeographie zu.",
+     "Was bedeutet Maßstabsebene in der Geographie?",
+     "Formuliere eine Fragestellung, die beide Teilbereiche verbindet."
+    ],
+    "test": [
+     "Was untersucht die Physische Geographie?",
+     "Was untersucht die Humangeographie?",
+     "Welches Konzept beschreibt Wechselwirkungen?",
+     "Nenne zwei Maßstabsebenen.",
+     "Was verbindet die Mensch-Umwelt-Forschung?"
+    ],
+    "steps": [
+     "Nenne die Teilbereiche des Fachs.",
+     "Ordne Gegenstände den Bereichen zu.",
+     "Erkläre Wechselwirkungen am Beispiel.",
+     "Reflektiere den Nutzen der Systemsicht."
+    ],
+    "answers": [
+     "Klima, Relief, Böden, Gewässer und Vegetation",
+     "Bevölkerung, Siedlungen und Wirtschaft",
+     "das Systemkonzept",
+     "lokal und global",
+     "Natur und Gesellschaft"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Operatoren und Materialanalyse in der Oberstufe",
+    "theory": "Aufgaben in der Oberstufe sind nach Anforderungsbereichen gestuft: AFB I (wiedergeben, beschreiben), AFB II (erklären, erläutern, analysieren, vergleichen) und AFB III (beurteilen, bewerten, erörtern, entwickeln). Materialien wie Karten, Diagramme, Texte und Luftbilder werden systematisch ausgewertet: Quelle, Thema, Beschreibung, Erklärung, Kritik.",
+    "sample": "Aufgabe: Beurteilen Sie die Eignung der Wetterau für den Zuckerrübenanbau anhand von M1–M4.",
+    "worked": "Beurteilen verlangt ein begründetes Urteil nach Kriterien wie Boden, Klima, Absatz und Umwelt. Eine bloße Beschreibung reicht nicht.",
+    "exercises": [
+     "Ordne zehn Operatoren den Anforderungsbereichen zu.",
+     "Unterscheide erklären und erläutern.",
+     "Analysiere eine Karte nach dem Schema Quelle–Thema–Beschreibung–Erklärung.",
+     "Formuliere ein Urteil mit Kriterien.",
+     "Verknüpfe zwei Materialien in einer Antwort."
+    ],
+    "test": [
+     "Welcher Anforderungsbereich umfasst das Beurteilen?",
+     "Was verlangt der Operator erläutern?",
+     "Was prüft man bei der Materialkritik?",
+     "Zu welchem AFB gehört beschreiben?",
+     "Was ist für ein Urteil nötig?"
+    ],
+    "steps": [
+     "Bestimme den Operator.",
+     "Werte jedes Material aus.",
+     "Verknüpfe die Informationen.",
+     "Formuliere eine kriteriengestützte Antwort."
+    ],
+    "answers": [
+     "AFB III",
+     "Erklären mit zusätzlichen Beispielen",
+     "Herkunft, Zeit und Aussagekraft",
+     "zu AFB I",
+     "Kriterien und Begründung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Strahlungshaushalt der Erde",
+    "theory": "Die Sonne liefert Energie als kurzwellige Strahlung. Ein Teil wird von Wolken, Eis und Schnee reflektiert (Albedo), der Rest absorbiert und als langwellige Wärmestrahlung wieder abgegeben. Die Bilanz ist am Äquator positiv, an den Polen negativ. Der Ausgleich erfolgt durch Luft- und Meeresströmungen.",
+    "sample": "Frischer Schnee reflektiert bis zu 90 Prozent der Strahlung, dunkler Ozean nur etwa 6 Prozent.",
+    "worked": "Schmilzt Meereis, wird mehr Strahlung absorbiert, das Wasser erwärmt sich, mehr Eis schmilzt: eine positive Rückkopplung.",
+    "exercises": [
+     "Erkläre den Begriff Albedo.",
+     "Beschreibe die Strahlungsbilanz in verschiedenen Breiten.",
+     "Erläutere die Eis-Albedo-Rückkopplung.",
+     "Warum ist ein Energieausgleich zwischen Äquator und Polen nötig?",
+     "Zeichne ein Schema des Strahlungshaushalts."
+    ],
+    "test": [
+     "Was ist Albedo?",
+     "Wie viel Strahlung reflektiert frischer Schnee?",
+     "Wo ist die Strahlungsbilanz positiv?",
+     "Welche Strahlung gibt die Erde ab?",
+     "Was ist eine positive Rückkopplung?"
+    ],
+    "steps": [
+     "Beschreibe die einfallende Strahlung.",
+     "Erkläre Reflexion und Absorption.",
+     "Leite die Bilanz nach Breiten ab.",
+     "Erläutere Rückkopplungen."
+    ],
+    "answers": [
+     "das Rückstrahlvermögen einer Oberfläche",
+     "bis zu 90 Prozent",
+     "am Äquator",
+     "langwellige Wärmestrahlung",
+     "eine sich selbst verstärkende Wirkung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Die planetarische Zirkulation",
+    "theory": "Am Äquator steigt erwärmte Luft auf (äquatoriale Tiefdruckrinne, ITC), kühlt ab und regnet sich ab. In der Höhe strömt sie polwärts und sinkt an den Wendekreisen ab (subtropischer Hochdruckgürtel). Bodennah strömt sie als Passat zurück (Hadley-Zelle). In den mittleren Breiten herrscht die Westwinddrift mit wandernden Tiefs. Die Corioliskraft lenkt Winde ab.",
+    "sample": "Die ITC wandert mit dem Sonnenstand: Im Juli liegt sie über der Sahelzone und bringt dort die Regenzeit.",
+    "worked": "Die Verlagerung der ITC erklärt den Wechsel von Regen- und Trockenzeiten in den wechselfeuchten Tropen.",
+    "exercises": [
+     "Erkläre die Entstehung der ITC.",
+     "Beschreibe die Hadley-Zelle.",
+     "Welche Wirkung hat die Corioliskraft?",
+     "Erläutere die Regenzeit im Sahel mit der Wanderung der ITC.",
+     "Zeichne ein Modell der planetarischen Zirkulation."
+    ],
+    "test": [
+     "Wofür steht ITC?",
+     "Wo sinkt die Luft der Hadley-Zelle ab?",
+     "Wie heißen die bodennahen Winde zum Äquator?",
+     "Was lenkt die Winde ab?",
+     "Welche Zone prägt die mittleren Breiten?"
+    ],
+    "steps": [
+     "Beschreibe die Erwärmung am Äquator.",
+     "Erkläre Aufstieg, Höhenströmung und Absinken.",
+     "Leite die Windgürtel ab.",
+     "Erläutere jahreszeitliche Verlagerungen."
+    ],
+    "answers": [
+     "Innertropische Konvergenzzone",
+     "an den Wendekreisen",
+     "Passate",
+     "die Corioliskraft",
+     "die Westwinddrift"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Wetterlagen in Mitteleuropa",
+    "theory": "Das Wetter in Mitteleuropa wird von wandernden Hoch- und Tiefdruckgebieten bestimmt. In Tiefs treffen Warm- und Kaltfront aufeinander: Die Warmfront bringt länger anhaltenden Landregen, die Kaltfront Schauer, Gewitter und Abkühlung. Stabile Hochdrucklagen bringen im Sommer Hitze und Trockenheit, im Winter Kälte und Nebel.",
+    "sample": "Ein blockierendes Hoch über Skandinavien hält im Sommer wochenlang trockene, heiße Luft über Deutschland fest.",
+    "worked": "Solche Omega-Wetterlagen werden mit dem Klimawandel häufiger diskutiert. Sie führen zu Dürren und Waldbränden.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Tiefdruckgebiets.",
+     "Unterscheide Warm- und Kaltfront.",
+     "Werte eine Wetterkarte aus.",
+     "Erkläre die Folgen einer blockierenden Hochdrucklage.",
+     "Prognostiziere das Wetter nach einer Wetterkarte für morgen."
+    ],
+    "test": [
+     "Was bringt eine Warmfront?",
+     "Was bringt eine Kaltfront?",
+     "Was bringt ein Hoch im Sommer?",
+     "Wie heißt eine blockierende Wetterlage?",
+     "Was bestimmt das Wetter in Mitteleuropa?"
+    ],
+    "steps": [
+     "Lies Isobaren und Fronten.",
+     "Bestimme Hoch- und Tiefdruckgebiete.",
+     "Erkläre die Wetterabfolge.",
+     "Leite eine Prognose ab."
+    ],
+    "answers": [
+     "länger anhaltenden Landregen",
+     "Schauer und Abkühlung",
+     "Hitze und Trockenheit",
+     "Omega-Wetterlage",
+     "Hoch- und Tiefdruckgebiete"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Bodenbildung und Bodentypen",
+    "theory": "Böden entstehen durch Verwitterung, Humusbildung und Verlagerung von Stoffen. Bodenbildende Faktoren sind Ausgangsgestein, Klima, Relief, Organismen, Wasser, Zeit und Mensch. In Mitteleuropa verbreitet sind Braunerde und Parabraunerde, auf Löss die fruchtbare Schwarzerde (Tschernosem). In den Tropen herrschen nährstoffarme Ferralsole vor.",
+    "sample": "Ein Bodenprofil in der Wetterau zeigt einen tiefen, dunklen Humushorizont auf Löss.",
+    "worked": "Die Schwarzerde ist sehr fruchtbar, weil Humus und Nährstoffe tief reichen. Darum ist die Wetterau eine Kornkammer Hessens.",
+    "exercises": [
+     "Nenne die bodenbildenden Faktoren.",
+     "Beschreibe den Aufbau eines Bodenprofils mit Horizonten.",
+     "Vergleiche Schwarzerde und Ferralsol.",
+     "Erkläre die Fruchtbarkeit der Wetterau.",
+     "Werte eine Bodenkarte Hessens aus."
+    ],
+    "test": [
+     "Welcher Boden entsteht auf Löss?",
+     "Was ist ein Bodenhorizont?",
+     "Welcher Bodentyp herrscht in den Tropen vor?",
+     "Nenne einen bodenbildenden Faktor.",
+     "Welche Böden sind in Mitteleuropa verbreitet?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Faktoren.",
+     "Beschreibe die Prozesse der Bodenbildung.",
+     "Vergleiche Bodentypen.",
+     "Beurteile die landwirtschaftliche Eignung."
+    ],
+    "answers": [
+     "Schwarzerde",
+     "eine Schicht im Bodenprofil",
+     "Ferralsol",
+     "das Klima",
+     "Braunerde und Parabraunerde"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Landschaftszonen der Erde",
+    "theory": "Klima, Böden und Vegetation bilden zusammen Landschaftszonen (Geozonen), die grob den Klimazonen folgen: polare und subpolare Zone, boreale Zone, feuchte Mittelbreiten, Steppen, Winterregengebiete, Trockengebiete, Sommerregengebiete und immerfeuchte Tropen. Jede Zone hat typische Nutzungspotenziale und Risiken.",
+    "sample": "Die boreale Zone mit Nadelwäldern erstreckt sich über Kanada, Skandinavien und Sibirien.",
+    "worked": "Lange, kalte Winter und kurze Sommer begrenzen den Ackerbau. Die Nutzung ist vor allem Forstwirtschaft und Rohstoffabbau.",
+    "exercises": [
+     "Nenne die Landschaftszonen der Erde.",
+     "Charakterisiere die boreale Zone.",
+     "Vergleiche zwei Zonen nach Klima, Boden und Nutzung.",
+     "Erkläre den Zusammenhang von Klima und Vegetation.",
+     "Zeichne die Zonen in eine Weltkarte."
+    ],
+    "test": [
+     "Welche Vegetation prägt die boreale Zone?",
+     "Was bildet eine Landschaftszone?",
+     "Wo liegen Winterregengebiete?",
+     "Welche Zone hat die artenreichste Vegetation?",
+     "Was begrenzt den Ackerbau in der borealen Zone?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Zonen.",
+     "Beschreibe ihre Merkmale.",
+     "Erkläre Zusammenhänge der Geofaktoren.",
+     "Beurteile Nutzungspotenziale."
+    ],
+    "answers": [
+     "Nadelwald",
+     "Klima, Boden und Vegetation",
+     "im Mittelmeerraum",
+     "die immerfeuchten Tropen",
+     "lange, kalte Winter"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Meeresströmungen und Ozeane",
+    "theory": "Meeresströmungen transportieren Wärme über den Globus. Oberflächenströmungen werden von Winden angetrieben, die thermohaline Zirkulation von Unterschieden in Temperatur und Salzgehalt. Im Nordatlantik sinkt kaltes, salziges Wasser ab und treibt das globale Förderband an. Der Nordatlantikstrom erwärmt Europa. Schmelzwasser könnte ihn abschwächen.",
+    "sample": "Vor Peru bringt der kalte Humboldtstrom nährstoffreiches Wasser an die Oberfläche; die Gewässer gehören zu den fischreichsten der Welt.",
+    "worked": "Bei einem El-Niño-Ereignis bleibt dieser Auftrieb aus. Fischfang bricht ein, und weltweit verändern sich Niederschläge.",
+    "exercises": [
+     "Unterscheide windgetriebene und thermohaline Strömungen.",
+     "Erkläre das globale Förderband.",
+     "Beschreibe die Wirkung des Nordatlantikstroms auf Europa.",
+     "Erläutere das El-Niño-Phänomen.",
+     "Beurteile Folgen einer Abschwächung der Atlantikzirkulation."
+    ],
+    "test": [
+     "Was treibt die thermohaline Zirkulation an?",
+     "Welcher Strom erwärmt Europa?",
+     "Welche Strömung fließt vor Peru?",
+     "Was bleibt bei El Niño aus?",
+     "Was könnte die Atlantikzirkulation abschwächen?"
+    ],
+    "steps": [
+     "Beschreibe die Strömungssysteme.",
+     "Erkläre ihre Antriebe.",
+     "Analysiere regionale Folgen.",
+     "Beurteile mögliche Veränderungen."
+    ],
+    "answers": [
+     "Temperatur- und Salzgehaltsunterschiede",
+     "der Nordatlantikstrom",
+     "der Humboldtstrom",
+     "der Auftrieb kalten Wassers",
+     "Schmelzwasser"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Relief: endogene und exogene Kräfte",
+    "theory": "Das Relief der Erde entsteht aus dem Zusammenspiel endogener Kräfte (Plattentektonik, Vulkanismus, Hebung) und exogener Kräfte (Verwitterung, Abtragung durch Wasser, Eis und Wind, Ablagerung). Endogene Kräfte bauen Relief auf, exogene ebnen es ein. Mittelgebirge wie der Taunus sind alte, abgetragene und später wieder gehobene Gebirgsrümpfe.",
+    "sample": "Der Rhein hat sich im Mittelrheintal tief in das sich hebende Rheinische Schiefergebirge eingeschnitten.",
+    "worked": "Hebung (endogen) und Einschneiden des Flusses (exogen) liefen gleichzeitig ab. So entstand das enge Durchbruchstal mit der Loreley.",
+    "exercises": [
+     "Unterscheide endogene und exogene Kräfte.",
+     "Erkläre die Entstehung des Mittelrheintals.",
+     "Beschreibe die Geschichte eines Mittelgebirges.",
+     "Ordne Landschaftsformen ihren formenden Kräften zu.",
+     "Zeichne ein Profil durch das Mittelrheintal."
+    ],
+    "test": [
+     "Welche Kräfte bauen Relief auf?",
+     "Welche Kräfte tragen Relief ab?",
+     "In welches Gebirge schnitt sich der Rhein ein?",
+     "Was ist ein Gebirgsrumpf?",
+     "Welcher Felsen ist am Mittelrhein bekannt?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Kräfte.",
+     "Erkläre ihr Zusammenspiel.",
+     "Analysiere ein Fallbeispiel.",
+     "Ordne Formen den Prozessen zu."
+    ],
+    "answers": [
+     "endogene Kräfte",
+     "exogene Kräfte",
+     "in das Rheinische Schiefergebirge",
+     "ein abgetragenes altes Gebirge",
+     "die Loreley"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Bevölkerungsgeographie: Modelle und Daten",
+    "theory": "Die Bevölkerungsgeographie untersucht Verteilung, Struktur und Entwicklung von Bevölkerungen. Wichtige Kennziffern sind Geburten- und Sterberate, Fertilitätsrate, Wanderungssaldo und Altersstruktur. Das Modell des demographischen Übergangs gliedert die Entwicklung in fünf Phasen. Modelle vereinfachen und gelten nicht für jedes Land gleich.",
+    "sample": "Südkorea erreichte in wenigen Jahrzehnten eine der niedrigsten Fertilitätsraten der Welt, unter 1,0.",
+    "worked": "Der Übergang verlief viel schneller als in Europa. Das zeigt die Grenzen eines Modells, das auf europäischer Erfahrung beruht.",
+    "exercises": [
+     "Definiere Fertilitätsrate und Wanderungssaldo.",
+     "Beschreibe die Phasen des demographischen Übergangs.",
+     "Ordne drei Länder einer Phase zu.",
+     "Erläutere Grenzen des Modells.",
+     "Werte zwei Alterspyramiden vergleichend aus."
+    ],
+    "test": [
+     "Was misst die Fertilitätsrate?",
+     "Wie viele Phasen hat das Modell?",
+     "Was ist der Wanderungssaldo?",
+     "Welches Land hat eine Fertilitätsrate unter 1,0?",
+     "Worauf beruht das Modell?"
+    ],
+    "steps": [
+     "Definiere die Kennziffern.",
+     "Beschreibe das Modell.",
+     "Wende es auf Länder an.",
+     "Reflektiere seine Grenzen."
+    ],
+    "answers": [
+     "die durchschnittliche Kinderzahl je Frau",
+     "fünf",
+     "Differenz von Zu- und Fortzügen",
+     "Südkorea",
+     "auf europäischer Erfahrung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Migration: Theorien und Muster",
+    "theory": "Migrationstheorien erklären Wanderungen mit Push- und Pull-Faktoren, mit Netzwerken von bereits Ausgewanderten und mit Hemmnissen wie Entfernung, Kosten oder Grenzen. Man unterscheidet Arbeits-, Bildungs-, Familien- und Fluchtmigration sowie Binnen- und internationale Migration. Rücküberweisungen sind für viele Herkunftsländer wichtiger als Entwicklungshilfe.",
+    "sample": "Rücküberweisungen machen in Tadschikistan rund ein Drittel der Wirtschaftsleistung aus.",
+    "worked": "Viele Tadschiken arbeiten in Russland. Ihr Geld stützt Familien, macht das Land aber abhängig von der Lage im Zielland.",
+    "exercises": [
+     "Erläutere das Push-Pull-Modell und seine Kritik.",
+     "Welche Rolle spielen Migrationsnetzwerke?",
+     "Unterscheide Formen der Migration.",
+     "Erkläre die Bedeutung von Rücküberweisungen.",
+     "Analysiere eine Karte globaler Migrationsströme."
+    ],
+    "test": [
+     "Was sind Rücküberweisungen?",
+     "Welche Hemmnisse erschweren Migration?",
+     "Was ist Binnenmigration?",
+     "In welchem Land arbeiten viele Tadschiken?",
+     "Was erklären Netzwerktheorien?"
+    ],
+    "steps": [
+     "Beschreibe das Wanderungsmuster.",
+     "Erkläre es mit Theorien.",
+     "Analysiere Folgen für beide Seiten.",
+     "Beurteile die Aussagekraft der Modelle."
+    ],
+    "answers": [
+     "Geldsendungen von Migranten in die Heimat",
+     "Entfernung und Kosten",
+     "Wanderung innerhalb eines Landes",
+     "in Russland",
+     "die Wirkung bereits Ausgewanderter"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Wirtschaftsgeographie: Standorte und Cluster",
+    "theory": "Klassische Standorttheorien erklären die Lage von Betrieben über Transportkosten und Rohstoffe. Heute sind Agglomerationsvorteile wichtig: Firmen ballen sich in Clustern, weil sie von Fachkräften, Zulieferern, Forschung und Wissensaustausch profitieren. Beispiele sind die Finanzwirtschaft in Frankfurt oder die Pharmaindustrie am Rhein.",
+    "sample": "Im Industriepark Höchst teilen sich über 90 Unternehmen Infrastruktur wie Energie, Feuerwehr und Abwasserreinigung.",
+    "worked": "Die gemeinsame Nutzung senkt Kosten und fördert Zusammenarbeit. Das ist ein Agglomerationsvorteil.",
+    "exercises": [
+     "Was sind Agglomerationsvorteile?",
+     "Erkläre den Begriff Cluster an einem Beispiel.",
+     "Vergleiche klassische und moderne Standorttheorien.",
+     "Analysiere den Industriepark Höchst als Standort.",
+     "Welche Nachteile kann eine Ballung haben?"
+    ],
+    "test": [
+     "Was ist ein Cluster?",
+     "Wie viele Unternehmen sitzen im Industriepark Höchst etwa?",
+     "Was betonten klassische Standorttheorien?",
+     "Nenne einen Agglomerationsvorteil.",
+     "Nenne einen Agglomerationsnachteil."
+    ],
+    "steps": [
+     "Nenne die Standortfaktoren.",
+     "Erkläre Agglomerationseffekte.",
+     "Analysiere ein Fallbeispiel.",
+     "Beurteile Vor- und Nachteile."
+    ],
+    "answers": [
+     "eine räumliche Ballung verbundener Firmen",
+     "über 90",
+     "Transportkosten und Rohstoffe",
+     "gemeinsame Infrastruktur",
+     "hohe Bodenpreise"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Agrarräume: Systeme der Landnutzung",
+    "theory": "Agrarsysteme unterscheiden sich nach Intensität und Marktorientierung: Subsistenzwirtschaft dient der Selbstversorgung, Plantagenwirtschaft dem Export, Agrobusiness verbindet Anbau, Verarbeitung und Vermarktung in großen Konzernen. Die Grüne Revolution steigerte Erträge durch Hochertragssorten, Dünger und Bewässerung, hatte aber ökologische und soziale Folgen.",
+    "sample": "In Brasilien werden auf riesigen Flächen Sojabohnen für Tierfutter in Europa und China angebaut.",
+    "worked": "Das ist Agrobusiness auf globalen Märkten. Der Anbau dringt in Savannen und Regenwald vor.",
+    "exercises": [
+     "Unterscheide Subsistenzwirtschaft, Plantage und Agrobusiness.",
+     "Erläutere die Grüne Revolution und ihre Folgen.",
+     "Erkläre den Sojaanbau in Brasilien.",
+     "Wie hängt europäischer Fleischkonsum mit Südamerika zusammen?",
+     "Beurteile das Agrobusiness unter Nachhaltigkeitsaspekten."
+    ],
+    "test": [
+     "Was ist Subsistenzwirtschaft?",
+     "Wozu wird brasilianisches Soja oft verwendet?",
+     "Was steigerte die Grüne Revolution?",
+     "Was verbindet das Agrobusiness?",
+     "Wohin dringt der Sojaanbau vor?"
+    ],
+    "steps": [
+     "Beschreibe die Agrarsysteme.",
+     "Vergleiche Intensität und Marktbezug.",
+     "Analysiere ein Fallbeispiel.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "Landwirtschaft zur Selbstversorgung",
+     "als Tierfutter",
+     "die Erträge",
+     "Anbau, Verarbeitung und Vermarktung",
+     "in Savannen und Regenwald"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Energieräume: fossile und erneuerbare Systeme",
+    "theory": "Energierohstoffe prägen Räume: Braunkohletagebaue verändern Landschaften, Förderregionen am Persischen Golf werden reich, Offshore-Windparks entstehen in der Nordsee. Die Transformation zu erneuerbaren Energien verlagert Wertschöpfung, braucht Netze und Speicher und verändert Abhängigkeiten, etwa bei Lithium und seltenen Erden.",
+    "sample": "Im Rheinischen Revier sollen die Tagebaue nach dem Kohleausstieg zu Seen geflutet werden.",
+    "worked": "Der Strukturwandel betrifft Arbeitsplätze, Landschaft und Dörfer. Die Region will sich zu einem Standort für Energie und Forschung entwickeln.",
+    "exercises": [
+     "Beschreibe die räumlichen Folgen des Braunkohletagebaus.",
+     "Erkläre, wie die Energiewende Wertschöpfung verlagert.",
+     "Welche neuen Abhängigkeiten entstehen?",
+     "Erläutere den Strukturwandel im Rheinischen Revier.",
+     "Beurteile die Rolle Hessens in der Energiewende."
+    ],
+    "test": [
+     "Was entsteht nach dem Tagebau im Rheinischen Revier?",
+     "Wo stehen Offshore-Windparks?",
+     "Welche Rohstoffe braucht die Energiewende?",
+     "Welche Region ist durch Öl reich geworden?",
+     "Was braucht ein erneuerbares System zusätzlich?"
+    ],
+    "steps": [
+     "Beschreibe die Energieräume.",
+     "Erkläre den Wandel der Systeme.",
+     "Analysiere neue Abhängigkeiten.",
+     "Beurteile den Strukturwandel."
+    ],
+    "answers": [
+     "Seen",
+     "in der Nordsee",
+     "Lithium und seltene Erden",
+     "der Persische Golf",
+     "Netze und Speicher"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Tourismusgeographie",
+    "theory": "Tourismus ist einer der größten Wirtschaftszweige der Welt. Das Modell des Lebenszyklus eines Tourismusgebiets beschreibt Erkundung, Erschließung, Entwicklung, Stagnation und Niedergang oder Erneuerung. Tourismus verändert Räume durch Infrastruktur, Flächenverbrauch und Preise. Leitbilder des nachhaltigen Tourismus sollen Belastungen begrenzen.",
+    "sample": "Mallorca entwickelte sich vom Fischerdorf zum Massenziel und setzt heute auf Qualitätstourismus und Ökosteuer.",
+    "worked": "Das entspricht der Erneuerungsphase im Lebenszyklusmodell. Ziel ist weniger Masse und mehr Wertschöpfung.",
+    "exercises": [
+     "Beschreibe das Lebenszyklusmodell eines Tourismusgebiets.",
+     "Ordne Mallorca einer Phase zu.",
+     "Erläutere ökonomische, ökologische und soziale Folgen des Tourismus.",
+     "Was ist eine Tourismusabgabe?",
+     "Entwickle ein nachhaltiges Tourismuskonzept für eine Region."
+    ],
+    "test": [
+     "Welche Phasen hat das Lebenszyklusmodell?",
+     "Welche Insel ist ein Beispiel?",
+     "Was ist Qualitätstourismus?",
+     "Nenne eine soziale Folge des Tourismus.",
+     "Was sollen Leitbilder des nachhaltigen Tourismus begrenzen?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung des Gebiets.",
+     "Ordne sie dem Modell zu.",
+     "Danach: Analysiere Folgen.",
+     "Beurteile Strategien."
+    ],
+    "answers": [
+     "Erkundung bis Niedergang oder Erneuerung",
+     "Mallorca",
+     "Tourismus mit weniger Masse und mehr Wertschöpfung",
+     "steigende Mieten",
+     "die Belastungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Klimawandel als Systemfrage",
+    "theory": "Der Klimawandel betrifft alle Sphären: Die Atmosphäre erwärmt sich, Ozeane versauern und steigen, Gletscher schmelzen, Vegetationszonen verschieben sich, Gesellschaften müssen sich anpassen. Kipppunkte wie das Abtauen des Permafrosts oder der Zerfall des grönländischen Eisschilds könnten sich selbst verstärkende Prozesse auslösen.",
+    "sample": "Tauender Permafrost setzt Methan und CO₂ frei, was die Erwärmung weiter verstärkt.",
+    "worked": "Das ist ein Beispiel für eine positive Rückkopplung. Ab einem Kipppunkt ließe sich der Prozess kaum noch aufhalten.",
+    "exercises": [
+     "Erläutere den Klimawandel als Systemfrage.",
+     "Was sind Kipppunkte im Klimasystem?",
+     "Erkläre die Permafrost-Rückkopplung.",
+     "Zeichne ein Wirkungsgefüge zum Klimawandel.",
+     "Bewerte die Bedeutung von Kipppunkten für die Klimapolitik."
+    ],
+    "test": [
+     "Was ist ein Kipppunkt?",
+     "Was setzt tauender Permafrost frei?",
+     "Was passiert mit den Ozeanen?",
+     "Nenne einen möglichen Kipppunkt.",
+     "Welche Sphären betrifft der Klimawandel?"
+    ],
+    "steps": [
+     "Beschreibe die Veränderungen in den Sphären.",
+     "Erkläre Rückkopplungen.",
+     "Stelle ein Wirkungsgefüge dar.",
+     "Beurteile die Folgen für Gesellschaften."
+    ],
+    "answers": [
+     "ein Schwellenwert mit kaum umkehrbaren Folgen",
+     "Methan und CO₂",
+     "sie versauern und steigen",
+     "das Abtauen des Permafrosts",
+     "alle Sphären"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Globalisierung und Wertschöpfungsketten",
+    "theory": "Wertschöpfungsketten zerlegen die Produktion in Schritte, die an verschiedenen Orten stattfinden: Forschung und Design in Industrieländern, Montage in Niedriglohnländern, Vertrieb weltweit. Die Smile-Kurve zeigt, dass am Anfang und Ende der Kette die meiste Wertschöpfung entsteht. Krisen wie die Pandemie zeigten die Verletzlichkeit globaler Ketten.",
+    "sample": "Während der Corona-Pandemie standen deutsche Autowerke still, weil Halbleiter aus Asien fehlten.",
+    "worked": "Die Abhängigkeit von wenigen Lieferanten wurde sichtbar. Viele Unternehmen setzen seitdem auf mehrere Bezugsquellen.",
+    "exercises": [
+     "Erkläre den Begriff Wertschöpfungskette.",
+     "Interpretiere die Smile-Kurve.",
+     "Warum fehlten Halbleiter in der Pandemie?",
+     "Erläutere Strategien wie Nearshoring.",
+     "Analysiere die Kette eines Produkts deiner Wahl."
+    ],
+    "test": [
+     "Wo entsteht laut Smile-Kurve die meiste Wertschöpfung?",
+     "Was fehlte der Autoindustrie in der Pandemie?",
+     "Was ist Nearshoring?",
+     "Wo findet die Montage oft statt?",
+     "Was zeigte die Pandemie?"
+    ],
+    "steps": [
+     "Beschreibe die Schritte der Kette.",
+     "Erkläre die Verteilung der Wertschöpfung.",
+     "Danach: Analysiere Risiken.",
+     "Beurteile Gegenstrategien."
+    ],
+    "answers": [
+     "am Anfang und am Ende",
+     "Halbleiter",
+     "Verlagerung in nahe Länder",
+     "in Niedriglohnländern",
+     "die Verletzlichkeit der Ketten"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Städtische Räume: Wachstum und Schrumpfung",
+    "theory": "Während Metropolen wie Frankfurt, München oder Berlin wachsen, schrumpfen manche Städte in Ostdeutschland und im Ruhrgebiet. Wachsende Städte kämpfen mit Wohnungsmangel, Verkehr und Flächenverbrauch, schrumpfende mit Leerstand, Rückbau und Überalterung. Reurbanisierung beschreibt den Zuzug in die Kernstädte.",
+    "sample": "In Hoyerswerda wurden ganze Plattenbauten abgerissen, weil Bewohner fehlten.",
+    "worked": "Nach dem Ende vieler Industriebetriebe zogen junge Menschen weg. Der Rückbau soll Leerstand verringern und die Stadt lebenswert halten.",
+    "exercises": [
+     "Vergleiche Probleme wachsender und schrumpfender Städte.",
+     "Was bedeutet Reurbanisierung?",
+     "Erkläre das Beispiel Hoyerswerda.",
+     "Nenne Strategien für schrumpfende Städte.",
+     "Werte eine Karte zur Bevölkerungsentwicklung deutscher Städte aus."
+    ],
+    "test": [
+     "Was ist Reurbanisierung?",
+     "Welche Stadt baute Plattenbauten zurück?",
+     "Welches Problem haben wachsende Städte?",
+     "Welches Problem haben schrumpfende Städte?",
+     "Wo schrumpfen Städte häufig?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung der Städte.",
+     "Erkläre Ursachen von Wachstum und Schrumpfung.",
+     "Vergleiche die Probleme.",
+     "Beurteile Strategien."
+    ],
+    "answers": [
+     "Zuzug in die Kernstädte",
+     "Hoyerswerda",
+     "Wohnungsmangel",
+     "Leerstand",
+     "in Ostdeutschland"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Risikoräume: Gefahren und Verwundbarkeit",
+    "theory": "Naturgefahren treffen Gesellschaften unterschiedlich. Die Risikoforschung verbindet Gefährdung (Hazard), Exposition und Vulnerabilität. Verwundbarkeit hat soziale, ökonomische und institutionelle Ursachen. Risikomanagement umfasst Vorsorge, Bewältigung und Wiederaufbau; Resilienz soll Gesellschaften widerstandsfähiger machen.",
+    "sample": "In Bangladesch sanken die Opferzahlen von Wirbelstürmen dank Schutzbauten und Warnsystemen deutlich.",
+    "worked": "Die Gefahr bleibt, aber die Verwundbarkeit wurde verringert. Vorsorge wirkt.",
+    "exercises": [
+     "Erläutere den Risikobegriff mit Hazard, Exposition und Vulnerabilität.",
+     "Nenne Ursachen sozialer Verwundbarkeit.",
+     "Beschreibe den Kreislauf des Risikomanagements.",
+     "Erkläre die Erfolge Bangladeschs.",
+     "Analysiere einen Risikoraum deiner Wahl."
+    ],
+    "test": [
+     "Was bedeutet Hazard?",
+     "Was ist Vulnerabilität?",
+     "Welche Phasen hat das Risikomanagement?",
+     "Wodurch sanken die Opferzahlen in Bangladesch?",
+     "Was soll Resilienz bewirken?"
+    ],
+    "steps": [
+     "Bestimme die Gefährdung.",
+     "Analysiere die Verwundbarkeit.",
+     "Erkläre Maßnahmen des Risikomanagements.",
+     "Beurteile deren Wirksamkeit."
+    ],
+    "answers": [
+     "die Gefährdung durch ein Naturereignis",
+     "die Verwundbarkeit",
+     "Vorsorge, Bewältigung und Wiederaufbau",
+     "Schutzbauten und Warnsysteme",
+     "mehr Widerstandsfähigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Desertifikation im Sahel",
+    "theory": "Desertifikation ist die Verschlechterung von Böden in Trockengebieten durch Klimaschwankungen und menschliche Nutzung. Im Sahel führen Überweidung, Abholzung für Brennholz und Ausweitung des Ackerbaus bei wachsender Bevölkerung zu Bodenverlust. Dürren verstärken den Prozess. Gegenmaßnahmen sind Aufforstung, Steinwälle und angepasste Weidewirtschaft.",
+    "sample": "Bauern in Burkina Faso legen Steinreihen und Pflanzlöcher (Zaï) an, die Regenwasser und Dünger sammeln.",
+    "worked": "Mit einfachen Mitteln steigen die Erträge, und verödete Flächen werden wieder nutzbar. Das ist angepasste Technik.",
+    "exercises": [
+     "Definiere Desertifikation.",
+     "Erläutere natürliche und menschliche Ursachen im Sahel.",
+     "Erkläre die Zaï-Methode.",
+     "Was ist die Große Grüne Mauer?",
+     "Zeichne ein Wirkungsgefüge zur Desertifikation."
+    ],
+    "test": [
+     "Wo liegt der Sahel?",
+     "Was ist Überweidung?",
+     "Wie heißt die Pflanzlochmethode?",
+     "In welchem Land wird sie angewandt?",
+     "Was verstärkt Dürren?"
+    ],
+    "steps": [
+     "Beschreibe die Lage des Sahel.",
+     "Erkläre die Ursachen der Bodenzerstörung.",
+     "Stelle Wechselwirkungen dar.",
+     "Beurteile Gegenmaßnahmen."
+    ],
+    "answers": [
+     "südlich der Sahara",
+     "zu viele Tiere auf einer Fläche",
+     "Zaï",
+     "in Burkina Faso",
+     "die Bodenzerstörung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Tropischer Regenwald: Nutzung und Schutz",
+    "theory": "Im tropischen Regenwald ist der Nährstoffkreislauf kurzgeschlossen: Mykorrhizapilze führen Nährstoffe aus der Streu direkt zurück in die Pflanzen, der Boden selbst ist arm. Darum ist Rodung für Ackerbau oder Weide meist nicht nachhaltig. Wanderfeldbau mit langen Brachen war angepasst. Schutzkonzepte reichen von Schutzgebieten bis zu Agroforst und Zertifizierung.",
+    "sample": "Im brasilianischen Amazonasgebiet werden die meisten gerodeten Flächen anschließend als Rinderweide genutzt.",
+    "worked": "Nach wenigen Jahren sind die Böden ausgelaugt, und neue Flächen werden gerodet. So schreitet die Entwaldung voran.",
+    "exercises": [
+     "Erkläre den kurzgeschlossenen Nährstoffkreislauf.",
+     "Warum ist Wanderfeldbau angepasst?",
+     "Beschreibe Ursachen der Entwaldung in Amazonien.",
+     "Vergleiche Schutzkonzepte für den Regenwald.",
+     "Beurteile die Rolle der Konsumenten in Europa."
+    ],
+    "test": [
+     "Was führen Mykorrhizapilze zurück?",
+     "Wie werden gerodete Flächen in Amazonien meist genutzt?",
+     "Was ist Wanderfeldbau?",
+     "Warum ist der Boden arm?",
+     "Nenne ein Schutzkonzept."
+    ],
+    "steps": [
+     "Beschreibe den Nährstoffkreislauf.",
+     "Erkläre die Folgen der Rodung.",
+     "Analysiere die Akteure.",
+     "Beurteile Schutzkonzepte."
+    ],
+    "answers": [
+     "Nährstoffe in die Pflanzen",
+     "als Rinderweide",
+     "Anbau mit Wechsel der Flächen und langen Brachen",
+     "Nährstoffe stecken in der Biomasse",
+     "Agroforst"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Geländearbeit: Frankfurt als Studienraum",
+    "theory": "Frankfurt bietet viele Themen für Geländearbeit: Bankenviertel und Hochhausentwicklung, Gentrifizierung im Ostend, Stadtklima im Grüngürtel, Flughafen und Lärm, Renaturierung der Nidda. Methoden sind Kartierung, Befragung, Zählung, Messung von Temperatur und Lärm sowie Fotodokumentation.",
+    "sample": "Ein Kurs misst an einem heißen Tag die Temperatur im Bankenviertel, am Mainufer und im Stadtwald.",
+    "worked": "Die Messwerte zeigen die städtische Wärmeinsel. Aus den Ergebnissen leitet der Kurs Vorschläge für mehr Grün ab.",
+    "exercises": [
+     "Entwickle eine Fragestellung für eine Geländearbeit in Frankfurt.",
+     "Plane die Methoden für eine Stadtklima-Messung.",
+     "Erstelle einen Kartierschlüssel für Erdgeschossnutzungen.",
+     "Werte Messdaten in einem Diagramm aus.",
+     "Präsentiere Ergebnisse und Handlungsvorschläge."
+    ],
+    "test": [
+     "Nenne ein Thema für Geländearbeit in Frankfurt.",
+     "Welche Methode erfasst Nutzungen?",
+     "Was zeigte die Temperaturmessung?",
+     "Welcher Fluss wird renaturiert?",
+     "Womit dokumentiert man Beobachtungen?"
+    ],
+    "steps": [
+     "Formuliere eine Fragestellung.",
+     "Wähle passende Methoden.",
+     "Erhebe und werte Daten aus.",
+     "Ziehe Schlussfolgerungen."
+    ],
+    "answers": [
+     "das Stadtklima",
+     "die Kartierung",
+     "die städtische Wärmeinsel",
+     "die Nidda",
+     "mit Fotos"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Arbeiten mit Geodaten",
+    "theory": "Geodaten sind Daten mit Raumbezug, etwa Koordinaten, Satellitenbilder, Höhenmodelle oder Statistiken auf Gemeindeebene. In GIS werden sie als Layer überlagert, analysiert und visualisiert. Fernerkundung nutzt Satelliten wie Sentinel, um Landnutzung, Vegetation oder Überschwemmungen zu beobachten. Die Interpretation erfordert kritisches Prüfen von Auflösung und Aktualität.",
+    "sample": "Mit Sentinel-Daten lässt sich der Vegetationsindex NDVI berechnen, der zeigt, wie gesund Pflanzen sind.",
+    "worked": "Bei Dürre sinkt der NDVI. So kann man Trockenschäden in Wäldern großflächig erkennen.",
+    "exercises": [
+     "Was sind Geodaten?",
+     "Erkläre, wie ein GIS Layer kombiniert.",
+     "Was zeigt der NDVI?",
+     "Werte ein Satellitenbild zu einer Überschwemmung aus.",
+     "Beurteile Chancen und Grenzen der Fernerkundung."
+    ],
+    "test": [
+     "Was ist Fernerkundung?",
+     "Wie heißt ein europäisches Satellitenprogramm?",
+     "Was zeigt ein niedriger NDVI?",
+     "Was prüft man bei Geodaten kritisch?",
+     "Was ist ein Höhenmodell?"
+    ],
+    "steps": [
+     "Wähle passende Daten aus.",
+     "Kombiniere sie in Layern.",
+     "Analysiere räumliche Muster.",
+     "Beurteile Auflösung und Aussagekraft."
+    ],
+    "answers": [
+     "Beobachtung der Erde aus der Ferne",
+     "Sentinel",
+     "geschwächte Vegetation",
+     "Auflösung und Aktualität",
+     "eine digitale Darstellung der Geländehöhen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Semesterbilanz: eine Raumanalyse schreiben",
+    "theory": "Eine Raumanalyse untersucht einen Raum zu einer Leitfrage. Man beschreibt Lage und naturräumliche Ausstattung, analysiert Bevölkerung, Wirtschaft und Nutzung, erklärt Zusammenhänge und Probleme und beurteilt Entwicklungsperspektiven. Grundlage sind Karten, Statistiken und Texte; die Darstellung ist gegliedert und materialgestützt.",
+    "sample": "Leitfrage: Ist die Region Nordhessen ein Gewinner der Logistikbranche?",
+    "worked": "Die Analyse verbindet Lage an A7 und A4, Flächenangebot, Arbeitsmarkt und Umweltfolgen zu einem begründeten Urteil.",
+    "exercises": [
+     "Gliedere eine Raumanalyse in sinnvolle Schritte.",
+     "Formuliere eine Leitfrage zu einer hessischen Region.",
+     "Werte Materialien zu Nordhessen aus.",
+     "Schreibe eine Einleitung mit Lagebeschreibung.",
+     "Formuliere ein begründetes Fazit."
+    ],
+    "test": [
+     "Womit beginnt eine Raumanalyse?",
+     "Was wird im Hauptteil untersucht?",
+     "Was steht am Ende?",
+     "Welche Materialien nutzt man?",
+     "Welche Autobahnen prägen Nordhessen?"
+    ],
+    "steps": [
+     "Formuliere die Leitfrage.",
+     "Beschreibe Lage und Ausstattung.",
+     "Analysiere Strukturen und Prozesse.",
+     "Beurteile die Entwicklung."
+    ],
+    "answers": [
+     "mit der Leitfrage und Lagebeschreibung",
+     "Bevölkerung, Wirtschaft und Nutzung",
+     "ein begründetes Urteil",
+     "Karten, Statistiken und Texte",
+     "A7 und A4"
+    ]
+   }
+  }
+ }
+}
