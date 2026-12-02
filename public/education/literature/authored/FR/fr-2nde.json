@@ -1,0 +1,892 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "cc80a1b08f143842266f795ae9fdbc84ae98ad242a85c4771dbeeb3389524bbf",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, annexe 1) : la poésie du Moyen Âge au XVIIIe siècle ; la littérature d’idées et la presse du XIXe au XXIe siècle ; le roman et le récit du XVIIIe au XXIe siècle ; le théâtre du XVIIe au XXIe siècle ; étude de la langue",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · Seconde",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "La poésie du Moyen Âge au XVIIIe siècle",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "La littérature d’idées et la presse du XIXe au XXIe siècle",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Le roman et le récit du XVIIIe au XXIe siècle",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18"
+   ]
+  },
+  {
+   "title": "Le théâtre du XVIIe au XXIe siècle",
+   "keys": [
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "La poésie médiévale : Villon et Rutebeuf",
+    "theory": "Au Moyen Âge, la poésie lyrique exprime la misère, la mort et la fuite du temps. François Villon (XVe siècle) écrit « La Ballade des pendus », où les condamnés demandent la pitié des vivants. La ballade compte trois strophes et un envoi, avec un refrain.",
+    "sample": "« Frères humains, qui après nous vivez, / N’ayez les cœurs contre nous endurcis » (Villon).",
+    "worked": "L’apostrophe « Frères humains » crée une fraternité entre les vivants et les pendus : le poème appelle à la compassion et rappelle que tous sont mortels.",
+    "exercises": [
+     "Décris la forme de la ballade.",
+     "Explique l’apostrophe « Frères humains ».",
+     "Relève le refrain de « La Ballade des pendus ».",
+     "Qu’est-ce qu’un envoi ?",
+     "Compare Villon et Rutebeuf sur la misère."
+    ],
+    "test": [
+     "Qui a écrit « La Ballade des pendus » ?",
+     "Combien de strophes compte une ballade ?",
+     "Que demandent les pendus ?",
+     "Qu’est-ce qu’un refrain ?",
+     "À quel siècle vécut Villon ?"
+    ],
+    "steps": [
+     "D’abord : Repère la forme.",
+     "Identifie le locuteur et le destinataire.",
+     "Analyse les procédés.",
+     "Formule l’interprétation."
+    ],
+    "answers": [
+     "François Villon",
+     "trois strophes et un envoi",
+     "la pitié et la prière",
+     "un vers répété à la fin des strophes",
+     "au XVe siècle"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "La Pléiade et le sonnet",
+    "theory": "Au XVIe siècle, la Pléiade (Ronsard, Du Bellay) veut enrichir la langue française en imitant les Anciens et les Italiens. Le sonnet, venu de Pétrarque, devient leur forme favorite. Du Bellay exprime dans « Les Regrets » la nostalgie de son pays.",
+    "sample": "« Heureux qui, comme Ulysse, a fait un beau voyage » (Du Bellay, « Les Regrets »).",
+    "worked": "La comparaison avec Ulysse, héros du retour, oppose le voyageur comblé au poète exilé à Rome qui regrette son « petit Liré ».",
+    "exercises": [
+     "Analyse la structure d’un sonnet.",
+     "Explique la référence à Ulysse.",
+     "Qu’est-ce que la « Défense et illustration de la langue française » ?",
+     "Relève l’expression de la nostalgie.",
+     "Compare un sonnet de Ronsard et de Du Bellay."
+    ],
+    "test": [
+     "Qui a écrit « Les Regrets » ?",
+     "D’où vient le sonnet ?",
+     "Quel est le projet de la Pléiade ?",
+     "Où est exilé Du Bellay ?",
+     "Quel sentiment exprime « Heureux qui, comme Ulysse » ?"
+    ],
+    "steps": [
+     "Repère la forme du sonnet.",
+     "Relève les références antiques.",
+     "Analyse le sentiment exprimé."
+    ],
+    "answers": [
+     "Du Bellay",
+     "de l’Italien Pétrarque",
+     "enrichir la langue française",
+     "à Rome",
+     "la nostalgie"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "La versification",
+    "theory": "La versification étudie le mètre (nombre de syllabes : alexandrin 12, décasyllabe 10, octosyllabe 8), la rime (pauvre, suffisante, riche ; plates, croisées, embrassées), la césure, l’enjambement, le rejet et la diérèse.",
+    "sample": "« Je ne regarderai ni l’or du soir qui tombe » (Hugo) : 12 syllabes, césure après « regarderai ».",
+    "worked": "On compte les syllabes en tenant compte du « e » muet devant consonne. La césure partage l’alexandrin en deux hémistiches de six syllabes.",
+    "exercises": [
+     "Compte les syllabes de trois vers.",
+     "Repère un enjambement.",
+     "Identifie la disposition des rimes d’un quatrain.",
+     "Repère une diérèse.",
+     "Explique l’effet d’un rejet."
+    ],
+    "test": [
+     "Combien de syllabes dans un décasyllabe ?",
+     "Qu’est-ce qu’un hémistiche ?",
+     "Qu’est-ce qu’un enjambement ?",
+     "Disposition ABBA ?",
+     "Qu’est-ce qu’une diérèse ?"
+    ],
+    "steps": [
+     "Compte les syllabes.",
+     "Ensuite : Repère la césure.",
+     "Ensuite : Analyse les rimes.",
+     "Interprète un effet."
+    ],
+    "answers": [
+     "dix",
+     "la moitié d’un alexandrin",
+     "une phrase qui déborde sur le vers suivant",
+     "rimes embrassées",
+     "la prononciation en deux syllabes d’un groupe de voyelles"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "La poésie baroque et classique",
+    "theory": "La poésie baroque (fin XVIe–début XVIIe) aime le mouvement, l’instabilité, les métamorphoses et la mort. La poésie classique (XVIIe) recherche l’ordre, la clarté et la mesure. La Fontaine et Boileau illustrent l’esthétique classique.",
+    "sample": "« Ce que l’on conçoit bien s’énonce clairement » (Boileau, « L’Art poétique »).",
+    "worked": "Boileau résume l’idéal classique : la clarté de la pensée produit la clarté du style.",
+    "exercises": [
+     "Compare baroque et classicisme.",
+     "Relève des images de l’instabilité dans un poème baroque.",
+     "Explique la formule de Boileau.",
+     "Analyse une fable comme poème classique.",
+     "Écris quatre vers baroques sur l’eau."
+    ],
+    "test": [
+     "Qu’aime la poésie baroque ?",
+     "Que recherche le classicisme ?",
+     "Qui a écrit « L’Art poétique » ?",
+     "Cite un poète classique.",
+     "Que dit la formule de Boileau ?"
+    ],
+    "steps": [
+     "D’abord : Situe le poème.",
+     "Repère les caractéristiques esthétiques.",
+     "Pour finir : Classe le poème."
+    ],
+    "answers": [
+     "le mouvement et l’instabilité",
+     "l’ordre et la clarté",
+     "Boileau",
+     "La Fontaine",
+     "la clarté de la pensée produit la clarté du style"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "Le commentaire d’un poème",
+    "theory": "Le commentaire analyse un texte en montrant comment il produit du sens. On formule une problématique, puis on organise l’analyse en deux ou trois axes. Chaque axe s’appuie sur des citations analysées (procédé, effet, interprétation).",
+    "sample": "Problématique sur « Mignonne » : « Comment Ronsard transforme-t-il une invitation galante en méditation sur le temps ? »",
+    "worked": "La problématique porte sur le « comment » : elle invite à analyser les procédés et pas seulement à résumer.",
+    "exercises": [
+     "Formule une problématique pour un sonnet.",
+     "Trouve deux axes de lecture.",
+     "Analyse une citation : procédé, effet, interprétation.",
+     "Rédige une introduction de commentaire.",
+     "Rédige un paragraphe d’analyse."
+    ],
+    "test": [
+     "Que montre le commentaire ?",
+     "Sur quoi porte une problématique ?",
+     "Combien d’axes ?",
+     "Que doit-on faire avec une citation ?",
+     "Faut-il paraphraser le texte ?"
+    ],
+    "steps": [
+     "Lis plusieurs fois le poème.",
+     "Formule la problématique.",
+     "Ensuite : Construis les axes.",
+     "Rédige avec des citations analysées."
+    ],
+    "answers": [
+     "comment le texte produit du sens",
+     "sur le « comment »",
+     "deux ou trois",
+     "l’analyser",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Les Lumières en poésie et la fin du XVIIIe siècle",
+    "theory": "Au XVIIIe siècle, la poésie est moins dominante que la prose d’idées, mais elle reste un genre prestigieux. Voltaire écrit des poèmes philosophiques (« Poème sur le désastre de Lisbonne ») ; André Chénier annonce le lyrisme romantique.",
+    "sample": "Voltaire, après le tremblement de terre de Lisbonne (1755), interroge l’idée que « tout est bien ».",
+    "worked": "Le poème utilise la poésie pour un débat philosophique sur le mal et la Providence.",
+    "exercises": [
+     "Présente le « Poème sur le désastre de Lisbonne ».",
+     "Que critique Voltaire ?",
+     "Qui est André Chénier ?",
+     "Pourquoi la prose domine-t-elle au XVIIIe ?",
+     "Compare ce poème et « Candide »."
+    ],
+    "test": [
+     "Quand a eu lieu le tremblement de terre de Lisbonne ?",
+     "Quelle idée Voltaire critique-t-il ?",
+     "Quel poète annonce le romantisme ?",
+     "Quelle forme domine au XVIIIe siècle ?",
+     "Quel débat aborde le poème ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère la question philosophique.",
+     "Analyse l’usage de la poésie."
+    ],
+    "answers": [
+     "en 1755",
+     "que « tout est bien »",
+     "André Chénier",
+     "la prose d’idées",
+     "le mal et la Providence"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "La presse au XIXe siècle",
+    "theory": "Au XIXe siècle, la presse se développe grâce à l’alphabétisation et aux progrès techniques. Les écrivains y publient des romans-feuilletons (Dumas, Sue), des articles et des chroniques. La presse devient un lieu de débat politique.",
+    "sample": "« Les Mystères de Paris » d’Eugène Sue paraît en feuilleton dans « Le Journal des débats » (1842–1843).",
+    "worked": "Le feuilleton, publié par épisodes, crée du suspense et fidélise un large public de lecteurs.",
+    "exercises": [
+     "Qu’est-ce qu’un roman-feuilleton ?",
+     "Explique le rôle de l’alphabétisation dans l’essor de la presse.",
+     "Cite un écrivain journaliste.",
+     "Explique l’importance du suspense dans le feuilleton.",
+     "Compare presse d’hier et réseaux sociaux."
+    ],
+    "test": [
+     "Qui a écrit « Les Mystères de Paris » ?",
+     "Comment paraît un feuilleton ?",
+     "Pourquoi la presse se développe-t-elle ?",
+     "Que devient la presse politiquement ?",
+     "Que crée la parution par épisodes ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Ensuite : Repère son support.",
+     "Analyse son public et son effet."
+    ],
+    "answers": [
+     "Eugène Sue",
+     "par épisodes dans un journal",
+     "grâce à l’alphabétisation et aux progrès techniques",
+     "un lieu de débat",
+     "du suspense"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "L’écrivain engagé dans la presse",
+    "theory": "Des écrivains utilisent la presse pour défendre des causes : Hugo contre la peine de mort, Zola pour Dreyfus (« J’accuse… ! », 1898), Camus dans « Combat » après la Libération. L’article engagé vise à convaincre et à persuader.",
+    "sample": "« Mon devoir est de parler, je ne veux pas être complice. » (Zola, « J’accuse… ! »)",
+    "worked": "Zola justifie son intervention par le devoir moral : l’écrivain devient intellectuel engagé.",
+    "exercises": [
+     "Présente le contexte de « J’accuse… ! ».",
+     "Différence entre convaincre et persuader ?",
+     "Relève les procédés de persuasion.",
+     "Qui est Camus journaliste ?",
+     "Écris un éditorial sur une cause."
+    ],
+    "test": [
+     "Dans quel journal paraît « J’accuse… ! » ?",
+     "Quelle cause défend Zola ?",
+     "Quel journal dirige Camus ?",
+     "Que signifie persuader ?",
+     "Que devient l’écrivain engagé ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’article.",
+     "Ensuite : Repère la thèse.",
+     "Analyse les procédés."
+    ],
+    "answers": [
+     "L’Aurore",
+     "l’innocence de Dreyfus",
+     "Combat",
+     "toucher les sentiments",
+     "un intellectuel"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "Convaincre, persuader, délibérer",
+    "theory": "Convaincre, c’est faire appel à la raison par des arguments logiques. Persuader, c’est toucher les émotions. Délibérer, c’est peser le pour et le contre avant de décider. Ces trois démarches structurent la littérature d’idées.",
+    "sample": "Un discours dit : « Imaginez ces enfants sans école » (persuader), puis « Les études montrent que… » (convaincre).",
+    "worked": "Le discours combine l’émotion et la raison pour gagner l’adhésion du public.",
+    "exercises": [
+     "Classe des phrases : convaincre ou persuader.",
+     "Écris un paragraphe qui délibère.",
+     "Relève des arguments logiques.",
+     "Relève des procédés pathétiques.",
+     "Compare deux discours."
+    ],
+    "test": [
+     "Que signifie convaincre ?",
+     "Que signifie délibérer ?",
+     "Quelle démarche fait appel aux émotions ?",
+     "Que fait « Imaginez ces enfants » ?",
+     "Pourquoi combiner les deux ?"
+    ],
+    "steps": [
+     "Repère les arguments.",
+     "Repère les appels aux émotions.",
+     "Identifie la démarche."
+    ],
+    "answers": [
+     "faire appel à la raison",
+     "peser le pour et le contre",
+     "persuader",
+     "il persuade",
+     "pour gagner l’adhésion"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "Les formes de l’essai et du discours",
+    "theory": "La littérature d’idées prend diverses formes : essai, discours, pamphlet, lettre ouverte, manifeste, article. L’essai, inventé par Montaigne, explore librement une question ; le pamphlet attaque violemment.",
+    "sample": "Montaigne : « Je suis moi-même la matière de mon livre. »",
+    "worked": "L’essai est une réflexion personnelle : l’auteur pense à partir de son expérience.",
+    "exercises": [
+     "Qui a inventé l’essai ?",
+     "Qu’est-ce qu’un pamphlet ?",
+     "Qu’est-ce qu’un manifeste ?",
+     "Compare essai et article.",
+     "Écris un court essai sur l’amitié."
+    ],
+    "test": [
+     "Que fait l’essai ?",
+     "Que fait le pamphlet ?",
+     "Qui a écrit « Je suis moi-même la matière de mon livre » ?",
+     "Cite une forme de la littérature d’idées.",
+     "Qu’est-ce qu’une lettre ouverte ?"
+    ],
+    "steps": [
+     "D’abord : Repère la forme.",
+     "Ensuite : Repère la thèse.",
+     "Pour finir : Analyse le ton."
+    ],
+    "answers": [
+     "il explore librement une question",
+     "il attaque violemment",
+     "Montaigne",
+     "le discours",
+     "une lettre publiée destinée à tous"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "La contraction de texte et l’essai",
+    "theory": "La contraction de texte réduit un texte argumentatif au quart environ, en respectant l’ordre et l’énonciation, sans citations ni commentaire. L’essai qui suit répond à une question liée au thème, en s’appuyant sur ses lectures.",
+    "sample": "Texte de 800 mots → contraction de 200 mots (plus ou moins 10 %).",
+    "worked": "On garde la thèse, les arguments principaux et les liens logiques, on supprime les exemples secondaires.",
+    "exercises": [
+     "Repère la thèse et les arguments d’un texte.",
+     "Supprime les exemples secondaires.",
+     "Reformule un paragraphe.",
+     "Respecte le nombre de mots.",
+     "Rédige un essai en trois paragraphes."
+    ],
+    "test": [
+     "À quelle longueur réduit-on ?",
+     "Faut-il garder l’énonciation ?",
+     "Peut-on citer le texte ?",
+     "Que garde-t-on ?",
+     "Sur quoi s’appuie l’essai qui suit la contraction ?"
+    ],
+    "steps": [
+     "D’abord : Lis le texte.",
+     "Repère la structure argumentative.",
+     "Ensuite : Reformule.",
+     "Pour finir : Compte les mots."
+    ],
+    "answers": [
+     "au quart environ",
+     "oui",
+     "non",
+     "la thèse et les arguments principaux",
+     "sur ses lectures"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "L’éducation aux médias",
+    "theory": "Lire la presse aujourd’hui suppose d’identifier la source, l’auteur, la date, le genre (brève, reportage, éditorial, tribune) et l’intention. On compare plusieurs médias et on repère les biais.",
+    "sample": "Deux journaux titrent sur la même manifestation : « Une foule immense » / « Une mobilisation en baisse ».",
+    "worked": "Les titres orientent la lecture : chaque média met en avant un aspect selon sa ligne éditoriale.",
+    "exercises": [
+     "Distingue éditorial, tribune et reportage.",
+     "Compare deux titres sur un même événement.",
+     "Identifie la ligne éditoriale d’un journal.",
+     "Vérifie une information sur trois sources.",
+     "Écris un article neutre."
+    ],
+    "test": [
+     "Qu’est-ce qu’un éditorial ?",
+     "Qu’est-ce qu’une tribune ?",
+     "Que montrent les deux titres ?",
+     "Qu’est-ce qu’une ligne éditoriale ?",
+     "Pourquoi comparer plusieurs médias ?"
+    ],
+    "steps": [
+     "Identifie la source.",
+     "Ensuite : Repère le genre.",
+     "Ensuite : Compare les médias.",
+     "Pour finir : Repère les biais."
+    ],
+    "answers": [
+     "un article qui exprime la position du journal",
+     "un texte d’opinion signé par une personnalité",
+     "que les titres orientent la lecture",
+     "l’orientation générale d’un média",
+     "pour repérer les biais"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "Le roman au XVIIIe siècle",
+    "theory": "Au XVIIIe siècle, le roman se diversifie : roman épistolaire (« Les Liaisons dangereuses » de Laclos), roman philosophique, roman sentimental (« Manon Lescaut » de l’abbé Prévost). Il cherche à paraître vrai (préfaces, faux manuscrits).",
+    "sample": "« Les Liaisons dangereuses » est un roman par lettres, présenté comme une correspondance réelle.",
+    "worked": "La forme épistolaire multiplie les points de vue et crée l’illusion de la vérité.",
+    "exercises": [
+     "Explique l’effet de la forme par lettres.",
+     "Présente « Les Liaisons dangereuses ».",
+     "Pourquoi les auteurs prétendent-ils publier des lettres réelles ?",
+     "Cite un roman sentimental du XVIIIe.",
+     "Écris une lettre de personnage."
+    ],
+    "test": [
+     "Qui a écrit « Les Liaisons dangereuses » ?",
+     "Qu’est-ce qu’un roman épistolaire ?",
+     "Que crée la forme épistolaire ?",
+     "Qui a écrit « Manon Lescaut » ?",
+     "Que cherche le roman du XVIIIe ?"
+    ],
+    "steps": [
+     "D’abord : Situe le roman.",
+     "Ensuite : Repère sa forme.",
+     "Pour finir : Analyse ses effets."
+    ],
+    "answers": [
+     "Laclos",
+     "un roman par lettres",
+     "l’illusion de la vérité et plusieurs points de vue",
+     "l’abbé Prévost",
+     "à paraître vrai"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "Le roman au XIXe siècle : réalisme et naturalisme",
+    "theory": "Le XIXe siècle est l’âge d’or du roman. Balzac construit « La Comédie humaine », Stendhal suit l’ascension de Julien Sorel, Flaubert dissèque « Madame Bovary », Zola étudie une famille dans les « Rougon-Macquart ».",
+    "sample": "« Un roman : c’est un miroir qu’on promène le long d’un chemin. » (Stendhal)",
+    "worked": "La métaphore du miroir résume l’ambition réaliste : refléter la société sans l’embellir.",
+    "exercises": [
+     "Explique la métaphore du miroir.",
+     "Présente « La Comédie humaine ».",
+     "Qui est Julien Sorel ?",
+     "Quelle famille étudie Zola ?",
+     "Analyse une description réaliste."
+    ],
+    "test": [
+     "Qui compare le roman à un miroir ?",
+     "Qui a écrit « Madame Bovary » ?",
+     "Quel est le cycle de Balzac ?",
+     "Quel est le cycle de Zola ?",
+     "Que veut le réalisme ?"
+    ],
+    "steps": [
+     "D’abord : Situe le roman.",
+     "Repère les caractéristiques réalistes.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Stendhal",
+     "Flaubert",
+     "La Comédie humaine",
+     "les Rougon-Macquart",
+     "refléter la société"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "Le personnage de roman",
+    "theory": "Le personnage est construit par son nom, son portrait physique et moral, ses actions, ses paroles et le regard des autres. Il peut évoluer (roman d’apprentissage) ou rester figé. Au XXe siècle, le personnage est parfois mis en crise.",
+    "sample": "Julien Sorel, fils de charpentier, rêve de gloire et veut s’élever dans la société.",
+    "worked": "Son origine modeste et son ambition annoncent un roman d’apprentissage et une critique de la société.",
+    "exercises": [
+     "Fais le portrait d’un personnage.",
+     "Cite un roman d’apprentissage et justifie.",
+     "Analyse le nom d’un personnage.",
+     "Montre l’évolution d’un héros.",
+     "Explique la crise du personnage au XXe."
+    ],
+    "test": [
+     "Comment se construit un personnage ?",
+     "Qu’est-ce qu’un roman d’apprentissage ?",
+     "Origine de Julien Sorel ?",
+     "Le personnage peut-il évoluer ?",
+     "Que devient le personnage au XXe siècle ?"
+    ],
+    "steps": [
+     "Relève les éléments du portrait.",
+     "Ensuite : Suis ses actions.",
+     "Analyse son évolution."
+    ],
+    "answers": [
+     "par son nom, portrait, actions, paroles",
+     "un roman où le héros se forme",
+     "fils de charpentier",
+     "oui",
+     "il est parfois mis en crise"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Narrateur, focalisation et temps du récit",
+    "theory": "Le narrateur peut être interne ou externe à l’histoire. La focalisation est zéro (narrateur omniscient), interne (point de vue d’un personnage) ou externe (vue de l’extérieur). L’ordre et le rythme (ellipse, sommaire, scène, pause) organisent le récit.",
+    "sample": "« Emma sentait monter en elle une colère sourde. » (texte original)",
+    "worked": "Le narrateur accède aux sentiments d’Emma : focalisation interne ou zéro selon le contexte.",
+    "exercises": [
+     "Identifie la focalisation d’un passage.",
+     "Repère une ellipse.",
+     "Repère une pause descriptive.",
+     "Récris un passage en focalisation externe.",
+     "Repère un retour en arrière."
+    ],
+    "test": [
+     "Qu’est-ce que la focalisation zéro ?",
+     "Qu’est-ce que la focalisation externe ?",
+     "Qu’est-ce qu’une ellipse ?",
+     "Qu’est-ce qu’une pause ?",
+     "Qu’est-ce qu’un retour en arrière ?"
+    ],
+    "steps": [
+     "Repère le narrateur.",
+     "Identifie la focalisation.",
+     "Pour finir : Analyse le rythme."
+    ],
+    "answers": [
+     "le narrateur sait tout",
+     "vue de l’extérieur sans accès aux pensées",
+     "un saut dans le temps",
+     "la narration s’arrête pour décrire",
+     "une analepse"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "Le roman au XXe et au XXIe siècle",
+    "theory": "Au XXe siècle, le roman se renouvelle : Proust explore la mémoire, Camus l’absurde (« L’Étranger »), le Nouveau Roman refuse l’intrigue traditionnelle. Au XXIe siècle, le récit mêle témoignage, enquête et fiction.",
+    "sample": "« Aujourd’hui, maman est morte. Ou peut-être hier, je ne sais pas. » (Camus, « L’Étranger »)",
+    "worked": "L’incipit montre l’indifférence de Meursault : la phrase courte et neutre révèle un personnage étranger aux conventions.",
+    "exercises": [
+     "Analyse l’incipit de « L’Étranger ».",
+     "Qu’est-ce que l’absurde ?",
+     "Présente la mémoire chez Proust.",
+     "Qu’est-ce que le Nouveau Roman ?",
+     "Présente un roman contemporain."
+    ],
+    "test": [
+     "Qui a écrit « L’Étranger » ?",
+     "Que révèle l’incipit ?",
+     "Qu’explore Proust ?",
+     "Que refuse le Nouveau Roman ?",
+     "Que mêle le récit du XXIe siècle ?"
+    ],
+    "steps": [
+     "D’abord : Situe le roman.",
+     "Ensuite : Analyse l’écriture.",
+     "Interprète la vision du monde."
+    ],
+    "answers": [
+     "Camus",
+     "l’indifférence de Meursault",
+     "la mémoire",
+     "l’intrigue traditionnelle",
+     "témoignage, enquête et fiction"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "L’incipit et l’excipit",
+    "theory": "L’incipit (début) présente le cadre, les personnages et le ton ; il donne envie de lire (pacte de lecture). L’excipit (fin) clôt le récit ou le laisse ouvert. Les comparer montre l’évolution d’un personnage.",
+    "sample": "Incipit : Julien entre dans la maison de M. de Rênal. Excipit : Julien meurt sur l’échafaud.",
+    "worked": "La comparaison montre la trajectoire tragique du héros, de l’ambition à la chute.",
+    "exercises": [
+     "Analyse un incipit.",
+     "Repère les informations données.",
+     "Analyse un excipit.",
+     "Compare début et fin d’un roman.",
+     "Écris un incipit original."
+    ],
+    "test": [
+     "Qu’est-ce que l’incipit ?",
+     "Qu’est-ce que l’excipit ?",
+     "Qu’est-ce que le pacte de lecture ?",
+     "Une fin peut-elle être ouverte ?",
+     "Que montre la comparaison début/fin ?"
+    ],
+    "steps": [
+     "Lis le début et la fin.",
+     "Repère les informations.",
+     "Ensuite : Compare attentivement tout ton travail.",
+     "Interprète la trajectoire."
+    ],
+    "answers": [
+     "le début d’un récit",
+     "la fin d’un récit",
+     "l’engagement implicite entre texte et lecteur",
+     "oui",
+     "l’évolution du personnage"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "Le théâtre classique et ses règles",
+    "theory": "Au XVIIe siècle, le théâtre classique suit des règles : les trois unités (action, temps, lieu), la vraisemblance et la bienséance (pas de violence sur scène). Corneille, Racine et Molière dominent.",
+    "sample": "Dans « Phèdre », la mort d’Hippolyte est racontée par Théramène, non montrée.",
+    "worked": "La bienséance interdit la violence sur scène : le récit remplace l’action et frappe l’imagination.",
+    "exercises": [
+     "Explique les trois unités.",
+     "Qu’est-ce que la bienséance ?",
+     "Montre un exemple de vraisemblance dans une pièce.",
+     "Analyse le récit de Théramène.",
+     "Compare Corneille et Racine."
+    ],
+    "test": [
+     "Quelles sont les trois unités ?",
+     "Que interdit la bienséance ?",
+     "Comment est connue la mort d’Hippolyte ?",
+     "Qui a écrit « Phèdre » ?",
+     "Qu’est-ce que la vraisemblance ?"
+    ],
+    "steps": [
+     "D’abord : Repère les règles.",
+     "Montre leur application.",
+     "Pour finir : Analyse leur effet."
+    ],
+    "answers": [
+     "action, temps, lieu",
+     "la violence sur scène",
+     "par un récit",
+     "Racine",
+     "ce qui paraît vrai au public"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "La tragédie racinienne",
+    "theory": "Chez Racine, la passion amoureuse est une force destructrice. Phèdre aime son beau-fils Hippolyte malgré elle : elle est victime de la fatalité et de Vénus. L’alexandrin et la langue pure donnent une grande intensité.",
+    "sample": "« Je le vis, je rougis, je pâlis à sa vue » (Phèdre, I, 3).",
+    "worked": "Le rythme ternaire et l’antithèse rougir/pâlir traduisent le trouble physique de la passion.",
+    "exercises": [
+     "Analyse le vers de Phèdre.",
+     "Qu’est-ce que la fatalité racinienne ?",
+     "Montre que la passion est destructrice.",
+     "Compare Phèdre et Andromaque.",
+     "Récite une tirade."
+    ],
+    "test": [
+     "Qui aime Phèdre ?",
+     "Quelle déesse la persécute ?",
+     "Quel rythme dans le vers cité ?",
+     "Quelle figure oppose rougir et pâlir ?",
+     "Comment est la passion chez Racine ?"
+    ],
+    "steps": [
+     "D’abord : Repère la passion.",
+     "Ensuite : Analyse le rythme.",
+     "Interprète la fatalité."
+    ],
+    "answers": [
+     "Hippolyte",
+     "Vénus",
+     "ternaire",
+     "l’antithèse",
+     "destructrice"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "La comédie de Molière à Beaumarchais",
+    "theory": "La comédie évolue : Molière critique les vices (« Le Misanthrope », « Tartuffe ») ; Marivaux analyse les sentiments (« Le Jeu de l’amour et du hasard ») ; Beaumarchais critique les privilèges (« Le Mariage de Figaro »).",
+    "sample": "« Qu’avez-vous fait pour tant de biens ? Vous vous êtes donné la peine de naître. » (Figaro)",
+    "worked": "Figaro critique les privilèges de naissance : la comédie annonce les idées révolutionnaires.",
+    "exercises": [
+     "Présente « Le Misanthrope ».",
+     "Qu’analyse Marivaux ?",
+     "Explique la réplique de Figaro.",
+     "Compare deux valets de comédie.",
+     "Joue une scène de Marivaux."
+    ],
+    "test": [
+     "Qui a écrit « Le Mariage de Figaro » ?",
+     "Que critique Figaro ?",
+     "Quelle pièce de Marivaux ?",
+     "Que critique « Tartuffe » ?",
+     "Qu’annonce Beaumarchais ?"
+    ],
+    "steps": [
+     "D’abord : Situe la comédie.",
+     "Ensuite : Repère la critique.",
+     "Pour finir : Analyse le comique."
+    ],
+    "answers": [
+     "Beaumarchais",
+     "les privilèges de naissance",
+     "« Le Jeu de l’amour et du hasard »",
+     "l’hypocrisie religieuse",
+     "les idées révolutionnaires"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Le drame romantique",
+    "theory": "Au XIXe siècle, le drame romantique (Hugo, Musset) rejette les règles classiques. Il mêle le sublime et le grotesque, le tragique et le comique, et multiplie les lieux et l’action. La préface de « Cromwell » (1827) en est le manifeste.",
+    "sample": "« Ruy Blas » : un valet aime la reine et devient ministre.",
+    "worked": "Le mélange des classes et des tons illustre le drame romantique : un valet sublime face à des grands corrompus.",
+    "exercises": [
+     "Qu’est-ce que le drame romantique ?",
+     "Qu’est-ce que le mélange des genres ?",
+     "Présente la préface de « Cromwell ».",
+     "Résume « Ruy Blas ».",
+     "Compare tragédie classique et drame romantique."
+    ],
+    "test": [
+     "Qui a écrit « Ruy Blas » ?",
+     "Que rejette le drame romantique ?",
+     "Que mêle-t-il ?",
+     "Quelle préface sert de manifeste ?",
+     "En quelle année ?"
+    ],
+    "steps": [
+     "D’abord : Situe la pièce.",
+     "Repère les ruptures avec le classicisme.",
+     "Analyse le mélange des tons."
+    ],
+    "answers": [
+     "Victor Hugo",
+     "les règles classiques",
+     "le sublime et le grotesque",
+     "la préface de « Cromwell »",
+     "1827"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Le théâtre au XXe et au XXIe siècle",
+    "theory": "Au XXe siècle, le théâtre réinvente les mythes (Anouilh, Giraudoux) et explore l’absurde (Ionesco, Beckett). Le langage se dérègle, les personnages attendent sans agir. Le théâtre contemporain mêle textes, images et corps.",
+    "sample": "« En attendant Godot » : deux personnages attendent un certain Godot, qui ne vient jamais.",
+    "worked": "L’attente sans fin traduit l’absurdité de l’existence : l’action dramatique disparaît.",
+    "exercises": [
+     "Qu’est-ce que le théâtre de l’absurde ?",
+     "Résume « En attendant Godot ».",
+     "Analyse le langage chez Ionesco.",
+     "Pourquoi réécrire les mythes ?",
+     "Présente une pièce contemporaine."
+    ],
+    "test": [
+     "Qui a écrit « En attendant Godot » ?",
+     "Godot vient-il ?",
+     "Que traduit l’attente ?",
+     "Qui a écrit « La Cantatrice chauve » ?",
+     "Que réinventent Anouilh et Giraudoux ?"
+    ],
+    "steps": [
+     "D’abord : Situe la pièce.",
+     "Repère ce qui est absurde.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Samuel Beckett",
+     "non",
+     "l’absurdité de l’existence",
+     "Ionesco",
+     "les mythes antiques"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Lire et voir le théâtre : la mise en scène",
+    "theory": "Le texte de théâtre est écrit pour être joué. La mise en scène fait des choix : décor, costumes, lumière, jeu des acteurs, coupes. Comparer plusieurs mises en scène montre la richesse d’interprétation d’une pièce.",
+    "sample": "Une mise en scène moderne de « Tartuffe » situe la pièce dans une entreprise actuelle.",
+    "worked": "Le choix du décor actualise la critique de l’hypocrisie et la rend proche du public.",
+    "exercises": [
+     "Compare deux mises en scène d’une même scène.",
+     "Analyse le rôle de la lumière.",
+     "Propose une mise en scène d’une scène étudiée.",
+     "Explique la double énonciation.",
+     "Rédige une note de mise en scène."
+    ],
+    "test": [
+     "Pour quoi le théâtre est-il écrit ?",
+     "Cite trois choix de mise en scène.",
+     "Qu’est-ce que la double énonciation ?",
+     "Pourquoi actualiser une pièce ?",
+     "Que montre la comparaison des mises en scène ?"
+    ],
+    "steps": [
+     "D’abord : Lis la scène.",
+     "Repère les didascalies.",
+     "Imagine les choix de mise en scène."
+    ],
+    "answers": [
+     "pour être joué",
+     "décor, costumes, lumière",
+     "les personnages parlent entre eux et au public",
+     "pour la rapprocher du public",
+     "la richesse d’interprétation"
+    ]
+   }
+  }
+ }
+}

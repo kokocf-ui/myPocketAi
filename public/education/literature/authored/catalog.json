@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "13d9fc2911d0935243eaaae006d5c94916c5564befbcf3a92af02fd92d38f6d2",
+ "version": "6115630a3f6a96aac037ec3ae37506287679892a082778082a1a3fe7d64fa543",
  "years": [
   {
    "country": "AD",
@@ -460,6 +460,45 @@
   },
   {
    "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-1",
+     "version": "cbd099d48d7a5619cb2f7be02950e7a9502477a7cefcea0062445767b6d03bf4"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-2",
+     "version": "b5d148a1471ed89ddca686cf1a3aa12cf02da62db41e92c5c6a4d4fe8266fb77"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-3",
+     "version": "dfbfeea7d5c0a6636018e50740c24dde90b4c68d63dfb0aecd54e48a22ba66d0"
+    }
+   ]
+  },
+  {
+   "country": "FR",
    "stage": "beginner",
    "grade": "CP",
    "languages": [
@@ -526,13 +565,65 @@
   {
    "country": "FR",
    "stage": "lower",
+   "grade": "6e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-6e",
+     "version": "da9f074c25913d48cd1f9719389e2ffed28fc9ee179527785ebfed11ae7ecc24"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "5e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-5e",
+     "version": "f8a01e97e1375f65bdfb83e8d48baefa0cd2e987f4bd2df1e176493846f9b54d"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "4e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-4e",
+     "version": "cd40a06ef72afdbaa6f4e4aac91dc59178bf206446d7a632ff65a8f0682526bc"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
    "grade": "3e",
    "languages": [
     {
      "lang": "fr",
      "name": "Français",
      "file": "fr-3e",
-     "version": "1be166082e4d96da97dfcb3f7160897dcce4db517877a37b0d0ae15ae722ef5b"
+     "version": "9c89ee0fe1f046a89aa6047486671302edd779f20aafad0befe9762d3518ac77"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "2nde",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-2nde",
+     "version": "cc80a1b08f143842266f795ae9fdbc84ae98ad242a85c4771dbeeb3389524bbf"
     }
    ]
   },
@@ -545,7 +636,7 @@
      "lang": "fr",
      "name": "Français",
      "file": "fr-1re",
-     "version": "8b33d55aa30698bdf3ce4bbf3c66e5e87928182cf5e0343ee5651ad1131bf8f3"
+     "version": "3510e4435ea1746df38b91e7a171f30868f71ea1f66f9ae7b1c56c03ccc11134"
     }
    ]
   },

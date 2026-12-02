@@ -15522,7 +15522,9 @@ function litStartCountryProfile(){
 function litWithAuthoredYear(proceed){
  const country=litJourney.country,stage=litJourney.level,grade=String(litJourney.grade||'');
  const hungary=country==='HU'&&stage==='beginner'&&['1','2','3','4'].includes(grade);
- const france=country==='FR'&&stage==='beginner'&&grade==='CP';
+ // FR CP now ships as a catalog national-year pack (programme cycle 2, 2024);
+ // the legacy FR/CP.json loader stays for old caches only.
+ const france=false;
  if(!hungary&&!france){litWithNationalYear(proceed);return}
  litJourney.stage='loading-authored-year';
  const host=$('moduleContent');host.replaceChildren();
@@ -15692,7 +15694,7 @@ function litGradeIdsFor(country,stage){
  const known={
   'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
   'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
-  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale']}
+  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re']}
  };
  if(stage==='advanced')return ['Universitate / cercetare'];
  const globalGrades=worldwideSchoolYears(country,stage,'literature');

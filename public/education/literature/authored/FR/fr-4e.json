@@ -1,0 +1,894 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "4e",
+ "version": "cd40a06ef72afdbaa6f4e4aac91dc59178bf206446d7a632ff65a8f0682526bc",
+ "source": "https://www.education.gouv.fr/les-programmes-du-college-470408",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 4 (BO spécial n° 11 du 26 novembre 2015, en vigueur en 4e jusqu’en 2026-2027) : dire l’amour, individu et société, la fiction pour interroger le réel, informer, s’informer, déformer, étude de la langue",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · 4e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Dire l’amour",
+   "keys": [
+    "eu-year-fr-lower-4e-l01",
+    "eu-year-fr-lower-4e-l02",
+    "eu-year-fr-lower-4e-l03",
+    "eu-year-fr-lower-4e-l04",
+    "eu-year-fr-lower-4e-l05",
+    "eu-year-fr-lower-4e-l06"
+   ]
+  },
+  {
+   "title": "Individu et société : confrontations de valeurs",
+   "keys": [
+    "eu-year-fr-lower-4e-l07",
+    "eu-year-fr-lower-4e-l08",
+    "eu-year-fr-lower-4e-l09",
+    "eu-year-fr-lower-4e-l10",
+    "eu-year-fr-lower-4e-l11",
+    "eu-year-fr-lower-4e-l12"
+   ]
+  },
+  {
+   "title": "La fiction pour interroger le réel",
+   "keys": [
+    "eu-year-fr-lower-4e-l13",
+    "eu-year-fr-lower-4e-l14",
+    "eu-year-fr-lower-4e-l15",
+    "eu-year-fr-lower-4e-l16",
+    "eu-year-fr-lower-4e-l17",
+    "eu-year-fr-lower-4e-l18"
+   ]
+  },
+  {
+   "title": "Étude de la langue",
+   "keys": [
+    "eu-year-fr-lower-4e-l19",
+    "eu-year-fr-lower-4e-l20",
+    "eu-year-fr-lower-4e-l21",
+    "eu-year-fr-lower-4e-l22",
+    "eu-year-fr-lower-4e-l23",
+    "eu-year-fr-lower-4e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-4e-l01": {
+   "fr": {
+    "title": "La poésie amoureuse de la Renaissance",
+    "theory": "À la Renaissance (XVIe siècle), les poètes de la Pléiade comme Ronsard et Du Bellay célèbrent l’amour dans des sonnets. Le sonnet compte quatorze vers : deux quatrains puis deux tercets. Le thème du temps qui passe (« carpe diem ») invite à profiter de la jeunesse.",
+    "sample": "« Cueillez dès aujourd’hui les roses de la vie » (Ronsard, Sonnets pour Hélène).",
+    "worked": "L’impératif « cueillez » et la métaphore des roses invitent la femme aimée à profiter de la vie avant la vieillesse : c’est le carpe diem.",
+    "exercises": [
+     "Compte les vers et les strophes d’un sonnet.",
+     "Explique « carpe diem ».",
+     "Relève une métaphore amoureuse.",
+     "Compare deux sonnets de Ronsard.",
+     "Écris un quatrain sur le temps qui passe."
+    ],
+    "test": [
+     "Combien de vers dans un sonnet ?",
+     "Qu’est-ce qu’un quatrain ?",
+     "Que signifie « carpe diem » ?",
+     "Qui fait partie de la Pléiade ?",
+     "Quel mode est « cueillez » ?"
+    ],
+    "steps": [
+     "Observe la forme du poème.",
+     "Ensuite : Repère le thème.",
+     "Ensuite : Analyse les images.",
+     "Pour finir : Dis le message."
+    ],
+    "answers": [
+     "quatorze",
+     "une strophe de quatre vers",
+     "profite du jour présent",
+     "Ronsard et Du Bellay",
+     "l’impératif"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l02": {
+   "fr": {
+    "title": "Le lyrisme romantique",
+    "theory": "Au XIXe siècle, les poètes romantiques (Lamartine, Hugo, Musset) expriment leurs sentiments intimes : amour, deuil, nostalgie, rapport à la nature. La nature semble partager les émotions du poète.",
+    "sample": "« Ô temps, suspends ton vol ! » (Lamartine, « Le Lac »).",
+    "worked": "L’apostrophe au temps et l’exclamation expriment le désir d’arrêter les instants heureux passés avec la femme aimée.",
+    "exercises": [
+     "Relève une apostrophe dans un poème.",
+     "Explique le vœu de Lamartine.",
+     "Relève le vocabulaire des sentiments.",
+     "Montre comment la nature reflète les émotions.",
+     "Écris un poème lyrique sur un lieu cher."
+    ],
+    "test": [
+     "Qu’exprime le lyrisme romantique ?",
+     "Qui a écrit « Le Lac » ?",
+     "Qu’est-ce qu’une apostrophe ?",
+     "Que souhaite le poète ?",
+     "Cite un poète romantique."
+    ],
+    "steps": [
+     "Repère le « je » du poète.",
+     "Relève les sentiments.",
+     "Repère le rôle de la nature."
+    ],
+    "answers": [
+     "les sentiments intimes",
+     "Lamartine",
+     "une interpellation directe",
+     "arrêter le temps",
+     "Victor Hugo"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l03": {
+   "fr": {
+    "title": "L’amour au théâtre",
+    "theory": "Le théâtre met en scène des amours contrariées : parents opposés, rivalités, différences sociales. La comédie se termine souvent par un mariage, la tragédie par la mort. Les déclarations d’amour sont des moments forts.",
+    "sample": "Dans « Le Cid » de Corneille, Rodrigue doit choisir entre son amour pour Chimène et l’honneur de son père.",
+    "worked": "C’est un dilemme : un choix impossible entre deux valeurs. Rodrigue choisit l’honneur et perd en apparence Chimène.",
+    "exercises": [
+     "Qu’est-ce qu’un dilemme ?",
+     "Résume le dilemme de Rodrigue.",
+     "Compare la fin d’une comédie et d’une tragédie.",
+     "Écris une déclaration d’amour en prose.",
+     "Lis une scène à deux voix."
+    ],
+    "test": [
+     "Qui a écrit « Le Cid » ?",
+     "Entre quoi doit choisir Rodrigue ?",
+     "Comment finit souvent une comédie ?",
+     "Comment finit une tragédie ?",
+     "Qu’est-ce qui contrarie l’amour au théâtre ?"
+    ],
+    "steps": [
+     "Repère les personnages amoureux.",
+     "Ensuite : Trouve l’obstacle.",
+     "Pour finir : Analyse le choix."
+    ],
+    "answers": [
+     "Corneille",
+     "entre l’amour et l’honneur",
+     "par un mariage",
+     "par la mort",
+     "les parents, les rivaux, les différences sociales"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l04": {
+   "fr": {
+    "title": "Le roman d’amour au XIXe siècle",
+    "theory": "Les romanciers du XIXe siècle (Balzac, Stendhal, Flaubert) racontent des passions souvent malheureuses. Le personnage idéalise l’amour, puis se heurte à la réalité de la société.",
+    "sample": "Dans une nouvelle, une jeune femme rêve d’un amour romanesque lu dans des livres et s’ennuie dans sa vie de province.",
+    "worked": "Le contraste entre le rêve et la réalité crée l’ironie et la tristesse du récit.",
+    "exercises": [
+     "Cite un roman d’amour du XIXe siècle.",
+     "Montre le contraste entre rêve et réalité.",
+     "Relève un passage où le personnage idéalise.",
+     "Écris une lettre d’un personnage amoureux.",
+     "Discute : la littérature fait-elle rêver l’amour ?"
+    ],
+    "test": [
+     "Cite un romancier du XIXe siècle.",
+     "Les passions sont-elles souvent heureuses ?",
+     "Que fait le personnage avec l’amour ?",
+     "Qu’est-ce qui crée l’ironie ?",
+     "À quoi se heurte le rêve ?"
+    ],
+    "steps": [
+     "Repère le rêve du personnage.",
+     "Ensuite : Repère la réalité.",
+     "Analyse le contraste."
+    ],
+    "answers": [
+     "Flaubert",
+     "non, souvent malheureuses",
+     "il l’idéalise",
+     "le contraste entre rêve et réalité",
+     "à la réalité de la société"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l05": {
+   "fr": {
+    "title": "Les figures de style de l’amour",
+    "theory": "Pour dire l’amour, les auteurs utilisent des figures : la métaphore (« tu es mon soleil »), l’hyperbole (« je t’aime à en mourir »), l’antithèse (« je vis, je meurs »), l’anaphore (répétition en début de vers).",
+    "sample": "« Je vis, je meurs ; je me brûle et me noie » (Louise Labé).",
+    "worked": "Les antithèses (vivre/mourir, brûler/noyer) expriment les sentiments contradictoires de la passion.",
+    "exercises": [
+     "Relève une antithèse.",
+     "Écris une métaphore amoureuse.",
+     "Repère une anaphore dans un poème.",
+     "Explique l’effet d’une hyperbole.",
+     "Écris trois vers avec une antithèse."
+    ],
+    "test": [
+     "Qu’est-ce qu’une antithèse ?",
+     "Qui a écrit « Je vis, je meurs » ?",
+     "Qu’est-ce qu’une anaphore ?",
+     "Qu’exprime l’antithèse dans l’exemple ?",
+     "Cite une métaphore."
+    ],
+    "steps": [
+     "D’abord : Repère la figure.",
+     "Ensuite : Nomme-la attentivement tout ton travail.",
+     "Pour finir : Explique son effet."
+    ],
+    "answers": [
+     "l’opposition de deux termes",
+     "Louise Labé",
+     "une répétition en début de vers",
+     "des sentiments contradictoires",
+     "« tu es mon soleil »"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l06": {
+   "fr": {
+    "title": "Écrire un poème ou une lettre d’amour",
+    "theory": "Pour écrire sur l’amour, on choisit une forme (poème en vers libres, sonnet, lettre), un destinataire et des images. On évite les clichés en inventant des comparaisons personnelles.",
+    "sample": "Cliché : « tes yeux sont des étoiles ». Image personnelle : « ton rire allume les lampes du couloir ».",
+    "worked": "L’image personnelle est inattendue et précise : elle rend le texte plus original et touchant.",
+    "exercises": [
+     "Choisis une forme et un destinataire.",
+     "Remplace deux clichés par des images personnelles.",
+     "Utilise une anaphore.",
+     "Écris dix lignes ou dix vers.",
+     "Relis à voix haute."
+    ],
+    "test": [
+     "Qu’est-ce qu’un cliché ?",
+     "Pourquoi l’éviter ?",
+     "Cite une forme possible.",
+     "Qu’apporte une image personnelle ?",
+     "Faut-il un destinataire ?"
+    ],
+    "steps": [
+     "D’abord : Choisis la forme.",
+     "Cherche des images personnelles.",
+     "Ensuite : Rédige attentivement tout ton travail.",
+     "Pour finir : Relis et améliore."
+    ],
+    "answers": [
+     "une expression trop utilisée",
+     "parce qu’il manque d’originalité",
+     "le sonnet",
+     "de l’originalité",
+     "oui, c’est préférable"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l07": {
+   "fr": {
+    "title": "La tragédie classique",
+    "theory": "Au XVIIe siècle, la tragédie (Corneille, Racine) met en scène des personnages nobles face à un destin funeste. Elle respecte la règle des trois unités : une action, un lieu, une journée. Elle est écrite en alexandrins.",
+    "sample": "Dans « Andromaque » de Racine, chaque personnage aime quelqu’un qui en aime un autre.",
+    "worked": "Cette chaîne d’amours non partagés conduit à la folie et à la mort : c’est la fatalité tragique.",
+    "exercises": [
+     "Explique la règle des trois unités.",
+     "Compte les syllabes d’un alexandrin.",
+     "Résume la chaîne amoureuse d’« Andromaque ».",
+     "Qu’est-ce que la fatalité ?",
+     "Lis une tirade tragique."
+    ],
+    "test": [
+     "Cite deux auteurs de tragédies.",
+     "Quelles sont les trois unités ?",
+     "En quels vers est écrite la tragédie ?",
+     "Quel est le dénouement habituel de la tragédie ?",
+     "Pourquoi les personnages d’« Andromaque » souffrent-ils ?"
+    ],
+    "steps": [
+     "Repère les personnages.",
+     "Ensuite : Repère le conflit.",
+     "Pour finir : Montre la fatalité."
+    ],
+    "answers": [
+     "Corneille et Racine",
+     "action, lieu, temps",
+     "en alexandrins",
+     "la mort des héros",
+     "chacun aime quelqu’un qui en aime un autre"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l08": {
+   "fr": {
+    "title": "La comédie sociale de Molière",
+    "theory": "Molière critique les défauts de la société : l’avarice, l’hypocrisie, la prétention, le pouvoir abusif des pères. Dans « Le Bourgeois gentilhomme », M. Jourdain veut devenir noble et se ridiculise.",
+    "sample": "M. Jourdain découvre qu’il fait « de la prose » sans le savoir.",
+    "worked": "Le comique vient de sa naïveté : il découvre une évidence avec émerveillement. Molière se moque de sa prétention.",
+    "exercises": [
+     "Quel défaut critique « Le Bourgeois gentilhomme » ?",
+     "Raconte la leçon de philosophie.",
+     "Quel défaut critique « Tartuffe » ?",
+     "Explique la phrase « Castigat ridendo mores ».",
+     "Joue une scène de M. Jourdain."
+    ],
+    "test": [
+     "Que veut devenir M. Jourdain ?",
+     "Que découvre-t-il ?",
+     "D’où vient le comique ?",
+     "Quel défaut incarne Tartuffe ?",
+     "Que signifie « corriger les mœurs en riant » ?"
+    ],
+    "steps": [
+     "Repère le personnage ridicule.",
+     "Ensuite : Trouve son défaut.",
+     "Dis ce que critique Molière."
+    ],
+    "answers": [
+     "noble",
+     "qu’il fait de la prose",
+     "de sa naïveté",
+     "l’hypocrisie",
+     "faire rire pour corriger les défauts"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l09": {
+   "fr": {
+    "title": "Le maître et le valet",
+    "theory": "Au théâtre, la relation entre maître et valet montre l’ordre social et ses renversements. Le valet, souvent plus intelligent, conseille, ruse ou critique son maître. Chez Marivaux, ils échangent même leurs rôles.",
+    "sample": "Dans « L’Île des esclaves » de Marivaux, maîtres et esclaves échangent leurs rôles sur une île.",
+    "worked": "Le renversement oblige les maîtres à comprendre ce que vivent les serviteurs : la comédie devient une leçon.",
+    "exercises": [
+     "Qui est Marivaux ?",
+     "Raconte l’intrigue de « L’Île des esclaves ».",
+     "Compare Scapin et un valet de Marivaux.",
+     "Pourquoi le valet est-il souvent plus rusé ?",
+     "Écris un dialogue où les rôles s’inversent."
+    ],
+    "test": [
+     "Que montre la relation maître-valet ?",
+     "Que se passe-t-il dans « L’Île des esclaves » ?",
+     "Quel est le but du renversement ?",
+     "Le valet est-il souvent plus intelligent ?",
+     "À quel siècle écrit Marivaux ?"
+    ],
+    "steps": [
+     "Repère les rôles sociaux.",
+     "Repère le renversement.",
+     "Pour finir : Dis la leçon."
+    ],
+    "answers": [
+     "l’ordre social et ses renversements",
+     "maîtres et esclaves échangent leurs rôles",
+     "faire comprendre la condition des serviteurs",
+     "oui",
+     "au XVIIIe siècle"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l10": {
+   "fr": {
+    "title": "Le conflit entre l’individu et le groupe",
+    "theory": "Beaucoup d’œuvres racontent un personnage qui s’oppose aux règles du groupe : famille, société, pouvoir. On se demande si l’individu doit obéir ou résister, et à quel prix.",
+    "sample": "Antigone, dans la pièce d’Anouilh, enterre son frère malgré l’interdiction du roi Créon.",
+    "worked": "Antigone choisit sa conscience contre la loi de la cité. Le conflit oppose deux valeurs : l’obéissance et la fidélité familiale.",
+    "exercises": [
+     "Raconte le choix d’Antigone.",
+     "Quels arguments donne Créon ?",
+     "Débats : faut-il toujours obéir à la loi ?",
+     "Trouve un autre personnage révolté.",
+     "Écris le monologue d’un personnage qui hésite."
+    ],
+    "test": [
+     "Qui interdit d’enterrer le frère ?",
+     "Qui a écrit cette « Antigone » ?",
+     "Quelles valeurs s’opposent ?",
+     "Antigone obéit-elle ?",
+     "Quel prix paie l’individu ?"
+    ],
+    "steps": [
+     "D’abord : Repère l’individu.",
+     "Ensuite : Repère la règle.",
+     "Analyse les valeurs.",
+     "Pour finir : Dis ton avis."
+    ],
+    "answers": [
+     "Créon",
+     "Anouilh",
+     "l’obéissance et la fidélité familiale",
+     "non",
+     "souvent la punition ou la mort"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l11": {
+   "fr": {
+    "title": "Lire une pièce de théâtre",
+    "theory": "Le texte de théâtre comprend les répliques et les didascalies. Une longue réplique s’appelle une tirade ; un personnage seul qui parle fait un monologue ; l’aparté est dit au public sans que les autres l’entendent.",
+    "sample": "HARPAGON, seul : « Au voleur ! au voleur ! à l’assassin ! au meurtrier ! »",
+    "worked": "« seul » est une didascalie ; c’est un monologue. Les exclamations montrent son désespoir comique.",
+    "exercises": [
+     "Repère une didascalie.",
+     "Qu’est-ce qu’un aparté ?",
+     "Trouve une tirade dans une pièce.",
+     "Explique le monologue d’Harpagon.",
+     "Mets en scène un monologue."
+    ],
+    "test": [
+     "Qu’est-ce qu’une didascalie ?",
+     "Qu’est-ce qu’un monologue ?",
+     "Qu’est-ce qu’une tirade ?",
+     "Qui entend un aparté ?",
+     "Que montre l’exclamation d’Harpagon ?"
+    ],
+    "steps": [
+     "Distingue répliques et didascalies.",
+     "Identifie la forme de parole.",
+     "Analyse les émotions."
+    ],
+    "answers": [
+     "une indication de mise en scène",
+     "un personnage seul qui parle",
+     "une longue réplique",
+     "le public seulement",
+     "son désespoir"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l12": {
+   "fr": {
+    "title": "Argumenter par écrit",
+    "theory": "Un texte argumentatif défend une thèse avec des arguments organisés et illustrés par des exemples. On l’organise en paragraphes, chacun commençant par un argument, et on utilise des connecteurs logiques (d’abord, de plus, en effet, enfin).",
+    "sample": "Thèse : « Le théâtre est utile aux élèves. » Argument : « En effet, il développe la confiance en soi. »",
+    "worked": "L’argument est introduit par « en effet » et doit être suivi d’un exemple précis (une représentation au collège).",
+    "exercises": [
+     "Formule une thèse.",
+     "Trouve trois arguments.",
+     "Illustre chaque argument par un exemple.",
+     "Relie les paragraphes avec des connecteurs.",
+     "Rédige une conclusion."
+    ],
+    "test": [
+     "Qu’est-ce qu’une thèse ?",
+     "Quel rôle a l’exemple ?",
+     "Cite trois connecteurs logiques.",
+     "Comment est organisé chaque paragraphe ?",
+     "Que contient la conclusion ?"
+    ],
+    "steps": [
+     "D’abord : Formule ta thèse.",
+     "Cherche les arguments.",
+     "Trouve les exemples.",
+     "Organise les paragraphes."
+    ],
+    "answers": [
+     "l’idée défendue",
+     "illustrer l’argument",
+     "d’abord, de plus, enfin",
+     "un argument puis un exemple",
+     "le bilan de l’argumentation"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l13": {
+   "fr": {
+    "title": "Le réalisme et le naturalisme",
+    "theory": "Au XIXe siècle, le réalisme (Balzac, Flaubert, Maupassant) veut représenter la réalité sociale avec précision. Le naturalisme (Zola) va plus loin, en étudiant l’influence du milieu et de l’hérédité. Les descriptions sont détaillées et documentées.",
+    "sample": "Zola décrit la mine dans « Germinal » : galeries étroites, chaleur, mineurs épuisés.",
+    "worked": "La description précise et le vocabulaire technique montrent la dureté de la condition ouvrière.",
+    "exercises": [
+     "Qu’est-ce que le réalisme ?",
+     "Relève le vocabulaire technique d’une description.",
+     "Que dénonce Zola dans « Germinal » ?",
+     "Différence entre réalisme et naturalisme ?",
+     "Décris un lieu de travail de manière réaliste."
+    ],
+    "test": [
+     "Cite deux romanciers réalistes.",
+     "Qui est le chef du naturalisme ?",
+     "Que décrit « Germinal » ?",
+     "Que veut représenter le réalisme ?",
+     "Qu’étudie le naturalisme ?"
+    ],
+    "steps": [
+     "Repère les détails précis.",
+     "Relève le vocabulaire spécialisé.",
+     "Dis ce que montre la description."
+    ],
+    "answers": [
+     "Balzac et Flaubert",
+     "Zola",
+     "la mine",
+     "la réalité sociale",
+     "l’influence du milieu et de l’hérédité"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l14": {
+   "fr": {
+    "title": "La nouvelle réaliste",
+    "theory": "La nouvelle est un récit court, centré sur une action, avec peu de personnages et une chute (fin surprenante). Maupassant en a écrit plus de trois cents, comme « La Parure ».",
+    "sample": "Dans « La Parure », Mathilde travaille dix ans pour rembourser un collier perdu, puis apprend qu’il était faux.",
+    "worked": "La chute rend le sacrifice absurde et tragique. Maupassant critique le désir de paraître.",
+    "exercises": [
+     "Résume « La Parure ».",
+     "Qu’est-ce qu’une chute ?",
+     "Que critique Maupassant ?",
+     "Compare nouvelle et roman.",
+     "Écris une nouvelle à chute."
+    ],
+    "test": [
+     "Qu’est-ce qu’une nouvelle ?",
+     "Qui a écrit « La Parure » ?",
+     "Que perd Mathilde ?",
+     "Quelle est la chute ?",
+     "Que critique l’auteur ?"
+    ],
+    "steps": [
+     "D’abord : Résume l’action.",
+     "Ensuite : Repère la chute.",
+     "Pour finir : Dis la critique."
+    ],
+    "answers": [
+     "un récit court avec une chute",
+     "Maupassant",
+     "un collier",
+     "le collier était faux",
+     "le désir de paraître"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l15": {
+   "fr": {
+    "title": "Le fantastique",
+    "theory": "Le fantastique fait apparaître un phénomène étrange dans un cadre réaliste. Le personnage et le lecteur hésitent entre une explication rationnelle et une explication surnaturelle. Maupassant (« Le Horla »), Mérimée (« La Vénus d’Ille ») en sont des maîtres.",
+    "sample": "« Je me demande si je suis fou. Quelqu’un a bu l’eau de ma carafe pendant la nuit. »",
+    "worked": "Le narrateur hésite entre la folie (explication rationnelle) et une présence invisible (surnaturel) : c’est l’hésitation fantastique.",
+    "exercises": [
+     "Qu’est-ce que l’hésitation fantastique ?",
+     "Relève les modalisateurs de doute.",
+     "Résume « La Vénus d’Ille ».",
+     "Différence entre fantastique et merveilleux ?",
+     "Écris un début de récit fantastique."
+    ],
+    "test": [
+     "Où apparaît le phénomène étrange ?",
+     "Entre quoi hésite-t-on ?",
+     "Qui a écrit « Le Horla » ?",
+     "Le merveilleux crée-t-il une hésitation ?",
+     "Cite un modalisateur."
+    ],
+    "steps": [
+     "Repère le cadre réaliste.",
+     "Repère le phénomène étrange.",
+     "Montre l’hésitation."
+    ],
+    "answers": [
+     "dans un cadre réaliste",
+     "entre rationnel et surnaturel",
+     "Maupassant",
+     "non",
+     "« peut-être »"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l16": {
+   "fr": {
+    "title": "Informer, s’informer, déformer",
+    "theory": "L’information circule dans la presse, à la télévision et sur les réseaux sociaux. Il faut vérifier la source, distinguer fait et opinion, et repérer les fausses informations (infox). La une d’un journal hiérarchise l’information.",
+    "sample": "Titre : « Un requin géant aperçu dans la Seine ! » Source : compte anonyme, photo retouchée.",
+    "worked": "La source est douteuse, la photo truquée : c’est une infox. On vérifie avec des médias fiables.",
+    "exercises": [
+     "Distingue un fait et une opinion.",
+     "Vérifie la source d’une information.",
+     "Analyse la une d’un journal.",
+     "Repère les indices d’une infox.",
+     "Écris un article court et objectif."
+    ],
+    "test": [
+     "Qu’est-ce qu’une infox ?",
+     "Que vérifie-t-on d’abord ?",
+     "Différence entre fait et opinion ?",
+     "Que fait la une ?",
+     "Pourquoi l’exemple est-il douteux ?"
+    ],
+    "steps": [
+     "D’abord : Repère la source.",
+     "Ensuite : Vérifie les faits.",
+     "Compare avec des médias fiables."
+    ],
+    "answers": [
+     "une fausse information",
+     "la source",
+     "un fait est vérifiable, une opinion est un avis",
+     "elle hiérarchise l’information",
+     "source anonyme et photo retouchée"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l17": {
+   "fr": {
+    "title": "Écrire une nouvelle réaliste ou fantastique",
+    "theory": "Pour écrire une nouvelle, on choisit un cadre précis, un personnage, un événement central et une chute. Pour le fantastique, on installe le doute progressivement et on laisse la fin ouverte.",
+    "sample": "Plan : un élève reste seul au CDI ; les livres changent de place ; il trouve un mot à son nom ; la fin reste ambiguë.",
+    "worked": "Le cadre est réaliste (CDI) ; l’étrangeté monte progressivement ; la fin ambiguë maintient l’hésitation.",
+    "exercises": [
+     "Fais le plan d’une nouvelle.",
+     "Écris un cadre réaliste précis.",
+     "Introduis progressivement l’étrange.",
+     "Rédige la dernière scène de ta nouvelle.",
+     "Relis en vérifiant les temps."
+    ],
+    "test": [
+     "Que faut-il choisir pour une nouvelle ?",
+     "Comment installer le fantastique ?",
+     "Quel est le cadre de l’exemple ?",
+     "Pourquoi une fin ambiguë ?",
+     "Que vérifie-t-on en relisant sa nouvelle ?"
+    ],
+    "steps": [
+     "Choisis cadre et personnage.",
+     "Ensuite : Fais le plan.",
+     "Ensuite : Rédige attentivement tout ton travail.",
+     "Pour finir : Soigne la chute."
+    ],
+    "answers": [
+     "un cadre, un personnage, un événement, une chute",
+     "progressivement",
+     "le CDI",
+     "pour garder l’hésitation",
+     "les temps du récit"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l18": {
+   "fr": {
+    "title": "Comparer un roman et son adaptation",
+    "theory": "Une œuvre littéraire peut être adaptée au cinéma, en BD ou au théâtre. L’adaptation fait des choix : supprimer des épisodes, modifier des personnages, montrer ce que le texte décrit. Comparer permet de comprendre ces choix.",
+    "sample": "Le film supprime les longues descriptions du roman et les remplace par quelques plans larges.",
+    "worked": "L’image remplace la description : un plan suffit à montrer le décor que le romancier décrivait en pages.",
+    "exercises": [
+     "Compare une scène du roman et du film.",
+     "Liste ce qui est supprimé.",
+     "Explique un choix du réalisateur.",
+     "Dis quelle version tu préfères et pourquoi.",
+     "Propose une adaptation d’une nouvelle en BD."
+    ],
+    "test": [
+     "Qu’est-ce qu’une adaptation ?",
+     "Que fait souvent l’adaptation avec les descriptions ?",
+     "Pourquoi supprimer des épisodes ?",
+     "Cite trois formes d’adaptation.",
+     "Que permet la comparaison ?"
+    ],
+    "steps": [
+     "D’abord : Choisis une scène.",
+     "Compare texte et image.",
+     "Repère les changements.",
+     "Pour finir : Explique-les."
+    ],
+    "answers": [
+     "une transposition dans un autre art",
+     "elle les remplace par des images",
+     "pour la durée et le rythme",
+     "cinéma, BD, théâtre",
+     "comprendre les choix"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l19": {
+   "fr": {
+    "title": "La proposition subordonnée circonstancielle",
+    "theory": "La subordonnée circonstancielle exprime le temps (quand, lorsque), la cause (parce que, puisque), la conséquence (si bien que), le but (pour que, afin que), la concession (bien que), la condition (si). Certains subordonnants demandent le subjonctif.",
+    "sample": "« Bien qu’il soit pauvre, Rodrigue reste fier. »",
+    "worked": "« Bien qu’il soit pauvre » exprime la concession ; « bien que » demande le subjonctif « soit ».",
+    "exercises": [
+     "Classe des subordonnées selon le sens.",
+     "Complète par une subordonnée de but.",
+     "Transforme une cause en conséquence.",
+     "Repère les subjonctifs après « bien que ».",
+     "Écris une phrase de condition avec « si »."
+    ],
+    "test": [
+     "Cite un subordonnant de cause.",
+     "Cite un subordonnant de concession.",
+     "Quel mode après « bien que » ?",
+     "Sens de « afin que » ?",
+     "Sens de « si bien que » ?"
+    ],
+    "steps": [
+     "Trouve le subordonnant.",
+     "Ensuite : Identifie le sens.",
+     "Pour finir : Vérifie le mode."
+    ],
+    "answers": [
+     "parce que",
+     "bien que",
+     "le subjonctif",
+     "le but",
+     "la conséquence"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l20": {
+   "fr": {
+    "title": "Le conditionnel",
+    "theory": "Le conditionnel exprime une action soumise à une condition, un souhait, une hypothèse, une information non confirmée ou une politesse. Il se forme sur le radical du futur avec les terminaisons de l’imparfait : je chanterais, nous ferions.",
+    "sample": "« Si j’étais roi, je changerais les lois. » / « Le ministre serait malade. »",
+    "worked": "« changerais » : condition (si + imparfait). « serait » : information non confirmée (style journalistique).",
+    "exercises": [
+     "Conjugue « avoir » au conditionnel présent.",
+     "Complète : Si tu venais, je (être) content.",
+     "Exprime une demande polie au conditionnel.",
+     "Repère un conditionnel journalistique.",
+     "Différencie « je mangerai » et « je mangerais »."
+    ],
+    "test": [
+     "Que peut exprimer le conditionnel ?",
+     "Comment se forme-t-il ?",
+     "Conditionnel de « faire » avec « nous » ?",
+     "Valeur de « serait » dans l’exemple ?",
+     "Temps après « si » quand le conditionnel suit ?"
+    ],
+    "steps": [
+     "D’abord : Repère le verbe.",
+     "Trouve le radical du futur.",
+     "Ajoute les terminaisons de l’imparfait."
+    ],
+    "answers": [
+     "condition, souhait, hypothèse, politesse, information non confirmée",
+     "radical du futur + terminaisons de l’imparfait",
+     "nous ferions",
+     "information non confirmée",
+     "l’imparfait"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l21": {
+   "fr": {
+    "title": "La voix passive",
+    "theory": "À la voix active, le sujet fait l’action ; à la voix passive, il la subit. La voix passive se forme avec être conjugué au temps de l’actif + le participe passé accordé. Le complément d’agent est introduit par « par ».",
+    "sample": "Actif : « Le roi condamne le traître. » Passif : « Le traître est condamné par le roi. »",
+    "worked": "« est » au présent (comme « condamne ») + participe « condamné » ; « par le roi » est le complément d’agent.",
+    "exercises": [
+     "Mets au passif : Le jury récompense l’élève.",
+     "Mets à l’actif : La lettre a été écrite par Mathilde.",
+     "Trouve le complément d’agent.",
+     "Accorde : Les maisons ont été (détruire).",
+     "Écris une phrase passive sans complément d’agent."
+    ],
+    "test": [
+     "Que fait le sujet au passif ?",
+     "Avec quel auxiliaire forme-t-on le passif ?",
+     "Qu’est-ce que le complément d’agent ?",
+     "Par quelle préposition est-il introduit ?",
+     "Le participe s’accorde-t-il ?"
+    ],
+    "steps": [
+     "Repère le sujet et le COD.",
+     "Ensuite : Inverse-les.",
+     "Conjugue être au même temps.",
+     "Ajoute le participe accordé."
+    ],
+    "answers": [
+     "il subit l’action",
+     "être",
+     "celui qui fait l’action au passif",
+     "par",
+     "oui, avec le sujet"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l22": {
+   "fr": {
+    "title": "Discours direct, indirect et indirect libre",
+    "theory": "Le discours direct rapporte les paroles exactes (guillemets, tirets). Le discours indirect les intègre dans une subordonnée (il dit que…), avec changements de pronoms et de temps. Le discours indirect libre mêle la voix du narrateur et celle du personnage, sans subordonnant.",
+    "sample": "Direct : Il dit : « Je partirai demain. » Indirect : Il dit qu’il partirait le lendemain.",
+    "worked": "Au discours indirect, « je » devient « il », le futur devient conditionnel, « demain » devient « le lendemain ».",
+    "exercises": [
+     "Transforme au discours indirect.",
+     "Transforme au discours direct.",
+     "Repère un discours indirect libre.",
+     "Liste les changements de temps.",
+     "Écris un dialogue puis réécris-le au discours indirect."
+    ],
+    "test": [
+     "Comment reconnaître le discours direct ?",
+     "Que devient « demain » au discours indirect passé ?",
+     "Que devient le futur ?",
+     "Qu’est-ce que le discours indirect libre ?",
+     "Quel mot introduit souvent l’indirect ?"
+    ],
+    "steps": [
+     "Repère le verbe de parole.",
+     "Ensuite : Change les pronoms.",
+     "Ensuite : Change les temps.",
+     "Change les indicateurs de temps."
+    ],
+    "answers": [
+     "guillemets ou tirets",
+     "le lendemain",
+     "le conditionnel",
+     "un mélange des voix sans subordonnant",
+     "que"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l23": {
+   "fr": {
+    "title": "Le vocabulaire des sentiments et de la société",
+    "theory": "Le vocabulaire précis permet de nuancer : « tristesse, mélancolie, chagrin, désespoir » expriment des degrés différents. Pour la société : « bourgeoisie, aristocratie, prolétariat, ascension sociale ». On classe les mots du plus faible au plus fort.",
+    "sample": "« contrariété < tristesse < chagrin < désespoir »",
+    "worked": "La gradation va du sentiment le plus léger au plus intense ; le choix du mot précis nuance le texte.",
+    "exercises": [
+     "Classe : colère, agacement, fureur, irritation.",
+     "Définis « ascension sociale ».",
+     "Trouve trois synonymes de « joie ».",
+     "Remplace « content » par un mot plus précis.",
+     "Écris un portrait avec cinq mots de sentiments."
+    ],
+    "test": [
+     "Quel est le mot le plus fort : chagrin ou désespoir ?",
+     "Que signifie « aristocratie » ?",
+     "Qu’est-ce qu’une gradation ?",
+     "Synonyme de « mélancolie » ?",
+     "Pourquoi choisir le mot précis ?"
+    ],
+    "steps": [
+     "D’abord : Liste les mots.",
+     "Classe-les par intensité.",
+     "Choisis le plus juste."
+    ],
+    "answers": [
+     "désespoir",
+     "la noblesse",
+     "une progression d’intensité",
+     "la nostalgie",
+     "pour nuancer le texte"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l24": {
+   "fr": {
+    "title": "L’orthographe : accords complexes",
+    "theory": "Certains accords demandent une attention particulière : les adjectifs de couleur (invariables s’ils viennent d’un nom : des robes orange), « tout » (adverbe ou déterminant), « même », et les participes passés des verbes pronominaux.",
+    "sample": "« Elles se sont lavées. » / « Elles se sont lavé les mains. »",
+    "worked": "Dans la première, « se » est COD placé avant : accord. Dans la seconde, le COD « les mains » est après : pas d’accord.",
+    "exercises": [
+     "Accorde : des chemises (marron).",
+     "Accorde : Elles sont (tout) contentes.",
+     "Accorde : Ils se sont (parler).",
+     "Accorde : Elle s’est (blesser).",
+     "Corrige : des yeux bleus-clairs."
+    ],
+    "test": [
+     "Les adjectifs de couleur venant d’un nom s’accordent-ils ?",
+     "Accorde : des fleurs (rose).",
+     "Pourquoi « lavé » ne s’accorde pas dans le second exemple ?",
+     "Accorde : Ils se sont (téléphoner).",
+     "« tout » devant un adjectif féminin à consonne s’accorde-t-il ?"
+    ],
+    "steps": [
+     "Repère le type de mot.",
+     "Ensuite : Applique la règle.",
+     "Vérifie le COD pour les pronominaux."
+    ],
+    "answers": [
+     "non, sauf exceptions (rose, mauve…)",
+     "roses",
+     "le COD est après le verbe",
+     "téléphoné",
+     "oui"
+    ]
+   }
+  }
+ }
+}

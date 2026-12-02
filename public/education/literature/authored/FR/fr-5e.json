@@ -1,0 +1,896 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "f8a01e97e1375f65bdfb83e8d48baefa0cd2e987f4bd2df1e176493846f9b54d",
+ "source": "https://www.education.gouv.fr/les-programmes-du-college-470408",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 4, nouveau programme en vigueur en 5e à la rentrée 2026 (arrêté du 18 février 2026) : héros et héroïsmes, voyage et aventure, vivre en société, imaginer des univers, étude de la langue",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Héros et héroïsmes : le Moyen Âge",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05",
+    "eu-year-fr-lower-5e-l06"
+   ]
+  },
+  {
+   "title": "Voyages, aventures et autres mondes",
+   "keys": [
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08",
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11",
+    "eu-year-fr-lower-5e-l12"
+   ]
+  },
+  {
+   "title": "Écrire et s’exprimer",
+   "keys": [
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16",
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18"
+   ]
+  },
+  {
+   "title": "Étude de la langue",
+   "keys": [
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20",
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "Le chevalier dans la littérature médiévale",
+    "theory": "Au Moyen Âge (Ve–XVe siècle), la littérature célèbre le chevalier : courageux, loyal envers son seigneur, protecteur des faibles et fidèle à sa dame. Ces valeurs forment l’idéal chevaleresque et la courtoisie.",
+    "sample": "Lancelot traverse le Pont de l’Épée, une lame tranchante, pour délivrer la reine Guenièvre.",
+    "worked": "L’épreuve montre son courage et son amour : il accepte de se blesser pour sa dame. C’est l’idéal du chevalier courtois.",
+    "exercises": [
+     "Cite trois valeurs du chevalier.",
+     "Raconte l’épreuve du Pont de l’Épée.",
+     "Qu’est-ce que la courtoisie ?",
+     "Compare un chevalier et un héros moderne.",
+     "Dessine les armes d’un chevalier."
+    ],
+    "test": [
+     "Quand se situe le Moyen Âge ?",
+     "Quelle épreuve affronte Lancelot ?",
+     "Qui veut-il délivrer ?",
+     "À qui le chevalier est-il loyal ?",
+     "Qu’est-ce que l’idéal chevaleresque ?"
+    ],
+    "steps": [
+     "D’abord : Repère le héros.",
+     "Ensuite : Repère l’épreuve.",
+     "Dis quelles valeurs elle montre."
+    ],
+    "answers": [
+     "du Ve au XVe siècle",
+     "le Pont de l’Épée",
+     "la reine Guenièvre",
+     "à son seigneur",
+     "l’ensemble des valeurs du chevalier"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "Chrétien de Troyes et les romans de la Table ronde",
+    "theory": "Chrétien de Troyes, au XIIe siècle, écrit des romans en vers autour du roi Arthur et des chevaliers de la Table ronde : « Yvain ou le Chevalier au lion », « Perceval ou le Conte du Graal ». Le héros part en quête et se transforme.",
+    "sample": "Yvain sauve un lion attaqué par un serpent ; le lion devient son fidèle compagnon.",
+    "worked": "L’épisode montre la générosité d’Yvain. Le lion, symbole de force et de fidélité, accompagne la transformation du héros.",
+    "exercises": [
+     "Qui est le roi de la Table ronde ?",
+     "Raconte la rencontre d’Yvain et du lion.",
+     "Qu’est-ce que le Graal ?",
+     "Pourquoi la table est-elle ronde ?",
+     "Cite deux chevaliers de la Table ronde."
+    ],
+    "test": [
+     "Quand vécut Chrétien de Troyes ?",
+     "Comment s’appelle le chevalier au lion ?",
+     "Que symbolise le lion ?",
+     "Qu’est-ce qu’une quête ?",
+     "Ses romans sont-ils en vers ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’œuvre.",
+     "Ensuite : Repère la quête.",
+     "Explique ce que l’épisode révèle du héros."
+    ],
+    "answers": [
+     "au XIIe siècle",
+     "Yvain",
+     "la force et la fidélité",
+     "une recherche longue et difficile",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "La chanson de geste",
+    "theory": "La chanson de geste est un long poème épique du Moyen Âge qui célèbre les exploits guerriers. « La Chanson de Roland » raconte la mort héroïque de Roland à Roncevaux. Elle était chantée par des jongleurs.",
+    "sample": "Roland refuse de sonner du cor pour appeler Charlemagne, par fierté, puis le sonne quand il est trop tard.",
+    "worked": "Le héros est courageux mais orgueilleux. Sa mort est à la fois glorieuse et tragique.",
+    "exercises": [
+     "Raconte la bataille de Roncevaux.",
+     "Pourquoi Roland refuse-t-il de sonner du cor ?",
+     "Qu’est-ce qu’un jongleur ?",
+     "Relève une exagération dans un extrait épique.",
+     "Compare Roland et Ulysse."
+    ],
+    "test": [
+     "Qu’est-ce qu’une chanson de geste ?",
+     "Où meurt Roland ?",
+     "Qui est l’empereur de Roland ?",
+     "Quel défaut a Roland ?",
+     "Qui chantait les chansons de geste ?"
+    ],
+    "steps": [
+     "Repère le héros guerrier.",
+     "Relève les exploits.",
+     "Repère les exagérations.",
+     "Dis ce qu’elles montrent."
+    ],
+    "answers": [
+     "un long poème épique célébrant des exploits",
+     "à Roncevaux",
+     "Charlemagne",
+     "l’orgueil",
+     "les jongleurs"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "Le registre épique",
+    "theory": "Le registre épique grandit les héros et leurs exploits. Il utilise l’hyperbole (exagération), les énumérations, les comparaisons glorieuses et le vocabulaire du combat. Il suscite l’admiration du lecteur.",
+    "sample": "« Il frappe cent coups et mille, et la lame en est toute rouge. »",
+    "worked": "« cent coups et mille » est une hyperbole. Le vocabulaire du combat (frappe, lame) grandit le héros.",
+    "exercises": [
+     "Relève deux hyperboles.",
+     "Écris une phrase épique sur un sportif.",
+     "Trouve une énumération dans un texte.",
+     "Quel sentiment crée le registre épique ?",
+     "Transforme une phrase banale en phrase épique."
+    ],
+    "test": [
+     "Qu’est-ce qu’une hyperbole ?",
+     "Quel est le but du registre épique ?",
+     "Relève l’hyperbole de l’exemple.",
+     "Quel vocabulaire domine ?",
+     "Cite un procédé épique."
+    ],
+    "steps": [
+     "Repère les exagérations.",
+     "Repère le vocabulaire du combat.",
+     "Dis l’effet produit."
+    ],
+    "answers": [
+     "une exagération",
+     "susciter l’admiration",
+     "« cent coups et mille »",
+     "le vocabulaire du combat",
+     "l’énumération"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "Les héros d’aujourd’hui",
+    "theory": "L’héroïsme existe aussi aujourd’hui : héros de bandes dessinées, de films, ou personnes réelles qui agissent avec courage. Un héros n’est pas forcément parfait : on parle d’anti-héros quand il a des faiblesses ou des défauts.",
+    "sample": "Un pompier sauve une famille d’un incendie ; un personnage de BD maladroit sauve la ville par hasard.",
+    "worked": "Le pompier est un héros réel et courageux ; le personnage maladroit est un anti-héros qui fait rire.",
+    "exercises": [
+     "Cite un héros de BD ou de film.",
+     "Trouve un anti-héros dans un livre ou un film.",
+     "Présente une personne réelle courageuse.",
+     "Compare un chevalier et un super-héros.",
+     "Écris un portrait de héros ordinaire."
+    ],
+    "test": [
+     "Un héros doit-il être parfait ?",
+     "Qu’est-ce qu’un anti-héros ?",
+     "Le pompier est-il un héros réel ?",
+     "Cite une qualité héroïque.",
+     "Quel personnage de l’exemple fait rire ?"
+    ],
+    "steps": [
+     "D’abord : Choisis un héros.",
+     "Ensuite : Liste ses qualités.",
+     "Cherche ses faiblesses.",
+     "Dis s’il est héros ou anti-héros."
+    ],
+    "answers": [
+     "non",
+     "un héros avec des faiblesses ou des défauts",
+     "oui",
+     "le courage",
+     "le personnage maladroit"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Lire une œuvre intégrale médiévale",
+    "theory": "Lire une œuvre intégrale, c’est lire un livre en entier, souvent dans une adaptation pour la jeunesse. On fait un carnet de lecture : résumé des épisodes, personnages, citations et réactions personnelles.",
+    "sample": "Carnet : « Épisode 3 : Perceval arrive au château du Roi Pêcheur et voit passer le Graal sans poser de question. »",
+    "worked": "Le résumé est court et précis. On peut ajouter une question : pourquoi Perceval se tait-il ?",
+    "exercises": [
+     "Résume un épisode en trois phrases.",
+     "Dresse la liste des personnages.",
+     "Recopie une citation importante.",
+     "Note une réaction personnelle.",
+     "Présente l’œuvre en cinq phrases."
+    ],
+    "test": [
+     "Qu’est-ce qu’une œuvre intégrale ?",
+     "Que contient un carnet de lecture ?",
+     "Que voit passer Perceval ?",
+     "Pourquoi noter des citations ?",
+     "Qu’est-ce qu’une adaptation ?"
+    ],
+    "steps": [
+     "D’abord : Lis un épisode.",
+     "Ensuite : Résume-le.",
+     "Note personnages et citations.",
+     "Pour finir : Écris ta réaction."
+    ],
+    "answers": [
+     "un livre lu en entier",
+     "résumés, personnages, citations, réactions",
+     "le Graal",
+     "pour justifier ses analyses",
+     "une version réécrite pour un public"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "Le récit de voyage",
+    "theory": "Le récit de voyage raconte un voyage réel ou imaginaire. Il décrit des lieux, des peuples et des coutumes inconnus. Au XIIIe siècle, Marco Polo raconte son voyage en Chine dans « Le Devisement du monde ».",
+    "sample": "Marco Polo décrit des pierres noires qui brûlent comme du bois : le charbon.",
+    "worked": "Il découvre une chose inconnue en Europe et la décrit avec des comparaisons pour la faire comprendre au lecteur.",
+    "exercises": [
+     "Qui est Marco Polo ?",
+     "Relève une comparaison dans un récit de voyage.",
+     "Écris la description d’un lieu découvert en voyage.",
+     "Différence entre voyage réel et imaginaire ?",
+     "Trace l’itinéraire de Marco Polo."
+    ],
+    "test": [
+     "Que raconte un récit de voyage ?",
+     "Quel pays visite Marco Polo ?",
+     "Quelle « pierre noire » décrit-il ?",
+     "Pourquoi utiliser des comparaisons ?",
+     "Comment s’appelle son livre ?"
+    ],
+    "steps": [
+     "D’abord : Repère le voyageur.",
+     "Relève les découvertes.",
+     "Analyse les descriptions."
+    ],
+    "answers": [
+     "un voyage réel ou imaginaire",
+     "la Chine",
+     "le charbon",
+     "pour faire comprendre l’inconnu",
+     "« Le Devisement du monde »"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "Le roman d’aventures et les mondes imaginaires",
+    "theory": "Certains romans inventent des mondes : îles mystérieuses, planètes, royaumes merveilleux. Jules Verne imagine des voyages extraordinaires au centre de la Terre ou sous les mers. La science-fiction et la fantasy prolongent cette tradition.",
+    "sample": "Dans « Voyage au centre de la Terre », le professeur Lidenbrock descend par un volcan d’Islande.",
+    "worked": "Le roman mêle science et imagination : le voyage est extraordinaire mais présenté de façon vraisemblable.",
+    "exercises": [
+     "Cite deux romans de Jules Verne.",
+     "Qu’est-ce que la science-fiction ?",
+     "Décris un monde imaginaire.",
+     "Différence entre fantasy et science-fiction ?",
+     "Invente un voyage extraordinaire."
+    ],
+    "test": [
+     "Par où descend Lidenbrock ?",
+     "Que mêle Jules Verne ?",
+     "Qu’est-ce qu’un monde imaginaire ?",
+     "Cite un genre qui invente des mondes.",
+     "Le récit est-il vraisemblable ?"
+    ],
+    "steps": [
+     "Repère le monde inventé.",
+     "Relève les détails vraisemblables.",
+     "Dis ce qui est extraordinaire."
+    ],
+    "answers": [
+     "un volcan d’Islande",
+     "science et imagination",
+     "un monde inventé",
+     "la science-fiction",
+     "oui, il est présenté de façon vraisemblable"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "Le dialogue argumentatif",
+    "theory": "Dans un dialogue, les personnages peuvent défendre des points de vue opposés. Chacun avance des arguments et répond à l’autre. On repère la thèse de chacun et les connecteurs logiques (mais, pourtant, car, donc).",
+    "sample": "— Il faut partir ! dit le capitaine. — Pourtant la tempête approche, répond le marin.",
+    "worked": "Le capitaine défend le départ ; le marin s’y oppose avec un argument introduit par « pourtant ».",
+    "exercises": [
+     "Repère la thèse de chaque personnage.",
+     "Relève les connecteurs logiques.",
+     "Écris un dialogue où deux amis débattent.",
+     "Ajoute un argument pour chaque personnage.",
+     "Joue le dialogue à deux."
+    ],
+    "test": [
+     "Qu’est-ce qu’une thèse ?",
+     "Que défend le capitaine ?",
+     "Quel connecteur introduit l’objection ?",
+     "Cite deux connecteurs logiques.",
+     "Que fait chaque personnage ?"
+    ],
+    "steps": [
+     "Repère les points de vue.",
+     "Relève les arguments.",
+     "Repère les connecteurs."
+    ],
+    "answers": [
+     "l’idée défendue",
+     "le départ",
+     "pourtant",
+     "mais, car",
+     "il avance des arguments"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "La comédie de Molière",
+    "theory": "Molière (XVIIe siècle) écrit des comédies pour faire rire et corriger les défauts humains. Il utilise le comique de mots, de gestes, de situation, de caractère et de répétition. « Le Médecin malgré lui » et « Les Fourberies de Scapin » en sont des exemples.",
+    "sample": "Scapin enferme Géronte dans un sac et le bat en faisant croire à une attaque.",
+    "worked": "C’est un comique de gestes et de situation : le valet trompe et bat son maître, ce qui renverse l’ordre social et fait rire.",
+    "exercises": [
+     "Cite deux comédies de Molière.",
+     "Donne un exemple de comique de mots.",
+     "Explique la scène du sac.",
+     "Quel défaut Molière critique-t-il chez Harpagon ?",
+     "Joue une courte scène comique."
+    ],
+    "test": [
+     "Quand a vécu Molière ?",
+     "Quel est le but de la comédie ?",
+     "Cite trois types de comique.",
+     "Qui bat Géronte ?",
+     "Quel comique dans la scène du sac ?"
+    ],
+    "steps": [
+     "Repère ce qui fait rire.",
+     "Ensuite : Classe le comique.",
+     "Dis quel défaut est critiqué."
+    ],
+    "answers": [
+     "au XVIIe siècle",
+     "faire rire et corriger les défauts",
+     "mots, gestes, situation",
+     "Scapin",
+     "gestes et situation"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "Vivre en société : la famille et l’amitié",
+    "theory": "La littérature montre les relations entre les personnes : famille, amis, voisins. Elle explore les conflits, la solidarité, la jalousie et la réconciliation. Lire ces récits aide à réfléchir à nos propres relations.",
+    "sample": "Dans un roman, deux amis se disputent pour une trahison puis se réconcilient après une épreuve commune.",
+    "worked": "Le conflit montre la fragilité de l’amitié ; l’épreuve partagée permet la réconciliation.",
+    "exercises": [
+     "Cite un livre qui parle d’amitié.",
+     "Raconte un conflit entre personnages.",
+     "Comment se réconcilient-ils ?",
+     "Écris une lettre d’excuse d’un personnage.",
+     "Débats : peut-on tout pardonner à un ami ?"
+    ],
+    "test": [
+     "Quelles relations la littérature explore-t-elle ?",
+     "Pourquoi les amis se disputent-ils dans l’exemple ?",
+     "Qu’est-ce qui les réconcilie ?",
+     "À quoi sert la lecture de ces récits ?",
+     "Cite un sentiment exploré."
+    ],
+    "steps": [
+     "D’abord : Repère la relation.",
+     "Ensuite : Repère le conflit.",
+     "Analyse son évolution."
+    ],
+    "answers": [
+     "famille, amitié, voisinage",
+     "une trahison",
+     "une épreuve commune",
+     "à réfléchir à nos relations",
+     "la jalousie"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "L’être humain et la nature",
+    "theory": "Des textes interrogent la relation entre l’homme et la nature : admiration des paysages, peur des forces naturelles, exploitation et protection de l’environnement. Poèmes, récits et textes d’idées en débattent.",
+    "sample": "Un poème célèbre la beauté d’une forêt ; un article dénonce la déforestation.",
+    "worked": "Le poème exprime l’admiration (registre lyrique) ; l’article argumente pour protéger la nature.",
+    "exercises": [
+     "Relève les mots de l’admiration dans un poème.",
+     "Résume un article sur l’environnement.",
+     "Écris un poème sur un paysage.",
+     "Donne deux arguments pour protéger la nature.",
+     "Compare un poème et un article."
+    ],
+    "test": [
+     "Quelles relations homme-nature les textes montrent-ils ?",
+     "Que fait le poème de l’exemple ?",
+     "Que dénonce l’article ?",
+     "Qu’est-ce que le registre lyrique ?",
+     "Quel texte argumente ?"
+    ],
+    "steps": [
+     "D’abord : Lis le texte.",
+     "Repère l’attitude envers la nature.",
+     "Pour finir : Dis son but."
+    ],
+    "answers": [
+     "admiration, peur, exploitation, protection",
+     "il célèbre la forêt",
+     "la déforestation",
+     "l’expression des sentiments",
+     "l’article"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "Écrire un récit de chevalerie",
+    "theory": "On peut écrire un épisode de chevalerie : un chevalier part en quête, rencontre un adversaire ou un enchantement, montre ses valeurs et revient transformé. On emploie le passé simple et l’imparfait, et le vocabulaire médiéval.",
+    "sample": "Sire Gauvain entre dans une forêt enchantée où une voix le défie de retrouver une bague perdue.",
+    "worked": "Le cadre (forêt enchantée), l’épreuve (la bague) et le héros (Gauvain) annoncent un récit de quête.",
+    "exercises": [
+     "Choisis un chevalier et sa quête.",
+     "Décris un lieu enchanté.",
+     "Raconte le combat ou l’épreuve.",
+     "Utilise cinq mots du vocabulaire médiéval.",
+     "Écris le retour du héros."
+    ],
+    "test": [
+     "Que fait un chevalier en quête ?",
+     "Quels temps utilise-t-on ?",
+     "Cite trois mots médiévaux.",
+     "Quelle épreuve affronte Gauvain ?",
+     "Le héros change-t-il ?"
+    ],
+    "steps": [
+     "Choisis le héros et la quête.",
+     "Ensuite : Décris le cadre.",
+     "Ensuite : Raconte l’épreuve.",
+     "Pour finir : Écris la fin."
+    ],
+    "answers": [
+     "il cherche un objet ou accomplit une mission",
+     "passé simple et imparfait",
+     "heaume, destrier, écu",
+     "retrouver une bague",
+     "oui, il revient transformé"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "Écrire une description",
+    "theory": "Une description fait voir un lieu, un objet ou un personnage. On l’organise (de haut en bas, du général au détail), on utilise des expansions du nom (adjectifs, compléments du nom, propositions relatives) et des images.",
+    "sample": "« Le château, perché sur un rocher noir, dressait ses tours qui semblaient toucher les nuages. »",
+    "worked": "« perché sur un rocher noir » et « qui semblaient toucher les nuages » sont des expansions qui précisent et grandissent le château.",
+    "exercises": [
+     "Décris un château.",
+     "Ajoute une relative à un nom.",
+     "Organise une description du général au détail.",
+     "Utilise une comparaison.",
+     "Décris un personnage de conte."
+    ],
+    "test": [
+     "Que fait une description ?",
+     "Cite trois expansions du nom.",
+     "Relève la relative de l’exemple.",
+     "Comment organiser une description ?",
+     "Quel effet ont les images ?"
+    ],
+    "steps": [
+     "D’abord : Choisis l’ordre.",
+     "Ensuite : Note les détails.",
+     "Ajoute des expansions.",
+     "Pour finir : Ajoute une image."
+    ],
+    "answers": [
+     "elle fait voir",
+     "adjectif, complément du nom, relative",
+     "qui semblaient toucher les nuages",
+     "du général au détail",
+     "elles rendent la description vivante"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "Argumenter à l’oral",
+    "theory": "Argumenter, c’est défendre une opinion avec des arguments et des exemples. À l’oral, on s’exprime clairement, on écoute les autres, on reformule et on répond à leurs objections avec respect.",
+    "sample": "Question : « Faut-il interdire les téléphones au collège ? » Réponse : « Oui, car ils distraient ; par exemple… »",
+    "worked": "L’élève donne son opinion, un argument introduit par « car » et un exemple. Un autre peut répondre par une objection.",
+    "exercises": [
+     "Prépare deux arguments sur un sujet.",
+     "Ajoute un exemple à chaque argument.",
+     "Reformule l’avis d’un camarade.",
+     "Réponds à une objection.",
+     "Participe à un débat de dix minutes."
+    ],
+    "test": [
+     "Qu’est-ce qu’argumenter ?",
+     "Que fait-on quand un autre parle ?",
+     "Quel connecteur introduit l’argument dans l’exemple ?",
+     "Qu’est-ce qu’une objection ?",
+     "Comment répondre à une objection ?"
+    ],
+    "steps": [
+     "D’abord : Donne ton opinion.",
+     "Ensuite : Avance un argument.",
+     "Illustre par un exemple.",
+     "Réponds aux objections."
+    ],
+    "answers": [
+     "défendre une opinion avec des arguments",
+     "on écoute",
+     "car",
+     "un argument contraire",
+     "avec respect et des arguments"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Le résumé de texte",
+    "theory": "Résumer, c’est réduire un texte en gardant l’essentiel, dans l’ordre, avec ses propres mots. On supprime les détails, les exemples et les dialogues. Un bon résumé est court et fidèle.",
+    "sample": "Texte de dix lignes sur la quête d’Yvain → « Yvain sauve un lion qui devient son compagnon et l’aide dans ses combats. »",
+    "worked": "Le résumé garde l’action principale et supprime les détails de la scène.",
+    "exercises": [
+     "Résume un chapitre en cinq lignes.",
+     "Supprime les détails d’un paragraphe.",
+     "Résume un dialogue en une phrase.",
+     "Vérifie que l’ordre est respecté.",
+     "Compare deux résumés."
+    ],
+    "test": [
+     "Que garde-t-on dans un résumé ?",
+     "Que supprime-t-on ?",
+     "Doit-on recopier des phrases du texte ?",
+     "Un résumé donne-t-il un avis ?",
+     "Comment doit être un bon résumé ?"
+    ],
+    "steps": [
+     "D’abord : Lis le texte.",
+     "Souligne l’essentiel.",
+     "Supprime les détails.",
+     "Réécris avec tes mots."
+    ],
+    "answers": [
+     "l’essentiel",
+     "les détails, exemples et dialogues",
+     "non, on utilise ses mots",
+     "non",
+     "court et fidèle"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "Lire et dire un poème lyrique",
+    "theory": "Le registre lyrique exprime les sentiments personnels : amour, joie, tristesse, nostalgie. On le reconnaît à la première personne, au vocabulaire des émotions, aux exclamations et à la musicalité.",
+    "sample": "« Mignonne, allons voir si la rose… » (Ronsard).",
+    "worked": "Le poète s’adresse à une jeune fille et l’invite à profiter de la jeunesse, fragile comme la rose : c’est un poème lyrique.",
+    "exercises": [
+     "Relève les marques de la première personne.",
+     "Relève le vocabulaire des sentiments.",
+     "Explique la comparaison avec la rose.",
+     "Récite une strophe avec expression.",
+     "Écris quatre vers lyriques."
+    ],
+    "test": [
+     "Qu’exprime le registre lyrique ?",
+     "Qui a écrit « Mignonne, allons voir si la rose » ?",
+     "Que symbolise la rose ?",
+     "Cite une marque du lyrisme.",
+     "À qui s’adresse le poète ?"
+    ],
+    "steps": [
+     "D’abord : Lis le poème.",
+     "Repère les marques du lyrisme.",
+     "Explique les images.",
+     "Dis-le avec expression."
+    ],
+    "answers": [
+     "les sentiments personnels",
+     "Ronsard",
+     "la jeunesse fragile",
+     "la première personne",
+     "à une jeune fille"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "Écrire une scène de comédie",
+    "theory": "Pour écrire une scène comique, on crée un quiproquo (malentendu), un personnage ridicule ou une situation absurde. On utilise répliques courtes, didascalies et comique de mots ou de gestes.",
+    "sample": "Quiproquo : un valet croit que son maître parle de son chien alors qu’il parle de sa fiancée.",
+    "worked": "Le malentendu crée des répliques drôles jusqu’à ce que la vérité éclate.",
+    "exercises": [
+     "Invente un quiproquo.",
+     "Écris six répliques comiques.",
+     "Ajoute des didascalies de gestes.",
+     "Joue ta scène.",
+     "Explique le type de comique utilisé."
+    ],
+    "test": [
+     "Qu’est-ce qu’un quiproquo ?",
+     "Comment rendre une scène comique ?",
+     "Quel est le malentendu dans l’exemple ?",
+     "À quoi servent les didascalies ?",
+     "Cite un type de comique."
+    ],
+    "steps": [
+     "Invente la situation.",
+     "Écris les répliques.",
+     "Ajoute les didascalies.",
+     "Pour finir : Joue et améliore."
+    ],
+    "answers": [
+     "un malentendu",
+     "avec un quiproquo, un personnage ridicule ou une situation absurde",
+     "le valet confond chien et fiancée",
+     "à indiquer le jeu",
+     "le comique de mots"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "Les propositions subordonnées",
+    "theory": "Une proposition subordonnée dépend d’une proposition principale. La subordonnée relative complète un nom (qui, que, dont, où) ; la conjonctive complète souvent un verbe (que) ; la circonstancielle exprime le temps, la cause, le but (quand, parce que, pour que).",
+    "sample": "« Je sais que le chevalier reviendra quand la guerre sera finie. »",
+    "worked": "« que le chevalier reviendra » est une conjonctive (COD de « sais ») ; « quand la guerre sera finie » est une circonstancielle de temps.",
+    "exercises": [
+     "Souligne la principale.",
+     "Repère une relative et son antécédent.",
+     "Ajoute une subordonnée de cause.",
+     "Transforme deux phrases en une phrase avec subordonnée.",
+     "Classe trois subordonnées."
+    ],
+    "test": [
+     "De quoi dépend une subordonnée ?",
+     "Quel mot introduit une relative ?",
+     "Type de « quand la guerre sera finie » ?",
+     "Fonction de « que le chevalier reviendra » ?",
+     "Cite un subordonnant de cause."
+    ],
+    "steps": [
+     "Repère les verbes conjugués.",
+     "Délimite les propositions.",
+     "Trouve le mot subordonnant.",
+     "Donne le type de subordonnée."
+    ],
+    "answers": [
+     "de la proposition principale",
+     "un pronom relatif",
+     "circonstancielle de temps",
+     "COD du verbe « sais »",
+     "parce que"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "Les valeurs des temps du récit",
+    "theory": "Dans un récit au passé, le passé simple exprime les actions de premier plan (brèves, successives) ; l’imparfait les actions d’arrière-plan (description, habitude, durée). Le présent peut être de narration (rendre l’action vivante) ou de vérité générale.",
+    "sample": "« Chaque matin, le chevalier s’entraînait. Un jour, un messager arriva. »",
+    "worked": "« s’entraînait » : habitude (imparfait). « arriva » : action de premier plan (passé simple).",
+    "exercises": [
+     "Classe les verbes d’un récit en premier plan et arrière-plan.",
+     "Explique la valeur d’un présent de vérité générale.",
+     "Récris un passage au présent de narration.",
+     "Écris un paragraphe alternant les deux temps.",
+     "Justifie le temps de trois verbes."
+    ],
+    "test": [
+     "Valeur du passé simple ?",
+     "Valeur de l’imparfait ?",
+     "Valeur de « s’entraînait » ?",
+     "Qu’est-ce qu’un présent de vérité générale ?",
+     "Temps de « arriva » ?"
+    ],
+    "steps": [
+     "D’abord : Repère les verbes.",
+     "Identifie leur temps.",
+     "Explique leur valeur."
+    ],
+    "answers": [
+     "actions de premier plan",
+     "arrière-plan : description, habitude, durée",
+     "une habitude",
+     "un présent qui énonce une vérité toujours valable",
+     "passé simple"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Le subjonctif présent",
+    "theory": "Le subjonctif présente une action comme envisagée, souhaitée ou nécessaire. On l’emploie après « il faut que », « je veux que », « pour que ». Terminaisons : -e, -es, -e, -ions, -iez, -ent. Être : que je sois ; avoir : que j’aie ; faire : que je fasse.",
+    "sample": "« Il faut que le roi soit prévenu avant que l’ennemi n’arrive. »",
+    "worked": "« soit » (subjonctif de être) après « il faut que » ; « arrive » (subjonctif) après « avant que ».",
+    "exercises": [
+     "Conjugue « chanter » au subjonctif présent.",
+     "Conjugue « être » au subjonctif présent.",
+     "Complète : Il faut que tu (faire) tes devoirs.",
+     "Complète : Je veux qu’ils (venir).",
+     "Écris trois phrases avec « il faut que »."
+    ],
+    "test": [
+     "Que présente le subjonctif ?",
+     "Après quelles expressions l’emploie-t-on ?",
+     "Subjonctif de « avoir » avec « je » ?",
+     "Subjonctif de « aller » avec « nous » ?",
+     "Mode de « soit » dans l’exemple ?"
+    ],
+    "steps": [
+     "Repère l’expression qui demande le subjonctif.",
+     "Ensuite : Trouve le radical.",
+     "Ajoute la terminaison."
+    ],
+    "answers": [
+     "une action envisagée, souhaitée ou nécessaire",
+     "« il faut que », « je veux que »",
+     "que j’aie",
+     "que nous allions",
+     "subjonctif"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Les compléments d’objet et les pronoms",
+    "theory": "Le COD et le COI peuvent être remplacés par des pronoms : le, la, les, l’ (COD) ; lui, leur, en, y (COI). Le pronom se place avant le verbe conjugué. Le COS (complément d’objet second) accompagne un COD : « donner quelque chose à quelqu’un ».",
+    "sample": "« Le roi donne une épée au chevalier. » → « Le roi la lui donne. »",
+    "worked": "« une épée » (COD) devient « la » ; « au chevalier » (COS) devient « lui ». Les deux pronoms se placent avant le verbe.",
+    "exercises": [
+     "Remplace le COD : Je lis le livre.",
+     "Remplace le COI : Il parle à ses amis.",
+     "Remplace COD et COS : Elle envoie une lettre à sa mère.",
+     "Trouve le COS : Il offre des fleurs à Marie.",
+     "Utilise « en » et « y » dans deux phrases."
+    ],
+    "test": [
+     "Cite des pronoms COD.",
+     "Cite des pronoms COI.",
+     "Remplace « au chevalier » par un pronom.",
+     "Où se place le pronom ?",
+     "Qu’est-ce qu’un COS ?"
+    ],
+    "steps": [
+     "Trouve le COD ou le COI.",
+     "Ensuite : Choisis le pronom.",
+     "Place-le avant le verbe."
+    ],
+    "answers": [
+     "le, la, les",
+     "lui, leur",
+     "lui",
+     "avant le verbe conjugué",
+     "un complément d’objet second qui accompagne un COD"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Le vocabulaire de la chevalerie et ses étymologies",
+    "theory": "Le vocabulaire médiéval vient souvent du latin ou du francique : « chevalier » (de « caballus », cheval), « adouber » (armer chevalier), « heaume » (casque), « destrier » (cheval de combat), « suzerain » (seigneur). Certains mots ont changé de sens.",
+    "sample": "« L’écuyer fut adoubé par son suzerain. »",
+    "worked": "« écuyer » (jeune noble au service d’un chevalier), « adoubé » (armé chevalier), « suzerain » (seigneur dont on dépend).",
+    "exercises": [
+     "Explique « adouber ».",
+     "D’où vient le mot « chevalier » ?",
+     "Qu’est-ce qu’un destrier ?",
+     "Explique « suzerain » et « vassal ».",
+     "Écris une phrase avec trois mots médiévaux."
+    ],
+    "test": [
+     "Que signifie « adouber » ?",
+     "Qu’est-ce qu’un heaume ?",
+     "D’où vient « chevalier » ?",
+     "Qu’est-ce qu’un écuyer ?",
+     "Qu’est-ce qu’un suzerain ?"
+    ],
+    "steps": [
+     "D’abord : Repère le mot.",
+     "Cherche son origine.",
+     "Pour finir : Explique son sens."
+    ],
+    "answers": [
+     "armer chevalier",
+     "un casque",
+     "du latin « caballus »",
+     "un jeune noble au service d’un chevalier",
+     "un seigneur dont on dépend"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "L’orthographe des participes passés",
+    "theory": "Le participe passé s’accorde avec le sujet quand il est employé avec être, et avec le COD placé avant le verbe quand il est employé avec avoir. Il ne s’accorde pas si le COD est après le verbe.",
+    "sample": "« La lettre que le roi a écrite est arrivée. »",
+    "worked": "« écrite » s’accorde avec le COD « que » (= la lettre) placé avant ; « arrivée » s’accorde avec le sujet « La lettre » (être).",
+    "exercises": [
+     "Accorde : Les épées qu’il a (forger).",
+     "Accorde : Elle a (forger) une épée.",
+     "Accorde : Les chevaliers sont (partir).",
+     "Corrige : Les batailles qu’ils ont mené.",
+     "Écris deux phrases avec COD avant le verbe."
+    ],
+    "test": [
+     "Avec être, avec quoi s’accorde le participe ?",
+     "Avec avoir, quand s’accorde-t-il ?",
+     "Pourquoi « écrite » est-il accordé ?",
+     "Accorde : La chanson qu’il a (chanter).",
+     "S’accorde-t-il si le COD est après ?"
+    ],
+    "steps": [
+     "Trouve l’auxiliaire.",
+     "Avec être : accorde avec le sujet.",
+     "Avec avoir : cherche le COD et sa place."
+    ],
+    "answers": [
+     "avec le sujet",
+     "avec le COD placé avant",
+     "le COD « que » placé avant est féminin",
+     "chantée",
+     "non"
+    ]
+   }
+  }
+ }
+}

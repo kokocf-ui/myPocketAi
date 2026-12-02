@@ -3,362 +3,889 @@
  "country": "FR",
  "stage": "lower",
  "grade": "3e",
+ "version": "9c89ee0fe1f046a89aa6047486671302edd779f20aafad0befe9762d3518ac77",
+ "source": "https://www.education.gouv.fr/les-programmes-du-college-470408",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 4 (BO spécial n° 11 du 26 novembre 2015, en vigueur en 3e jusqu’en 2027-2028) : se raconter, se représenter ; dénoncer les travers de la société ; visions poétiques du monde ; agir dans la cité : individu et pouvoir ; progrès et rêves scientifiques ; étude de la langue",
+ "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "fr",
- "source": "https://cache.media.education.gouv.fr/file/1/27/8/BO_MEN_1_874278.pdf",
- "sourceTitle": "Bulletin officiel n°1 du 4 janvier 2018 — DNB, épreuve écrite de français (programme de français de cycle 4)",
- "status": "original-independent-review-pending",
  "labels": [
-  "Testes originaux · France · préparation à l'examen",
-  "J'apprends",
+  "Activité originale · France · Français · 3e",
+  "Nous apprenons",
   "Exemple original",
   "Explication",
   "Exercices",
-  "Vérifie-toi",
-  "Exercices originaux, ni évaluation officielle ni texte d'un manuel. Lis-les avec un adulte si nécessaire.",
-  "Si tu n'as pas compris: avec tes mots, pas à pas",
-  "Réponses (vérifie après avoir terminé)"
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Se raconter, se représenter",
+   "keys": [
+    "eu-year-fr-lower-3e-l01",
+    "eu-year-fr-lower-3e-l02",
+    "eu-year-fr-lower-3e-l03",
+    "eu-year-fr-lower-3e-l04",
+    "eu-year-fr-lower-3e-l05",
+    "eu-year-fr-lower-3e-l06"
+   ]
+  },
+  {
+   "title": "Dénoncer les travers de la société",
+   "keys": [
+    "eu-year-fr-lower-3e-l07",
+    "eu-year-fr-lower-3e-l08",
+    "eu-year-fr-lower-3e-l09",
+    "eu-year-fr-lower-3e-l10",
+    "eu-year-fr-lower-3e-l11",
+    "eu-year-fr-lower-3e-l12"
+   ]
+  },
+  {
+   "title": "Agir dans la cité et visions du monde",
+   "keys": [
+    "eu-year-fr-lower-3e-l13",
+    "eu-year-fr-lower-3e-l14",
+    "eu-year-fr-lower-3e-l15",
+    "eu-year-fr-lower-3e-l16",
+    "eu-year-fr-lower-3e-l17",
+    "eu-year-fr-lower-3e-l18"
+   ]
+  },
+  {
+   "title": "Étude de la langue",
+   "keys": [
+    "eu-year-fr-lower-3e-l19",
+    "eu-year-fr-lower-3e-l20",
+    "eu-year-fr-lower-3e-l21",
+    "eu-year-fr-lower-3e-l22",
+    "eu-year-fr-lower-3e-l23",
+    "eu-year-fr-lower-3e-l24"
+   ]
+  }
  ],
  "chapters": {
-  "eu-year-fr-lower-3e-parcurs": {
+  "eu-year-fr-lower-3e-l01": {
    "fr": {
-    "title": "Le parcours de l'épreuve de français du brevet",
-    "theory": "L'épreuve écrite de français du DNB dure trois heures et prend appui sur un corpus: un texte littéraire et éventuellement une image. Elle évalue « lire », « écrire », « comprendre le fonctionnement de la langue » et les « éléments de culture littéraire et artistique » du programme de cycle 4. Le travail suit toujours le même ordre: lecture complète, questions sur le texte, réécriture, dictée, puis rédaction avec dictionnaire.",
-    "sample": "Exemple de parcours: lecture du texte (10 minutes), questions de compréhension et d'analyse (30 minutes), grammaire et réécriture (25 minutes), dictée (10 minutes), rédaction au brouillon puis au propre (60 minutes), relecture finale (15 minutes).",
-    "worked": "Passo 1: lis le corpus entier. Passo 2: réponds aux questions en citant le texte. Passo 3: traite la langue (grammaire, réécriture, dictée). Passo 4: rédige au brouillon un plan. Passo 5: écris la rédaction et relis l'orthographe.",
+    "title": "L’autobiographie",
+    "theory": "L’autobiographie est le récit qu’une personne réelle fait de sa propre vie. L’auteur, le narrateur et le personnage principal sont la même personne. Philippe Lejeune parle de « pacte autobiographique » : l’auteur promet de dire la vérité.",
+    "sample": "« Je forme une entreprise qui n’eut jamais d’exemple… Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi. » (Rousseau, Les Confessions)",
+    "worked": "Rousseau annonce son projet et s’engage à la sincérité : c’est le pacte autobiographique.",
     "exercises": [
-     "Écris ton propre ordre de travail en cinq étapes pour l'épreuve de trois heures.",
-     "Explique pourquoi la relecture finale est indispensable avant de rendre la copie.",
-     "Liste trois compétences du programme de cycle 4 évaluées par l'épreuve.",
-     "Prépare une check-list de relecture (orthographe, ponctuation, accords, sens).",
-     "Explique à un camarade ce qu'évalue la partie grammaire et réécriture."
+     "Qu’est-ce que le pacte autobiographique ?",
+     "Relève les marques de la première personne.",
+     "Repère le projet de Rousseau.",
+     "Différence entre autobiographie et roman ?",
+     "Écris le pacte de ta propre autobiographie."
     ],
     "test": [
-     "Sur quoi l'épreuve écrite de français prend-elle appui?",
-     "Quelles compétences du cycle 4 l'épreuve évalue-t-elle?",
-     "Pourquoi le brouillon avant la rédaction?",
-     "Que comporte la partie maîtrise de la langue?",
-     "Quel temps consacrer à la relecture?"
+     "Qu’est-ce qu’une autobiographie ?",
+     "Qui sont auteur, narrateur et personnage ?",
+     "Qui a défini le pacte autobiographique ?",
+     "Que promet l’auteur ?",
+     "Qui a écrit « Les Confessions » ?"
     ],
     "steps": [
-     "Lis la théorie et l'exemple de parcours, puis répète les cinq étapes à voix haute.",
-     "Entraîne-toi avec un texte court: applique les étapes sans mesurer le temps.",
-     "Compare ton ordre de travail avec celui de la théorie et complète l'étape manquante."
+     "D’abord : Repère le « je ».",
+     "Vérifie l’identité auteur-narrateur-personnage.",
+     "Pour finir : Cherche le pacte."
     ],
     "answers": [
-     "Sur un corpus: un texte littéraire et éventuellement une image.",
-     "Lire, écrire, comprendre le fonctionnement de la langue, éléments de culture littéraire et artistique.",
-     "Il organise les idées et évite les répétitions avant la rédaction définitive.",
-     "Questions de grammaire, réécriture et dictée sur le texte du corpus.",
-     "Une quinzaine de minutes: corriger orthographe, accords et ponctuation."
+     "le récit de sa propre vie par une personne réelle",
+     "la même personne",
+     "Philippe Lejeune",
+     "de dire la vérité",
+     "Rousseau"
     ]
    }
   },
-  "eu-year-fr-lower-3e-intelegere": {
+  "eu-year-fr-lower-3e-l02": {
    "fr": {
-    "title": "Comprendre et expliquer un texte littéraire",
-    "theory": "La première partie de l'épreuve demande d'expliquer le texte: relever les informations explicites, déduire les implicites, identifier le thème et le genre. Chaque réponse s'appuie sur une citation courte ou une référence précise; l'explication montre comment le texte construit le sens, pas seulement ce qu'il dit.",
-    "sample": "Exemple: «La porte grinça comme une vieille barque.» Information explicite: la porte fait un bruit de craquement. Implicite et analyse: la comparaison avec la barque suggère un lieu vieux, une atmosphère inquiétante — l'explication relie la comparaison au sens de la scène.",
-    "worked": "Question: «Que révèle la comparaison au début du texte?» Réponse développée: la comparaison «comme une vieille barque» attribue à la porte un craquement lent et rugueux; elle installe une atmosphère vieillie et inquiétante et prépare l'entrée du personnage. La réponse cite, explique l'image et la relie au sens.",
+    "title": "Les souvenirs d’enfance",
+    "theory": "Beaucoup d’autobiographies racontent l’enfance : premiers souvenirs, famille, école, découvertes. Le narrateur adulte regarde l’enfant qu’il était : on distingue le « je » narrant (adulte, au présent) et le « je » narré (enfant, au passé).",
+    "sample": "« J’avais six ans. Aujourd’hui encore, je revois le tablier gris de ma mère. » (texte original)",
+    "worked": "« J’avais six ans » : je narré (passé). « Aujourd’hui encore, je revois » : je narrant (présent de l’écriture).",
     "exercises": [
-     "Relève trois informations explicites et deux implicites d'un texte court, avec justification.",
-     "Explique une comparaison d'un texte en la reliant à l'atmosphère de la scène.",
-     "Formule trois questions de compréhension sur un extrait et réponds en citant.",
-     "Identifie le genre et le thème d'un extrait en deux phrases.",
-     "Explique la différence entre résumer et expliquer avec un exemple."
+     "Distingue je narrant et je narré.",
+     "Relève les temps du souvenir.",
+     "Cite un souvenir d’enfance célèbre (Pagnol).",
+     "Écris un souvenir avec les deux « je ».",
+     "Explique le rôle de la mémoire."
     ],
     "test": [
-     "Comment justifier une réponse de compréhension?",
-     "Que faut-il montrer quand on explique un texte?",
-     "Comment distinguer informations explicites et implicites?",
-     "Que révèle une comparaison sur l'atmosphère?",
-     "Quelle est la différence entre thème et genre?"
+     "Qui est le je narrant ?",
+     "Qui est le je narré ?",
+     "Temps du je narrant ?",
+     "Qui a écrit « La Gloire de mon père » ?",
+     "Que décrit le souvenir de l’exemple ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: souligne la citation, l'explication et le lien au sens.",
-     "Prends un extrait simple: cherche d'abord les informations, puis l'image à expliquer.",
-     "Compare ta réponse à celle de l'exemple et complète le lien manquant au sens."
+     "D’abord : Repère les temps.",
+     "Distingue passé et présent de l’écriture.",
+     "Analyse le regard de l’adulte."
     ],
     "answers": [
-     "Par une citation courte ou une référence précise au texte.",
-     "Comment les mots et les images construisent le sens, pas seulement ce qui se passe.",
-     "En cherchant si l'information est écrite ou déduite d'indices.",
-     "Elle crée une image, une atmosphère et prépare la suite de la scène.",
-     "Le thème est le sujet traité; le genre est la forme du texte (roman, théâtre, poésie)."
+     "l’adulte qui écrit",
+     "l’enfant d’autrefois",
+     "le présent",
+     "Marcel Pagnol",
+     "le tablier gris de la mère"
     ]
    }
   },
-  "eu-year-fr-lower-3e-narativ": {
+  "eu-year-fr-lower-3e-l03": {
    "fr": {
-    "title": "Le récit: personnages, narration, temps du récit",
-    "theory": "Dans le texte narratif du corpus, tu identifies le point de vue (narrateur participant ou non), la situation initiale, l'élément perturbateur et les temps verbaux. Les questions portent souvent sur les pronoms et sur la valeur des temps: l'imparfait décrit ou donne l'arrière-plan, le passé simple raconte les actions qui font avancer l'histoire.",
-    "sample": "Exemple: «Il marchait depuis des heures. Soudain, une silhouette apparut.» «Marchait» à l'imparfait donne l'arrière-plan; «apparut» au passé simple marque l'action nouvelle. Le narrateur est externe: il dit «il» sans connaître les pensées.",
-    "worked": "Question: «Quel est le point de vue?» Réponse développée: le narrateur est externe, car il désigne le personnage par «il» et ne rapporte aucun de ses pensées; le lecteur voit la scène de l'extérieur, ce qui rend l'apparition surprenante. La réponse donne l'observation, la preuve pronomiale et l'effet produit.",
+    "title": "Pourquoi écrire sur soi ?",
+    "theory": "On écrit sur soi pour se comprendre, garder une trace, rendre hommage, témoigner ou se justifier. Les formes sont variées : autobiographie, mémoires, journal intime, autoportrait, roman autobiographique.",
+    "sample": "Anne Frank tient un journal pendant la Seconde Guerre mondiale, caché à Amsterdam.",
+    "worked": "Son journal témoigne de la persécution des Juifs et révèle aussi une adolescente qui réfléchit sur elle-même.",
     "exercises": [
-     "Identifie le point de vue d'un extrait et justifie par les pronoms.",
-     "Classe cinq verbes d'un récit: imparfait (arrière-plan) ou passé simple (action).",
-     "Rédige la suite d'un récit en respectant les temps du début.",
-     "Repère l'élément perturbateur d'un extrait et explique son rôle.",
-     "Réécris trois phrases en changeant le narrateur de externe à interne."
+     "Cite quatre raisons d’écrire sur soi.",
+     "Différence entre journal et autobiographie ?",
+     "Présente le journal d’Anne Frank.",
+     "Qu’est-ce que des mémoires ?",
+     "Écris une page de journal."
     ],
     "test": [
-     "Comment reconnaître un narrateur participant?",
-     "Quelle est la valeur de l'imparfait dans un récit?",
-     "Quelle est la valeur du passé simple?",
-     "À quoi sert l'élément perturbateur?",
-     "Comment le point de vue change-t-il la lecture?"
+     "Cite deux raisons d’écrire sur soi.",
+     "Où se cache Anne Frank ?",
+     "Que témoigne son journal ?",
+     "Qu’est-ce qu’un journal intime ?",
+     "Cite une forme d’écriture de soi."
     ],
     "steps": [
-     "Relis la théorie: recopie la règle des deux temps et applique-la aux verbes de l'exemple.",
-     "Choisis un extrait simple: marque les pronoms avant de conclure sur le point de vue.",
-     "Compare ta réponse avec l'exemple et corrige la preuve si elle manque."
+     "D’abord : Repère la forme.",
+     "Cherche la raison d’écrire.",
+     "Analyse ce que révèle le texte."
     ],
     "answers": [
-     "Il emploie «je» ou rapporte les pensées d'un personnage de l'intérieur.",
-     "L'imparfait donne l'arrière-plan, les descriptions et les habitudes.",
-     "Le passé simple rapporte les actions ponctuelles qui font avancer l'histoire.",
-     "Il rompt l'équilibre de la situation initiale et lance les péripéties.",
-     "Il détermine ce que le lecteur sait: la surprise, l'intimité ou la distance."
+     "se comprendre, témoigner",
+     "à Amsterdam",
+     "de la persécution des Juifs",
+     "un récit au jour le jour",
+     "l’autoportrait"
     ]
    }
   },
-  "eu-year-fr-lower-3e-poezie": {
+  "eu-year-fr-lower-3e-l04": {
    "fr": {
-    "title": "Le texte poétique au brevet",
-    "theory": "Quand le corpus comporte de la poésie, tu observes les vers et les strophes, les images et les figures (métaphore, comparaison, personnification, anaphore) et tu relies chaque observation à un effet sur le sens. La question demande souvent de «montrer comment» une image construit un sentiment.",
-    "sample": "Exemple: «Le vent pleure dans les branchages.» Personnification: le vent agit comme un être qui pleure; l'image donne au paysage une tristesse humaine et prépare un thème d'absence.",
-    "worked": "Question: «Montrez l'effet de la personnification.» Réponse développée: la personnification «le vent pleure» attribue au paysage une plainte humaine; elle transforme un bruit naturel en expression de tristesse et guide le lecteur vers le thème de la perte. La réponse nomme la figure, cite, explique et conclut sur l'effet.",
+    "title": "L’autoportrait en littérature et en peinture",
+    "theory": "L’autoportrait est une représentation de soi. En peinture (Rembrandt, Van Gogh, Frida Kahlo), l’artiste se montre et révèle sa personnalité. En littérature, on décrit son physique, son caractère et ses goûts, avec sincérité ou humour.",
+    "sample": "Van Gogh peint plusieurs autoportraits, dont un avec l’oreille bandée.",
+    "worked": "Le tableau montre la souffrance de l’artiste. Le regard et les couleurs révèlent son état intérieur.",
     "exercises": [
-     "Trouve deux figures dans un poème, nomme-les et explique leur effet.",
-     "Transforme une comparaison en métaphore et explique ce que change la forme.",
-     "Compte les syllabes de quatre vers et observe le rythme obtenu.",
-     "Explique l'effet d'une répétition (anaphore) au début de deux vers.",
-     "Réécris un vers en prose et compare l'effet des deux écritures."
+     "Décris un autoportrait peint.",
+     "Écris ton autoportrait en dix lignes.",
+     "Ajoute un trait d’humour.",
+     "Compare un autoportrait peint et écrit.",
+     "Que révèle un regard dans un tableau ?"
     ],
     "test": [
-     "Comment justifier une figure de style?",
-     "Quelle différence entre métaphore et comparaison?",
-     "À quoi sert une anaphore en poésie?",
-     "Qu'apporte le rythme au sens d'un vers?",
-     "Comment le poète fait-il entendre un sentiment?"
+     "Qu’est-ce qu’un autoportrait ?",
+     "Cite trois peintres d’autoportraits.",
+     "Que révèle l’autoportrait de Van Gogh ?",
+     "Que décrit un autoportrait écrit ?",
+     "Peut-on être drôle dans un autoportrait ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: sépare l'observation, la citation et l'effet sur le sens.",
-     "Prends un poème simple: cherche d'abord les images, puis nomme la figure.",
-     "Compare ta séquence de réponse à celle de l'exemple et complète le lien manquant."
+     "D’abord : Observe ou relis.",
+     "Repère physique et caractère.",
+     "Dis ce qui est révélé."
     ],
     "answers": [
-     "En nommant la figure, en citant le vers et en expliquant l'effet produit sur le sens.",
-     "La comparaison garde un outil (comme, tel); la métaphore identifie directement.",
-     "Elle crée un rythme, insiste sur une idée et guide la lecture du poème.",
-     "Le rythme ralentit ou accélère la lecture et souligne les mots importants.",
-     "Par les images, les sons et le rythme qui donnent une émotion à la scène."
+     "une représentation de soi",
+     "Rembrandt, Van Gogh, Frida Kahlo",
+     "sa souffrance",
+     "physique, caractère, goûts",
+     "oui"
     ]
    }
   },
-  "eu-year-fr-lower-3e-dialog": {
+  "eu-year-fr-lower-3e-l05": {
    "fr": {
-    "title": "Théâtre et dialogue",
-    "theory": "Si le corpus comporte une scène de théâtre, tu identifies la double énonciation (le personnage parle aux autres ET au public), les didascalies et le conflit. Dans le récit, le dialogue est mis en incise ou rapporté; la ponctuation des répliques est souvent demandée.",
-    "sample": "Exemple de réplique: SAINTE — (à part) Il ne me reconnaît pas... Ah! combien ce silence me coûte! La didascalie «à part» montre que le personnage cache sa parole aux autres; le public seul entend la vérité: c'est la double énonciation.",
-    "worked": "Question: «Que révèle la didascalie?» Réponse développée: «à part» indique que le personnage s'adresse au public sans être entendu des autres protagonistes; le spectateur apprend un secret que les personnages ignorent, ce qui crée une tension dramatique. La réponse cite la didascalie et en tire l'effet sur le spectateur.",
+    "title": "Écrire un récit autobiographique",
+    "theory": "Pour écrire un récit autobiographique, on choisit un souvenir marquant, on le situe (lieu, date, âge), on raconte les faits, on exprime les sentiments de l’époque et le regard d’aujourd’hui.",
+    "sample": "Souvenir : « Mon premier jour au collège ». Regard actuel : « Je souris aujourd’hui de ma peur. »",
+    "worked": "Le récit mêle l’émotion de l’enfant et la distance de l’adulte, ce qui donne sa profondeur au texte.",
     "exercises": [
-     "Ponctue correctement six répliques d'un dialogue romanesque.",
-     "Explique la différence entre didascalie et réplique avec un exemple.",
-     "Repère dans une scène qui parle à qui et ce qui reste caché.",
-     "Écris quatre répliques où un personnage ment et le public le sait.",
-     "Transforme un dialogue narratif en mini-scène avec didascalies."
+     "Choisis un souvenir marquant.",
+     "Situe-le précisément.",
+     "Exprime les sentiments de l’époque.",
+     "Ajoute le regard d’aujourd’hui.",
+     "Relis et améliore les temps."
     ],
     "test": [
-     "Qu'est-ce que la double énonciation?",
-     "À quoi servent les didascalies?",
-     "Comment ponctue-t-on une réplique dans un récit?",
-     "Quel effet produit un secret connu du seul public?",
-     "Comment le dialogue caractérise-t-il un personnage?"
+     "Que choisit-on d’abord ?",
+     "Comment situer un souvenir ?",
+     "Que mêle le récit ?",
+     "Quel temps pour le regard actuel ?",
+     "Pourquoi ajouter le regard d’aujourd’hui ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple de réplique: sépare ce qui est dit aux autres et au public.",
-     "Prends une scène simple: repère d'abord les didascalies, puis le conflit.",
-     "Compare ton explication avec celle de l'exemple et ajoute l'effet sur le spectateur."
+     "Choisis le souvenir.",
+     "Ensuite : Situe-le attentivement tout ton travail.",
+     "Ensuite : Raconte et exprime.",
+     "Ajoute la réflexion actuelle."
     ],
     "answers": [
-     "Le personnage s'adresse aux autres personnages et, en même temps, au public.",
-     "Elles indiquent gestes, entrées, ton et lieu: elles orientent le jeu et la lecture.",
-     "À la ligne avec la tiret, ou entre guillemets si la réplique est dans la narration.",
-     "Le spectateur sait plus que les personnages: tension dramatique et ironie.",
-     "Par le lexique, le ton et les silences qui révèlent relations et émotions."
+     "un souvenir marquant",
+     "par le lieu, la date, l’âge",
+     "l’émotion de l’enfant et la distance de l’adulte",
+     "le présent",
+     "pour donner de la profondeur"
     ]
    }
   },
-  "eu-year-fr-lower-3e-vocabular": {
+  "eu-year-fr-lower-3e-l06": {
    "fr": {
-    "title": "Lexique: sens, registres, formation des mots",
-    "theory": "Les questions de lexique portent sur le sens propre ou figuré d'un mot en contexte, les synonymes selon le registre, la famille du mot et les niveaux de langue. La réponse cite toujours la phrase du corpus qui fixe le sens.",
-    "sample": "Exemple: «une tempête d'applaudissements» — sens figuré: beaucoup d'applaudissements; le mot «tempête» garde son sens propre dans «une tempête s'est levée». Synonymes selon le registre: applaudi (neutre), acclamé (soutenu).",
-    "worked": "Question: «Explique le sens du mot souligné.» Réponse développée: dans «tempête d'applaudissements», le mot est au sens figuré: il désigne une quantité bruyante d'applaudissements, non un phénomène météorologique; la citation prouve le contexte. La réponse donne le sens en contexte et le distingue du sens propre.",
+    "title": "Le roman autobiographique et l’autofiction",
+    "theory": "Le roman autobiographique s’inspire de la vie de l’auteur mais change les noms ou certains faits. L’autofiction mêle volontairement réalité et fiction. Le lecteur ne sait pas toujours ce qui est vrai.",
+    "sample": "« Vipère au poing » d’Hervé Bazin raconte une enfance difficile sous l’autorité d’une mère cruelle surnommée « Folcoche ».",
+    "worked": "Le narrateur porte un autre prénom : c’est un roman autobiographique, inspiré de la vie de l’auteur.",
     "exercises": [
-     "Trouve dans le corpus un mot au sens figuré et un mot au sens propre, avec explication.",
-     "Donne deux synonymes de registres différents pour trois mots du texte.",
-     "Construis la famille de trois mots du corpus et emploie six dérivés.",
-     "Choisis dans un dictionnaire le sens qui convient à un mot ambigu du texte.",
-     "Remplace trois mots familiers du corpus par des équivalents de registre neutre."
+     "Différence entre autobiographie et roman autobiographique ?",
+     "Présente « Vipère au poing ».",
+     "Qu’est-ce que l’autofiction ?",
+     "Pourquoi changer des noms ?",
+     "Cherche un autre exemple."
     ],
     "test": [
-     "Comment le contexte fixe-t-il le sens d'un mot?",
-     "Comment choisir un synonyme adapté?",
-     "Qu'est-ce qu'une famille de mots?",
-     "À quoi reconnaît-on un registre familier?",
-     "Pourquoi citer la phrase pour expliquer un sens?"
+     "Que change le roman autobiographique ?",
+     "Qui a écrit « Vipère au poing » ?",
+     "Comment s’appelle la mère ?",
+     "Que mêle l’autofiction ?",
+     "Le pacte est-il respecté dans un roman ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: cherche d'abord la phrase qui montre le sens.",
-     "Prends un mot simple: écris ses deux sens puis choisis celui du contexte.",
-     "Compare ta réponse avec celle de l'exemple et ajoute la citation qui prouve."
+     "Compare auteur et personnage.",
+     "Repère les indices de fiction.",
+     "Pour finir : Classe le texte."
     ],
     "answers": [
-     "La phrase indique la situation, les compléments et le ton: le sens s'ajuste au contexte.",
-     "On contrôle le registre (neutre, familier, soutenu) et la nuance exacte.",
-     "C'est l'ensemble des mots dérivés de la même racine (mer, marin, maritime).",
-     "Par les tournures orales, les mots argotiques et les raccourcis.",
-     "Parce que le sens est construit par le contexte, pas par le mot seul."
+     "les noms ou certains faits",
+     "Hervé Bazin",
+     "Folcoche",
+     "réalité et fiction",
+     "non, pas entièrement"
     ]
    }
   },
-  "eu-year-fr-lower-3e-exprimare": {
+  "eu-year-fr-lower-3e-l07": {
    "fr": {
-    "title": "Grammaire et réécriture",
-    "theory": "La partie langue demande d'analyser (fonctions, classes grammaticales) et de réécrire des phrases: changer le discours direct en indirect, l'actif en passif, le temps des verbes, tout en gardant le sens. La réécriture exige la cohérence de toute la phrase, pas un simple mot changé.",
-    "sample": "Exemple de réécriture au discours indirect: «Elle déclara: «Je partirai demain.»» → «Elle déclara qu'elle partirait le lendemain.» Le pronom devient elle, le futur recule en conditionnel, «demain» devient «le lendemain».",
-    "worked": "Question: «Réécrivez à la voix passive.» Réponse développée: «Le vent emporta les feuilles» → «Les feuilles furent emportées par le vent.» Le COD devient sujet, le verbe passe en «être + participe» et l'agent suit «par». La réponse montre les trois transformations et vérifie l'accord du participe.",
+    "title": "La fable et la satire",
+    "theory": "La fable (La Fontaine) critique les défauts humains à travers des animaux. La satire se moque des mœurs et des institutions pour les dénoncer. Toutes deux utilisent l’humour pour faire réfléchir.",
+    "sample": "« Selon que vous serez puissant ou misérable, / Les jugements de cour vous rendront blanc ou noir. » (« Les Animaux malades de la peste »)",
+    "worked": "La morale dénonce l’injustice de la justice, favorable aux puissants. L’antithèse puissant/misérable souligne l’inégalité.",
     "exercises": [
-     "Réécris trois phrases du discours direct au discours indirect.",
-     "Transforme trois phrases actives en passives en vérifiant les accords.",
-     "Analyse la fonction de chaque mot d'une phrase du corpus.",
-     "Réécris une phrase au présent en passé composé sans changer le sens.",
-     "Repère dans un paragraphe deux propositions et nomme leur lien."
+     "Résume « Les Animaux malades de la peste ».",
+     "Explique la morale.",
+     "Relève une antithèse.",
+     "Qu’est-ce qu’une satire ?",
+     "Écris une fable moderne."
     ],
     "test": [
-     "Que change le passage au discours indirect?",
-     "Comment forme-t-on la voix passive?",
-     "Comment reconnaître la fonction d'un mot?",
-     "Que doit-on garder lors d'une réécriture?",
-     "Comment distinguer deux propositions?"
+     "Qui a écrit les Fables ?",
+     "Que dénonce la morale citée ?",
+     "Qu’est-ce que la satire ?",
+     "Quel procédé souligne l’inégalité ?",
+     "Pourquoi utiliser des animaux ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: note les trois changements de la transformation.",
-     "Entraîne-toi sur une phrase simple: transforme puis vérifie chaque élément.",
-     "Compare ta réécriture avec celle de l'exemple et corrige ce qui a changé le sens."
+     "D’abord : Résume le récit.",
+     "Ensuite : Repère la morale.",
+     "Dis ce qui est dénoncé."
     ],
     "answers": [
-     "Le pronom, le temps du verbe et les mots de temps (demain → le lendemain).",
-     "Sujet + forme de «être» + participe passé; l'agent suit «par» s'il est exprimé.",
-     "Par les questions posées au mot et par sa classe grammaticale.",
-     "Le sens, les liens logiques et l'ordre des événements.",
-     "Par les conjonctions (que, quand, parce que) et les verbes conjugués."
+     "La Fontaine",
+     "l’injustice favorable aux puissants",
+     "une critique moqueuse des mœurs",
+     "l’antithèse",
+     "pour critiquer sans viser directement"
     ]
    }
   },
-  "eu-year-fr-lower-3e-redactare": {
+  "eu-year-fr-lower-3e-l08": {
    "fr": {
-    "title": "La rédaction du brevet",
-    "theory": "La rédaction (souvent liée au texte du corpus) exige une écriture organisée: respecter la consigne (suite de récit, lettre, discours), soigner la cohérence des temps et des pronoms, construire des paragraphes et une progression claire. Le dictionnaire est autorisé: l'orthographe compte.",
-    "sample": "Exemple de consigne: «Rédigez la suite du texte: le personnage entre dans la maison abandonnée.» Plan: situation (l'entrée, l'atmosphère reprise du texte), événement (un bruit, une découverte), réaction du personnage (pensées, sentiments), chute (une explication ou une question ouverte).",
-    "worked": "Question: «Comment commencer la suite?» Réponse développée: on reprend les éléments du texte (lieu, temps, personnage, ton) et on écrit une phrase qui prolonge l'action au même temps; par exemple «La porte céda, et Léna avança dans le couloir obscur...». La réponse montre la continuité et annonce l'événement suivant.",
+    "title": "L’ironie et le conte philosophique",
+    "theory": "L’ironie consiste à dire le contraire de ce qu’on pense pour faire comprendre une critique. Voltaire l’utilise dans ses contes philosophiques (« Candide ») pour dénoncer la guerre, l’esclavage et l’intolérance.",
+    "sample": "« Rien n’était si beau, si leste, si brillant, si bien ordonné que les deux armées. » (Candide, chapitre 3)",
+    "worked": "Voltaire décrit la guerre comme un beau spectacle : c’est ironique, car il en dénonce l’horreur juste après.",
     "exercises": [
-     "Rédige un plan complet pour une consigne de suite de récit donnée.",
-     "Écris l'ouverture d'une lettre formelle liée au thème du corpus.",
-     "Réécris un paragraphe en corrigeant les ruptures de temps verbal.",
-     "Écris un paragraphe descriptif qui prolonge l'atmosphère d'un extrait.",
-     "Relis une rédaction et corrige trois types d'erreurs (accords, ponctuation, temps)."
+     "Qu’est-ce que l’ironie ?",
+     "Relève l’ironie dans la description de la bataille.",
+     "Que dénonce Voltaire dans « Candide » ?",
+     "Qu’est-ce qu’un conte philosophique ?",
+     "Écris une phrase ironique sur un défaut actuel."
     ],
     "test": [
-     "Que doit respecter la suite d'un texte?",
-     "Comment organiser les paragraphes d'une rédaction?",
-     "Pourquoi garder les mêmes temps verbaux?",
-     "Comment reprendre l'atmosphère du corpus?",
-     "Que vérifier à la relecture?"
+     "Que fait l’ironie ?",
+     "Qui a écrit « Candide » ?",
+     "Comment Voltaire décrit-il les armées ?",
+     "Que dénonce-t-il ?",
+     "À quel siècle écrit Voltaire ?"
     ],
     "steps": [
-     "Relis la consigne et la théorie: écris d'abord le plan en quatre étapes.",
-     "Commence par la phrase d'ouverture qui reprend lieu, temps et personnage.",
-     "Compare ton ouverture avec celle de l'exemple et vérifie la continuité du temps."
+     "D’abord : Repère le décalage.",
+     "Montre le vrai sens.",
+     "Pour finir : Dis la critique."
     ],
     "answers": [
-     "Le lieu, le temps, le personnage, le ton du texte et la continuité des temps.",
-     "Chaque paragraphe porte une étape: situation, événement, réaction, chute.",
-     "Une rupture de temps casse la chronologie et rend le récit incohérent.",
-     "En reprenant des images et des mots du texte sans les recopier tels quels.",
-     "Orthographe, accords, ponctuation, temps et pronoms."
+     "elle dit le contraire pour critiquer",
+     "Voltaire",
+     "comme un beau spectacle",
+     "la guerre",
+     "au XVIIIe siècle"
     ]
    }
   },
-  "eu-year-fr-lower-3e-interpretare": {
+  "eu-year-fr-lower-3e-l09": {
    "fr": {
-    "title": "Culture littéraire: genre, auteur, mouvement",
-    "theory": "Les éléments de culture littéraire demandent de situer le texte: genre et forme, éventuel mouvement littéraire, thème majeur, intention de l'auteur. La réponse reste prudente: elle s'appuie sur le texte, jamais sur une devinette extérieure.",
-    "sample": "Exemple: un extrait autobiographique où le narrateur raconte son enfance → genre: récit d'enfance à caractère autobiographique; intention: partager un souvenir et expliquer une formation; thème: la mémoire et l'enfance.",
-    "worked": "Question: «À quel genre appartient ce texte?» Réponse développée: le texte raconte à la première personne des souvenirs d'enfance vraisemblables: c'est un récit autobiographique; l'écriture du souvenir (imparfait, détails précis) montre l'intention de garder une mémoire personnelle. La réponse donne le genre, la preuve textuelle et l'intention.",
+    "title": "Le dessin de presse et la caricature",
+    "theory": "La caricature exagère les traits d’une personne ou d’une situation pour se moquer et faire réfléchir. Le dessin de presse associe image et légende. Il faut connaître le contexte pour le comprendre.",
+    "sample": "Un dessin montre un homme d’affaires gigantesque écrasant une planète minuscule, légende : « Croissance ».",
+    "worked": "L’exagération des tailles dénonce l’exploitation de la Terre par une croissance sans limite.",
     "exercises": [
-     "Identifie le genre de trois extraits (récit, théâtre, poésie, argumentation) avec preuves.",
-     "Relie un extrait à son thème majeur et l'explique en trois phrases.",
-     "Explique l'intention probable d'un auteur à partir des indices du texte.",
-     "Compare deux extraits sur le même thème et note une différence d'approche.",
-     "Rédige deux phrases situer un texte dans son genre sans inventer."
+     "Décris un dessin de presse.",
+     "Repère l’exagération.",
+     "Explique le rapport entre image et légende.",
+     "Retrouve le contexte du dessin.",
+     "Imagine une caricature sur un sujet d’actualité."
     ],
     "test": [
-     "Comment déterminer le genre d'un texte?",
-     "Qu'est-ce que l'intention de l'auteur?",
-     "Comment situer un texte sans informations extérieures?",
-     "Que compare-t-on entre deux extraits?",
-     "Quel rôle joue le thème dans l'explication?"
+     "Que fait la caricature ?",
+     "Qu’associe le dessin de presse ?",
+     "Pourquoi connaître le contexte ?",
+     "Que dénonce le dessin de l’exemple ?",
+     "Quel procédé utilise-t-il ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: cherche d'abord les indices de forme, puis le thème.",
-     "Prends un extrait simple: nomme la forme, ensuite cherche l'intention.",
-     "Compare ta réponse avec celle de l'exemple et ajoute la preuve textuelle."
+     "D’abord : Décris l’image.",
+     "Ensuite : Lis la légende.",
+     "Repère l’exagération.",
+     "Pour finir : Dis la critique."
     ],
     "answers": [
-     "Par la forme (répliques, vers, paragraphe narratif) et par les indices de voix.",
-     "Ce que l'auteur cherche à faire: émouvoir, informer, convaincre, divertir.",
-     "En restant sur les indices du texte: forme, temps, voix, lexique.",
-     "La forme, le point de vue, le ton et le traitement du thème.",
-     "Il organise l'explication: le texte dit quelque chose sur un sujet précis."
+     "elle exagère pour se moquer",
+     "image et légende",
+     "pour comprendre la critique",
+     "l’exploitation de la Terre",
+     "l’exagération"
     ]
    }
   },
-  "eu-year-fr-lower-3e-verificare": {
+  "eu-year-fr-lower-3e-l10": {
    "fr": {
-    "title": "Dictée, relecture et autocontrôle",
-    "theory": "La dictée et la relecture exigent une méthode: repérer les accords, les homophones, la ponctuation; après chaque exercice, comparer avec les règles et refaire sans modèle. Le score d'une simulation reste indicatif.",
-    "sample": "Exemple de dictée: «Les enfants s'étaient cachés derrière la porte; leurs rires trahissaient leur présence.» Points de contrôle: accord du passé composé pronominal, homophones leurs/leur, ponctuation du point-virgule.",
-    "worked": "Question: «Comment contrôler une dictée?» Réponse développée: on relit phrase par phrase en cherchant les accords (sujet-verbe, participe), les homophones (a/à, et/est, leurs/leur) et la ponctuation; on justifie chaque correction par la règle. La méthode transforme la relecture en vérification réglée.",
+    "title": "Victor Hugo et la dénonciation de la misère",
+    "theory": "Victor Hugo dénonce la misère et l’injustice sociale dans « Les Misérables » et dans ses poèmes (« Melancholia » sur le travail des enfants). Il combat aussi la peine de mort (« Le Dernier Jour d’un condamné »).",
+    "sample": "« Où vont tous ces enfants dont pas un seul ne rit ? » (Hugo, « Melancholia »)",
+    "worked": "La question rhétorique interpelle le lecteur et dénonce le travail des enfants dans les usines.",
     "exercises": [
-     "Rédige ta propre fiche de contrôle en cinq points et applique-la à une dictée.",
-     "Corrige un paragraphe: orthographe, accords, homophones, ponctuation.",
-     "Explique la règle de trois corrections faites avec leurs justifications.",
-     "Refais une dictée corrigée après un jour sans regarder le modèle.",
-     "Compare deux de tes copies et note les erreurs qui reviennent."
+     "Qu’est-ce qu’une question rhétorique ?",
+     "Que dénonce « Melancholia » ?",
+     "Présente Cosette ou Gavroche.",
+     "Quelle cause défend « Le Dernier Jour d’un condamné » ?",
+     "Écris un discours contre une injustice."
     ],
     "test": [
-     "Quels points contrôle-t-on dans une dictée?",
-     "Pourquoi justifier chaque correction?",
-     "Que révèle une simulation (score)?",
-     "Comment s'organise une relecture?",
-     "À quoi sert un carnet d'erreurs?"
+     "Qui a écrit « Les Misérables » ?",
+     "Que dénonce la question citée ?",
+     "Contre quelle peine Hugo lutte-t-il ?",
+     "Quelle figure utilise le vers « Où vont tous ces enfants » ?",
+     "Cite un personnage des « Misérables »."
     ],
     "steps": [
-     "Relis la théorie et l'exemple de dictée: copie les trois points de contrôle.",
-     "Corrige d'abord les accords, ensuite les homophones, un critère à la fois.",
-     "Compare ta fiche de contrôle avec celle de l'exemple et ajoute le point manquant."
+     "D’abord : Repère l’injustice.",
+     "Relève les procédés.",
+     "Dis le but de l’auteur."
     ],
     "answers": [
-     "Accords (sujet-verbe, participes), homophones (a/à, et/est) et ponctuation.",
-     "Parce que la règle mémorisée évite de refaire l'erreur la prochaine fois.",
-     "Un parcours d'entraînement, jamais une note officielle ou un barem réel.",
-     "Phrase par phrase, avec un critère à la fois et le modèle fermé.",
-     "Il montre les erreurs récurrentes et oriente ce qu'il faut réviser."
+     "Victor Hugo",
+     "le travail des enfants",
+     "la peine de mort",
+     "une question rhétorique",
+     "Cosette"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l11": {
+   "fr": {
+    "title": "Les registres polémique et satirique",
+    "theory": "Le registre polémique attaque violemment un adversaire ou une idée (vocabulaire péjoratif, exclamations, apostrophes). Le registre satirique se moque pour dénoncer. Tous deux visent à convaincre ou à indigner.",
+    "sample": "« J’accuse… ! » (Zola, 1898, lettre ouverte sur l’affaire Dreyfus).",
+    "worked": "L’anaphore « J’accuse » répète l’attaque : c’est un texte polémique qui dénonce une injustice judiciaire.",
+    "exercises": [
+     "Relève le vocabulaire péjoratif d’un texte.",
+     "Explique l’anaphore de Zola.",
+     "Différence entre polémique et satirique ?",
+     "Qu’est-ce qu’une lettre ouverte ?",
+     "Écris un court texte polémique."
+    ],
+    "test": [
+     "Que fait le registre polémique ?",
+     "Qui a écrit « J’accuse… ! » ?",
+     "Quelle affaire dénonce-t-il ?",
+     "Quelle figure utilise-t-il ?",
+     "Que vise le registre satirique ?"
+    ],
+    "steps": [
+     "D’abord : Repère le ton.",
+     "Relève les procédés.",
+     "Identifie le registre."
+    ],
+    "answers": [
+     "il attaque violemment",
+     "Zola",
+     "l’affaire Dreyfus",
+     "l’anaphore",
+     "à se moquer pour dénoncer"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l12": {
+   "fr": {
+    "title": "Écrire un texte argumentatif",
+    "theory": "Pour écrire un texte argumentatif, on comprend le sujet, on formule une thèse, on trouve des arguments et des exemples tirés des lectures. On rédige une introduction (sujet, problématique, annonce du plan), un développement et une conclusion.",
+    "sample": "Sujet : « La littérature peut-elle changer le monde ? » Exemple : « J’accuse… ! » a fait rouvrir l’affaire Dreyfus.",
+    "worked": "L’exemple précis, tiré de la culture littéraire, rend l’argument convaincant.",
+    "exercises": [
+     "Reformule un sujet en question.",
+     "Trouve deux arguments et deux exemples.",
+     "Rédige une introduction.",
+     "Rédige un paragraphe argumentatif.",
+     "Rédige une conclusion avec ouverture."
+    ],
+    "test": [
+     "Que contient l’introduction ?",
+     "D’où tirer les exemples ?",
+     "Qu’est-ce qu’une problématique ?",
+     "Que contient la conclusion ?",
+     "Pourquoi un exemple précis ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le sujet.",
+     "Cherche les arguments.",
+     "Ensuite : Fais un plan.",
+     "Pour finir : Rédige."
+    ],
+    "answers": [
+     "sujet, problématique, annonce du plan",
+     "des lectures",
+     "la question posée par le sujet",
+     "bilan et ouverture",
+     "pour convaincre"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l13": {
+   "fr": {
+    "title": "La littérature de guerre et d’engagement",
+    "theory": "Au XXe siècle, des écrivains témoignent des guerres mondiales (Barbusse, Dorgelès, Primo Levi) et s’engagent contre l’oppression. La poésie de la Résistance (Éluard, Aragon) circule clandestinement pour encourager la lutte.",
+    "sample": "« Sur mes cahiers d’écolier / … / J’écris ton nom … Liberté. » (Éluard, 1942)",
+    "worked": "L’anaphore « J’écris ton nom » et la révélation finale du mot « Liberté » font du poème un hymne à la Résistance.",
+    "exercises": [
+     "Explique l’anaphore de « Liberté ».",
+     "Qu’est-ce qu’un écrivain engagé ?",
+     "Présente un témoignage de la Première Guerre mondiale.",
+     "Pourquoi les poèmes circulaient-ils clandestinement ?",
+     "Écris une strophe sur une valeur qui t’est chère."
+    ],
+    "test": [
+     "Qui a écrit « Liberté » ?",
+     "En quelle année ?",
+     "Qu’est-ce que la poésie de la Résistance ?",
+     "Qui témoigne des camps ?",
+     "Quelle figure structure « Liberté » ?"
+    ],
+    "steps": [
+     "Situe le texte dans l’histoire.",
+     "Repère l’engagement.",
+     "Analyse les procédés."
+    ],
+    "answers": [
+     "Paul Éluard",
+     "1942",
+     "des poèmes contre l’occupant",
+     "Primo Levi",
+     "l’anaphore"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l14": {
+   "fr": {
+    "title": "Le témoignage et la mémoire",
+    "theory": "Le témoignage raconte une expérience vécue pour transmettre la mémoire et empêcher l’oubli. Après la Shoah, des survivants comme Primo Levi (« Si c’est un homme ») et Elie Wiesel (« La Nuit ») ont écrit pour dire l’indicible.",
+    "sample": "« Vous qui vivez en toute quiétude… / Considérez si c’est un homme » (Primo Levi).",
+    "worked": "Le poète s’adresse directement au lecteur pour l’obliger à réfléchir à la déshumanisation dans les camps.",
+    "exercises": [
+     "Qu’est-ce qu’un témoignage ?",
+     "Pourquoi les survivants écrivent-ils ?",
+     "Explique l’adresse au lecteur.",
+     "Différence entre témoignage et roman ?",
+     "Prépare un exposé sur un témoin."
+    ],
+    "test": [
+     "Que veut transmettre le témoignage ?",
+     "Qui a écrit « Si c’est un homme » ?",
+     "Qui a écrit « La Nuit » ?",
+     "Que signifie « l’indicible » ?",
+     "À qui s’adresse Primo Levi ?"
+    ],
+    "steps": [
+     "D’abord : Repère le témoin.",
+     "Repère ce qu’il veut transmettre.",
+     "Analyse les procédés."
+    ],
+    "answers": [
+     "la mémoire",
+     "Primo Levi",
+     "Elie Wiesel",
+     "ce qu’on ne peut pas dire",
+     "au lecteur"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l15": {
+   "fr": {
+    "title": "Visions poétiques du monde",
+    "theory": "Les poètes proposent une vision personnelle du monde. Baudelaire voit des « correspondances » entre les sens ; Rimbaud cherche à « se faire voyant » ; Apollinaire invente le calligramme ; le vers libre se libère de la rime et du mètre.",
+    "sample": "Un calligramme d’Apollinaire dessine la pluie avec les lettres du poème « Il pleut ».",
+    "worked": "La forme visuelle et le sens se rejoignent : on voit et on lit la pluie en même temps.",
+    "exercises": [
+     "Qu’est-ce qu’un calligramme ?",
+     "Qu’est-ce que le vers libre ?",
+     "Explique « se faire voyant ».",
+     "Lis un poème de Baudelaire et relève une synesthésie.",
+     "Crée un calligramme."
+    ],
+    "test": [
+     "Qui a inventé le calligramme ?",
+     "Que dessine « Il pleut » ?",
+     "De quoi se libère le vers libre ?",
+     "Que voit Baudelaire entre les sens ?",
+     "Qui voulait « se faire voyant » ?"
+    ],
+    "steps": [
+     "D’abord : Observe la forme.",
+     "Ensuite : Repère les images.",
+     "Dis la vision du monde."
+    ],
+    "answers": [
+     "Apollinaire",
+     "la pluie",
+     "de la rime et du mètre fixe",
+     "des correspondances",
+     "Rimbaud"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l16": {
+   "fr": {
+    "title": "Le poème en prose et la poésie du quotidien",
+    "theory": "Le poème en prose (Baudelaire, « Le Spleen de Paris ») abandonne le vers mais garde le rythme et les images. Francis Ponge (« Le Parti pris des choses ») regarde les objets du quotidien et les décrit de façon neuve.",
+    "sample": "Ponge décrit le cageot comme « à la mi-chemin de la cage au cachot ».",
+    "worked": "Le jeu sur les mots (cage, cachot, cageot) révèle l’objet humble sous un angle poétique et inattendu.",
+    "exercises": [
+     "Qu’est-ce qu’un poème en prose ?",
+     "Explique le jeu de mots de Ponge.",
+     "Choisis un objet et décris-le poétiquement.",
+     "Compare un poème en vers et un poème en prose.",
+     "Lis un poème du « Spleen de Paris »."
+    ],
+    "test": [
+     "Qui a écrit « Le Spleen de Paris » ?",
+     "Le poème en prose a-t-il des vers ?",
+     "Que décrit Ponge ?",
+     "Quel objet décrit-il dans l’exemple ?",
+     "Que garde le poème en prose ?"
+    ],
+    "steps": [
+     "D’abord : Repère la forme.",
+     "Relève le rythme et les images.",
+     "Montre le regard neuf."
+    ],
+    "answers": [
+     "Baudelaire",
+     "non",
+     "les objets du quotidien",
+     "le cageot",
+     "le rythme et les images"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l17": {
+   "fr": {
+    "title": "Progrès et rêves scientifiques",
+    "theory": "La science-fiction imagine les conséquences du progrès. Elle peut être optimiste ou critique : la dystopie montre une société future oppressive (« 1984 » d’Orwell, « Le Meilleur des mondes » de Huxley, « Fahrenheit 451 » de Bradbury).",
+    "sample": "Dans « Fahrenheit 451 », les pompiers brûlent les livres pour empêcher les gens de penser.",
+    "worked": "La dystopie dénonce la censure et l’abrutissement par les écrans : elle met en garde contre une dérive possible.",
+    "exercises": [
+     "Qu’est-ce qu’une dystopie ?",
+     "Résume « Fahrenheit 451 ».",
+     "Que dénonce Orwell dans « 1984 » ?",
+     "Compare utopie et dystopie.",
+     "Imagine une invention et ses dangers."
+    ],
+    "test": [
+     "Qui a écrit « Fahrenheit 451 » ?",
+     "Que brûlent les pompiers ?",
+     "Que montre une dystopie ?",
+     "Qui a écrit « 1984 » ?",
+     "Contre quoi met-elle en garde ?"
+    ],
+    "steps": [
+     "Repère le monde futur.",
+     "Trouve ce qui est critiqué.",
+     "Dis la mise en garde."
+    ],
+    "answers": [
+     "Ray Bradbury",
+     "les livres",
+     "une société future oppressive",
+     "George Orwell",
+     "une dérive possible de la société"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l18": {
+   "fr": {
+    "title": "Débattre de l’engagement",
+    "theory": "Un débat oral organisé suit des règles : temps de parole, écoute, reformulation, arguments et exemples. On peut débattre de questions comme « L’écrivain doit-il s’engager ? » en s’appuyant sur les œuvres étudiées.",
+    "sample": "Élève A : « Oui, Hugo a fait avancer la cause des pauvres. » Élève B : « Mais l’art peut aussi exister pour lui-même. »",
+    "worked": "Chaque élève avance un argument appuyé sur la culture littéraire ; B nuance avec « mais ».",
+    "exercises": [
+     "Prépare deux arguments pour et deux contre.",
+     "Appuie-toi sur une œuvre étudiée.",
+     "Reformule l’argument d’un camarade.",
+     "Nuance une position.",
+     "Fais la synthèse du débat."
+    ],
+    "test": [
+     "Cite deux règles du débat.",
+     "Sur quoi s’appuyer ?",
+     "Quel connecteur nuance dans l’exemple ?",
+     "Que signifie reformuler ?",
+     "Qu’est-ce qu’une synthèse ?"
+    ],
+    "steps": [
+     "Prépare les arguments.",
+     "Ensuite : Écoute les autres.",
+     "Ensuite : Réponds et nuance.",
+     "Pour finir : Fais la synthèse."
+    ],
+    "answers": [
+     "temps de parole et écoute",
+     "les œuvres étudiées",
+     "mais",
+     "redire avec ses mots",
+     "un résumé des positions"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l19": {
+   "fr": {
+    "title": "Les propositions et l’analyse de la phrase complexe",
+    "theory": "La phrase complexe contient plusieurs propositions reliées par juxtaposition (virgule, point-virgule), coordination (mais, ou, et, donc, or, ni, car) ou subordination (subordonnant). Analyser la phrase aide à comprendre et à ponctuer.",
+    "sample": "« Il pleuvait, mais nous sommes sortis parce que le film commençait. »",
+    "worked": "Deux propositions coordonnées par « mais » ; la dernière est subordonnée de cause introduite par « parce que ».",
+    "exercises": [
+     "Délimite les propositions.",
+     "Identifie le mode de liaison.",
+     "Transforme une juxtaposition en subordination.",
+     "Cite les sept conjonctions de coordination.",
+     "Écris une phrase avec les trois modes de liaison."
+    ],
+    "test": [
+     "Quels sont les trois modes de liaison ?",
+     "Cite les conjonctions de coordination.",
+     "Comment relie-t-on par juxtaposition ?",
+     "Type de « parce que le film commençait » ?",
+     "À quoi sert l’analyse ?"
+    ],
+    "steps": [
+     "Repère les verbes conjugués.",
+     "Délimite les propositions.",
+     "Identifie les liaisons."
+    ],
+    "answers": [
+     "juxtaposition, coordination, subordination",
+     "mais, ou, et, donc, or, ni, car",
+     "par une ponctuation",
+     "subordonnée circonstancielle de cause",
+     "à comprendre et ponctuer"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l20": {
+   "fr": {
+    "title": "L’expression de la cause, de la conséquence et du but",
+    "theory": "La cause, la conséquence et le but s’expriment par des conjonctions (parce que, si bien que, pour que), des prépositions (à cause de, pour), des adverbes (donc, ainsi), ou la juxtaposition. Pour le but, on utilise le subjonctif.",
+    "sample": "« Hugo écrit pour que l’on comprenne la misère. »",
+    "worked": "« pour que » introduit le but ; le verbe « comprenne » est au subjonctif.",
+    "exercises": [
+     "Exprime la cause de trois façons.",
+     "Exprime la conséquence avec « si bien que ».",
+     "Exprime le but avec « afin de ».",
+     "Classe : grâce à, donc, de peur que.",
+     "Écris un paragraphe argumentatif avec ces liens."
+    ],
+    "test": [
+     "Cite un connecteur de conséquence.",
+     "Quel mode pour le but ?",
+     "Sens de « grâce à » ?",
+     "Sens de « de peur que » ?",
+     "Cause ou conséquence : « donc » ?"
+    ],
+    "steps": [
+     "Repère le rapport logique.",
+     "Ensuite : Choisis l’outil.",
+     "Pour finir : Vérifie le mode."
+    ],
+    "answers": [
+     "si bien que",
+     "le subjonctif",
+     "la cause",
+     "le but",
+     "conséquence"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l21": {
+   "fr": {
+    "title": "Les modes et les temps : synthèse",
+    "theory": "Les modes personnels sont l’indicatif (réel), le subjonctif (envisagé), le conditionnel (hypothétique) et l’impératif (ordre). Les modes non personnels sont l’infinitif, le participe et le gérondif. Chaque mode a des temps simples et composés.",
+    "sample": "« En lisant ce poème, je souhaite que tu comprennes ce que j’aurais voulu dire. »",
+    "worked": "« En lisant » (gérondif), « souhaite » (indicatif), « comprennes » (subjonctif), « aurais voulu » (conditionnel passé).",
+    "exercises": [
+     "Identifie le mode de chaque verbe d’une phrase.",
+     "Conjugue « venir » à tous les modes personnels.",
+     "Forme le gérondif de « faire ».",
+     "Écris une phrase au conditionnel passé.",
+     "Explique la valeur d’un subjonctif."
+    ],
+    "test": [
+     "Cite les modes personnels.",
+     "Cite les modes non personnels.",
+     "Mode de « comprennes » ?",
+     "Qu’est-ce que le gérondif ?",
+     "Mode de « aurais voulu » ?"
+    ],
+    "steps": [
+     "D’abord : Repère le verbe.",
+     "Ensuite : Identifie le mode.",
+     "Ensuite : Identifie le temps.",
+     "Pour finir : Explique la valeur."
+    ],
+    "answers": [
+     "indicatif, subjonctif, conditionnel, impératif",
+     "infinitif, participe, gérondif",
+     "subjonctif",
+     "« en » + participe présent",
+     "conditionnel passé"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l22": {
+   "fr": {
+    "title": "Les figures de style : synthèse",
+    "theory": "Les figures de style principales sont la comparaison, la métaphore, la personnification, l’hyperbole, la litote, l’antithèse, l’oxymore, l’anaphore, la gradation et l’euphémisme. Les identifier permet d’analyser l’effet d’un texte.",
+    "sample": "« Cette obscure clarté qui tombe des étoiles » (Corneille).",
+    "worked": "« obscure clarté » réunit deux termes opposés : c’est un oxymore, qui crée une image paradoxale de la nuit.",
+    "exercises": [
+     "Identifie un oxymore.",
+     "Écris une litote.",
+     "Différence entre antithèse et oxymore ?",
+     "Relève une gradation.",
+     "Écris un euphémisme pour parler de la mort."
+    ],
+    "test": [
+     "Qu’est-ce qu’un oxymore ?",
+     "Qu’est-ce qu’une litote ?",
+     "Qu’est-ce qu’un euphémisme ?",
+     "Qu’est-ce qu’une personnification ?",
+     "Figure de « obscure clarté » ?"
+    ],
+    "steps": [
+     "D’abord : Repère la figure.",
+     "Ensuite : Nomme-la attentivement tout ton travail.",
+     "Pour finir : Explique son effet."
+    ],
+    "answers": [
+     "l’association de deux mots opposés",
+     "dire moins pour suggérer plus",
+     "une atténuation d’une réalité pénible",
+     "donner des traits humains à une chose",
+     "un oxymore"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l23": {
+   "fr": {
+    "title": "Le lexique de l’argumentation et de l’engagement",
+    "theory": "Le vocabulaire de l’argumentation permet de nuancer : « affirmer, prétendre, réfuter, concéder, nuancer, objecter ». Le vocabulaire de l’engagement : « militer, dénoncer, revendiquer, résister, s’indigner ».",
+    "sample": "« Certes, la poésie ne nourrit pas. Pourtant, elle a soutenu les résistants. »",
+    "worked": "« Certes » marque la concession ; « pourtant » introduit la réfutation. L’auteur nuance avant de défendre sa thèse.",
+    "exercises": [
+     "Définis « réfuter ».",
+     "Définis « concéder ».",
+     "Écris une phrase de concession avec « certes… mais ».",
+     "Trouve trois verbes de l’engagement.",
+     "Utilise « s’indigner » dans une phrase."
+    ],
+    "test": [
+     "Que marque « certes » ?",
+     "Que signifie « objecter » ?",
+     "Synonyme de « dénoncer » ?",
+     "Que fait « pourtant » dans l’exemple ?",
+     "Que signifie « nuancer » ?"
+    ],
+    "steps": [
+     "D’abord : Repère le mot.",
+     "Cherche son sens précis.",
+     "Utilise-le en contexte."
+    ],
+    "answers": [
+     "la concession",
+     "opposer un argument contraire",
+     "accuser publiquement",
+     "il introduit la réfutation",
+     "apporter des précisions"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l24": {
+   "fr": {
+    "title": "L’orthographe : les terminaisons verbales en [é]",
+    "theory": "Le son [é] à la fin d’un verbe peut s’écrire -er (infinitif), -é (participe passé), -ez (2e personne du pluriel), -ai (passé simple ou futur de « je »), -ait (imparfait). On remplace par un verbe du 3e groupe (prendre / pris) pour choisir.",
+    "sample": "« Il a décidé de partir sans hésiter. »",
+    "worked": "« décidé » → « pris » (participe) ; « hésiter » → « prendre » (infinitif après préposition).",
+    "exercises": [
+     "Complète : Il veut (chanter / chanté).",
+     "Complète : Vous (chanter / chantez).",
+     "Complète : J’ai (aimer / aimé) ce livre.",
+     "Complète : Je (finirai / finirais) demain.",
+     "Corrige trois erreurs dans un paragraphe."
+    ],
+    "test": [
+     "Quel test pour -er et -é ?",
+     "Terminaison après « vous » ?",
+     "Après une préposition, quelle forme ?",
+     "Que remplace « pris » ?",
+     "Complète : Elle va (partir / parti)."
+    ],
+    "steps": [
+     "D’abord : Repère le mot.",
+     "Fais le test de remplacement.",
+     "Choisis l’orthographe."
+    ],
+    "answers": [
+     "remplacer par prendre / pris",
+     "-ez",
+     "l’infinitif",
+     "le participe passé",
+     "partir"
     ]
    }
   }
- },
- "version": "1be166082e4d96da97dfcb3f7160897dcce4db517877a37b0d0ae15ae722ef5b"
+ }
 }

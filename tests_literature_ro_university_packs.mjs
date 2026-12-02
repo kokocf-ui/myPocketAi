@@ -5,8 +5,7 @@ import {readFile} from 'node:fs/promises';
 const catalog=JSON.parse(await readFile(new URL('./public/education/literature/authored/catalog.json',import.meta.url),'utf8'));
 const uni=catalog.years.filter(y=>y.stage==='advanced');
 assert.ok(uni.length>=1,'at least one university pack');
-for(const y of uni){
- assert.equal(y.country,'RO','only RO has university packs');
+for(const y of uni.filter(y=>y.country==='RO')){
  assert.match(y.grade,/^uni-ba-[123]$/,'Licență I–III study-year ids');
  const file=y.languages[0].file;
  const pack=JSON.parse(await readFile(new URL('./public/education/literature/authored/RO/'+file+'.json',import.meta.url),'utf8'));

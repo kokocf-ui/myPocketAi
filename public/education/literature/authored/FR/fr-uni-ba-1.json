@@ -1,0 +1,892 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "cbd099d48d7a5619cb2f7be02950e7a9502477a7cefcea0062445767b6d03bf4",
+ "source": "https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/arts-lettres-langues-ALL/licence-lettres-lettres-modernes-LLETT1L_603.html",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Lettres modernes, L1 (semestres 1 et 2) : littérature française et comparée, langue française, latin et civilisation latine, histoire littéraire, méthodologie universitaire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Lettres modernes · Licence L1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Histoire littéraire : du Moyen Âge au XVIe siècle",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l01",
+    "eu-year-fr-advanced-uni-ba-1-l02",
+    "eu-year-fr-advanced-uni-ba-1-l03",
+    "eu-year-fr-advanced-uni-ba-1-l04",
+    "eu-year-fr-advanced-uni-ba-1-l05",
+    "eu-year-fr-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "Langue française : grammaire et histoire de la langue",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l07",
+    "eu-year-fr-advanced-uni-ba-1-l08",
+    "eu-year-fr-advanced-uni-ba-1-l09",
+    "eu-year-fr-advanced-uni-ba-1-l10",
+    "eu-year-fr-advanced-uni-ba-1-l11",
+    "eu-year-fr-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "Littérature comparée et culture latine",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l13",
+    "eu-year-fr-advanced-uni-ba-1-l14",
+    "eu-year-fr-advanced-uni-ba-1-l15",
+    "eu-year-fr-advanced-uni-ba-1-l16",
+    "eu-year-fr-advanced-uni-ba-1-l17",
+    "eu-year-fr-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Atelier et lecture critique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l19",
+    "eu-year-fr-advanced-uni-ba-1-l20",
+    "eu-year-fr-advanced-uni-ba-1-l21",
+    "eu-year-fr-advanced-uni-ba-1-l22",
+    "eu-year-fr-advanced-uni-ba-1-l23",
+    "eu-year-fr-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-1-l01": {
+   "fr": {
+    "title": "Périodiser l’histoire littéraire",
+    "theory": "L’histoire littéraire découpe le temps en périodes (Moyen Âge, Renaissance, âge classique, Lumières, XIXe, XXe siècle) et en mouvements (humanisme, baroque, classicisme, romantisme…). Ces catégories sont utiles mais construites après coup : les œuvres débordent souvent les étiquettes.",
+    "sample": "Le terme « baroque » n’a été appliqué à la littérature française qu’au XXe siècle (Jean Rousset, 1953).",
+    "worked": "Une catégorie critique peut être rétrospective : il faut distinguer la conscience des auteurs et le classement des historiens.",
+    "exercises": [
+     "Situe cinq œuvres dans leur période.",
+     "Explique pourquoi « baroque » est une catégorie rétrospective.",
+     "Montre qu’une œuvre déborde son mouvement.",
+     "Distingue période et mouvement.",
+     "Construis une frise chronologique commentée."
+    ],
+    "test": [
+     "Cite quatre périodes littéraires.",
+     "Qui a popularisé le baroque littéraire ?",
+     "Les mouvements sont-ils toujours revendiqués par les auteurs ?",
+     "Différence entre période et mouvement ?",
+     "Pourquoi se méfier des étiquettes ?"
+    ],
+    "steps": [
+     "D’abord : Date l’œuvre.",
+     "Ensuite : Situe la période.",
+     "Interroge l’étiquette de mouvement.",
+     "Pour finir : Nuance."
+    ],
+    "answers": [
+     "Moyen Âge, Renaissance, âge classique, Lumières",
+     "Jean Rousset",
+     "non",
+     "la période est chronologique, le mouvement esthétique",
+     "parce que les œuvres les débordent"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l02": {
+   "fr": {
+    "title": "La littérature médiévale : genres et contextes",
+    "theory": "La littérature médiévale (XIe–XVe siècle) comprend la chanson de geste, le roman courtois, la poésie lyrique des troubadours et trouvères, les fabliaux, le théâtre religieux et comique. Elle est d’abord orale et manuscrite, avec une forte variance des textes (mouvance).",
+    "sample": "« La Chanson de Roland » (manuscrit d’Oxford, vers 1100) est composée de laisses assonancées en décasyllabes.",
+    "worked": "La laisse, strophe de longueur variable unie par l’assonance, est adaptée à la récitation orale par les jongleurs.",
+    "exercises": [
+     "Définis la laisse et l’assonance.",
+     "Présente le roman courtois.",
+     "Résume un fabliau et son ressort comique.",
+     "Explique la notion de mouvance (Zumthor).",
+     "Compare chanson de geste et roman."
+    ],
+    "test": [
+     "Quand commence la littérature française médiévale ?",
+     "Quel vers dans « La Chanson de Roland » ?",
+     "Qu’est-ce que la mouvance ?",
+     "Qui étaient les trouvères ?",
+     "Qu’est-ce qu’un fabliau ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Ensuite : Identifie le genre.",
+     "Analyse les marques d’oralité."
+    ],
+    "answers": [
+     "vers le XIe siècle",
+     "le décasyllabe",
+     "la variance des textes manuscrits",
+     "des poètes lyriques du Nord",
+     "un conte comique en vers"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l03": {
+   "fr": {
+    "title": "Le roman de Chrétien de Troyes",
+    "theory": "Chrétien de Troyes (vers 1170–1190) fonde le roman arthurien en octosyllabes à rimes plates. Il articule aventure chevaleresque, amour courtois et quête de soi, avec ironie et conjointure (organisation savante de la matière).",
+    "sample": "« Le Chevalier de la charrette » : Lancelot hésite deux pas avant de monter dans la charrette d’infamie.",
+    "worked": "Cette hésitation, que Guenièvre lui reproche, met en tension l’honneur chevaleresque et l’amour absolu.",
+    "exercises": [
+     "Définis la conjointure.",
+     "Analyse l’épisode de la charrette.",
+     "Présente « Yvain » et sa structure.",
+     "Montre l’ironie de Chrétien.",
+     "Compare Lancelot et Perceval."
+    ],
+    "test": [
+     "Quel vers utilise Chrétien ?",
+     "Que reproche Guenièvre à Lancelot ?",
+     "Qu’est-ce que la conjointure ?",
+     "Quelle matière traite Chrétien ?",
+     "Quelle quête inaugure « Perceval » ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’épisode.",
+     "Repère la tension des valeurs.",
+     "Analyse la composition."
+    ],
+    "answers": [
+     "l’octosyllabe à rimes plates",
+     "d’avoir hésité à monter dans la charrette",
+     "l’organisation savante de la matière",
+     "la matière de Bretagne",
+     "celle du Graal"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l04": {
+   "fr": {
+    "title": "La Renaissance et l’humanisme",
+    "theory": "Au XVIe siècle, l’humanisme retourne aux textes antiques (ad fontes), développe la philologie et l’imprimerie. Rabelais, Marot, Ronsard, Du Bellay, Montaigne renouvellent la langue et les genres. La « Défense et illustration de la langue française » (1549) est un manifeste.",
+    "sample": "Du Bellay propose d’enrichir le français par l’imitation des Anciens et des Italiens, non par la traduction servile.",
+    "worked": "L’imitation créatrice (innutrition) vise à rivaliser avec les modèles et à élever le français au rang des langues antiques.",
+    "exercises": [
+     "Explique « ad fontes ».",
+     "Présente la « Défense et illustration ».",
+     "Montre l’innutrition dans un sonnet de Du Bellay.",
+     "Analyse un chapitre de « Gargantua ».",
+     "Montre le rôle de l’imprimerie."
+    ],
+    "test": [
+     "En quelle année paraît la « Défense et illustration » ?",
+     "Qui en est l’auteur ?",
+     "Que signifie « ad fontes » ?",
+     "Que rejette Du Bellay ?",
+     "Qu’est-ce que l’innutrition ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère le projet humaniste.",
+     "Analyse ses enjeux linguistiques."
+    ],
+    "answers": [
+     "1549",
+     "Du Bellay",
+     "retour aux sources",
+     "la traduction servile",
+     "l’imitation créatrice"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l05": {
+   "fr": {
+    "title": "Montaigne et l’invention de l’essai",
+    "theory": "Les « Essais » (1580–1595) de Montaigne inventent une forme : réflexion libre, digressive, fondée sur l’expérience et les lectures. Le scepticisme (« Que sais-je ? ») et la peinture de soi traversent l’œuvre, enrichie par « allongeails ».",
+    "sample": "« C’est ici un livre de bonne foi, lecteur. » (Au lecteur)",
+    "worked": "L’adresse au lecteur établit un pacte de sincérité et présente le livre comme portrait de l’auteur.",
+    "exercises": [
+     "Analyse l’avis « Au lecteur ».",
+     "Explique le scepticisme de Montaigne.",
+     "Qu’est-ce qu’un allongeail ?",
+     "Étudie la digression dans un chapitre.",
+     "Compare essai et traité."
+    ],
+    "test": [
+     "Quelle est la devise de Montaigne ?",
+     "Que signifie « essai » au XVIe ?",
+     "Qu’établit l’avis au lecteur ?",
+     "Les « Essais » sont-ils figés ?",
+     "Quelle est la matière du livre ?"
+    ],
+    "steps": [
+     "D’abord : Lis le passage.",
+     "Ensuite : Repère la démarche.",
+     "Analyse le rapport à soi."
+    ],
+    "answers": [
+     "« Que sais-je ? »",
+     "une mise à l’épreuve, une tentative",
+     "un pacte de sincérité",
+     "non, ils sont enrichis",
+     "Montaigne lui-même"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l06": {
+   "fr": {
+    "title": "Le XVIIe siècle : baroque et classicisme",
+    "theory": "Le XVIIe siècle voit coexister le baroque (instabilité, illusion, métamorphose) et le classicisme (ordre, vraisemblance, bienséance). L’Académie française (1635) codifie la langue ; la querelle du « Cid » (1637) débat des règles.",
+    "sample": "L’Académie critique « Le Cid » pour invraisemblance : Chimène épouserait le meurtrier de son père.",
+    "worked": "La querelle révèle la tension entre succès public et doctrine classique fondée sur la vraisemblance et la bienséance.",
+    "exercises": [
+     "Présente la querelle du « Cid ».",
+     "Compare baroque et classicisme.",
+     "Quel rôle joue l’Académie ?",
+     "Analyse un poème baroque.",
+     "Explique la vraisemblance."
+    ],
+    "test": [
+     "Quand est fondée l’Académie française ?",
+     "Quand éclate la querelle du « Cid » ?",
+     "Que reproche-t-on à la pièce ?",
+     "Que valorise le baroque ?",
+     "Que valorise le classicisme ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Identifie l’esthétique.",
+     "Pour finir : Analyse ses enjeux."
+    ],
+    "answers": [
+     "1635",
+     "1637",
+     "l’invraisemblance",
+     "l’instabilité et l’illusion",
+     "l’ordre et la vraisemblance"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l07": {
+   "fr": {
+    "title": "La grammaire de la phrase",
+    "theory": "La grammaire universitaire analyse la phrase en constituants : groupe nominal sujet, groupe verbal, compléments essentiels et circonstanciels. On utilise des tests (déplacement, effacement, pronominalisation, commutation) pour identifier les fonctions.",
+    "sample": "« Dans la forêt, le chevalier rencontre une demoiselle. »",
+    "worked": "« Dans la forêt » est mobile et effaçable (complément circonstanciel) ; « une demoiselle » se pronominalise en « la » (COD).",
+    "exercises": [
+     "Applique le test d’effacement.",
+     "Applique la pronominalisation.",
+     "Distingue complément essentiel et circonstanciel.",
+     "Analyse une phrase complexe.",
+     "Représente une phrase en arbre."
+    ],
+    "test": [
+     "Cite quatre tests syntaxiques.",
+     "Fonction de « une demoiselle » ?",
+     "Un complément circonstanciel est-il effaçable ?",
+     "Qu’est-ce qu’un constituant ?",
+     "Que montre la pronominalisation ?"
+    ],
+    "steps": [
+     "Délimite les constituants.",
+     "Ensuite : Applique les tests.",
+     "Nomme les fonctions."
+    ],
+    "answers": [
+     "déplacement, effacement, pronominalisation, commutation",
+     "COD",
+     "oui en général",
+     "un groupe qui fonctionne comme unité",
+     "la fonction et la nature du groupe"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l08": {
+   "fr": {
+    "title": "Le verbe : temps, aspect, mode",
+    "theory": "Le verbe français exprime le temps (passé, présent, futur), l’aspect (accompli/inaccompli, global/sécant) et le mode. Le passé simple présente l’action de façon globale ; l’imparfait de façon sécante (vue de l’intérieur).",
+    "sample": "« Il lisait quand la porte s’ouvrit. »",
+    "worked": "« lisait » (aspect sécant, procès en cours) sert d’arrière-plan ; « s’ouvrit » (aspect global) marque l’événement.",
+    "exercises": [
+     "Distingue temps et aspect.",
+     "Analyse l’aspect d’un passé simple.",
+     "Analyse un imparfait narratif.",
+     "Classe accompli et inaccompli.",
+     "Commente un emploi du présent."
+    ],
+    "test": [
+     "Qu’est-ce que l’aspect ?",
+     "Aspect de l’imparfait ?",
+     "Aspect du passé simple ?",
+     "Les temps composés expriment quel aspect ?",
+     "Valeur de « lisait » ?"
+    ],
+    "steps": [
+     "Repère la forme verbale.",
+     "Identifie temps et aspect.",
+     "Interprète dans le texte."
+    ],
+    "answers": [
+     "la manière d’envisager le déroulement du procès",
+     "sécant",
+     "global",
+     "l’accompli",
+     "procès en cours, arrière-plan"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l09": {
+   "fr": {
+    "title": "Phonétique et versification",
+    "theory": "La phonétique décrit les sons (alphabet phonétique international). Elle aide à analyser la versification : e caduc, diérèse et synérèse, liaisons, rimes. En poésie classique, le e muet se prononce devant consonne et s’élide devant voyelle.",
+    "sample": "« Vous êtes mon lion superbe et généreux » (Hugo) : « li-on » en diérèse.",
+    "worked": "La diérèse étire le mot et met en valeur la noblesse du lion, comparé à Hernani.",
+    "exercises": [
+     "Transcris trois mots en API.",
+     "Compte un alexandrin avec e muets.",
+     "Repère une synérèse.",
+     "Distingue rime masculine et féminine.",
+     "Analyse l’effet d’une diérèse."
+    ],
+    "test": [
+     "Que décrit la phonétique ?",
+     "Qu’est-ce que l’API ?",
+     "Quand le e muet se prononce-t-il ?",
+     "Qu’est-ce qu’une rime féminine ?",
+     "Qu’est-ce qu’une synérèse ?"
+    ],
+    "steps": [
+     "D’abord : Transcris.",
+     "Compte les syllabes.",
+     "Analyse les effets sonores."
+    ],
+    "answers": [
+     "les sons de la langue",
+     "l’alphabet phonétique international",
+     "devant consonne",
+     "une rime terminée par un e muet",
+     "la prononciation en une syllabe"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l10": {
+   "fr": {
+    "title": "Du latin au français",
+    "theory": "Le français vient du latin parlé (latin vulgaire), transformé par les influences gauloises et germaniques (francique). Les Serments de Strasbourg (842) sont le premier texte en langue romane. L’ordonnance de Villers-Cotterêts (1539) impose le français dans les actes juridiques.",
+    "sample": "Latin « caballum » → ancien français « cheval » ; latin savant « caballus » → « cavalier » (par l’italien).",
+    "worked": "Un même étymon donne des mots populaires (évolution phonétique) et savants (emprunt tardif) : ce sont des doublets.",
+    "exercises": [
+     "Explique l’origine du français.",
+     "Présente les Serments de Strasbourg.",
+     "Trouve deux autres doublets (populaire / savant).",
+     "Trouve trois mots d’origine francique.",
+     "Présente Villers-Cotterêts."
+    ],
+    "test": [
+     "De quel latin vient le français ?",
+     "Date des Serments de Strasbourg ?",
+     "Que fait l’ordonnance de 1539 ?",
+     "Qu’est-ce qu’un doublet ?",
+     "Cite une influence germanique."
+    ],
+    "steps": [
+     "D’abord : Repère l’étymon.",
+     "Ensuite : Suis l’évolution.",
+     "Distingue populaire et savant."
+    ],
+    "answers": [
+     "le latin parlé",
+     "842",
+     "impose le français dans les actes juridiques",
+     "deux mots issus d’un même étymon",
+     "le francique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l11": {
+   "fr": {
+    "title": "Lexicologie : formation des mots",
+    "theory": "Le lexique se forme par dérivation (préfixes, suffixes), composition, emprunt, abréviation et néologie. La sémantique étudie le sens : polysémie, synonymie, antonymie, hyperonymie, champs sémantiques.",
+    "sample": "« Mondialisation » = monde + -ial + -iser + -ation.",
+    "worked": "La dérivation suffixale successive transforme un nom en adjectif, verbe puis nom d’action.",
+    "exercises": [
+     "Décompose trois mots dérivés.",
+     "Distingue polysémie et homonymie.",
+     "Trouve un hyperonyme.",
+     "Repère un emprunt récent.",
+     "Analyse un néologisme littéraire."
+    ],
+    "test": [
+     "Qu’est-ce que la dérivation ?",
+     "Qu’est-ce que la polysémie ?",
+     "Qu’est-ce qu’un hyperonyme ?",
+     "Cite un procédé de néologie.",
+     "Décompose « mondialisation »."
+    ],
+    "steps": [
+     "D’abord : Décompose le mot.",
+     "Identifie le procédé.",
+     "Pour finir : Analyse le sens."
+    ],
+    "answers": [
+     "la formation par affixes",
+     "un mot à plusieurs sens",
+     "un terme générique",
+     "l’emprunt",
+     "monde + -ial + -iser + -ation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l12": {
+   "fr": {
+    "title": "L’énonciation",
+    "theory": "L’énonciation étudie la situation de parole : qui parle, à qui, où, quand. Benveniste distingue le discours (ancré dans la situation : je, tu, ici, maintenant) et le récit (coupé de l’énonciation : il, passé simple). Les modalisateurs expriment le degré de certitude.",
+    "sample": "« Je pense qu’il viendra peut-être demain. »",
+    "worked": "« je », « demain » (déictiques) ancrent l’énoncé ; « peut-être » et « je pense » modalisent l’assertion.",
+    "exercises": [
+     "Repère les déictiques.",
+     "Distingue discours et récit.",
+     "Relève les modalisateurs.",
+     "Analyse l’énonciation d’un poème lyrique.",
+     "Réécris un discours en récit."
+    ],
+    "test": [
+     "Que étudie l’énonciation ?",
+     "Qui distingue discours et récit ?",
+     "Qu’est-ce qu’un déictique ?",
+     "Qu’est-ce qu’un modalisateur ?",
+     "Temps typique du récit ?"
+    ],
+    "steps": [
+     "D’abord : Repère qui parle.",
+     "Relève les déictiques.",
+     "Analyse la modalisation."
+    ],
+    "answers": [
+     "la situation de parole",
+     "Benveniste",
+     "un mot qui renvoie à la situation",
+     "une marque du degré de certitude",
+     "le passé simple"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l13": {
+   "fr": {
+    "title": "Qu’est-ce que la littérature comparée ?",
+    "theory": "La littérature comparée étudie les œuvres de langues et de cultures différentes : influences, réception, traductions, mythes et genres communs. Elle croise les littératures nationales et les arts.",
+    "sample": "Comparer « Don Quichotte » (Cervantès) et « Madame Bovary » : deux personnages qui confondent livres et réalité.",
+    "worked": "La comparaison révèle un motif partagé (le bovarysme, le donquichottisme) au-delà des langues et des siècles.",
+    "exercises": [
+     "Définis la littérature comparée.",
+     "Propose un couple d’œuvres à comparer.",
+     "Analyse une traduction.",
+     "Étudie la réception d’une œuvre étrangère.",
+     "Compare un texte et un film."
+    ],
+    "test": [
+     "Que étudie la littérature comparée ?",
+     "Quel motif partagent Don Quichotte et Emma ?",
+     "Qui a écrit « Don Quichotte » ?",
+     "Qu’est-ce que la réception ?",
+     "La comparée inclut-elle les autres arts ?"
+    ],
+    "steps": [
+     "D’abord : Choisis les œuvres.",
+     "Repère le point commun.",
+     "Analyse les différences."
+    ],
+    "answers": [
+     "les œuvres de langues et cultures différentes",
+     "la confusion entre livres et réalité",
+     "Cervantès",
+     "la manière dont une œuvre est lue",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l14": {
+   "fr": {
+    "title": "Mythes et réécritures",
+    "theory": "Les mythes (Orphée, Œdipe, Médée, Antigone) sont réécrits à travers les siècles et les cultures. Chaque réécriture adapte le mythe à ses enjeux. On étudie les invariants (mythèmes) et les variations.",
+    "sample": "Antigone : Sophocle (Ve s. av. J.-C.), Anouilh (1944), Bauchau (1997).",
+    "worked": "Chez Anouilh, en pleine Occupation, Antigone dit non à Créon : le mythe se charge d’un sens politique contemporain.",
+    "exercises": [
+     "Identifie les mythèmes d’Antigone.",
+     "Compare Sophocle et Anouilh.",
+     "Présente une réécriture d’Orphée.",
+     "Pourquoi réécrire un mythe ?",
+     "Propose une réécriture contemporaine."
+    ],
+    "test": [
+     "Qu’est-ce qu’un mythème ?",
+     "En quelle année Anouilh écrit-il « Antigone » ?",
+     "Que change le contexte de l’Occupation ?",
+     "Cite trois mythes réécrits.",
+     "Qui est l’auteur antique d’« Antigone » ?"
+    ],
+    "steps": [
+     "Repère les invariants.",
+     "Repère les variations.",
+     "Interprète selon le contexte."
+    ],
+    "answers": [
+     "un élément invariant du mythe",
+     "1944",
+     "le sens politique de la révolte",
+     "Orphée, Œdipe, Médée",
+     "Sophocle"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l15": {
+   "fr": {
+    "title": "Latin : déclinaisons et syntaxe de base",
+    "theory": "Le latin est une langue à déclinaisons : la terminaison du nom indique sa fonction (nominatif sujet, accusatif COD, génitif complément du nom, datif COI, ablatif circonstanciel). L’ordre des mots est libre.",
+    "sample": "« Puella rosam amat. » (La jeune fille aime la rose.)",
+    "worked": "« puella » (nominatif, sujet) ; « rosam » (accusatif, COD) ; « amat » (verbe). On pourrait écrire « Rosam puella amat ».",
+    "exercises": [
+     "Décline « rosa » au singulier.",
+     "Traduis une phrase simple.",
+     "Identifie les cas d’une phrase.",
+     "Conjugue « amare » au présent.",
+     "Trouve des mots français issus de « rosa »."
+    ],
+    "test": [
+     "Que indique la terminaison ?",
+     "Cas du sujet ?",
+     "Cas du COD ?",
+     "L’ordre des mots est-il fixe ?",
+     "Fonction de « rosam » ?"
+    ],
+    "steps": [
+     "Repère les terminaisons.",
+     "Ensuite : Identifie les cas.",
+     "Pour finir : Traduis."
+    ],
+    "answers": [
+     "la fonction",
+     "le nominatif",
+     "l’accusatif",
+     "non",
+     "COD"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l16": {
+   "fr": {
+    "title": "Civilisation latine : Virgile et l’Énéide",
+    "theory": "L’« Énéide » de Virgile (Ier siècle av. J.-C.) raconte la fuite d’Énée après la chute de Troie et la fondation de Rome. Épopée nationale sous Auguste, elle mêle destin, piété (pietas) et douleur (Didon abandonnée).",
+    "sample": "Didon, reine de Carthage, se tue après le départ d’Énée, qui obéit au destin.",
+    "worked": "Le conflit entre l’amour et la mission révèle la pietas d’Énée et le coût humain de la fondation de Rome.",
+    "exercises": [
+     "Résume l’« Énéide ».",
+     "Qu’est-ce que la pietas ?",
+     "Analyse l’épisode de Didon.",
+     "Compare Énée et Ulysse.",
+     "Présente une réécriture de Didon."
+    ],
+    "test": [
+     "Qui a écrit l’« Énéide » ?",
+     "Sous quel empereur ?",
+     "Que fonde Énée ?",
+     "Qui est Didon ?",
+     "Que signifie « pietas » ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’épisode.",
+     "Ensuite : Repère les valeurs.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Virgile",
+     "Auguste",
+     "Rome (ses origines)",
+     "la reine de Carthage",
+     "le respect des devoirs envers les dieux, la patrie, la famille"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l17": {
+   "fr": {
+    "title": "Ovide et la postérité des Métamorphoses",
+    "theory": "Les « Métamorphoses » d’Ovide (Ier siècle) rassemblent environ deux cent cinquante mythes de transformation, du chaos à Auguste. Cette œuvre a nourri la littérature et les arts européens jusqu’à aujourd’hui.",
+    "sample": "Le mythe de Pygmalion, sculpteur qui tombe amoureux de sa statue, inspire Rousseau, Shaw et le cinéma.",
+    "worked": "Le motif de l’œuvre qui prend vie interroge le désir et la création artistique, d’où sa fécondité.",
+    "exercises": [
+     "Présente la structure des « Métamorphoses ».",
+     "Analyse le mythe de Pygmalion.",
+     "Suis une réécriture moderne.",
+     "Pourquoi Ovide a-t-il tant influencé l’Europe ?",
+     "Compare Ovide et Virgile."
+    ],
+    "test": [
+     "Combien de mythes environ ?",
+     "Qui est Pygmalion ?",
+     "Qui a écrit « Pygmalion » au XXe siècle ?",
+     "Qu’interroge ce mythe ?",
+     "À quel siècle écrit Ovide ?"
+    ],
+    "steps": [
+     "D’abord : Repère le mythe.",
+     "Suis ses réécritures.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "environ deux cent cinquante",
+     "un sculpteur amoureux de sa statue",
+     "George Bernard Shaw",
+     "le désir et la création",
+     "au Ier siècle"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l18": {
+   "fr": {
+    "title": "Méthodologie : le commentaire et la dissertation à l’université",
+    "theory": "À l’université, le commentaire et la dissertation demandent une problématisation précise, une analyse stylistique fine, des références critiques et une maîtrise de l’histoire littéraire. La bibliographie et la citation des sources sont rigoureuses.",
+    "sample": "Introduction : amorce, présentation du texte, problématique, annonce d’un plan en trois parties.",
+    "worked": "La problématique doit dégager un enjeu interprétatif, non une simple question descriptive.",
+    "exercises": [
+     "Rédige une problématique interprétative.",
+     "Construis un plan en trois parties.",
+     "Intègre une référence critique.",
+     "Rédige une bibliographie normée.",
+     "Analyse un fait de style dans un paragraphe."
+    ],
+    "test": [
+     "Que doit dégager la problématique ?",
+     "Combien de parties en général ?",
+     "Pourquoi citer la critique ?",
+     "Qu’est-ce qu’une amorce ?",
+     "Que contient une bibliographie ?"
+    ],
+    "steps": [
+     "D’abord : Problématise.",
+     "Ensuite : Construis le plan.",
+     "Rédige en analysant.",
+     "Vérifie les références."
+    ],
+    "answers": [
+     "un enjeu interprétatif",
+     "trois",
+     "pour situer son interprétation",
+     "une entrée en matière",
+     "les références des ouvrages utilisés"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l19": {
+   "fr": {
+    "title": "Lire un texte critique",
+    "theory": "Lire un texte critique, c’est repérer la thèse, les concepts, la méthode et les exemples. On distingue critique biographique, historique, thématique, formaliste, sociologique. On résume puis on discute.",
+    "sample": "Sainte-Beuve explique l’œuvre par la vie de l’auteur ; Proust répond dans « Contre Sainte-Beuve » que le livre est le produit d’un « autre moi ».",
+    "worked": "Le débat oppose deux conceptions : l’œuvre expliquée par la biographie ou par une création autonome.",
+    "exercises": [
+     "Résume un texte critique.",
+     "Identifie sa méthode.",
+     "Présente le débat Proust/Sainte-Beuve.",
+     "Discute une thèse critique.",
+     "Applique une méthode à un texte."
+    ],
+    "test": [
+     "Que repère-t-on dans un texte critique ?",
+     "Méthode de Sainte-Beuve ?",
+     "Que répond Proust ?",
+     "Cite trois approches critiques.",
+     "Que fait-on après le résumé ?"
+    ],
+    "steps": [
+     "D’abord : Lis le texte.",
+     "Ensuite : Repère la thèse.",
+     "Identifie la méthode.",
+     "Pour finir : Discute."
+    ],
+    "answers": [
+     "thèse, concepts, méthode, exemples",
+     "biographique",
+     "l’œuvre vient d’un « autre moi »",
+     "biographique, formaliste, sociologique",
+     "on discute"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l20": {
+   "fr": {
+    "title": "L’atelier d’écriture",
+    "theory": "L’atelier d’écriture développe la créativité et la compréhension des formes. On écrit sous contrainte (Oulipo), on pastiche, on réécrit. Écrire aide à lire en comprenant les choix de l’auteur.",
+    "sample": "Contrainte oulipienne : le lipogramme (« La Disparition » de Perec, sans la lettre e).",
+    "worked": "La contrainte stimule l’invention : elle oblige à chercher des solutions inattendues.",
+    "exercises": [
+     "Écris un lipogramme de cinq lignes.",
+     "Rédige un pastiche.",
+     "Réécris un texte dans un autre registre.",
+     "Qu’est-ce que l’Oulipo ?",
+     "Écris sous la contrainte « S+7 »."
+    ],
+    "test": [
+     "Qu’est-ce qu’un lipogramme ?",
+     "Qui a écrit « La Disparition » ?",
+     "Qu’est-ce qu’un pastiche ?",
+     "Que signifie Oulipo ?",
+     "À quoi sert la contrainte ?"
+    ],
+    "steps": [
+     "Choisis une contrainte.",
+     "Ensuite : Écris attentivement tout ton travail.",
+     "Relis et analyse tes choix."
+    ],
+    "answers": [
+     "un texte sans une lettre",
+     "Georges Perec",
+     "une imitation du style",
+     "Ouvroir de littérature potentielle",
+     "à stimuler l’invention"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l21": {
+   "fr": {
+    "title": "Recherche documentaire et bibliothèques",
+    "theory": "La recherche documentaire utilise les catalogues (SUDOC, BnF, Gallica), les bases de données et les éditions critiques. On distingue sources primaires (œuvres) et secondaires (critique), et on évalue la fiabilité.",
+    "sample": "Gallica (BnF) donne accès à des éditions originales numérisées des « Fleurs du mal ».",
+    "worked": "Consulter l’édition originale permet de voir les pièces condamnées et l’ordre voulu par Baudelaire.",
+    "exercises": [
+     "Cherche un ouvrage dans le SUDOC.",
+     "Trouve une édition originale sur Gallica.",
+     "Distingue sources primaires et secondaires.",
+     "Évalue la fiabilité d’un site.",
+     "Rédige une notice bibliographique."
+    ],
+    "test": [
+     "Qu’est-ce que Gallica ?",
+     "Qu’est-ce que le SUDOC ?",
+     "Qu’est-ce qu’une source primaire ?",
+     "Qu’est-ce qu’une édition critique ?",
+     "Pourquoi évaluer la fiabilité ?"
+    ],
+    "steps": [
+     "Définis ta recherche.",
+     "Interroge les catalogues.",
+     "Ensuite : Évalue les sources.",
+     "Note les références."
+    ],
+    "answers": [
+     "la bibliothèque numérique de la BnF",
+     "le catalogue des bibliothèques universitaires",
+     "une œuvre",
+     "une édition établie avec variantes et notes",
+     "pour éviter les erreurs"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l22": {
+   "fr": {
+    "title": "Les genres littéraires",
+    "theory": "La théorie des genres distingue traditionnellement l’épique, le lyrique et le dramatique (Aristote, puis le romantisme). Les genres sont des conventions historiques qui évoluent, se mêlent et se contestent.",
+    "sample": "Le poème en prose mêle prose et poésie ; le roman-poème brouille les frontières.",
+    "worked": "Les formes hybrides montrent que les genres sont des repères souples, non des essences.",
+    "exercises": [
+     "Présente la triade des genres.",
+     "Analyse une forme hybride.",
+     "Que dit Aristote du genre dramatique ?",
+     "Montre l’évolution d’un genre.",
+     "Discute : les genres existent-ils ?"
+    ],
+    "test": [
+     "Quels sont les trois grands genres ?",
+     "Qui théorise le premier les genres ?",
+     "Qu’est-ce qu’une forme hybride ?",
+     "Les genres sont-ils fixes ?",
+     "Cite une forme hybride."
+    ],
+    "steps": [
+     "D’abord : Identifie le genre.",
+     "Repère ses conventions.",
+     "Pour finir : Analyse les écarts."
+    ],
+    "answers": [
+     "épique, lyrique, dramatique",
+     "Aristote",
+     "une forme qui mêle les genres",
+     "non",
+     "le poème en prose"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l23": {
+   "fr": {
+    "title": "L’explication de texte à l’oral",
+    "theory": "L’explication orale universitaire suit un projet de lecture, organise l’analyse et respecte un temps limité. On parle à partir de notes, on regarde le jury, on cite précisément et on répond aux questions avec nuance.",
+    "sample": "Temps : dix minutes d’explication, cinq minutes d’échange.",
+    "worked": "Le respect du temps oblige à hiérarchiser les analyses et à aller à l’essentiel.",
+    "exercises": [
+     "Prépare une explication de dix minutes.",
+     "Rédige des notes efficaces.",
+     "Entraîne-toi à citer.",
+     "Prépare des réponses à des questions.",
+     "Évalue un camarade."
+    ],
+    "test": [
+     "Que suit l’explication ?",
+     "Parle-t-on à partir d’un texte rédigé ?",
+     "Pourquoi respecter le temps ?",
+     "Comment répondre aux questions ?",
+     "Que faut-il citer ?"
+    ],
+    "steps": [
+     "D’abord : Prépare le projet.",
+     "Ensuite : Organise les notes.",
+     "Ensuite : Entraîne-toi.",
+     "Réponds avec nuance."
+    ],
+    "answers": [
+     "un projet de lecture",
+     "non, à partir de notes",
+     "pour hiérarchiser",
+     "avec nuance",
+     "précisément le texte"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l24": {
+   "fr": {
+    "title": "Lire une œuvre intégrale à l’université",
+    "theory": "L’étude universitaire d’une œuvre intégrale exige une lecture complète, une fiche (structure, personnages, thèmes, citations), la connaissance du contexte et de la réception, et la lecture d’études critiques.",
+    "sample": "Fiche pour « Phèdre » : structure en cinq actes, personnages, thèmes (passion, faute, lumière), citations clés.",
+    "worked": "La fiche permet de mobiliser rapidement l’œuvre pour un commentaire ou une dissertation.",
+    "exercises": [
+     "Réalise une fiche d’œuvre.",
+     "Relève dix citations clés.",
+     "Présente le contexte de création.",
+     "Résume deux articles critiques.",
+     "Construis une problématique sur l’œuvre."
+    ],
+    "test": [
+     "Que contient une fiche d’œuvre ?",
+     "Pourquoi connaître la réception ?",
+     "Combien d’actes dans « Phèdre » ?",
+     "Pourquoi relever des citations ?",
+     "Que lire en plus de l’œuvre ?"
+    ],
+    "steps": [
+     "D’abord : Lis l’œuvre.",
+     "Ensuite : Fais la fiche.",
+     "Ensuite : Lis la critique.",
+     "Pour finir : Problématise."
+    ],
+    "answers": [
+     "structure, personnages, thèmes, citations",
+     "pour comprendre l’histoire des lectures",
+     "cinq",
+     "pour argumenter",
+     "des études critiques"
+    ]
+   }
+  }
+ }
+}
