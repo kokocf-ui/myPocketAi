@@ -25,9 +25,9 @@ assert.match(html,/module-results-back pocket-step-back/,'results back is the �
 
 const css=html.slice(html.indexOf('Full-screen navigation hides the dock'));
 assert.match(css,/\.pocket-step-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)\{[^}]*height:50px!important[^}]*font-size:0!important/,'‹ keeps the original 50px button height, text hidden');
-assert.match(css,/\.pocket-step-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'‹'/,'step-back shows ‹');
+assert.match(css,/\.pocket-step-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M15\.5 3\.5L8 12/,'step-back shows ‹');
 assert.match(css,/details-mode[^{]*#moduleLayerBack[^{]*\{display:none!important/,'Detalii locație has no top Înapoi');
 assert.match(css,/#view-module\.pocket-xnav\.active[^{]*\.module-home-btn\{grid-column:3!important[^}]*height:50px!important/,'✕ sits on the right with the original height');
-assert.match(css,/\.module-home-btn::before\{content:'✕'/,'Home shows ✕');
+assert.match(css,/\.module-home-btn::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M5\.5 5\.5L18\.5 18\.5/,'Home shows ✕');
 assert.match(css,/#view-module\.pocket-xnav\.active:is\(\.module-landing,\.route-searching,\.route-results-active\)/,'landing, loading and results stay inside the frame');
 console.log('maps/travel step-back ok');

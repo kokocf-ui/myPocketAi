@@ -24,9 +24,9 @@ const css=BOTTOM_NAV_STEP_STYLE;
 const F=':not(#pocket-frame-a):not(#pocket-frame-b)';
 const rule=selector=>{const i=css.indexOf(selector+'{');assert.ok(i>=0,'missing rule '+selector);return css.slice(i,css.indexOf('}',i));};
 assert.match(rule('html body .pocket-dock-close'+F),/width:58px!important[^}]*height:var\(--pocket-orig-h,48px\)[^}]*font-size:0!important/,'✕ compact, original height');
-assert.match(css,/\.pocket-dock-close:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'✕'/,'Acasă shows ✕');
+assert.match(css,/\.pocket-dock-close:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M5\.5 5\.5L18\.5 18\.5/,'Acasă shows ✕');
 assert.match(rule('html body .pocket-dock-back'+F),/width:50px!important[^}]*height:var\(--pocket-orig-h,48px\)[^}]*font-size:0!important/,'‹ compact, original height');
-assert.match(css,/\.pocket-dock-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'‹'/,'Înapoi shows ‹');
+assert.match(css,/\.pocket-dock-back:not\(#pocket-frame-a\):not\(#pocket-frame-b\)::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M15\.5 3\.5L8 12/,'Înapoi shows ‹');
 
 const HOME='html body main.page>#view-home.active'+F;
 assert.match(rule(HOME),/height:100%!important;max-height:none!important/,'home fills the frame');

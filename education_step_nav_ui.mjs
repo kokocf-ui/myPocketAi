@@ -1,3 +1,4 @@
+import {NAV_X_GLYPH,NAV_BACK_GLYPH,NAV_GLYPH_HOST} from './nav_glyph_css.mjs';
 // Education ("Învățare și educație") navigation, 2026-12-01.
 // Same two-button rule as Maps and Hotels:
 //  - former "← Acasă" becomes a compact ✕ on the RIGHT and still exits to the main screen;
@@ -25,11 +26,15 @@ ${V}>.module-heading-row>:not(.section-title){flex:0 0 auto!important}
 ${V}{--pocket-edu-row-h:clamp(50px,7dvh,60px)}
 ${V}>.module-actions-row>.pocket-edu-back{grid-column:1!important;grid-row:1!important;height:var(--pocket-edu-row-h)!important;min-height:var(--pocket-edu-row-h)!important;max-height:var(--pocket-edu-row-h)!important}
 ${V}>.module-actions-row>.pocket-edu-close{grid-column:3!important;grid-row:1!important;flex:none!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:var(--pocket-edu-row-h)!important;min-height:var(--pocket-edu-row-h)!important;max-height:var(--pocket-edu-row-h)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important;justify-self:end!important;white-space:nowrap!important;overflow:hidden!important}
-${V}>.module-actions-row>.pocket-edu-close::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
+${V}>.module-actions-row>.pocket-edu-close{${NAV_GLYPH_HOST}}
+${V}>.module-actions-row>.pocket-edu-close::before{${NAV_X_GLYPH}}
 ${V}>.module-actions-row>:not(.pocket-edu-back):not(.pocket-edu-close){grid-column:1/-1!important}
 ${V}>.module-actions-row>#returnToSearchSource{display:none!important}
-${V}>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain!important;margin-top:0!important}
+${V}>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;padding-bottom:0!important;scroll-padding-bottom:0!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain!important;margin-top:0!important}
 ${V}>#moduleContent>.education-toolbar.pocket-back-extracted:empty{display:none!important}
+/* 2026-12-02: the last frame of every Education screen reaches the dock (no short frames). */
+${V}>#moduleContent:not(:has(>.education-grid)){display:flex!important;flex-direction:column!important}
+${V}>#moduleContent:not(:has(>.education-grid))>:is(.math-choice-panel,.science-choice-panel,.lit-panel,.hg-panel,.exam-panel,.education-panel,.practical-panel,.computing-panel):last-child{flex-grow:1!important;min-height:0!important;max-height:100%!important}
 ${V}.learning-choose>#moduleContent>.education-grid{margin-top:0!important}
 /* Choices start right under their heading; the panel itself fills the frame. */
 ${V}>#moduleContent .lit-panel>.lit-options{margin-top:4px!important;margin-bottom:0!important;align-content:start!important}

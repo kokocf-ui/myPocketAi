@@ -392,8 +392,11 @@ function evaCreatorPhotoTabs(work){
   generated.hidden=edit;edited.hidden=!edit;
   newBtn.setAttribute('aria-pressed',String(!edit));
   editBtn.setAttribute('aria-pressed',String(edit));
-  if(!edit)newBtn.classList.add('primary-btn');else newBtn.classList.remove('primary-btn');
-  if(edit)editBtn.classList.add('primary-btn');else editBtn.classList.remove('primary-btn');
+  // Both tabs keep the same 3D button family; only the selected one turns app crimson.
+  for(const [button,on] of [[newBtn,!edit],[editBtn,edit]]){
+   button.classList.toggle('primary-btn',on);button.classList.toggle('extra-work-primary',on);
+   button.classList.toggle('secondary-btn',!on);button.classList.toggle('extra-work-button',!on);
+  }
  }
  tabs.append(newBtn,editBtn);area.append(tabs,generated,edited);
  const header=extraToolsEl('div','eva-photo-header');
@@ -413,8 +416,8 @@ export const CREATOR_IMAGE_AI_STYLE=String.raw`
 .eva-photo-header{display:flex;align-items:center;gap:8px;min-height:40px}
 .eva-photo-header .extra-creator-subtitle{flex:1;text-align:center;min-width:0;margin:0!important;font-size:clamp(14px,2.5vw,18px)!important}
 .eva-photo-header .extra-creator-subback{flex:0 0 auto;width:auto!important;min-height:38px!important}
-.eva-photo-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0 9px}
-.eva-photo-tabs button{min-width:0;width:100%;min-height:41px;font-size:clamp(12px,3vw,15px)}
+.eva-photo-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:8px;margin:6px 0 9px}
+#view-module .eva-photo-tabs>button{box-sizing:border-box!important;min-width:0!important;width:100%!important;height:56px!important;min-height:56px!important;max-height:56px!important;margin:0!important;padding:4px 8px!important;font-size:clamp(12px,3.4vw,15px)!important;font-weight:800!important;line-height:1.2!important;white-space:normal!important}
 .eva-photo-tabs button[aria-pressed="true"]{background:#752b49!important;color:white!important}
 .eva-photo-panel{display:flex;flex-direction:column;gap:8px;min-width:0;overflow-x:hidden}
 .eva-photo-panel[hidden]{display:none!important}

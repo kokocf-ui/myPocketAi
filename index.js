@@ -10,6 +10,7 @@ import {EDUCATION_MOBILE_CONTAINMENT_STYLE} from './education_mobile_containment
 import {EDUCATION_STEP_NAV_STYLE,EDUCATION_STEP_NAV_SCRIPT} from './education_step_nav_ui.mjs';
 import {ORGANIZE_STEP_NAV_STYLE,ORGANIZE_STEP_NAV_SCRIPT} from './organize_step_nav_ui.mjs';
 import {TOOLS_STEP_NAV_STYLE,TOOLS_STEP_NAV_SCRIPT} from './tools_step_nav_ui.mjs';
+import {NAV_X_GLYPH,NAV_BACK_GLYPH,NAV_GLYPH_HOST} from './nav_glyph_css.mjs';
 import {BOTTOM_NAV_STEP_STYLE,BOTTOM_NAV_STEP_SCRIPT} from './bottom_nav_step_ui.mjs';
 import {practicalValidatePack,practicalLoadPack,practicalCheckpointCorrect,practicalCanSelfReview} from './practical_course_pack_loader.mjs';
 import {PRACTICAL_WORKSHOP_SCRIPT,PRACTICAL_WORKSHOP_STYLE} from './practical_workshop_ui.mjs';
@@ -142,7 +143,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.166 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.167 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -151,7 +152,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.166",
+  version: "1.0.167",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3887,7 +3888,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.166'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.167'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -27884,7 +27885,7 @@ html body>main.page>#view-assistant.active>#chatHomePlaceholder{display:none!imp
 html body #view-assistant .assistant-actions{grid-template-columns:minmax(0,1fr) auto!important;margin-bottom:8px!important}
 html body #view-assistant .assistant-actions>#newChatBtn{order:0!important;grid-column:1!important}
 html body #view-assistant .assistant-actions>.back-btn{order:1!important;grid-column:2!important;width:58px!important;min-width:58px!important;max-width:58px!important;padding:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;justify-content:center!important;align-items:center!important}
-html body #view-assistant .assistant-actions>.back-btn::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
+html body #view-assistant .assistant-actions>.back-btn{${NAV_GLYPH_HOST}}html body #view-assistant .assistant-actions>.back-btn::before{${NAV_X_GLYPH}}
 /* Conversations: the saved-history list fills the frame, the clear button stays at the bottom. */
 html body>main.page>#view-conversations.active{display:flex!important;flex-direction:column!important;height:100%!important;min-height:min(100%,300px)!important}
 html body>main.page>#view-conversations.active>*{flex:0 0 auto!important}
@@ -27903,7 +27904,7 @@ html body .answer-reader:not(#pocket-frame-a):not(#pocket-frame-b){top:var(--poc
 
 /* Step-by-step Back: one compact arrow button, always on the left. */
 html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b){flex:0 0 auto!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:50px!important;min-height:50px!important;max-height:50px!important;margin:0!important;padding:0!important;display:inline-grid!important;place-items:center!important;box-sizing:border-box!important;border:1px solid #eab3c1!important;border-radius:17px!important;background:linear-gradient(145deg,#913653,#63213c)!important;color:#fff!important;box-shadow:inset 0 2px 0 rgba(255,255,255,.125),0 4px 0 #331323,0 8px 15px rgba(0,0,0,.4)!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;text-indent:0!important;overflow:hidden!important;white-space:nowrap!important;order:-1!important;align-self:center!important}
-html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b)::before{content:'‹' / '';font-size:34px;line-height:1;font-weight:800;transform:translate(-1px,-2px)}
+html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b){${NAV_GLYPH_HOST}}html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b)::before{${NAV_BACK_GLYPH}}
 html body .pocket-step-back:not(#pocket-frame-a):not(#pocket-frame-b):active{transform:translateY(3px)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 1px 0 #331323,0 3px 6px rgba(0,0,0,.25)!important}
 html body .module-quick-header:not(#pocket-frame-a):not(#pocket-frame-b){justify-content:flex-start!important}
 html body .module-quick-header:not(#pocket-frame-a):not(#pocket-frame-b)>h2{flex:1 1 0!important;min-width:0!important;text-align:left!important}
@@ -27926,7 +27927,7 @@ html body #view-module.pocket-xnav.active:has(#returnToSearchSource):not(#pocket
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-heading-row>.section-title{margin:0!important;text-align:left!important;font-size:clamp(17px,4.6vw,23px)!important;line-height:1.15!important}
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>#returnToSearchSource{grid-column:1!important;grid-row:1!important}
 html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn{grid-column:3!important;grid-row:1!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:50px!important;min-height:50px!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important}
-html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
+html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn{${NAV_GLYPH_HOST}}html body #view-module.pocket-xnav.active:not(#pocket-frame-a):not(#pocket-frame-b) .module-actions-row>.module-home-btn::before{${NAV_X_GLYPH}}
 html body #view-module.pocket-xnav.active:is(.module-landing,.route-searching,.route-results-active):not(#pocket-frame-a):not(#pocket-frame-b)>#moduleContent{grid-row:2!important;align-self:stretch!important;height:100%!important;min-height:0!important;max-height:100%!important;overflow-y:auto!important;overscroll-behavior:contain!important}
 ${EDUCATION_STEP_NAV_STYLE}
 ${ORGANIZE_STEP_NAV_STYLE}

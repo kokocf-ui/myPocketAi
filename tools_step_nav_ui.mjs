@@ -1,3 +1,4 @@
+import {NAV_X_GLYPH,NAV_BACK_GLYPH,NAV_GLYPH_HOST} from './nav_glyph_css.mjs';
 // "Mai multe instrumente" (More tools) navigation and framing, 2026-12-01.
 // Same two-button rule as Maps, Hotels, Education and Organisation:
 //  - former "← Acasă" becomes a compact ✕ on the RIGHT and still exits to the main screen;
@@ -29,9 +30,11 @@ ${V}>.module-heading-row>.section-title{flex:1 1 auto!important;min-width:0!impo
 ${V}>.module-heading-row>:not(.section-title){flex:0 0 auto!important;margin:0!important}
 ${V}>.module-heading-row>.extra-work-head:empty,${V}>.module-heading-row>.pocket-voice-info{display:none!important}
 ${V}>.module-actions-row>.pocket-tools-back{grid-column:1!important;grid-row:1!important;order:0!important;flex:0 0 50px!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:var(--pocket-tools-row-h)!important;min-height:var(--pocket-tools-row-h)!important;max-height:var(--pocket-tools-row-h)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important;justify-self:start!important;white-space:nowrap!important;overflow:hidden!important}
-${V}>.module-actions-row>.pocket-tools-back::before{content:'‹' / '';font-size:34px;line-height:1;font-weight:700;transform:translateY(-2px)}
+${V}>.module-actions-row>.pocket-tools-back{${NAV_GLYPH_HOST}}
+${V}>.module-actions-row>.pocket-tools-back::before{${NAV_BACK_GLYPH}}
 ${V}>.module-actions-row>.pocket-tools-close{grid-column:3!important;grid-row:1!important;order:0!important;flex:none!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:var(--pocket-tools-row-h)!important;min-height:var(--pocket-tools-row-h)!important;max-height:var(--pocket-tools-row-h)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important;justify-self:end!important;white-space:nowrap!important;overflow:hidden!important}
-${V}>.module-actions-row>.pocket-tools-close::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
+${V}>.module-actions-row>.pocket-tools-close{${NAV_GLYPH_HOST}}
+${V}>.module-actions-row>.pocket-tools-close::before{${NAV_X_GLYPH}}
 ${V}>.module-actions-row>:not(.pocket-tools-back):not(.pocket-tools-close){grid-column:1/-1!important}
 ${V}>.module-actions-row>#returnToSearchSource{display:none!important}
 /* The landing page has only ✕ (its Back only repeated Home). */
@@ -72,7 +75,8 @@ ${M}>.extra-fun-dialog{height:100%!important;max-height:100%!important;min-heigh
 ${M} .extra-fun-dialog-head{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:10px!important}
 ${M} .extra-fun-dialog-head>h2{flex:1 1 auto!important;min-width:0!important;margin:0!important;text-align:left!important}
 ${M} .extra-fun-dialog-head>.pocket-tools-back{order:-1!important;flex:0 0 50px!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:var(--pocket-orig-h,48px)!important;min-height:var(--pocket-orig-h,48px)!important;max-height:var(--pocket-orig-h,48px)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;overflow:hidden!important}
-${M} .extra-fun-dialog-head>.pocket-tools-back::before{content:'‹' / '';font-size:32px;line-height:1;font-weight:700;transform:translateY(-2px)}
+${M} .extra-fun-dialog-head>.pocket-tools-back{${NAV_GLYPH_HOST}}
+${M} .extra-fun-dialog-head>.pocket-tools-back::before{${NAV_BACK_GLYPH}}
 ${M} .extra-fun-sudoku{width:min(100%,340px,max(216px,calc(100dvh - var(--pocket-header-space,84px) - var(--pocket-dock-space,92px) - 290px)))!important}
 ${M} .extra-fun-generated-grid{width:min(100%,380px,max(290px,calc(100dvh - var(--pocket-header-space,84px) - var(--pocket-dock-space,92px) - 240px)))!important}
 `;

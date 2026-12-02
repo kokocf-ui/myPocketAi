@@ -30,11 +30,11 @@ assert.match(rule(V+'.pocket-org-has-mic'),/grid-template-rows:auto auto minmax\
 const close=rule(V+'>.module-actions-row>.pocket-org-close');
 assert.match(close,/grid-column:3!important;grid-row:1!important/,'✕ on the right of the header');
 assert.match(close,/height:var\(--pocket-org-row-h\)!important[^}]*font-size:0!important/,'✕ keeps the original height, text hidden');
-assert.match(css,/\.pocket-org-close::before\{content:'✕'/,'Home shows ✕');
+assert.match(css,/\.pocket-org-close::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M5\.5 5\.5L18\.5 18\.5/,'Home shows ✕');
 const back=rule(V+'>.module-actions-row>.pocket-org-back');
 assert.match(back,/grid-column:1!important;grid-row:1!important/,'‹ on the left of the header');
 assert.match(back,/height:var\(--pocket-org-row-h\)!important/,'‹ has the same height as ✕');
-assert.match(css,/\.pocket-org-back::before\{content:'‹'/,'Back shows ‹');
+assert.match(css,/\.pocket-org-back::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M15\.5 3\.5L8 12/,'Back shows ‹');
 assert.match(rule(V+':has(>.module-actions-row>.pocket-org-back)>.module-heading-row'),/grid-column:2\/3!important/,'title between ‹ and ✕');
 assert.match(rule(V+'>.module-heading-row'),/grid-column:1\/3!important/,'landing: title left, only ✕ on the right');
 // Round microphone under ✕, Assistant style.

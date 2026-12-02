@@ -25,9 +25,9 @@ const rule=selector=>{const i=css.indexOf(selector+'{');assert.ok(i>=0,'missing 
 assert.match(rule(V),/grid-template-columns:auto minmax\(0,1fr\) auto!important/,'header is [‹][title][✕]');
 assert.match(rule(V),/--pocket-tools-row-h:clamp\(50px,7dvh,60px\)/,'original Acasă/Înapoi height');
 assert.match(rule(V+'>.module-actions-row>.pocket-tools-close'),/grid-column:3!important;grid-row:1!important[^}]*height:var\(--pocket-tools-row-h\)!important[^}]*font-size:0!important/,'✕ right, original height');
-assert.match(css,/\.pocket-tools-close::before\{content:'✕'/,'Home shows ✕');
+assert.match(css,/\.pocket-tools-close::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M5\.5 5\.5L18\.5 18\.5/,'Home shows ✕');
 assert.match(rule(V+'>.module-actions-row>.pocket-tools-back'),/grid-column:1!important;grid-row:1!important[^}]*height:var\(--pocket-tools-row-h\)!important/,'‹ left, same height');
-assert.match(css,/\.pocket-tools-back::before\{content:'‹'/,'Back shows ‹');
+assert.match(css,/\.pocket-tools-back::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M15\.5 3\.5L8 12/,'Back shows ‹');
 assert.match(rule(V+'.extra-tools-v2-main>.module-actions-row>.extra-work-nav-back'),/display:none!important/,'landing: only ✕');
 assert.match(css,/>\.module-heading-row>\.pocket-voice-info\{display:none!important\}/,'no voice ⓘ in More tools');
 assert.match(rule(V+'>#moduleContent'),/grid-row:2!important[^}]*overflow-y:auto!important/,'content scrolls only inside the frame');

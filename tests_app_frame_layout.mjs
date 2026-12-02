@@ -16,7 +16,7 @@ assert.match(tail,/#view-assistant\.active>#sharedChatShell\{flex:1 1 0%!importa
 assert.match(tail,/#view-assistant \.assistant-actions\{grid-template-columns:minmax\(0,1fr\) auto!important/,'assistant actions: wide left button, compact right button');
 assert.match(tail,/\.assistant-actions>#newChatBtn\{order:0!important;grid-column:1!important\}/,'New conversation is on the left');
 assert.match(tail,/\.assistant-actions>\.back-btn\{order:1!important;grid-column:2!important[^}]*font-size:0!important/,'Home button moved right with hidden text');
-assert.match(tail,/\.assistant-actions>\.back-btn::before\{content:'✕'/,'Home button shows ✕');
+assert.match(tail,/\.assistant-actions>\.back-btn::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M5\.5 5\.5L18\.5 18\.5/,'Home button shows ✕');
 assert.match(tail,/#view-conversations\.active>#historyList\{flex:1 1 0%!important/,'conversation history list fills the frame');
 assert.match(tail,/setProperty\('--pocket-dock-space',value\)/,'dock space is measured at runtime');
 assert.match(tail,/new ResizeObserver\(schedule\)\.observe\(dock\)/,'dock size changes are observed');

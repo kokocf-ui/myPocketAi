@@ -1,3 +1,4 @@
+import {NAV_X_GLYPH,NAV_BACK_GLYPH,NAV_GLYPH_HOST} from './nav_glyph_css.mjs';
 // Personal organisation ("Organizare personală") navigation, 2026-12-01.
 // Same two-button rule as Maps, Hotels and Education:
 //  - former "← Acasă" becomes a compact ✕ on the RIGHT and still exits to the main screen;
@@ -27,9 +28,11 @@ ${V}:has(>.module-actions-row>.pocket-org-back)>.module-heading-row{grid-column:
 ${V}>.module-heading-row>.section-title{flex:0 1 auto!important;min-width:0!important;margin:0!important;text-align:left!important;font-size:clamp(17px,4.6vw,23px)!important;line-height:1.15!important;overflow-wrap:anywhere!important}
 ${V}>.module-heading-row>:not(.section-title){flex:0 0 auto!important}
 ${V}>.module-actions-row>.pocket-org-back{grid-column:1!important;grid-row:1!important;order:0!important;flex:0 0 50px!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:var(--pocket-org-row-h)!important;min-height:var(--pocket-org-row-h)!important;max-height:var(--pocket-org-row-h)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important;justify-self:start!important;white-space:nowrap!important;overflow:hidden!important}
-${V}>.module-actions-row>.pocket-org-back::before{content:'‹' / '';font-size:34px;line-height:1;font-weight:700;transform:translateY(-2px)}
+${V}>.module-actions-row>.pocket-org-back{${NAV_GLYPH_HOST}}
+${V}>.module-actions-row>.pocket-org-back::before{${NAV_BACK_GLYPH}}
 ${V}>.module-actions-row>.pocket-org-close{grid-column:3!important;grid-row:1!important;order:0!important;flex:none!important;width:58px!important;min-width:58px!important;max-width:58px!important;height:var(--pocket-org-row-h)!important;min-height:var(--pocket-org-row-h)!important;max-height:var(--pocket-org-row-h)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;letter-spacing:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;align-self:center!important;justify-self:end!important;white-space:nowrap!important;overflow:hidden!important}
-${V}>.module-actions-row>.pocket-org-close::before{content:'✕' / '';font-size:24px;line-height:1;font-weight:900}
+${V}>.module-actions-row>.pocket-org-close{${NAV_GLYPH_HOST}}
+${V}>.module-actions-row>.pocket-org-close::before{${NAV_X_GLYPH}}
 ${V}>.module-actions-row>:not(.pocket-org-back):not(.pocket-org-close):not(.pocket-org-voice){grid-column:1/-1!important}
 ${V}>.module-actions-row>#returnToSearchSource{display:none!important}
 /* Voice line under the header: live status on the left, round 🎙️ centred under ✕. */

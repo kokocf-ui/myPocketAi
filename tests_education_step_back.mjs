@@ -27,7 +27,7 @@ const rule=selector=>{const i=css.indexOf(selector+'{');assert.ok(i>=0,'missing 
 assert.match(rule(V),/grid-template-columns:auto minmax\(0,1fr\) auto!important/,'header is [‹][title][✕]');
 assert.match(rule(V),/padding-bottom:0!important/,'no legacy dock padding inside the frame');
 assert.match(rule(V+'>.module-actions-row>.pocket-edu-close'),/grid-column:3!important[^}]*height:var\(--pocket-edu-row-h\)!important[^}]*font-size:0!important/,'✕ on the right, original row height, text hidden');
-assert.match(css,/\.pocket-edu-close::before\{content:'✕'/,'Home shows ✕');
+assert.match(css,/\.pocket-edu-close::before\{content:'' \/ ''!important;position:absolute!important;left:50%[^}]*M5\.5 5\.5L18\.5 18\.5/,'Home shows ✕');
 assert.match(rule(V+'>.module-actions-row>.pocket-edu-back'),/grid-column:1!important[^}]*height:var\(--pocket-edu-row-h\)!important/,'‹ on the left with the same height as ✕');
 assert.match(css,/--pocket-edu-row-h:clamp\(50px,7dvh,60px\)/,'row height = original paired Acasă/Înapoi height');
 assert.match(rule(V+'>.module-actions-row>#returnToSearchSource'),/display:none!important/,'no stray navigation "Revenire" in Education');
