@@ -1,0 +1,956 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "5ef9d8136f1a7875612fbb72125cabaf6f4c009540845504fa3f15364224a883",
+ "source": "https://www.uni-frankfurt.de/143118225/Informatik__BSc__nichtamtliche_Lesefassung.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Informatik (B.Sc.), Ordnung 2019 i. d. F. 2023, Basisphase im 1. Studienjahr: B-EPI Einführung in die Programmierung / Grundlagen der Programmierung, MOD Diskrete Modellierung, LinADI Lineare Algebra und Diskrete Mathematik für die Informatik, ALGO1 Algorithmen und Datenstrukturen 1, PPC Programmierparadigmen und Compilerbau, Automaten und Rechnerarchitekturen; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Informatik · Bachelor Informatik, 1. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "B-EPI Einführung und Grundlagen der Programmierung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04"
+   ]
+  },
+  {
+   "title": "MOD Diskrete Modellierung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l05",
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07",
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09"
+   ]
+  },
+  {
+   "title": "LinADI Lineare Algebra und Diskrete Mathematik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l10",
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12",
+    "eu-year-de-advanced-uni-ba-1-l13"
+   ]
+  },
+  {
+   "title": "ALGO1 Algorithmen und Datenstrukturen 1",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15",
+    "eu-year-de-advanced-uni-ba-1-l16",
+    "eu-year-de-advanced-uni-ba-1-l17",
+    "eu-year-de-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "PPC Programmierparadigmen und Compilerbau",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l19",
+    "eu-year-de-advanced-uni-ba-1-l20",
+    "eu-year-de-advanced-uni-ba-1-l21",
+    "eu-year-de-advanced-uni-ba-1-l22"
+   ]
+  },
+  {
+   "title": "Automaten und Rechnerarchitekturen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24",
+    "eu-year-de-advanced-uni-ba-1-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Programmieren als Problemlösen",
+    "theory": "Programmieren heißt, ein Problem so präzise zu zerlegen, dass eine Maschine es lösen kann. In der Einführung in die Programmierung (EPR) wird mit Python gearbeitet: Ausdrücke, Anweisungen, Kontrollstrukturen, Funktionen und Module. Guter Code ist korrekt, lesbar, getestet und dokumentiert.",
+    "sample": "Aufgabe: Bestimme alle Primzahlen bis 100 mit dem Sieb des Eratosthenes.",
+    "worked": "Man streicht ab 2 alle Vielfachen jeder noch nicht gestrichenen Zahl. Die Lösung ist kurz, effizient und gut lesbar.",
+    "exercises": [
+     "Implementiere das Sieb des Eratosthenes.",
+     "Zerlege ein Problem in Teilfunktionen.",
+     "Schreibe Docstrings für deine Funktionen.",
+     "Teste eine Funktion mit assert.",
+     "Vergleiche zwei Lösungen hinsichtlich Lesbarkeit."
+    ],
+    "test": [
+     "Was heißt Programmieren im Kern?",
+     "Welche Sprache nutzt EPR?",
+     "Was streicht das Sieb des Eratosthenes?",
+     "Was macht guten Code aus?",
+     "Wofür sind Docstrings da?"
+    ],
+    "steps": [
+     "Verstehe das Problem.",
+     "Zerlege es in Teilprobleme.",
+     "Implementiere und teste.",
+     "Dokumentiere und verbessere."
+    ],
+    "answers": [
+     "ein Problem präzise zu zerlegen",
+     "Python",
+     "Vielfache noch nicht gestrichener Zahlen",
+     "Korrektheit, Lesbarkeit, Tests, Dokumentation",
+     "zur Dokumentation von Funktionen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Datentypen, Referenzen und Veränderlichkeit",
+    "theory": "In Python sind alle Werte Objekte; Variablen sind Namen, die auf Objekte verweisen. Listen und Dictionaries sind veränderlich (mutable), Zahlen, Strings und Tupel unveränderlich (immutable). Wird eine Liste zwei Namen zugewiesen, verändern Änderungen über einen Namen auch die Sicht über den anderen.",
+    "sample": "a = [1, 2]; b = a; b.append(3) – danach ist auch a gleich [1, 2, 3].",
+    "worked": "b ist keine Kopie, sondern ein zweiter Name für dasselbe Objekt. Eine echte Kopie erhält man mit a.copy() oder copy.deepcopy.",
+    "exercises": [
+     "Erkläre das Beispiel mit einem Speicherdiagramm.",
+     "Unterscheide flache und tiefe Kopie.",
+     "Welche Datentypen sind unveränderlich?",
+     "Was passiert bei einer Liste als Standardparameter?",
+     "Prüfe Identität mit is und Gleichheit mit ==."
+    ],
+    "test": [
+     "Was sind Variablen in Python?",
+     "Welche Typen sind veränderlich?",
+     "Warum ändert sich a im Beispiel?",
+     "Wie erhält man eine echte Kopie?",
+     "Was prüft der Operator is?"
+    ],
+    "steps": [
+     "Zeichne Namen und Objekte.",
+     "Verfolge jede Zuweisung.",
+     "Erkenne gemeinsame Referenzen.",
+     "Setze Kopien gezielt ein."
+    ],
+    "answers": [
+     "Namen, die auf Objekte verweisen",
+     "Listen und Dictionaries",
+     "weil b auf dasselbe Objekt verweist",
+     "mit copy oder deepcopy",
+     "die Identität von Objekten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Objektorientierte Programmierung",
+    "theory": "OOP organisiert Programme in Klassen mit Zustand und Verhalten. Zentrale Konzepte sind Kapselung, Vererbung und Polymorphie: Objekte verschiedener Klassen können über dieselbe Schnittstelle angesprochen werden. Abstrakte Klassen legen Schnittstellen fest, ohne sie umzusetzen.",
+    "sample": "Die Klassen Kreis und Rechteck erben von Form und implementieren flaeche() unterschiedlich.",
+    "worked": "Eine Schleife über eine Liste von Formen ruft flaeche() auf, ohne den genauen Typ zu kennen. Das ist Polymorphie.",
+    "exercises": [
+     "Implementiere die Formenhierarchie in Python.",
+     "Erkläre Polymorphie am Beispiel.",
+     "Nutze das Modul abc für eine abstrakte Klasse.",
+     "Überschreibe __eq__ und __repr__.",
+     "Wann ist Komposition besser als Vererbung?"
+    ],
+    "test": [
+     "Was ist Polymorphie?",
+     "Welche Methode implementieren Kreis und Rechteck?",
+     "Was legt eine abstrakte Klasse fest?",
+     "Welches Python-Modul hilft bei abstrakten Klassen?",
+     "Nenne die drei zentralen OOP-Konzepte."
+    ],
+    "steps": [
+     "Bestimme die gemeinsame Schnittstelle.",
+     "Lege eine abstrakte Oberklasse an.",
+     "Implementiere Unterklassen.",
+     "Nutze sie polymorph."
+    ],
+    "answers": [
+     "Ansprechen verschiedener Klassen über dieselbe Schnittstelle",
+     "flaeche()",
+     "eine Schnittstelle ohne Umsetzung",
+     "abc",
+     "Kapselung, Vererbung, Polymorphie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Ausnahmen, Dateien und Tests",
+    "theory": "Fehler zur Laufzeit werden als Ausnahmen (Exceptions) gemeldet und mit try/except behandelt. Dateien öffnet man sicher mit with open(...). Automatisierte Tests mit unittest oder pytest prüfen Funktionen nach jeder Änderung. Testgetriebene Entwicklung schreibt Tests vor dem Code.",
+    "sample": "with open(\"noten.csv\") as f: liest Zeilen; eine fehlerhafte Zeile löst ValueError aus, der abgefangen und gemeldet wird.",
+    "worked": "Das Programm bricht nicht ab, sondern überspringt die Zeile mit Hinweis. with schließt die Datei auch im Fehlerfall.",
+    "exercises": [
+     "Lies eine CSV-Datei und berechne Mittelwerte.",
+     "Fange ValueError gezielt ab.",
+     "Schreibe drei pytest-Tests für eine Funktion.",
+     "Was ist testgetriebene Entwicklung?",
+     "Erzeuge eine eigene Exception-Klasse."
+    ],
+    "test": [
+     "Womit behandelt man Ausnahmen?",
+     "Warum nutzt man with beim Öffnen von Dateien?",
+     "Welche Ausnahme tritt im Beispiel auf?",
+     "Was prüfen automatisierte Tests?",
+     "Was schreibt man bei TDD zuerst?"
+    ],
+    "steps": [
+     "Erkenne mögliche Fehlerquellen.",
+     "Behandle sie mit try/except.",
+     "Danach: Schreibe Tests.",
+     "Führe sie nach jeder Änderung aus."
+    ],
+    "answers": [
+     "mit try/except",
+     "damit die Datei sicher geschlossen wird",
+     "ValueError",
+     "die Korrektheit nach Änderungen",
+     "die Tests"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Aussagenlogik",
+    "theory": "Die Aussagenlogik verknüpft Aussagen mit ¬, ∧, ∨, → und ↔. Wahrheitstafeln bestimmen den Wahrheitswert von Formeln. Eine Formel ist erfüllbar, wenn eine Belegung sie wahr macht, und eine Tautologie, wenn alle Belegungen sie wahr machen. Formeln lassen sich in konjunktive (KNF) oder disjunktive Normalform (DNF) umformen.",
+    "sample": "A → B ist äquivalent zu ¬A ∨ B.",
+    "worked": "Die Wahrheitstafel zeigt: Beide Formeln sind nur falsch, wenn A wahr und B falsch ist.",
+    "exercises": [
+     "Stelle die Wahrheitstafel für (A ∧ B) → C auf.",
+     "Prüfe, ob A ∨ ¬A eine Tautologie ist.",
+     "Forme ¬(A ∧ B) mit De Morgan um.",
+     "Bringe eine Formel in KNF.",
+     "Modelliere eine Rätselaufgabe in Aussagenlogik."
+    ],
+    "test": [
+     "Was ist eine Tautologie?",
+     "Wann ist eine Formel erfüllbar?",
+     "Wozu ist A → B äquivalent?",
+     "Was ist die KNF?",
+     "Wann ist A → B falsch?"
+    ],
+    "steps": [
+     "Übersetze in Formeln.",
+     "Stelle die Wahrheitstafel auf.",
+     "Forme mit Gesetzen um.",
+     "Zum Schluss: Ziehe Schlüsse."
+    ],
+    "answers": [
+     "eine immer wahre Formel",
+     "wenn eine Belegung sie wahr macht",
+     "¬A ∨ B",
+     "eine Konjunktion von Disjunktionen",
+     "wenn A wahr und B falsch ist"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Mengen, Relationen und Funktionen",
+    "theory": "Mengen sind Zusammenfassungen von Objekten; Operationen sind Vereinigung, Schnitt, Differenz und Potenzmenge. Eine Relation ist eine Teilmenge eines kartesischen Produkts. Wichtige Eigenschaften sind reflexiv, symmetrisch, antisymmetrisch und transitiv. Äquivalenzrelationen zerlegen Mengen in Klassen, Ordnungsrelationen ordnen sie.",
+    "sample": "Die Relation „hat denselben Rest bei Division durch 3“ ist eine Äquivalenzrelation auf den ganzen Zahlen.",
+    "worked": "Sie ist reflexiv, symmetrisch und transitiv und zerlegt die Zahlen in drei Klassen: Reste 0, 1 und 2.",
+    "exercises": [
+     "Bestimme die Potenzmenge von {a, b, c}.",
+     "Prüfe die Teilbarkeitsrelation auf ihre Eigenschaften.",
+     "Zeige, dass das Beispiel eine Äquivalenzrelation ist.",
+     "Unterscheide injektiv, surjektiv und bijektiv.",
+     "Stelle eine Relation als Graph dar."
+    ],
+    "test": [
+     "Was ist eine Relation?",
+     "Welche Eigenschaften hat eine Äquivalenzrelation?",
+     "Wie viele Klassen entstehen im Beispiel?",
+     "Wie viele Elemente hat die Potenzmenge einer 3-elementigen Menge?",
+     "Was ist eine bijektive Funktion?"
+    ],
+    "steps": [
+     "Bestimme die Grundmenge.",
+     "Notiere die Relation.",
+     "Prüfe jede Eigenschaft.",
+     "Ziehe eine Schlussfolgerung."
+    ],
+    "answers": [
+     "eine Teilmenge eines kartesischen Produkts",
+     "reflexiv, symmetrisch und transitiv",
+     "drei",
+     "8",
+     "eine injektive und surjektive Funktion"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Beweistechniken und vollständige Induktion",
+    "theory": "Informatiker beweisen Aussagen direkt, durch Widerspruch, durch Kontraposition oder mit vollständiger Induktion. Bei der Induktion zeigt man den Induktionsanfang für n = 0 oder 1 und den Schritt von n auf n + 1. Strukturelle Induktion überträgt das Prinzip auf rekursiv definierte Strukturen wie Listen und Bäume.",
+    "sample": "Behauptung: 1 + 2 + … + n = n(n + 1)/2.",
+    "worked": "Anfang: Für n = 1 gilt 1 = 1. Schritt: Addiert man n + 1 zu n(n + 1)/2, erhält man (n + 1)(n + 2)/2.",
+    "exercises": [
+     "Beweise die Summenformel vollständig.",
+     "Zeige per Induktion, dass 2ⁿ ≥ n + 1.",
+     "Beweise durch Widerspruch, dass √2 irrational ist.",
+     "Was ist strukturelle Induktion?",
+     "Beweise eine Aussage über die Knotenzahl von Binärbäumen."
+    ],
+    "test": [
+     "Was zeigt man beim Induktionsanfang?",
+     "Was zeigt man beim Induktionsschritt?",
+     "Welche Summenformel wird im Beispiel bewiesen?",
+     "Worauf überträgt strukturelle Induktion das Prinzip?",
+     "Nenne eine weitere Beweistechnik."
+    ],
+    "steps": [
+     "Formuliere die Behauptung.",
+     "Zeige den Induktionsanfang.",
+     "Formuliere die Induktionsannahme.",
+     "Führe den Induktionsschritt aus."
+    ],
+    "answers": [
+     "die Aussage für den kleinsten Wert",
+     "den Übergang von n auf n + 1",
+     "1 + … + n = n(n + 1)/2",
+     "auf rekursiv definierte Strukturen",
+     "der Widerspruchsbeweis"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Graphen in der Modellierung",
+    "theory": "Graphen modellieren Netze, Abhängigkeiten und Beziehungen. Wichtige Begriffe sind Grad, Weg, Kreis, Zusammenhang, Baum und bipartiter Graph. Ein Euler-Weg benutzt jede Kante genau einmal; er existiert in einem zusammenhängenden Graphen, wenn höchstens zwei Knoten ungeraden Grad haben.",
+    "sample": "Die sieben Brücken von Königsberg lassen keinen Rundgang zu, weil alle vier Landteile ungeraden Grad haben.",
+    "worked": "Euler bewies das 1736 und begründete damit die Graphentheorie.",
+    "exercises": [
+     "Bestimme die Grade aller Knoten eines Graphen.",
+     "Prüfe, ob ein Euler-Weg existiert.",
+     "Zeige, dass ein Baum mit n Knoten n − 1 Kanten hat.",
+     "Modelliere einen Stundenplan als Färbungsproblem.",
+     "Was ist ein bipartiter Graph?"
+    ],
+    "test": [
+     "Was ist der Grad eines Knotens?",
+     "Wann existiert ein Euler-Weg?",
+     "Warum gibt es in Königsberg keinen Rundgang?",
+     "Wie viele Kanten hat ein Baum mit n Knoten?",
+     "Wer begründete die Graphentheorie?"
+    ],
+    "steps": [
+     "Modelliere das Problem als Graph.",
+     "Bestimme Eigenschaften.",
+     "Wende einen Satz an.",
+     "Interpretiere das Ergebnis."
+    ],
+    "answers": [
+     "die Zahl der anliegenden Kanten",
+     "wenn höchstens zwei Knoten ungeraden Grad haben",
+     "alle Landteile haben ungeraden Grad",
+     "n − 1",
+     "Leonhard Euler"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Prädikatenlogik",
+    "theory": "Die Prädikatenlogik erweitert die Aussagenlogik um Variablen, Prädikate und die Quantoren ∀ (für alle) und ∃ (es gibt). Damit lassen sich Aussagen über Objekte und ihre Beziehungen formalisieren, etwa Spezifikationen von Programmen oder Datenbankabfragen.",
+    "sample": "∀x (Student(x) → ∃y (Kurs(y) ∧ belegt(x, y))) bedeutet: Jeder Student belegt mindestens einen Kurs.",
+    "worked": "Die Reihenfolge der Quantoren ist wichtig: ∃y ∀x … hieße, dass es einen Kurs gibt, den alle belegen.",
+    "exercises": [
+     "Formalisiere: Jede Zahl hat einen Nachfolger.",
+     "Verneine die Beispielaussage formal.",
+     "Erkläre den Unterschied von ∀x∃y und ∃y∀x.",
+     "Übersetze eine SQL-Abfrage in Prädikatenlogik.",
+     "Was ist ein Prädikat?"
+    ],
+    "test": [
+     "Was bedeutet ∀?",
+     "Was bedeutet ∃?",
+     "Was sagt die Beispielformel aus?",
+     "Warum ist die Reihenfolge der Quantoren wichtig?",
+     "Wofür nutzt man Prädikatenlogik in der Informatik?"
+    ],
+    "steps": [
+     "Bestimme die Objekte.",
+     "Lege Prädikate fest.",
+     "Danach: Setze Quantoren.",
+     "Prüfe die Bedeutung."
+    ],
+    "answers": [
+     "für alle",
+     "es gibt",
+     "jeder Student belegt mindestens einen Kurs",
+     "sie ändert die Bedeutung",
+     "für Spezifikationen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Modulare Arithmetik",
+    "theory": "Beim Rechnen modulo n betrachtet man nur Reste bei Division durch n. Es gelten Rechenregeln für Addition und Multiplikation. Der erweiterte euklidische Algorithmus bestimmt den größten gemeinsamen Teiler und das multiplikative Inverse. Modulare Arithmetik ist Grundlage von Hashfunktionen und Kryptographie.",
+    "sample": "Das Inverse von 3 modulo 7 ist 5, denn 3 · 5 = 15 ≡ 1 mod 7.",
+    "worked": "Ein Inverses existiert genau dann, wenn ggT(a, n) = 1 ist. Der erweiterte euklidische Algorithmus findet es effizient.",
+    "exercises": [
+     "Berechne 17 · 23 mod 5.",
+     "Bestimme ggT(84, 36) mit dem euklidischen Algorithmus.",
+     "Finde das Inverse von 4 modulo 9.",
+     "Warum hat 6 modulo 9 kein Inverses?",
+     "Implementiere den erweiterten euklidischen Algorithmus."
+    ],
+    "test": [
+     "Was betrachtet man beim Rechnen modulo n?",
+     "Welches Inverse hat 3 modulo 7?",
+     "Wann existiert ein Inverses?",
+     "Was berechnet der euklidische Algorithmus?",
+     "Wo wird modulare Arithmetik angewendet?"
+    ],
+    "steps": [
+     "Reduziere die Zahlen modulo n.",
+     "Rechne mit den Resten.",
+     "Bestimme ggT und Inverses.",
+     "Zum Schluss: Prüfe das Ergebnis."
+    ],
+    "answers": [
+     "die Reste bei Division durch n",
+     "5",
+     "wenn ggT(a, n) = 1 ist",
+     "den größten gemeinsamen Teiler",
+     "in der Kryptographie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Kombinatorik",
+    "theory": "Die Kombinatorik zählt Möglichkeiten. Es gibt n! Anordnungen von n Objekten, nᵏ Wörter der Länge k über n Zeichen und den Binomialkoeffizienten (n über k) für k-elementige Teilmengen. Das Schubfachprinzip und Inklusion–Exklusion sind weitere wichtige Zählprinzipien.",
+    "sample": "Es gibt 26⁸ ≈ 2 · 10¹¹ Passwörter aus acht Kleinbuchstaben.",
+    "worked": "Mit Groß-, Kleinbuchstaben und Ziffern wären es 62⁸ ≈ 2 · 10¹⁴. Die Zählung zeigt, warum längere Passwörter sicherer sind.",
+    "exercises": [
+     "Wie viele Anordnungen von 5 Büchern gibt es?",
+     "Berechne (6 über 2) und deute das Ergebnis.",
+     "Wende das Schubfachprinzip auf Geburtstage an.",
+     "Zähle Wörter der Länge 4 über {0, 1}.",
+     "Berechne mit Inklusion–Exklusion die Zahlen bis 100, die durch 2 oder 3 teilbar sind."
+    ],
+    "test": [
+     "Wie viele Anordnungen von n Objekten gibt es?",
+     "Was zählt der Binomialkoeffizient?",
+     "Wie viele Passwörter aus acht Kleinbuchstaben gibt es ungefähr?",
+     "Was besagt das Schubfachprinzip?",
+     "Wie viele Wörter der Länge k über n Zeichen gibt es?"
+    ],
+    "steps": [
+     "Bestimme, was gezählt wird.",
+     "Prüfe, ob Reihenfolge zählt.",
+     "Wähle die passende Formel.",
+     "Zum Schluss: Berechne und prüfe."
+    ],
+    "answers": [
+     "n!",
+     "die k-elementigen Teilmengen",
+     "etwa 2 · 10¹¹",
+     "mehr Objekte als Fächer erzwingen ein doppelt belegtes Fach",
+     "nᵏ"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Vektorräume und lineare Gleichungssysteme",
+    "theory": "Ein Vektorraum ist eine Menge, in der man Vektoren addieren und mit Skalaren multiplizieren kann. Lineare Gleichungssysteme werden mit dem Gauß-Verfahren gelöst: Durch Zeilenumformungen erhält man Stufenform. Lineare Unabhängigkeit, Basis und Dimension beschreiben die Struktur des Raums.",
+    "sample": "Das System x + y = 3, x − y = 1 hat die Lösung x = 2, y = 1.",
+    "worked": "Addition der Gleichungen ergibt 2x = 4. Das Gauß-Verfahren systematisiert solche Schritte für beliebig viele Unbekannte.",
+    "exercises": [
+     "Löse ein 3×3-System mit dem Gauß-Verfahren.",
+     "Prüfe drei Vektoren auf lineare Unabhängigkeit.",
+     "Bestimme eine Basis eines Lösungsraums.",
+     "Wann hat ein System keine Lösung?",
+     "Lineare Gleichungssysteme über GF(2) in der Codierungstheorie: erkläre die Idee."
+    ],
+    "test": [
+     "Was ist ein Vektorraum?",
+     "Welche Lösung hat das Beispielsystem?",
+     "Was erreicht man mit Zeilenumformungen?",
+     "Was ist eine Basis?",
+     "Was beschreibt die Dimension?"
+    ],
+    "steps": [
+     "Schreibe die erweiterte Matrix.",
+     "Forme in Stufenform um.",
+     "Danach: Löse rückwärts.",
+     "Zum Schluss: Prüfe die Lösung."
+    ],
+    "answers": [
+     "eine Menge mit Vektoraddition und Skalarmultiplikation",
+     "x = 2, y = 1",
+     "die Stufenform",
+     "eine linear unabhängige, erzeugende Menge",
+     "die Anzahl der Basisvektoren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Matrizen und lineare Abbildungen",
+    "theory": "Matrizen stellen lineare Abbildungen dar. Die Matrixmultiplikation entspricht der Hintereinanderausführung. Determinante, Rang und Inverse geben Auskunft über Lösbarkeit und Umkehrbarkeit. In der Informatik werden Matrizen für Computergrafik, Graphen (Adjazenzmatrix) und maschinelles Lernen genutzt.",
+    "sample": "Die Drehung um 90° in der Ebene hat die Matrix ((0, −1), (1, 0)).",
+    "worked": "Der Vektor (1, 0) wird auf (0, 1) abgebildet. Zweimal angewendet ergibt sich die Drehung um 180°.",
+    "exercises": [
+     "Multipliziere zwei 2×2-Matrizen.",
+     "Bestimme die Determinante einer 3×3-Matrix.",
+     "Berechne die Inverse einer 2×2-Matrix.",
+     "Was zeigt das Quadrat einer Adjazenzmatrix?",
+     "Stelle eine Spiegelung als Matrix dar."
+    ],
+    "test": [
+     "Was stellen Matrizen dar?",
+     "Was entspricht der Matrixmultiplikation?",
+     "Wohin bildet die Drehmatrix (1, 0) ab?",
+     "Was zeigt eine Determinante ungleich null?",
+     "Nenne eine Anwendung von Matrizen in der Informatik."
+    ],
+    "steps": [
+     "Stelle die Abbildung als Matrix dar.",
+     "Multipliziere bzw. invertiere.",
+     "Deute das Ergebnis geometrisch.",
+     "Prüfe mit Beispielvektoren."
+    ],
+    "answers": [
+     "lineare Abbildungen",
+     "die Hintereinanderausführung",
+     "auf (0, 1)",
+     "die Matrix ist invertierbar",
+     "die Computergrafik"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Asymptotische Analyse",
+    "theory": "Laufzeiten werden mit O, Ω und Θ beschrieben: f ∈ O(g) heißt, dass f höchstens so schnell wächst wie g bis auf Konstanten. Man unterscheidet Worst-Case, Average-Case und amortisierte Analyse. Rekursionsgleichungen wie T(n) = 2T(n/2) + n löst man mit dem Mastertheorem.",
+    "sample": "Mergesort hat T(n) = 2T(n/2) + Θ(n), also Θ(n log n).",
+    "worked": "Nach dem Mastertheorem ist der Aufwand pro Ebene n, und es gibt log n Ebenen.",
+    "exercises": [
+     "Zeige, dass 3n² + 5n ∈ O(n²).",
+     "Löse T(n) = T(n/2) + 1.",
+     "Unterscheide O, Ω und Θ.",
+     "Was ist amortisierte Analyse am Beispiel dynamischer Arrays?",
+     "Ordne n log n, n², 2ⁿ und log n nach Wachstum."
+    ],
+    "test": [
+     "Was bedeutet f ∈ O(g)?",
+     "Welche Laufzeit hat Mergesort?",
+     "Womit löst man Rekursionsgleichungen?",
+     "Was beschreibt Θ?",
+     "Wie viele Ebenen hat der Rekursionsbaum von Mergesort?"
+    ],
+    "steps": [
+     "Stelle die Rekursionsgleichung auf.",
+     "Bestimme die Parameter.",
+     "Wende das Mastertheorem an.",
+     "Interpretiere die Laufzeit."
+    ],
+    "answers": [
+     "f wächst höchstens so schnell wie g",
+     "Θ(n log n)",
+     "mit dem Mastertheorem",
+     "das exakte asymptotische Wachstum",
+     "log n"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Heaps und Prioritätswarteschlangen",
+    "theory": "Ein Heap ist ein fast vollständiger Binärbaum, in dem jeder Knoten kleiner (Min-Heap) oder größer (Max-Heap) als seine Kinder ist. Er wird effizient in einem Array gespeichert. Einfügen und Entfernen des Minimums kosten O(log n). Heapsort sortiert in O(n log n) ohne zusätzlichen Speicher.",
+    "sample": "Im Array-Heap stehen die Kinder von Position i an 2i + 1 und 2i + 2.",
+    "worked": "Dadurch braucht man keine Zeiger. Nach dem Einfügen lässt man das neue Element nach oben steigen, bis die Heap-Eigenschaft gilt.",
+    "exercises": [
+     "Füge 5, 3, 8, 1 nacheinander in einen Min-Heap ein.",
+     "Entferne das Minimum und stelle den Heap wieder her.",
+     "Sortiere eine Liste mit Heapsort.",
+     "Nutze heapq in Python für eine Prioritätswarteschlange.",
+     "Wo werden Prioritätswarteschlangen eingesetzt?"
+    ],
+    "test": [
+     "Was gilt in einem Min-Heap?",
+     "Wo stehen die Kinder von Position i?",
+     "Welche Laufzeit hat das Einfügen?",
+     "Welche Laufzeit hat Heapsort?",
+     "Welches Python-Modul bietet Heaps?"
+    ],
+    "steps": [
+     "Füge das Element am Ende ein.",
+     "Lass es nach oben steigen.",
+     "Entferne die Wurzel.",
+     "Lass das letzte Element nach unten sinken."
+    ],
+    "answers": [
+     "jeder Knoten ist kleiner als seine Kinder",
+     "an 2i + 1 und 2i + 2",
+     "O(log n)",
+     "O(n log n)",
+     "heapq"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Balancierte Suchbäume: AVL-Bäume",
+    "theory": "Ein binärer Suchbaum kann zu einer Liste entarten. AVL-Bäume halten die Höhenunterschiede der Teilbäume jedes Knotens bei höchstens 1. Nach Einfügen oder Löschen stellen Rotationen das Gleichgewicht wieder her. So bleiben Suchen, Einfügen und Löschen in O(log n).",
+    "sample": "Das Einfügen von 1, 2, 3 erzeugt eine rechtslastige Kette; eine Linksrotation um 1 macht 2 zur Wurzel.",
+    "worked": "Nach der Rotation hat der Baum Höhe 2 statt 3. Die Suchbaumeigenschaft bleibt erhalten.",
+    "exercises": [
+     "Füge 10, 20, 30, 25 in einen AVL-Baum ein.",
+     "Erkläre Links- und Rechtsrotation.",
+     "Wann braucht man eine Doppelrotation?",
+     "Bestimme die Balancefaktoren eines Baums.",
+     "Vergleiche AVL- und Rot-Schwarz-Bäume."
+    ],
+    "test": [
+     "Was verhindert ein AVL-Baum?",
+     "Wie groß darf der Höhenunterschied sein?",
+     "Womit wird das Gleichgewicht hergestellt?",
+     "Welcher Knoten wird im Beispiel Wurzel?",
+     "Welche Laufzeit garantieren AVL-Bäume?"
+    ],
+    "steps": [
+     "Füge wie im Suchbaum ein.",
+     "Berechne die Balancefaktoren.",
+     "Bestimme den Rotationsfall.",
+     "Zum Schluss: Rotiere und prüfe."
+    ],
+    "answers": [
+     "das Entarten zur Liste",
+     "höchstens 1",
+     "mit Rotationen",
+     "2",
+     "O(log n)"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Hashing im Detail",
+    "theory": "Beim Hashing bestimmt eine Hashfunktion den Platz eines Schlüssels in einer Tabelle. Kollisionen löst man durch Verkettung oder offene Adressierung (lineares Sondieren, doppeltes Hashing). Der Belegungsfaktor α = n/m bestimmt die erwartete Laufzeit. Wird die Tabelle zu voll, vergrößert man sie (Rehashing).",
+    "sample": "Bei linearem Sondieren mit h(k) = k mod 7 landet 15 auf Platz 1; ist er belegt, wird Platz 2 versucht.",
+    "worked": "Lineares Sondieren ist einfach, führt aber zu Clustern. Doppeltes Hashing verteilt Kollisionen besser.",
+    "exercises": [
+     "Füge 10, 17, 24 mit h(k) = k mod 7 und linearem Sondieren ein.",
+     "Erkläre Verkettung.",
+     "Was ist der Belegungsfaktor?",
+     "Warum entstehen beim linearen Sondieren Cluster?",
+     "Wann ist Rehashing nötig?"
+    ],
+    "test": [
+     "Was bestimmt die Hashfunktion?",
+     "Nenne zwei Strategien zur Kollisionsauflösung.",
+     "Wie ist der Belegungsfaktor definiert?",
+     "Auf welchem Platz landet 15 bei k mod 7?",
+     "Was ist Rehashing?"
+    ],
+    "steps": [
+     "Berechne den Hashwert.",
+     "Danach: Prüfe den Platz.",
+     "Löse Kollisionen auf.",
+     "Beobachte den Belegungsfaktor."
+    ],
+    "answers": [
+     "den Platz in der Tabelle",
+     "Verkettung und offene Adressierung",
+     "α = n/m",
+     "auf Platz 1",
+     "das Vergrößern der Tabelle"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Graphalgorithmen: Topologisches Sortieren und Zusammenhang",
+    "theory": "Graphen werden als Adjazenzlisten gespeichert. Tiefensuche (DFS) und Breitensuche (BFS) laufen in O(n + m). Mit DFS lassen sich Zusammenhangskomponenten bestimmen, Kreise erkennen und gerichtete azyklische Graphen topologisch sortieren, etwa für Abhängigkeiten zwischen Modulen.",
+    "sample": "Module mit Voraussetzungen: EPR vor ALGO1, MOD vor ALGO1. Eine topologische Sortierung liefert eine gültige Belegungsreihenfolge.",
+    "worked": "Jede Kante zeigt von einer Voraussetzung zum Modul. Eine Sortierung existiert nur, wenn kein Kreis vorhanden ist.",
+    "exercises": [
+     "Sortiere einen Abhängigkeitsgraphen topologisch.",
+     "Bestimme die Zusammenhangskomponenten eines Graphen.",
+     "Erkenne einen Kreis mit DFS.",
+     "Warum laufen DFS und BFS in O(n + m)?",
+     "Speichere einen Graphen als Adjazenzliste in Python."
+    ],
+    "test": [
+     "Welche Laufzeit haben DFS und BFS?",
+     "Wofür nutzt man topologisches Sortieren?",
+     "Wann existiert keine topologische Sortierung?",
+     "Wohin zeigen die Kanten im Beispiel?",
+     "Wie speichert man Graphen meist?"
+    ],
+    "steps": [
+     "Stelle den Graphen auf.",
+     "Führe eine Tiefensuche aus.",
+     "Notiere die Abschlussreihenfolge.",
+     "Zum Schluss: Kehre sie um."
+    ],
+    "answers": [
+     "O(n + m)",
+     "für Abhängigkeiten",
+     "wenn ein Kreis vorhanden ist",
+     "von der Voraussetzung zum Modul",
+     "als Adjazenzlisten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Funktionale Programmierung mit Haskell",
+    "theory": "In der funktionalen Programmierung werden Programme als Auswertung von Funktionen ohne Seiteneffekte formuliert. Haskell ist rein funktional, stark statisch typisiert und wertet verzögert (lazy) aus. Wichtige Werkzeuge sind Rekursion, Mustervergleich, Listen und Funktionen höherer Ordnung wie map, filter und foldr.",
+    "sample": "summe [] = 0; summe (x:xs) = x + summe xs",
+    "worked": "Der Mustervergleich unterscheidet leere und nichtleere Liste. Dasselbe leistet foldr (+) 0.",
+    "exercises": [
+     "Schreibe laenge für Listen rekursiv in Haskell.",
+     "Nutze map, um alle Elemente zu verdoppeln.",
+     "Filtere gerade Zahlen mit filter.",
+     "Erkläre lazy evaluation an take 5 [1..].",
+     "Bestimme den Typ von map."
+    ],
+    "test": [
+     "Was vermeidet funktionale Programmierung?",
+     "Wie wertet Haskell aus?",
+     "Welche Funktion verallgemeinert summe?",
+     "Was ist Mustervergleich?",
+     "Was ist eine Funktion höherer Ordnung?"
+    ],
+    "steps": [
+     "Formuliere den Basisfall.",
+     "Formuliere den rekursiven Fall.",
+     "Danach: Bestimme den Typ.",
+     "Teste im Interpreter."
+    ],
+    "answers": [
+     "Seiteneffekte",
+     "verzögert (lazy)",
+     "foldr",
+     "Unterscheidung von Fällen nach der Struktur",
+     "eine Funktion, die Funktionen als Argument nimmt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Typsysteme und Polymorphie",
+    "theory": "Typsysteme verhindern Fehler vor der Ausführung. Statische Typisierung prüft beim Übersetzen, dynamische zur Laufzeit. Haskell nutzt Typinferenz: Typen werden automatisch ermittelt. Parametrische Polymorphie erlaubt Funktionen für beliebige Typen, Typklassen wie Eq und Ord beschreiben gemeinsame Fähigkeiten.",
+    "sample": "length :: [a] -> Int funktioniert für Listen jedes Typs a.",
+    "worked": "Die Typvariable a macht length polymorph. Für sort braucht man dagegen Ord a, weil Elemente verglichen werden.",
+    "exercises": [
+     "Bestimme den Typ von \\x -> x + 1.",
+     "Unterscheide statische und dynamische Typisierung.",
+     "Was ist eine Typklasse?",
+     "Warum braucht sort die Typklasse Ord?",
+     "Definiere einen eigenen algebraischen Datentyp für Bäume."
+    ],
+    "test": [
+     "Wann prüft statische Typisierung?",
+     "Was ist Typinferenz?",
+     "Welchen Typ hat length?",
+     "Welche Typklasse braucht sort?",
+     "Was macht eine Typvariable?"
+    ],
+    "steps": [
+     "Bestimme die Argumenttypen.",
+     "Leite den Ergebnistyp ab.",
+     "Danach: Ergänze Typklassen.",
+     "Prüfe mit dem Compiler."
+    ],
+    "answers": [
+     "beim Übersetzen",
+     "automatisches Ermitteln von Typen",
+     "[a] -> Int",
+     "Ord",
+     "sie macht die Funktion polymorph"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Lambda-Kalkül",
+    "theory": "Der Lambda-Kalkül ist ein minimales Modell der Berechnung mit Funktionsdefinition (λx. e), Anwendung und Variablen. Die Beta-Reduktion ersetzt den Parameter durch das Argument. Obwohl so einfach, ist der Lambda-Kalkül so mächtig wie die Turingmaschine und bildet die Grundlage funktionaler Sprachen.",
+    "sample": "(λx. x + 1) 4 reduziert zu 4 + 1 = 5.",
+    "worked": "Die Beta-Reduktion setzt 4 für x ein. Zahlen und Wahrheitswerte lassen sich sogar selbst als Lambda-Terme codieren (Church-Kodierung).",
+    "exercises": [
+     "Reduziere (λx. λy. x) a b.",
+     "Was ist Beta-Reduktion?",
+     "Erkläre die Church-Kodierung von Wahrheitswerten.",
+     "Was sind freie und gebundene Variablen?",
+     "Vergleiche Lambda-Kalkül und Turingmaschine."
+    ],
+    "test": [
+     "Aus welchen Bestandteilen besteht der Lambda-Kalkül?",
+     "Was ergibt (λx. x + 1) 4?",
+     "Was ersetzt die Beta-Reduktion?",
+     "Wie mächtig ist der Lambda-Kalkül?",
+     "Was ist die Church-Kodierung?"
+    ],
+    "steps": [
+     "Erkenne Funktion und Argument.",
+     "Setze das Argument ein.",
+     "Danach: Reduziere weiter.",
+     "Prüfe auf Normalform."
+    ],
+    "answers": [
+     "Funktionsdefinition, Anwendung, Variablen",
+     "5",
+     "den Parameter durch das Argument",
+     "so mächtig wie die Turingmaschine",
+     "Darstellung von Daten als Lambda-Terme"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Compilerbau: Lexer, Parser, Codeerzeugung",
+    "theory": "Ein Compiler arbeitet in Phasen: lexikalische Analyse (Token mit regulären Ausdrücken), syntaktische Analyse (Parser nach kontextfreier Grammatik, z. B. rekursiver Abstieg), semantische Analyse (Typprüfung) und Codeerzeugung. Zwischendarstellungen wie abstrakte Syntaxbäume verbinden die Phasen.",
+    "sample": "Ein Parser mit rekursivem Abstieg hat für jede Regel der Grammatik eine Funktion, z. B. ausdruck(), term(), faktor().",
+    "worked": "Die Aufrufstruktur spiegelt die Grammatik. So entsteht direkt der Syntaxbaum mit korrekter Rangfolge der Operatoren.",
+    "exercises": [
+     "Schreibe eine Grammatik für arithmetische Ausdrücke.",
+     "Implementiere einen Lexer für Zahlen und Operatoren.",
+     "Implementiere einen Parser mit rekursivem Abstieg.",
+     "Werte den Syntaxbaum aus.",
+     "Was prüft die semantische Analyse?"
+    ],
+    "test": [
+     "Welche Phasen hat ein Compiler?",
+     "Womit beschreibt man Token?",
+     "Was ist rekursiver Abstieg?",
+     "Was verbindet die Phasen?",
+     "Was prüft die Typprüfung?"
+    ],
+    "steps": [
+     "Definiere Token und Grammatik.",
+     "Implementiere den Lexer.",
+     "Implementiere den Parser.",
+     "Erzeuge Code oder werte aus."
+    ],
+    "answers": [
+     "Lexer, Parser, semantische Analyse, Codeerzeugung",
+     "mit regulären Ausdrücken",
+     "eine Funktion pro Grammatikregel",
+     "abstrakte Syntaxbäume",
+     "die Verträglichkeit der Typen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Boolesche Algebra und Schaltungsminimierung",
+    "theory": "Schaltfunktionen werden mit Boolescher Algebra beschrieben. Aus der Wahrheitstabelle erhält man die disjunktive Normalform; mit Rechenregeln oder KV-Diagrammen wird sie minimiert. Weniger Gatter bedeuten geringere Kosten, weniger Energie und kürzere Signallaufzeiten.",
+    "sample": "Die Funktion f = ¬A·B + A·B vereinfacht sich zu f = B.",
+    "worked": "Man klammert B aus: B · (¬A + A) = B · 1 = B. Ein Gatter ersetzt drei.",
+    "exercises": [
+     "Minimiere eine Funktion mit vier Variablen im KV-Diagramm.",
+     "Leite die DNF aus einer Wahrheitstabelle ab.",
+     "Vereinfache A + A·B.",
+     "Realisiere AND nur mit NAND-Gattern.",
+     "Warum ist Minimierung wichtig?"
+    ],
+    "test": [
+     "Woraus erhält man die DNF?",
+     "Womit minimiert man grafisch?",
+     "Wozu vereinfacht sich f im Beispiel?",
+     "Welches Gatter ist universell?",
+     "Was spart Minimierung?"
+    ],
+    "steps": [
+     "Stelle die Wahrheitstabelle auf.",
+     "Danach: Bilde die DNF.",
+     "Minimiere die Funktion.",
+     "Zeichne die Schaltung."
+    ],
+    "answers": [
+     "aus der Wahrheitstabelle",
+     "mit KV-Diagrammen",
+     "B",
+     "NAND",
+     "Kosten, Energie und Laufzeit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Schaltwerke und Prozessoraufbau",
+    "theory": "Schaltwerke besitzen Speicher (Flipflops) und hängen vom bisherigen Zustand ab; sie sind technische Realisierungen endlicher Automaten. Ein Prozessor besteht aus Rechenwerk (ALU), Registern, Steuerwerk und Speicheranbindung. Pipelining überlappt die Phasen mehrerer Befehle, Caches verringern Speicherzugriffszeiten.",
+    "sample": "Ein Zähler aus drei Flipflops durchläuft die Zustände 000 bis 111.",
+    "worked": "Er ist ein Schaltwerk mit acht Zuständen, also ein endlicher Automat in Hardware.",
+    "exercises": [
+     "Entwirf einen 2-Bit-Zähler aus Flipflops.",
+     "Erkläre den Unterschied zwischen Schaltnetz und Schaltwerk.",
+     "Beschreibe eine fünfstufige Pipeline.",
+     "Warum verbessern Caches die Leistung?",
+     "Was ist ein Pipeline-Konflikt?"
+    ],
+    "test": [
+     "Was unterscheidet Schaltwerke von Schaltnetzen?",
+     "Was realisieren Schaltwerke technisch?",
+     "Wie viele Zustände hat der 3-Bit-Zähler?",
+     "Was macht Pipelining?",
+     "Wozu dienen Caches?"
+    ],
+    "steps": [
+     "Bestimme Zustände und Übergänge.",
+     "Danach: Wähle Flipflops.",
+     "Leite die Ansteuerung ab.",
+     "Simuliere die Schaltung."
+    ],
+    "answers": [
+     "sie besitzen Speicher",
+     "endliche Automaten",
+     "acht",
+     "es überlappt Befehlsphasen",
+     "sie verringern Zugriffszeiten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l25": {
+   "de": {
+    "title": "Klausurvorbereitung Basisphase",
+    "theory": "Die Klausuren der Basisphase verlangen Rechentechniken, Beweise und Programme. Erfolgreich ist, wer Übungsblätter regelmäßig selbst bearbeitet, Lerngruppen nutzt und alte Klausuren unter Zeitdruck übt. Verständnis ist wichtiger als Auswendiglernen.",
+    "sample": "Eine typische MOD-Aufgabe: Zeigen Sie per Induktion, dass jeder Baum mit n Knoten n − 1 Kanten hat.",
+    "worked": "Man braucht Definition, Induktionsanfang und den Schritt über das Entfernen eines Blattes. Sauberes Aufschreiben bringt Punkte.",
+    "exercises": [
+     "Erstelle einen Lernplan für vier Wochen.",
+     "Bearbeite eine alte Klausuraufgabe unter Zeitdruck.",
+     "Erkläre einem Kommilitonen einen Beweis.",
+     "Sammle typische Fehler aus den Übungsblättern.",
+     "Formuliere Fragen für die Sprechstunde."
+    ],
+    "test": [
+     "Was verlangen die Klausuren der Basisphase?",
+     "Was ist wichtiger als Auswendiglernen?",
+     "Welche Aussage wird in der Beispielaufgabe bewiesen?",
+     "Wie übt man am besten mit alten Klausuren?",
+     "Was bringt im Beweis Punkte?"
+    ],
+    "steps": [
+     "Wiederhole die Definitionen.",
+     "Übe typische Aufgaben.",
+     "Simuliere die Klausur.",
+     "Analysiere deine Fehler."
+    ],
+    "answers": [
+     "Rechentechniken, Beweise und Programme",
+     "Verständnis",
+     "jeder Baum mit n Knoten hat n − 1 Kanten",
+     "unter Zeitdruck",
+     "sauberes Aufschreiben"
+    ]
+   }
+  }
+ }
+}

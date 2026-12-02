@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "949534206fec94c62fc5a462e3082a55a1f0f40afc84f0da23163997c2fa9c12",
+ "source": "https://www.uni-frankfurt.de/143118225/Informatik__BSc__nichtamtliche_Lesefassung.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Informatik (B.Sc.), Ordnung 2019 i. d. F. 2023, 3. Studienjahr: Vertiefungsphase (Wahlpflicht aus den Gebieten Grundlagen der Informatik, Software- und Systemtechnik, Intelligente Systeme, Graphische Datenverarbeitung, IT-Sicherheit), Seminar und Forschungsprojekt, Anwendungsfach, Abschlussmodul mit Bachelorarbeit; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Informatik · Bachelor Informatik, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Vertiefung Intelligente Systeme",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "Vertiefung IT-Sicherheit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09"
+   ]
+  },
+  {
+   "title": "Vertiefung Software- und Systemtechnik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l10",
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13"
+   ]
+  },
+  {
+   "title": "Vertiefung Graphische Datenverarbeitung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l14",
+    "eu-year-de-advanced-uni-ba-3-l15",
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17"
+   ]
+  },
+  {
+   "title": "Seminar, Forschungsprojekt und Anwendungsfach",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l18",
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20"
+   ]
+  },
+  {
+   "title": "Abschlussmodul: Bachelorarbeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Suche und Planung in der künstlichen Intelligenz",
+    "theory": "Viele KI-Probleme lassen sich als Suche in einem Zustandsraum formulieren. Uninformierte Suche (Breiten-, Tiefensuche) kennt das Ziel nicht; informierte Suche wie A* nutzt eine Heuristik h(n), die die Restkosten schätzt. Ist h zulässig (nie überschätzend), findet A* einen optimalen Weg.",
+    "sample": "Ein Routenplaner nutzt als Heuristik die Luftlinie zum Ziel.",
+    "worked": "Die Luftlinie ist nie länger als der tatsächliche Weg und damit zulässig. A* erweitert so viel weniger Knoten als Dijkstra.",
+    "exercises": [
+     "Formuliere das 8-Puzzle als Suchproblem.",
+     "Führe A* auf einem kleinen Graphen aus.",
+     "Wann ist eine Heuristik zulässig?",
+     "Vergleiche A* und Dijkstra.",
+     "Entwirf eine Heuristik für das 8-Puzzle."
+    ],
+    "test": [
+     "Was schätzt eine Heuristik?",
+     "Welche Eigenschaft muss die Heuristik für optimale A*-Wege haben?",
+     "Welche Heuristik nutzt der Routenplaner?",
+     "Was garantiert A* mit zulässiger Heuristik?",
+     "Was kennt uninformierte Suche nicht?"
+    ],
+    "steps": [
+     "Definiere Zustände und Aktionen.",
+     "Lege Start und Ziel fest.",
+     "Wähle eine Heuristik.",
+     "Führe die Suche aus."
+    ],
+    "answers": [
+     "die Restkosten",
+     "Zulässigkeit: sie überschätzt nie",
+     "die Luftlinie",
+     "einen optimalen Weg",
+     "das Ziel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Überwachtes Lernen: Regression und Klassifikation",
+    "theory": "Beim überwachten Lernen lernt ein Modell eine Funktion aus Beispielpaaren (x, y). Lineare Regression minimiert den quadratischen Fehler, logistische Regression schätzt Klassenwahrscheinlichkeiten. Daten werden in Trainings-, Validierungs- und Testmenge geteilt, um Überanpassung (Overfitting) zu erkennen.",
+    "sample": "Ein Modell sagt Mietpreise in Frankfurt aus Wohnfläche und Lage vorher.",
+    "worked": "Auf den Trainingsdaten ist der Fehler klein; entscheidend ist der Fehler auf unbekannten Testdaten.",
+    "exercises": [
+     "Passe eine lineare Regression mit scikit-learn an.",
+     "Erkläre Overfitting an einem Polynom hohen Grades.",
+     "Warum teilt man Daten in Trainings- und Testmenge?",
+     "Was misst die Genauigkeit eines Klassifikators?",
+     "Was ist Kreuzvalidierung?"
+    ],
+    "test": [
+     "Was minimiert die lineare Regression?",
+     "Was schätzt die logistische Regression?",
+     "Was ist Overfitting?",
+     "Welcher Fehler ist entscheidend?",
+     "Was sagt das Beispielmodell vorher?"
+    ],
+    "steps": [
+     "Teile die Daten auf.",
+     "Trainiere das Modell.",
+     "Validiere und justiere.",
+     "Teste auf unbekannten Daten."
+    ],
+    "answers": [
+     "den quadratischen Fehler",
+     "Klassenwahrscheinlichkeiten",
+     "Anpassung an Zufälligkeiten der Trainingsdaten",
+     "der Fehler auf Testdaten",
+     "Mietpreise"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Neuronale Netze und Deep Learning",
+    "theory": "Ein neuronales Netz besteht aus Schichten künstlicher Neuronen mit Gewichten und Aktivierungsfunktionen. Training erfolgt durch Gradientenabstieg; die Gradienten werden mit Backpropagation berechnet. Faltungsnetze (CNN) eignen sich für Bilder, Transformer für Sprache. Große Modelle benötigen viele Daten und Rechenleistung.",
+    "sample": "Ein CNN erkennt handgeschriebene Ziffern des MNIST-Datensatzes mit über 99 Prozent Genauigkeit.",
+    "worked": "Faltungsschichten lernen Kanten und Formen, spätere Schichten ganze Ziffern. Die Merkmale werden nicht von Hand programmiert.",
+    "exercises": [
+     "Erkläre ein Neuron mit Gewichten und Aktivierung.",
+     "Beschreibe den Gradientenabstieg.",
+     "Was berechnet Backpropagation?",
+     "Trainiere ein kleines Netz für MNIST.",
+     "Wofür eignen sich Transformer?"
+    ],
+    "test": [
+     "Woraus besteht ein neuronales Netz?",
+     "Wie werden die Gradienten berechnet?",
+     "Wofür eignen sich CNN?",
+     "Welche Genauigkeit erreicht das Beispiel?",
+     "Was lernen frühe Faltungsschichten?"
+    ],
+    "steps": [
+     "Wähle eine Netzarchitektur.",
+     "Initialisiere die Gewichte.",
+     "Trainiere mit Gradientenabstieg.",
+     "Bewerte auf Testdaten."
+    ],
+    "answers": [
+     "aus Schichten künstlicher Neuronen",
+     "mit Backpropagation",
+     "für Bilder",
+     "über 99 Prozent",
+     "Kanten und Formen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Verantwortungsvolle KI",
+    "theory": "KI-Systeme können Verzerrungen aus Daten übernehmen, schwer erklärbar sein und missbraucht werden. Fairnessmaße, erklärbare KI (XAI) und Datendokumentation helfen. Der EU AI Act ordnet Anwendungen nach Risiko und stellt für Hochrisikosysteme Anforderungen an Daten, Transparenz und menschliche Aufsicht.",
+    "sample": "Ein Bewerbungsfilter benachteiligt Frauen, weil er aus historischen Einstellungsdaten gelernt hat.",
+    "worked": "Die Verzerrung lag in den Daten, nicht im Algorithmus. Prüfung und Dokumentation hätten sie früh aufgedeckt.",
+    "exercises": [
+     "Nenne Ursachen für Verzerrungen in KI-Systemen.",
+     "Erkläre eine Methode der erklärbaren KI.",
+     "Wie ordnet der AI Act Anwendungen ein?",
+     "Prüfe einen Datensatz auf Ungleichgewichte.",
+     "Diskutiere menschliche Aufsicht bei KI-Entscheidungen."
+    ],
+    "test": [
+     "Wofür steht XAI?",
+     "Woher stammte die Verzerrung im Beispiel?",
+     "Wonach ordnet der AI Act KI-Anwendungen?",
+     "Was verlangt der AI Act für Hochrisikosysteme?",
+     "Was hätte die Verzerrung früh aufgedeckt?"
+    ],
+    "steps": [
+     "Prüfe die Datenherkunft.",
+     "Danach: Miss Fairness.",
+     "Erkläre Modellentscheidungen.",
+     "Dokumentiere und überwache."
+    ],
+    "answers": [
+     "erklärbare KI",
+     "aus historischen Einstellungsdaten",
+     "nach Risiko",
+     "Datenqualität, Transparenz und Aufsicht",
+     "Prüfung und Dokumentation"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Sprachverarbeitung und große Sprachmodelle",
+    "theory": "Die Verarbeitung natürlicher Sprache (NLP) zerlegt Texte in Token und stellt sie als Vektoren (Embeddings) dar. Transformer-Modelle nutzen Selbstaufmerksamkeit, um Beziehungen zwischen allen Wörtern eines Textes zu erfassen. Große Sprachmodelle werden auf riesigen Textmengen vortrainiert und für Aufgaben angepasst; sie können überzeugend klingende, aber falsche Aussagen erzeugen.",
+    "sample": "Ein Sprachmodell sagt das nächste Token voraus: Nach „Frankfurt am“ ist „Main“ sehr wahrscheinlich.",
+    "worked": "Aus solchen Vorhersagen entstehen ganze Texte. Weil das Modell Wahrscheinlichkeiten, nicht Fakten lernt, braucht es Prüfung.",
+    "exercises": [
+     "Erkläre Tokenisierung und Embeddings.",
+     "Was leistet Selbstaufmerksamkeit?",
+     "Warum erfinden Sprachmodelle manchmal Fakten?",
+     "Vergleiche Vortraining und Feinabstimmung.",
+     "Diskutiere den Einsatz von Sprachmodellen im Studium."
+    ],
+    "test": [
+     "Was sind Embeddings?",
+     "Welche Architektur nutzen große Sprachmodelle?",
+     "Was sagt ein Sprachmodell voraus?",
+     "Welches Token folgt im Beispiel?",
+     "Warum braucht die Ausgabe Prüfung?"
+    ],
+    "steps": [
+     "Zerlege den Text in Token.",
+     "Danach: Bilde Embeddings.",
+     "Verarbeite mit dem Modell.",
+     "Prüfe die Ausgabe kritisch."
+    ],
+    "answers": [
+     "Vektordarstellungen von Token",
+     "den Transformer",
+     "das nächste Token",
+     "Main",
+     "weil das Modell Wahrscheinlichkeiten lernt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Angriffe auf Webanwendungen",
+    "theory": "Häufige Schwachstellen sind Injection (z. B. SQL), Cross-Site Scripting (XSS), fehlerhafte Authentifizierung und unsichere Konfiguration. Die OWASP Top 10 fassen die wichtigsten Risiken zusammen. Gegenmaßnahmen sind Eingabevalidierung, parametrisierte Abfragen, Ausgabekodierung und das Prinzip der minimalen Rechte.",
+    "sample": "Ein Kommentarfeld speichert <script>…</script> ungefiltert; andere Besucher führen das Skript aus.",
+    "worked": "Das ist gespeichertes XSS. Ausgabekodierung verwandelt die Zeichen in harmlosen Text.",
+    "exercises": [
+     "Erkläre gespeichertes und reflektiertes XSS.",
+     "Was sind die OWASP Top 10?",
+     "Sichere eine Abfrage gegen SQL-Injection.",
+     "Was ist Cross-Site Request Forgery?",
+     "Prüfe eine Webanwendung mit einem Scanner in einer Testumgebung."
+    ],
+    "test": [
+     "Wofür steht XSS?",
+     "Was fassen die OWASP Top 10 zusammen?",
+     "Welche Art von XSS zeigt das Beispiel?",
+     "Was verwandelt Ausgabekodierung?",
+     "Was besagt das Prinzip der minimalen Rechte?"
+    ],
+    "steps": [
+     "Identifiziere Eingaben.",
+     "Prüfe auf Schwachstellen.",
+     "Setze Gegenmaßnahmen um.",
+     "Zum Schluss: Teste erneut."
+    ],
+    "answers": [
+     "Cross-Site Scripting",
+     "die wichtigsten Risiken von Webanwendungen",
+     "gespeichertes XSS",
+     "Sonderzeichen in harmlosen Text",
+     "nur nötige Rechte vergeben"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Authentifizierung und Zugriffskontrolle",
+    "theory": "Authentifizierung prüft die Identität, Autorisierung die Rechte. Passwörter werden mit langsamen, gesalzenen Hashverfahren wie bcrypt oder Argon2 gespeichert. Mehrfaktor-Authentifizierung und Passkeys erhöhen die Sicherheit. Zugriffskontrolle wird mit Rollen (RBAC) oder Attributen (ABAC) umgesetzt.",
+    "sample": "Ein Salt sorgt dafür, dass zwei Nutzer mit gleichem Passwort verschiedene Hashwerte haben.",
+    "worked": "Vorberechnete Tabellen (Rainbow Tables) werden damit nutzlos. Langsame Verfahren bremsen Brute-Force-Angriffe.",
+    "exercises": [
+     "Unterscheide Authentifizierung und Autorisierung.",
+     "Warum nutzt man ein Salt?",
+     "Speichere Passwörter mit bcrypt in Python.",
+     "Was sind Passkeys?",
+     "Entwirf ein Rollenmodell für eine Lernplattform."
+    ],
+    "test": [
+     "Was prüft die Authentifizierung?",
+     "Was prüft die Autorisierung?",
+     "Was bewirkt ein Salt?",
+     "Nenne ein geeignetes Passwort-Hashverfahren.",
+     "Wofür steht RBAC?"
+    ],
+    "steps": [
+     "Identifiziere Nutzer sicher.",
+     "Speichere Geheimnisse korrekt.",
+     "Vergib Rollen und Rechte.",
+     "Protokolliere Zugriffe."
+    ],
+    "answers": [
+     "die Identität",
+     "die Rechte",
+     "verschiedene Hashwerte bei gleichem Passwort",
+     "Argon2",
+     "rollenbasierte Zugriffskontrolle"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Netzwerksicherheit und TLS",
+    "theory": "TLS sichert Verbindungen durch Authentifizierung des Servers mit Zertifikaten, Schlüsselaustausch (z. B. ECDHE) und symmetrische Verschlüsselung. Zertifizierungsstellen bestätigen die Zuordnung von Schlüssel und Domain. Firewalls, VPNs und Netzsegmentierung schützen ganze Netze.",
+    "sample": "Der Browser prüft beim Aufruf einer Bankseite die Zertifikatskette bis zu einer vertrauenswürdigen Wurzel.",
+    "worked": "Ist die Kette gültig und passt der Domainname, wird eine verschlüsselte Verbindung aufgebaut. Sonst warnt der Browser.",
+    "exercises": [
+     "Beschreibe den TLS-Handshake vereinfacht.",
+     "Was ist eine Zertifikatskette?",
+     "Warum bietet ECDHE Forward Secrecy?",
+     "Wozu dient eine Firewall?",
+     "Untersuche das Zertifikat einer Webseite im Browser."
+    ],
+    "test": [
+     "Was prüft der Browser im Beispiel?",
+     "Was bestätigen Zertifizierungsstellen?",
+     "Was bietet ECDHE?",
+     "Wann warnt der Browser?",
+     "Was schützt ganze Netze?"
+    ],
+    "steps": [
+     "Baue die Verbindung auf.",
+     "Prüfe das Zertifikat.",
+     "Tausche Schlüssel aus.",
+     "Verschlüssele die Daten."
+    ],
+    "answers": [
+     "die Zertifikatskette",
+     "die Zuordnung von Schlüssel und Domain",
+     "Forward Secrecy",
+     "bei ungültiger Kette oder falschem Namen",
+     "Firewalls und Segmentierung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Datenschutz durch Technikgestaltung",
+    "theory": "Privacy by Design verlangt, Datenschutz von Anfang an in Systeme einzubauen (Art. 25 DSGVO). Techniken sind Datenminimierung, Pseudonymisierung, Verschlüsselung und Differential Privacy, bei der Statistiken so verrauscht werden, dass einzelne Personen nicht erkennbar sind. Eine Datenschutz-Folgenabschätzung bewertet Risiken vorab.",
+    "sample": "Eine Gesundheits-App speichert Daten nur verschlüsselt auf dem Gerät und überträgt nur anonyme Statistiken.",
+    "worked": "So werden die Ziele der App erreicht, ohne sensible Daten zentral zu sammeln.",
+    "exercises": [
+     "Erkläre Privacy by Design.",
+     "Unterscheide Anonymisierung und Pseudonymisierung.",
+     "Was ist Differential Privacy?",
+     "Wann ist eine Datenschutz-Folgenabschätzung nötig?",
+     "Entwirf eine datensparsame Lösung für eine Schul-App."
+    ],
+    "test": [
+     "Welcher DSGVO-Artikel verlangt Privacy by Design?",
+     "Was macht Differential Privacy?",
+     "Wo speichert die Gesundheits-App die Daten?",
+     "Was bewertet eine Folgenabschätzung?",
+     "Was ist Datenminimierung?"
+    ],
+    "steps": [
+     "Analysiere die Datenflüsse.",
+     "Minimiere die Daten.",
+     "Schütze sie technisch.",
+     "Bewerte verbleibende Risiken."
+    ],
+    "answers": [
+     "Artikel 25",
+     "sie verrauscht Statistiken zum Schutz Einzelner",
+     "verschlüsselt auf dem Gerät",
+     "Risiken für Betroffene",
+     "nur nötige Daten erheben"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Softwarearchitektur",
+    "theory": "Softwarearchitektur beschreibt die grundlegende Struktur eines Systems: Komponenten, Schnittstellen und ihre Beziehungen. Muster sind Schichtenarchitektur, Client-Server, Microservices und ereignisgesteuerte Architektur. Architekturentscheidungen beeinflussen Qualitätsmerkmale wie Wartbarkeit, Skalierbarkeit und Sicherheit.",
+    "sample": "Ein Onlineshop wird in Microservices für Katalog, Warenkorb und Bezahlung zerlegt.",
+    "worked": "Jeder Dienst kann unabhängig entwickelt und skaliert werden; dafür steigt der Aufwand für Kommunikation und Betrieb.",
+    "exercises": [
+     "Vergleiche Monolith und Microservices.",
+     "Beschreibe eine Schichtenarchitektur.",
+     "Dokumentiere eine Architekturentscheidung.",
+     "Welche Qualitätsmerkmale beeinflusst die Architektur?",
+     "Zeichne ein Komponentendiagramm."
+    ],
+    "test": [
+     "Was beschreibt Softwarearchitektur?",
+     "In welche Dienste wird der Shop zerlegt?",
+     "Welcher Nachteil entsteht bei Microservices?",
+     "Nenne ein Architekturmuster.",
+     "Welche Qualitätsmerkmale werden beeinflusst?"
+    ],
+    "steps": [
+     "Erfasse die Anforderungen.",
+     "Wähle ein Architekturmuster.",
+     "Definiere Komponenten und Schnittstellen.",
+     "Bewerte die Qualitätsmerkmale."
+    ],
+    "answers": [
+     "die grundlegende Struktur eines Systems",
+     "Katalog, Warenkorb und Bezahlung",
+     "mehr Aufwand für Kommunikation und Betrieb",
+     "die Schichtenarchitektur",
+     "Wartbarkeit, Skalierbarkeit, Sicherheit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Cloud, Container und DevOps",
+    "theory": "Container (z. B. Docker) bündeln Anwendung und Abhängigkeiten und laufen überall gleich. Orchestrierung mit Kubernetes verteilt und skaliert Container. DevOps verbindet Entwicklung und Betrieb mit Automatisierung: Continuous Integration und Continuous Deployment liefern Änderungen schnell und zuverlässig aus.",
+    "sample": "Ein Studierendenprojekt wird bei jedem Push automatisch getestet, als Container gebaut und auf einem Server ausgerollt.",
+    "worked": "Die Pipeline verhindert, dass fehlerhafter Code live geht, und spart manuelle Arbeit.",
+    "exercises": [
+     "Erstelle ein Dockerfile für eine Python-Anwendung.",
+     "Was leistet Kubernetes?",
+     "Beschreibe eine CI/CD-Pipeline.",
+     "Unterscheide Container und virtuelle Maschine.",
+     "Welche Vorteile bietet DevOps?"
+    ],
+    "test": [
+     "Was bündelt ein Container?",
+     "Was macht Kubernetes?",
+     "Was verbindet DevOps?",
+     "Was passiert im Beispiel bei jedem Push?",
+     "Was verhindert die Pipeline?"
+    ],
+    "steps": [
+     "Containerisiere die Anwendung.",
+     "Automatisiere Tests.",
+     "Baue und veröffentliche Images.",
+     "Rolle automatisch aus."
+    ],
+    "answers": [
+     "Anwendung und Abhängigkeiten",
+     "es verteilt und skaliert Container",
+     "Entwicklung und Betrieb",
+     "Test, Containerbau und Auslieferung",
+     "dass fehlerhafter Code live geht"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Formale Verifikation",
+    "theory": "Formale Verifikation beweist mathematisch, dass ein Programm seine Spezifikation erfüllt. Mit dem Hoare-Kalkül zeigt man Vor- und Nachbedingungen, für Schleifen braucht man Invarianten. Model Checking prüft endliche Zustandsmodelle automatisch auf Eigenschaften wie Verklemmungsfreiheit.",
+    "sample": "Für eine Schleife, die die Summe 1 bis n berechnet, lautet die Invariante: summe = 1 + … + (i − 1).",
+    "worked": "Gilt die Invariante zu Beginn, bleibt sie erhalten und folgt mit i = n + 1 das Ergebnis. So ist die Korrektheit bewiesen.",
+    "exercises": [
+     "Formuliere eine Invariante für die lineare Suche.",
+     "Beweise eine einfache Zuweisung im Hoare-Kalkül.",
+     "Was ist Model Checking?",
+     "Wo wird formale Verifikation eingesetzt?",
+     "Vergleiche Testen und Verifizieren."
+    ],
+    "test": [
+     "Was beweist formale Verifikation?",
+     "Was braucht man für Schleifen im Hoare-Kalkül?",
+     "Wie lautet die Invariante im Beispiel?",
+     "Was prüft Model Checking?",
+     "Was zeigt Testen im Gegensatz zum Verifizieren?"
+    ],
+    "steps": [
+     "Formuliere die Spezifikation.",
+     "Danach: Finde Invarianten.",
+     "Danach: Führe den Beweis.",
+     "Prüfe mit Werkzeugen."
+    ],
+    "answers": [
+     "die Erfüllung der Spezifikation",
+     "Invarianten",
+     "summe = 1 + … + (i − 1)",
+     "endliche Zustandsmodelle",
+     "nur die Anwesenheit von Fehlern"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Parallele Programmierung",
+    "theory": "Moderne Prozessoren haben viele Kerne, Grafikkarten Tausende Recheneinheiten. Parallele Programme teilen Arbeit auf Threads, Prozesse oder GPU-Kerne auf. Das Amdahlsche Gesetz begrenzt den Gewinn: Der sequenzielle Anteil bestimmt die maximale Beschleunigung. Modelle sind Shared Memory (OpenMP) und Message Passing (MPI).",
+    "sample": "Ist ein Programm zu 10 Prozent sequenziell, ist es selbst mit unendlich vielen Kernen höchstens zehnmal schneller.",
+    "worked": "Der sequenzielle Teil lässt sich nicht verkürzen. Deshalb lohnt es, ihn zu verkleinern.",
+    "exercises": [
+     "Berechne den Speedup nach Amdahl für 4 Kerne und 20 Prozent sequenziellen Anteil.",
+     "Parallelisiere eine Summe mit multiprocessing.",
+     "Unterscheide Shared Memory und Message Passing.",
+     "Was ist Lastverteilung?",
+     "Warum eignen sich GPUs für maschinelles Lernen?"
+    ],
+    "test": [
+     "Was begrenzt das Amdahlsche Gesetz?",
+     "Wie hoch ist die maximale Beschleunigung im Beispiel?",
+     "Wofür steht MPI?",
+     "Welches Modell nutzt OpenMP?",
+     "Was bestimmt die maximale Beschleunigung?"
+    ],
+    "steps": [
+     "Finde parallelisierbare Teile.",
+     "Teile die Arbeit auf.",
+     "Synchronisiere die Ergebnisse.",
+     "Zum Schluss: Miss den Speedup."
+    ],
+    "answers": [
+     "den Gewinn durch Parallelisierung",
+     "zehnfach",
+     "Message Passing Interface",
+     "Shared Memory",
+     "der sequenzielle Anteil"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Computergrafik: Transformationen und Rendering",
+    "theory": "In der Computergrafik werden 3D-Modelle aus Dreiecken mit homogenen Koordinaten und 4×4-Matrizen verschoben, gedreht, skaliert und projiziert. Die Grafikpipeline rastert Dreiecke, berechnet Beleuchtung (z. B. Phong-Modell) und Sichtbarkeit (Z-Buffer). Raytracing verfolgt Lichtstrahlen für realistische Bilder.",
+    "sample": "Eine Perspektivprojektion lässt entfernte Objekte kleiner erscheinen, indem durch die Tiefe z geteilt wird.",
+    "worked": "Homogene Koordinaten machen auch die Projektion zu einer Matrixmultiplikation. So lassen sich alle Schritte verketten.",
+    "exercises": [
+     "Stelle eine Translation als 4×4-Matrix dar.",
+     "Erkläre den Z-Buffer.",
+     "Beschreibe das Phong-Beleuchtungsmodell.",
+     "Vergleiche Rasterisierung und Raytracing.",
+     "Programmiere eine Drehung eines Würfels."
+    ],
+    "test": [
+     "Woraus bestehen 3D-Modelle meist?",
+     "Wozu dienen homogene Koordinaten?",
+     "Was löst der Z-Buffer?",
+     "Was verfolgt Raytracing?",
+     "Wodurch erscheinen entfernte Objekte kleiner?"
+    ],
+    "steps": [
+     "Modelliere das Objekt.",
+     "Wende Transformationen an.",
+     "Projiziere und rastere.",
+     "Berechne Beleuchtung."
+    ],
+    "answers": [
+     "aus Dreiecken",
+     "um alle Transformationen als Matrizen zu schreiben",
+     "die Sichtbarkeit",
+     "Lichtstrahlen",
+     "durch Teilen durch die Tiefe"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Bildverarbeitung",
+    "theory": "Digitale Bilder sind Matrizen von Pixelwerten. Filter durch Faltung glätten (Gauß), schärfen oder finden Kanten (Sobel). Histogramme zeigen die Helligkeitsverteilung; Histogrammausgleich verbessert den Kontrast. Segmentierung trennt Objekte vom Hintergrund und ist Grundlage der Bilderkennung.",
+    "sample": "Der Sobel-Filter hebt in einem Foto des Frankfurter Doms die Umrisse hervor.",
+    "worked": "Er berechnet Helligkeitsänderungen in x- und y-Richtung. Große Änderungen markieren Kanten.",
+    "exercises": [
+     "Wende einen Mittelwertfilter auf eine kleine Matrix an.",
+     "Erkläre den Sobel-Filter.",
+     "Erstelle ein Helligkeitshistogramm.",
+     "Segmentiere ein Bild mit einem Schwellwert.",
+     "Nutze OpenCV für eine Kantenerkennung."
+    ],
+    "test": [
+     "Was sind digitale Bilder?",
+     "Was macht ein Gauß-Filter?",
+     "Was berechnet der Sobel-Filter?",
+     "Was zeigt ein Histogramm?",
+     "Was trennt die Segmentierung?"
+    ],
+    "steps": [
+     "Lade das Bild als Matrix.",
+     "Danach: Wähle einen Filter.",
+     "Wende die Faltung an.",
+     "Bewerte das Ergebnis."
+    ],
+    "answers": [
+     "Matrizen von Pixelwerten",
+     "er glättet",
+     "Helligkeitsänderungen",
+     "die Helligkeitsverteilung",
+     "Objekte vom Hintergrund"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Visualisierung von Daten",
+    "theory": "Informationsvisualisierung macht Daten durch grafische Darstellung verständlich. Gute Visualisierungen wählen passende Diagrammtypen, nutzen Farben bewusst und vermeiden Verzerrungen wie abgeschnittene Achsen. Interaktive Visualisierungen erlauben Filtern und Zoomen; Werkzeuge sind matplotlib, D3.js oder Dashboards.",
+    "sample": "Ein Balkendiagramm mit bei 90 beginnender Achse lässt 92 und 95 wie einen riesigen Unterschied aussehen.",
+    "worked": "Die Darstellung verzerrt die Wahrnehmung. Ehrliche Visualisierung beginnt Balken bei null.",
+    "exercises": [
+     "Wähle Diagrammtypen für Zeitreihen und Anteile.",
+     "Erstelle ein Diagramm mit matplotlib.",
+     "Finde eine irreführende Grafik in den Medien.",
+     "Was macht eine Farbpalette barrierefrei?",
+     "Entwirf ein interaktives Dashboard."
+    ],
+    "test": [
+     "Was leistet Informationsvisualisierung?",
+     "Was verzerrt das Beispieldiagramm?",
+     "Wo sollten Balken beginnen?",
+     "Nenne ein Visualisierungswerkzeug.",
+     "Was erlauben interaktive Visualisierungen?"
+    ],
+    "steps": [
+     "Bestimme die Aussage.",
+     "Wähle den Diagrammtyp.",
+     "Gestalte Achsen und Farben.",
+     "Prüfe auf Verzerrung."
+    ],
+    "answers": [
+     "sie macht Daten verständlich",
+     "die abgeschnittene Achse",
+     "bei null",
+     "matplotlib",
+     "Filtern und Zoomen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Effiziente und Approximationsalgorithmen",
+    "theory": "Im Gebiet Grundlagen der Informatik werden fortgeschrittene Algorithmen behandelt: Approximationsalgorithmen mit Gütegarantie, randomisierte Algorithmen, Online-Algorithmen und Algorithmen für spezielle Graphklassen. Für das metrische TSP liefert der Algorithmus von Christofides eine Lösung höchstens 1,5-mal so lang wie optimal.",
+    "sample": "Ein Online-Algorithmus für Skiverleih entscheidet täglich, ob man leiht oder kauft, ohne die Zukunft zu kennen.",
+    "worked": "Die Strategie „leihen, bis die Leihkosten den Kaufpreis erreichen“ ist höchstens doppelt so teuer wie die optimale.",
+    "exercises": [
+     "Erkläre den Begriff Approximationsgüte.",
+     "Beschreibe den Christofides-Algorithmus grob.",
+     "Analysiere das Skiverleih-Problem.",
+     "Was ist ein randomisierter Algorithmus vom Las-Vegas-Typ?",
+     "Vergleiche exakte und approximative Verfahren."
+    ],
+    "test": [
+     "Was garantiert ein Approximationsalgorithmus?",
+     "Welche Güte erreicht Christofides?",
+     "Was kennt ein Online-Algorithmus nicht?",
+     "Wie teuer ist die Skiverleih-Strategie höchstens?",
+     "Nenne eine Art fortgeschrittener Algorithmen."
+    ],
+    "steps": [
+     "Formuliere das Problem.",
+     "Entwirf einen Algorithmus.",
+     "Danach: Beweise die Güte.",
+     "Vergleiche mit dem Optimum."
+    ],
+    "answers": [
+     "eine Gütegarantie",
+     "höchstens 1,5-fach",
+     "die Zukunft",
+     "doppelt so teuer wie optimal",
+     "Online-Algorithmen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten in der Informatik",
+    "theory": "Im Seminar erarbeiten Studierende ein Thema aus Fachliteratur, schreiben eine Ausarbeitung und halten einen Vortrag. Quellen sind Konferenzbeiträge und Zeitschriften, zu finden über DBLP, ACM Digital Library oder IEEE Xplore. Zitieren, LaTeX und gute wissenschaftliche Praxis gehören dazu.",
+    "sample": "Ein Seminarthema lautet: Effiziente Approximationsalgorithmen für Vertex Cover.",
+    "worked": "Ausgehend von einem Übersichtsartikel werden Originalarbeiten gelesen und verglichen. Der Vortrag erklärt die Kernideen verständlich.",
+    "exercises": [
+     "Finde drei Artikel zu einem Thema über DBLP.",
+     "Lies und fasse einen Konferenzbeitrag zusammen.",
+     "Setze eine Ausarbeitung mit LaTeX.",
+     "Bereite einen 30-minütigen Vortrag vor.",
+     "Was gehört zur guten wissenschaftlichen Praxis?"
+    ],
+    "test": [
+     "Was macht man im Seminar?",
+     "Wo findet man Informatik-Literatur?",
+     "Womit setzt man Ausarbeitungen oft?",
+     "Wovon geht man im Beispiel aus?",
+     "Was erklärt der Vortrag?"
+    ],
+    "steps": [
+     "Zuerst: Wähle ein Thema.",
+     "Recherchiere Literatur.",
+     "Schreibe die Ausarbeitung.",
+     "Zum Schluss: Halte den Vortrag."
+    ],
+    "answers": [
+     "Literaturarbeit, Ausarbeitung und Vortrag",
+     "in DBLP oder der ACM Digital Library",
+     "mit LaTeX",
+     "von einem Übersichtsartikel",
+     "die Kernideen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Forschungsprojekt",
+    "theory": "Im Forschungsprojekt arbeiten Studierende an einer offenen Fragestellung einer Arbeitsgruppe mit: Sie implementieren Prototypen, führen Experimente durch und werten sie aus. Reproduzierbarkeit verlangt dokumentierten Code, feste Zufallszahlen-Seeds und offene Daten.",
+    "sample": "Ein Projekt vergleicht zwei Algorithmen zur Bilderkennung auf demselben Datensatz.",
+    "worked": "Gleiche Bedingungen, mehrere Wiederholungen und statistische Auswertung machen den Vergleich aussagekräftig.",
+    "exercises": [
+     "Formuliere eine Forschungsfrage für ein Experiment.",
+     "Plane einen fairen Algorithmenvergleich.",
+     "Mache ein Experiment reproduzierbar.",
+     "Werte Messreihen statistisch aus.",
+     "Präsentiere Ergebnisse in der Arbeitsgruppe."
+    ],
+    "test": [
+     "Woran arbeiten Studierende im Forschungsprojekt?",
+     "Was verlangt Reproduzierbarkeit?",
+     "Was vergleicht das Beispielprojekt?",
+     "Was macht einen Vergleich aussagekräftig?",
+     "Was implementieren Studierende?"
+    ],
+    "steps": [
+     "Formuliere die Frage.",
+     "Implementiere einen Prototyp.",
+     "Führe Experimente durch.",
+     "Werte aus und berichte."
+    ],
+    "answers": [
+     "an einer offenen Fragestellung",
+     "dokumentierten Code, feste Seeds und offene Daten",
+     "zwei Algorithmen zur Bilderkennung",
+     "gleiche Bedingungen und Wiederholungen",
+     "Prototypen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Das Anwendungsfach",
+    "theory": "Im Anwendungsfach lernen Studierende, Informatikmethoden in einem anderen Fach anzuwenden, z. B. in Mathematik, Wirtschaftswissenschaften, Biologie, Physik oder Medizin. Die Zusammenarbeit mit Fachleuten verlangt, deren Sprache und Fragestellungen zu verstehen.",
+    "sample": "Im Anwendungsfach Biologie analysieren Informatikstudierende DNA-Sequenzen mit Algorithmen für Sequenzvergleiche.",
+    "worked": "Die Editierdistanz aus ALGO2 wird zur Sequenzalignierung. So zeigt sich der Nutzen der Grundlagen.",
+    "exercises": [
+     "Nenne fünf mögliche Anwendungsfächer.",
+     "Beschreibe eine Anwendung der Informatik in der Medizin.",
+     "Erkläre Sequenzalignierung vereinfacht.",
+     "Wie arbeitet man mit Fachleuten anderer Disziplinen?",
+     "Begründe die Wahl eines Anwendungsfachs."
+    ],
+    "test": [
+     "Was lernt man im Anwendungsfach?",
+     "Was analysieren die Studierenden in der Biologie?",
+     "Welcher Algorithmus wird zur Sequenzalignierung?",
+     "Was verlangt die Zusammenarbeit mit Fachleuten?",
+     "Nenne ein mögliches Anwendungsfach."
+    ],
+    "steps": [
+     "Wähle ein Anwendungsfach.",
+     "Lerne dessen Grundbegriffe.",
+     "Finde Informatikprobleme darin.",
+     "Wende passende Methoden an."
+    ],
+    "answers": [
+     "Informatikmethoden in einem anderen Fach anzuwenden",
+     "DNA-Sequenzen",
+     "die Editierdistanz",
+     "deren Sprache und Fragen zu verstehen",
+     "Wirtschaftswissenschaften"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Thema und Exposé der Bachelorarbeit",
+    "theory": "Die Bachelorarbeit zeigt, dass ein Problem der Informatik in begrenzter Zeit selbstständig mit wissenschaftlichen Methoden bearbeitet werden kann. Themen entstehen in Arbeitsgruppen, aus Seminaren oder Kooperationen mit Unternehmen. Das Exposé umfasst Problem, Ziel, verwandte Arbeiten, geplantes Vorgehen und Zeitplan.",
+    "sample": "Thema: Vergleich von Heuristiken für das Stundenplanproblem an einer Schule.",
+    "worked": "Die Arbeit implementiert zwei Heuristiken, entwickelt Testinstanzen und vergleicht Qualität und Laufzeit.",
+    "exercises": [
+     "Formuliere drei mögliche Themen.",
+     "Schreibe ein Exposé für ein Thema.",
+     "Erstelle einen Zeitplan mit Puffer.",
+     "Finde verwandte Arbeiten zu deinem Thema.",
+     "Bereite ein Gespräch mit einer Betreuerin vor."
+    ],
+    "test": [
+     "Was zeigt die Bachelorarbeit?",
+     "Woher kommen Themen?",
+     "Was gehört in das Exposé?",
+     "Was vergleicht die Beispielarbeit?",
+     "Was entwickelt die Arbeit zusätzlich?"
+    ],
+    "steps": [
+     "Zuerst: Finde ein Thema.",
+     "Grenze die Frage ein.",
+     "Schreibe das Exposé.",
+     "Stimme es mit der Betreuung ab."
+    ],
+    "answers": [
+     "selbstständiges wissenschaftliches Arbeiten",
+     "aus Arbeitsgruppen und Seminaren",
+     "Problem, Ziel, Vorgehen, Zeitplan",
+     "Heuristiken für das Stundenplanproblem",
+     "Testinstanzen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Implementierung und Evaluation",
+    "theory": "In der Arbeit werden Lösungen implementiert und systematisch evaluiert. Wichtig sind klare Metriken, Vergleichsverfahren (Baselines), mehrere Messläufe und eine ehrliche Diskussion von Grenzen. Code wird versioniert und dokumentiert, Ergebnisse werden in Tabellen und Diagrammen dargestellt.",
+    "sample": "Die Heuristik A erzeugt bessere Stundenpläne, braucht aber zehnmal so lange wie B.",
+    "worked": "Die Bewertung hängt vom Einsatzzweck ab. Eine gute Arbeit zeigt diesen Zielkonflikt deutlich.",
+    "exercises": [
+     "Lege Metriken für deine Evaluation fest.",
+     "Wähle eine geeignete Baseline.",
+     "Automatisiere Messläufe mit einem Skript.",
+     "Stelle Ergebnisse in einem Diagramm dar.",
+     "Diskutiere Grenzen deiner Evaluation."
+    ],
+    "test": [
+     "Was braucht eine Evaluation?",
+     "Was ist eine Baseline?",
+     "Welchen Zielkonflikt zeigt das Beispiel?",
+     "Wie stellt man Ergebnisse dar?",
+     "Was gehört zu einer ehrlichen Diskussion?"
+    ],
+    "steps": [
+     "Implementiere die Lösung.",
+     "Definiere Metriken und Baselines.",
+     "Führe Messungen durch.",
+     "Werte aus und diskutiere."
+    ],
+    "answers": [
+     "Metriken, Baselines und mehrere Messläufe",
+     "ein Vergleichsverfahren",
+     "Qualität gegen Laufzeit",
+     "in Tabellen und Diagrammen",
+     "die Grenzen der Ergebnisse"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Schreiben, Abgabe und Verteidigung",
+    "theory": "Die schriftliche Arbeit gliedert sich in Einleitung, Grundlagen, verwandte Arbeiten, eigener Ansatz, Implementierung, Evaluation und Fazit. Sie wird mit LaTeX gesetzt, korrekt zitiert und fristgerecht abgegeben. In einem Vortrag werden Ergebnisse präsentiert und Fragen beantwortet.",
+    "sample": "Im Vortrag fragt ein Prüfer, warum Heuristik B trotz schlechterer Pläne interessant ist.",
+    "worked": "Die Antwort verweist auf Echtzeitanwendungen, in denen schnelle Lösungen wichtiger sind. So zeigt man Verständnis über die eigene Arbeit hinaus.",
+    "exercises": [
+     "Erstelle eine Gliederung deiner Arbeit.",
+     "Schreibe eine Einleitung mit Motivation und Beitrag.",
+     "Prüfe Zitate und Literaturverzeichnis.",
+     "Bereite einen 20-minütigen Vortrag vor.",
+     "Sammle mögliche Prüferfragen."
+    ],
+    "test": [
+     "Wie gliedert sich eine Bachelorarbeit in Informatik?",
+     "Womit wird sie gesetzt?",
+     "Was fragt der Prüfer im Beispiel?",
+     "Worauf verweist die Antwort?",
+     "Was passiert im Vortrag?"
+    ],
+    "steps": [
+     "Gliedere die Arbeit.",
+     "Schreibe Kapitel für Kapitel.",
+     "Danach: Prüfe und gib ab.",
+     "Präsentiere und verteidige."
+    ],
+    "answers": [
+     "Einleitung bis Fazit mit Ansatz und Evaluation",
+     "mit LaTeX",
+     "warum Heuristik B interessant ist",
+     "auf Echtzeitanwendungen",
+     "Ergebnisse werden präsentiert und Fragen beantwortet"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Übergang in Beruf oder Master",
+    "theory": "Nach dem Bachelor stehen Berufseinstieg oder Masterstudium offen. Informatikerinnen und Informatiker arbeiten in Softwareentwicklung, Data Science, IT-Sicherheit, Beratung, Forschung und öffentlicher Verwaltung. Ein Master vertieft Spezialgebiete und ist Voraussetzung für die Promotion.",
+    "sample": "Eine Absolventin beginnt als Softwareentwicklerin bei einem Frankfurter Finanzdienstleister und studiert später berufsbegleitend.",
+    "worked": "Praktische Erfahrung und lebenslanges Lernen sind in der schnelllebigen Informatik besonders wichtig.",
+    "exercises": [
+     "Nenne fünf Berufsfelder der Informatik.",
+     "Vergleiche Berufseinstieg und Master.",
+     "Erstelle ein Kompetenzprofil für eine Bewerbung.",
+     "Recherchiere Masterstudiengänge in Hessen.",
+     "Plane deine Weiterbildung für drei Jahre."
+    ],
+    "test": [
+     "Welche Wege stehen nach dem Bachelor offen?",
+     "Wo beginnt die Absolventin im Beispiel?",
+     "Wofür ist ein Master Voraussetzung?",
+     "Was ist in der Informatik besonders wichtig?",
+     "Nenne ein Berufsfeld der Informatik."
+    ],
+    "steps": [
+     "Analysiere deine Interessen.",
+     "Informiere dich über Wege.",
+     "Bereite Bewerbungen vor.",
+     "Plane die Weiterbildung."
+    ],
+    "answers": [
+     "Berufseinstieg oder Master",
+     "bei einem Finanzdienstleister",
+     "für die Promotion",
+     "lebenslanges Lernen",
+     "Data Science"
+    ]
+   }
+  }
+ }
+}

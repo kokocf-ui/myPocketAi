@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "4f8f6c930f5ac3b19f293d58bc7dccc925421cba7a15b21b181fc4fb1502c90c",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-informatik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Informatik (ab 2024/25), Qualifikationsphase Q1 (Algorithmen und Datenstrukturen: Suchen, Sortieren, Rekursion, Effizienz, lineare und nichtlineare Datenstrukturen) und Q2 (Datenbanken: Modellierung, relationales Modell, SQL, Normalisierung, Datenschutz); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Informatik · Qualifikationsphase Q1/Q2 (Klasse 12)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q1 Suchen, Sortieren und Effizienz",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05"
+   ]
+  },
+  {
+   "title": "Q1 Datenstrukturen",
+   "keys": [
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13"
+   ]
+  },
+  {
+   "title": "Q2 Datenbanken",
+   "keys": [
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15",
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20",
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23"
+   ]
+  },
+  {
+   "title": "Wiederholung Q1/Q2",
+   "keys": [
+    "eu-year-de-medium-12-l24",
+    "eu-year-de-medium-12-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Lineare Suche und binäre Suche",
+    "theory": "Bei der linearen Suche wird jedes Element nacheinander geprüft; im schlechtesten Fall sind n Vergleiche nötig. Die binäre Suche funktioniert nur in sortierten Listen: Man vergleicht mit dem mittleren Element und sucht in der passenden Hälfte weiter. Sie braucht nur etwa log₂(n) Schritte.",
+    "sample": "In einer sortierten Liste mit 1 000 000 Einträgen findet die binäre Suche jedes Element in höchstens 20 Schritten.",
+    "worked": "Weil 2 hoch 20 etwa eine Million ist, halbiert sich der Suchbereich höchstens zwanzigmal. Die lineare Suche bräuchte bis zu einer Million Vergleiche.",
+    "exercises": [
+     "Implementiere die lineare Suche in Python.",
+     "Führe die binäre Suche nach 23 in [3, 8, 15, 23, 42, 57] von Hand durch.",
+     "Warum braucht die binäre Suche eine sortierte Liste?",
+     "Wie viele Schritte braucht die binäre Suche bei 1024 Elementen?",
+     "Implementiere die binäre Suche iterativ."
+    ],
+    "test": [
+     "Wie viele Vergleiche braucht die lineare Suche im schlechtesten Fall?",
+     "Welche Voraussetzung hat die binäre Suche?",
+     "Womit vergleicht die binäre Suche zuerst?",
+     "Wie viele Schritte genügen bei einer Million Einträgen?",
+     "Wie wächst der Aufwand der binären Suche?"
+    ],
+    "steps": [
+     "Prüfe, ob die Liste sortiert ist.",
+     "Bestimme das mittlere Element.",
+     "Vergleiche und wähle die Hälfte.",
+     "Wiederhole, bis gefunden oder leer."
+    ],
+    "answers": [
+     "n",
+     "eine sortierte Liste",
+     "mit dem mittleren Element",
+     "höchstens 20",
+     "logarithmisch"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Einfache Sortierverfahren",
+    "theory": "Bubblesort vertauscht benachbarte Elemente, bis alles sortiert ist. Selectionsort sucht jeweils das kleinste Element und setzt es nach vorn. Insertionsort fügt jedes Element an der richtigen Stelle des bereits sortierten Teils ein. Alle drei brauchen im schlechtesten Fall etwa n² Vergleiche.",
+    "sample": "Selectionsort sortiert [5, 2, 4, 1]: Zuerst wird 1 nach vorn getauscht, dann 2, dann 4.",
+    "worked": "Nach jedem Durchlauf ist ein weiteres Element an seiner endgültigen Position. So wächst der sortierte Bereich.",
+    "exercises": [
+     "Sortiere [7, 3, 5, 1] von Hand mit Bubblesort.",
+     "Implementiere Selectionsort in Python.",
+     "Erkläre Insertionsort an Spielkarten.",
+     "Zähle die Vergleiche von Selectionsort bei 5 Elementen.",
+     "Warum ist Insertionsort bei fast sortierten Listen schnell?"
+    ],
+    "test": [
+     "Was vertauscht Bubblesort?",
+     "Was sucht Selectionsort in jedem Durchlauf?",
+     "Wo fügt Insertionsort ein?",
+     "Wie viele Vergleiche brauchen die drei Verfahren ungefähr?",
+     "Welches Element setzt Selectionsort im Beispiel zuerst nach vorn?"
+    ],
+    "steps": [
+     "Wähle ein Verfahren.",
+     "Führe einen Durchlauf von Hand aus.",
+     "Wiederhole bis zur Sortierung.",
+     "Zähle die Vergleiche."
+    ],
+    "answers": [
+     "benachbarte Elemente",
+     "das kleinste Element",
+     "an der richtigen Stelle im sortierten Teil",
+     "etwa n²",
+     "die 1"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Effiziente Sortierverfahren: Quicksort und Mergesort",
+    "theory": "Quicksort wählt ein Pivotelement, teilt die Liste in kleinere und größere Elemente und sortiert beide Teile rekursiv. Mergesort teilt die Liste in Hälften, sortiert sie rekursiv und fügt sie geordnet zusammen. Beide brauchen im Mittel etwa n · log₂(n) Vergleiche.",
+    "sample": "Für 1 000 000 Elemente sind das etwa 20 Millionen statt einer Billion Vergleiche.",
+    "worked": "Der Unterschied zwischen n · log n und n² ist bei großen Datenmengen enorm. Deshalb nutzen Programmbibliotheken effiziente Verfahren.",
+    "exercises": [
+     "Sortiere [6, 2, 8, 1, 5] mit Quicksort von Hand.",
+     "Erkläre das Zusammenfügen beim Mergesort.",
+     "Implementiere Mergesort rekursiv.",
+     "Wann ist Quicksort langsam?",
+     "Vergleiche Laufzeiten von Selectionsort und Mergesort experimentell."
+    ],
+    "test": [
+     "Was ist ein Pivotelement?",
+     "Wie teilt Mergesort die Liste?",
+     "Welchen Aufwand haben beide Verfahren im Mittel?",
+     "Wie viele Vergleiche braucht man bei einer Million Elemente ungefähr?",
+     "Was nutzen Programmbibliotheken?"
+    ],
+    "steps": [
+     "Zuerst: Teile das Problem.",
+     "Löse die Teilprobleme rekursiv.",
+     "Setze die Lösungen zusammen.",
+     "Vergleiche den Aufwand."
+    ],
+    "answers": [
+     "das Vergleichselement zum Aufteilen",
+     "in zwei Hälften",
+     "n · log n",
+     "etwa 20 Millionen",
+     "effiziente Sortierverfahren"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Rekursion",
+    "theory": "Eine Funktion ist rekursiv, wenn sie sich selbst aufruft. Jede Rekursion braucht einen Basisfall, der ohne weiteren Aufruf gelöst wird, und einen Rekursionsfall, der das Problem verkleinert. Ohne Basisfall entsteht eine unendliche Rekursion.",
+    "sample": "def fak(n): return 1 if n == 0 else n * fak(n - 1); fak(4) = 24.",
+    "worked": "fak(4) ruft fak(3) auf, bis fak(0) = 1 erreicht ist. Dann werden die Ergebnisse zurückmultipliziert.",
+    "exercises": [
+     "Schreibe eine rekursive Funktion für die Summe 1 bis n.",
+     "Berechne die Fibonacci-Zahlen rekursiv.",
+     "Verfolge den Aufruf fak(3) mit einem Aufrufbaum.",
+     "Warum ist rekursives Fibonacci langsam?",
+     "Formuliere die Türme von Hanoi rekursiv."
+    ],
+    "test": [
+     "Was ist eine rekursive Funktion?",
+     "Was ist der Basisfall?",
+     "Welchen Wert hat fak(4)?",
+     "Was passiert ohne Basisfall?",
+     "Was macht der Rekursionsfall?"
+    ],
+    "steps": [
+     "Finde den Basisfall.",
+     "Verkleinere das Problem.",
+     "Schreibe den rekursiven Aufruf.",
+     "Prüfe mit kleinen Werten."
+    ],
+    "answers": [
+     "eine Funktion, die sich selbst aufruft",
+     "der Fall ohne weiteren Aufruf",
+     "24",
+     "eine unendliche Rekursion",
+     "er verkleinert das Problem"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Laufzeitanalyse und O-Notation",
+    "theory": "Die O-Notation beschreibt, wie der Aufwand eines Algorithmus mit der Eingabegröße n wächst. Typische Klassen sind O(1) konstant, O(log n) logarithmisch, O(n) linear, O(n log n) und O(n²) quadratisch. Konstante Faktoren werden vernachlässigt.",
+    "sample": "Eine doppelte Schleife über n Elemente hat die Laufzeit O(n²).",
+    "worked": "Für jedes der n Elemente läuft die innere Schleife n-mal. Verdoppelt sich n, vervierfacht sich der Aufwand.",
+    "exercises": [
+     "Bestimme die Laufzeitklasse der linearen Suche.",
+     "Ordne die Klassen nach Wachstum.",
+     "Welche Klasse hat der Zugriff auf ein Listenelement über den Index?",
+     "Wie verändert sich O(n²), wenn n verdreifacht wird?",
+     "Analysiere ein Programm mit zwei verschachtelten Schleifen."
+    ],
+    "test": [
+     "Was beschreibt die O-Notation?",
+     "Welche Laufzeit hat eine doppelte Schleife?",
+     "Was bedeutet O(1)?",
+     "Was passiert bei O(n²), wenn n sich verdoppelt?",
+     "Was vernachlässigt die O-Notation?"
+    ],
+    "steps": [
+     "Zähle die wichtigsten Operationen.",
+     "Bestimme ihre Abhängigkeit von n.",
+     "Lass Konstanten weg.",
+     "Ordne die Laufzeitklasse zu."
+    ],
+    "answers": [
+     "das Wachstum des Aufwands",
+     "O(n²)",
+     "konstanter Aufwand",
+     "er vervierfacht sich",
+     "konstante Faktoren"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Stapel (Stack)",
+    "theory": "Ein Stapel arbeitet nach dem LIFO-Prinzip: Last In, First Out. Die Operationen heißen push (oben ablegen), pop (oben entnehmen) und top (oberstes Element ansehen). Stapel werden für Rückgängig-Funktionen, Klammerprüfung und Funktionsaufrufe genutzt.",
+    "sample": "Eine Klammerprüfung legt jede öffnende Klammer auf den Stapel und entfernt sie bei der schließenden.",
+    "worked": "Ist der Stapel am Ende leer und passte jede Klammer, ist der Ausdruck korrekt geklammert.",
+    "exercises": [
+     "Implementiere einen Stapel mit einer Python-Liste.",
+     "Prüfe den Ausdruck ((a+b)*(c-d)) mit einem Stapel.",
+     "Erkläre die Rückgängig-Funktion mit einem Stapel.",
+     "Was passiert bei pop auf einem leeren Stapel?",
+     "Kehre ein Wort mithilfe eines Stapels um."
+    ],
+    "test": [
+     "Wofür steht LIFO?",
+     "Was macht push?",
+     "Welche Operation entnimmt das oberste Element?",
+     "Wann ist die Klammerung korrekt?",
+     "Nenne eine Anwendung von Stapeln."
+    ],
+    "steps": [
+     "Lege einen leeren Stapel an.",
+     "Lege Elemente mit push ab.",
+     "Entnimm sie mit pop.",
+     "Prüfe auf leeren Stapel."
+    ],
+    "answers": [
+     "Last In, First Out",
+     "oben ablegen",
+     "pop",
+     "wenn der Stapel am Ende leer ist",
+     "die Rückgängig-Funktion"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Schlange (Queue)",
+    "theory": "Eine Schlange arbeitet nach dem FIFO-Prinzip: First In, First Out. Elemente werden hinten angefügt (enqueue) und vorne entnommen (dequeue). Schlangen modellieren Warteschlangen, etwa bei Druckaufträgen oder Supportanfragen.",
+    "sample": "Drei Druckaufträge A, B, C werden in dieser Reihenfolge gedruckt.",
+    "worked": "Wer zuerst kommt, wird zuerst bedient. Das ist das Prinzip jeder fairen Warteschlange.",
+    "exercises": [
+     "Implementiere eine Schlange in Python.",
+     "Simuliere eine Supermarktkasse mit einer Schlange.",
+     "Vergleiche Stapel und Schlange.",
+     "Warum ist list.pop(0) für große Schlangen ungünstig?",
+     "Nutze collections.deque als Schlange."
+    ],
+    "test": [
+     "Wofür steht FIFO?",
+     "Wo werden Elemente entnommen?",
+     "In welcher Reihenfolge werden A, B, C gedruckt?",
+     "Was macht enqueue?",
+     "Nenne eine Anwendung von Schlangen."
+    ],
+    "steps": [
+     "Lege eine leere Schlange an.",
+     "Füge Elemente hinten an.",
+     "Danach: Entnimm vorne.",
+     "Beobachte die Reihenfolge."
+    ],
+    "answers": [
+     "First In, First Out",
+     "vorne",
+     "A, B, C",
+     "hinten anfügen",
+     "Druckaufträge"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Verkettete Listen",
+    "theory": "Eine verkettete Liste besteht aus Knoten; jeder Knoten speichert einen Wert und einen Verweis auf den nächsten Knoten. Einfügen und Löschen sind ohne Verschieben möglich, der Zugriff auf das k-te Element erfordert aber ein Durchlaufen von vorn.",
+    "sample": "Zum Einfügen hinter Knoten B wird der Verweis von B auf den neuen Knoten umgehängt, der neue Knoten zeigt auf den alten Nachfolger.",
+    "worked": "Nur zwei Verweise ändern sich. Bei einem Array müssten alle folgenden Elemente verschoben werden.",
+    "exercises": [
+     "Implementiere eine Klasse Knoten.",
+     "Füge ein Element am Anfang einer verketteten Liste ein.",
+     "Lösche ein Element aus der Mitte.",
+     "Vergleiche Array und verkettete Liste.",
+     "Gib alle Werte einer verketteten Liste aus."
+    ],
+    "test": [
+     "Was speichert ein Knoten?",
+     "Welcher Vorteil gilt beim Einfügen?",
+     "Welcher Nachteil gilt beim Zugriff?",
+     "Wie viele Verweise ändern sich beim Einfügen?",
+     "Was müsste man bei einem Array verschieben?"
+    ],
+    "steps": [
+     "Lege die Knotenklasse an.",
+     "Verbinde Knoten über Verweise.",
+     "Ändere Verweise beim Einfügen.",
+     "Durchlaufe die Liste."
+    ],
+    "answers": [
+     "einen Wert und einen Verweis",
+     "kein Verschieben nötig",
+     "man muss von vorn durchlaufen",
+     "zwei",
+     "alle folgenden Elemente"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Binärbäume und Suchbäume",
+    "theory": "Ein Binärbaum besteht aus Knoten mit höchstens zwei Kindern. In einem binären Suchbaum sind alle Werte im linken Teilbaum kleiner und im rechten größer als der Knoten. Suchen, Einfügen und Löschen gelingen in ausgeglichenen Bäumen in O(log n).",
+    "sample": "Die Werte 8, 3, 10, 1, 6 ergeben einen Suchbaum mit Wurzel 8, links 3 (mit 1 und 6), rechts 10.",
+    "worked": "Bei der Suche nach 6 geht man von 8 nach links zu 3, dann nach rechts zu 6.",
+    "exercises": [
+     "Füge 14 und 4 in den Beispielbaum ein.",
+     "Durchlaufe den Baum inorder.",
+     "Was passiert, wenn man sortierte Werte einfügt?",
+     "Implementiere die Suche rekursiv.",
+     "Bestimme die Höhe eines Baums."
+    ],
+    "test": [
+     "Wie viele Kinder hat ein Knoten im Binärbaum höchstens?",
+     "Wo stehen in einem Suchbaum kleinere Werte?",
+     "Welcher Wert ist im Beispiel die Wurzel?",
+     "Welche Laufzeit hat die Suche im ausgeglichenen Baum?",
+     "Welchen Weg nimmt die Suche nach 6?"
+    ],
+    "steps": [
+     "Beginne an der Wurzel.",
+     "Vergleiche mit dem Knotenwert.",
+     "Gehe nach links oder rechts.",
+     "Wiederhole bis gefunden oder leer."
+    ],
+    "answers": [
+     "zwei",
+     "im linken Teilbaum",
+     "8",
+     "O(log n)",
+     "von 8 über 3 zu 6"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Graphen und Breitensuche",
+    "theory": "Ein Graph besteht aus Knoten und Kanten, z. B. Städte und Straßen. Er kann gerichtet oder gewichtet sein. Man speichert ihn als Adjazenzmatrix oder Adjazenzliste. Die Breitensuche besucht von einem Startknoten aus zuerst alle Nachbarn, dann deren Nachbarn, und findet so kürzeste Wege in ungewichteten Graphen.",
+    "sample": "In einem S-Bahn-Netz findet die Breitensuche die Verbindung mit den wenigsten Stationen.",
+    "worked": "Sie arbeitet mit einer Schlange und markiert besuchte Knoten, damit keiner doppelt besucht wird.",
+    "exercises": [
+     "Zeichne einen Graphen mit fünf Städten.",
+     "Erstelle die Adjazenzmatrix eines Graphen.",
+     "Führe eine Breitensuche von Hand durch.",
+     "Welche Datenstruktur nutzt die Breitensuche?",
+     "Vergleiche Adjazenzmatrix und Adjazenzliste."
+    ],
+    "test": [
+     "Woraus besteht ein Graph?",
+     "Was findet die Breitensuche in ungewichteten Graphen?",
+     "In welcher Struktur merkt sich die Breitensuche die nächsten Knoten?",
+     "Warum markiert man besuchte Knoten?",
+     "Was ist ein gewichteter Graph?"
+    ],
+    "steps": [
+     "Lege Knoten und Kanten fest.",
+     "Wähle eine Speicherform.",
+     "Starte die Suche mit einer Schlange.",
+     "Markiere besuchte Knoten."
+    ],
+    "answers": [
+     "aus Knoten und Kanten",
+     "kürzeste Wege",
+     "eine Schlange",
+     "damit keiner doppelt besucht wird",
+     "ein Graph mit Kantengewichten"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Kürzeste Wege: Dijkstra-Algorithmus",
+    "theory": "Der Dijkstra-Algorithmus findet kürzeste Wege in Graphen mit nichtnegativen Kantengewichten. Er wählt jeweils den noch nicht besuchten Knoten mit der kleinsten bekannten Entfernung und aktualisiert die Entfernungen seiner Nachbarn. Navigationssysteme nutzen Varianten davon.",
+    "sample": "Von Frankfurt nach Kassel wird die Route über Gießen gewählt, weil ihre Gesamtlänge kleiner ist.",
+    "worked": "Der Algorithmus vergleicht systematisch alle möglichen Zwischenwege. Er garantiert den kürzesten Weg.",
+    "exercises": [
+     "Führe Dijkstra auf einem Graphen mit fünf Knoten aus.",
+     "Warum darf es keine negativen Gewichte geben?",
+     "Erkläre die Tabelle der vorläufigen Entfernungen.",
+     "Rekonstruiere den Weg über die Vorgänger.",
+     "Wo werden kürzeste-Wege-Algorithmen eingesetzt?"
+    ],
+    "test": [
+     "Welche Gewichte erlaubt Dijkstra?",
+     "Welchen Knoten wählt der Algorithmus jeweils?",
+     "Über welche Stadt führt die Beispielroute?",
+     "Was garantiert der Algorithmus?",
+     "Wer nutzt Varianten von Dijkstra?"
+    ],
+    "steps": [
+     "Setze die Startentfernung auf 0.",
+     "Wähle den nächsten Knoten.",
+     "Aktualisiere die Nachbarn.",
+     "Wiederhole bis zum Ziel."
+    ],
+    "answers": [
+     "nichtnegative",
+     "den mit der kleinsten Entfernung",
+     "über Gießen",
+     "den kürzesten Weg",
+     "Navigationssysteme"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Tiefensuche und Backtracking",
+    "theory": "Die Tiefensuche geht von einem Startknoten so weit wie möglich in die Tiefe, bevor sie zurückgeht. Sie lässt sich rekursiv oder mit einem Stapel umsetzen. Backtracking nutzt dieses Prinzip, um Lösungen schrittweise aufzubauen und bei Sackgassen zurückzunehmen, etwa beim Lösen von Labyrinthen oder Sudokus.",
+    "sample": "Ein Programm findet den Weg aus einem Labyrinth, indem es jeden Gang bis zum Ende verfolgt und bei Sackgassen umkehrt.",
+    "worked": "Die Tiefensuche findet einen Weg, aber nicht unbedingt den kürzesten. Dafür eignet sich die Breitensuche.",
+    "exercises": [
+     "Führe eine Tiefensuche auf einem Graphen von Hand durch.",
+     "Implementiere die Tiefensuche rekursiv.",
+     "Vergleiche Tiefen- und Breitensuche.",
+     "Löse ein kleines Labyrinth mit Backtracking.",
+     "Erkläre das Damenproblem mit Backtracking."
+    ],
+    "test": [
+     "Wie geht die Tiefensuche vor?",
+     "Welche Datenstruktur kann die Tiefensuche nutzen?",
+     "Was macht Backtracking bei Sackgassen?",
+     "Findet die Tiefensuche immer den kürzesten Weg?",
+     "Nenne eine Anwendung von Backtracking."
+    ],
+    "steps": [
+     "Starte am Startknoten.",
+     "Gehe zu einem unbesuchten Nachbarn.",
+     "Gehe bei Sackgassen zurück.",
+     "Wiederhole, bis alles besucht ist."
+    ],
+    "answers": [
+     "zuerst in die Tiefe",
+     "einen Stapel",
+     "es nimmt Schritte zurück",
+     "nein",
+     "das Lösen von Sudokus"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Hashtabellen",
+    "theory": "Eine Hashtabelle speichert Schlüssel-Wert-Paare. Eine Hashfunktion berechnet aus dem Schlüssel die Speicherposition, sodass Suchen und Einfügen im Mittel in O(1) gelingen. Wenn zwei Schlüssel dieselbe Position erhalten, entsteht eine Kollision, die etwa durch Listen an jeder Position gelöst wird. Python-Dictionaries sind Hashtabellen.",
+    "sample": "telefon = {\"Lena\": \"0170…\", \"Tom\": \"0151…\"}; telefon[\"Tom\"] liefert sofort die Nummer.",
+    "worked": "Der Zugriff hängt nicht von der Größe des Telefonbuchs ab, weil die Position direkt berechnet wird.",
+    "exercises": [
+     "Erstelle ein Dictionary für Vokabeln.",
+     "Berechne Positionen mit der Hashfunktion Schlüssel modulo 7.",
+     "Was ist eine Kollision?",
+     "Zähle mit einem Dictionary die Wörter eines Textes.",
+     "Vergleiche Liste und Dictionary bei der Suche."
+    ],
+    "test": [
+     "Was speichert eine Hashtabelle?",
+     "Was berechnet die Hashfunktion?",
+     "Welche Laufzeit hat die Suche im Mittel?",
+     "Wie heißt die Hashtabelle in Python?",
+     "Wann entsteht eine Kollision?"
+    ],
+    "steps": [
+     "Wähle Schlüssel und Werte.",
+     "Berechne die Position mit der Hashfunktion.",
+     "Behandle Kollisionen.",
+     "Greife über den Schlüssel zu."
+    ],
+    "answers": [
+     "Schlüssel-Wert-Paare",
+     "die Speicherposition",
+     "O(1)",
+     "Dictionary",
+     "wenn zwei Schlüssel dieselbe Position erhalten"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Datenbanksysteme und ihre Vorteile",
+    "theory": "Ein Datenbanksystem besteht aus der Datenbank und dem Datenbankmanagementsystem (DBMS). Gegenüber einzelnen Dateien vermeidet es Redundanz und Inkonsistenz, erlaubt gleichzeitigen Zugriff, sichert Daten und regelt Zugriffsrechte. Bekannte DBMS sind MySQL, PostgreSQL und SQLite.",
+    "sample": "Eine Schule speichert Adressen einmal in der Datenbank statt in vielen Excel-Listen.",
+    "worked": "Ändert sich eine Adresse, muss sie nur an einer Stelle angepasst werden. So bleiben die Daten konsistent.",
+    "exercises": [
+     "Nenne vier Vorteile eines Datenbanksystems.",
+     "Was ist Redundanz?",
+     "Erkläre Inkonsistenz an einem Beispiel.",
+     "Welche Aufgaben hat ein DBMS?",
+     "Nenne Datenbanken aus deinem Alltag."
+    ],
+    "test": [
+     "Wofür steht DBMS?",
+     "Was vermeidet ein Datenbanksystem?",
+     "Nenne ein bekanntes DBMS.",
+     "Wie oft muss die Adresse im Beispiel geändert werden?",
+     "Was regelt ein DBMS außerdem?"
+    ],
+    "steps": [
+     "Beschreibe das Problem mit Dateien.",
+     "Nenne die Vorteile der Datenbank.",
+     "Ordne Aufgaben dem DBMS zu.",
+     "Beurteile den Einsatz."
+    ],
+    "answers": [
+     "Datenbankmanagementsystem",
+     "Redundanz und Inkonsistenz",
+     "PostgreSQL",
+     "nur einmal",
+     "Zugriffsrechte"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Entity-Relationship-Modellierung",
+    "theory": "Das ER-Modell beschreibt Entitäten (Objekte), ihre Attribute und Beziehungen. Entitätstypen werden als Rechtecke, Attribute als Ellipsen und Beziehungen als Rauten gezeichnet. Kardinalitäten wie 1:1, 1:n und n:m geben an, wie viele Entitäten beteiligt sind. Schlüsselattribute identifizieren eine Entität eindeutig.",
+    "sample": "Schüler belegen Kurse: Ein Schüler belegt mehrere Kurse, ein Kurs hat mehrere Schüler (n:m).",
+    "worked": "Die Beziehung belegt verbindet beide Entitätstypen. Die Kardinalität n:m wird später durch eine eigene Tabelle umgesetzt.",
+    "exercises": [
+     "Erstelle ein ER-Modell für eine Bibliothek.",
+     "Bestimme die Kardinalitäten zwischen Lehrer und Klasse.",
+     "Was ist ein Schlüsselattribut?",
+     "Zeichne ein ER-Diagramm für einen Onlineshop.",
+     "Unterscheide 1:n und n:m an Beispielen."
+    ],
+    "test": [
+     "Wie wird ein Entitätstyp gezeichnet?",
+     "Welche Kardinalität hat Schüler–Kurs?",
+     "Welches Attribut identifiziert eine Entität eindeutig?",
+     "Wie wird eine Beziehung gezeichnet?",
+     "Was beschreibt ein Attribut?"
+    ],
+    "steps": [
+     "Finde die Entitätstypen.",
+     "Bestimme Attribute und Schlüssel.",
+     "Zeichne Beziehungen ein.",
+     "Lege Kardinalitäten fest."
+    ],
+    "answers": [
+     "als Rechteck",
+     "n:m",
+     "das Schlüsselattribut",
+     "als Raute",
+     "eine Eigenschaft einer Entität"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Das relationale Modell",
+    "theory": "Im relationalen Modell werden Daten in Tabellen (Relationen) gespeichert. Jede Zeile ist ein Datensatz, jede Spalte ein Attribut. Der Primärschlüssel identifiziert Datensätze eindeutig, Fremdschlüssel verweisen auf Datensätze anderer Tabellen. n:m-Beziehungen werden durch eine Verbindungstabelle umgesetzt.",
+    "sample": "Tabelle Belegung(schueler_id, kurs_id) verbindet Schüler und Kurse.",
+    "worked": "Beide Spalten sind Fremdschlüssel und bilden zusammen den Primärschlüssel. So wird die n:m-Beziehung abgebildet.",
+    "exercises": [
+     "Überführe das ER-Modell der Bibliothek in Tabellen.",
+     "Was ist ein Fremdschlüssel?",
+     "Setze eine 1:n-Beziehung in Tabellen um.",
+     "Warum braucht n:m eine eigene Tabelle?",
+     "Lege Primärschlüssel für drei Tabellen fest."
+    ],
+    "test": [
+     "Was ist eine Relation?",
+     "Was identifiziert einen Datensatz eindeutig?",
+     "Worauf verweist ein Fremdschlüssel?",
+     "Welche Spalten hat die Tabelle Belegung?",
+     "Wie wird n:m umgesetzt?"
+    ],
+    "steps": [
+     "Erstelle für jeden Entitätstyp eine Tabelle.",
+     "Lege Primärschlüssel fest.",
+     "Setze Beziehungen mit Fremdschlüsseln um.",
+     "Ergänze Verbindungstabellen."
+    ],
+    "answers": [
+     "eine Tabelle",
+     "der Primärschlüssel",
+     "auf einen Datensatz einer anderen Tabelle",
+     "schueler_id und kurs_id",
+     "durch eine Verbindungstabelle"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "SQL-Abfragen: SELECT, WHERE, ORDER BY",
+    "theory": "Mit der Abfragesprache SQL liest man Daten aus Tabellen. SELECT wählt Spalten, FROM die Tabelle, WHERE filtert Zeilen nach Bedingungen und ORDER BY sortiert. Mit LIKE sucht man nach Mustern, mit AND und OR verknüpft man Bedingungen.",
+    "sample": "SELECT name FROM schueler WHERE klasse = \"12b\" ORDER BY name;",
+    "worked": "Die Abfrage liefert alphabetisch sortiert die Namen aller Schüler der 12b.",
+    "exercises": [
+     "Gib alle Bücher aus, die nach 2010 erschienen sind.",
+     "Sortiere Schüler absteigend nach Alter.",
+     "Finde alle Namen, die mit M beginnen.",
+     "Verknüpfe zwei Bedingungen mit AND.",
+     "Gib nur eindeutige Orte mit DISTINCT aus."
+    ],
+    "test": [
+     "Was wählt SELECT?",
+     "Was filtert WHERE?",
+     "Wie sortiert man absteigend?",
+     "Was liefert die Beispielabfrage?",
+     "Womit sucht man nach Mustern?"
+    ],
+    "steps": [
+     "Zuerst: Wähle die Spalten.",
+     "Danach: Gib die Tabelle an.",
+     "Formuliere die Bedingung.",
+     "Sortiere das Ergebnis."
+    ],
+    "answers": [
+     "die Spalten",
+     "die Zeilen",
+     "mit ORDER BY … DESC",
+     "die Namen der 12b alphabetisch",
+     "mit LIKE"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "SQL: Verbund mehrerer Tabellen (JOIN)",
+    "theory": "Um Daten aus mehreren Tabellen zu verbinden, nutzt man JOIN. Ein INNER JOIN verbindet Zeilen, deren Schlüssel übereinstimmen. Bedingungen wie ON schueler.id = belegung.schueler_id legen fest, welche Zeilen zusammengehören.",
+    "sample": "SELECT s.name, k.titel FROM schueler s JOIN belegung b ON s.id = b.schueler_id JOIN kurs k ON k.id = b.kurs_id;",
+    "worked": "Die Abfrage zeigt, welcher Schüler welchen Kurs belegt. Über die Verbindungstabelle werden beide Tabellen verknüpft.",
+    "exercises": [
+     "Gib alle Ausleihen mit Buchtitel und Lesernamen aus.",
+     "Was passiert bei einem JOIN ohne Bedingung?",
+     "Unterscheide INNER JOIN und LEFT JOIN.",
+     "Verbinde drei Tabellen in einer Abfrage.",
+     "Finde Schüler ohne Kursbelegung."
+    ],
+    "test": [
+     "Wofür nutzt man JOIN?",
+     "Welche Zeilen verbindet ein INNER JOIN?",
+     "Was legt ON fest?",
+     "Was zeigt die Beispielabfrage?",
+     "Welche Tabelle verbindet im Beispiel Schüler und Kurse?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Tabellen.",
+     "Finde die verbindenden Schlüssel.",
+     "Formuliere die JOIN-Bedingungen.",
+     "Wähle die Ausgabespalten."
+    ],
+    "answers": [
+     "zum Verbinden mehrerer Tabellen",
+     "Zeilen mit übereinstimmenden Schlüsseln",
+     "welche Zeilen zusammengehören",
+     "wer welchen Kurs belegt",
+     "belegung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "SQL: Aggregatfunktionen und Gruppierung",
+    "theory": "Aggregatfunktionen fassen Werte zusammen: COUNT zählt, SUM summiert, AVG bildet den Durchschnitt, MIN und MAX bestimmen Extremwerte. Mit GROUP BY werden Zeilen gruppiert, mit HAVING filtert man Gruppen.",
+    "sample": "SELECT klasse, COUNT(*) FROM schueler GROUP BY klasse;",
+    "worked": "Die Abfrage zählt die Schüler pro Klasse. Mit HAVING COUNT(*) > 25 erhielte man nur große Klassen.",
+    "exercises": [
+     "Bestimme die Durchschnittsnote jedes Kurses.",
+     "Zähle die Bücher pro Autor.",
+     "Finde Autoren mit mehr als drei Büchern.",
+     "Unterscheide WHERE und HAVING.",
+     "Bestimme das teuerste Produkt."
+    ],
+    "test": [
+     "Was macht COUNT?",
+     "Welche Funktion bildet den Durchschnitt?",
+     "Was macht GROUP BY?",
+     "Was zählt die Beispielabfrage?",
+     "Womit filtert man Gruppen?"
+    ],
+    "steps": [
+     "Wähle die Aggregatfunktion.",
+     "Lege die Gruppierung fest.",
+     "Filtere Gruppen mit HAVING.",
+     "Zum Schluss: Prüfe das Ergebnis."
+    ],
+    "answers": [
+     "er zählt Zeilen",
+     "AVG",
+     "es fasst Zeilen zu Gruppen zusammen",
+     "die Schüler pro Klasse",
+     "mit HAVING"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Normalisierung",
+    "theory": "Normalisierung vermeidet Redundanz und Anomalien beim Einfügen, Ändern und Löschen. Die erste Normalform verlangt atomare Werte. Die zweite verlangt, dass Nichtschlüsselattribute vom ganzen Schlüssel abhängen. Die dritte verbietet Abhängigkeiten zwischen Nichtschlüsselattributen.",
+    "sample": "Eine Tabelle speichert zu jeder Bestellung Kundenname und Kundenadresse; ändert sich die Adresse, muss man viele Zeilen ändern.",
+    "worked": "Das ist eine Änderungsanomalie. Lösung: Kunden in eine eigene Tabelle auslagern und per Fremdschlüssel verbinden.",
+    "exercises": [
+     "Bringe eine Tabelle mit Mehrfachwerten in die erste Normalform.",
+     "Erkläre Einfüge-, Änderungs- und Löschanomalie.",
+     "Prüfe eine Tabelle auf die dritte Normalform.",
+     "Zerlege eine Bestelltabelle normgerecht.",
+     "Wann ist bewusste Redundanz sinnvoll?"
+    ],
+    "test": [
+     "Was verlangt die erste Normalform?",
+     "Welche Anomalie zeigt das Beispiel?",
+     "Was verbietet die dritte Normalform?",
+     "Wie löst man das Beispielproblem?",
+     "Was vermeidet Normalisierung?"
+    ],
+    "steps": [
+     "Prüfe auf atomare Werte.",
+     "Prüfe die Abhängigkeiten vom Schlüssel.",
+     "Lagere abhängige Attribute aus.",
+     "Verbinde mit Fremdschlüsseln."
+    ],
+    "answers": [
+     "atomare Werte",
+     "eine Änderungsanomalie",
+     "Abhängigkeiten zwischen Nichtschlüsselattributen",
+     "Kunden in eine eigene Tabelle auslagern",
+     "Redundanz und Anomalien"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Datenbanken, Datenschutz und Datensicherheit",
+    "theory": "Datenbanken mit personenbezogenen Daten unterliegen der DSGVO. Zugriffsrechte (GRANT), Verschlüsselung und Protokollierung schützen Daten. SQL-Injection ist ein Angriff, bei dem Eingaben als SQL-Befehle ausgeführt werden; parametrisierte Abfragen verhindern ihn.",
+    "sample": "Ein Login-Formular baut die Abfrage aus der Eingabe zusammen; die Eingabe ' OR '1'='1 umgeht die Passwortprüfung.",
+    "worked": "Die Bedingung wird immer wahr. Mit parametrisierten Abfragen wird die Eingabe nur als Wert behandelt.",
+    "exercises": [
+     "Erkläre SQL-Injection an einem Beispiel.",
+     "Schreibe eine parametrisierte Abfrage in Python.",
+     "Welche Rechte sollte ein Schüler in einer Notendatenbank haben?",
+     "Warum speichert man Passwörter nur als Hashwert?",
+     "Prüfe eine Schuldatenbank auf DSGVO-Anforderungen."
+    ],
+    "test": [
+     "Was ist SQL-Injection?",
+     "Was verhindert SQL-Injection?",
+     "Womit vergibt man Zugriffsrechte in SQL?",
+     "Welches Gesetz gilt für personenbezogene Daten?",
+     "Wie sollten Passwörter gespeichert werden?"
+    ],
+    "steps": [
+     "Erkenne schützenswerte Daten.",
+     "Vergib minimale Rechte.",
+     "Sichere Eingaben ab.",
+     "Prüfe die rechtlichen Vorgaben."
+    ],
+    "answers": [
+     "Ausführen von Eingaben als SQL-Befehle",
+     "parametrisierte Abfragen",
+     "GRANT",
+     "die DSGVO",
+     "als Hashwert"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "SQL: Tabellen anlegen und Daten ändern",
+    "theory": "Mit der Datendefinitionssprache legt man Tabellen an: CREATE TABLE mit Spalten, Datentypen, PRIMARY KEY und FOREIGN KEY. Mit der Datenmanipulationssprache fügt man Daten ein (INSERT), ändert sie (UPDATE) und löscht sie (DELETE). Ohne WHERE wirken UPDATE und DELETE auf alle Zeilen.",
+    "sample": "UPDATE schueler SET klasse = \"13b\" WHERE klasse = \"12b\";",
+    "worked": "Alle Schüler der 12b werden in die 13b versetzt. Ohne WHERE würden alle Schüler geändert.",
+    "exercises": [
+     "Lege eine Tabelle buch mit Primärschlüssel an.",
+     "Füge drei Datensätze mit INSERT ein.",
+     "Ändere den Preis eines Buches.",
+     "Lösche alle Ausleihen vor 2020.",
+     "Was passiert bei DELETE ohne WHERE?"
+    ],
+    "test": [
+     "Womit legt man eine Tabelle an?",
+     "Welcher Befehl fügt Daten ein?",
+     "Was bewirkt die Beispielanweisung?",
+     "Was passiert bei UPDATE ohne WHERE?",
+     "Welcher Befehl löscht Datensätze?"
+    ],
+    "steps": [
+     "Plane Spalten und Datentypen.",
+     "Lege die Tabelle an.",
+     "Danach: Füge Testdaten ein.",
+     "Ändere und lösche gezielt mit WHERE."
+    ],
+    "answers": [
+     "mit CREATE TABLE",
+     "INSERT",
+     "die 12b wird zur 13b",
+     "alle Zeilen werden geändert",
+     "DELETE"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "SQL: Unterabfragen",
+    "theory": "Eine Unterabfrage ist eine SELECT-Abfrage innerhalb einer anderen Abfrage. Sie liefert Werte, mit denen die äußere Abfrage weiterarbeitet, etwa im WHERE-Teil mit IN oder Vergleichsoperatoren. So lassen sich Fragen wie „Wer ist besser als der Durchschnitt?“ beantworten.",
+    "sample": "SELECT name FROM schueler WHERE note < (SELECT AVG(note) FROM schueler);",
+    "worked": "Die innere Abfrage berechnet den Durchschnitt, die äußere filtert alle Schüler mit besserer Note.",
+    "exercises": [
+     "Finde alle Bücher, die teurer als der Durchschnitt sind.",
+     "Finde Leser, die nie etwas ausgeliehen haben.",
+     "Nutze IN mit einer Unterabfrage.",
+     "Ersetze eine Unterabfrage durch einen JOIN.",
+     "Finde den Kurs mit den meisten Teilnehmern."
+    ],
+    "test": [
+     "Was ist eine Unterabfrage?",
+     "Was berechnet die innere Beispielabfrage?",
+     "Wen liefert die äußere Abfrage?",
+     "Mit welchem Operator prüft man Zugehörigkeit zu einer Ergebnismenge?",
+     "Wo stehen Unterabfragen häufig?"
+    ],
+    "steps": [
+     "Zerlege die Frage in Teilfragen.",
+     "Formuliere die innere Abfrage.",
+     "Baue sie in die äußere ein.",
+     "Zum Schluss: Prüfe das Ergebnis."
+    ],
+    "answers": [
+     "eine Abfrage in einer Abfrage",
+     "den Notendurchschnitt",
+     "Schüler mit besserer Note als der Durchschnitt",
+     "IN",
+     "im WHERE-Teil"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Wiederholung: Algorithmen vergleichen",
+    "theory": "Algorithmen werden nach Korrektheit, Laufzeit und Speicherbedarf verglichen. Experimentell misst man Laufzeiten mit wachsenden Eingaben; theoretisch bestimmt man die O-Klasse. Die Wahl hängt von Datenmenge und Vorsortierung ab.",
+    "sample": "Für 20 Elemente ist Insertionsort praktisch so schnell wie Mergesort, für eine Million nicht.",
+    "worked": "Bei kleinen Eingaben spielen konstante Faktoren eine Rolle, bei großen dominiert die Wachstumsklasse.",
+    "exercises": [
+     "Miss die Laufzeit von Selectionsort für 1000, 2000 und 4000 Elemente.",
+     "Stelle die Messwerte in einem Diagramm dar.",
+     "Begründe die Wahl eines Sortierverfahrens.",
+     "Vergleiche Speicherbedarf von Mergesort und Quicksort.",
+     "Analysiere einen Algorithmus auf Korrektheit."
+    ],
+    "test": [
+     "Nach welchen Kriterien vergleicht man Algorithmen?",
+     "Wie misst man Laufzeiten experimentell?",
+     "Wann ist Insertionsort ausreichend?",
+     "Was dominiert bei großen Eingaben?",
+     "Wovon hängt die Wahl ab?"
+    ],
+    "steps": [
+     "Lege Kriterien fest.",
+     "Miss oder berechne die Laufzeit.",
+     "Vergleiche die Ergebnisse.",
+     "Begründe deine Wahl."
+    ],
+    "answers": [
+     "Korrektheit, Laufzeit, Speicher",
+     "mit wachsenden Eingaben",
+     "bei kleinen Eingaben",
+     "die Wachstumsklasse",
+     "von Datenmenge und Vorsortierung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l25": {
+   "de": {
+    "title": "Wiederholung: Datenbankprojekt",
+    "theory": "Ein Datenbankprojekt durchläuft Anforderungsanalyse, ER-Modellierung, Überführung ins relationale Modell, Normalisierung, Implementierung mit SQL und Test mit Abfragen. Datenschutz wird von Anfang an berücksichtigt.",
+    "sample": "Ein Kurs entwickelt eine Datenbank für die Schulbibliothek mit Büchern, Lesern und Ausleihen.",
+    "worked": "Die Anforderungen ergeben drei Entitätstypen und eine Ausleihtabelle mit Datum und Fremdschlüsseln.",
+    "exercises": [
+     "Formuliere Anforderungen an die Bibliotheksdatenbank.",
+     "Erstelle das ER-Modell.",
+     "Überführe es in Tabellen und normalisiere.",
+     "Lege die Tabellen mit CREATE TABLE an.",
+     "Schreibe fünf sinnvolle Abfragen."
+    ],
+    "test": [
+     "Welche Phasen hat ein Datenbankprojekt?",
+     "Welche Entitätstypen hat die Schulbibliothek?",
+     "Was enthält die Ausleihtabelle?",
+     "Wann berücksichtigt man Datenschutz?",
+     "Womit legt man Tabellen an?"
+    ],
+    "steps": [
+     "Analysiere die Anforderungen.",
+     "Modelliere ER und Tabellen.",
+     "Implementiere mit SQL.",
+     "Zum Schluss: Teste mit Abfragen."
+    ],
+    "answers": [
+     "Analyse, Modellierung, Implementierung, Test",
+     "Bücher, Leser und Ausleihen",
+     "Datum und Fremdschlüssel",
+     "von Anfang an",
+     "mit CREATE TABLE"
+    ]
+   }
+  }
+ }
+}

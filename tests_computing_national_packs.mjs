@@ -18,17 +18,20 @@ const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','.
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'computing',storage:null,fetcher});
 assert.equal(urls[0],'/education/computing/authored/catalog.json');
 const allowed={lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']};
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','RO']);
+// Germany (Hessen): Informatik only Wahlpflicht in Sek I → Oberstufe 11-13 + Bachelor Informatik 1-3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['11','12','13','uni-ba-1','uni-ba-2','uni-ba-3']);
 for(const entry of loaded.years){
- assert.equal(entry.country,'RO');
- assert.ok(allowed[entry.stage]?.includes(entry.grade),'RO Computing starts in grade 5; high school has Informatics and TIC tracks: '+entry.stage+' '+entry.grade);
- const pack=await literatureLoadNationalYear(entry,'ro',{subject:'computing',storage:null,fetcher});
- assert.ok(urls.at(-1).startsWith('/education/computing/authored/RO/'));
+ const RO=entry.country==='RO',lang=RO?'ro':'de';
+ if(RO)assert.ok(allowed[entry.stage]?.includes(entry.grade),'RO Computing starts in grade 5; high school has Informatics and TIC tracks: '+entry.stage+' '+entry.grade);
+ const pack=await literatureLoadNationalYear(entry,lang,{subject:'computing',storage:null,fetcher});
+ assert.ok(urls.at(-1).startsWith('/education/computing/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=24);
- assert.match(pack.labels[0],/Informatic|TIC/);
+ assert.match(pack.labels[0],RO?/Informatic|TIC/:/Informatik/);
  for(const key of Object.keys(pack.chapters)){
-  const row=pack.chapters[key].ro;
-  assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
-  const m=literatureNationalYearMaterial({pack,country:'RO',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
+  const row=pack.chapters[key][lang];
+  if(RO)assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
+  const m=literatureNationalYearMaterial({pack,country:entry.country,stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
   assert.ok(m.text.includes(row.answers[4]),'test shows answers');
  }
 }

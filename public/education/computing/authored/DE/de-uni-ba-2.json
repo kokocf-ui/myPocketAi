@@ -1,0 +1,956 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "1d5fe53bac2436bac13239d242cba9f597946661510234c16cd532650c1eacfc",
+ "source": "https://www.uni-frankfurt.de/143118225/Informatik__BSc__nichtamtliche_Lesefassung.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Informatik (B.Sc.), Ordnung 2019 i. d. F. 2023, Basisphase im 2. Studienjahr: Algorithmen und Datenstrukturen 2 / Theoretische Informatik, Datenbanken, Software-Engineering mit Praktikum, Betriebssysteme und Rechnernetze, Stochastik für die Informatik; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Informatik · Bachelor Informatik, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "ALGO2 Algorithmenentwurf",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04"
+   ]
+  },
+  {
+   "title": "Theoretische Informatik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l05",
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07",
+    "eu-year-de-advanced-uni-ba-2-l08"
+   ]
+  },
+  {
+   "title": "Datenbanken",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10",
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12",
+    "eu-year-de-advanced-uni-ba-2-l13"
+   ]
+  },
+  {
+   "title": "Software-Engineering",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15",
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17"
+   ]
+  },
+  {
+   "title": "Betriebssysteme und Rechnernetze",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l18",
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20",
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22"
+   ]
+  },
+  {
+   "title": "Stochastik für die Informatik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24",
+    "eu-year-de-advanced-uni-ba-2-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Greedy-Algorithmen und minimale Spannbäume",
+    "theory": "Greedy-Algorithmen treffen in jedem Schritt die lokal beste Wahl. Sie sind nicht immer optimal, aber für Probleme mit Matroid-Struktur schon. Ein minimaler Spannbaum verbindet alle Knoten mit minimalem Gesamtgewicht; Kruskal wählt die leichteste Kante, die keinen Kreis schließt, Prim lässt einen Baum von einem Startknoten wachsen.",
+    "sample": "Ein Glasfasernetz für fünf Ortsteile wird mit Kruskal geplant: Die kürzesten Verbindungen werden genommen, solange kein Kreis entsteht.",
+    "worked": "Nach vier Kanten sind alle Ortsteile verbunden. Union-Find erkennt effizient, ob eine Kante einen Kreis schließen würde.",
+    "exercises": [
+     "Bestimme einen minimalen Spannbaum mit Kruskal.",
+     "Führe Prim auf demselben Graphen aus.",
+     "Wofür braucht Kruskal Union-Find?",
+     "Gib ein Problem an, bei dem Greedy nicht optimal ist.",
+     "Welche Laufzeit hat Kruskal?"
+    ],
+    "test": [
+     "Was macht ein Greedy-Algorithmus?",
+     "Welche Kante wählt Kruskal?",
+     "Wie geht Prim vor?",
+     "Wie viele Kanten hat ein Spannbaum mit fünf Knoten?",
+     "Was erkennt Union-Find?"
+    ],
+    "steps": [
+     "Sortiere die Kanten nach Gewicht.",
+     "Prüfe jede Kante auf Kreisbildung.",
+     "Nimm sie auf, wenn kein Kreis entsteht.",
+     "Stoppe bei n − 1 Kanten."
+    ],
+    "answers": [
+     "er wählt lokal das Beste",
+     "die leichteste ohne Kreis",
+     "er lässt einen Baum wachsen",
+     "vier",
+     "ob eine Kante einen Kreis schließt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Dynamische Programmierung",
+    "theory": "Dynamische Programmierung löst Probleme, die in überlappende Teilprobleme zerfallen, indem Teilergebnisse in einer Tabelle gespeichert werden. Man formuliert eine Rekursion, legt die Berechnungsreihenfolge fest und liest die Lösung ab. Beispiele sind Rucksackproblem, Editierdistanz und längste gemeinsame Teilfolge.",
+    "sample": "Die Editierdistanz zwischen HAUS und MAUS ist 1.",
+    "worked": "Die Tabelle vergleicht alle Präfixe beider Wörter. Nur das erste Zeichen muss ersetzt werden.",
+    "exercises": [
+     "Berechne die Editierdistanz von KATZE und SATZ.",
+     "Löse ein kleines Rucksackproblem mit einer Tabelle.",
+     "Berechne Fibonacci-Zahlen mit Memoisierung.",
+     "Bestimme die längste gemeinsame Teilfolge zweier Wörter.",
+     "Vergleiche dynamische Programmierung und Teile und Herrsche."
+    ],
+    "test": [
+     "Was speichert dynamische Programmierung?",
+     "Welche Editierdistanz haben HAUS und MAUS?",
+     "Was ist Memoisierung?",
+     "Nenne ein klassisches Problem der dynamischen Programmierung.",
+     "Was vergleicht die Tabelle im Beispiel?"
+    ],
+    "steps": [
+     "Formuliere die Rekursion.",
+     "Lege die Tabelle an.",
+     "Fülle sie in sinnvoller Reihenfolge.",
+     "Zum Schluss: Lies die Lösung ab."
+    ],
+    "answers": [
+     "Teilergebnisse",
+     "1",
+     "Speichern bereits berechneter Funktionswerte",
+     "das Rucksackproblem",
+     "alle Präfixe beider Wörter"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Netzwerkflüsse",
+    "theory": "Ein Flussnetzwerk hat Kapazitäten auf den Kanten, eine Quelle und eine Senke. Der maximale Fluss wird mit dem Ford-Fulkerson-Verfahren bestimmt: Man sucht im Residualgraphen wiederholt einen erweiternden Weg. Das Max-Flow-Min-Cut-Theorem besagt, dass der maximale Fluss gleich der minimalen Schnittkapazität ist.",
+    "sample": "Ein Stromnetz von einem Kraftwerk zu einer Stadt kann höchstens so viel transportieren wie der engste Schnitt erlaubt.",
+    "worked": "Der minimale Schnitt zeigt den Engpass. Anwendungen sind Verkehr, Logistik und bipartites Matching.",
+    "exercises": [
+     "Bestimme den maximalen Fluss eines kleinen Netzwerks.",
+     "Konstruiere den Residualgraphen.",
+     "Finde einen minimalen Schnitt.",
+     "Löse ein Zuordnungsproblem als Flussproblem.",
+     "Was besagt das Max-Flow-Min-Cut-Theorem?"
+    ],
+    "test": [
+     "Woraus besteht ein Flussnetzwerk?",
+     "Was sucht Ford-Fulkerson wiederholt?",
+     "Was zeigt der minimale Schnitt?",
+     "In welchem Graphen sucht man erweiternde Wege?",
+     "Nenne eine Anwendung von Flüssen."
+    ],
+    "steps": [
+     "Zuerst: Starte mit Fluss 0.",
+     "Suche einen erweiternden Weg.",
+     "Erhöhe den Fluss entlang des Weges.",
+     "Wiederhole, bis kein Weg mehr existiert."
+    ],
+    "answers": [
+     "aus Kanten mit Kapazitäten, Quelle und Senke",
+     "einen erweiternden Weg",
+     "den Engpass",
+     "im Residualgraphen",
+     "bipartites Matching"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "NP-Vollständigkeit",
+    "theory": "P enthält Probleme, die in Polynomialzeit lösbar sind; NP enthält Probleme, deren Lösungen in Polynomialzeit überprüfbar sind. Ein Problem ist NP-vollständig, wenn es in NP liegt und jedes NP-Problem darauf polynomiell reduzierbar ist. SAT war nach dem Satz von Cook das erste; weitere sind Clique, Vertex Cover und das Rucksackproblem.",
+    "sample": "Um zu zeigen, dass Clique NP-schwer ist, reduziert man 3-SAT in Polynomialzeit auf Clique.",
+    "worked": "Wäre Clique effizient lösbar, dann auch 3-SAT und damit jedes NP-Problem. Daher gilt Clique als schwer.",
+    "exercises": [
+     "Definiere P und NP.",
+     "Zeige, dass Vertex Cover in NP liegt.",
+     "Erkläre eine polynomielle Reduktion.",
+     "Was besagt der Satz von Cook?",
+     "Welche Folgen hätte P = NP für die Kryptographie?"
+    ],
+    "test": [
+     "Was enthält die Klasse P?",
+     "Was enthält die Klasse NP?",
+     "Welches Problem war das erste NP-vollständige?",
+     "Worauf wird im Beispiel reduziert?",
+     "Wann ist ein Problem NP-vollständig?"
+    ],
+    "steps": [
+     "Zeige die Zugehörigkeit zu NP.",
+     "Wähle ein bekanntes NP-vollständiges Problem.",
+     "Konstruiere eine Reduktion.",
+     "Beweise ihre Korrektheit."
+    ],
+    "answers": [
+     "in Polynomialzeit lösbare Probleme",
+     "in Polynomialzeit überprüfbare Probleme",
+     "SAT",
+     "auf Clique",
+     "es liegt in NP und ist NP-schwer"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Pumping-Lemma für reguläre Sprachen",
+    "theory": "Das Pumping-Lemma beschreibt eine Eigenschaft aller regulären Sprachen: Lange Wörter lassen sich so zerlegen, dass ein Mittelteil beliebig oft wiederholt werden kann. Mit einem Widerspruchsbeweis zeigt man, dass eine Sprache nicht regulär ist.",
+    "sample": "Für L = {aⁿbⁿ} wählt man das Wort aᵖbᵖ; jedes Pumpen im a-Teil zerstört das Gleichgewicht.",
+    "worked": "Damit erfüllt L das Pumping-Lemma nicht und ist nicht regulär.",
+    "exercises": [
+     "Zeige mit dem Pumping-Lemma, dass {aⁿbⁿ} nicht regulär ist.",
+     "Ist die Sprache der Palindrome regulär?",
+     "Formuliere das Pumping-Lemma genau.",
+     "Warum beweist das Lemma keine Regularität?",
+     "Wende das Lemma auf {aⁿ² } an."
+    ],
+    "test": [
+     "Was beschreibt das Pumping-Lemma?",
+     "Welches Wort wählt man für aⁿbⁿ?",
+     "Was zerstört das Pumpen im Beispiel?",
+     "Welche Beweisart nutzt man?",
+     "Was zeigt man mit dem Lemma?"
+    ],
+    "steps": [
+     "Nimm Regularität an.",
+     "Wähle ein geeignetes langes Wort.",
+     "Betrachte alle Zerlegungen.",
+     "Leite einen Widerspruch her."
+    ],
+    "answers": [
+     "eine Eigenschaft aller regulären Sprachen",
+     "aᵖbᵖ",
+     "das Gleichgewicht von a und b",
+     "den Widerspruchsbeweis",
+     "dass eine Sprache nicht regulär ist"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Entscheidbarkeit und Reduktion",
+    "theory": "Eine Sprache ist entscheidbar, wenn eine Turingmaschine für jedes Wort hält und richtig antwortet; semi-entscheidbar, wenn sie bei Wörtern der Sprache hält. Durch Reduktion überträgt man Unentscheidbarkeit: Ist das Halteproblem auf ein Problem A reduzierbar, ist A unentscheidbar. Der Satz von Rice besagt, dass jede nichttriviale semantische Eigenschaft von Programmen unentscheidbar ist.",
+    "sample": "Ob ein Programm jemals „Hallo“ ausgibt, ist unentscheidbar.",
+    "worked": "Nach dem Satz von Rice ist das eine nichttriviale Eigenschaft des Verhaltens. Statische Analysewerkzeuge können daher nur Näherungen liefern.",
+    "exercises": [
+     "Unterscheide entscheidbar und semi-entscheidbar.",
+     "Reduziere das Halteproblem auf ein anderes Problem.",
+     "Formuliere den Satz von Rice.",
+     "Warum liefern Analysewerkzeuge nur Näherungen?",
+     "Ist das Halteproblem semi-entscheidbar?"
+    ],
+    "test": [
+     "Wann ist eine Sprache entscheidbar?",
+     "Was überträgt eine Reduktion?",
+     "Was besagt der Satz von Rice?",
+     "Ist die Hallo-Frage entscheidbar?",
+     "Was liefern statische Analysewerkzeuge?"
+    ],
+    "steps": [
+     "Wähle ein unentscheidbares Ausgangsproblem.",
+     "Konstruiere die Reduktion.",
+     "Zeige ihre Korrektheit.",
+     "Folgere die Unentscheidbarkeit."
+    ],
+    "answers": [
+     "wenn eine Maschine immer hält und richtig antwortet",
+     "die Unentscheidbarkeit",
+     "jede nichttriviale semantische Eigenschaft ist unentscheidbar",
+     "nein",
+     "Näherungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Komplexitätsklassen und Speicherbedarf",
+    "theory": "Neben der Zeit betrachtet man den Speicherbedarf: L, PSPACE und EXPTIME sind weitere Klassen. Es gilt P ⊆ NP ⊆ PSPACE ⊆ EXPTIME, und P ≠ EXPTIME ist bewiesen. Für schwere Probleme nutzt man Approximation, parametrisierte Algorithmen oder randomisierte Verfahren.",
+    "sample": "Für Vertex Cover gibt es einen einfachen Algorithmus mit Faktor 2: Man nimmt beide Endpunkte jeder Kante eines maximalen Matchings.",
+    "worked": "Die Lösung ist höchstens doppelt so groß wie die optimale. Approximation macht schwere Probleme praktisch handhabbar.",
+    "exercises": [
+     "Ordne die Klassen P, NP, PSPACE, EXPTIME.",
+     "Erkläre den 2-Approximationsalgorithmus für Vertex Cover.",
+     "Was ist ein randomisierter Algorithmus?",
+     "Was ist PSPACE?",
+     "Welche Inklusion ist sicher echt?"
+    ],
+    "test": [
+     "Welche Klassen betrachtet man beim Speicher?",
+     "Welche Inklusion ist bewiesen echt?",
+     "Welchen Faktor hat der Vertex-Cover-Algorithmus?",
+     "Was macht Approximation möglich?",
+     "Wie wählt der Algorithmus die Knoten?"
+    ],
+    "steps": [
+     "Bestimme die Problemklasse.",
+     "Prüfe exakte Verfahren.",
+     "Wähle eine Näherungsstrategie.",
+     "Zum Schluss: Bewerte die Güte."
+    ],
+    "answers": [
+     "L und PSPACE",
+     "P ≠ EXPTIME",
+     "2",
+     "den praktischen Umgang mit schweren Problemen",
+     "beide Endpunkte von Matching-Kanten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Kontextfreie Grammatiken und der CYK-Algorithmus",
+    "theory": "Kontextfreie Grammatiken lassen sich in Chomsky-Normalform bringen, in der jede Regel A → BC oder A → a lautet. Der CYK-Algorithmus entscheidet mit dynamischer Programmierung in O(n³), ob ein Wort zur Sprache gehört. Mehrdeutige Grammatiken erlauben mehrere Syntaxbäume für dasselbe Wort.",
+    "sample": "Für den Ausdruck a + a * a erlaubt eine naive Grammatik zwei Syntaxbäume.",
+    "worked": "Die Mehrdeutigkeit wird durch getrennte Regeln für Summen und Produkte beseitigt. So wird Punkt vor Strich eindeutig.",
+    "exercises": [
+     "Bringe eine kleine Grammatik in Chomsky-Normalform.",
+     "Führe den CYK-Algorithmus für ein kurzes Wort aus.",
+     "Zeige, dass eine Grammatik mehrdeutig ist.",
+     "Gib eine eindeutige Grammatik für Ausdrücke an.",
+     "Welche Laufzeit hat CYK?"
+    ],
+    "test": [
+     "Welche Regelformen erlaubt die Chomsky-Normalform?",
+     "Was entscheidet der CYK-Algorithmus?",
+     "Welches Verfahren nutzt CYK?",
+     "Was erlauben mehrdeutige Grammatiken?",
+     "Wie beseitigt man die Mehrdeutigkeit im Beispiel?"
+    ],
+    "steps": [
+     "Forme die Grammatik in CNF um.",
+     "Lege die CYK-Tabelle an.",
+     "Fülle sie für wachsende Teilwörter.",
+     "Prüfe, ob das Startsymbol oben steht."
+    ],
+    "answers": [
+     "A → BC und A → a",
+     "ob ein Wort zur Sprache gehört",
+     "dynamische Programmierung",
+     "mehrere Syntaxbäume für ein Wort",
+     "durch getrennte Regeln für Summen und Produkte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Relationale Algebra",
+    "theory": "Die relationale Algebra ist die formale Grundlage von SQL. Operatoren sind Selektion σ (Zeilen filtern), Projektion π (Spalten wählen), Verbund ⋈, Vereinigung, Differenz und Umbenennung. Abfragen werden als Ausdrücke formuliert, die der Optimierer in effiziente Ausführungspläne umformt.",
+    "sample": "π_name(σ_semester>4(Student)) liefert die Namen aller Studierenden über dem vierten Semester.",
+    "worked": "Selektion vor Projektion verringert die Datenmenge früh. Optimierer verschieben Selektionen deshalb möglichst nach innen.",
+    "exercises": [
+     "Übersetze eine SQL-Abfrage in relationale Algebra.",
+     "Formuliere einen Verbund zweier Relationen.",
+     "Was ist der Unterschied zwischen σ und π?",
+     "Warum verschiebt man Selektionen nach innen?",
+     "Drücke den Schnitt mit Differenzen aus."
+    ],
+    "test": [
+     "Was macht die Selektion?",
+     "Was macht die Projektion?",
+     "Was liefert der Beispielausdruck?",
+     "Was formt der Optimierer um?",
+     "Wofür ist die relationale Algebra Grundlage?"
+    ],
+    "steps": [
+     "Bestimme die benötigten Relationen.",
+     "Danach: Wähle Operatoren.",
+     "Schreibe den Ausdruck.",
+     "Optimiere die Reihenfolge."
+    ],
+    "answers": [
+     "sie filtert Zeilen",
+     "sie wählt Spalten",
+     "Namen der Studierenden über dem vierten Semester",
+     "Abfragen in effiziente Pläne",
+     "für SQL"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Transaktionen und ACID",
+    "theory": "Eine Transaktion ist eine Folge von Operationen, die als Einheit ausgeführt wird. Die ACID-Eigenschaften lauten Atomarität, Konsistenz, Isolation und Dauerhaftigkeit. Bei Nebenläufigkeit verhindern Sperrverfahren (Zwei-Phasen-Sperrprotokoll) oder Mehrversionsverfahren Anomalien wie verlorene Updates.",
+    "sample": "Eine Überweisung bucht 100 € von Konto A ab und auf Konto B; stürzt das System dazwischen ab, wird alles zurückgesetzt.",
+    "worked": "Atomarität garantiert alles oder nichts. Das Log ermöglicht das Zurücksetzen und Wiederherstellen.",
+    "exercises": [
+     "Erkläre die vier ACID-Eigenschaften.",
+     "Beschreibe ein verlorenes Update.",
+     "Wie funktioniert das Zwei-Phasen-Sperrprotokoll?",
+     "Was ist ein Deadlock bei Sperren?",
+     "Wozu dient das Transaktionslog?"
+    ],
+    "test": [
+     "Wofür steht ACID?",
+     "Was garantiert Atomarität?",
+     "Was passiert im Beispiel beim Absturz?",
+     "Was verhindert Sperrverfahren?",
+     "Was ermöglicht das Log?"
+    ],
+    "steps": [
+     "Beginne die Transaktion.",
+     "Führe alle Operationen aus.",
+     "Bestätige mit COMMIT.",
+     "Setze bei Fehlern mit ROLLBACK zurück."
+    ],
+    "answers": [
+     "Atomarität, Konsistenz, Isolation, Dauerhaftigkeit",
+     "alles oder nichts",
+     "alles wird zurückgesetzt",
+     "Anomalien bei Nebenläufigkeit",
+     "Zurücksetzen und Wiederherstellen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Indexstrukturen: B-Bäume",
+    "theory": "Datenbanken speichern Daten auf Blöcken. B-Bäume sind balancierte Suchbäume mit vielen Schlüsseln pro Knoten, sodass wenige Blockzugriffe genügen. B⁺-Bäume speichern Daten nur in den Blättern, die verkettet sind, was Bereichsanfragen beschleunigt. Ein Index beschleunigt Suchen, verlangsamt aber Änderungen.",
+    "sample": "Ein B⁺-Baum mit 200 Schlüsseln pro Knoten findet jeden von 8 Millionen Datensätzen mit drei Blockzugriffen.",
+    "worked": "Denn 200³ = 8 000 000. Ohne Index müsste die ganze Tabelle gelesen werden.",
+    "exercises": [
+     "Füge Schlüssel in einen B-Baum der Ordnung 3 ein.",
+     "Warum haben B-Bäume viele Schlüssel pro Knoten?",
+     "Erkläre den Vorteil verketteter Blätter.",
+     "Wann lohnt sich ein Index nicht?",
+     "Lege einen Index mit CREATE INDEX an."
+    ],
+    "test": [
+     "Was speichern B-Baum-Knoten?",
+     "Wo stehen Daten im B⁺-Baum?",
+     "Wie viele Blockzugriffe braucht das Beispiel?",
+     "Was verlangsamt ein Index?",
+     "Was beschleunigen verkettete Blätter?"
+    ],
+    "steps": [
+     "Bestimme die Blockgröße.",
+     "Wähle die Ordnung des Baums.",
+     "Füge Schlüssel ein und teile Knoten.",
+     "Analysiere die Zugriffe."
+    ],
+    "answers": [
+     "viele Schlüssel",
+     "nur in den Blättern",
+     "drei",
+     "Änderungen",
+     "Bereichsanfragen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Normalformen: 3NF und BCNF",
+    "theory": "Funktionale Abhängigkeiten X → Y beschreiben, dass X den Wert von Y bestimmt. Die dritte Normalform verbietet transitive Abhängigkeiten von Nichtschlüsselattributen; die Boyce-Codd-Normalform verlangt, dass jede nichttriviale Abhängigkeit von einem Superschlüssel ausgeht. Zerlegungen sollen verlustfrei und möglichst abhängigkeitserhaltend sein.",
+    "sample": "In Prüfung(Student, Fach, Prüfer) mit Prüfer → Fach ist BCNF verletzt.",
+    "worked": "Man zerlegt in (Prüfer, Fach) und (Student, Prüfer). Die Zerlegung ist verlustfrei, aber nicht jede Abhängigkeit bleibt erhalten.",
+    "exercises": [
+     "Bestimme alle Schlüssel einer Relation.",
+     "Prüfe eine Relation auf 3NF.",
+     "Zerlege eine Relation in BCNF.",
+     "Was bedeutet verlustfreie Zerlegung?",
+     "Berechne die Hülle einer Attributmenge."
+    ],
+    "test": [
+     "Was beschreibt X → Y?",
+     "Was verbietet die dritte Normalform?",
+     "Was verlangt die BCNF?",
+     "Welche Abhängigkeit verletzt im Beispiel BCNF?",
+     "Wie soll eine Zerlegung sein?"
+    ],
+    "steps": [
+     "Bestimme die funktionalen Abhängigkeiten.",
+     "Finde die Schlüssel.",
+     "Prüfe die Normalform.",
+     "Zerlege und prüfe Verlustfreiheit."
+    ],
+    "answers": [
+     "X bestimmt den Wert von Y",
+     "transitive Abhängigkeiten",
+     "jede Abhängigkeit geht von einem Superschlüssel aus",
+     "Prüfer → Fach",
+     "verlustfrei"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Datenbankanwendungen und NoSQL",
+    "theory": "Programme greifen über Schnittstellen wie JDBC oder Python DB-API auf Datenbanken zu; objektrelationale Mapper (ORM) bilden Tabellen auf Klassen ab. NoSQL-Systeme wie Dokumentdatenbanken, Schlüssel-Wert-Speicher oder Graphdatenbanken verzichten auf das starre Tabellenschema und skalieren horizontal, oft mit schwächerer Konsistenz (CAP-Theorem).",
+    "sample": "Ein soziales Netzwerk speichert Freundschaften in einer Graphdatenbank, weil Abfragen wie „Freunde von Freunden“ dort effizient sind.",
+    "worked": "In einer relationalen Datenbank bräuchte man mehrere Selbstverbunde. Die Wahl der Datenbank hängt von den Abfragen ab.",
+    "exercises": [
+     "Greife mit Python auf eine SQLite-Datenbank zu.",
+     "Was macht ein ORM?",
+     "Vergleiche relationale und Dokumentdatenbanken.",
+     "Erkläre das CAP-Theorem.",
+     "Wähle eine Datenbank für einen Onlineshop und begründe."
+    ],
+    "test": [
+     "Was bildet ein ORM ab?",
+     "Nenne eine Art von NoSQL-Datenbank.",
+     "Warum nutzt das Netzwerk eine Graphdatenbank?",
+     "Was besagt das CAP-Theorem im Kern?",
+     "Wie skalieren NoSQL-Systeme oft?"
+    ],
+    "steps": [
+     "Analysiere die Abfragen.",
+     "Wähle das Datenmodell.",
+     "Binde die Datenbank an.",
+     "Teste Leistung und Konsistenz."
+    ],
+    "answers": [
+     "Tabellen auf Klassen",
+     "die Graphdatenbank",
+     "wegen effizienter Abfragen über Beziehungen",
+     "Konsistenz, Verfügbarkeit und Partitionstoleranz sind nicht alle zugleich erreichbar",
+     "horizontal"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Vorgehensmodelle: Wasserfall und Scrum",
+    "theory": "Das Wasserfallmodell durchläuft Anforderungen, Entwurf, Implementierung, Test und Betrieb nacheinander. Agile Verfahren wie Scrum arbeiten in kurzen Sprints mit Product Backlog, Sprint Planning, Daily Scrum, Review und Retrospektive. Rollen sind Product Owner, Scrum Master und Entwicklungsteam.",
+    "sample": "Im Softwarepraktikum entwickelt ein Team eine App in zweiwöchigen Sprints und zeigt dem Betreuer nach jedem Sprint ein lauffähiges Inkrement.",
+    "worked": "Frühe Rückmeldungen verhindern, dass am Bedarf vorbei entwickelt wird.",
+    "exercises": [
+     "Vergleiche Wasserfall und Scrum.",
+     "Beschreibe die Rollen in Scrum.",
+     "Formuliere User Stories für eine App.",
+     "Was passiert in einer Retrospektive?",
+     "Wann ist das Wasserfallmodell geeignet?"
+    ],
+    "test": [
+     "Welche Phasen hat das Wasserfallmodell?",
+     "Wie lange dauert ein Sprint im Beispiel?",
+     "Wer verwaltet das Product Backlog?",
+     "Was zeigt das Team nach jedem Sprint?",
+     "Was verhindern frühe Rückmeldungen?"
+    ],
+    "steps": [
+     "Erfasse die Anforderungen als Backlog.",
+     "Danach: Plane einen Sprint.",
+     "Entwickle und teste.",
+     "Präsentiere und reflektiere."
+    ],
+    "answers": [
+     "Anforderungen, Entwurf, Implementierung, Test, Betrieb",
+     "zwei Wochen",
+     "der Product Owner",
+     "ein lauffähiges Inkrement",
+     "Entwicklung am Bedarf vorbei"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Entwurfsmuster",
+    "theory": "Entwurfsmuster sind bewährte Lösungen für wiederkehrende Entwurfsprobleme. Beispiele sind Beobachter (Observer) für Benachrichtigungen, Strategie für austauschbare Algorithmen, Fabrik für die Objekterzeugung und Model-View-Controller für Benutzeroberflächen. Sie verbessern Wartbarkeit und Erweiterbarkeit.",
+    "sample": "In einer Wetter-App benachrichtigt das Datenobjekt alle Anzeigen, wenn neue Messwerte eintreffen (Observer).",
+    "worked": "Die Anzeigen melden sich an und ab, ohne dass das Datenobjekt sie im Detail kennt. So bleiben die Klassen lose gekoppelt.",
+    "exercises": [
+     "Implementiere das Observer-Muster in Python.",
+     "Erkläre das Strategie-Muster an einer Sortierfunktion.",
+     "Beschreibe Model-View-Controller.",
+     "Was bedeutet lose Kopplung?",
+     "Wähle ein Muster für einen Undo-Mechanismus."
+    ],
+    "test": [
+     "Was sind Entwurfsmuster?",
+     "Welches Muster nutzt die Wetter-App?",
+     "Wofür ist das Strategie-Muster da?",
+     "Wofür steht MVC?",
+     "Was verbessern Entwurfsmuster?"
+    ],
+    "steps": [
+     "Erkenne das Entwurfsproblem.",
+     "Wähle ein passendes Muster.",
+     "Setze die Rollen um.",
+     "Zum Schluss: Prüfe Wartbarkeit."
+    ],
+    "answers": [
+     "bewährte Lösungen für wiederkehrende Probleme",
+     "Observer",
+     "für austauschbare Algorithmen",
+     "Model-View-Controller",
+     "Wartbarkeit und Erweiterbarkeit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Softwaretest und Qualitätssicherung",
+    "theory": "Tests gibt es auf mehreren Ebenen: Unit-Tests, Integrationstests, Systemtests und Abnahmetests. Black-Box-Tests prüfen nach der Spezifikation (Äquivalenzklassen, Grenzwerte), White-Box-Tests nach dem Code (Anweisungs- und Zweigüberdeckung). Continuous Integration führt Tests bei jeder Änderung automatisch aus.",
+    "sample": "Für eine Funktion, die Noten von 1 bis 6 akzeptiert, testet man 0, 1, 6, 7 und einen typischen Wert.",
+    "worked": "Grenzwerte decken viele Fehler auf, weil Bedingungen oft um eins verschoben sind.",
+    "exercises": [
+     "Bilde Äquivalenzklassen für eine Altersprüfung.",
+     "Bestimme die Zweigüberdeckung eines Programms.",
+     "Richte eine einfache CI-Pipeline ein.",
+     "Unterscheide Integrations- und Systemtest.",
+     "Was ist ein Regressionstest?"
+    ],
+    "test": [
+     "Welche Testebenen gibt es?",
+     "Wonach prüfen Black-Box-Tests?",
+     "Welche Werte testet man im Beispiel?",
+     "Was macht Continuous Integration?",
+     "Warum decken Grenzwerte viele Fehler auf?"
+    ],
+    "steps": [
+     "Lies die Spezifikation.",
+     "Bilde Äquivalenzklassen und Grenzwerte.",
+     "Schreibe automatisierte Tests.",
+     "Miss die Überdeckung."
+    ],
+    "answers": [
+     "Unit-, Integrations-, System- und Abnahmetests",
+     "nach der Spezifikation",
+     "0, 1, 6, 7 und einen typischen Wert",
+     "sie führt Tests automatisch aus",
+     "weil Bedingungen oft um eins verschoben sind"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Versionsverwaltung und Teamarbeit mit Git",
+    "theory": "Git speichert die Geschichte eines Projekts als Folge von Commits. Branches erlauben parallele Entwicklung, Merges führen sie zusammen. Pull Requests mit Code-Reviews verbessern Qualität und Wissensaustausch. Konflikte entstehen, wenn dieselben Zeilen verändert wurden, und müssen von Hand gelöst werden.",
+    "sample": "Zwei Studierende ändern dieselbe Funktion in verschiedenen Branches; beim Merge zeigt Git einen Konflikt.",
+    "worked": "Sie entscheiden gemeinsam, welche Änderung bleibt. Kleine, häufige Commits verringern Konflikte.",
+    "exercises": [
+     "Lege ein Repository an und erstelle drei Commits.",
+     "Arbeite in einem Feature-Branch.",
+     "Löse einen Merge-Konflikt.",
+     "Schreibe aussagekräftige Commit-Nachrichten.",
+     "Führe ein Code-Review durch."
+    ],
+    "test": [
+     "Was speichert Git?",
+     "Wozu dienen Branches?",
+     "Wann entsteht ein Konflikt?",
+     "Was verringert Konflikte?",
+     "Was verbessern Code-Reviews?"
+    ],
+    "steps": [
+     "Erstelle einen Branch.",
+     "Committe kleine Schritte.",
+     "Öffne einen Pull Request.",
+     "Merge nach dem Review."
+    ],
+    "answers": [
+     "die Geschichte als Commits",
+     "für parallele Entwicklung",
+     "wenn dieselben Zeilen verändert wurden",
+     "kleine, häufige Commits",
+     "Qualität und Wissensaustausch"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Prozesse, Threads und Scheduling",
+    "theory": "Ein Prozess ist ein Programm in Ausführung mit eigenem Adressraum; Threads sind leichtgewichtige Ausführungsstränge innerhalb eines Prozesses. Der Scheduler verteilt die CPU-Zeit nach Strategien wie First Come First Served, Round Robin oder Prioritäten. Kontextwechsel kosten Zeit.",
+    "sample": "Bei Round Robin mit Zeitscheibe 10 ms erhalten drei Prozesse abwechselnd je 10 ms Rechenzeit.",
+    "worked": "Alle Prozesse kommen regelmäßig dran, was für interaktive Systeme wichtig ist. Zu kleine Zeitscheiben erhöhen den Aufwand durch Kontextwechsel.",
+    "exercises": [
+     "Unterscheide Prozess und Thread.",
+     "Berechne Wartezeiten bei FCFS und Round Robin.",
+     "Was ist ein Kontextwechsel?",
+     "Welche Zustände kann ein Prozess haben?",
+     "Warum ist Round Robin für interaktive Systeme geeignet?"
+    ],
+    "test": [
+     "Was ist ein Prozess?",
+     "Was sind Threads?",
+     "Wie lange ist die Zeitscheibe im Beispiel?",
+     "Was kostet ein Kontextwechsel?",
+     "Welche Strategie gibt allen abwechselnd Zeit?"
+    ],
+    "steps": [
+     "Liste die Prozesse auf.",
+     "Wähle eine Scheduling-Strategie.",
+     "Erstelle ein Gantt-Diagramm.",
+     "Berechne Warte- und Antwortzeiten."
+    ],
+    "answers": [
+     "ein Programm in Ausführung",
+     "leichtgewichtige Ausführungsstränge",
+     "10 ms",
+     "Zeit",
+     "Round Robin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Synchronisation und Deadlocks",
+    "theory": "Greifen Threads gleichzeitig auf gemeinsame Daten zu, entstehen Wettlaufsituationen (Race Conditions). Kritische Abschnitte werden mit Mutexen, Semaphoren oder Monitoren geschützt. Ein Deadlock entsteht, wenn sich Prozesse gegenseitig blockieren; Bedingungen sind wechselseitiger Ausschluss, Halten und Warten, keine Unterbrechung und zyklisches Warten.",
+    "sample": "Zwei Threads erhöhen einen Zähler je 1000-mal; ohne Sperre ist das Ergebnis oft kleiner als 2000.",
+    "worked": "Das Lesen und Schreiben des Zählers ist nicht atomar. Ein Mutex macht den Abschnitt exklusiv.",
+    "exercises": [
+     "Erzeuge eine Race Condition in Python mit threading.",
+     "Schütze den Zähler mit einem Lock.",
+     "Erkläre das Philosophenproblem.",
+     "Nenne die vier Deadlock-Bedingungen.",
+     "Wie verhindert eine feste Sperrreihenfolge Deadlocks?"
+    ],
+    "test": [
+     "Was ist eine Race Condition?",
+     "Womit schützt man kritische Abschnitte?",
+     "Warum ist das Ergebnis im Beispiel zu klein?",
+     "Wann entsteht ein Deadlock?",
+     "Was macht ein Mutex?"
+    ],
+    "steps": [
+     "Erkenne gemeinsame Daten.",
+     "Bestimme kritische Abschnitte.",
+     "Schütze sie mit Sperren.",
+     "Prüfe auf Deadlock-Gefahr."
+    ],
+    "answers": [
+     "ein Fehler durch unkoordinierten gleichzeitigen Zugriff",
+     "mit Mutexen oder Semaphoren",
+     "weil die Erhöhung nicht atomar ist",
+     "wenn sich Prozesse gegenseitig blockieren",
+     "er macht einen Abschnitt exklusiv"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Speicherverwaltung und virtueller Speicher",
+    "theory": "Virtueller Speicher gibt jedem Prozess einen eigenen Adressraum. Die Adressen werden über Seitentabellen in physische Adressen übersetzt, unterstützt durch den TLB. Fehlt eine Seite im Hauptspeicher, tritt ein Seitenfehler auf und sie wird nachgeladen. Ersetzungsstrategien wie LRU entscheiden, welche Seite verdrängt wird.",
+    "sample": "Bei vier Seitenrahmen und der Folge 1, 2, 3, 4, 1, 5 verdrängt LRU beim Zugriff auf 5 die Seite 2.",
+    "worked": "Seite 2 wurde am längsten nicht benutzt. LRU nähert die optimale Strategie in der Praxis gut an.",
+    "exercises": [
+     "Simuliere LRU und FIFO für eine Zugriffsfolge.",
+     "Erkläre die Adressübersetzung mit Seitentabellen.",
+     "Was ist ein TLB?",
+     "Was passiert bei einem Seitenfehler?",
+     "Was ist Thrashing?"
+    ],
+    "test": [
+     "Was gibt virtueller Speicher jedem Prozess?",
+     "Was übersetzt die Seitentabelle?",
+     "Welche Seite verdrängt LRU im Beispiel?",
+     "Was ist ein Seitenfehler?",
+     "Wofür steht LRU?"
+    ],
+    "steps": [
+     "Zerlege die Adresse in Seite und Offset.",
+     "Schlage in der Seitentabelle nach.",
+     "Behandle Seitenfehler.",
+     "Wähle eine zu verdrängende Seite."
+    ],
+    "answers": [
+     "einen eigenen Adressraum",
+     "virtuelle in physische Adressen",
+     "Seite 2",
+     "eine fehlende Seite im Hauptspeicher",
+     "Least Recently Used"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Transportprotokolle und Socket-Programmierung",
+    "theory": "TCP bietet eine zuverlässige, geordnete Byteübertragung mit Verbindungsaufbau (Drei-Wege-Handschlag), Bestätigungen, Flusskontrolle und Staukontrolle. UDP ist verbindungslos und schnell, aber ohne Garantien. Sockets sind die Programmierschnittstelle für Netzwerkkommunikation.",
+    "sample": "Ein Chatserver in Python wartet mit socket.accept() auf Verbindungen und sendet Nachrichten an alle Clients.",
+    "worked": "TCP sorgt dafür, dass Nachrichten vollständig und in richtiger Reihenfolge ankommen.",
+    "exercises": [
+     "Beschreibe den Drei-Wege-Handschlag.",
+     "Unterscheide Fluss- und Staukontrolle.",
+     "Programmiere einen Echo-Server mit Sockets.",
+     "Wann ist UDP besser als TCP?",
+     "Was bedeutet ein Port?"
+    ],
+    "test": [
+     "Was bietet TCP?",
+     "Wie heißt der Verbindungsaufbau bei TCP?",
+     "Was ist UDP?",
+     "Was sind Sockets?",
+     "Womit wartet der Beispielserver auf Verbindungen?"
+    ],
+    "steps": [
+     "Erzeuge einen Socket.",
+     "Binde ihn an Adresse und Port.",
+     "Warte auf Verbindungen.",
+     "Sende und empfange Daten."
+    ],
+    "answers": [
+     "zuverlässige, geordnete Übertragung",
+     "Drei-Wege-Handschlag",
+     "ein verbindungsloses Protokoll",
+     "die Programmierschnittstelle für Netzwerke",
+     "socket.accept()"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Verteilte Systeme",
+    "theory": "Ein verteiltes System besteht aus mehreren Rechnern, die über ein Netz kooperieren und nach außen wie ein System wirken. Herausforderungen sind Teilausfälle, fehlende globale Uhr und Konsistenz von Replikaten. Lösungen sind Replikation, Konsensverfahren wie Raft und logische Uhren nach Lamport.",
+    "sample": "Eine Datenbank wird auf drei Servern repliziert; fällt einer aus, arbeiten die beiden anderen weiter.",
+    "worked": "Ein Konsensverfahren sorgt dafür, dass sich die verbliebenen Server auf denselben Zustand einigen.",
+    "exercises": [
+     "Nenne Vorteile und Herausforderungen verteilter Systeme.",
+     "Erkläre logische Uhren nach Lamport.",
+     "Was leistet ein Konsensverfahren?",
+     "Warum gibt es keine globale Uhr?",
+     "Beschreibe Replikation mit einem Leader."
+    ],
+    "test": [
+     "Was ist ein verteiltes System?",
+     "Was passiert im Beispiel bei einem Serverausfall?",
+     "Wer entwickelte logische Uhren?",
+     "Nenne ein Konsensverfahren.",
+     "Was fehlt verteilten Systemen?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Knoten.",
+     "Analysiere mögliche Ausfälle.",
+     "Wähle Replikation und Konsens.",
+     "Prüfe die Konsistenz."
+    ],
+    "answers": [
+     "kooperierende Rechner, die wie ein System wirken",
+     "die anderen arbeiten weiter",
+     "Leslie Lamport",
+     "Raft",
+     "eine globale Uhr"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Wahrscheinlichkeit und Zufallsvariablen",
+    "theory": "Ein Wahrscheinlichkeitsraum besteht aus Ergebnissen, Ereignissen und einem Maß. Bedingte Wahrscheinlichkeit und der Satz von Bayes beschreiben, wie neue Information Wahrscheinlichkeiten verändert. Zufallsvariablen haben Erwartungswert und Varianz; wichtige Verteilungen sind Binomial-, geometrische und Normalverteilung.",
+    "sample": "Ein Spamfilter berechnet mit Bayes, wie wahrscheinlich eine Mail mit dem Wort „Gewinn“ Spam ist.",
+    "worked": "Aus der Häufigkeit des Wortes in Spam und Nicht-Spam und dem Spamanteil ergibt sich die bedingte Wahrscheinlichkeit.",
+    "exercises": [
+     "Berechne mit Bayes eine bedingte Wahrscheinlichkeit.",
+     "Bestimme Erwartungswert und Varianz eines Würfels.",
+     "Wann ist eine Binomialverteilung passend?",
+     "Erkläre die Linearität des Erwartungswerts.",
+     "Analysiere den erwarteten Aufwand von randomisiertem Quicksort."
+    ],
+    "test": [
+     "Woraus besteht ein Wahrscheinlichkeitsraum?",
+     "Was beschreibt der Satz von Bayes?",
+     "Was berechnet der Spamfilter?",
+     "Was ist der Erwartungswert?",
+     "Nenne eine wichtige Verteilung."
+    ],
+    "steps": [
+     "Lege den Wahrscheinlichkeitsraum fest.",
+     "Bestimme die gesuchten Ereignisse.",
+     "Danach: Wende Formeln an.",
+     "Interpretiere das Ergebnis."
+    ],
+    "answers": [
+     "Ergebnisse, Ereignisse und Maß",
+     "wie neue Information Wahrscheinlichkeiten ändert",
+     "die Spamwahrscheinlichkeit",
+     "der mittlere Wert einer Zufallsvariable",
+     "die Binomialverteilung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Markow-Ketten und Zufall in Algorithmen",
+    "theory": "Eine Markow-Kette beschreibt Zustandswechsel, deren Wahrscheinlichkeit nur vom aktuellen Zustand abhängt. Übergangsmatrizen und stationäre Verteilungen beschreiben das Langzeitverhalten. Der PageRank-Algorithmus modelliert einen zufälligen Surfer als Markow-Kette; Monte-Carlo-Verfahren nutzen Zufall zur Näherung.",
+    "sample": "PageRank bewertet eine Webseite hoch, wenn viele wichtige Seiten auf sie verlinken.",
+    "worked": "Die stationäre Verteilung des zufälligen Surfers gibt an, wie oft er langfristig auf jeder Seite ist.",
+    "exercises": [
+     "Stelle die Übergangsmatrix einer kleinen Markow-Kette auf.",
+     "Berechne eine stationäre Verteilung.",
+     "Erkläre die Idee von PageRank.",
+     "Schätze π mit einer Monte-Carlo-Simulation.",
+     "Was ist die Markow-Eigenschaft?"
+    ],
+    "test": [
+     "Wovon hängt der nächste Zustand einer Markow-Kette ab?",
+     "Was beschreibt die stationäre Verteilung?",
+     "Wie modelliert PageRank das Surfen?",
+     "Wann bewertet PageRank eine Seite hoch?",
+     "Wofür nutzen Monte-Carlo-Verfahren Zufall?"
+    ],
+    "steps": [
+     "Bestimme die Zustände.",
+     "Stelle die Übergangsmatrix auf.",
+     "Löse nach der stationären Verteilung.",
+     "Interpretiere das Ergebnis."
+    ],
+    "answers": [
+     "nur vom aktuellen Zustand",
+     "das Langzeitverhalten",
+     "als zufälligen Surfer",
+     "wenn wichtige Seiten auf sie verlinken",
+     "zur Näherung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Klausurvorbereitung 2. Studienjahr",
+    "theory": "Im zweiten Jahr verbinden die Prüfungen Theorie und Praxis: Algorithmen entwerfen und analysieren, Beweise zur Berechenbarkeit führen, Datenbanken modellieren, Software im Team entwickeln und Betriebssystemkonzepte erklären. Wer Übungen kontinuierlich bearbeitet, hat die besten Chancen.",
+    "sample": "Typische Aufgabe: Entwerfen Sie einen DP-Algorithmus für die Editierdistanz und bestimmen Sie die Laufzeit.",
+    "worked": "Man gibt die Rekursion an, beschreibt die Tabelle und erhält O(n · m). Korrektheit und Laufzeit sind getrennt zu begründen.",
+    "exercises": [
+     "Erstelle eine Übersicht aller Module des Jahres.",
+     "Bearbeite je eine alte Klausuraufgabe pro Modul.",
+     "Erkläre einem Kommilitonen das Halteproblem.",
+     "Wiederhole SQL und Normalformen.",
+     "Übe Scheduling-Aufgaben mit Gantt-Diagrammen."
+    ],
+    "test": [
+     "Was verbinden die Prüfungen des zweiten Jahres?",
+     "Welche Laufzeit hat die Editierdistanz?",
+     "Was ist getrennt zu begründen?",
+     "Was erhöht die Chancen am meisten?",
+     "Welche Aufgabe nennt das Beispiel?"
+    ],
+    "steps": [
+     "Plane die Lernphase.",
+     "Wiederhole Kernkonzepte.",
+     "Danach: Übe alte Klausuren.",
+     "Zum Schluss: Analysiere Fehler."
+    ],
+    "answers": [
+     "Theorie und Praxis",
+     "O(n · m)",
+     "Korrektheit und Laufzeit",
+     "kontinuierliches Bearbeiten der Übungen",
+     "einen DP-Algorithmus für die Editierdistanz"
+    ]
+   }
+  }
+ }
+}
