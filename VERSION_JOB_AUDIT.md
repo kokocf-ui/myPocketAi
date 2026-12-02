@@ -2,6 +2,13 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — Confirmări utilizator după 1.0.173 (fără cod nou)
+
+- **1.0.172 confirmat** pe telefon (captură 14:08): cardurile Sudoku/Integrame „arată bine”.
+- **Regulă nouă Educație:** doar lecții după manual; fișele de lucru și opționalele fără manual nu interesează → Astronomie RO rămâne doar Universitate (nu se scriu lecții pentru opționalul IX–XII).
+- **Structura gimnaziu RO confirmată:** Fizică din a VI-a, Chimie din a VII-a (Biologie V–VIII) — exact ce afișează 1.0.173; nicio modificare.
+- **Ramură:** `arena/436a0587-mypocketai`, după `e64de7e`; doar AGENTS.md + jurnal, fără APK nou.
+
 ## 2026-12-02 — Educație: fiecare materie arată doar clasele în care se predă (programă + manual) + UI 1.0.173
 
 - **Cerere:** Informatică (RO) oferea clasele I–IV cu lecții despre RAM/SSD/HDD. Structura pe ani trebuie corectă pentru fiecare țară și materie: doar anii în care materia se predă oficial, plus Universitate; fără teorie inventată pentru ani fără manual. Decizii utilizator (ask_user): anii predați dar nescriși se ASCUND (fără „în pregătire”); întâi RO, apoi țară cu țară din surse oficiale; materiile integrate la clasele mici apar doar cu manual aprobat.
