@@ -138,7 +138,7 @@ try{
  // Navigate as a real learner: RO > liceu > clasa IX > lecție > teorie.
  const nine=await js("(()=>{document.querySelector('[data-lit-quick-overlay] .lit-quick-back').click();const cards=[...document.querySelectorAll('#moduleContent .lit-choice-card')];const b=cards.find(x=>/Liceu|Intermediate|upper secondary/i.test(x.textContent));if(!b)return {ok:false,cards:cards.map(x=>x.textContent)};b.click();return {ok:true}})()");
  assert.ok(nine.ok,'Upper-secondary selection is absent: '+JSON.stringify(nine));
- const grade=await js("(()=>{const cards=[...document.querySelectorAll('#moduleContent .lit-choice-card')];const b=cards.find(x=>x.textContent.trim()==='9');if(!b)return {ok:false,cards:cards.map(x=>x.textContent)};b.click();return {ok:true}})()");
+ const grade=await js("(()=>{const cards=[...document.querySelectorAll('#moduleContent .lit-choice-card')];const b=cards.find(x=>/^(?:9|Clasa a IX-a|Grade 9)$/.test(x.textContent.trim()));if(!b)return {ok:false,cards:cards.map(x=>x.textContent)};b.click();return {ok:true}})()");
  assert.ok(grade.ok,'Class IX is absent: '+JSON.stringify(grade));
  const branch=await js("(()=>{const cards=[...document.querySelectorAll('#moduleContent .lit-choice-card')];const b=cards.find(x=>/Grade 9 lessons|Lecțiile clasei 9/i.test(x.textContent));if(!b)return {ok:false,cards:cards.map(x=>x.textContent)};b.click();return {ok:true}})()");
  assert.ok(branch.ok,'Grade IX authored chapters absent: '+JSON.stringify(branch));
@@ -175,14 +175,11 @@ try{
   await sleep(100);
  }
  await chooseCountry('France','Fran|France');
- await choice('Gimnaziu|lower secondary');await choice('^6e$');
- await choice('Programa clasei|Grade syllabus');
- const france=await litStage();assert.equal(france.level,'lower');assert.equal(france.grade,'6e');
- await choice('Poezie|Poetry');await js("[...document.querySelectorAll('#moduleContent .lit-activity-button')].find(b=>/^(Exerciții|Exercises)$/.test(b.textContent.trim())).click()");await sleep(250);
- const poem=await js("document.querySelector('.lit-reader-overlay')?.innerText||''");
- assert.match(poem,/dansează ploaia|Rain dances/,'Poetry exercise must include its relevant original poem: '+JSON.stringify({journey:await litStage(),text:await js("document.querySelector('#view-module')?.innerText"),exceptions,logs}));
- assert.ok(!/Unde s-a găsit cartea|Where was the book found/.test(poem),'Unrelated book question in poetry');
- await js("[...document.querySelectorAll('.lit-reader-overlay button')].find(b=>/Înapoi|Back|Vissza/.test(b.textContent)).click()");
+ await choice('Gimnaziu|lower secondary');
+ // User decision (2 Dec 2026): only years with lessons written after the
+ // national curriculum are shown; 6e–4e stay hidden until they are written.
+ const frLower=await js("[...document.querySelectorAll('#moduleContent .lit-choice-card')].map(x=>x.textContent.trim())");
+ assert.deepEqual(frLower,['3e'],'France lower secondary shows only its authored year: '+JSON.stringify(frLower));
  // France CP: a real French authored chapter, then a separate cached visit offline.
  await backToLevels();await choice('Primar|Primary');await choice('^CP$');await choice('Programa clasei|Grade syllabus');
  await choice('Înțelegerea unui text.*CP');

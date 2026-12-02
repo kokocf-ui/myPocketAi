@@ -145,7 +145,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.172 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.173 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -154,7 +154,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.172",
+  version: "1.0.173",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3890,7 +3890,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.172'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.173'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -8848,7 +8848,9 @@ function scienceJourneyShowChoices(stage){
   });
  if(stage==='years'){
   list.className+=' science-year-list';
-  for(const group of scienceYearGroups()){
+  const scienceGroups=scienceYearGroups();
+  if(scienceGroups.every(g=>g.schoolStage==='advanced')&&typeof eduSchoolYearsPendingNote==='function')list.append(eduSchoolYearsPendingNote());
+  for(const group of scienceGroups){
    const section=document.createElement('section');section.className='science-year-band';
    const heading=document.createElement('h3');heading.textContent=learningLabel(group.ro,group.en);
    const tiles=document.createElement('div');tiles.className='science-year-tiles';
@@ -14923,7 +14925,9 @@ function hgOpen(stage){
     'Where the local curriculum is unverified, content is advisory.'):'');
   panel.append(intro);
   const list=document.createElement('div');list.className='hg-choice-list hg-year-list';
-  for(const group of hgYearGroups()){
+  const hgGroups=hgYearGroups();
+  if(hgGroups.every(g=>g.level==='advanced')&&typeof eduSchoolYearsPendingNote==='function')list.append(eduSchoolYearsPendingNote());
+  for(const group of hgGroups){
    const band=document.createElement('section');band.className='hg-year-band';
    const heading=hgText('h3',hgL(group.ro,group.en));
    const tiles=document.createElement('div');tiles.className='hg-year-tiles';
@@ -15638,6 +15642,33 @@ function litBack(){
   renderLearningSubjects();
  }
 }
+// School years of one literature level, limited to the years in which the
+// subject is taught with a textbook and lessons are written (university stays).
+// Romanian years read as at school: "Clasa a IX-a", "Universitate · anul I".
+function litGradeChoiceLabel(country,id){
+ const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+ const v=String(id);
+ if(String(country||'').toUpperCase()==='RO'){
+  if(/^(?:[1-9]|1[0-2])$/.test(v))return {id:v,ro:(v==='1'?'Clasa I':'Clasa a '+roman[+v]+'-a'),en:'Grade '+v};
+  const u=v.match(/^universitate-anul-([1-3])$/);
+  if(u)return {id:v,ro:'Universitate · anul '+roman[+u[1]],en:'University · year '+u[1]};
+ }
+ return {id:v,ro:v,en:v};
+}
+function litGradeIdsFor(country,stage){
+ const profile=LIT_EUROPE_PROGRAMS[country];
+ const known={
+  'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
+  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale']}
+ };
+ if(stage==='advanced')return ['Universitate / cercetare'];
+ const globalGrades=worldwideSchoolYears(country,stage,'literature');
+ const grades=known[country]?.[stage]||globalGrades.map(x=>x.id)||profile?.grades?.[stage]||
+  (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
+ if(typeof eduSubjectYearVisible!=='function')return grades;
+ return grades.filter(g=>eduSubjectYearVisible(country,'literature',g));
+}
 function litOpen(stage){
  litJourney.stage=stage;
  const root=$('view-module'),host=$('moduleContent');
@@ -15708,24 +15739,14 @@ function litOpen(stage){
   languageHint.className='lit-selected-language';panel.append(languageHint);
 
   panel.append(litText('p',learningLabel('Nivelul determină complexitatea explicațiilor și cerințelor.','Level determines the depth of teaching and exercises.')));
-  const choices=[{id:'beginner',ro:'Primar — clasele I–IV',en:'Primary school'},{id:'lower',ro:'Începător — Gimnaziu',en:'Beginner — lower secondary'},{id:'medium',ro:'Mediu — Liceu',en:'Intermediate — upper secondary'},{id:'advanced',ro:'Avansat — Universitate și mai departe',en:'Advanced — University and beyond'}];
+  const choices=[{id:'beginner',ro:'Primar — clasele I–IV',en:'Primary school'},{id:'lower',ro:'Începător — Gimnaziu',en:'Beginner — lower secondary'},{id:'medium',ro:'Mediu — Liceu',en:'Intermediate — upper secondary'},{id:'advanced',ro:'Avansat — Universitate și mai departe',en:'Advanced — University and beyond'}].filter(c=>c.id==='advanced'||litGradeIdsFor(litJourney.country,c.id).length>0);
+  if(choices.length===1&&typeof eduSchoolYearsPendingNote==='function')panel.append(eduSchoolYearsPendingNote());
   list(choices,c=>{litJourney.level=c.id;litJourney.grade='';litJourney.track='TC';litOpen('grades')})
  }
  if(stage==='grades'){
-  const profile=LIT_EUROPE_PROGRAMS[litJourney.country];
-  const country=litJourney.country;
-  const stage=litJourney.level;
-  const known={
-   'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
-   'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
-   'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale']}
-  };
-  const globalGrades=worldwideSchoolYears(country,stage,'literature');
-  const grades=stage==='advanced'?['Universitate / cercetare']:
-   known[country]?.[stage]||globalGrades.map(x=>x.id)||profile?.grades?.[stage]||
-   (stage==='lower'?['Secundar inferior — studiu general']:stage==='medium'?['Secundar superior — studiu general']:['Primar — studiu general']);
+  const grades=litGradeIdsFor(litJourney.country,litJourney.level);
   panel.append(litText('p',learningLabel('Clasele disponibile sunt organizate după sistemul selectat. Lipsa unei verificări pentru o clasă va fi semnalată explicit.','Grades follow the selected system. Unverified classes are explicitly marked.')));
-  list(grades.map(v=>({id:v,ro:v,en:v})),c=>{
+  list(grades.map(v=>litGradeChoiceLabel(litJourney.country,v)),c=>{
     litJourney.grade=c.id;litJourney.region='';
     // A school-profile lookup must never prevent selection of a class,
     // including university. The curriculum page remains reachable.

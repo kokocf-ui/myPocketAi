@@ -1,6 +1,7 @@
 import {EDUCATION_EUROPE_COUNTRIES,EDUCATION_SCHOOL_STAGES,
  educationCountrySchoolYears,educationSubjectSchoolPlan} from './education_all_country_subject_matrix.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
+import {EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
 import {chemistryCountryGradePlan} from './chemistry_country_alignment.mjs';
 import {MATH_THEOREMS_UI_SCRIPT} from './math_theorems_ui.mjs';
 import {mathCountryGradeAreas,mathCountryStudyYears} from './math_country_grade_areas.mjs';
@@ -100,6 +101,7 @@ function serializeCompactSet(items){
  return 'new Set('+JSON.stringify(items.join('~'))+'.split("~").filter(Boolean))';
 }
 export const EDUCATION_COUNTRY_UI_SCRIPT=
+ EDUCATION_TEACHING_YEARS_SCRIPT+
  'const EDU_EUROPE_COUNTRY_LIST='+JSON.stringify(EDUCATION_EUROPE_COUNTRIES)+';\n'+
  'const EDU_MATH_COUNTRY_YEARS='+JSON.stringify(EDU_MATH_COUNTRY_YEARS)+';\n'+
  'const EDU_MATH_GRADE_AREAS='+JSON.stringify(EDU_MATH_GRADE_AREAS)+';\n'+ 'const RO9_SCIENCE_2026_LESSONS='+JSON.stringify(RO9_SCIENCE_2026_LESSONS)+';\n'+
@@ -945,7 +947,7 @@ function educationCountryGate(moduleKey,proceed){
 }
 // Preserve every other subject, filtering only standalone Physics picker.
 function eduYearOptions(code,level,moduleKey){
- const rows=eduYearOptionsUnfiltered(code,level,moduleKey);
+ const rows=eduTaughtYearsOnly(code,level,moduleKey,eduYearOptionsUnfiltered(code,level,moduleKey));
  if(moduleKey!=='science'||typeof scienceJourney==='undefined')return rows;
  const subject=String(scienceJourney.subject||'');
  const absent=subject==='physics'&&typeof EDU_PHYSICS_ABSENT_YEAR_KEYS!=='undefined'?EDU_PHYSICS_ABSENT_YEAR_KEYS:
@@ -954,6 +956,15 @@ function eduYearOptions(code,level,moduleKey){
  const stage=level==='intermediate'?'medium':level;
  return rows.filter(row=>!absent.has(
   String(code).toUpperCase()+'|'+stage+'|'+String(row.id)));
+}
+// Only the school years in which the subject is taught (curriculum + textbook)
+// and written after the national curriculum; university is never filtered.
+function eduTaughtYearsOnly(code,level,moduleKey,rows){
+ if(typeof eduSubjectYearVisible!=='function'||level==='advanced')return rows;
+ const subject=eduSubjectKey(moduleKey,moduleKey==='science'&&typeof scienceJourney!=='undefined'?scienceJourney.subject:
+  moduleKey==='history'&&typeof hgJourney!=='undefined'?hgJourney.subject:'');
+ if(!subject)return rows;
+ return (rows||[]).filter(row=>row&&eduSubjectYearVisible(code,subject,row.id));
 }
 function eduYearOptionsUnfiltered(code,level,moduleKey){
  const lv=level==='intermediate'?'medium':level;

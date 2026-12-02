@@ -53,10 +53,15 @@ try{
  await astro.waitFor({state:'attached',timeout:10000});
  await astro.evaluate(el=>el.click());
  await page.locator('#view-module .science-year-tile').first().waitFor({state:'attached',timeout:10000});
- assert.ok(await page.locator('#view-module .science-year-tile').count()>=12,
-  'All 12 Romanian school-year buttons must appear in actual UI');
+ // User decision (2 Dec 2026): Romania has no Astronomy discipline with an
+ // approved textbook in grades I–XII, so only university years are offered.
+ const roTiles=await page.locator('#view-module .science-year-tile').allTextContents();
+ assert.ok(roTiles.length>=1&&roTiles.every(t=>/universit/i.test(t)),
+  'Romanian Astronomy must not offer school years without a national textbook: '+roTiles.join('|'));
+ assert.match(await page.locator('#view-module').innerText(),/Clasele apar doar unde materia se predă/);
+ const roSchoolGrades=[];
 
- for(const grade of Array.from({length:12},(_,i)=>i+1)){
+ for(const grade of roSchoolGrades){
   // The preceding grade returns via the visible Back control, not a hidden test hook.
   const all=await page.locator('.science-year-tile').allTextContents();
   const patterns=[new RegExp('(?:Clasa\\s+(?:a\\s+)?)'+grade+'\\b','i'),new RegExp('(?:Grade\\s+)'+grade+'\\b','i')];
@@ -157,8 +162,8 @@ try{
    'Back does not return to all grade buttons from grade '+grade);
   testedYears++;
  }
- assert.equal(upperSvgBodies.length,4);
- assert.equal(new Set(upperSvgBodies).size,4,'Upper-secondary grades still repeat identical plotted datasets');
+ assert.equal(upperSvgBodies.length,roSchoolGrades.filter(g=>g>=9).length);
+ assert.equal(new Set(upperSvgBodies).size,upperSvgBodies.length,'Upper-secondary grades still repeat identical plotted datasets');
  // University practicals are not a two-cartoon gallery either.
  const universityButton=page.locator('#view-module .science-year-tile').filter({hasText:'Anul universitar 1'}).first();
  await universityButton.waitFor({state:'attached',timeout:8000});

@@ -184,10 +184,11 @@ try{
  assert.match(view.reader,/Belgique|Fédération Wallonie-Bruxelles/);
  assert.ok(!/Klanken/.test(view.reader),'Switching language must not reuse the Dutch pack');
  await closeReader();
- // 5. A country without a national pack for the year keeps the normal path.
- await backToGrades();await choice('^2$');
- await waitFor("window.__literatureAcceptance.snapshot().stage==='branches'",'Year without pack must open directly');
- assert.equal(await js("!!document.querySelector('#moduleContent .lit-instruction-language')"),false);
+ // 5. Years without a national pack are hidden, not filled with general
+ // lessons (user decision, 2 Dec 2026).
+ await backToGrades();
+ const beYears=await js("[...document.querySelectorAll('#moduleContent .lit-choice-card')].map(x=>x.textContent.trim())");
+ assert.deepEqual(beYears,['1'],'Belgium primary shows only its authored year: '+JSON.stringify(beYears));
  // 6. Vatican City is not part of Education (no school system of its own).
  for(let i=0;i<8&&(await litStage()).stage!=='levels';i++){await js("document.querySelector('#view-module .lit-back')?.click()");await sleep(150)}
  assert.equal((await litStage()).stage,'levels');
