@@ -2,6 +2,14 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — Integrame și Sudoku: casete până la dock + ‹ vișiniu în ferestrele jocurilor + UI 1.0.172
+
+- **Cerere (captură 12:36):** 1.0.171 confirmat („funcționează”); o singură fereastră avea cadrul mai scurt (Divertisment → Jocuri de cuvinte și Sudoku), iar cele două jocuri să devină casete.
+- **Ramură/bază:** `arena/436a0587-mypocketai`, de la `c4d2daa` (APK 1.0.171).
+- **Remediu:** `extra_fun_ui.mjs` — meniul jocurilor are acum două casete (pictogramă, nume, descriere scurtă: „Cifre de la 1 la 9, fără repetări”, „Cuvinte încrucișate cu definiții în careu”) care umplu cadrul până la dock; numele accesibil al butoanelor rămâne „Sudoku”/„Integrame”. `tools_step_nav_ui.mjs`: ‹ din ferestrele Sudoku/Integrame/Bancuri era turcoaz → vișiniu, ca peste tot.
+- **Verificare (headless 360×800):** cadrul 153→698 (dock 720), casetele 237–456 și 466–685; Sudoku se deschide din casetă, ‹ vișiniu.
+- **Teste:** `tests_card_group_fill_20261202.mjs` extins. Poarta APK 106/106, deploy 81/81 + 47/47; `tests_extra_fun_2026`, `tests_tools_step_back`, `tests_tools_six_navigation`, `tests_organize_step_back` OK. `tests_entertainment_mobile_browser.mjs` (în afara porților) pică și pe `635cc5b` la „Joke stays pinned while list scrolls” — preexistent, neatins.
+
 ## 2026-12-02 — Asistent: mulțumiri/confirmări cu greșeli de tastare + ecrane unitare (carduri până la dock, cadre Organizare) + UI 1.0.171
 
 - **Cerere (capturi 12:05):** 1.0.170 confirmat pe telefon („funcționează”). „Ok, nultumesc” a primit un text enciclopedic despre cuvântul „mulțumesc” („Am primit o serie de rezultate de căutare…”) — Asistentul trebuie să răspundă la subiect. Răspuns la întrebarea deschisă: „Da, vreau să extinzi, toate ecranele să arate unitar”.
