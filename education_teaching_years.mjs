@@ -1,0 +1,122 @@
+// Which school years each Education subject may show (decided by the user, 2 Dec 2026).
+//
+// Rule: for a country and a subject, show ONLY the school years in which the
+// subject is officially taught — national curriculum (programa școlară) plus an
+// approved textbook — and for which lessons have been written after that
+// curriculum. University stays available. Years without a textbook (only
+// worksheets, optional subjects without a manual, years before the subject
+// starts) are not shown and no lessons are invented for them.
+//
+// 1) EDUCATION_TEACHING_YEARS: countries verified one by one against the
+//    official framework plans. Only these entries decide for that country.
+// 2) Every other country: only years that have an authored national pack
+//    (public/education/<subject>/authored/catalog.json). Mathematics keeps its
+//    per-country packs. Generated "general" year lists are NOT lessons.
+// Integrated primary subjects appear under the matching subject only when they
+// have an approved textbook (e.g. RO "Științe ale naturii" III–IV → Biology).
+import literatureCatalog from './public/education/literature/authored/catalog.json' with {type:'json'};
+import historyCatalog from './public/education/history/authored/catalog.json' with {type:'json'};
+import geographyCatalog from './public/education/geography/authored/catalog.json' with {type:'json'};
+import computingCatalog from './public/education/computing/authored/catalog.json' with {type:'json'};
+import mathCatalog from './public/education/math/authored/catalog.json' with {type:'json'};
+import physicsCatalog from './public/education/physics/authored/catalog.json' with {type:'json'};
+import chemistryCatalog from './public/education/chemistry/authored/catalog.json' with {type:'json'};
+import biologyCatalog from './public/education/biology/authored/catalog.json' with {type:'json'};
+import {DE_GRADE_LESSONS} from './education_grade_lessons_de.mjs';
+import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
+import {FR_GRADE_LESSONS} from './education_grade_lessons_fr.mjs';
+import {IT_GRADE_LESSONS} from './education_grade_lessons_it.mjs';
+import {MD_GRADE_LESSONS} from './education_grade_lessons_md.mjs';
+import {PL_GRADE_LESSONS} from './education_grade_lessons_pl.mjs';
+
+const span=(a,b)=>Array.from({length:b-a+1},(_,i)=>String(a+i));
+
+export const EDUCATION_TEACHING_SUBJECTS=Object.freeze(['math','literature','history','geography','computing','physics','chemistry','biology','astronomy']);
+
+export const EDUCATION_TEACHING_YEARS=Object.freeze({
+ RO:Object.freeze({
+  // Planul-cadru primar OMEN 3371/2013 (CP–IV), gimnaziu OMENCS 3590/2016, liceu OMEC 4350/2025.
+  math:Object.freeze({school:[...span(1,12),'9-SCI'],source:'Matematică (și explorarea mediului I–II): OMEN 3418/2013, 5003/2014, 3393/2017; liceu M1'}),
+  literature:Object.freeze({school:span(1,12),source:'Comunicare în limba română I–II, Limba și literatura română III–XII'}),
+  history:Object.freeze({school:span(4,12),source:'Istorie din clasa a IV-a (OMEN 5003/2014)'}),
+  geography:Object.freeze({school:span(4,12),source:'Geografie din clasa a IV-a (OMEN 5003/2014)'}),
+  computing:Object.freeze({school:span(5,12),source:'Informatică și TIC din clasa a V-a (OMEN 3393/2017); în ciclul primar nu există disciplină cu manual'}),
+  physics:Object.freeze({school:span(6,12),source:'Fizică din clasa a VI-a (OMEN 3393/2017)'}),
+  chemistry:Object.freeze({school:span(7,12),source:'Chimie din clasa a VII-a (OMEN 3393/2017)'}),
+  biology:Object.freeze({school:span(3,12),integrated:Object.freeze({'3':'Științe ale naturii','4':'Științe ale naturii'}),source:'Științe ale naturii III–IV (manual aprobat), Biologie V–XII'}),
+  // Astronomy is only an optional subject (CDEOȘ) without an approved textbook:
+  // „Aventura cunoașterii Universului” (V, VII) and OMEC 4414/2026 (IX–XII).
+  astronomy:Object.freeze({school:Object.freeze([]),source:'Doar opțional (CDEOȘ), fără manual: OMEC 4414/2026 pentru IX–XII'})
+ })
+});
+
+const catalogs={literature:literatureCatalog,history:historyCatalog,geography:geographyCatalog,computing:computingCatalog,
+ math:mathCatalog,physics:physicsCatalog,chemistry:chemistryCatalog,biology:biologyCatalog};
+
+// Older authored literature years stored by grade outside the catalog
+// (public/education/literature/authored/<CC>/<grade>.json).
+export const EDUCATION_LITERATURE_GRADE_FILES=Object.freeze({FR:Object.freeze(['CP']),HU:Object.freeze(['1','2','3','4'])});
+// History/Geography year lessons written after the national programmes.
+const nationalHistoryGeography={DE:DE_GRADE_LESSONS,'GB-ENG':ENGLAND_GRADE_LESSONS,FR:FR_GRADE_LESSONS,
+ IT:IT_GRADE_LESSONS,MD:MD_GRADE_LESSONS,PL:PL_GRADE_LESSONS};
+
+// subject → country → school-year ids that have an authored national pack.
+export const EDUCATION_AUTHORED_YEARS=Object.freeze((()=>{
+ const out={};
+ const add=(subject,country,grade)=>{
+  const c=String(country||'').toUpperCase(),g=String(grade||'');
+  if(!c||!g||/^uni-/.test(g))return;
+  const list=((out[subject]??={})[c]??=[]);
+  if(!list.includes(g))list.push(g);
+ };
+ for(const [subject,catalog] of Object.entries(catalogs)){
+  out[subject]??={};
+  for(const row of catalog?.years||[])if(row?.stage!=='advanced')add(subject,row?.country,row?.grade);
+ }
+ for(const [country,grades] of Object.entries(EDUCATION_LITERATURE_GRADE_FILES))for(const g of grades)add('literature',country,g);
+ for(const [country,lessons] of Object.entries(nationalHistoryGeography))for(const subject of ['history','geography'])
+  for(const g of Object.keys(lessons?.[subject]||{}))add(subject,country,g);
+ return out;
+})());
+
+export function educationSubjectKey(moduleKey,subject=''){
+ const m=String(moduleKey||''),s=String(subject||'');
+ if(m==='math'||m==='mathematics')return 'math';
+ if(m==='literature'||m==='computing')return m;
+ if(m==='history')return s==='geography'?'geography':'history';
+ if(m==='science')return ['physics','chemistry','biology','astronomy'].includes(s)?s:'';
+ return '';
+}
+
+export function educationSubjectYearVisible(country,subject,grade){
+ const c=String(country||'').toUpperCase(),s=String(subject||''),g=String(grade??'');
+ if(!EDUCATION_TEACHING_SUBJECTS.includes(s))return true;
+ const verified=EDUCATION_TEACHING_YEARS[c]?.[s];
+ if(verified)return verified.school.includes(g);
+ if(s==='math')return true;
+ return (EDUCATION_AUTHORED_YEARS[s]?.[c]||[]).includes(g);
+}
+
+const browserTeaching=Object.fromEntries(Object.entries(EDUCATION_TEACHING_YEARS).map(([c,subjects])=>
+ [c,Object.fromEntries(Object.entries(subjects).map(([s,v])=>[s,[...v.school]]))]));
+
+export const EDUCATION_TEACHING_YEARS_SCRIPT=
+ 'const EDU_TEACHING_YEARS='+JSON.stringify(browserTeaching)+';\n'+
+ 'const EDU_AUTHORED_SCHOOL_YEARS='+JSON.stringify(EDUCATION_AUTHORED_YEARS)+';\n'+
+ 'const EDU_TEACHING_SUBJECTS='+JSON.stringify(EDUCATION_TEACHING_SUBJECTS)+';\n'+
+ 'var eduSubjectKey='+educationSubjectKey.toString()+';\n'+
+ 'var eduSubjectYearVisible='+String.raw`function eduSubjectYearVisible(country,subject,grade){
+ const c=String(country||'').toUpperCase(),s=String(subject||''),g=String(grade??'');
+ if(!EDU_TEACHING_SUBJECTS.includes(s))return true;
+ const verified=EDU_TEACHING_YEARS[c]?.[s];
+ if(verified)return verified.includes(g);
+ if(s==='math')return true;
+ return (EDU_AUTHORED_SCHOOL_YEARS[s]?.[c]||[]).includes(g);
+}`+';\n'+
+ // One short line where a country has no school years yet for a subject.
+ 'var eduSchoolYearsPendingNote='+String.raw`function eduSchoolYearsPendingNote(){
+ const p=document.createElement('p');p.className='edu-school-years-pending';
+ p.textContent=(typeof learningLabel==='function'?learningLabel('Clasele apar doar unde materia se predă cu manual și lecțiile sunt gata.','School years appear only where the subject is taught with a textbook and the lessons are ready.'):'Clasele apar doar unde materia se predă cu manual și lecțiile sunt gata.');
+ p.style.cssText='margin:6px 2px 10px;opacity:.85;';
+ return p;
+}`+';\n';

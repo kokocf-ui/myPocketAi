@@ -68,8 +68,9 @@ assert.ok(!all(host).some(x=>x.tagName==='BUTTON'&&x.textContent.includes('Schim
 assert.equal(root.style.height,'1018px','Viewport must end above navigation dock');
 button(x=>x.includes('Gimnaziu')).onclick();
 assert.equal(api.journey.stage,'grades');
-for(const grade of ['5','6','7','8'])button(x=>x===grade);
-button(x=>x==='8').onclick();
+// Romanian years are labelled as at school ("Clasa a V-a").
+for(const grade of ['V','VI','VII','VIII'])button(x=>x==='Clasa a '+grade+'-a');
+button(x=>x==='Clasa a VIII-a').onclick();
 assert.equal(api.journey.stage,'branches','Grade 8 opens activity cards, not language selector');
 for(const section of ['Gramatică','Vocabular','Analiză','Literatură','Comunicare','evaluări'])
  button(x=>x.includes(section));

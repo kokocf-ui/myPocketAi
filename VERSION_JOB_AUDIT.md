@@ -2,6 +2,15 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — Educație: fiecare materie arată doar clasele în care se predă (programă + manual) + UI 1.0.173
+
+- **Cerere:** Informatică (RO) oferea clasele I–IV cu lecții despre RAM/SSD/HDD. Structura pe ani trebuie corectă pentru fiecare țară și materie: doar anii în care materia se predă oficial, plus Universitate; fără teorie inventată pentru ani fără manual. Decizii utilizator (ask_user): anii predați dar nescriși se ASCUND (fără „în pregătire”); întâi RO, apoi țară cu țară din surse oficiale; materiile integrate la clasele mici apar doar cu manual aprobat.
+- **Ramură/bază:** `arena/436a0587-mypocketai`, de la `74a6a57` (= `main` `29248b6` + jurnal; APK 1.0.172).
+- **Remediu:** `education_teaching_years.mjs` nou (ani oficiali RO verificați + ani cu lecții naționale scrise, din cataloage, fișiere literatură FR/CP și HU/1–4, lecții ist./geo. DE/ENG/FR/IT/MD/PL). Filtrul se aplică selectorului de ani, nu conținutului: `eduYearOptions`, Informatică (`taughtLevels`), Științe (`scienceGroups`), Istorie/Geografie (`hgGroups`), Literatură (`litGradeIdsFor`; niveluri fără ani ascunse). Notă scurtă când rămâne doar Universitatea. Cosmetic: Literatură RO „Clasa I … Clasa a XII-a”, Examene RO „Evaluare Națională · clasa a VIII-a”.
+- **Rezultat live RO:** Informatică V–XII + Universitate (I–IV dispărute); Fizică 6–12; Chimie 7–12; Biologie 3–4 (Științe ale naturii), 5–12; Istorie/Geografie 4–12; Astronomie doar Universitate (opționalul de liceu OMEC 4414/2026 nu are încă lecții). Alte țări: doar anii cu lecții naționale scrise (ex. DE Informatică/Fizică doar Universitate). Matematica nefiltrată pentru alte țări.
+- **Teste:** nou `tests_education_teaching_years.mjs` (poarta APK + deploy). Actualizate după decizia utilizatorului: `tests_literature_real_browser` (FR gimnaziu doar 3e), `tests_literature_national_browser` (BE primar doar anul 1), `tests_literature_navigation_viewport` (etichete „Clasa a V-a”). Poarta APK 107/107, deploy 82/82 + 47/47, bundle 23/23 + wrangler OK. Preexistente (eșuează și pe bază): `tests_education_compact_workspace_browser`, `tests_education_ui_locales`, `tests_entertainment_mobile_browser`; `tests_translation_engine_litflow` e script local.
+- **Merge/deploy/APK:** completat după PR.
+
 ## 2026-12-02 — Integrame și Sudoku: casete până la dock + ‹ vișiniu în ferestrele jocurilor + UI 1.0.172
 
 - **Cerere (captură 12:36):** 1.0.171 confirmat („funcționează”); o singură fereastră avea cadrul mai scurt (Divertisment → Jocuri de cuvinte și Sudoku), iar cele două jocuri să devină casete.
