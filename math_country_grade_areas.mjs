@@ -76,7 +76,11 @@ export function mathCountryStudyYears({country,stage,years=[]}={}){
  // map these selector years 1..3 to uni-ba-1..3.
  if(code==='RO')return ['I','II','III'].map((r,i)=>({id:String(i+1),ro:'Licență Matematică · anul '+r,
   en:'Mathematics bachelor · Year '+(i+1),curriculumVerified:false,nationalYearVerified:false}));
- if(Array.isArray(years)&&years.length>=3)return years;
+ // University years added for History/Geography (higher-education-year-N,
+ // university-year-N, universitate-anul-N) are not mathematics programmes: keep the
+ // mathematics selector years 1..N, which the decoupled university packs use.
+ const generic=Array.isArray(years)&&years.length&&years.every(y=>/^(?:higher-education-year|university-year|universitate-anul)-\d+$/.test(String(y?.id||'')));
+ if(!generic&&Array.isArray(years)&&years.length>=3)return years;
  const count=({'RO':3,'GB-ENG':3,'GB-WLS':3,'GB-NIR':3,'GB-SCT':4})[code]||4;
  return Array.from({length:count},(_,i)=>({
   id:String(i+1),
