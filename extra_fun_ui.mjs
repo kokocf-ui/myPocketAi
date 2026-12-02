@@ -230,12 +230,55 @@ function extraFunMaxims(){
  }
 }
 
+// Jokes are Romanian editorial texts: in every other UI language they are translated in
+// cached batches (like the maxims), so the joke screen works for the whole of Europe.
+const EXTRA_FUN_JOKE_JOBS=new Map();
+function extraFunJokeDisplay(raw){return String(raw||'').replace(/ — /g,'\n— ')}
+function extraFunJokeSync(text){
+ const lang=extraFunQuoteLang();if(!text||lang==='ro')return text;
+ return (typeof eduGetCachedString==='function'&&eduGetCachedString(text,lang))||text;
+}
+function extraFunJokeTranslate(text){
+ const lang=extraFunQuoteLang();
+ if(!text||lang==='ro'||typeof eduTranslateMaterial!=='function'||typeof FUN_JOKES==='undefined')return Promise.resolve(null);
+ const all=FUN_JOKES.map(extraFunJokeDisplay),index=all.indexOf(text);if(index<0)return Promise.resolve(null);
+ const chunk=Math.floor(index/10),key=lang+'|'+chunk;
+ if(!EXTRA_FUN_JOKE_JOBS.has(key)){
+  const items=all.slice(chunk*10,chunk*10+10),payload={};
+  items.forEach((t,n)=>payload['j'+n]=t);
+  const job=Promise.resolve().then(()=>eduTranslateMaterial(payload,'fun-jokes-'+chunk,'ro',{targetLanguage:lang})).then(result=>{
+   if(!result||typeof result!=='object'){EXTRA_FUN_JOKE_JOBS.delete(key);return null}
+   const pairs=[];
+   items.forEach((t,n)=>{const v=result['j'+n];if(typeof v==='string'&&v.trim())pairs.push([t,v.trim()])});
+   if(pairs.length&&typeof eduSetCachedStrings==='function')eduSetCachedStrings(pairs,lang);
+   return new Map(pairs);
+  }).catch(()=>{EXTRA_FUN_JOKE_JOBS.delete(key);return null});
+  EXTRA_FUN_JOKE_JOBS.set(key,job);
+ }
+ return EXTRA_FUN_JOKE_JOBS.get(key);
+}
+// Shows a joke in the UI language; render(value) receives the best text available now
+// and again when the translation arrives (only if the node still shows this joke).
+function extraFunJokeShow(node,text,render){
+ const lang=extraFunQuoteLang(),ready=extraFunJokeSync(text);
+ node.dataset.jokeSource=text;render(ready);
+ if(lang==='ro'||ready!==text)return;
+ node.setAttribute('aria-busy','true');
+ extraFunJokeTranslate(text).then(map=>{
+  if(node.dataset.jokeSource!==text)return;
+  node.removeAttribute('aria-busy');
+  const value=map?.get(text);
+  if(value&&node.isConnected&&extraFunQuoteLang()===lang)render(value);
+ });
+}
 function extraFunJokes(){
  const today=funLocalDateKey(new Date()),root=extraFunScreen('Bancul zilei','Joke of the day');
  root.classList.add('extra-fun-jokes-layout');
  const panel=extraFunPanel(root,extraFunText('Bancul zilei · ','Today’s joke · ')+today);
  let index=0;
- const line=extraFunNode('blockquote','extra-fun-quote',funDailyJoke(today));
+ const line=extraFunNode('blockquote','extra-fun-quote','');
+ const showJoke=(node,text)=>extraFunJokeShow(node,text,value=>{node.textContent=value});
+ let current=funDailyJoke(today);showJoke(line,current);
  panel.append(line);
  panel.classList.add('extra-fun-joke-main');
  const actions=extraFunNode('div','extra-fun-buttons');
@@ -245,11 +288,11 @@ function extraFunJokes(){
   return {date:funLocalDateKey(d),text:funDailyJoke(funLocalDateKey(d))};
  };
  extraFunButton(actions,extraFunText('Alt banc','Another joke'),()=>{
-  const item=itemAt(++index);line.textContent=item.text;
+  const item=itemAt(++index);current=item.text;showJoke(line,current);
  });
  extraFunButton(actions,extraFunText('Colecția de bancuri','Joke collection'),()=>{
   const pop=extraFunPopup(extraFunText('Colecția de bancuri','Joke collection'));
-  const selected=extraFunNode('blockquote','extra-fun-quote',line.textContent);
+  const selected=extraFunNode('blockquote','extra-fun-quote','');showJoke(selected,current);
   const list=extraFunNode('div','extra-fun-jokes-archive');
   pop.content.classList.add('extra-fun-joke-reader');pop.content.parentElement.classList.add('extra-fun-joke-dialog');
   pop.content.append(selected,list);
@@ -257,11 +300,11 @@ function extraFunJokes(){
   const appendBatch=()=>{
    for(let i=shown;i<Math.min(shown+12,FUN_JOKES.length);i++){
     const item=itemAt(-i);
-    const b=extraFunButton(list,String(i+1)+' · '+item.text.slice(0,70)+(item.text.length>70?'…':''),()=>{
-     selected.textContent=item.text;
-     line.textContent=item.text;
+    const b=extraFunButton(list,'',()=>{
+     current=item.text;showJoke(selected,current);showJoke(line,current);
      for(const other of list.querySelectorAll('button'))other.setAttribute('aria-pressed',String(other===b));
     });
+    extraFunJokeShow(b,item.text,value=>{if(!b.querySelector('*'))b.textContent=String(i+1)+' · '+value.slice(0,70)+(value.length>70?'…':'')});
     b.classList.add('extra-fun-library-item');
    }
    shown+=12;more.hidden=shown>=FUN_JOKES.length;

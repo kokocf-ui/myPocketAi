@@ -143,7 +143,7 @@ import {FOREIGN_LANGUAGES,FOREIGN_LEVELS,FOREIGN_TOPICS,FOREIGN_PHRASES,ANCIENT_
 import {MODERN_OUTCOMES,CLASSICAL_OUTCOMES,TOPIC_GOALS,foreignStudyPlan,foreignStudyRubric,foreignStudyReview,foreignStudyDue,foreignStudyPlacementQuestions,foreignStudyPlacementResult} from './foreign_languages_learning.mjs';
 import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_languages_examples.mjs';
 /**
- * myPocket AI — Frontend v1.0.167 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
+ * myPocket AI — Frontend v1.0.168 — readable country profiles, major cities and verified tourist sights; chronological transit choices; individual event source links and dated evidence tables; identify Workers AI model in expandable latency breakdown; visible response duration and city sights; end-to-end request timing including failures; recipe intent skips GPS, frontend latency diagnostics; route count preserved, network retry, corrected inline regex; reliable GPS requests, route context and map display
  * v1.0.54: language menu adds Russian and Polish; add localized UI labels. Previously: thicker raised 3D card surfaces, beveled edges, layered shadows and dimensional illustrative icon treatment; preserve existing avatar asset and behavior, navigation, localization, GPS, routing and speech capture.
  * Clean-room implementation: single Cloudflare Worker serving a self-contained mobile UI.
  * Sections: configuration, markup, styles, state, navigation, chat, speech, avatar, modules, startup.
@@ -152,7 +152,7 @@ import {FOREIGN_TOPIC_EXAMPLES,FOREIGN_CLASSICAL_VARIANTS} from './foreign_langu
  */
 const APP = Object.freeze({
   name: "myPocket AI",
-  version: "1.0.167",
+  version: "1.0.168",
   apiUrl: "/api/chat",
   defaultLanguage: "ro",
   maxMessageLength: 4000,
@@ -3856,7 +3856,7 @@ main.page:has(#view-module.my-documents-active.active){
 <section class="view" id="view-conversations"><button class="back-btn" data-back>← Acasă</button><h2 class="section-title">Istoric conversații</h2><p class="section-lead">Istoricul salvat pe acest dispozitiv.</p><div id="historyList" class="simple-list"></div><button class="secondary-btn" id="clearHistoryBtn">Șterge istoricul</button></section>
 ${COMMUNICATION_HTML}
 <section class="view" id="view-tools"><button class="back-btn" data-back>← Acasă</button><h2 class="section-title">Instrumente</h2><p class="section-lead">Alege un domeniu pentru a începe.</p><div class="simple-list" id="toolsList"></div></section>
-<section class="view" id="view-settings"><button class="back-btn" data-back>← Acasă</button><div class="pocket-settings-top"><h2 class="section-title">Setări</h2><button type="button" class="pocket-account-open" id="pocketAccountOpen">Cont</button></div><div class="module-panel"><h3>Limba conversației</h3><p>Limba folosită pentru solicitările către asistent.</p><select class="text-field" id="languageSelect" aria-label="Limba conversației"><option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option><option value="nl">Nederlands</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="hr">Hrvatski</option><option value="sr">Српски</option><option value="hu">Magyar</option><option value="tr">Türkçe</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="bg">Български</option><option value="el">Ελληνικά</option><option value="fi">Suomi</option><option value="sv">Svenska</option><option value="no">Norsk</option><option value="da">Dansk</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="uk">Українська</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="ca">Català</option><option value="ga">Gaeilge</option><option value="cy">Cymraeg</option><option value="mt">Malti</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="lb">Lëtzebuergesch</option><option value="fo">Føroyskt</option><option value="hy">Հայերեն</option><option value="ka">ქართული</option><option value="az">Azərbaycanca</option><option value="rm">Rumantsch</option></select><p class="small">Recunoașterea vorbirii și vocile disponibile depind de browserul și dispozitivul folosit.</p></div><div class="module-panel"><h3>Despre aplicație</h3><p id="pocketInterfaceVersion">myPocket AI · Versiunea interfeței ${APP.version}</p><p id="pocketNativeVersion" class="small" hidden></p><p id="pocketEngineStatus" class="small" data-ptr-skip></p><p id="pocketLocalPrivacyNote" class="small">Conversațiile locale pot fi șterse din secțiunea Conversații.</p></div></section>
+<section class="view" id="view-settings"><button class="back-btn" data-back>← Acasă</button><div class="pocket-settings-top"><h2 class="section-title">Setări</h2><button type="button" class="pocket-account-open" id="pocketAccountOpen">Cont</button></div><div class="module-panel"><h3>Limba conversației</h3><p>Limba folosită pentru solicitările către asistent.</p><select class="text-field" id="languageSelect" aria-label="Limba conversației"><option value="ro">Română</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option><option value="nl">Nederlands</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="hr">Hrvatski</option><option value="sr">Српски</option><option value="hu">Magyar</option><option value="tr">Türkçe</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="bg">Български</option><option value="el">Ελληνικά</option><option value="fi">Suomi</option><option value="sv">Svenska</option><option value="no">Norsk</option><option value="da">Dansk</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="uk">Українська</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="ca">Català</option><option value="ga">Gaeilge</option><option value="cy">Cymraeg</option><option value="mt">Malti</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="lb">Lëtzebuergesch</option><option value="fo">Føroyskt</option><option value="hy">Հայերեն</option><option value="ka">ქართული</option><option value="az">Azərbaycanca</option><option value="rm">Rumantsch</option></select><p class="small">Recunoașterea vorbirii și vocile disponibile depind de browserul și dispozitivul folosit.</p></div><div class="module-panel"><h3>Despre aplicație</h3><p id="pocketInterfaceVersion">myPocket AI · Versiunea interfeței ${APP.version}</p><p id="pocketNativeVersion" class="small" hidden></p><p id="pocketEngineStatus" class="small"></p><p id="pocketLocalPrivacyNote" class="small">Conversațiile locale pot fi șterse din secțiunea Conversații.</p></div></section>
 </main>
 ${ACCOUNT_HTML}
 <div class="module-quick-layer" id="moduleQuickLayer" aria-hidden="true">
@@ -3888,7 +3888,7 @@ ${ORACLE_COMMUNICATION_SCRIPT}
 // 01 — State and DOM references
 const nativeEntranceCompleted=new URLSearchParams(location.search).get('nativeLaunch')==='1';
 if(nativeEntranceCompleted)document.documentElement.classList.remove('pocket-boot');
-const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.167'});
+const CLIENT_CONFIG = Object.freeze({apiUrl:'/api/chat',maxMessageLength:4000,historyLimit:20,version:'1.0.168'});
 const POCKET_BCP47_LOCALES=Object.freeze({ro:'ro-RO',en:'en-GB',fr:'fr-FR',de:'de-DE',it:'it-IT',es:'es-ES',pt:'pt-PT',nl:'nl-NL',ru:'ru-RU',pl:'pl-PL',hr:'hr-HR',sr:'sr-RS',hu:'hu-HU',tr:'tr-TR',cs:'cs-CZ',sk:'sk-SK',sl:'sl-SI',bg:'bg-BG',el:'el-GR',fi:'fi-FI',sv:'sv-SE',no:'nb-NO',da:'da-DK',is:'is-IS',et:'et-EE',lv:'lv-LV',lt:'lt-LT',uk:'uk-UA',bs:'bs-BA',mk:'mk-MK',sq:'sq-AL',be:'be-BY',ca:'ca-ES',ga:'ga-IE',cy:'cy-GB',mt:'mt-MT',eu:'eu-ES',gl:'gl-ES',lb:'lb-LU',fo:'fo-FO',hy:'hy-AM',ka:'ka-GE',az:'az-AZ',rm:'rm-CH'});
 function pocketSpeechLocale(lang){const c=String(lang||state?.language||'ro').trim().toLowerCase();return POCKET_BCP47_LOCALES[c]||c||'ro-RO'}
 const POCKET_LANGUAGES=${JSON.stringify(POCKET_LANGUAGES)};
@@ -4812,7 +4812,7 @@ function renderReminders(){
   const row=document.createElement('div');row.className='reminders-item';
   const info=document.createElement('span');info.className='reminders-item-info';
   const when=new Date(item.when);
-  info.textContent=item.title+' · '+when.toLocaleString(state.language==='ro'?'ro-RO':'en-GB',{dateStyle:'medium',timeStyle:'short'});
+  info.textContent=item.title+' · '+when.toLocaleString(pocketSpeechLocale(state.language),{dateStyle:'medium',timeStyle:'short'});
   const remove=document.createElement('button');remove.type='button';remove.className='secondary-btn';
   remove.textContent=learningLabel('Șterge','Delete');
   remove.onclick=()=>pocketConfirm(learningLabel('Ștergi mementoul „','Delete reminder “')+item.title+'”?',()=>{agendaDeleteEvent(item.id);renderReminders()});
@@ -4986,7 +4986,7 @@ function renderNotes(){
   const sameText=notesFold(compactBody)===notesFold(heading);
   const remainder=sameText?'':compactBody.startsWith(heading)?compactBody.slice(heading.length).trim():compactBody;
   if(remainder)row.append(make('span','notes-list-preview',remainder.slice(0,110)+(remainder.length>110?'…':'')));
-  row.append(make('small','notes-list-date',new Date(note.updatedAt).toLocaleString(state.language==='ro'?'ro-RO':'en-GB',{dateStyle:'medium',timeStyle:'short'})));
+  row.append(make('small','notes-list-date',new Date(note.updatedAt).toLocaleString(pocketSpeechLocale(state.language),{dateStyle:'medium',timeStyle:'short'})));
   scroll.append(row);
  }
 }
@@ -5110,13 +5110,13 @@ function renderDailyPlan(){
   controls.append(button);
  }
  scroll.append(controls,picker);
- const heading=el('h3','daily-date-heading',dailyPlanDate.toLocaleDateString(state.language==='ro'?'ro-RO':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}));
+ const heading=el('h3','daily-date-heading',dailyPlanDate.toLocaleDateString(pocketSpeechLocale(state.language),{weekday:'long',day:'numeric',month:'long',year:'numeric'}));
  scroll.append(heading);
  const list=el('div','daily-item-list'),items=dailyPlanItems();
  if(!items.length)list.append(el('p','daily-empty',learningLabel('Nu ai activități planificate pentru această zi.','No planned activities for this day.')));
  for(const item of items){
   const row=el('button','daily-item');row.type='button';row.onclick=()=>dailyOpenItem(item);
-  const stamp=el('span','daily-item-time',item.allDay?learningLabel('Fără oră','No time'):new Date(item.at).toLocaleTimeString(state.language==='ro'?'ro-RO':'en-GB',{hour:'2-digit',minute:'2-digit'}));
+  const stamp=el('span','daily-item-time',item.allDay?learningLabel('Fără oră','No time'):new Date(item.at).toLocaleTimeString(pocketSpeechLocale(state.language),{hour:'2-digit',minute:'2-digit'}));
   const info=el('span','daily-item-info');info.append(el('strong','',item.title),el('small','',item.origin));
   row.append(stamp,info);list.append(row);
  }
@@ -5165,7 +5165,7 @@ function budgetWrite(data){
 }
 function budgetFormat(value,currency){
  const v=Number(value),ccy=String(currency||'GBP');
- try{return new Intl.NumberFormat(state.language==='ro'?'ro-RO':'en-GB',
+ try{return new Intl.NumberFormat(pocketSpeechLocale(state.language),
   {style:'currency',currency:ccy,maximumFractionDigits:2}).format(v)}
  catch{return v.toFixed(2)+' '+ccy}
 }
@@ -5571,7 +5571,7 @@ function renderBudget(){
   return;
  }
  if(budgetScreen==='report'){
-  const month=new Date().toLocaleDateString(state.language==='ro'?'ro-RO':'en-GB',{month:'long',year:'numeric'});
+  const month=new Date().toLocaleDateString(pocketSpeechLocale(state.language),{month:'long',year:'numeric'});
   const report=budgetSpendingReport(data.entries);
   budgetTitleRow(scroll,learningLabel('Raportul cheltuielilor','Spending report')+' · '+month);
   const summary=budgetNode('div','budget-summary');
@@ -5747,7 +5747,7 @@ function renderBudget(){
   return;
  }
  const now=new Date();
- const month=now.toLocaleDateString(state.language==='ro'?'ro-RO':'en-GB',{month:'long',year:'numeric'});
+ const month=now.toLocaleDateString(pocketSpeechLocale(state.language),{month:'long',year:'numeric'});
  const heading=budgetNode('div','budget-overview-head');
  heading.append(budgetNode('small','',learningLabel('REZUMAT FINANCIAR','FINANCIAL OVERVIEW')));
  heading.append(budgetNode('small','',month));scroll.append(heading);
@@ -6516,7 +6516,7 @@ function tasksWrite(items){
 function tasksDueLabel(value){
  if(!value)return learningLabel('Fără termen','No deadline');
  const date=new Date(value+'T12:00:00');
- return Number.isNaN(date.getTime())?value:date.toLocaleDateString(state.language==='ro'?'ro-RO':'en-GB');
+ return Number.isNaN(date.getTime())?value:date.toLocaleDateString(pocketSpeechLocale(state.language));
 }
 function tasksParseSpokenDeadline(value,now=new Date()){
  const original=String(value||'').replace(/\\s+/g,' ').trim();
@@ -20801,7 +20801,7 @@ function resolveMixedFlightGroundOptions(choice,flight,host){
   };
   const walkMode=mode=>/^(walking|walk|foot|pedestrian)$/i.test(String(mode||''));
   const distance=n=>n!==null&&n!==undefined&&Number.isFinite(Number(n))&&Number(n)>=0?
-   (Number(n)>=1000?(Number(n)/1000).toLocaleString(state.language==='ro'?'ro-RO':'en-GB',{maximumFractionDigits:1})+' km':
+   (Number(n)>=1000?(Number(n)/1000).toLocaleString(pocketSpeechLocale(state.language),{maximumFractionDigits:1})+' km':
     Math.round(Number(n))+' m'):'';
   const minutes=n=>n!==null&&n!==undefined&&Number.isFinite(Number(n))&&Number(n)>=0?
    Math.max(1,Math.round(Number(n)))+' min':'';

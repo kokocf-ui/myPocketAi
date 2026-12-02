@@ -30,6 +30,7 @@ jobs:
           node --check translation_engine_ui.mjs || node --input-type=module -e "await import('./translation_engine_ui.mjs');console.log('engine module OK')"
           node scripts/build_ui_literal_catalog.mjs --check
           node tests_translation_engine.mjs
+          node tests_translation_coverage_20261202.mjs
       - name: Real browser against the production dry-run bundle
         env:
           WRANGLER_SEND_METRICS: 'false'

@@ -2,6 +2,15 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — motorul de traducere pentru întreaga aplicație (toată Europa) + APK 1.0.168
+
+- **Cerere:** „aplicația nu este pentru vreo țară sau alta, este pentru toată Europa, trebuie ca motorul de traducere să funcționeze pentru întreaga aplicație”.
+- **Ramură/bază:** `arena/436a0587-mypocketai`, de la `160f29f` (APK 1.0.167). Backend v209 neschimbat; fără merge în `main` încă.
+- **Audit (browser headless, traduceri simulate, limbi de/el/es/pl):** rămâneau netraduse Comunicarea (toată, scriptul e exportat ca șir JSON și builderul nu-i vedea literalele), „Thought of the day:”, starea „Translation engine active”, nota de început din Educație (EN pentru limbile fără copie), „Choose variant”/niveluri limbi (filtrul „var” din „variant”), „Completed goals: 0 / 0”, „Checked by you: …”, datele din Organizare (en-GB pentru orice limbă ≠ ro) și bancurile (text editorial RO).
+- **Corecturi:** `scripts/build_ui_literal_catalog.mjs` extrage acum și din documentul randat al aplicației (scripturi JSON/String.raw), segmentele statice din template-uri, perechi pe fiecare tip de ghilimea, etichete până la 600 caractere și forma fără „:”/„·” finală; filtrul de cod nu mai respinge „variant/return…”. Catalog 20,6k → 71,2k etichete (3,4 MB, cache). `translation_engine_ui.mjs` traduce și texte compuse din etichete (separatori „ · ”, „: ”, „ — ”, „ / ”, iconițe, numerotare, punctuație finală), trimițând doar părțile din catalog; nume, cifre și conținut privat rămân neatinse (#messages, câmpuri, `data-ptr-skip`, `translate=no`). Starea motorului e tradusă. Datele folosesc localizarea limbii interfeței (`pocketSpeechLocale`). Bancurile se traduc în loturi cache (ca maximele).
+- **Verificare:** după fix, auditul pe toate modulele (Asistent, Educație, Hoteluri, Organizare, Hărți, Instrumente/Divertisment, Setări, Istoric, Comunicare) nu mai găsește text RO/EN netradus, în afara numelor proprii (Marcus Aurelius etc.).
+- **Teste:** nou `tests_translation_coverage_20261202.mjs` (în `test:ui`, poarta APK și Translation engine CI). Poarta APK locală 103/103 OK; testele fun/traducere/locales OK. `test:ui` are pe bază eșecuri preexistente (`tests_math_ro_textbook_correlation_2026` 776≠799 etc.), neschimbate. UI 1.0.167 → 1.0.168.
+
 ## 2026-12-02 — corecturi după testul pe telefon al 1.0.166 (✕/‹ centrate, cadre până la dock, butoanele „Creează imagini”) + APK 1.0.167
 
 - **Start:** sandbox nou; ramura locală indica `1e54022` (main) cu fișierele ramurii în arborele de lucru → `git reset` (mixed) pe `origin/arena/436a0587-mypocketai` (`e170a2c`), fără nicio modificare a fișierelor; harness-ul Playwright refăcut în `/tmp/pw` (server `serve.mjs`, `?nativeLaunch=1` pentru a sări intrarea avatarului).
