@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "d01e7ce9d0e665b85cfc1a8be577a9a4bdf8a0df22a9cde07938458888631753",
+ "version": "a3339decc345250e09686115466191afda22c0cefb71609fec5b15f1f155277a",
  "years": [
   {
    "country": "AD",
@@ -262,6 +262,19 @@
      "name": "Deutsch",
      "file": "de-7",
      "version": "19b8dc62ddde864702dd5785c6dbaea76945a73a11235e12e9eeb3ff70b21301"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "8",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-8",
+     "version": "6070009b218b24a4db00953715f7567598d5c9ca16953f97b011d4a175a0ece7"
     }
    ]
   },
