@@ -18,6 +18,9 @@ assert.ok(!/#ef5a47/.test(WINDOW_NAV_STYLE),'no red navigation buttons');
 // Never touches Education, Tools, Maps/Hotels or the app-exit confirmation.
 for(const owned of ['#view-module','#moduleQuickLayer','.extra-fun-modal','.pocket-edu-dialog','.exit-buttons'])assert.ok(WINDOW_NAV_SCRIPT.includes(owned),owned);
 
+// Accessible names stay as written by the app (tests and screen readers use "← Revenire").
+assert.ok(!/setAttribute\('aria-label'/.test(WINDOW_NAV_SCRIPT),'aria-label untouched');
+
 // The words are recognised in the interface languages (Polish "Powrót" stayed red).
 const pick=(src,name)=>{const i=src.indexOf('const '+name+'=');const end=src.indexOf(';\n',i);return src.slice(i+name.length+7,end)};
 const CLOSE=eval(pick(WINDOW_NAV_SCRIPT,'CLOSE')),BACK=eval(pick(WINDOW_NAV_SCRIPT,'BACK'));
