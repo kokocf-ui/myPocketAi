@@ -1,0 +1,1249 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "beginner",
+ "grade": "2",
+ "version": "5a0849f756742f231e462b9bd92e8c1991ba399bd4ca4dd268868ee1bc800644",
+ "source": "https://deutsches-schulportal.de/content/uploads/2022/06/WeBis_D_M_P-SI_Beschluss_378KMK_23062022.pdf",
+ "sourceTitle": "KMK: Bildungsstandards im Fach Deutsch für den Primarbereich (i. d. F. vom 23.06.2022) und Kerncurriculum Hessen Primarstufe Deutsch: Sprechen und Zuhören; Schreiben; Lesen – mit Texten und Medien umgehen; Sprache und Sprachgebrauch untersuchen. Klasse 2 nach der Abfolge gängiger zugelassener Sprach- und Lesebücher (ABC und Wörterbuch, Wortarten, Satzzeichen, Rechtschreibstrategien, Erzählen, Gedichte, Sachtexte); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 2",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Lehrplan, kein offizieller Test und kein Text aus einem Schulbuch. Lies sie, wenn nötig, mit einem Erwachsenen.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Wieder in der Schule: Sprechen, Zuhören, ABC",
+   "keys": [
+    "eu-year-de-beginner-2-l01",
+    "eu-year-de-beginner-2-l02",
+    "eu-year-de-beginner-2-l03",
+    "eu-year-de-beginner-2-l04"
+   ]
+  },
+  {
+   "title": "Laute, Buchstaben und Silben",
+   "keys": [
+    "eu-year-de-beginner-2-l05",
+    "eu-year-de-beginner-2-l06",
+    "eu-year-de-beginner-2-l07",
+    "eu-year-de-beginner-2-l08",
+    "eu-year-de-beginner-2-l09",
+    "eu-year-de-beginner-2-l10",
+    "eu-year-de-beginner-2-l11"
+   ]
+  },
+  {
+   "title": "Wörter und ihre Arten",
+   "keys": [
+    "eu-year-de-beginner-2-l12",
+    "eu-year-de-beginner-2-l13",
+    "eu-year-de-beginner-2-l14",
+    "eu-year-de-beginner-2-l15",
+    "eu-year-de-beginner-2-l16",
+    "eu-year-de-beginner-2-l17",
+    "eu-year-de-beginner-2-l18"
+   ]
+  },
+  {
+   "title": "Sätze bilden",
+   "keys": [
+    "eu-year-de-beginner-2-l19",
+    "eu-year-de-beginner-2-l20",
+    "eu-year-de-beginner-2-l21",
+    "eu-year-de-beginner-2-l22"
+   ]
+  },
+  {
+   "title": "Lesen und Literatur",
+   "keys": [
+    "eu-year-de-beginner-2-l23",
+    "eu-year-de-beginner-2-l24",
+    "eu-year-de-beginner-2-l25",
+    "eu-year-de-beginner-2-l26",
+    "eu-year-de-beginner-2-l27",
+    "eu-year-de-beginner-2-l28"
+   ]
+  },
+  {
+   "title": "Schreiben",
+   "keys": [
+    "eu-year-de-beginner-2-l29",
+    "eu-year-de-beginner-2-l30",
+    "eu-year-de-beginner-2-l31",
+    "eu-year-de-beginner-2-l32"
+   ]
+  },
+  {
+   "title": "Zum Schluss: Wiederholen",
+   "keys": [
+    "eu-year-de-beginner-2-l33"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-beginner-2-l01": {
+   "de": {
+    "title": "Gesprächsregeln in der Klasse",
+    "theory": "In einem guten Gespräch hören wir einander zu. Wer sprechen möchte, meldet sich. Wir lassen andere ausreden und schauen sie an. Wir sprechen laut und deutlich, damit alle uns verstehen.",
+    "sample": "Mia erzählt von den Ferien. Tom ruft dazwischen: „Ich war am Meer!“ Die Lehrerin sagt: „Tom, warte bitte, bis Mia fertig ist.“",
+    "worked": "Tom hat eine Regel vergessen: Er hat Mia nicht ausreden lassen. Richtig wäre: zuhören, sich melden und dann erzählen.",
+    "exercises": [
+     "Nenne zwei Gesprächsregeln.",
+     "Spiele mit einem Partner: Einer erzählt, der andere hört zu.",
+     "Male ein Bild zur Regel „sich melden“.",
+     "Erzähle in drei Sätzen von deinem Wochenende.",
+     "Was kannst du tun, wenn du etwas nicht verstanden hast?"
+    ],
+    "test": [
+     "Was macht Tom falsch?",
+     "Was sollte Tom tun?",
+     "Warum schauen wir den anderen an?",
+     "Wie sprechen wir, damit alle verstehen?",
+     "Was bedeutet „ausreden lassen“?"
+    ],
+    "steps": [
+     "Höre genau zu, wenn jemand spricht.",
+     "Melde dich, wenn du etwas sagen willst.",
+     "Warte, bis du dran bist.",
+     "Achtung: Dazwischenrufen ist unhöflich, auch wenn deine Idee gut ist."
+    ],
+    "answers": [
+     "Er ruft dazwischen.",
+     "Warten und sich melden.",
+     "So merkt er, dass wir zuhören.",
+     "Laut und deutlich.",
+     "Den anderen zu Ende sprechen lassen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l02": {
+   "de": {
+    "title": "Das Alphabet: 26 Buchstaben",
+    "theory": "Das Alphabet (ABC) hat 26 Buchstaben, von A bis Z. Dazu kommen ä, ö, ü und ß. Jeder Buchstabe hat einen festen Platz. Wer das ABC kennt, findet Wörter schneller.",
+    "sample": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+    "worked": "Nach dem M kommt das N. Vor dem T steht das S. Der erste Buchstabe ist A, der letzte ist Z.",
+    "exercises": [
+     "Sage das ABC laut auf.",
+     "Welcher Buchstabe kommt nach G?",
+     "Welcher Buchstabe steht vor K?",
+     "Schreibe die Buchstaben von P bis U.",
+     "Schreibe deinen Namen und kreise den ersten Buchstaben ein."
+    ],
+    "test": [
+     "Wie viele Buchstaben hat das ABC?",
+     "Welcher Buchstabe ist der letzte?",
+     "Was kommt nach M?",
+     "Was steht vor T?",
+     "Nenne die drei Umlaute."
+    ],
+    "steps": [
+     "Sprich das ABC langsam und zeige auf jeden Buchstaben.",
+     "Merke dir kleine Gruppen: ABCD – EFG – HIJK.",
+     "Suche einen Buchstaben, indem du von A an zählst.",
+     "Achtung: ä, ö, ü und ß gehören nicht zu den 26 Buchstaben."
+    ],
+    "answers": [
+     "26.",
+     "Z.",
+     "N.",
+     "S.",
+     "ä, ö, ü."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l03": {
+   "de": {
+    "title": "Wörter nach dem ABC ordnen",
+    "theory": "Wörter ordnen wir nach ihrem ersten Buchstaben. Ist der erste gleich, schauen wir auf den zweiten Buchstaben. So sind auch Wörterbücher geordnet.",
+    "sample": "Hund, Apfel, Maus → Apfel, Hund, Maus. / Ball, Baum, Bein → Ball, Baum, Bein.",
+    "worked": "Apfel beginnt mit A, Hund mit H, Maus mit M. A kommt zuerst. Bei Ball und Baum ist der erste und der zweite Buchstabe gleich (Ba). Dann entscheidet der dritte: l kommt vor u.",
+    "exercises": [
+     "Ordne: Zug, Auto, Rad.",
+     "Ordne: Katze, Igel, Fisch.",
+     "Ordne: Sonne, Salz, Sieb.",
+     "Schreibe drei Tiere in ABC-Ordnung.",
+     "Ordne die Namen deiner Familie nach dem ABC."
+    ],
+    "test": [
+     "Welches Wort kommt zuerst: Hund oder Apfel?",
+     "Ordne: Maus, Ente, Bär.",
+     "Worauf schaust du, wenn der erste Buchstabe gleich ist?",
+     "Ordne: Tisch, Tasse.",
+     "Warum sind Wörterbücher nach dem ABC geordnet?"
+    ],
+    "steps": [
+     "Schau auf den ersten Buchstaben jedes Wortes.",
+     "Suche, welcher Buchstabe im ABC zuerst kommt.",
+     "Sind die ersten Buchstaben gleich, vergleiche den zweiten.",
+     "Achtung: Nicht nach der Länge des Wortes ordnen!"
+    ],
+    "answers": [
+     "Apfel.",
+     "Bär, Ente, Maus.",
+     "Auf den zweiten Buchstaben.",
+     "Tasse, Tisch.",
+     "Damit man Wörter schnell findet."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l04": {
+   "de": {
+    "title": "Im Wörterbuch nachschlagen",
+    "theory": "Im Wörterbuch stehen die Wörter nach dem ABC. Oben auf der Seite stehen Leitwörter: das erste und das letzte Wort der Seite. So weißt du schnell, ob dein Wort auf dieser Seite steht. Nomen findest du in der Einzahl, Verben in der Grundform.",
+    "sample": "Ich suche das Wort „Kerze“. Ich schlage bei K auf. Die Leitwörter heißen „Keks – Kino“. Kerze steht dazwischen.",
+    "worked": "Kerze beginnt mit Ke. Keks beginnt auch mit Ke, aber s kommt nach r? Nein: r kommt vor s. Also steht Kerze vor Keks. Ich blättere eine Seite zurück.",
+    "exercises": [
+     "Schlage das Wort „Garten“ nach.",
+     "Auf welcher Seite steht „Löwe“?",
+     "Suche ein Wort mit Qu.",
+     "Wie schreibt man „Fahrrad“? Schau nach.",
+     "Suche die Grundform von „läuft“."
+    ],
+    "test": [
+     "Wie sind die Wörter im Wörterbuch geordnet?",
+     "Was sind Leitwörter?",
+     "In welcher Form stehen Nomen dort?",
+     "In welcher Form stehen Verben?",
+     "Unter welchem Buchstaben suchst du „Vogel“?"
+    ],
+    "steps": [
+     "Überlege: Mit welchem Buchstaben beginnt das Wort?",
+     "Schlage den Buchstaben auf.",
+     "Vergleiche dein Wort mit den Leitwörtern oben.",
+     "Achtung: „läuft“ findest du unter „laufen“."
+    ],
+    "answers": [
+     "Nach dem ABC.",
+     "Das erste und das letzte Wort einer Seite.",
+     "In der Einzahl.",
+     "In der Grundform.",
+     "Unter V."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l05": {
+   "de": {
+    "title": "Selbstlaute und Mitlaute",
+    "theory": "Die Buchstaben a, e, i, o, u heißen Selbstlaute (Vokale). Sie klingen allein. Die anderen Buchstaben heißen Mitlaute (Konsonanten). Dazu kommen die Umlaute ä, ö, ü. Jede Silbe hat mindestens einen Selbstlaut oder Umlaut.",
+    "sample": "Im Wort „Hose“ stecken die Selbstlaute o und e. H und s sind Mitlaute.",
+    "worked": "H-o-s-e: o und e klingen allein, sie sind Selbstlaute. H und s sind Mitlaute. Das Wort hat zwei Silben: Ho-se – jede Silbe hat einen Selbstlaut.",
+    "exercises": [
+     "Schreibe die fünf Selbstlaute auf.",
+     "Kreise in „Banane“ die Selbstlaute ein.",
+     "Finde drei Mitlaute in „Tisch“.",
+     "Setze ein: H_nd (Tier).",
+     "Schreibe ein Wort mit ü."
+    ],
+    "test": [
+     "Nenne die Selbstlaute.",
+     "Ist m ein Selbstlaut oder ein Mitlaut?",
+     "Welche Selbstlaute hat „Hose“?",
+     "Nenne die Umlaute.",
+     "Was hat jede Silbe?"
+    ],
+    "steps": [
+     "Sprich das Wort langsam.",
+     "Höre auf die Laute, die allein klingen: a, e, i, o, u.",
+     "Markiere sie farbig.",
+     "Achtung: y klingt manchmal wie ü, gehört aber nicht zu den fünf Selbstlauten."
+    ],
+    "answers": [
+     "a, e, i, o, u.",
+     "Ein Mitlaut.",
+     "o und e.",
+     "ä, ö, ü.",
+     "Mindestens einen Selbstlaut oder Umlaut."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l06": {
+   "de": {
+    "title": "Wörter in Silben gliedern",
+    "theory": "Wörter kann man in Silben zerlegen. Wir sprechen langsam und klatschen bei jeder Silbe. Das hilft beim Lesen und beim richtigen Schreiben. Beim Trennen am Zeilenende trennen wir zwischen den Silben.",
+    "sample": "To-ma-te (3 Silben), Ap-fel (2 Silben), Brot (1 Silbe).",
+    "worked": "Bei „Tomate“ klatschen wir dreimal: To – ma – te. „Brot“ hat nur eine Silbe, man kann es nicht trennen.",
+    "exercises": [
+     "Klatsche: Schokolade.",
+     "Wie viele Silben hat „Elefant“?",
+     "Trenne: Blume.",
+     "Finde ein Wort mit vier Silben.",
+     "Trenne: Fenster."
+    ],
+    "test": [
+     "Wie zerlegst du ein Wort in Silben?",
+     "Wie viele Silben hat „Apfel“?",
+     "Trenne „Tomate“.",
+     "Kann man „Brot“ trennen?",
+     "Wofür sind Silben gut?"
+    ],
+    "steps": [
+     "Sprich das Wort langsam und deutlich.",
+     "Klatsche bei jeder Silbe einmal.",
+     "Zähle die Klatscher.",
+     "Achtung: In jeder Silbe steckt ein Selbstlaut – eine Silbe ohne Selbstlaut gibt es nicht."
+    ],
+    "answers": [
+     "Langsam sprechen und klatschen.",
+     "Zwei.",
+     "To-ma-te.",
+     "Nein, es hat nur eine Silbe.",
+     "Beim Lesen, Schreiben und Trennen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l07": {
+   "de": {
+    "title": "Lange und kurze Selbstlaute",
+    "theory": "Ein Selbstlaut kann lang oder kurz klingen. Lang wie in „Hase“ (aaa), kurz wie in „Hand“. Unter einen langen Selbstlaut setzen wir einen Strich, unter einen kurzen einen Punkt. Das hilft beim Schreiben.",
+    "sample": "Lang: Hase, Rose, Blume. Kurz: Hand, Ball, Bett.",
+    "worked": "Bei „Hase“ ziehen wir das a: Haaase. Bei „Hand“ ist das a schnell vorbei. Nach einem kurzen Selbstlaut folgen meist zwei Mitlaute (nd).",
+    "exercises": [
+     "Sprich: Rose – Rock. Was hörst du?",
+     "Lang oder kurz: Mond?",
+     "Lang oder kurz: Topf?",
+     "Finde zwei Wörter mit langem i.",
+     "Markiere mit Strich oder Punkt: Kino, Kiste."
+    ],
+    "test": [
+     "Klingt das a in „Hase“ lang oder kurz?",
+     "Klingt das a in „Hand“ lang oder kurz?",
+     "Was setzt du unter einen langen Selbstlaut?",
+     "Was setzt du unter einen kurzen?",
+     "Was folgt oft nach einem kurzen Selbstlaut?"
+    ],
+    "steps": [
+     "Sprich das Wort deutlich.",
+     "Ziehe den Selbstlaut: Klingt das gut (lang) oder komisch (kurz)?",
+     "Setze Strich oder Punkt.",
+     "Achtung: Sprich normal, nicht übertrieben, sonst hörst du falsch."
+    ],
+    "answers": [
+     "Lang.",
+     "Kurz.",
+     "Einen Strich.",
+     "Einen Punkt.",
+     "Zwei Mitlaute."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l08": {
+   "de": {
+    "title": "Doppelte Mitlaute: Ball, Sonne, Mutter",
+    "theory": "Nach einem kurzen Selbstlaut hören wir oft nur einen Mitlaut, schreiben aber zwei gleiche: ll, mm, nn, ss, tt, pp, ff. Beim Silbenklatschen merkst du es: Son-ne, Mut-ter.",
+    "sample": "Der Ball rollt in die Sonne. Meine Mutter trinkt aus der Tasse.",
+    "worked": "Ball: kurzes a, danach ll. Son-ne: Die erste Silbe endet mit n, die zweite beginnt mit n – darum nn. Tas-se: ss.",
+    "exercises": [
+     "Trenne: Teller, Kanne, Puppe.",
+     "Ergänze ll oder l: Ba_ (Spielzeug).",
+     "Ergänze mm oder m: Ka_ (zum Kämmen).",
+     "Finde zwei Wörter mit tt.",
+     "Schreibe einen Satz mit „Sonne“."
+    ],
+    "test": [
+     "Warum schreibt man „Ball“ mit ll?",
+     "Trenne „Sonne“.",
+     "Welches Wort ist richtig: Muter oder Mutter?",
+     "Ergänze: Ta_e (Gefäß zum Trinken).",
+     "Nenne ein Wort mit ff."
+    ],
+    "steps": [
+     "Sprich das Wort und höre: Ist der Selbstlaut kurz?",
+     "Trenne das Wort in Silben.",
+     "Hörst du den Mitlaut an beiden Silben, schreibst du ihn doppelt.",
+     "Achtung: Nach einem langen Selbstlaut kommt kein doppelter Mitlaut (Hase, nicht Hasse)."
+    ],
+    "answers": [
+     "Weil das a kurz ist.",
+     "Son-ne.",
+     "Mutter.",
+     "Tasse.",
+     "Zum Beispiel Löffel."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l09": {
+   "de": {
+    "title": "ck und tz",
+    "theory": "Nach einem kurzen Selbstlaut schreiben wir statt kk ein ck und statt zz ein tz. Beim Trennen bleibt ck zusammen: Zu-cker. tz wird getrennt: Kat-ze.",
+    "sample": "Die Katze sitzt auf der Decke. Der Bäcker backt Brot mit Zucker.",
+    "worked": "Katze: kurzes a, danach tz. Decke: kurzes e, danach ck. Beim Trennen: De-cke, aber Kat-ze.",
+    "exercises": [
+     "Ergänze ck oder k: Ro_ (Kleidung).",
+     "Ergänze tz oder z: Mü_e.",
+     "Trenne: Jacke.",
+     "Trenne: Mütze.",
+     "Finde ein Tier mit tz."
+    ],
+    "test": [
+     "Was schreibt man statt kk?",
+     "Was schreibt man statt zz?",
+     "Trenne „Zucker“.",
+     "Trenne „Katze“.",
+     "Wann schreibt man ck?"
+    ],
+    "steps": [
+     "Höre, ob der Selbstlaut kurz ist.",
+     "Hörst du danach k, schreibst du ck; hörst du z, schreibst du tz.",
+     "Beim Trennen: ck bleibt zusammen, tz wird getrennt.",
+     "Achtung: Nach l, n, r steht nie ck oder tz (Bank, Herz)."
+    ],
+    "answers": [
+     "ck.",
+     "tz.",
+     "Zu-cker.",
+     "Kat-ze.",
+     "Nach einem kurzen Selbstlaut."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l10": {
+   "de": {
+    "title": "Wörter mit ie",
+    "theory": "Das lange i schreiben wir meistens als ie: Biene, Spiel, Brief, Wiese. Es gibt wenige Ausnahmen, zum Beispiel „Igel“, „Tiger“ und „Kino“.",
+    "sample": "Die Biene fliegt über die Wiese. Ich schreibe einen Brief.",
+    "worked": "Biene, Wiese, fliegt, Brief: Überall hören wir ein langes i und schreiben ie. Bei „Igel“ ist das lange i eine Ausnahme.",
+    "exercises": [
+     "Ergänze ie: B_ne, W_se.",
+     "Finde drei Verben mit ie.",
+     "Lang oder kurz: Kiste, Kiefer?",
+     "Schreibe einen Satz mit „Spiel“.",
+     "Nenne eine Ausnahme ohne ie."
+    ],
+    "test": [
+     "Wie schreiben wir meistens das lange i?",
+     "Schreibe „Brief“ richtig.",
+     "Ist „Igel“ mit ie?",
+     "Welches Wort hat ein kurzes i: Kiste oder Wiese?",
+     "Ergänze: fl_gen."
+    ],
+    "steps": [
+     "Sprich das Wort und höre auf das i.",
+     "Klingt es lang, schreibst du meistens ie.",
+     "Klingt es kurz, schreibst du nur i.",
+     "Achtung: Ausnahmen wie Igel, Tiger, Kino musst du dir merken."
+    ],
+    "answers": [
+     "ie.",
+     "Brief.",
+     "Nein.",
+     "Kiste.",
+     "fliegen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l11": {
+   "de": {
+    "title": "b oder p, d oder t, g oder k am Wortende",
+    "theory": "Am Wortende klingen b, d, g oft wie p, t, k. Hund klingt wie „Hunt“. Mit einem Trick findest du den richtigen Buchstaben: Verlängere das Wort (Mehrzahl oder Grundform). Dann hörst du es deutlich: Hun-de, also d.",
+    "sample": "Der Hund läuft über den Weg zum Korb.",
+    "worked": "Hund → Hunde: d. Weg → Wege: g. Korb → Körbe: b. Durch das Verlängern hören wir den richtigen Laut.",
+    "exercises": [
+     "Verlängere: Kind.",
+     "Verlängere: Berg.",
+     "Verlängere: Dieb.",
+     "b oder p: Sie_ (Küchengerät).",
+     "d oder t: Pfer_."
+    ],
+    "test": [
+     "Wie klingt d am Wortende?",
+     "Welcher Trick hilft?",
+     "Verlängere „Weg“.",
+     "Schreibt man „Hund“ mit d oder t?",
+     "Verlängere „gelb“."
+    ],
+    "steps": [
+     "Höre das Wort: Klingt das Ende wie p, t oder k?",
+     "Bilde die Mehrzahl oder eine längere Form.",
+     "Sprich die neue Form und höre den Laut.",
+     "Achtung: Nicht einfach so schreiben, wie du es hörst – verlängere immer."
+    ],
+    "answers": [
+     "Wie t.",
+     "Das Wort verlängern.",
+     "Wege.",
+     "Mit d (Hunde).",
+     "gelbe."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l12": {
+   "de": {
+    "title": "Nomen: Namen für Dinge, Tiere, Menschen",
+    "theory": "Nomen sind Namenwörter. Sie benennen Menschen (Kind), Tiere (Katze), Pflanzen (Baum) und Dinge (Tisch). Nomen schreiben wir immer groß.",
+    "sample": "Das Kind spielt mit der Katze unter dem Baum.",
+    "worked": "Kind (Mensch), Katze (Tier), Baum (Pflanze): Alle drei sind Nomen und werden großgeschrieben.",
+    "exercises": [
+     "Finde vier Nomen in deinem Zimmer.",
+     "Kreise die Nomen ein: Der Vogel singt im Garten.",
+     "Schreibe drei Tiere groß.",
+     "Ordne: Mensch, Tier oder Ding – Lehrerin, Ball, Hase.",
+     "Schreibe einen Satz mit zwei Nomen."
+    ],
+    "test": [
+     "Was sind Nomen?",
+     "Wie schreiben wir Nomen?",
+     "Nenne ein Nomen für ein Tier.",
+     "Ist „spielen“ ein Nomen?",
+     "Finde das Nomen: Der Ball rollt."
+    ],
+    "steps": [
+     "Frage: Kann ich es sehen, anfassen oder ist es ein Lebewesen?",
+     "Kann man „der, die, das“ davorsetzen?",
+     "Dann ist es ein Nomen: groß schreiben!",
+     "Achtung: Wörter wie „spielen“ oder „schön“ sind keine Nomen."
+    ],
+    "answers": [
+     "Namenwörter für Menschen, Tiere, Pflanzen, Dinge.",
+     "Groß.",
+     "Zum Beispiel Hund.",
+     "Nein, ein Verb.",
+     "Ball."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l13": {
+   "de": {
+    "title": "Artikel: der, die, das – ein, eine",
+    "theory": "Vor einem Nomen steht oft ein Begleiter (Artikel). Bestimmte Artikel sind der, die, das. Unbestimmte Artikel sind ein und eine. Mit dem Artikel erkennst du ein Nomen.",
+    "sample": "der Löffel, die Gabel, das Messer – ein Löffel, eine Gabel, ein Messer.",
+    "worked": "Löffel hat den Artikel der, Gabel die, Messer das. Wenn wir etwas zum ersten Mal nennen, sagen wir oft ein oder eine.",
+    "exercises": [
+     "Setze ein: ___ Sonne, ___ Mond, ___ Auto.",
+     "Setze „ein“ oder „eine“: ___ Hose.",
+     "Finde drei Nomen mit „das“.",
+     "Schreibe: der Stuhl → ein ___.",
+     "Male drei Dinge und schreibe sie mit Artikel."
+    ],
+    "test": [
+     "Nenne die drei bestimmten Artikel.",
+     "Nenne die unbestimmten Artikel.",
+     "Welcher Artikel passt: ___ Mond?",
+     "Welcher Artikel passt: ___ Auto?",
+     "Wozu hilft der Artikel?"
+    ],
+    "steps": [
+     "Sprich das Nomen mit der, die oder das.",
+     "Höre, was richtig klingt.",
+     "Schreibe den Artikel klein und das Nomen groß.",
+     "Achtung: Der Artikel wird kleingeschrieben, wenn er nicht am Satzanfang steht."
+    ],
+    "answers": [
+     "der, die, das.",
+     "ein, eine.",
+     "der.",
+     "das.",
+     "Ein Nomen zu erkennen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l14": {
+   "de": {
+    "title": "Einzahl und Mehrzahl",
+    "theory": "Nomen können in der Einzahl (ein Ding) oder in der Mehrzahl (viele Dinge) stehen. In der Mehrzahl ist der Artikel immer „die“. Oft ändert sich das Wort: Hund – Hunde, Buch – Bücher, Apfel – Äpfel.",
+    "sample": "das Haus – die Häuser, der Baum – die Bäume, die Blume – die Blumen.",
+    "worked": "Haus → Häuser: Aus a wird ä, dazu -er. Baum → Bäume: au wird äu, dazu -e. Blume → Blumen: -n kommt dazu.",
+    "exercises": [
+     "Bilde die Mehrzahl: Kind.",
+     "Bilde die Mehrzahl: Maus.",
+     "Bilde die Einzahl: die Stühle.",
+     "Finde ein Nomen, das sich in der Mehrzahl nicht ändert.",
+     "Schreibe: ein Ball, zwei ___."
+    ],
+    "test": [
+     "Welcher Artikel steht in der Mehrzahl?",
+     "Mehrzahl von „Buch“?",
+     "Einzahl von „Äpfel“?",
+     "Mehrzahl von „Blume“?",
+     "Was ist Einzahl?"
+    ],
+    "steps": [
+     "Stell dir viele Dinge vor.",
+     "Sage: „eins – viele“ (ein Hund – viele Hunde).",
+     "Schreibe den Artikel „die“ davor.",
+     "Achtung: a, o, u werden in der Mehrzahl oft zu ä, ö, ü."
+    ],
+    "answers": [
+     "die.",
+     "Bücher.",
+     "Apfel.",
+     "Blumen.",
+     "Ein einzelnes Ding."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l15": {
+   "de": {
+    "title": "Verben: Tunwörter",
+    "theory": "Verben sagen, was jemand tut oder was geschieht: laufen, lesen, regnen. Verben haben eine Grundform, die auf -en oder -n endet. Im Satz verändern sie sich: ich laufe, du läufst, er läuft.",
+    "sample": "Ich male ein Bild. Du singst ein Lied. Es regnet.",
+    "worked": "Male, singst, regnet sind Verben. Ihre Grundformen heißen malen, singen, regnen.",
+    "exercises": [
+     "Nenne fünf Dinge, die du morgens tust.",
+     "Finde die Verben: Lena springt und lacht.",
+     "Bilde die Grundform: er schwimmt.",
+     "Setze ein: ich ___ (spielen).",
+     "Spiele ein Verb vor, die anderen raten."
+    ],
+    "test": [
+     "Was sagen Verben?",
+     "Auf welche Buchstaben endet die Grundform?",
+     "Grundform von „du liest“?",
+     "Finde das Verb: Der Hund bellt.",
+     "Werden Verben groß- oder kleingeschrieben?"
+    ],
+    "steps": [
+     "Frage: Was tut jemand? Was geschieht?",
+     "Das Wort, das antwortet, ist das Verb.",
+     "Suche die Grundform mit „wir“: wir lesen → lesen.",
+     "Achtung: Verben werden kleingeschrieben (außer am Satzanfang)."
+    ],
+    "answers": [
+     "Was jemand tut oder was geschieht.",
+     "Auf -en oder -n.",
+     "lesen.",
+     "bellt.",
+     "Klein."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l16": {
+   "de": {
+    "title": "Verben verändern sich: ich, du, er, sie, es",
+    "theory": "Das Verb passt sich an, wer etwas tut. Ich spiele, du spielst, er/sie/es spielt, wir spielen, ihr spielt, sie spielen. Die Wörter ich, du, er, sie, es, wir, ihr heißen Fürwörter (Pronomen).",
+    "sample": "Ich lese. Du liest. Sie liest. Wir lesen.",
+    "worked": "Bei „ich“ endet das Verb auf -e, bei „du“ auf -st, bei „er, sie, es“ auf -t. Bei „lesen“ wird zusätzlich e zu ie: du liest.",
+    "exercises": [
+     "Setze ein: du ___ (rennen).",
+     "Setze ein: wir ___ (malen).",
+     "Setze ein: er ___ (fahren).",
+     "Schreibe „singen“ mit ich, du, sie.",
+     "Finde das Fürwort: Ihr tanzt."
+    ],
+    "test": [
+     "Wie heißt es: ich spiel__?",
+     "Wie heißt es: du spiel__?",
+     "Welche Endung hat „er“?",
+     "Was sind ich, du, er?",
+     "Setze ein: wir ___ (gehen)."
+    ],
+    "steps": [
+     "Schau, wer handelt: ich, du, er …",
+     "Suche die passende Endung: -e, -st, -t, -en.",
+     "Sprich den Satz laut und prüfe, ob er gut klingt.",
+     "Achtung: Manche Verben ändern sich stärker: fahren → du fährst."
+    ],
+    "answers": [
+     "spiele.",
+     "spielst.",
+     "-t.",
+     "Fürwörter (Pronomen).",
+     "gehen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l17": {
+   "de": {
+    "title": "Adjektive: Wie ist etwas?",
+    "theory": "Adjektive sind Wiewörter. Sie sagen, wie jemand oder etwas ist: groß, klein, rot, lustig, warm. Mit Adjektiven können wir genauer beschreiben. Adjektive schreiben wir klein.",
+    "sample": "Der kleine Hund hat ein weiches, braunes Fell.",
+    "worked": "klein, weich, braun beschreiben den Hund und sein Fell. Ohne Adjektive wüssten wir nicht, wie der Hund aussieht.",
+    "exercises": [
+     "Beschreibe einen Apfel mit drei Adjektiven.",
+     "Finde die Adjektive: Die Suppe ist heiß und lecker.",
+     "Finde das Gegenteil: groß – ___.",
+     "Beschreibe dein Lieblingstier.",
+     "Setze ein Adjektiv ein: das ___ Auto."
+    ],
+    "test": [
+     "Was sagen Adjektive?",
+     "Finde das Adjektiv: Der Himmel ist blau.",
+     "Gegenteil von „warm“?",
+     "Schreibt man Adjektive groß oder klein?",
+     "Warum helfen Adjektive beim Beschreiben?"
+    ],
+    "steps": [
+     "Frage dich bei jedem Wort: Wie ist es?",
+     "Das Wort, das antwortet, ist ein Adjektiv.",
+     "Prüfe: Kann ich „sehr“ davorsetzen? (sehr groß)",
+     "Achtung: Adjektive werden kleingeschrieben, auch vor einem Nomen."
+    ],
+    "answers": [
+     "Wie jemand oder etwas ist.",
+     "blau.",
+     "kalt.",
+     "Klein.",
+     "Man weiß dann genauer, wie etwas ist."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l18": {
+   "de": {
+    "title": "Wortfamilien und zusammengesetzte Nomen",
+    "theory": "Wörter mit demselben Wortstamm gehören zu einer Wortfamilie: fahren, Fahrer, Fahrrad, Fahrt. Aus zwei Nomen kann man ein neues bilden: Haus + Tür = Haustür. Der Artikel richtet sich nach dem letzten Wort: die Tür → die Haustür.",
+    "sample": "Wortfamilie „spielen“: Spiel, Spieler, Spielplatz, spielerisch. Zusammengesetzt: Schnee + Mann = Schneemann.",
+    "worked": "Alle Wörter mit „spiel“ gehören zur Familie. Schneemann: der Mann → der Schneemann. Der Stamm hilft auch beim Schreiben: Fahrt kommt von fahren, darum mit h.",
+    "exercises": [
+     "Finde drei Wörter zur Familie „backen“.",
+     "Bilde: Apfel + Baum.",
+     "Welcher Artikel: die Sonne + der Schirm?",
+     "Zerlege: Kinderzimmer.",
+     "Erfinde ein lustiges zusammengesetztes Nomen."
+    ],
+    "test": [
+     "Was ist eine Wortfamilie?",
+     "Bilde: Schul + Tasche.",
+     "Artikel von „Haustür“?",
+     "Gehört „Fahrer“ zur Familie „fahren“?",
+     "Zerlege „Schneemann“."
+    ],
+    "steps": [
+     "Suche das gemeinsame Stück (den Stamm).",
+     "Bei zusammengesetzten Nomen: Schau auf das letzte Wort.",
+     "Nimm dessen Artikel.",
+     "Achtung: Das zusammengesetzte Nomen schreibst du als ein Wort, nicht getrennt."
+    ],
+    "answers": [
+     "Wörter mit demselben Wortstamm.",
+     "Schultasche.",
+     "die.",
+     "Ja.",
+     "Schnee + Mann."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l19": {
+   "de": {
+    "title": "Der Satz: Großschreibung und Punkt",
+    "theory": "Ein Satz beginnt mit einem großen Buchstaben und endet mit einem Satzzeichen. Ein Satz ergibt einen Sinn. Meist steht am Ende ein Punkt.",
+    "sample": "Heute scheint die Sonne. Wir gehen in den Park. Dort spielen wir Fangen.",
+    "worked": "Jeder Satz beginnt groß (Heute, Wir, Dort) und endet mit einem Punkt. Ohne Punkte wäre der Text schwer zu lesen.",
+    "exercises": [
+     "Setze die Punkte: Ich habe Hunger ich esse einen Apfel.",
+     "Schreibe den Satzanfang groß: morgen ist Sonntag.",
+     "Bilde einen Satz mit „Schule“.",
+     "Zähle die Sätze in einer kurzen Geschichte.",
+     "Schreibe drei Sätze über dein Haustier oder ein Wunschtier."
+    ],
+    "test": [
+     "Womit beginnt ein Satz?",
+     "Womit endet ein Satz meistens?",
+     "Wie viele Sätze: Ich lache. Du weinst.",
+     "Ist „der Hund im“ ein Satz?",
+     "Warum braucht ein Text Punkte?"
+    ],
+    "steps": [
+     "Lies den Text und mache bei jeder Pause halt.",
+     "Wo ein Gedanke zu Ende ist, setzt du einen Punkt.",
+     "Das nächste Wort schreibst du groß.",
+     "Achtung: Nach einem Punkt geht es immer groß weiter."
+    ],
+    "answers": [
+     "Mit einem großen Buchstaben.",
+     "Mit einem Punkt.",
+     "Zwei.",
+     "Nein, er ergibt keinen Sinn.",
+     "Damit man ihn gut lesen kann."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l20": {
+   "de": {
+    "title": "Fragesatz, Ausrufesatz, Aussagesatz",
+    "theory": "Es gibt verschiedene Satzarten. Der Aussagesatz erzählt etwas und endet mit Punkt. Der Fragesatz fragt und endet mit Fragezeichen (?). Der Ausrufesatz ruft, wünscht oder befiehlt und endet mit Ausrufezeichen (!).",
+    "sample": "Ich habe einen Hund. Hast du auch einen Hund? Pass auf den Hund auf!",
+    "worked": "Der erste Satz erzählt (Punkt). Der zweite fragt (Fragezeichen). Der dritte ist ein Ausruf (Ausrufezeichen). Beim Fragesatz steht das Verb oft vorne: Hast du …?",
+    "exercises": [
+     "Setze das Satzzeichen: Wie heißt du",
+     "Setze das Satzzeichen: Komm schnell",
+     "Schreibe eine Frage an deine Lehrerin.",
+     "Mache aus „Du kommst mit.“ eine Frage.",
+     "Schreibe einen Ausrufesatz."
+    ],
+    "test": [
+     "Womit endet ein Fragesatz?",
+     "Womit endet ein Ausrufesatz?",
+     "Welche Satzart ist: Ich lese.",
+     "Setze ein: Wo ist mein Schuh_",
+     "Wo steht das Verb oft im Fragesatz?"
+    ],
+    "steps": [
+     "Lies den Satz mit Betonung.",
+     "Fragst du? → Fragezeichen.",
+     "Rufst du oder befiehlst du? → Ausrufezeichen. Sonst Punkt.",
+     "Achtung: Fragewörter wie wer, wo, wie, was zeigen oft eine Frage an."
+    ],
+    "answers": [
+     "Mit Fragezeichen.",
+     "Mit Ausrufezeichen.",
+     "Aussagesatz.",
+     "?",
+     "Vorne."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l21": {
+   "de": {
+    "title": "Satzglieder umstellen",
+    "theory": "Die Wörter in einem Satz können ihren Platz tauschen. Der Sinn bleibt gleich. Das Verb bleibt beim Aussagesatz an zweiter Stelle. Durch Umstellen werden Texte abwechslungsreicher: Nicht jeder Satz muss mit „Dann“ beginnen.",
+    "sample": "Lisa füttert am Morgen die Katze. / Am Morgen füttert Lisa die Katze. / Die Katze füttert Lisa am Morgen.",
+    "worked": "Alle drei Sätze sagen dasselbe. „füttert“ steht immer an zweiter Stelle. Wörter, die zusammenbleiben (am Morgen, die Katze), sind Satzglieder.",
+    "exercises": [
+     "Stelle um: Tim spielt im Garten Fußball.",
+     "Stelle um: Heute backen wir einen Kuchen.",
+     "Wie viele Satzglieder hat: Oma liest ein Buch.",
+     "Schreibe einen Satz und stelle ihn zweimal um.",
+     "Verbessere: Dann ging ich. Dann aß ich. Dann schlief ich."
+    ],
+    "test": [
+     "Ändert sich beim Umstellen der Sinn?",
+     "An welcher Stelle steht das Verb im Aussagesatz?",
+     "Stelle um: Wir fahren morgen ans Meer.",
+     "Was ist ein Satzglied?",
+     "Warum stellen wir Sätze um?"
+    ],
+    "steps": [
+     "Schneide den Satz in Gedanken in Stücke, die zusammengehören.",
+     "Stelle ein anderes Stück an den Anfang.",
+     "Prüfe: Steht das Verb an zweiter Stelle? Klingt der Satz richtig?",
+     "Achtung: Wörter eines Satzglieds (am Morgen) dürfen nicht getrennt werden."
+    ],
+    "answers": [
+     "Nein.",
+     "An zweiter Stelle.",
+     "Morgen fahren wir ans Meer.",
+     "Wörter, die beim Umstellen zusammenbleiben.",
+     "Damit Texte abwechslungsreicher klingen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l22": {
+   "de": {
+    "title": "Wörtliche Rede: Wer spricht?",
+    "theory": "Wenn jemand in einer Geschichte spricht, schreiben wir seine Worte in Anführungszeichen: „ … “. Davor steht oft ein Begleitsatz mit Doppelpunkt: Mama sagt: „Komm essen!“",
+    "sample": "Der Igel fragt: „Wo ist mein Haus?“ Die Maus antwortet: „Unter dem Laub.“",
+    "worked": "Begleitsatz: Der Igel fragt – dann Doppelpunkt. Die gesprochenen Worte stehen zwischen Anführungszeichen unten („) und oben (“).",
+    "exercises": [
+     "Setze die Anführungszeichen: Opa ruft: Gute Nacht!",
+     "Schreibe, was dein Freund zu dir sagt.",
+     "Unterstreiche die wörtliche Rede in einer Geschichte.",
+     "Finde passende Verben statt „sagen“: rufen, ___ , ___.",
+     "Schreibe ein kurzes Gespräch zwischen zwei Tieren."
+    ],
+    "test": [
+     "Wozu sind Anführungszeichen da?",
+     "Was steht nach dem Begleitsatz?",
+     "Wo stehen die ersten Anführungszeichen?",
+     "Nenne ein Verb für „sagen“.",
+     "Setze ein: Lea fragt_ „Spielst du mit?“"
+    ],
+    "steps": [
+     "Suche, wer spricht (Begleitsatz).",
+     "Setze danach einen Doppelpunkt.",
+     "Schreibe die gesprochenen Worte zwischen „ und “.",
+     "Achtung: Das erste Wort der wörtlichen Rede schreibst du groß."
+    ],
+    "answers": [
+     "Sie zeigen, was jemand sagt.",
+     "Ein Doppelpunkt.",
+     "Unten.",
+     "Zum Beispiel rufen, fragen, flüstern.",
+     ":"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l23": {
+   "de": {
+    "title": "Eine Geschichte lesen und verstehen",
+    "theory": "Eine Geschichte hat einen Anfang, eine Mitte und ein Ende. Am Anfang lernen wir die Figuren und den Ort kennen. In der Mitte passiert etwas Spannendes. Am Ende wird das Problem gelöst. W-Fragen helfen: Wer? Wo? Was? Wie endet es?",
+    "sample": "Paul findet im Park einen kleinen Vogel mit verletztem Flügel. Er trägt ihn nach Hause. Seine Mutter hilft ihm, den Vogel zu pflegen. Nach einer Woche fliegt der Vogel wieder davon.",
+    "worked": "Wer? Paul, seine Mutter und ein Vogel. Wo? Im Park und zu Hause. Was? Der Vogel ist verletzt. Ende: Er wird gesund und fliegt weg.",
+    "exercises": [
+     "Beantworte: Wer ist die Hauptfigur?",
+     "Wo beginnt die Geschichte?",
+     "Was ist das Problem?",
+     "Wie endet die Geschichte?",
+     "Male ein Bild zum Ende."
+    ],
+    "test": [
+     "Was findet Paul?",
+     "Wo findet er ihn?",
+     "Wer hilft Paul?",
+     "Wie lange dauert es?",
+     "Was macht der Vogel am Ende?"
+    ],
+    "steps": [
+     "Lies die Geschichte einmal ganz.",
+     "Stelle die W-Fragen: Wer? Wo? Was? Wie endet es?",
+     "Suche die Antworten im Text und unterstreiche sie.",
+     "Achtung: Antworte mit dem, was im Text steht, nicht mit dem, was du dir denkst."
+    ],
+    "answers": [
+     "Einen kleinen Vogel.",
+     "Im Park.",
+     "Seine Mutter.",
+     "Eine Woche.",
+     "Er fliegt davon."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l24": {
+   "de": {
+    "title": "Figuren beschreiben",
+    "theory": "Figuren sind die Menschen oder Tiere in einer Geschichte. Wir können sagen, wie sie aussehen, wie sie sich fühlen und wie sie handeln. Hinweise dazu stehen im Text.",
+    "sample": "Die kleine Hexe Lilli ist sehr neugierig. Sie probiert jeden Zauberspruch aus, auch wenn ihre Tante es verbietet. Danach ist sie oft ein bisschen erschrocken.",
+    "worked": "Lilli ist neugierig (sie probiert alles aus) und mutig, aber auch ungehorsam. Am Ende ist sie erschrocken. Diese Eigenschaften stehen im Text.",
+    "exercises": [
+     "Nenne zwei Eigenschaften von Lilli.",
+     "Woran erkennst du, dass Lilli neugierig ist?",
+     "Beschreibe eine Figur aus deinem Lieblingsbuch.",
+     "Wie fühlt sich Lilli am Ende?",
+     "Male Lilli und schreibe Adjektive dazu."
+    ],
+    "test": [
+     "Was sind Figuren?",
+     "Wie ist Lilli?",
+     "Was verbietet die Tante?",
+     "Wie fühlt sich Lilli danach?",
+     "Wo findest du Hinweise auf Eigenschaften?"
+    ],
+    "steps": [
+     "Suche im Text, was die Figur tut.",
+     "Überlege, was das über sie sagt.",
+     "Finde ein passendes Adjektiv (mutig, frech, lieb).",
+     "Achtung: Begründe immer mit einer Stelle aus dem Text."
+    ],
+    "answers": [
+     "Menschen oder Tiere in einer Geschichte.",
+     "Neugierig.",
+     "Zaubersprüche auszuprobieren.",
+     "Erschrocken.",
+     "Im Text."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l25": {
+   "de": {
+    "title": "Märchen erkennen",
+    "theory": "Märchen beginnen oft mit „Es war einmal …“. Es gibt gute und böse Figuren, Zauberei und magische Zahlen wie 3 oder 7. Am Ende siegt meistens das Gute. Sie enden oft mit „… und wenn sie nicht gestorben sind, dann leben sie noch heute.“",
+    "sample": "Es war einmal ein armer Müllerssohn. Eine Fee schenkte ihm drei Wünsche. Mit dem dritten Wunsch befreite er die Prinzessin aus dem Turm des bösen Zauberers.",
+    "worked": "Märchenmerkmale: „Es war einmal“, eine gute Figur (Fee), eine böse (Zauberer), die Zahl drei und ein gutes Ende.",
+    "exercises": [
+     "Nenne drei Märchen, die du kennst.",
+     "Welche Märchenzahl kommt im Beispiel vor?",
+     "Wer ist gut, wer ist böse?",
+     "Erfinde einen Anfang für ein eigenes Märchen.",
+     "Wie enden Märchen oft?"
+    ],
+    "test": [
+     "Wie beginnen Märchen oft?",
+     "Nenne eine magische Zahl.",
+     "Was siegt am Ende meistens?",
+     "Wer schenkt die Wünsche?",
+     "Kommt Zauberei in Märchen vor?"
+    ],
+    "steps": [
+     "Lies den Anfang: Steht dort „Es war einmal“?",
+     "Suche gute und böse Figuren und Zauberei.",
+     "Achte auf Zahlen wie 3, 7 oder 12.",
+     "Achtung: Nicht jede Geschichte mit Tieren ist ein Märchen – prüfe die Merkmale."
+    ],
+    "answers": [
+     "Mit „Es war einmal“.",
+     "3 oder 7.",
+     "Das Gute.",
+     "Eine Fee.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l26": {
+   "de": {
+    "title": "Gedichte: Reim und Strophe",
+    "theory": "Ein Gedicht ist in Zeilen (Verse) geschrieben. Mehrere Verse bilden eine Strophe. Oft reimen sich Wörter am Ende der Verse: Haus – Maus. Gedichte liest man langsam und mit Betonung vor.",
+    "sample": "Der Herbstwind bläst durchs alte Haus, / da hüpft heraus die kleine Maus. / Sie sucht sich Nüsse, groß und klein, / und trägt sie in ihr Nest hinein.",
+    "worked": "Das Gedicht hat eine Strophe mit vier Versen. Haus reimt sich auf Maus, klein auf hinein. Es geht um eine Maus im Herbst.",
+    "exercises": [
+     "Finde die Reimwörter im Gedicht.",
+     "Wie viele Verse hat die Strophe?",
+     "Finde ein Reimwort zu „Baum“.",
+     "Lerne das Gedicht auswendig.",
+     "Schreibe zwei eigene Reimzeilen."
+    ],
+    "test": [
+     "Was ist ein Vers?",
+     "Was ist eine Strophe?",
+     "Was reimt sich auf „Haus“?",
+     "Was sucht die Maus?",
+     "Wie liest man ein Gedicht vor?"
+    ],
+    "steps": [
+     "Lies das Gedicht langsam.",
+     "Schau auf das letzte Wort jeder Zeile.",
+     "Klingen zwei Endwörter gleich? Dann reimen sie sich.",
+     "Achtung: Ein Reim klingt gleich am Ende, er muss nicht gleich geschrieben werden (Maus – Haus)."
+    ],
+    "answers": [
+     "Eine Zeile im Gedicht.",
+     "Mehrere Verse zusammen.",
+     "Maus.",
+     "Nüsse.",
+     "Langsam und mit Betonung."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l27": {
+   "de": {
+    "title": "Sachtexte lesen: Der Igel",
+    "theory": "Ein Sachtext informiert über die Wirklichkeit, zum Beispiel über Tiere. Er hat oft eine Überschrift und Abschnitte. Wir lesen ihn, um etwas zu lernen. Fragen an den Text helfen: Was weiß ich jetzt?",
+    "sample": "Der Igel ist ein Säugetier. Er hat etwa 8000 Stacheln. Igel fressen Käfer, Würmer und Schnecken. Im Winter halten sie Winterschlaf unter Laub.",
+    "worked": "Überschrift: Der Igel. Wir lernen: Er ist ein Säugetier, hat Stacheln, frisst Insekten und Schnecken und hält Winterschlaf. Das sind Sachinformationen, keine erfundene Geschichte.",
+    "exercises": [
+     "Was frisst der Igel?",
+     "Wie viele Stacheln hat er etwa?",
+     "Wo schläft er im Winter?",
+     "Schreibe eine Frage, die der Text nicht beantwortet.",
+     "Schreibe drei Sätze über ein anderes Tier."
+    ],
+    "test": [
+     "Was ist ein Sachtext?",
+     "Ist der Igel ein Säugetier?",
+     "Was macht der Igel im Winter?",
+     "Nenne zwei Tiere, die der Igel frisst.",
+     "Ist ein Sachtext erfunden?"
+    ],
+    "steps": [
+     "Lies die Überschrift: Worum geht es?",
+     "Lies jeden Abschnitt und merke dir das Wichtigste.",
+     "Beantworte Fragen mit Stellen aus dem Text.",
+     "Achtung: In einem Sachtext steht nichts Erfundenes – verwechsle ihn nicht mit einer Geschichte."
+    ],
+    "answers": [
+     "Ein Text, der informiert.",
+     "Ja.",
+     "Er hält Winterschlaf.",
+     "Käfer und Würmer.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l28": {
+   "de": {
+    "title": "Ein Kinderbuch vorstellen",
+    "theory": "Wenn du ein Buch vorstellst, nennst du Titel, Autor oder Autorin und erzählst kurz, worum es geht. Verrate nicht das Ende! Sage auch, was dir gefallen hat und warum.",
+    "sample": "Mein Buch heißt „Der kleine Drache Feuerfunke“. Es geht um einen Drachen, der kein Feuer spucken kann. Mir gefällt, dass er trotzdem Freunde findet.",
+    "worked": "Titel genannt, Inhalt kurz erzählt, eigene Meinung mit Begründung. Das Ende bleibt geheim, damit andere neugierig werden.",
+    "exercises": [
+     "Schreibe den Titel deines Lieblingsbuchs auf.",
+     "Erzähle in zwei Sätzen, worum es geht.",
+     "Sage, was dir gefallen hat.",
+     "Male das Titelbild.",
+     "Stelle dein Buch der Klasse vor."
+    ],
+    "test": [
+     "Was nennst du zuerst?",
+     "Solltest du das Ende verraten?",
+     "Was gehört noch dazu?",
+     "Warum sagst du deine Meinung mit Begründung?",
+     "Wie heißt das Buch im Beispiel?"
+    ],
+    "steps": [
+     "Nenne Titel und Autor.",
+     "Erzähle kurz den Anfang und das Problem.",
+     "Sage deine Meinung und begründe sie.",
+     "Achtung: Verrate nicht das Ende."
+    ],
+    "answers": [
+     "Den Titel.",
+     "Nein.",
+     "Die eigene Meinung.",
+     "Damit andere sie verstehen.",
+     "„Der kleine Drache Feuerfunke“."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l29": {
+   "de": {
+    "title": "Eine Bildergeschichte erzählen",
+    "theory": "Bei einer Bildergeschichte schreibst du zu jedem Bild ein paar Sätze. Die Geschichte braucht einen Anfang, eine Mitte und ein Ende. Wörter wie zuerst, dann, plötzlich, am Ende verbinden die Teile. Gib der Geschichte eine Überschrift.",
+    "sample": "Bild 1: Ein Junge lässt einen Drachen steigen. Bild 2: Der Drachen bleibt im Baum hängen. Bild 3: Der Vater holt ihn mit einer Leiter herunter.",
+    "worked": "Zuerst lässt Ben seinen Drachen steigen. Plötzlich verfängt er sich im Baum. Ben ist traurig. Am Ende holt sein Vater den Drachen mit einer Leiter herunter. Überschrift: Der Drachen im Baum.",
+    "exercises": [
+     "Schreibe einen Anfangssatz zu Bild 1.",
+     "Was fühlt Ben bei Bild 2?",
+     "Finde drei Wörter, die Teile verbinden.",
+     "Schreibe das Ende.",
+     "Finde eine eigene Überschrift."
+    ],
+    "test": [
+     "Was braucht eine Geschichte?",
+     "Nenne ein Verbindungswort.",
+     "Was passiert bei Bild 2?",
+     "Wer hilft am Ende?",
+     "Was gehört über die Geschichte?"
+    ],
+    "steps": [
+     "Schau dir alle Bilder genau an.",
+     "Schreibe zu jedem Bild zwei oder drei Sätze.",
+     "Verbinde mit dann, plötzlich, am Ende; gib eine Überschrift.",
+     "Achtung: Beginne nicht jeden Satz mit „Dann“."
+    ],
+    "answers": [
+     "Anfang, Mitte und Ende.",
+     "Zum Beispiel plötzlich.",
+     "Der Drachen bleibt im Baum hängen.",
+     "Der Vater.",
+     "Eine Überschrift."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l30": {
+   "de": {
+    "title": "Einen Brief oder eine Einladung schreiben",
+    "theory": "Ein Brief hat Ort und Datum, eine Anrede (Liebe Oma,), den Text, einen Gruß (Viele Grüße) und deine Unterschrift. Eine Einladung sagt: Was? Wann? Wo? Wer lädt ein?",
+    "sample": "Berlin, 12. Mai / Liebe Lena, / ich lade dich zu meinem Geburtstag ein. Wir feiern am Samstag um 15 Uhr bei mir zu Hause. / Viele Grüße / Deine Mia",
+    "worked": "Ort und Datum stehen oben rechts. Die Anrede endet mit Komma, danach geht es klein weiter. Die Einladung beantwortet Was (Geburtstag), Wann (Samstag, 15 Uhr) und Wo (bei Mia).",
+    "exercises": [
+     "Schreibe eine Anrede an deinen Opa.",
+     "Was gehört in eine Einladung?",
+     "Schreibe eine Einladung zu einem Spielnachmittag.",
+     "Wie endet ein Brief?",
+     "Schreibe einen kurzen Dankesbrief."
+    ],
+    "test": [
+     "Was steht oben rechts?",
+     "Womit endet die Anrede?",
+     "Welche vier Fragen beantwortet eine Einladung?",
+     "Was steht am Ende?",
+     "Wer lädt im Beispiel ein?"
+    ],
+    "steps": [
+     "Schreibe Ort und Datum.",
+     "Schreibe die Anrede mit Komma.",
+     "Schreibe den Text und beantworte Was, Wann, Wo; schließe mit Gruß und Namen.",
+     "Achtung: Nach dem Komma der Anrede schreibst du klein weiter."
+    ],
+    "answers": [
+     "Ort und Datum.",
+     "Mit einem Komma.",
+     "Was? Wann? Wo? Wer?",
+     "Gruß und Unterschrift.",
+     "Mia."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l31": {
+   "de": {
+    "title": "Texte überarbeiten",
+    "theory": "Ein Text wird besser, wenn wir ihn überarbeiten. Wir lesen ihn noch einmal und prüfen: Ist alles verständlich? Fehlen Wörter? Beginnen die Sätze verschieden? Stimmen Großschreibung und Satzzeichen? Eine Schreibkonferenz hilft: Ein Partner gibt Tipps.",
+    "sample": "Vorher: dann ging ich raus. dann sah ich einen hund. Nachher: Danach ging ich hinaus. Im Garten sah ich einen großen Hund.",
+    "worked": "Großschreibung am Satzanfang und bei „Hund“ verbessert, „dann – dann“ ersetzt, ein Adjektiv ergänzt. Der Text ist jetzt genauer und abwechslungsreicher.",
+    "exercises": [
+     "Verbessere: heute regnet es ich bleibe drinnen.",
+     "Ersetze „dann“: Dann aßen wir.",
+     "Füge ein Adjektiv ein: Ich sehe einen Ball.",
+     "Lies deinem Partner deinen Text vor und hole einen Tipp.",
+     "Prüfe einen eigenen Text mit einer Checkliste."
+    ],
+    "test": [
+     "Warum überarbeiten wir Texte?",
+     "Was prüfst du?",
+     "Was ist eine Schreibkonferenz?",
+     "Verbessere: der hund bellt.",
+     "Wie werden Satzanfänge abwechslungsreicher?"
+    ],
+    "steps": [
+     "Lies deinen Text laut.",
+     "Prüfe mit einer Checkliste: Großschreibung, Punkte, Satzanfänge.",
+     "Verbessere Stelle für Stelle.",
+     "Achtung: Erst den Inhalt prüfen, dann die Rechtschreibung."
+    ],
+    "answers": [
+     "Damit sie besser werden.",
+     "Verständlichkeit, Satzanfänge, Rechtschreibung, Satzzeichen.",
+     "Ein Partner gibt Tipps zum Text.",
+     "Der Hund bellt.",
+     "Mit verschiedenen Wörtern wie danach, plötzlich, später."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l32": {
+   "de": {
+    "title": "Abschreiben und Wörter üben",
+    "theory": "Beim Abschreiben lernst du richtig zu schreiben. Lies das Wort, merke es dir, decke es ab, schreibe es auswendig und vergleiche. Schwierige Wörter übst du mit einer Wörterkartei.",
+    "sample": "Ich lese „Fahrrad“. Ich merke mir: Fahr + Rad, mit h und zwei r. Ich decke ab, schreibe und vergleiche.",
+    "worked": "Durch das Zerlegen merke ich mir die schwierigen Stellen (h, rr). Beim Vergleichen sehe ich sofort, ob ich richtig geschrieben habe.",
+    "exercises": [
+     "Schreibe fünf schwierige Wörter mit der Abschreib-Methode.",
+     "Lege eine Karteikarte für „Fahrrad“ an.",
+     "Diktiere deinem Partner drei Wörter.",
+     "Markiere in deinen Wörtern die schwierigen Stellen.",
+     "Schreibe einen Satz ab und vergleiche."
+    ],
+    "test": [
+     "Was machst du zuerst beim Abschreiben?",
+     "Warum deckst du das Wort ab?",
+     "Was machst du am Ende?",
+     "Wozu dient eine Wörterkartei?",
+     "Was ist schwer an „Fahrrad“?"
+    ],
+    "steps": [
+     "Lies das Wort langsam und genau.",
+     "Merke dir die schwierige Stelle und decke das Wort ab.",
+     "Schreibe es auswendig und vergleiche dann.",
+     "Achtung: Nicht Buchstabe für Buchstabe abmalen – merke dir das ganze Wort."
+    ],
+    "answers": [
+     "Das Wort lesen.",
+     "Damit ich es auswendig schreibe.",
+     "Ich vergleiche.",
+     "Zum Üben schwieriger Wörter.",
+     "Das h und das doppelte r."
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l33": {
+   "de": {
+    "title": "Was ich in Klasse 2 gelernt habe",
+    "theory": "Am Ende des Schuljahres wiederholen wir: das ABC und das Wörterbuch, Nomen mit Artikel, Verben, Adjektive, Sätze mit Satzzeichen, Rechtschreibtricks (verlängern, ie, doppelte Mitlaute, ck, tz) und das Lesen von Geschichten, Gedichten und Sachtexten.",
+    "sample": "Der kleine Hund rennt über die Wiese. Fängt er den Ball?",
+    "worked": "Nomen: Hund, Wiese, Ball. Verben: rennt, fängt. Adjektiv: klein. Satzzeichen: Punkt und Fragezeichen. Wiese mit ie, Ball mit ll, Hund mit d (Hunde).",
+    "exercises": [
+     "Finde Nomen, Verben und Adjektive im Beispiel.",
+     "Erkläre den Verlängerungstrick an „Hund“.",
+     "Schreibe drei Wörter mit ie.",
+     "Schreibe eine Frage und einen Ausruf.",
+     "Ordne nach dem ABC: Wiese, Ball, Hund."
+    ],
+    "test": [
+     "Welche Wortart ist „klein“?",
+     "Warum schreibt man „Ball“ mit ll?",
+     "Welches Satzzeichen steht nach einer Frage?",
+     "Wie findest du heraus, ob „Hund“ mit d endet?",
+     "Wie sind Wörter im Wörterbuch geordnet?"
+    ],
+    "steps": [
+     "Lies den Satz genau.",
+     "Bestimme jedes Wort: Nomen, Verb oder Adjektiv?",
+     "Prüfe die schwierigen Stellen mit deinen Rechtschreibtricks.",
+     "Achtung: Nimm dir Zeit – Wiederholen heißt nicht schnell, sondern genau."
+    ],
+    "answers": [
+     "Adjektiv.",
+     "Weil das a kurz ist.",
+     "Ein Fragezeichen.",
+     "Durch Verlängern: Hunde.",
+     "Nach dem ABC."
+    ]
+   }
+  }
+ }
+}
