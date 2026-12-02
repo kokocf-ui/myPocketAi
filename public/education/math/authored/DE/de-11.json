@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "5122bfee10f3bd5a9c1aa7b17beafac8eb443f7f849910387b4ab3eecc467412",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-mathematik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Mathematik (ab Schuljahr 2024/2025), Einführungsphase E1/E2 „Grundlagen der Analysis“: verbindliche Themenfelder E.1 Funktionen und ihre Darstellung, E.2 Einführung des Ableitungsbegriffs, E.3 Anwendungen des Ableitungsbegriffs, E.4 Exponentialfunktionen, E.5 Trigonometrische Funktionen; KMK-Bildungsstandards Allgemeine Hochschulreife (2012). Klasse 11 (G9, Einführungsphase) in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 11 (Einführungsphase)",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle im Kurs.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "E.1 Funktionen und ihre Darstellung",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05"
+   ]
+  },
+  {
+   "title": "E.2 Einführung des Ableitungsbegriffs",
+   "keys": [
+    "eu-year-de-medium-11-l06",
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09",
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11"
+   ]
+  },
+  {
+   "title": "E.3 Anwendungen des Ableitungsbegriffs",
+   "keys": [
+    "eu-year-de-medium-11-l12",
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15",
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17"
+   ]
+  },
+  {
+   "title": "E.4 Exponentialfunktionen",
+   "keys": [
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20",
+    "eu-year-de-medium-11-l21"
+   ]
+  },
+  {
+   "title": "E.5 Trigonometrische Funktionen",
+   "keys": [
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24",
+    "eu-year-de-medium-11-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Funktionsbegriff, Definitions- und Wertemenge",
+    "theory": "Eine Funktion f ordnet jedem x aus der Definitionsmenge D genau ein f(x) zu. Die Menge aller Funktionswerte heißt Wertemenge W. Funktionen werden durch Gleichung, Tabelle, Graph oder verbal dargestellt. Bei f(x) = 1/(x − 2) muss x = 2 aus D ausgeschlossen werden; bei f(x) = √x gilt D = [0; ∞).",
+    "sample": "Bestimme D und W von f(x) = √(x + 3) − 1.",
+    "worked": "Unter der Wurzel darf nichts Negatives stehen: x + 3 ≥ 0, also D = [−3; ∞). Die Wurzel ist mindestens 0, also f(x) ≥ −1: W = [−1; ∞).",
+    "exercises": [
+     "Bestimme die maximale Definitionsmenge von f(x) = 2/(x² − 9).",
+     "Bestimme D und W von f(x) = x² + 4.",
+     "Entscheide, ob ein Kreis Graph einer Funktion sein kann.",
+     "Beschreibe den Bremsweg eines Autos als Funktion der Geschwindigkeit in Worten und mit Tabelle.",
+     "Bestimme D von f(x) = √(4 − 2x)."
+    ],
+    "test": [
+     "Welche Zahl gehört nicht zur Definitionsmenge von f(x) = 1/x?",
+     "Wie lautet die Wertemenge von f(x) = x²?",
+     "Wie viele Funktionswerte gehören zu einem x?",
+     "Wie lautet D von f(x) = √(x − 5)?",
+     "Welche Wertemenge hat f(x) = −x² + 1?"
+    ],
+    "steps": [
+     "Suche Stellen, an denen ein Nenner null würde.",
+     "Suche Wurzeln mit möglicherweise negativem Radikanden.",
+     "Schließe diese x-Werte aus D aus.",
+     "Bestimme W über den kleinsten bzw. größten möglichen Funktionswert."
+    ],
+    "answers": [
+     "0",
+     "W = [0; ∞)",
+     "genau einer",
+     "D = [5; ∞)",
+     "W = (−∞; 1]"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Ganzrationale Funktionen",
+    "theory": "Eine ganzrationale Funktion (Polynomfunktion) vom Grad n hat die Form f(x) = aₙxⁿ + ... + a₁x + a₀ mit aₙ ≠ 0. Der Grad und das Vorzeichen des Leitkoeffizienten aₙ bestimmen das Verhalten für x → ±∞. Ein Polynom vom Grad n hat höchstens n Nullstellen.",
+    "sample": "Untersuche das Verhalten von f(x) = −2x³ + 5x² + 1 für x → ±∞.",
+    "worked": "Für große |x| dominiert −2x³. Für x → ∞ geht f(x) → −∞, für x → −∞ geht f(x) → +∞. Der Graph kommt von links oben und geht nach rechts unten.",
+    "exercises": [
+     "Bestimme Grad und Leitkoeffizient von f(x) = 4x − 3x⁵ + x².",
+     "Beschreibe das Verhalten im Unendlichen von f(x) = x⁴ − 10x².",
+     "Skizziere einen möglichen Graphen eines Polynoms vom Grad 3 mit drei Nullstellen.",
+     "Kann ein Polynom vom Grad 4 genau eine Nullstelle haben? Begründe.",
+     "Ordne Graphen den Funktionen x³ − x, −x⁴ + 1 und x² − 2x zu."
+    ],
+    "test": [
+     "Welchen Grad hat f(x) = 7x³ − x + 2?",
+     "Wie viele Nullstellen hat ein Polynom vom Grad 5 höchstens?",
+     "Wohin geht f(x) = x⁴ für x → −∞?",
+     "Wohin geht f(x) = −x³ für x → +∞?",
+     "Wie heißt der Koeffizient vor der höchsten Potenz?"
+    ],
+    "steps": [
+     "Ordne den Term nach fallenden Potenzen.",
+     "Bestimme den Grad n und den Leitkoeffizienten aₙ.",
+     "Gerader Grad: beide Enden gleich gerichtet; ungerader Grad: entgegengesetzt.",
+     "Das Vorzeichen von aₙ entscheidet, ob rechts nach oben oder unten."
+    ],
+    "answers": [
+     "3",
+     "fünf",
+     "gegen +∞",
+     "gegen −∞",
+     "Leitkoeffizient"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Symmetrie von Funktionsgraphen",
+    "theory": "Der Graph von f ist achsensymmetrisch zur y-Achse, wenn f(−x) = f(x) für alle x gilt, und punktsymmetrisch zum Ursprung, wenn f(−x) = −f(x) gilt. Bei ganzrationalen Funktionen: nur gerade Exponenten → achsensymmetrisch; nur ungerade Exponenten → punktsymmetrisch.",
+    "sample": "Untersuche f(x) = x³ − 4x und g(x) = x⁴ − x² + 3 auf Symmetrie.",
+    "worked": "f(−x) = −x³ + 4x = −(x³ − 4x) = −f(x): punktsymmetrisch zum Ursprung. g(−x) = x⁴ − x² + 3 = g(x): achsensymmetrisch zur y-Achse.",
+    "exercises": [
+     "Untersuche f(x) = 2x⁵ − x auf Symmetrie.",
+     "Untersuche f(x) = x³ + 1 auf Symmetrie.",
+     "Zeige rechnerisch, dass f(x) = cos x achsensymmetrisch ist.",
+     "Ergänze den Graphen einer punktsymmetrischen Funktion.",
+     "Welche Symmetrie hat f(x) = x² + x?"
+    ],
+    "test": [
+     "Welche Symmetrie hat f(x) = x⁶ − 2?",
+     "Welche Symmetrie hat f(x) = x³ + x?",
+     "Was gilt bei Achsensymmetrie zur y-Achse?",
+     "Hat f(x) = x² + x eine dieser Symmetrien?",
+     "Was gilt bei Punktsymmetrie zum Ursprung?"
+    ],
+    "steps": [
+     "Berechne f(−x), indem du −x einsetzt.",
+     "Vergleiche mit f(x) und mit −f(x).",
+     "Gleich f(x): achsensymmetrisch; gleich −f(x): punktsymmetrisch.",
+     "Bei Polynomen prüfe zusätzlich die Exponenten."
+    ],
+    "answers": [
+     "achsensymmetrisch zur y-Achse",
+     "punktsymmetrisch zum Ursprung",
+     "f(−x) = f(x)",
+     "Nein",
+     "f(−x) = −f(x)"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Nullstellen ganzrationaler Funktionen",
+    "theory": "Nullstellen bestimmt man je nach Form: Ausklammern (x³ − 4x = x(x² − 4)), Satz vom Nullprodukt, p-q-Formel, Substitution bei biquadratischen Gleichungen (x⁴ − 5x² + 4 = 0 mit z = x²) oder Polynomdivision nach einer geratenen Nullstelle. Mehrfache Nullstellen berührt der Graph nur (gerade Vielfachheit).",
+    "sample": "Bestimme die Nullstellen von f(x) = x⁴ − 5x² + 4.",
+    "worked": "Substitution z = x²: z² − 5z + 4 = 0, z = 1 oder z = 4. Rücksubstitution: x² = 1 → x = ±1; x² = 4 → x = ±2. Vier Nullstellen: −2, −1, 1, 2.",
+    "exercises": [
+     "Bestimme die Nullstellen von f(x) = x³ − 9x.",
+     "Bestimme die Nullstellen von f(x) = x⁴ − 13x² + 36.",
+     "Rate eine Nullstelle von f(x) = x³ − 6x² + 11x − 6 und führe eine Polynomdivision durch.",
+     "Bestimme die Nullstellen von f(x) = (x − 2)²(x + 1) und ihre Vielfachheit.",
+     "Gib eine Funktion vom Grad 3 mit den Nullstellen −1, 0 und 4 an."
+    ],
+    "test": [
+     "Welche Nullstellen hat f(x) = x(x − 3)?",
+     "Welche Nullstellen hat f(x) = x² − 16?",
+     "Welche Vielfachheit hat x = 2 bei (x − 2)²?",
+     "Welches Verfahren nutzt man bei x⁴ − 10x² + 9 = 0?",
+     "Welche Nullstellen hat f(x) = x³ − x?"
+    ],
+    "steps": [
+     "Klammere, wenn möglich, eine Potenz von x aus.",
+     "Nutze den Satz vom Nullprodukt.",
+     "Bei x⁴ und x² substituiere z = x².",
+     "Sonst rate eine Nullstelle und dividiere durch (x − x₀)."
+    ],
+    "answers": [
+     "x = 0 und x = 3",
+     "x = 4 und x = −4",
+     "zweifach",
+     "Substitution",
+     "x = −1, 0, 1"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Verschieben, Strecken und Spiegeln von Graphen",
+    "theory": "Aus dem Graphen von f entstehen neue Graphen: f(x) + d verschiebt um d nach oben; f(x − c) um c nach rechts; a · f(x) streckt in y-Richtung (a < 0 zusätzlich Spiegelung an der x-Achse); f(b · x) staucht in x-Richtung um den Faktor 1/b; f(−x) spiegelt an der y-Achse.",
+    "sample": "Wie entsteht g(x) = −2(x + 1)³ + 4 aus f(x) = x³?",
+    "worked": "Verschiebung um 1 nach links, Streckung um Faktor 2 in y-Richtung, Spiegelung an der x-Achse, Verschiebung um 4 nach oben. Der Wendepunkt wandert von (0 | 0) nach (−1 | 4).",
+    "exercises": [
+     "Beschreibe, wie g(x) = (x − 3)² − 2 aus x² entsteht.",
+     "Gib die Gleichung an: Sinuskurve um π/2 nach rechts und um 1 nach oben.",
+     "Skizziere g(x) = 0,5 · 2ˣ − 3 ausgehend von 2ˣ.",
+     "Wie entsteht g(x) = f(2x) aus f? Teste mit f(x) = sin x.",
+     "Spiegle f(x) = x³ − x² an der y-Achse."
+    ],
+    "test": [
+     "Wohin verschiebt f(x) + 5 den Graphen?",
+     "Wohin verschiebt f(x + 2) den Graphen?",
+     "Was bewirkt −f(x)?",
+     "Was bewirkt 3 · f(x)?",
+     "Was bewirkt f(−x)?"
+    ],
+    "steps": [
+     "Zerlege die neue Funktion in einzelne Veränderungen.",
+     "Arbeite zuerst innen (x-Richtung), dann außen (y-Richtung).",
+     "Verfolge einen markanten Punkt durch alle Schritte.",
+     "Skizziere den neuen Graphen und prüfe mit einem Wert."
+    ],
+    "answers": [
+     "um 5 nach oben",
+     "um 2 nach links",
+     "Spiegelung an der x-Achse",
+     "Streckung in y-Richtung um den Faktor 3",
+     "Spiegelung an der y-Achse"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Folgen und Grenzwerte",
+    "theory": "Eine Folge ordnet jeder natürlichen Zahl n eine Zahl aₙ zu, z. B. aₙ = 1/n: 1; 1/2; 1/3; ... Nähern sich die Glieder für n → ∞ beliebig genau einer Zahl g, heißt g Grenzwert: lim aₙ = g. Dieser propädeutische Grenzwertbegriff ist die Grundlage für den Übergang von der Sekante zur Tangente.",
+    "sample": "Untersuche aₙ = (2n + 1)/n für große n.",
+    "worked": "aₙ = 2 + 1/n. Für n = 10 ist aₙ = 2,1, für n = 1 000 ist aₙ = 2,001. Der Summand 1/n wird beliebig klein, also lim aₙ = 2.",
+    "exercises": [
+     "Berechne die ersten fünf Glieder von aₙ = (−1)ⁿ/n.",
+     "Bestimme den Grenzwert von aₙ = (3n − 2)/n.",
+     "Hat aₙ = n² einen Grenzwert? Begründe.",
+     "Ab welchem n gilt |1/n − 0| < 0,001?",
+     "Untersuche die Folge 0,9; 0,99; 0,999; ... auf einen Grenzwert."
+    ],
+    "test": [
+     "Welchen Grenzwert hat aₙ = 1/n?",
+     "Welchen Grenzwert hat aₙ = 5 + 1/n²?",
+     "Hat aₙ = (−1)ⁿ einen Grenzwert?",
+     "Wie lautet das dritte Glied von aₙ = 2n + 1?",
+     "Welchen Grenzwert hat aₙ = (n + 1)/n?"
+    ],
+    "steps": [
+     "Berechne einige Glieder für wachsende n.",
+     "Forme den Term um, z. B. durch Teilen durch n.",
+     "Prüfe, welche Teile gegen 0 gehen.",
+     "Gib den Grenzwert an oder begründe, dass es keinen gibt."
+    ],
+    "answers": [
+     "0",
+     "5",
+     "Nein",
+     "7",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Mittlere Änderungsrate und Sekantensteigung",
+    "theory": "Die mittlere Änderungsrate einer Funktion f im Intervall [a; b] ist der Differenzenquotient (f(b) − f(a)) : (b − a). Geometrisch ist das die Steigung der Sekante durch (a | f(a)) und (b | f(b)). Im Sachzusammenhang ist es z. B. eine Durchschnittsgeschwindigkeit.",
+    "sample": "Ein Auto legt in t Sekunden s(t) = 2t² Meter zurück. Durchschnittsgeschwindigkeit zwischen t = 1 und t = 4?",
+    "worked": "(s(4) − s(1)) : (4 − 1) = (32 − 2) : 3 = 10 m/s. Das ist die Steigung der Sekante durch (1 | 2) und (4 | 32).",
+    "exercises": [
+     "Berechne die mittlere Änderungsrate von f(x) = x³ in [0; 2].",
+     "Die Temperatur stieg von 8 °C um 7 Uhr auf 20 °C um 13 Uhr. Mittlere Änderungsrate?",
+     "Berechne die Sekantensteigung von f(x) = 1/x in [1; 4].",
+     "Deute eine negative mittlere Änderungsrate am Beispiel eines Wassertanks.",
+     "Bestimme die mittlere Änderungsrate von f(x) = x² in [2; 2 + h] allgemein."
+    ],
+    "test": [
+     "Wie lautet der Differenzenquotient in [a; b]?",
+     "Wie groß ist die mittlere Änderungsrate von f(x) = x² in [1; 3]?",
+     "Was ist die mittlere Änderungsrate geometrisch?",
+     "Wie groß ist die mittlere Änderungsrate von f(x) = 3x + 1 in jedem Intervall?",
+     "Wie groß ist die Durchschnittsgeschwindigkeit bei 150 km in 2 h?"
+    ],
+    "steps": [
+     "Berechne die Funktionswerte an den Intervallgrenzen.",
+     "Bilde die Differenz der Funktionswerte.",
+     "Teile durch die Intervallbreite.",
+     "Deute das Ergebnis mit Einheit im Sachzusammenhang."
+    ],
+    "answers": [
+     "(f(b) − f(a)) : (b − a)",
+     "4",
+     "die Steigung der Sekante",
+     "3",
+     "75 km/h"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Momentane Änderungsrate und Tangentensteigung",
+    "theory": "Lässt man das Intervall immer kleiner werden (h → 0), nähert sich der Differenzenquotient (f(x₀ + h) − f(x₀)) : h einem Grenzwert, der momentanen (lokalen) Änderungsrate. Geometrisch ist das die Steigung der Tangente an der Stelle x₀; man nennt sie Ableitung f′(x₀).",
+    "sample": "Bestimme f′(3) für f(x) = x² mit der h-Methode.",
+    "worked": "(f(3 + h) − f(3)) : h = (9 + 6h + h² − 9) : h = 6 + h. Für h → 0 ergibt sich f′(3) = 6. Die Tangente bei x = 3 hat die Steigung 6.",
+    "exercises": [
+     "Bestimme f′(1) für f(x) = x² mit der h-Methode.",
+     "Bestimme f′(2) für f(x) = x³ mit der h-Methode.",
+     "Nähere f′(1) für f(x) = 2ˣ mit h = 0,1; 0,01; 0,001 numerisch an.",
+     "Erkläre den Unterschied zwischen Durchschnitts- und Momentangeschwindigkeit.",
+     "Bestimme f′(x₀) für f(x) = x² allgemein."
+    ],
+    "test": [
+     "Wie nennt man die momentane Änderungsrate an einer Stelle?",
+     "Was ist die Ableitung geometrisch?",
+     "Wie groß ist f′(3) für f(x) = x²?",
+     "Wogegen lässt man h bei der h-Methode laufen?",
+     "Wie groß ist die Ableitung von f(x) = 5x an jeder Stelle?"
+    ],
+    "steps": [
+     "Stelle den Differenzenquotienten mit x₀ und x₀ + h auf.",
+     "Multipliziere aus und vereinfache.",
+     "Kürze h, wo möglich.",
+     "Lass h gegen 0 gehen und lies den Grenzwert ab."
+    ],
+    "answers": [
+     "Ableitung",
+     "die Steigung der Tangente",
+     "6",
+     "gegen 0",
+     "5"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Ableitungsfunktion und grafisches Ableiten",
+    "theory": "Ordnet man jeder Stelle x die Ableitung f′(x) zu, erhält man die Ableitungsfunktion f′. Grafisch: Wo f steigt, ist f′ > 0; wo f fällt, ist f′ < 0; an waagerechten Tangenten (Hoch- und Tiefpunkte) ist f′ = 0. Je steiler f, desto größer |f′|.",
+    "sample": "f hat einen Tiefpunkt bei x = −1 und einen Hochpunkt bei x = 2, dazwischen steigt f.",
+    "worked": "f′ hat Nullstellen bei −1 und 2. Zwischen −1 und 2 ist f′ positiv, außerhalb negativ. Am steilsten Punkt von f (Wendepunkt) hat f′ ihren Hochpunkt.",
+    "exercises": [
+     "Skizziere zum Graphen einer Parabel mit Scheitel (1 | 2), nach oben geöffnet, den Graphen von f′.",
+     "Skizziere f′ zu f(x) = sin x und vergleiche mit cos x.",
+     "Zu einem gegebenen f′-Graphen: Wo hat f Extrempunkte?",
+     "Kann f′ positiv sein, während f negativ ist? Gib ein Beispiel.",
+     "Ordne drei Graphen ihren Ableitungsgraphen zu."
+    ],
+    "test": [
+     "Welches Vorzeichen hat f′, wo f steigt?",
+     "Welchen Wert hat f′ an einem Hochpunkt?",
+     "Was gilt für f′, wo f fällt?",
+     "Welche Ableitung hat eine konstante Funktion?",
+     "Welcher Graph entsteht als Ableitung einer nach oben geöffneten Parabel?"
+    ],
+    "steps": [
+     "Markiere Stellen mit waagerechter Tangente: dort ist f′ = 0.",
+     "Markiere Bereiche, in denen f steigt (f′ > 0) oder fällt (f′ < 0).",
+     "Schätze Steigungen an einigen Stellen ab.",
+     "Verbinde die Punkte zu einem plausiblen Graphen von f′."
+    ],
+    "answers": [
+     "positiv",
+     "0",
+     "f′ < 0",
+     "f′(x) = 0",
+     "eine steigende Gerade"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Potenz-, Faktor- und Summenregel",
+    "theory": "Ableitungsregeln: Potenzregel (xⁿ)′ = n · xⁿ⁻¹; Faktorregel (c · f)′ = c · f′; Summenregel (f + g)′ = f′ + g′; Konstante: (c)′ = 0. Damit leitet man jedes Polynom ab. Die Potenzregel gilt auch für negative und gebrochene Exponenten: (1/x)′ = −1/x², (√x)′ = 1/(2√x).",
+    "sample": "Leite f(x) = 4x³ − 5x² + 7x − 2 ab.",
+    "worked": "f′(x) = 4 · 3x² − 5 · 2x + 7 − 0 = 12x² − 10x + 7. Jeder Summand wird einzeln abgeleitet, die Konstante fällt weg.",
+    "exercises": [
+     "Leite ab: f(x) = x⁵ − 3x⁴ + 2.",
+     "Leite ab: f(x) = 0,5x⁴ + 2/3 x³ − x.",
+     "Leite ab: f(x) = 3/x.",
+     "Leite ab: f(x) = √x + x².",
+     "Bestimme die Stellen, an denen f(x) = x³ − 12x die Steigung 0 hat."
+    ],
+    "test": [
+     "Was ist die Ableitung von x⁷?",
+     "Was ist die Ableitung von 5x²?",
+     "Was ist die Ableitung von 9?",
+     "Was ist die Ableitung von 1/x?",
+     "Was ist die Ableitung von 2x³ + x?"
+    ],
+    "steps": [
+     "Zerlege die Funktion in Summanden.",
+     "Wende auf jede Potenz die Potenzregel an.",
+     "Behalte konstante Faktoren bei.",
+     "Konstante Summanden fallen weg; fasse zusammen."
+    ],
+    "answers": [
+     "7x⁶",
+     "10x",
+     "0",
+     "−1/x²",
+     "6x² + 1"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Tangenten und Normalen",
+    "theory": "Die Tangente an den Graphen von f im Punkt P(x₀ | f(x₀)) hat die Steigung m = f′(x₀) und die Gleichung t(x) = f′(x₀)(x − x₀) + f(x₀). Die Normale steht senkrecht auf der Tangente; ihre Steigung ist −1/f′(x₀).",
+    "sample": "Bestimme die Tangente an f(x) = x² − 2x bei x₀ = 3.",
+    "worked": "f(3) = 3, f′(x) = 2x − 2, f′(3) = 4. t(x) = 4(x − 3) + 3 = 4x − 9. Die Normale hat die Steigung −1/4: n(x) = −0,25(x − 3) + 3.",
+    "exercises": [
+     "Bestimme die Tangente an f(x) = x³ bei x₀ = 1.",
+     "Bestimme die Normale an f(x) = x² bei x₀ = 2.",
+     "An welcher Stelle hat f(x) = x² − 4x eine waagerechte Tangente?",
+     "Bestimme die Tangenten an f(x) = x² mit Steigung 6.",
+     "Wo schneidet die Tangente aus dem Beispiel die x-Achse?"
+    ],
+    "test": [
+     "Welche Steigung hat die Tangente an f(x) = x² bei x₀ = 5?",
+     "Wie lautet die Tangentengleichung allgemein?",
+     "Welche Steigung hat die Normale, wenn die Tangente die Steigung 2 hat?",
+     "Welche Steigung hat eine waagerechte Tangente?",
+     "Wie lautet die Tangente an f(x) = x² im Ursprung?"
+    ],
+    "steps": [
+     "Berechne f(x₀), um den Berührpunkt zu erhalten.",
+     "Berechne f′(x₀) als Steigung.",
+     "Setze in t(x) = f′(x₀)(x − x₀) + f(x₀) ein.",
+     "Für die Normale nimm die Steigung −1/f′(x₀)."
+    ],
+    "answers": [
+     "10",
+     "t(x) = f′(x₀)(x − x₀) + f(x₀)",
+     "−1/2",
+     "0",
+     "t(x) = 0"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Monotonie",
+    "theory": "Ist f′(x) > 0 auf einem Intervall, ist f dort streng monoton steigend; ist f′(x) < 0, streng monoton fallend. Die Monotonieintervalle findet man über die Nullstellen von f′ und eine Vorzeichentabelle.",
+    "sample": "Untersuche f(x) = x³ − 3x auf Monotonie.",
+    "worked": "f′(x) = 3x² − 3 = 3(x − 1)(x + 1). Nullstellen −1 und 1. f′ > 0 für x < −1 und x > 1 (steigend), f′ < 0 für −1 < x < 1 (fallend).",
+    "exercises": [
+     "Untersuche f(x) = x² − 6x + 2 auf Monotonie.",
+     "Untersuche f(x) = −x³ + 12x auf Monotonie.",
+     "Zeige, dass f(x) = x³ + x überall streng monoton steigt.",
+     "Gib eine Funktion an, die auf (−∞; 2] fällt und auf [2; ∞) steigt.",
+     "Deute Monotonie im Sachzusammenhang: Füllstand eines Stausees."
+    ],
+    "test": [
+     "Was folgt aus f′(x) > 0 auf einem Intervall?",
+     "Wo ist f(x) = x² streng monoton fallend?",
+     "Wo wechselt die Monotonie von f(x) = x³ − 3x?",
+     "Ist f(x) = 2x + 5 monoton steigend?",
+     "Welche Werte hat f′ auf einem Fallintervall?"
+    ],
+    "steps": [
+     "Berechne die erste Ableitung f′(x).",
+     "Bestimme die Nullstellen von f′.",
+     "Lege eine Vorzeichentabelle von f′ an.",
+     "Lies steigende und fallende Intervalle ab."
+    ],
+    "answers": [
+     "f ist dort streng monoton steigend.",
+     "für x ≤ 0",
+     "bei x = −1 und x = 1",
+     "Ja",
+     "negative Werte"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Extrempunkte",
+    "theory": "Notwendige Bedingung für ein lokales Extremum an der Stelle x₀: f′(x₀) = 0. Hinreichend ist ein Vorzeichenwechsel von f′ (von + nach −: Hochpunkt; von − nach +: Tiefpunkt) oder f″(x₀) ≠ 0 (f″ < 0: Hochpunkt; f″ > 0: Tiefpunkt).",
+    "sample": "Bestimme die Extrempunkte von f(x) = x³ − 6x² + 9x.",
+    "worked": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). f″(x) = 6x − 12. f″(1) = −6 < 0: Hochpunkt H(1 | 4). f″(3) = 6 > 0: Tiefpunkt T(3 | 0).",
+    "exercises": [
+     "Bestimme die Extrempunkte von f(x) = x² − 4x + 1.",
+     "Bestimme die Extrempunkte von f(x) = −x³ + 3x² .",
+     "Bestimme die Extrempunkte von f(x) = x⁴ − 2x².",
+     "Zeige, dass f(x) = x³ bei x = 0 kein Extremum hat, obwohl f′(0) = 0.",
+     "Bestimme a so, dass f(x) = x² + ax bei x = 2 ein Extremum hat."
+    ],
+    "test": [
+     "Was ist die notwendige Bedingung für ein Extremum?",
+     "Welche Art Extremum liegt bei f′(x₀) = 0 und f″(x₀) < 0 vor?",
+     "Hat f(x) = x³ ein Extremum bei x = 0?",
+     "Wo liegt der Tiefpunkt von f(x) = x² − 2x?",
+     "Welche Art Extremum liegt bei einem Vorzeichenwechsel von − nach + vor?"
+    ],
+    "steps": [
+     "Berechne die Ableitungen f′ und f″.",
+     "Löse die Gleichung f′(x) = 0.",
+     "Prüfe mit f″ oder Vorzeichenwechsel, ob Hoch- oder Tiefpunkt vorliegt.",
+     "Berechne die y-Koordinaten durch Einsetzen in f."
+    ],
+    "answers": [
+     "f′(x₀) = 0",
+     "ein Hochpunkt",
+     "Nein",
+     "T(1 | −1)",
+     "ein Tiefpunkt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Krümmung und Wendepunkte",
+    "theory": "Die zweite Ableitung f″ beschreibt die Krümmung: f″ > 0 linksgekrümmt (wie eine nach oben offene Schale), f″ < 0 rechtsgekrümmt. An einem Wendepunkt wechselt die Krümmung: notwendig f″(x₀) = 0, hinreichend zusätzlich f‴(x₀) ≠ 0. Die Tangente im Wendepunkt heißt Wendetangente.",
+    "sample": "Bestimme den Wendepunkt von f(x) = x³ − 6x² + 9x.",
+    "worked": "f″(x) = 6x − 12 = 0 ergibt x = 2. f‴(x) = 6 ≠ 0, also Wendepunkt W(2 | 2). Steigung dort f′(2) = −3; Wendetangente t(x) = −3x + 8.",
+    "exercises": [
+     "Bestimme die Wendepunkte von f(x) = x⁴ − 6x².",
+     "Untersuche f(x) = x³ + 3x² auf Krümmungsverhalten.",
+     "Bestimme die Wendetangente von f(x) = x³ − 3x bei x = 0.",
+     "Zeige, dass jede Polynomfunktion dritten Grades genau einen Wendepunkt hat.",
+     "Deute einen Wendepunkt bei einer Kurve von Neuinfektionen."
+    ],
+    "test": [
+     "Was beschreibt die zweite Ableitung?",
+     "Was gilt bei Linkskrümmung?",
+     "Was ist die notwendige Bedingung für einen Wendepunkt?",
+     "Wo liegt der Wendepunkt von f(x) = x³ (x-Wert)?",
+     "Wie heißt die Tangente im Wendepunkt?"
+    ],
+    "steps": [
+     "Berechne die Ableitungen f″ und f‴.",
+     "Löse die Gleichung f″(x) = 0.",
+     "Prüfe f‴(x₀) ≠ 0 oder einen Vorzeichenwechsel von f″.",
+     "Berechne den Funktionswert und gegebenenfalls die Wendetangente."
+    ],
+    "answers": [
+     "die Krümmung",
+     "f″ > 0",
+     "f″(x₀) = 0",
+     "x = 0",
+     "Wendetangente"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Kurvendiskussion",
+    "theory": "Bei einer vollständigen Funktionsuntersuchung (Kurvendiskussion) bestimmt man: Definitionsmenge, Symmetrie, Verhalten im Unendlichen, Achsenschnittpunkte, Extrem- und Wendepunkte, Monotonie und Krümmung. Daraus zeichnet man den Graphen.",
+    "sample": "Untersuche f(x) = 1/4 x⁴ − 2x².",
+    "worked": "Achsensymmetrisch. Nullstellen: x²(1/4 x² − 2) = 0 → x = 0, ±√8. f′ = x³ − 4x → Extremstellen 0, ±2: H(0 | 0), T(±2 | −4). f″ = 3x² − 4 → Wendestellen ±√(4/3) ≈ ±1,15.",
+    "exercises": [
+     "Führe eine Kurvendiskussion für f(x) = x³ − 3x² durch.",
+     "Führe eine Kurvendiskussion für f(x) = −x⁴ + 2x² durch.",
+     "Zeichne den Graphen aus dem Beispiel mit allen besonderen Punkten.",
+     "Prüfe deine Ergebnisse mit einem Funktionsplotter.",
+     "Erstelle eine Checkliste für Kurvendiskussionen."
+    ],
+    "test": [
+     "Welche Symmetrie hat f(x) = 1/4 x⁴ − 2x²?",
+     "Welche y-Koordinate haben die Tiefpunkte im Beispiel?",
+     "Wie viele Nullstellen hat f im Beispiel?",
+     "Welche Ableitung braucht man für Wendepunkte?",
+     "Wohin geht f im Beispiel für x → ∞?"
+    ],
+    "steps": [
+     "Bestimme D, Symmetrie und Verhalten im Unendlichen.",
+     "Berechne Nullstellen und y-Achsenabschnitt.",
+     "Bestimme Extrem- und Wendepunkte mit f′ und f″.",
+     "Fasse alles zusammen und zeichne den Graphen."
+    ],
+    "answers": [
+     "achsensymmetrisch zur y-Achse",
+     "−4",
+     "drei",
+     "die zweite Ableitung",
+     "gegen +∞"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Extremwertprobleme",
+    "theory": "Bei Extremwertproblemen (Optimierung) soll eine Größe möglichst groß oder klein werden. Vorgehen: Zielfunktion aufstellen, mit einer Nebenbedingung auf eine Variable reduzieren, Definitionsbereich festlegen, Extremum mit der Ableitung bestimmen, Randwerte prüfen.",
+    "sample": "Aus einem 30 cm · 30 cm großen Karton soll durch Ausschneiden von Quadraten (Seite x) an den Ecken eine offene Schachtel mit maximalem Volumen entstehen.",
+    "worked": "V(x) = x(30 − 2x)², D = (0; 15). V′(x) = (30 − 2x)² − 4x(30 − 2x) = (30 − 2x)(30 − 6x) = 0 → x = 5. V(5) = 5 · 400 = 2 000 cm³ ist das Maximum.",
+    "exercises": [
+     "Ein Rechteck mit Umfang 40 cm soll maximalen Flächeninhalt haben.",
+     "Eine zylindrische Dose soll 1 l fassen und möglichst wenig Blech verbrauchen.",
+     "Einem gleichschenkligen Dreieck soll ein Rechteck mit maximaler Fläche einbeschrieben werden.",
+     "Ein Bauer zäunt mit 100 m Zaun ein rechteckiges Feld an einem Fluss ein. Größte Fläche?",
+     "Bestimme den Punkt auf y = x², der (0 | 2) am nächsten liegt."
+    ],
+    "test": [
+     "Wie heißt die Funktion, die optimiert werden soll?",
+     "Wozu dient die Nebenbedingung?",
+     "Welches x liefert im Beispiel das maximale Volumen?",
+     "Welche Seitenlänge hat das größte Rechteck mit Umfang 20 cm?",
+     "Warum muss man auch die Ränder des Definitionsbereichs prüfen?"
+    ],
+    "steps": [
+     "Stelle die Zielfunktion für die zu optimierende Größe auf.",
+     "Drücke mit der Nebenbedingung alles durch eine Variable aus.",
+     "Lege den sinnvollen Definitionsbereich fest.",
+     "Bestimme das Extremum mit f′ und prüfe Randwerte."
+    ],
+    "answers": [
+     "Zielfunktion",
+     "um die Zielfunktion auf eine Variable zu reduzieren",
+     "x = 5",
+     "5 cm",
+     "weil das Extremum auch am Rand liegen kann"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Änderungsraten im Sachzusammenhang",
+    "theory": "Die Ableitung beschreibt im Sachzusammenhang eine momentane Änderungsrate: Geschwindigkeit als Ableitung des Weges, Beschleunigung als Ableitung der Geschwindigkeit, Zuflussrate als Ableitung des Volumens, Grenzkosten als Ableitung der Kosten. Einheiten: Einheit von f pro Einheit von x.",
+    "sample": "Die Wassermenge in einem Becken ist V(t) = −t³ + 6t² + 100 (Liter, t in min, 0 ≤ t ≤ 6).",
+    "worked": "Zuflussrate V′(t) = −3t² + 12t. Bei t = 1: 9 l/min. Maximal ist die Zuflussrate, wo V″(t) = −6t + 12 = 0, also bei t = 2 mit V′(2) = 12 l/min.",
+    "exercises": [
+     "Ein Körper bewegt sich nach s(t) = t³ − 3t (m, s). Geschwindigkeit und Beschleunigung bei t = 2?",
+     "Die Kosten sind K(x) = 0,01x³ − x² + 50x + 200. Grenzkosten bei x = 30?",
+     "Wann ist im Beispiel die Wassermenge maximal?",
+     "Deute f′(5) = −2 für die Höhe einer Kerze in cm, t in h.",
+     "Bestimme, wann die Zuflussrate im Beispiel null ist."
+    ],
+    "test": [
+     "Was ist die Ableitung des Weges nach der Zeit?",
+     "Was ist die Ableitung der Geschwindigkeit nach der Zeit?",
+     "Welche Einheit hat V′(t), wenn V in Litern und t in Minuten gemessen wird?",
+     "Wie groß ist die Zuflussrate im Beispiel bei t = 1?",
+     "Was bedeutet eine negative Änderungsrate?"
+    ],
+    "steps": [
+     "Kläre, welche Größe f beschreibt und wovon sie abhängt.",
+     "Berechne die Ableitung als Änderungsrate.",
+     "Setze den gefragten Zeitpunkt ein.",
+     "Deute das Ergebnis mit Einheit im Sachzusammenhang."
+    ],
+    "answers": [
+     "die Geschwindigkeit",
+     "die Beschleunigung",
+     "Liter pro Minute",
+     "9 l/min",
+     "Die Größe nimmt ab."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Die Eulersche Zahl e und die natürliche Exponentialfunktion",
+    "theory": "Unter allen Exponentialfunktionen bˣ gibt es genau eine, deren Ableitung mit ihr selbst übereinstimmt: f(x) = eˣ mit der Eulerschen Zahl e ≈ 2,71828. Es gilt (eˣ)′ = eˣ. Ihr Graph verläuft durch (0 | 1) und hat dort die Steigung 1.",
+    "sample": "Bestimme die Tangente an f(x) = eˣ bei x = 0.",
+    "worked": "Berührpunkt: f(0) = e⁰ = 1. Steigung: f′(0) = e⁰ = 1, weil eˣ seine eigene Ableitung ist. Tangente t(x) = 1 · (x − 0) + 1 = x + 1.",
+    "exercises": [
+     "Berechne e¹, e² und e⁻¹ auf drei Stellen.",
+     "Bestimme die Tangente an f(x) = eˣ bei x = 1.",
+     "Nähere e mit (1 + 1/n)ⁿ für n = 10, 100, 1 000 an.",
+     "Zeichne eˣ und e⁻ˣ in ein Koordinatensystem.",
+     "Begründe, warum eˣ keine Nullstelle hat."
+    ],
+    "test": [
+     "Was ist die Ableitung von eˣ?",
+     "Wie groß ist e ungefähr?",
+     "Welchen Wert hat e⁰?",
+     "Welche Steigung hat eˣ bei x = 0?",
+     "Hat eˣ eine Nullstelle?"
+    ],
+    "steps": [
+     "Merke: Die Ableitung von eˣ ist wieder eˣ.",
+     "Berechne Funktionswerte mit der e-Taste.",
+     "Bestimme Steigungen durch Einsetzen in f′.",
+     "Nutze die Tangentengleichung wie gewohnt."
+    ],
+    "answers": [
+     "eˣ",
+     "2,718",
+     "1",
+     "1",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Natürlicher Logarithmus und Exponentialgleichungen",
+    "theory": "Der natürliche Logarithmus ln ist die Umkehrfunktion von eˣ: ln(eˣ) = x und e^(ln x) = x (x > 0). Exponentialgleichungen löst man durch Logarithmieren: eˣ = 5 → x = ln 5. Jede Exponentialfunktion lässt sich als bˣ = e^(x · ln b) schreiben. Es gilt ln(ab) = ln a + ln b und ln(aʳ) = r · ln a.",
+    "sample": "Löse 3 · e^(2x) = 12.",
+    "worked": "Zuerst durch 3 teilen: e^(2x) = 4. Dann auf beiden Seiten ln anwenden: 2x = ln 4. Also x = ln 4 : 2 = ln 2 ≈ 0,693.",
+    "exercises": [
+     "Löse eˣ = 20.",
+     "Löse 5 · e^(−0,2x) = 1.",
+     "Schreibe 2ˣ in der Form e^(kx).",
+     "Vereinfache ln(e³) und e^(ln 7).",
+     "Nach welcher Zeit hat sich N(t) = 100 · e^(0,05t) verdoppelt?"
+    ],
+    "test": [
+     "Was ist ln(e)?",
+     "Was ist ln(1)?",
+     "Welche Lösung hat eˣ = e⁴?",
+     "Wie lautet 2ˣ mit Basis e?",
+     "Was ist ln(e⁵)?"
+    ],
+    "steps": [
+     "Isoliere die Potenz mit e auf einer Seite.",
+     "Wende auf beiden Seiten den ln an.",
+     "Löse die entstandene lineare Gleichung.",
+     "Prüfe die Lösung durch Einsetzen."
+    ],
+    "answers": [
+     "1",
+     "0",
+     "x = 4",
+     "e^(x · ln 2)",
+     "5"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Ableitung von Exponentialfunktionen und Kettenregel",
+    "theory": "Für verkettete Funktionen gilt die Kettenregel: (f(g(x)))′ = f′(g(x)) · g′(x) („äußere mal innere Ableitung“). Damit: (e^(kx))′ = k · e^(kx) und (bˣ)′ = ln b · bˣ. Diese Regel ist zentral für Wachstums- und Zerfallsmodelle.",
+    "sample": "Leite f(x) = 4e^(−0,5x) + x² ab.",
+    "worked": "Innere Ableitung von −0,5x ist −0,5. f′(x) = 4 · (−0,5) · e^(−0,5x) + 2x = −2e^(−0,5x) + 2x.",
+    "exercises": [
+     "Leite ab: f(x) = e^(3x).",
+     "Leite ab: f(x) = 5e^(−x) + 2.",
+     "Leite ab: f(x) = 2ˣ.",
+     "Leite ab: f(x) = e^(x²).",
+     "Bestimme die Steigung von f(x) = e^(2x) bei x = 0."
+    ],
+    "test": [
+     "Was ist die Ableitung von e^(2x)?",
+     "Was ist die Ableitung von e^(−x)?",
+     "Wie lautet die Kettenregel in Kurzform?",
+     "Was ist die Ableitung von 3eˣ?",
+     "Was ist die Ableitung von e^(5x) bei x = 0?"
+    ],
+    "steps": [
+     "Erkenne innere und äußere Funktion.",
+     "Leite die äußere Funktion ab und lass die innere stehen.",
+     "Multipliziere mit der Ableitung der inneren Funktion.",
+     "Fasse zusammen und vereinfache."
+    ],
+    "answers": [
+     "2e^(2x)",
+     "−e^(−x)",
+     "äußere Ableitung mal innere Ableitung",
+     "3eˣ",
+     "5"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Exponentielles Wachstum und Zerfall modellieren",
+    "theory": "Exponentielle Prozesse beschreibt man mit f(t) = f(0) · e^(kt). Für k > 0 Wachstum, für k < 0 Zerfall. Die Änderungsrate ist proportional zum Bestand: f′(t) = k · f(t). Verdopplungszeit T₂ = ln 2 : k, Halbwertszeit T½ = ln 2 : |k|.",
+    "sample": "Ein Medikament wird im Körper so abgebaut: c(t) = 20 · e^(−0,2t) (mg/l, t in h).",
+    "worked": "Halbwertszeit = ln 2 : 0,2 ≈ 3,5 h. Nach 6 h: c(6) = 20 · e^(−1,2) ≈ 6,0 mg/l. Abbaurate bei t = 0: c′(0) = −0,2 · 20 = −4 mg/l pro Stunde.",
+    "exercises": [
+     "Eine Bakterienkultur wächst nach N(t) = 500 · e^(0,3t). Verdopplungszeit?",
+     "C-14 hat die Halbwertszeit 5 730 Jahre. Bestimme k.",
+     "Bestimme k, wenn sich ein Bestand in 10 Tagen verdreifacht.",
+     "Wie viel Prozent eines Stoffes mit k = −0,1 sind nach 5 Zeiteinheiten noch da?",
+     "Diskutiere, warum unbegrenztes exponentielles Wachstum in der Natur nicht möglich ist."
+    ],
+    "test": [
+     "Wie lautet die Formel für die Halbwertszeit?",
+     "Was bedeutet k < 0?",
+     "Wie groß ist c(0) im Beispiel?",
+     "Wie groß ist die Verdopplungszeit bei k = ln 2?",
+     "Wozu ist die Änderungsrate beim exponentiellen Wachstum proportional?"
+    ],
+    "steps": [
+     "Lies den Anfangswert f(0) ab.",
+     "Bestimme k aus einer weiteren Information mit dem Logarithmus.",
+     "Stelle f(t) = f(0) · e^(kt) auf.",
+     "Berechne gesuchte Werte, Raten oder Zeiten."
+    ],
+    "answers": [
+     "T½ = ln 2 : |k|",
+     "exponentieller Zerfall",
+     "20 mg/l",
+     "1",
+     "zum Bestand"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Sinus- und Kosinusfunktion im Bogenmaß",
+    "theory": "Im Bogenmaß gilt 2π ≙ 360°. Die Funktionen sin x und cos x sind 2π-periodisch und haben Werte zwischen −1 und 1. sin x hat Nullstellen bei kπ, cos x bei π/2 + kπ. Es gilt cos x = sin(x + π/2).",
+    "sample": "Bestimme alle Lösungen von sin x = 0,5 im Intervall [0; 2π].",
+    "worked": "Eine Lösung ist x₁ = π/6 (30°). Wegen sin(π − x) = sin x ist auch x₂ = π − π/6 = 5π/6 eine Lösung.",
+    "exercises": [
+     "Bestimme alle Nullstellen von f(x) = sin x in [−2π; 2π].",
+     "Löse cos x = −1 in [0; 2π].",
+     "Löse sin x = −√2/2 in [0; 2π].",
+     "Zeige am Einheitskreis, dass sin² x + cos² x = 1 gilt.",
+     "Zeichne sin x und cos x in [0; 2π] in ein Koordinatensystem."
+    ],
+    "test": [
+     "Wie groß ist die Periode von cos x?",
+     "Wo liegen die Nullstellen von sin x in [0; 2π]?",
+     "Welchen Wert hat cos π?",
+     "Welche Lösungen hat sin x = 1 in [0; 2π]?",
+     "Welchen Wert hat sin(π/2)?"
+    ],
+    "steps": [
+     "Bestimme eine Lösung mit dem Taschenrechner (RAD-Modus).",
+     "Nutze Symmetrien am Einheitskreis für weitere Lösungen.",
+     "Addiere Vielfache der Periode 2π.",
+     "Wähle nur Lösungen im verlangten Intervall aus."
+    ],
+    "answers": [
+     "2π",
+     "0, π und 2π",
+     "−1",
+     "x = π/2",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Allgemeine Sinusfunktion",
+    "theory": "Die Funktion f(x) = a · sin(b(x − c)) + d hat die Amplitude |a|, die Periode p = 2π/|b|, ist um c nach rechts und um d nach oben verschoben. Die Mittellinie ist y = d, Maximum d + |a|, Minimum d − |a|.",
+    "sample": "Bestimme Amplitude, Periode und Verschiebungen von f(x) = 2 sin(π/4 · (x − 1)) + 3.",
+    "worked": "Amplitude 2, Periode 2π : (π/4) = 8, Verschiebung 1 nach rechts und 3 nach oben. Werte zwischen 1 und 5.",
+    "exercises": [
+     "Bestimme Amplitude und Periode von f(x) = −3 sin(2x).",
+     "Stelle eine Sinusfunktion mit Amplitude 4, Periode 12 und Mittellinie y = 10 auf.",
+     "Skizziere f(x) = sin(x − π/3) + 1.",
+     "Bestimme aus einem Graphen die Parameter a, b, c, d.",
+     "Ein Federpendel schwingt mit 5 cm Amplitude und 2 s Periode. Funktion?"
+    ],
+    "test": [
+     "Wie groß ist die Amplitude von 5 sin x?",
+     "Wie groß ist die Periode von sin(4x)?",
+     "Welche Mittellinie hat 2 sin x − 1?",
+     "Was ist das Maximum von 3 sin x + 2?",
+     "Welche Periode hat sin(πx)?"
+    ],
+    "steps": [
+     "Lies |a| als Amplitude ab.",
+     "Berechne die Periode p = 2π/|b|.",
+     "Bestimme c (rechts/links) und d (oben/unten).",
+     "Zeichne Mittellinie, Hoch- und Tiefpunkte und verbinde."
+    ],
+    "answers": [
+     "5",
+     "π/2",
+     "y = −1",
+     "5",
+     "2"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Ableitung trigonometrischer Funktionen",
+    "theory": "Es gilt (sin x)′ = cos x und (cos x)′ = −sin x. Mit der Kettenregel: (sin(bx))′ = b · cos(bx). Die Ableitung der allgemeinen Sinusfunktion beschreibt z. B. die Geschwindigkeit einer Schwingung.",
+    "sample": "Bestimme die Steigung von f(x) = 2 sin(3x) bei x = 0.",
+    "worked": "f′(x) = 2 · 3 · cos(3x) = 6 cos(3x). f′(0) = 6 · cos 0 = 6. Der Graph steigt bei x = 0 mit Steigung 6.",
+    "exercises": [
+     "Leite ab: f(x) = sin x + cos x.",
+     "Leite ab: f(x) = 4 cos(2x).",
+     "Bestimme die Hochpunkte von f(x) = sin x in [0; 2π] mit der Ableitung.",
+     "Bestimme die Tangente an f(x) = sin x bei x = π.",
+     "Leite ab: f(x) = sin(x²)."
+    ],
+    "test": [
+     "Was ist die Ableitung von sin x?",
+     "Was ist die Ableitung von cos x?",
+     "Was ist die Ableitung von sin(2x)?",
+     "Welche Steigung hat sin x bei x = 0?",
+     "Was ist die Ableitung von −cos x?"
+    ],
+    "steps": [
+     "Erinnere dich an (sin x)′ = cos x und (cos x)′ = −sin x.",
+     "Bei sin(bx) oder cos(bx) multipliziere mit b (Kettenregel).",
+     "Behalte konstante Faktoren bei.",
+     "Setze Stellen ein, um Steigungen zu berechnen."
+    ],
+    "answers": [
+     "cos x",
+     "−sin x",
+     "2 cos(2x)",
+     "1",
+     "sin x"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l25": {
+   "de": {
+    "title": "Periodische Vorgänge modellieren",
+    "theory": "Gezeiten, Tageslängen, Temperaturen im Jahresverlauf oder Schwingungen lassen sich mit Sinusfunktionen modellieren. Aus Messdaten bestimmt man Maximum, Minimum und Periode: d = (max + min)/2, a = (max − min)/2, b = 2π/p, c aus dem Zeitpunkt, an dem die Mittellinie steigend erreicht wird.",
+    "sample": "Hochwasser in einem Hafen: 5,2 m um 3 Uhr, Niedrigwasser 1,2 m um 9:12 Uhr.",
+    "worked": "d = 3,2 m, a = 2 m. Halbe Periode 6,2 h, also p = 12,4 h, b = 2π/12,4 ≈ 0,507. Mittellinie steigend 3,1 h vor Hochwasser, also c ≈ −0,1: h(t) ≈ 2 sin(0,507(t + 0,1)) + 3,2.",
+    "exercises": [
+     "Die Tageslänge in Frankfurt schwankt zwischen etwa 8 h und 16,4 h. Stelle ein Modell auf (Periode 365 Tage).",
+     "Bestimme mit dem Gezeitenmodell, wann der Wasserstand 4 m beträgt.",
+     "Wann steigt das Wasser im Beispiel am schnellsten?",
+     "Vergleiche dein Modell mit echten Daten und bewerte es.",
+     "Ein Riesenrad: Durchmesser 60 m, Nabe in 35 m Höhe, Umlauf 10 min. Modell?"
+    ],
+    "test": [
+     "Wie berechnet man d aus Maximum und Minimum?",
+     "Wie berechnet man a aus Maximum und Minimum?",
+     "Welche Periode haben die Gezeiten im Beispiel?",
+     "Wie groß ist b bei einer Periode von 24 h?",
+     "Wann ist die Änderungsrate einer Sinusschwingung am größten?"
+    ],
+    "steps": [
+     "Lies Maximum, Minimum und Zeitpunkte aus den Daten ab.",
+     "Berechne Mittellinie d und Amplitude a.",
+     "Bestimme die Periode und b = 2π/p.",
+     "Bestimme c und prüfe das Modell an den Daten."
+    ],
+    "answers": [
+     "d = (max + min) : 2",
+     "a = (max − min) : 2",
+     "12,4 h",
+     "π/12",
+     "beim Durchgang durch die Mittellinie"
+    ]
+   }
+  }
+ }
+}
