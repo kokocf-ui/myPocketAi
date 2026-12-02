@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "",
+ "source": "https://www.education.gouv.fr/les-programmes-du-college-470408",
+ "sourceTitle": "Ministère de l’Éducation nationale, nouveau programme de mathématiques du cycle 4 (arrêté du 18 février 2026, applicable en 5e à la rentrée 2026) : nombres et calculs, proportionnalité et fonctions, données et probabilités, espace et géométrie, pensée informatique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Nombres et calculs",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05",
+    "eu-year-fr-lower-5e-l06"
+   ]
+  },
+  {
+   "title": "Proportionnalité et données",
+   "keys": [
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08",
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11",
+    "eu-year-fr-lower-5e-l12"
+   ]
+  },
+  {
+   "title": "Espace et géométrie",
+   "keys": [
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16",
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18"
+   ]
+  },
+  {
+   "title": "Pensée informatique et problèmes",
+   "keys": [
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20",
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "Les nombres relatifs",
+    "theory": "Un nombre relatif est positif ou négatif : −3, 0, +5. Sur une droite graduée, les négatifs sont à gauche de zéro. Deux nombres opposés, comme −4 et 4, sont à la même distance de zéro. On repère aussi des points dans un plan avec des coordonnées.",
+    "sample": "Le nombre −7 est plus petit que −2.",
+    "worked": "Sur la droite graduée, −7 est à gauche de −2. Pour deux négatifs, le plus petit est celui qui est le plus éloigné de zéro.",
+    "exercises": [
+     "Range : −3 ; 2 ; −5 ; 0 ; 1,5.",
+     "Donne l’opposé de −8,4.",
+     "Place A(2 ; −3) dans un repère.",
+     "Compare −0,5 et −0,49.",
+     "Lis les coordonnées d’un point dans un repère."
+    ],
+    "test": [
+     "Opposé de 6 ?",
+     "Plus grand : −1 ou −10 ?",
+     "Distance à zéro de −9 ?",
+     "Signe de l’abscisse d’un point à gauche de l’axe des ordonnées ?",
+     "Plus petit : 0 ou −0,1 ?"
+    ],
+    "steps": [
+     "Place les nombres sur une droite graduée.",
+     "Compare leurs positions.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "−6",
+     "−1",
+     "9",
+     "négatif",
+     "−0,1"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "Additionner et soustraire des relatifs",
+    "theory": "Pour additionner deux relatifs de même signe, on additionne leurs distances à zéro et on garde le signe. De signes contraires, on soustrait les distances et on prend le signe du plus éloigné de zéro. Soustraire un nombre, c’est ajouter son opposé.",
+    "sample": "Le calcul −7 + 3 = −4 et 5 − (−2) = 7.",
+    "worked": "−7 + 3 : signes contraires, 7 − 3 = 4, signe de −7 : −4. 5 − (−2) = 5 + 2 = 7, car soustraire −2, c’est ajouter 2.",
+    "exercises": [
+     "Calcule −8 + (−5).",
+     "Calcule 12 + (−15).",
+     "Calcule −3 − 6.",
+     "Calcule −4 − (−9).",
+     "Calcule −2 + 7 − 10 + 4."
+    ],
+    "test": [
+     "Calcule −3 + 3.",
+     "Calcule −6 + 2.",
+     "Calcule 4 − 9.",
+     "Calcule −1 − (−1).",
+     "Calcule 0 − 5."
+    ],
+    "steps": [
+     "D’abord : Repère les signes.",
+     "Transforme les soustractions en additions.",
+     "Calcule avec les distances à zéro."
+    ],
+    "answers": [
+     "0",
+     "−4",
+     "−5",
+     "0",
+     "−5"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "Nombres premiers et divisibilité",
+    "theory": "Un nombre premier a exactement deux diviseurs : 1 et lui-même (2, 3, 5, 7, 11…). Tout entier supérieur à 1 se décompose en produit de facteurs premiers : 60 = 2 × 2 × 3 × 5. Cela permet de simplifier des fractions.",
+    "sample": "La décomposition 84 = 2 × 2 × 3 × 7.",
+    "worked": "84 ÷ 2 = 42 ; 42 ÷ 2 = 21 ; 21 ÷ 3 = 7 ; 7 est premier. Donc 84 = 2 × 2 × 3 × 7.",
+    "exercises": [
+     "Liste les nombres premiers inférieurs à 30.",
+     "Décompose 90 en facteurs premiers.",
+     "51 est-il premier ?",
+     "Simplifie 42/70 à l’aide des décompositions.",
+     "Trouve tous les diviseurs de 48."
+    ],
+    "test": [
+     "1 est-il premier ?",
+     "2 est-il premier ?",
+     "Décomposition de 12 ?",
+     "Plus petit nombre premier impair ?",
+     "21 est-il premier ?"
+    ],
+    "steps": [
+     "Teste les divisions par 2, 3, 5, 7…",
+     "Note chaque facteur premier.",
+     "Pour finir : Écris le produit."
+    ],
+    "answers": [
+     "non",
+     "oui",
+     "2 × 2 × 3",
+     "3",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "Fractions : comparer, additionner, soustraire",
+    "theory": "Pour additionner ou soustraire des fractions, on les met au même dénominateur, puis on additionne ou soustrait les numérateurs. On simplifie le résultat. Les fractions peuvent être négatives : −3/4.",
+    "sample": "La somme 2/3 + 1/6 = 5/6.",
+    "worked": "On écrit 2/3 = 4/6. Puis 4/6 + 1/6 = 5/6. La fraction 5/6 est irréductible.",
+    "exercises": [
+     "Calcule 3/4 + 5/12.",
+     "Calcule 7/10 − 2/5.",
+     "Calcule 1 − 3/8.",
+     "Calcule 5/6 + 1/4.",
+     "Compare 4/7 et 5/9."
+    ],
+    "test": [
+     "Calcule 1/4 + 1/4.",
+     "Calcule 2/3 − 1/3.",
+     "Calcule 1/2 + 1/3.",
+     "Calcule 3/5 − 1/10.",
+     "Simplifie 6/8."
+    ],
+    "steps": [
+     "Trouve un dénominateur commun.",
+     "Transforme les fractions.",
+     "Calcule puis simplifie."
+    ],
+    "answers": [
+     "1/2",
+     "1/3",
+     "5/6",
+     "1/2",
+     "3/4"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "Expressions littérales",
+    "theory": "Une expression littérale contient des lettres qui représentent des nombres. On peut la calculer pour une valeur donnée, la réduire (3x + 5x = 8x) et utiliser la distributivité simple : k × (a + b) = k × a + k × b.",
+    "sample": "Le développement 3(x + 4) = 3x + 12.",
+    "worked": "On distribue le facteur 3 à chaque terme de la parenthèse : 3 × x + 3 × 4 = 3x + 12.",
+    "exercises": [
+     "Calcule 2x + 7 pour x = −3.",
+     "Réduis 4a + 6 − a + 2.",
+     "Développe 5(2y − 3).",
+     "Factorise 6x + 9.",
+     "Écris l’aire d’un rectangle de côtés x et x + 2."
+    ],
+    "test": [
+     "Réduis x + x + x.",
+     "Développe 2(x + 1).",
+     "Calcule 3x pour x = 4.",
+     "Réduis 7y − 2y.",
+     "Factorise 4x + 4."
+    ],
+    "steps": [
+     "Repère les termes semblables.",
+     "Applique la distributivité.",
+     "Réduis l’expression."
+    ],
+    "answers": [
+     "3x",
+     "2x + 2",
+     "12",
+     "5y",
+     "4(x + 1)"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Égalités et équations simples",
+    "theory": "Tester une égalité, c’est remplacer la lettre par une valeur et vérifier si les deux membres sont égaux. Une équation comme x + 7 = 12 se résout en cherchant la valeur de x qui rend l’égalité vraie : x = 5.",
+    "sample": "L’équation 3x = 21 a pour solution x = 7.",
+    "worked": "On cherche le nombre qui multiplié par 3 donne 21. On divise : 21 ÷ 3 = 7. On vérifie : 3 × 7 = 21.",
+    "exercises": [
+     "Teste 2x + 1 = 9 pour x = 4.",
+     "Résous x + 15 = 32.",
+     "Résous 4x = 26.",
+     "Résous x − 8 = −3.",
+     "Mets en équation : un nombre augmenté de 6 vaut 20."
+    ],
+    "test": [
+     "Solution de x + 2 = 5 ?",
+     "Solution de 2x = 10 ?",
+     "Solution de x − 4 = 0 ?",
+     "x = 3 est-il solution de 5x = 15 ?",
+     "Solution de x + 10 = 7 ?"
+    ],
+    "steps": [
+     "D’abord : Écris l’équation.",
+     "Ensuite : Isole l’inconnue.",
+     "Vérifie la solution."
+    ],
+    "answers": [
+     "3",
+     "5",
+     "4",
+     "oui",
+     "−3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "Ratios et proportionnalité",
+    "theory": "Un ratio 2 : 3 indique que deux quantités sont dans la proportion 2 pour 3. Pour partager selon un ratio, on compte les parts : 2 + 3 = 5 parts. On résout les problèmes de proportionnalité par le coefficient ou la quatrième proportionnelle.",
+    "sample": "Partager 40 bonbons selon le ratio 3 : 5 donne 15 et 25.",
+    "worked": "Il y a 3 + 5 = 8 parts. Une part vaut 40 ÷ 8 = 5. Donc 3 × 5 = 15 et 5 × 5 = 25.",
+    "exercises": [
+     "Partage 60 € selon le ratio 1 : 2.",
+     "Une peinture mélange bleu et jaune au ratio 2 : 3. Pour 15 L ?",
+     "Complète un tableau de proportionnalité de coefficient 0,4.",
+     "Calcule la quatrième proportionnelle de 4 ; 10 ; 6.",
+     "Le ratio 4 : 6 se simplifie-t-il ?"
+    ],
+    "test": [
+     "Nombre de parts pour le ratio 1 : 3 ?",
+     "Partage 20 selon 1 : 1 ?",
+     "Ratio 2 : 4 simplifié ?",
+     "Partage 30 selon 1 : 2 ?",
+     "Coefficient de 5 → 15 ?"
+    ],
+    "steps": [
+     "Compte le nombre total de parts.",
+     "Calcule la valeur d’une part.",
+     "Multiplie pour chaque quantité."
+    ],
+    "answers": [
+     "4",
+     "10 et 10",
+     "1 : 2",
+     "10 et 20",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "Pourcentages et évolutions",
+    "theory": "Appliquer un taux t %, c’est multiplier par t/100. Augmenter de 20 %, c’est ajouter 20 % de la valeur ; diminuer de 20 %, c’est l’enlever. On calcule aussi un pourcentage de répartition.",
+    "sample": "Un prix de 50 € augmente de 20 % : il devient 60 €.",
+    "worked": "20 % de 50 = 50 × 20 ÷ 100 = 10. Nouveau prix : 50 + 10 = 60 €.",
+    "exercises": [
+     "Un prix de 120 € diminue de 15 %. Nouveau prix ?",
+     "Un salaire de 1 800 € augmente de 3 %. Nouveau salaire ?",
+     "18 élèves sur 30 font du sport : quel pourcentage ?",
+     "Calcule 7,5 % de 400.",
+     "Une population de 2 000 habitants gagne 5 %. Nouvelle population ?"
+    ],
+    "test": [
+     "10 % de 50 ?",
+     "Hausse de 50 % sur 40 ?",
+     "Baisse de 10 % sur 100 ?",
+     "Pourcentage de 1 sur 4 ?",
+     "20 % de 15 ?"
+    ],
+    "steps": [
+     "Calcule le pourcentage de la valeur.",
+     "Ajoute ou soustrais.",
+     "Vérifie la cohérence."
+    ],
+    "answers": [
+     "5",
+     "60",
+     "90",
+     "25 %",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "Vitesse et grandeurs quotients",
+    "theory": "La vitesse moyenne est le quotient de la distance par la durée : v = d ÷ t. En km/h, une distance en km est divisée par une durée en heures. On convertit les durées : 1 h 30 min = 1,5 h.",
+    "sample": "Un cycliste parcourt 45 km en 1 h 30 : sa vitesse moyenne est 30 km/h.",
+    "worked": "On convertit la durée : 1 h 30 = 1,5 h. Puis v = d ÷ t = 45 ÷ 1,5 = 30 km/h.",
+    "exercises": [
+     "Vitesse moyenne pour 150 km en 2 h ?",
+     "Distance parcourue à 80 km/h en 2 h 15 ?",
+     "Durée pour 60 km à 40 km/h ?",
+     "Convertis 2 h 45 min en heures décimales.",
+     "Compare 15 m/s et 50 km/h."
+    ],
+    "test": [
+     "Vitesse pour 100 km en 1 h ?",
+     "Distance à 60 km/h en 0,5 h ?",
+     "Durée pour 30 km à 30 km/h ?",
+     "1 h 15 min en heures décimales ?",
+     "Formule de la vitesse moyenne ?"
+    ],
+    "steps": [
+     "Convertis la durée en heures.",
+     "Applique la formule.",
+     "Pour finir : Écris l’unité."
+    ],
+    "answers": [
+     "100 km/h",
+     "30 km",
+     "1 h",
+     "1,25 h",
+     "d ÷ t"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "Statistiques : effectifs et fréquences",
+    "theory": "Dans une série statistique, l’effectif d’une valeur est le nombre de fois qu’elle apparaît ; sa fréquence est l’effectif divisé par l’effectif total, souvent en pourcentage. On représente les données par des diagrammes.",
+    "sample": "Dans une classe de 25 élèves, 10 ont un chat : fréquence 10/25 = 0,4 = 40 %.",
+    "worked": "Effectif : 10. Effectif total : 25. Fréquence : 10 ÷ 25 = 0,4, soit 40 %.",
+    "exercises": [
+     "Construis le tableau d’effectifs d’une série de notes.",
+     "Calcule les fréquences en pourcentage.",
+     "Construis un diagramme en barres.",
+     "Construis un diagramme circulaire à partir des fréquences.",
+     "Vérifie que la somme des fréquences fait 100 %."
+    ],
+    "test": [
+     "Fréquence de 5 sur 20 ?",
+     "Somme des fréquences ?",
+     "Effectif total de 3, 5 et 2 ?",
+     "Fréquence de 1 sur 2 en % ?",
+     "Angle pour une fréquence de 25 % ?"
+    ],
+    "steps": [
+     "Compte les effectifs.",
+     "Divise par l’effectif total.",
+     "Convertis en pourcentage."
+    ],
+    "answers": [
+     "0,25",
+     "100 %",
+     "10",
+     "50 %",
+     "90°"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "Moyenne et médiane",
+    "theory": "La moyenne est la somme des valeurs divisée par l’effectif. La médiane partage la série rangée en deux groupes de même effectif. L’étendue est l’écart entre la plus grande et la plus petite valeur.",
+    "sample": "La série 3, 7, 8, 12, 15 a pour médiane 8 et pour moyenne 9.",
+    "worked": "Rangée, la série a 5 valeurs : la 3e est 8, c’est la médiane. Somme : 45 ; moyenne : 45 ÷ 5 = 9.",
+    "exercises": [
+     "Médiane de 2, 9, 4, 7, 5 ?",
+     "Médiane de 10, 12, 15, 20 ?",
+     "Moyenne de 8, 12, 13, 17 ?",
+     "Étendue de 4, 18, 9, 11 ?",
+     "Compare moyenne et médiane de 1, 2, 3, 4, 40."
+    ],
+    "test": [
+     "Médiane de 1, 2, 3 ?",
+     "Moyenne de 2 et 8 ?",
+     "Étendue de 5 et 12 ?",
+     "Médiane de 4, 6 ?",
+     "Moyenne de 3, 3, 3 ?"
+    ],
+    "steps": [
+     "D’abord : Range la série.",
+     "Trouve la valeur centrale.",
+     "Calcule la moyenne et l’étendue."
+    ],
+    "answers": [
+     "2",
+     "5",
+     "7",
+     "5",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "Probabilités",
+    "theory": "La probabilité d’un évènement, dans une situation d’équiprobabilité, est le nombre d’issues favorables divisé par le nombre d’issues possibles. L’évènement contraire de A a pour probabilité 1 − P(A).",
+    "sample": "Avec un dé, P(obtenir 6) = 1/6, donc P(ne pas obtenir 6) = 5/6.",
+    "worked": "Six issues équiprobables, une seule favorable : 1/6. L’évènement contraire a pour probabilité 1 − 1/6 = 5/6.",
+    "exercises": [
+     "Urne de 4 boules rouges et 6 vertes : P(verte) ?",
+     "Avec un dé, P(nombre supérieur à 4) ?",
+     "Une roue de 8 secteurs égaux dont 3 gagnants : P(perdre) ?",
+     "Lance un dé 100 fois et compare les fréquences avec 1/6.",
+     "Cite deux évènements incompatibles."
+    ],
+    "test": [
+     "P(pile) ?",
+     "P(évènement impossible) ?",
+     "P(contraire) si P(A) = 0,3 ?",
+     "P(obtenir 2 avec un dé) ?",
+     "Entre quelles valeurs est une probabilité ?"
+    ],
+    "steps": [
+     "D’abord : Liste les issues.",
+     "Compte les issues favorables.",
+     "Calcule le quotient ou utilise le contraire."
+    ],
+    "answers": [
+     "1/2",
+     "0",
+     "0,7",
+     "1/6",
+     "0 et 1"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "Triangles : inégalité et angles",
+    "theory": "Dans un triangle, chaque côté est plus petit que la somme des deux autres : c’est l’inégalité triangulaire. La somme des angles d’un triangle vaut 180°. Un triangle équilatéral a trois angles de 60°.",
+    "sample": "Un triangle a des angles de 50° et 70° : le troisième mesure 60°.",
+    "worked": "La somme des angles vaut 180°. 180 − (50 + 70) = 180 − 120 = 60°.",
+    "exercises": [
+     "Peut-on construire un triangle de côtés 3, 4 et 8 cm ?",
+     "Calcule le troisième angle d’un triangle de 35° et 95°.",
+     "Angles à la base d’un triangle isocèle de sommet 40° ?",
+     "Construis un triangle de côtés 6, 5 et 4 cm.",
+     "Construis un triangle avec un côté de 5 cm et deux angles de 40° et 60°."
+    ],
+    "test": [
+     "Somme des angles d’un triangle ?",
+     "Angle d’un triangle équilatéral ?",
+     "Triangle 2, 3, 6 cm possible ?",
+     "Triangle rectangle avec un angle de 30° : troisième angle ?",
+     "Triangle 3, 4, 5 cm possible ?"
+    ],
+    "steps": [
+     "D’abord : Écris la propriété.",
+     "Remplace par les valeurs.",
+     "Pour finir : Calcule et conclus."
+    ],
+    "answers": [
+     "180°",
+     "60°",
+     "non",
+     "60°",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "Angles et parallélisme",
+    "theory": "Deux angles opposés par le sommet sont égaux. Quand deux droites parallèles sont coupées par une sécante, les angles alternes-internes sont égaux et les angles correspondants aussi. Réciproquement, ces égalités prouvent le parallélisme.",
+    "sample": "Deux droites parallèles coupées par une sécante forment des angles alternes-internes égaux.",
+    "worked": "Si (d) // (d′) et qu’un angle alterne-interne mesure 65°, alors l’autre mesure aussi 65°.",
+    "exercises": [
+     "Repère deux angles opposés par le sommet.",
+     "Trouve les angles alternes-internes d’une figure.",
+     "Calcule un angle avec la propriété des correspondants.",
+     "Démontre que deux droites sont parallèles.",
+     "Calcule les angles adjacents supplémentaires."
+    ],
+    "test": [
+     "Angles opposés par le sommet : égaux ?",
+     "Supplément de 110° ?",
+     "Complément de 25° ?",
+     "Alternes-internes égaux implique ?",
+     "Angle correspondant à 72° (droites parallèles) ?"
+    ],
+    "steps": [
+     "D’abord : Repère la sécante.",
+     "Identifie le type d’angles.",
+     "Applique la propriété."
+    ],
+    "answers": [
+     "oui",
+     "70°",
+     "65°",
+     "les droites sont parallèles",
+     "72°"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "Le parallélogramme",
+    "theory": "Un parallélogramme est un quadrilatère dont les côtés opposés sont parallèles. Ses côtés opposés sont de même longueur, ses angles opposés égaux et ses diagonales se coupent en leur milieu.",
+    "sample": "Dans le parallélogramme ABCD, AB = CD et les diagonales [AC] et [BD] ont le même milieu.",
+    "worked": "Ce sont deux propriétés du parallélogramme. Si AB = 5 cm, alors CD = 5 cm ; si O est le milieu de [AC], c’est aussi le milieu de [BD].",
+    "exercises": [
+     "Construis un parallélogramme ABCD avec AB = 6 cm, BC = 4 cm.",
+     "Construis un parallélogramme à partir de ses diagonales.",
+     "Démontre qu’un quadrilatère est un parallélogramme.",
+     "Un rectangle est-il un parallélogramme ?",
+     "Calcule les angles d’un parallélogramme ayant un angle de 70°."
+    ],
+    "test": [
+     "Côtés opposés d’un parallélogramme ?",
+     "Les diagonales se coupent en ?",
+     "Angles opposés ?",
+     "Un losange est-il un parallélogramme ?",
+     "Somme des angles d’un quadrilatère ?"
+    ],
+    "steps": [
+     "Rappelle la définition.",
+     "Choisis la propriété utile.",
+     "Construis ou démontre."
+    ],
+    "answers": [
+     "parallèles et de même longueur",
+     "leur milieu",
+     "égaux",
+     "oui",
+     "360°"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Symétrie centrale",
+    "theory": "Le symétrique d’un point A par rapport à un point O est le point A′ tel que O soit le milieu de [AA′]. La symétrie centrale correspond à un demi-tour autour de O. Elle conserve longueurs, angles et aires.",
+    "sample": "Si O est le milieu de [AA′], alors A′ est le symétrique de A par rapport à O.",
+    "worked": "On trace la demi-droite [AO), puis on reporte au compas la distance OA de l’autre côté de O : on obtient A′.",
+    "exercises": [
+     "Construis le symétrique d’un triangle par rapport à un point.",
+     "Trouve le centre de symétrie d’un parallélogramme.",
+     "Une figure a-t-elle un centre de symétrie ?",
+     "Compare symétrie axiale et centrale.",
+     "Construis le symétrique d’un cercle."
+    ],
+    "test": [
+     "Rotation équivalente à la symétrie centrale ?",
+     "La symétrie centrale conserve-t-elle les longueurs ?",
+     "Centre de symétrie d’un rectangle ?",
+     "Un triangle équilatéral a-t-il un centre de symétrie ?",
+     "Où est O par rapport à [AA′] ?"
+    ],
+    "steps": [
+     "Trace la droite passant par le point et le centre.",
+     "Reporte la distance.",
+     "Pour finir : Vérifie le milieu."
+    ],
+    "answers": [
+     "un demi-tour",
+     "oui",
+     "l’intersection des diagonales",
+     "non",
+     "au milieu"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "Aires et périmètres",
+    "theory": "On calcule l’aire d’un parallélogramme (base × hauteur), d’un triangle (base × hauteur ÷ 2) et d’un disque (π × r²). On décompose une figure complexe en figures simples.",
+    "sample": "Un parallélogramme de base 8 cm et de hauteur 3 cm a une aire de 24 cm².",
+    "worked": "On applique la formule base × hauteur : 8 × 3 = 24 cm². La hauteur est perpendiculaire à la base.",
+    "exercises": [
+     "Aire d’un parallélogramme de base 12 cm et hauteur 5 cm ?",
+     "Aire d’un triangle de base 7 cm et hauteur 4 cm ?",
+     "Aire d’un disque de rayon 6 cm (arrondi au cm²) ?",
+     "Aire d’une figure formée d’un rectangle et d’un triangle.",
+     "Périmètre d’un disque de rayon 4 cm ?"
+    ],
+    "test": [
+     "Aire d’un parallélogramme base 5, hauteur 2 ?",
+     "Aire d’un triangle base 6, hauteur 4 ?",
+     "Formule de l’aire du disque ?",
+     "Aire d’un carré de 1,5 cm ?",
+     "Périmètre d’un carré d’aire 49 cm² ?"
+    ],
+    "steps": [
+     "Repère la base et la hauteur.",
+     "Applique la formule.",
+     "Additionne les aires des parties."
+    ],
+    "answers": [
+     "10",
+     "12",
+     "π × r²",
+     "2,25 cm²",
+     "28 cm"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "Prismes droits et cylindres",
+    "theory": "Le volume d’un prisme droit ou d’un cylindre est aire de la base × hauteur. Pour un cylindre de rayon r et de hauteur h : V = π × r² × h. On représente ces solides en perspective et par des patrons.",
+    "sample": "Un prisme droit de base un triangle de 6 cm² et de hauteur 10 cm a un volume de 60 cm³.",
+    "worked": "On applique la formule : V = aire de la base × hauteur = 6 × 10 = 60 cm³.",
+    "exercises": [
+     "Volume d’un cylindre de rayon 3 cm et de hauteur 10 cm ?",
+     "Volume d’un prisme de base rectangulaire 4 × 5 cm et hauteur 8 cm ?",
+     "Construis le patron d’un prisme droit à base triangulaire.",
+     "Convertis 2,5 dm³ en litres.",
+     "Une canette cylindrique de rayon 3 cm et hauteur 11 cm contient-elle 33 cL ?"
+    ],
+    "test": [
+     "Formule du volume d’un prisme droit ?",
+     "Volume d’un cylindre de base 10 cm² et hauteur 3 cm ?",
+     "1 L vaut combien de dm³ ?",
+     "Combien de faces a un prisme à base triangulaire ?",
+     "Volume d’un cube de 3 cm ?"
+    ],
+    "steps": [
+     "Calcule l’aire de la base.",
+     "Multiplie par la hauteur.",
+     "Convertis si nécessaire."
+    ],
+    "answers": [
+     "aire de la base × hauteur",
+     "30 cm³",
+     "1",
+     "5",
+     "27 cm³"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "Variables et boucles",
+    "theory": "Une variable porte un nom et contient une valeur qui peut changer pendant le programme. Une boucle répète des instructions un nombre fixé de fois ou jusqu’à ce qu’une condition soit vraie.",
+    "sample": "Programme : mettre somme à 0 ; pour i de 1 à 5, ajouter i à somme. À la fin, somme vaut 15.",
+    "worked": "La variable somme reçoit successivement 1, 3, 6, 10 et 15. La boucle s’exécute 5 fois.",
+    "exercises": [
+     "Écris un programme qui calcule la somme des entiers de 1 à 10.",
+     "Suis pas à pas un programme avec une variable.",
+     "Écris une boucle qui affiche les multiples de 3 jusqu’à 30.",
+     "Modifie un programme pour qu’il compte à rebours.",
+     "Trouve la valeur finale d’une variable."
+    ],
+    "test": [
+     "Valeur de x après « mettre x à 2 ; ajouter 3 à x » ?",
+     "Combien de tours pour « répéter 7 fois » ?",
+     "Somme de 1 à 4 ?",
+     "Une variable peut-elle changer ?",
+     "Valeur de n après « mettre n à 10 ; retirer 1 à n » ?"
+    ],
+    "steps": [
+     "Initialise les variables.",
+     "Suis la boucle tour par tour.",
+     "Note la valeur finale."
+    ],
+    "answers": [
+     "5",
+     "7",
+     "10",
+     "oui",
+     "9"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "Conditions et algorithmes de calcul",
+    "theory": "Une instruction conditionnelle « si… alors… sinon » exécute des instructions différentes selon qu’une condition est vraie ou fausse. On écrit des algorithmes qui testent la divisibilité ou comparent des nombres.",
+    "sample": "Algorithme : si n est divisible par 2 alors afficher « pair » sinon afficher « impair ». Pour n = 7, il affiche « impair ».",
+    "worked": "7 n’est pas divisible par 2 (reste 1), la condition est fausse : le programme exécute la partie « sinon » et affiche « impair ».",
+    "exercises": [
+     "Écris un programme qui dit si un nombre est positif ou négatif.",
+     "Écris un programme qui affiche le plus grand de deux nombres.",
+     "Teste un programme de divisibilité par 3.",
+     "Écris un programme de calcul avec une condition.",
+     "Trouve une valeur d’entrée qui déclenche la partie « sinon »."
+    ],
+    "test": [
+     "Pour n = 10, « pair » ou « impair » ?",
+     "Que fait « sinon » ?",
+     "Pour n = −2, positif ou négatif ?",
+     "Condition « n > 5 » pour n = 5 : vraie ou fausse ?",
+     "Le reste de 9 ÷ 3 ?"
+    ],
+    "steps": [
+     "D’abord : Écris la condition.",
+     "Prévois les deux cas.",
+     "Teste avec plusieurs valeurs."
+    ],
+    "answers": [
+     "pair",
+     "il traite le cas où la condition est fausse",
+     "négatif",
+     "fausse",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Programmes de calcul",
+    "theory": "Un programme de calcul enchaîne des opérations sur un nombre de départ. On peut le traduire par une expression littérale : « choisir x, multiplier par 3, ajouter 5 » donne 3x + 5. On peut alors chercher le nombre de départ.",
+    "sample": "Le programme « choisir x, ajouter 4, multiplier par 2 » donne 2(x + 4).",
+    "worked": "On ajoute 4 à x : x + 4. On multiplie le tout par 2 : 2(x + 4) = 2x + 8.",
+    "exercises": [
+     "Applique « × 3 puis − 7 » au nombre 5.",
+     "Traduis « ajouter 6 puis multiplier par 4 » par une expression.",
+     "Quel nombre de départ donne 23 avec « × 3 puis + 5 » ?",
+     "Applique le programme au nombre −2.",
+     "Deux programmes donnent-ils toujours le même résultat ?"
+    ],
+    "test": [
+     "« × 2 puis + 1 » avec 4 ?",
+     "« + 3 puis × 2 » avec 0 ?",
+     "Expression de « × 5 » ?",
+     "« − 1 puis × 3 » avec 1 ?",
+     "Départ si « + 10 » donne 15 ?"
+    ],
+    "steps": [
+     "Note le nombre de départ.",
+     "Applique chaque étape.",
+     "Traduis en expression littérale."
+    ],
+    "answers": [
+     "9",
+     "6",
+     "5x",
+     "0",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Résolution de problèmes",
+    "theory": "Pour résoudre un problème, on identifie l’inconnue, on choisit une méthode (schéma, tableau, équation, essais), on calcule et on vérifie que la réponse répond à la question et est cohérente.",
+    "sample": "Deux frères ont 26 ans à eux deux ; l’aîné a 4 ans de plus. Âges : 11 et 15.",
+    "worked": "Si x est l’âge du cadet, x + (x + 4) = 26, donc 2x = 22 et x = 11. L’aîné a 15 ans. Vérification : 11 + 15 = 26.",
+    "exercises": [
+     "Trois nombres consécutifs ont pour somme 48. Lesquels ?",
+     "Un rectangle a un périmètre de 30 cm et sa longueur vaut le double de sa largeur. Dimensions ?",
+     "Un cinéma vend 120 places pour 1 080 €. Prix d’une place ?",
+     "Avec 50 €, combien de livres à 7,50 € ?",
+     "Résous un problème par essais successifs."
+    ],
+    "test": [
+     "Deux nombres de somme 10 et différence 2 ?",
+     "Moitié de 26 − 4 ?",
+     "Combien de places à 9 € avec 45 € ?",
+     "Nombre dont le triple est 21 ?",
+     "Nombre qui augmenté de 7 donne 3 ?"
+    ],
+    "steps": [
+     "Identifie l’inconnue.",
+     "Mets en équation ou fais un schéma.",
+     "Pour finir : Résous et vérifie."
+    ],
+    "answers": [
+     "6 et 4",
+     "11",
+     "5",
+     "7",
+     "−4"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Raisonner et démontrer",
+    "theory": "Démontrer, c’est prouver qu’une affirmation est vraie à partir de données, de définitions et de propriétés. Un contre-exemple suffit pour montrer qu’une affirmation est fausse.",
+    "sample": "Affirmation : « la somme de deux nombres impairs est impaire ». Contre-exemple : 3 + 5 = 8.",
+    "worked": "8 est pair, donc l’affirmation est fausse. Un seul contre-exemple suffit pour la réfuter.",
+    "exercises": [
+     "Trouve un contre-exemple à « tout nombre premier est impair ».",
+     "Démontre que le produit d’un nombre pair par un entier est pair.",
+     "Vrai ou faux : « un losange est un carré » ?",
+     "Rédige une démonstration de parallélisme.",
+     "Vrai ou faux : « multiplier rend toujours plus grand » ?"
+    ],
+    "test": [
+     "Combien de contre-exemples suffisent ?",
+     "Un exemple prouve-t-il une affirmation générale ?",
+     "3 + 5 est-il impair ?",
+     "Un carré est-il un losange ?",
+     "Contre-exemple à « tout multiple de 2 est multiple de 4 » ?"
+    ],
+    "steps": [
+     "D’abord : Écris les données.",
+     "Ensuite : Cite une propriété.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "un seul",
+     "non",
+     "non",
+     "oui",
+     "6"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "Repérage et lecture de graphiques",
+    "theory": "Dans un repère du plan, un point est repéré par son abscisse et son ordonnée, qui peuvent être négatives. On lit des graphiques qui représentent une grandeur en fonction d’une autre, par exemple la température en fonction de l’heure.",
+    "sample": "Le point A(−2 ; 3) est à gauche de l’axe des ordonnées et au-dessus de l’axe des abscisses.",
+    "worked": "Son abscisse −2 est négative : il est à gauche. Son ordonnée 3 est positive : il est au-dessus.",
+    "exercises": [
+     "Place B(4 ; −1), C(−3 ; −2), D(0 ; 5).",
+     "Lis la température à 14 h sur un graphique.",
+     "Trouve à quelle heure la température est maximale.",
+     "Trace le graphique d’une distance en fonction du temps.",
+     "Décris l’évolution d’une grandeur sur un graphique."
+    ],
+    "test": [
+     "Abscisse de A(−2 ; 3) ?",
+     "Ordonnée de A(−2 ; 3) ?",
+     "Coordonnées de l’origine ?",
+     "Un point d’abscisse 0 est sur quel axe ?",
+     "Signe de l’ordonnée d’un point sous l’axe des abscisses ?"
+    ],
+    "steps": [
+     "Lis l’abscisse sur l’axe horizontal.",
+     "Lis l’ordonnée sur l’axe vertical.",
+     "Écris les coordonnées."
+    ],
+    "answers": [
+     "−2",
+     "3",
+     "(0 ; 0)",
+     "l’axe des ordonnées",
+     "négatif"
+    ]
+   }
+  }
+ }
+}
