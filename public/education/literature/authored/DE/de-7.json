@@ -1,0 +1,930 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "7",
+ "version": "19b8dc62ddde864702dd5785c6dbaea76945a73a11235e12e9eeb3ff70b21301",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_deutsch_gymnasium.pdf",
+ "sourceTitle": "Kerncurriculum Hessen Sekundarstufe I – Gymnasium, Deutsch (Jahrgangsstufen 7/8) und KMK-Bildungsstandards Deutsch ESA/MSA (i. d. F. vom 23.06.2022). Klasse 7 nach der Abfolge gängiger zugelassener Deutschbücher für das Gymnasium: Personen beschreiben, Inhaltsangabe, Stellungnahme, Zeitung, Balladen, Erzählungen und Jugendroman, Gedichte, Konjunktiv II, Gliedsätze, Infinitiv- und Partizipgruppen, Rechtschreibung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 7",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Beschreiben und zusammenfassen",
+   "keys": [
+    "eu-year-de-lower-7-l01",
+    "eu-year-de-lower-7-l02",
+    "eu-year-de-lower-7-l03",
+    "eu-year-de-lower-7-l04"
+   ]
+  },
+  {
+   "title": "Argumentieren",
+   "keys": [
+    "eu-year-de-lower-7-l05",
+    "eu-year-de-lower-7-l06"
+   ]
+  },
+  {
+   "title": "Zeitung und Medien",
+   "keys": [
+    "eu-year-de-lower-7-l07",
+    "eu-year-de-lower-7-l08",
+    "eu-year-de-lower-7-l09",
+    "eu-year-de-lower-7-l10"
+   ]
+  },
+  {
+   "title": "Balladen",
+   "keys": [
+    "eu-year-de-lower-7-l11",
+    "eu-year-de-lower-7-l12"
+   ]
+  },
+  {
+   "title": "Erzählende Texte",
+   "keys": [
+    "eu-year-de-lower-7-l13",
+    "eu-year-de-lower-7-l14",
+    "eu-year-de-lower-7-l15"
+   ]
+  },
+  {
+   "title": "Gedichte",
+   "keys": [
+    "eu-year-de-lower-7-l16",
+    "eu-year-de-lower-7-l17"
+   ]
+  },
+  {
+   "title": "Grammatik",
+   "keys": [
+    "eu-year-de-lower-7-l18",
+    "eu-year-de-lower-7-l19",
+    "eu-year-de-lower-7-l20",
+    "eu-year-de-lower-7-l21"
+   ]
+  },
+  {
+   "title": "Rechtschreibung und Zeichensetzung",
+   "keys": [
+    "eu-year-de-lower-7-l22",
+    "eu-year-de-lower-7-l23",
+    "eu-year-de-lower-7-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-7-l01": {
+   "de": {
+    "title": "Personen beschreiben",
+    "theory": "Eine Personenbeschreibung nennt zuerst den Gesamteindruck (Geschlecht, Alter, Größe, Statur), dann Einzelheiten von Kopf bis Fuß (Gesicht, Haare, Kleidung) und besondere Merkmale. Sie ist sachlich, im Präsens und nutzt treffende Adjektive. Für Suchmeldungen muss sie besonders genau sein.",
+    "sample": "Gesucht wird ein etwa 14-jähriger Junge, ca. 1,60 m groß, schlank. Er hat kurze, lockige, dunkelbraune Haare und eine Narbe über der linken Augenbraue. Er trägt eine grüne Regenjacke und weiße Turnschuhe.",
+    "worked": "Gesamteindruck (Alter, Größe, Statur), dann Kopf (Haare, Narbe als besonderes Merkmal), dann Kleidung von oben nach unten.",
+    "exercises": [
+     "Beschreibe eine Person auf einem Foto.",
+     "Sammle Adjektive für Haare, Augen und Statur.",
+     "Schreibe eine Suchmeldung für eine verlorene Freundin auf dem Jahrmarkt.",
+     "Ordne eine durcheinandergeratene Beschreibung.",
+     "Unterscheide sachliche und wertende Adjektive."
+    ],
+    "test": [
+     "Womit beginnt eine Personenbeschreibung?",
+     "In welcher Reihenfolge beschreibt man?",
+     "Was ist ein besonderes Merkmal im Beispiel?",
+     "In welcher Zeitform schreibt man?",
+     "Warum vermeidet man „hübsch“?"
+    ],
+    "steps": [
+     "Nenne den Gesamteindruck.",
+     "Beschreibe von Kopf bis Fuß.",
+     "Hebe besondere Merkmale hervor.",
+     "Achtung: Keine Wertungen wie „hübsch“ oder „hässlich“ verwenden."
+    ],
+    "answers": [
+     "Mit dem Gesamteindruck.",
+     "Von Kopf bis Fuß.",
+     "Die Narbe über der Augenbraue.",
+     "Im Präsens.",
+     "Es ist eine Wertung, nicht sachlich."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l02": {
+   "de": {
+    "title": "Ein Bild beschreiben",
+    "theory": "Eine Bildbeschreibung nennt zuerst Titel, Künstler, Entstehungsjahr, Technik und Thema. Dann beschreibt sie den Bildaufbau geordnet (Vordergrund – Mittelgrund – Hintergrund oder links – rechts), Farben und Licht. Zum Schluss folgt die Wirkung. Präsens, sachlich, Fachwörter.",
+    "sample": "Das Ölgemälde „Der Wanderer über dem Nebelmeer“ von Caspar David Friedrich (um 1818) zeigt einen Mann in Rückenansicht auf einem Felsen. Im Vordergrund … im Hintergrund erheben sich Berggipfel aus dem Nebel.",
+    "worked": "Einleitung mit Titel, Künstler, Jahr und Thema; dann geordnet vom Vorder- zum Hintergrund. Die Wirkung (Weite, Einsamkeit) folgt am Ende.",
+    "exercises": [
+     "Beschreibe ein Bild nach dem Schema Vorder-, Mittel-, Hintergrund.",
+     "Sammle Fachwörter: Vordergrund, Bildmitte, Perspektive.",
+     "Schreibe eine Einleitung zu einem Gemälde.",
+     "Beschreibe die Farbwirkung eines Bildes.",
+     "Lass einen Partner nach deiner Beschreibung zeichnen."
+    ],
+    "test": [
+     "Was steht in der Einleitung einer Bildbeschreibung?",
+     "Nenne eine sinnvolle Reihenfolge.",
+     "Wer malte den „Wanderer über dem Nebelmeer“?",
+     "Was folgt am Schluss?",
+     "In welcher Zeitform beschreibt man?"
+    ],
+    "steps": [
+     "Nenne Titel, Künstler, Jahr, Technik und Thema.",
+     "Beschreibe den Bildaufbau in fester Reihenfolge.",
+     "Beschreibe Farben, Licht und zuletzt die Wirkung.",
+     "Achtung: Erst beschreiben, dann deuten – nicht vermischen."
+    ],
+    "answers": [
+     "Titel, Künstler, Jahr, Technik, Thema.",
+     "Vordergrund, Mittelgrund, Hintergrund.",
+     "Caspar David Friedrich.",
+     "Die Wirkung.",
+     "Im Präsens."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l03": {
+   "de": {
+    "title": "Die Inhaltsangabe: Aufbau",
+    "theory": "Eine Inhaltsangabe informiert knapp und sachlich über einen Text. Die Einleitung nennt Textsorte, Titel, Autor, Erscheinungsjahr und Thema (Basissatz). Der Hauptteil gibt die wichtigsten Handlungsschritte in eigenen Worten im Präsens wieder. Keine wörtliche Rede, keine Spannung.",
+    "sample": "Basissatz: In der Kurzgeschichte „Der Pausenhof“ von Lena Roth (2019) geht es um ein Mädchen, das gemobbt wird und den Mut findet, sich Hilfe zu holen.",
+    "worked": "Der Basissatz enthält Textsorte, Titel, Autorin, Jahr und Thema – kurz und ohne Einzelheiten der Handlung.",
+    "exercises": [
+     "Schreibe einen Basissatz zu einem Märchen.",
+     "Ordne Handlungsschritte einer Erzählung.",
+     "Formuliere die Hauptschritte im Präsens.",
+     "Streiche aus einer Inhaltsangabe Unwichtiges.",
+     "Vergleiche Nacherzählung und Inhaltsangabe."
+    ],
+    "test": [
+     "Was steht im Basissatz?",
+     "In welcher Zeitform schreibt man eine Inhaltsangabe?",
+     "Ist wörtliche Rede erlaubt?",
+     "Wovon handelt „Der Pausenhof“?",
+     "Was unterscheidet Inhaltsangabe und Nacherzählung?"
+    ],
+    "steps": [
+     "Lies den Text mehrmals und gliedere ihn in Abschnitte.",
+     "Schreibe den Basissatz mit Textsorte, Titel, Autor, Jahr, Thema.",
+     "Fasse die Abschnitte sachlich im Präsens zusammen.",
+     "Achtung: Gedanken der Figuren nur knapp und in indirekter Form nennen."
+    ],
+    "answers": [
+     "Textsorte, Titel, Autor, Jahr, Thema.",
+     "Im Präsens.",
+     "Nein.",
+     "Von einem gemobbten Mädchen, das Hilfe sucht.",
+     "Die Inhaltsangabe ist sachlich und im Präsens."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l04": {
+   "de": {
+    "title": "Inhaltsangabe: Sprache und Überarbeitung",
+    "theory": "In der Inhaltsangabe zeigen Konjunktionen die Zusammenhänge (weil, deshalb, nachdem, obwohl). Wörtliche Rede wird in indirekte Rede oder eine Zusammenfassung umgewandelt. Die Sprache ist neutral; Wertungen gehören nicht hinein.",
+    "sample": "Statt: „Ich habe Angst“, sagt Mia. → Mia gesteht, dass sie Angst hat. Statt: Dann … dann … → Nachdem Mia sich der Lehrerin anvertraut hat, spricht diese mit der Klasse.",
+    "worked": "Die wörtliche Rede wird umgeformt; die Konjunktion „nachdem“ zeigt die zeitliche Folge besser als „dann“.",
+    "exercises": [
+     "Forme drei wörtliche Reden um.",
+     "Verbinde Handlungsschritte mit Konjunktionen.",
+     "Streiche Wertungen aus einer Inhaltsangabe.",
+     "Überarbeite eine Inhaltsangabe mit einer Checkliste.",
+     "Schreibe eine Inhaltsangabe zu einer Fabel."
+    ],
+    "test": [
+     "Wie gibt man wörtliche Rede wieder?",
+     "Nenne drei verbindende Konjunktionen.",
+     "Was gehört nicht in eine Inhaltsangabe?",
+     "Forme um: „Ich komme“, sagt Tom.",
+     "Warum ist „nachdem“ besser als „dann“?"
+    ],
+    "steps": [
+     "Suche wörtliche Rede und forme sie um.",
+     "Verknüpfe Sätze mit passenden Konjunktionen.",
+     "Prüfe Präsens und neutrale Sprache.",
+     "Achtung: Keine Zitate und keine eigene Meinung im Hauptteil."
+    ],
+    "answers": [
+     "In indirekter Rede oder zusammengefasst.",
+     "weil, nachdem, obwohl.",
+     "Wertungen und wörtliche Rede.",
+     "Tom sagt, dass er kommt.",
+     "Es zeigt den Zusammenhang genauer."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l05": {
+   "de": {
+    "title": "Eine Stellungnahme schreiben",
+    "theory": "In einer Stellungnahme beziehen wir zu einer Streitfrage Position. Aufbau: Einleitung (Anlass, Frage), Hauptteil mit mindestens drei Argumenten (Behauptung, Begründung, Beispiel), steigend geordnet, Schluss mit Fazit oder Forderung.",
+    "sample": "Frage: Sollte unsere Schule eine Handy-Pause einführen? Einleitung: Seit Wochen wird an unserer Schule diskutiert … Argument 3 (stärkstes): Vor allem fördert die Pause ohne Handy echte Gespräche …",
+    "worked": "Die Einleitung führt zum Thema hin. Die Argumente sind steigernd geordnet, das stärkste steht am Schluss vor dem Fazit.",
+    "exercises": [
+     "Schreibe eine Einleitung zu: Sollte es Schuluniformen geben?",
+     "Ordne drei Argumente steigernd.",
+     "Formuliere ein Fazit mit Forderung.",
+     "Ergänze ein Beispiel zu einem Argument.",
+     "Schreibe eine vollständige Stellungnahme."
+    ],
+    "test": [
+     "Wie ist eine Stellungnahme aufgebaut?",
+     "Wie ordnet man die Argumente?",
+     "Was steht im Schluss?",
+     "Worum geht es im Beispiel?",
+     "Wie viele Argumente sollte man nennen?"
+    ],
+    "steps": [
+     "Kläre die Streitfrage und deine Position.",
+     "Sammle und ordne Argumente steigernd.",
+     "Formuliere Einleitung, Hauptteil und Schluss.",
+     "Achtung: Jedes Argument braucht Begründung und Beispiel."
+    ],
+    "answers": [
+     "Einleitung, Hauptteil, Schluss.",
+     "Steigernd, das stärkste zuletzt.",
+     "Fazit oder Forderung.",
+     "Um eine Handy-Pause in der Schule.",
+     "Mindestens drei."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l06": {
+   "de": {
+    "title": "Gegenargumente entkräften",
+    "theory": "Eine überzeugende Stellungnahme greift auch mögliche Gegenargumente auf und entkräftet sie: Man nennt das Gegenargument fair und widerlegt es mit einem stärkeren Argument („Zwar …, aber …“; „Manche meinen …, doch …“).",
+    "sample": "Zwar sagen manche, dass Schüler mit dem Handy in der Pause nach Informationen suchen können, aber dafür gibt es die Bibliothek und den Unterricht.",
+    "worked": "Das Gegenargument wird fair genannt („zwar … manche“) und mit „aber“ widerlegt.",
+    "exercises": [
+     "Entkräfte: Hausaufgaben sind Zeitverschwendung.",
+     "Bilde fünf Sätze mit „zwar … aber“.",
+     "Finde Gegenargumente zu deiner Position.",
+     "Baue ein Gegenargument in eine Stellungnahme ein.",
+     "Diskutiert in Pro- und Contra-Gruppen."
+    ],
+    "test": [
+     "Warum nennt man Gegenargumente?",
+     "Mit welchen Wörtern leitet man das Entkräften ein?",
+     "Welches Gegenargument nennt das Beispiel?",
+     "Wie wird es entkräftet?",
+     "Wo steht das Gegenargument in der Stellungnahme?"
+    ],
+    "steps": [
+     "Überlege, was die Gegenseite sagen würde.",
+     "Nenne das Gegenargument fair.",
+     "Widerlege es mit einem stärkeren Argument.",
+     "Achtung: Das Gegenargument nicht lächerlich machen."
+    ],
+    "answers": [
+     "Um überzeugender und fair zu wirken.",
+     "Zwar … aber; Manche meinen … doch.",
+     "Man könne mit dem Handy Informationen suchen.",
+     "Mit Bibliothek und Unterricht.",
+     "Meist vor den eigenen stärksten Argumenten."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l07": {
+   "de": {
+    "title": "Nachricht und Bericht in der Zeitung",
+    "theory": "Eine Nachricht beantwortet die wichtigsten W-Fragen sehr knapp. Ein Zeitungsbericht ist ausführlicher und nach dem Prinzip der umgekehrten Pyramide aufgebaut: Das Wichtigste steht zuerst, Einzelheiten folgen. Überschrift und Vorspann (Lead) fassen zusammen.",
+    "sample": "Überschrift: Schüler pflanzen 200 Bäume. Lead: Rund 60 Schülerinnen und Schüler der Lessingschule haben am Samstag im Stadtwald 200 junge Buchen gepflanzt. Danach folgen Einzelheiten: Organisation, Stimmen, Hintergrund.",
+    "worked": "Im Lead stehen die wichtigsten W-Fragen (wer, was, wann, wo). Die Einzelheiten folgen nach Wichtigkeit.",
+    "exercises": [
+     "Schreibe eine Nachricht über ein Schulereignis.",
+     "Bestimme den Lead eines Zeitungsberichts.",
+     "Ordne Absätze nach der umgekehrten Pyramide.",
+     "Formuliere drei Überschriften für einen Bericht.",
+     "Vergleiche Nachricht und Bericht."
+    ],
+    "test": [
+     "Was ist die umgekehrte Pyramide?",
+     "Was steht im Lead?",
+     "Was unterscheidet Nachricht und Bericht?",
+     "Was haben die Schüler gepflanzt?",
+     "Warum steht das Wichtigste zuerst?"
+    ],
+    "steps": [
+     "Beantworte die wichtigsten W-Fragen im Lead.",
+     "Ordne Einzelheiten nach Wichtigkeit.",
+     "Formuliere eine knappe, informative Überschrift.",
+     "Achtung: Ein Bericht enthält keine Meinung des Verfassers."
+    ],
+    "answers": [
+     "Das Wichtigste zuerst, Einzelheiten danach.",
+     "Die wichtigsten W-Fragen.",
+     "Der Bericht ist ausführlicher.",
+     "200 junge Buchen.",
+     "Leser erfahren das Wichtigste sofort."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l08": {
+   "de": {
+    "title": "Information und Meinung: Kommentar und Reportage",
+    "theory": "Zeitungstexte sind informierend (Nachricht, Bericht), meinungsäußernd (Kommentar, Leserbrief) oder unterhaltend-informierend (Reportage). Eine Reportage schildert anschaulich mit Eindrücken vor Ort, oft im Präsens. Ein Kommentar bewertet ein Ereignis.",
+    "sample": "Reportage: Es ist sechs Uhr morgens. Der Duft frischer Brötchen zieht durch die Backstube, Bäcker Kurt knetet schon den dritten Teig. Kommentar: Die Stadt muss endlich mehr für kleine Handwerksbetriebe tun.",
+    "worked": "Die Reportage nutzt Sinneseindrücke und Präsens. Der Kommentar enthält eine deutliche Meinung und Forderung.",
+    "exercises": [
+     "Ordne Zeitungstexte nach Textsorten.",
+     "Schreibe den Anfang einer Reportage über die Schulmensa.",
+     "Finde Meinungssignale in einem Kommentar.",
+     "Schreibe einen Leserbrief.",
+     "Unterscheide Tatsache und Meinung in fünf Sätzen."
+    ],
+    "test": [
+     "Welche Textsorte äußert Meinung?",
+     "Woran erkennt man eine Reportage?",
+     "Was fordert der Kommentar?",
+     "Ist ein Bericht meinungsäußernd?",
+     "Nenne ein Meinungssignal."
+    ],
+    "steps": [
+     "Prüfe, ob der Text informiert, bewertet oder anschaulich schildert.",
+     "Suche Meinungssignale (muss, sollte, leider).",
+     "Ordne die Textsorte zu.",
+     "Achtung: Reportagen mischen Fakten und persönliche Eindrücke."
+    ],
+    "answers": [
+     "Kommentar oder Leserbrief.",
+     "An anschaulichen Eindrücken vor Ort, oft Präsens.",
+     "Mehr Unterstützung für kleine Handwerksbetriebe.",
+     "Nein.",
+     "muss, sollte, leider."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l09": {
+   "de": {
+    "title": "Sachtexte exzerpieren und visualisieren",
+    "theory": "Ein Exzerpt ist ein Auszug der wichtigsten Informationen eines Sachtextes in Stichworten mit Quellenangabe. Eine Mindmap oder ein Flussdiagramm macht Zusammenhänge sichtbar. So bereiten wir Referate und Prüfungen vor.",
+    "sample": "Exzerpt: Quelle: Lexikon „Tiere der Welt“, S. 45. Thema: Fledermäuse. – nachtaktiv – Orientierung durch Ultraschall (Echoortung) – Winterschlaf in Höhlen – in Deutschland geschützt.",
+    "worked": "Nur Stichwörter, geordnet nach Unterthemen, mit Quelle und Seite – so bleibt nachvollziehbar, woher die Informationen stammen.",
+    "exercises": [
+     "Exzerpiere einen Lexikonartikel.",
+     "Erstelle eine Mindmap zu einem Sachtext.",
+     "Stelle einen Ablauf als Flussdiagramm dar.",
+     "Vergleiche zwei Exzerpte zum selben Text.",
+     "Halte einen Kurzvortrag nach deinem Exzerpt."
+    ],
+    "test": [
+     "Was ist ein Exzerpt?",
+     "Was gehört immer dazu?",
+     "Wie orientieren sich Fledermäuse?",
+     "Wozu dient eine Mindmap?",
+     "Wann ist ein Flussdiagramm sinnvoll?"
+    ],
+    "steps": [
+     "Lies den Text und markiere Kerninformationen.",
+     "Notiere sie in Stichwörtern nach Unterthemen.",
+     "Ergänze Quelle und Seitenzahl.",
+     "Achtung: Keine ganzen Sätze abschreiben, sondern verdichten."
+    ],
+    "answers": [
+     "Ein stichwortartiger Auszug des Wichtigsten.",
+     "Die Quellenangabe.",
+     "Durch Ultraschall (Echoortung).",
+     "Zusammenhänge sichtbar zu machen.",
+     "Bei Abläufen und Vorgängen."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l10": {
+   "de": {
+    "title": "Informationen im Internet prüfen",
+    "theory": "Nicht alle Informationen im Netz sind zuverlässig. Wir prüfen: Wer ist der Autor? Gibt es ein Impressum? Wie aktuell ist der Text? Werden Quellen genannt? Bestätigen andere seriöse Seiten die Information? Werbung und Meinung sind von Fakten zu trennen.",
+    "sample": "Eine Seite behauptet: „Schokolade macht schlau!“ Kein Autor, kein Impressum, viel Werbung für eine Schokoladenmarke. Eine Universitätsseite nennt dagegen eine Studie mit Datum und Quelle.",
+    "worked": "Die erste Seite ist unseriös (kein Autor, Werbung). Die zweite ist überprüfbar.",
+    "exercises": [
+     "Prüfe eine Website mit einer Checkliste.",
+     "Vergleiche zwei Seiten zum gleichen Thema.",
+     "Finde das Impressum einer Nachrichtenseite.",
+     "Erkläre, was eine Falschmeldung ist.",
+     "Gestalte ein Plakat „Fakten checken“."
+    ],
+    "test": [
+     "Was ist ein Impressum?",
+     "Nenne drei Prüffragen.",
+     "Warum ist die Schokoladenseite unseriös?",
+     "Was ist eine Falschmeldung?",
+     "Warum vergleicht man mehrere Quellen?"
+    ],
+    "steps": [
+     "Prüfe Autor und Impressum.",
+     "Prüfe Aktualität und Quellenangaben.",
+     "Vergleiche mit anderen seriösen Quellen.",
+     "Achtung: Eine reißerische Überschrift ist ein Warnsignal."
+    ],
+    "answers": [
+     "Angaben, wer für die Seite verantwortlich ist.",
+     "Autor? Aktualität? Quellen?",
+     "Kein Autor, kein Impressum, Werbung.",
+     "Eine absichtlich falsche Nachricht.",
+     "Um die Information zu bestätigen."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l11": {
+   "de": {
+    "title": "Merkmale der Ballade",
+    "theory": "Eine Ballade ist ein Erzählgedicht: Sie erzählt eine spannende Handlung in Versen und Strophen, oft mit wörtlicher Rede. Sie vereint Merkmale von Lyrik (Vers, Reim), Epik (Handlung, Erzähler) und Dramatik (Dialog, Spannung). Bekannte Dichter: Goethe, Schiller, Fontane.",
+    "sample": "In Goethes „Erlkönig“ (1782) reitet ein Vater mit seinem kranken Kind durch die Nacht. Der Erlkönig lockt das Kind, der Vater beruhigt es. Am Ende ist das Kind tot.",
+    "worked": "Lyrik: Strophen, Reim. Epik: Handlung mit Erzähler. Dramatik: Dialog zwischen Vater, Sohn und Erlkönig, Spannung bis zum Ende.",
+    "exercises": [
+     "Finde in einer Ballade Merkmale der drei Gattungen.",
+     "Erzähle den Inhalt des „Erlkönigs“ nach.",
+     "Unterstreiche die wörtliche Rede in einer Ballade.",
+     "Gliedere eine Ballade in Handlungsabschnitte.",
+     "Zeichne den Spannungsbogen."
+    ],
+    "test": [
+     "Was ist eine Ballade?",
+     "Welche drei Gattungen vereint sie?",
+     "Wer schrieb den „Erlkönig“?",
+     "Wie endet der „Erlkönig“?",
+     "Was ist dramatisch an einer Ballade?"
+    ],
+    "steps": [
+     "Lies die Ballade laut.",
+     "Bestimme Handlung, Figuren und Dialoge.",
+     "Ordne die Merkmale Lyrik, Epik und Dramatik zu.",
+     "Achtung: Belege jedes Merkmal mit einer Strophe."
+    ],
+    "answers": [
+     "Ein Erzählgedicht mit spannender Handlung.",
+     "Lyrik, Epik, Dramatik.",
+     "Johann Wolfgang von Goethe.",
+     "Das Kind ist tot.",
+     "Dialog und Spannung."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l12": {
+   "de": {
+    "title": "Balladen untersuchen und gestalten",
+    "theory": "Bei der Untersuchung einer Ballade betrachten wir Figuren und ihre Beziehungen, den Wendepunkt, Sprache (Sprachbilder, Lautmalerei) und Wirkung. Gestaltend können wir Balladen szenisch spielen, als Comic darstellen oder als Zeitungsbericht umschreiben.",
+    "sample": "In Fontanes „John Maynard“ (1886) steuert der Steuermann das brennende Schiff an Land und rettet alle Passagiere, stirbt aber selbst. Wendepunkt: der Ruf „Feuer!“.",
+    "worked": "Der Wendepunkt verändert die Lage. John Maynards Opfer macht ihn zum Helden.",
+    "exercises": [
+     "Bestimme den Wendepunkt einer Ballade.",
+     "Schreibe einen Zeitungsbericht zu „John Maynard“.",
+     "Gestalte eine Ballade als Comic.",
+     "Spielt eine Balladenszene.",
+     "Trage eine Ballade mit Spannung vor."
+    ],
+    "test": [
+     "Was ist ein Wendepunkt?",
+     "Wer ist John Maynard?",
+     "Wie endet „John Maynard“?",
+     "Wie kann man eine Ballade gestalten?",
+     "Was ist der Wendepunkt im Beispiel?"
+    ],
+    "steps": [
+     "Untersuche Figuren, Handlung und Wendepunkt.",
+     "Achte auf sprachliche Mittel und ihre Wirkung.",
+     "Wähle eine Gestaltungsform und setze sie um.",
+     "Achtung: Ein Bericht über eine Ballade ist sachlich, ohne Verse."
+    ],
+    "answers": [
+     "Die Stelle, an der sich die Handlung entscheidend ändert.",
+     "Ein Steuermann.",
+     "Alle werden gerettet, er stirbt.",
+     "Szenisch, als Comic, als Bericht.",
+     "Der Ruf „Feuer!“."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l13": {
+   "de": {
+    "title": "Erzählungen untersuchen: Erzähler und Zeit",
+    "theory": "Bei Erzählungen unterscheiden wir Erzählform (Ich/Er), Erzählverhalten (auktorial, personal, neutral) und Zeitgestaltung: Zeitraffung (Jahre in einem Satz), Zeitdehnung (Sekunden auf einer Seite), Rückblenden und Vorausdeutungen.",
+    "sample": "Die Sommerferien vergingen wie im Flug. – Ihre Hand zitterte, als sie den Brief öffnete; sie las die erste Zeile, dann noch einmal, und ihr Herz schlug bis zum Hals.",
+    "worked": "Satz 1: Zeitraffung (sechs Wochen in einem Satz). Satz 2: Zeitdehnung (wenige Sekunden ausführlich).",
+    "exercises": [
+     "Finde Zeitraffung und Zeitdehnung in einer Erzählung.",
+     "Bestimme das Erzählverhalten in drei Auszügen.",
+     "Schreibe eine Rückblende.",
+     "Dehne eine spannende Sekunde auf fünf Sätze.",
+     "Erkläre die Wirkung einer Vorausdeutung."
+    ],
+    "test": [
+     "Was ist Zeitraffung?",
+     "Was ist Zeitdehnung?",
+     "Was ist eine Rückblende?",
+     "Was ist ein auktorialer Erzähler?",
+     "Welche Technik zeigt Satz 2?"
+    ],
+    "steps": [
+     "Vergleiche erzählte Zeit und Erzählzeit.",
+     "Bestimme Raffung oder Dehnung.",
+     "Untersuche Erzählform und -verhalten.",
+     "Achtung: Personal erzählt aus der Sicht einer Figur, auktorial kommentiert der Erzähler."
+    ],
+    "answers": [
+     "Viel Zeit wird kurz erzählt.",
+     "Kurze Zeit wird ausführlich erzählt.",
+     "Ein Sprung in die Vergangenheit.",
+     "Ein allwissender, kommentierender Erzähler.",
+     "Zeitdehnung."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l14": {
+   "de": {
+    "title": "Kalendergeschichten",
+    "theory": "Kalendergeschichten sind kurze, unterhaltsame Erzählungen, die früher in Volkskalendern erschienen. Sie erzählen eine merkwürdige Begebenheit aus dem Alltag mit überraschender Wendung und enthalten oft eine Lehre. Bekannt ist Johann Peter Hebel (1760–1826).",
+    "sample": "Ein Handwerksbursche in Amsterdam fragt immer wieder nach dem Besitzer prächtiger Häuser und erhält die Antwort „Kannitverstan“ (Ich kann Euch nicht verstehen). Er hält das für einen Namen – bis er einen Trauerzug sieht.",
+    "worked": "Das Missverständnis sorgt für Komik und eine überraschende Wendung; die Lehre: Auch der Reichste muss sterben, Bescheidenheit macht zufrieden.",
+    "exercises": [
+     "Erzähle eine Kalendergeschichte nach.",
+     "Bestimme Wendepunkt und Lehre.",
+     "Vergleiche Kalendergeschichte und Fabel.",
+     "Schreibe eine eigene Kalendergeschichte.",
+     "Erkläre das Missverständnis bei „Kannitverstan“."
+    ],
+    "test": [
+     "Wo erschienen Kalendergeschichten?",
+     "Wer ist ein bekannter Autor?",
+     "Was bedeutet „Kannitverstan“?",
+     "Was hält der Handwerksbursche für einen Namen?",
+     "Was enthalten Kalendergeschichten oft?"
+    ],
+    "steps": [
+     "Lies die Geschichte und kläre unbekannte Wörter.",
+     "Bestimme die merkwürdige Begebenheit und die Wendung.",
+     "Formuliere die Lehre in eigenen Worten.",
+     "Achtung: Alte Sprache in heutige Sprache übertragen, bevor du deutest."
+    ],
+    "answers": [
+     "In Volkskalendern.",
+     "Johann Peter Hebel.",
+     "Ich kann Euch nicht verstehen.",
+     "Kannitverstan.",
+     "Eine Lehre."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l15": {
+   "de": {
+    "title": "Ein Jugendroman: Konflikte untersuchen",
+    "theory": "Im Jugendroman stehen meist Konflikte im Mittelpunkt: innere (Figur ist hin- und hergerissen) und äußere (Streit mit anderen, Gesellschaft). Wir untersuchen Ursachen, Verlauf und Lösung und deuten, was die Figur daraus lernt.",
+    "sample": "Nora will in die Fußballmannschaft, doch ihre Eltern wollen, dass sie sich auf die Schule konzentriert (äußerer Konflikt). Gleichzeitig zweifelt sie, ob sie gut genug ist (innerer Konflikt).",
+    "worked": "Zwei Konfliktarten wirken zusammen. Die Lösung zeigt, wie Nora reift.",
+    "exercises": [
+     "Bestimme innere und äußere Konflikte in deinem Roman.",
+     "Stelle einen Konflikt als Schaubild dar.",
+     "Schreibe einen inneren Monolog einer Figur.",
+     "Erörtere, ob die Lösung überzeugt.",
+     "Gestalte ein Lesetagebuch zu einem Kapitel."
+    ],
+    "test": [
+     "Was ist ein innerer Konflikt?",
+     "Was ist ein äußerer Konflikt?",
+     "Welchen äußeren Konflikt hat Nora?",
+     "Was ist ein innerer Monolog?",
+     "Warum sind Konflikte für Romane wichtig?"
+    ],
+    "steps": [
+     "Bestimme die Konfliktparteien.",
+     "Untersuche Ursachen, Verlauf und Lösung.",
+     "Deute, was die Figur lernt.",
+     "Achtung: Belege mit Textstellen."
+    ],
+    "answers": [
+     "Ein Konflikt in der Figur selbst.",
+     "Ein Konflikt mit anderen oder der Umwelt.",
+     "Mit ihren Eltern über Fußball und Schule.",
+     "Gedanken einer Figur in Ich-Form.",
+     "Sie treiben die Handlung an."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l16": {
+   "de": {
+    "title": "Stadt- und Naturgedichte vergleichen",
+    "theory": "Gedichte über Natur zeigen oft Ruhe und Harmonie, Stadtgedichte Hektik, Lärm und Anonymität. Durch Wortwahl, Sprachbilder, Rhythmus und Satzbau wird die Stimmung erzeugt. Kurze, abgehackte Verse wirken hektisch.",
+    "sample": "Natur: Still ruht der See im Abendlicht. Stadt: Hupen. Bremsen. Menschen eilen, / keiner sieht den andern an.",
+    "worked": "Natur: ruhiger Satz, weiche Laute. Stadt: Ellipsen (Hupen. Bremsen.), Lärmwörter, Anonymität.",
+    "exercises": [
+     "Vergleiche ein Natur- und ein Stadtgedicht.",
+     "Finde Wörter, die Hektik ausdrücken.",
+     "Schreibe ein eigenes Stadtgedicht.",
+     "Untersuche den Satzbau in einem Gedicht.",
+     "Trage beide Gedichte passend vor."
+    ],
+    "test": [
+     "Welche Stimmung haben Stadtgedichte oft?",
+     "Was ist eine Ellipse?",
+     "Wie wirken kurze Verse?",
+     "Was wird im Stadtgedicht kritisiert?",
+     "Wie wird Ruhe erzeugt?"
+    ],
+    "steps": [
+     "Bestimme die Stimmung beider Gedichte.",
+     "Untersuche Wortwahl, Bilder und Satzbau.",
+     "Vergleiche die Wirkung.",
+     "Achtung: Gib Verszahlen als Belege an."
+    ],
+    "answers": [
+     "Hektisch, laut, anonym.",
+     "Ein unvollständiger Satz.",
+     "Hektisch, abgehackt.",
+     "Die Anonymität.",
+     "Durch ruhige Sätze und weiche Laute."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l17": {
+   "de": {
+    "title": "Lyrische Sprache: Alliteration, Anapher, Lautmalerei",
+    "theory": "Gedichte nutzen Klangmittel: Alliteration (gleicher Anlaut: Milch macht müde Männer munter), Anapher (Wiederholung am Versanfang), Lautmalerei (Wörter ahmen Geräusche nach: zischen, knistern). Sie verstärken Bedeutung und Stimmung.",
+    "sample": "Es knistert und knackt im Kamin, / es zischt das Holz, es glüht die Glut.",
+    "worked": "Lautmalerei (knistert, knackt, zischt), Alliteration (knistert – knackt; glüht – Glut), Anapher (es … es …).",
+    "exercises": [
+     "Finde Klangmittel in einem Gedicht.",
+     "Bilde drei Alliterationen.",
+     "Schreibe Verse mit einer Anapher.",
+     "Sammle lautmalerische Wörter zu Regen.",
+     "Erkläre die Wirkung eines Klangmittels."
+    ],
+    "test": [
+     "Was ist eine Alliteration?",
+     "Was ist eine Anapher?",
+     "Was ist Lautmalerei?",
+     "Finde die Alliteration: glüht die Glut.",
+     "Welche Wirkung haben Klangmittel?"
+    ],
+    "steps": [
+     "Lies das Gedicht laut.",
+     "Achte auf Anlaute, Wiederholungen und Geräuschwörter.",
+     "Benenne das Mittel und seine Wirkung.",
+     "Achtung: Nur benennen reicht nicht – erkläre die Wirkung."
+    ],
+    "answers": [
+     "Gleicher Anlaut aufeinanderfolgender Wörter.",
+     "Wiederholung am Vers- oder Satzanfang.",
+     "Wörter ahmen Geräusche nach.",
+     "glüht – Glut (gl).",
+     "Sie verstärken Bedeutung und Stimmung."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l18": {
+   "de": {
+    "title": "Konjunktiv II: Wünsche und Irreales",
+    "theory": "Der Konjunktiv II drückt Wünsche, Bedingungen und Unwirkliches aus. Er wird vom Präteritum gebildet (kam → käme, hatte → hätte) oder mit „würde“ + Infinitiv umschrieben. Die würde-Form verwendet man, wenn der Konjunktiv II dem Präteritum gleicht.",
+    "sample": "Wenn ich Zeit hätte, käme ich mit. Wenn wir mehr spielten, würden wir besser spielen.",
+    "worked": "hätte, käme: Konjunktiv II. „spielten“ gleicht dem Präteritum, deshalb im Hauptsatz „würden … spielen“.",
+    "exercises": [
+     "Bilde den Konjunktiv II: gehen, sein, wissen.",
+     "Schreibe drei Wunschsätze.",
+     "Ersetze undeutliche Formen durch die würde-Form.",
+     "Formuliere höfliche Bitten im Konjunktiv II.",
+     "Schreibe: Was wäre, wenn ich unsichtbar wäre?"
+    ],
+    "test": [
+     "Was drückt der Konjunktiv II aus?",
+     "Wovon wird er gebildet?",
+     "Bilde den Konjunktiv II von „haben“.",
+     "Wann nimmt man die würde-Form?",
+     "Bilde: kommen → ?"
+    ],
+    "steps": [
+     "Bilde das Präteritum des Verbs.",
+     "Füge Umlaut und e hinzu (kam → käme).",
+     "Gleicht die Form dem Präteritum, nimm würde + Infinitiv.",
+     "Achtung: Höflichkeit: Könnten Sie mir helfen?"
+    ],
+    "answers": [
+     "Wünsche, Bedingungen, Unwirkliches.",
+     "Vom Präteritum.",
+     "hätte.",
+     "Wenn die Form dem Präteritum gleicht.",
+     "käme."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l19": {
+   "de": {
+    "title": "Gliedsätze: Subjekt- und Objektsätze",
+    "theory": "Gliedsätze sind Nebensätze, die ein Satzglied ersetzen. Ein Subjektsatz ersetzt das Subjekt (Wer lügt, dem glaubt man nicht), ein Objektsatz das Objekt (Ich weiß, dass du recht hast). Adverbialsätze ersetzen Adverbialien.",
+    "sample": "Dass du kommst, freut mich. (Subjektsatz) – Ich hoffe, dass es klappt. (Objektsatz)",
+    "worked": "Was freut mich? → Dass du kommst (Subjekt). Was hoffe ich? → dass es klappt (Akkusativobjekt).",
+    "exercises": [
+     "Bestimme: Wer zuletzt lacht, lacht am besten.",
+     "Ersetze das Objekt durch einen Objektsatz: Ich bemerke seine Freude.",
+     "Bilde zwei Subjektsätze.",
+     "Erfrage die Gliedsätze in fünf Sätzen.",
+     "Ordne Subjekt-, Objekt- und Adverbialsätze."
+    ],
+    "test": [
+     "Was ist ein Gliedsatz?",
+     "Was ersetzt ein Subjektsatz?",
+     "Bestimme: Ich hoffe, dass es klappt.",
+     "Mit welcher Frage findest du den Subjektsatz?",
+     "Bestimme: Dass du kommst, freut mich."
+    ],
+    "steps": [
+     "Suche den Nebensatz.",
+     "Frage nach seiner Rolle (wer/was? wen/was?).",
+     "Bestimme Subjekt-, Objekt- oder Adverbialsatz.",
+     "Achtung: Auch Gliedsätze werden durch Komma abgetrennt."
+    ],
+    "answers": [
+     "Ein Nebensatz, der ein Satzglied ersetzt.",
+     "Das Subjekt.",
+     "Objektsatz.",
+     "Wer oder was?",
+     "Subjektsatz."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l20": {
+   "de": {
+    "title": "Infinitiv- und Partizipgruppen",
+    "theory": "Infinitivgruppen bestehen aus zu + Infinitiv mit Erweiterung (um zu lernen). Ein Komma ist Pflicht bei um, ohne, statt, anstatt, außer, als, bei Bezug auf ein Nomen oder ein Verweiswort (es, daran). Partizipgruppen (vor Freude strahlend) können mit Komma abgetrennt werden.",
+    "sample": "Er kam, um zu helfen. Wir freuen uns darauf, dich zu sehen. Vor Freude strahlend(,) lief sie nach Hause.",
+    "worked": "um zu helfen: Komma Pflicht (um). darauf … zu sehen: Verweiswort → Komma. Partizipgruppe: Komma möglich.",
+    "exercises": [
+     "Setze Kommas: Sie ging ohne sich umzudrehen.",
+     "Bilde drei Sätze mit „um … zu“.",
+     "Finde das Verweiswort: Ich denke daran dich anzurufen.",
+     "Bilde eine Partizipgruppe.",
+     "Korrigiere einen Text."
+    ],
+    "test": [
+     "Wann ist das Komma bei Infinitivgruppen Pflicht?",
+     "Was ist ein Verweiswort?",
+     "Setze das Komma: Er lernt um zu bestehen.",
+     "Was ist eine Partizipgruppe?",
+     "Muss man Partizipgruppen abtrennen?"
+    ],
+    "steps": [
+     "Suche zu + Infinitiv.",
+     "Prüfe auf um, ohne, statt, Nomen oder Verweiswort.",
+     "Setze dann das Komma.",
+     "Achtung: Im Zweifel ist das Komma bei Infinitivgruppen meist erlaubt."
+    ],
+    "answers": [
+     "Bei um, ohne, statt, Nomen- oder Verweiswortbezug.",
+     "Ein Wort wie es, daran, darauf, das vorausweist.",
+     "Er lernt, um zu bestehen.",
+     "Eine Wortgruppe mit Partizip.",
+     "Meist nicht, es ist oft freigestellt."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l21": {
+   "de": {
+    "title": "Modalverben und Modalität",
+    "theory": "Modalverben (dürfen, können, mögen, müssen, sollen, wollen) verändern die Aussage eines Verbs: Erlaubnis, Fähigkeit, Wunsch, Notwendigkeit, Pflicht, Absicht. Modalität kann auch durch Adverbien (vielleicht, sicher) ausgedrückt werden.",
+    "sample": "Du musst die Hausaufgaben machen. Du darfst danach spielen. Vielleicht kommt Paul mit.",
+    "worked": "musst: Notwendigkeit. darfst: Erlaubnis. vielleicht: Unsicherheit (Modalwort).",
+    "exercises": [
+     "Ordne Modalverben ihrer Bedeutung zu.",
+     "Verändere einen Satz mit allen sechs Modalverben.",
+     "Finde Modalwörter in einem Text.",
+     "Erkläre den Unterschied: muss / soll.",
+     "Schreibe Klassenregeln mit Modalverben."
+    ],
+    "test": [
+     "Nenne die sechs Modalverben.",
+     "Was drückt „dürfen“ aus?",
+     "Was drückt „müssen“ aus?",
+     "Was ist „vielleicht“?",
+     "Unterscheide „sollen“ und „wollen“."
+    ],
+    "steps": [
+     "Bestimme das Modalverb.",
+     "Kläre seine Bedeutung im Satz.",
+     "Prüfe die Wirkung bei Austausch.",
+     "Achtung: „nicht müssen“ heißt „nicht nötig“, nicht „verboten“."
+    ],
+    "answers": [
+     "dürfen, können, mögen, müssen, sollen, wollen.",
+     "Erlaubnis.",
+     "Notwendigkeit.",
+     "Ein Modalwort.",
+     "sollen: Auftrag anderer; wollen: eigene Absicht."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l22": {
+   "de": {
+    "title": "Zeichensetzung bei wörtlicher Rede und Zitaten",
+    "theory": "Wörtliche Rede steht in Anführungszeichen. Steht der Begleitsatz vorn, folgt ein Doppelpunkt; steht er hinten oder eingeschoben, wird er mit Kommas abgetrennt. Zitate aus Texten werden mit Anführungszeichen und Zeilenangabe (Z. 5) gekennzeichnet.",
+    "sample": "Er fragte: „Kommst du?“ – „Ja“, antwortete sie, „gleich.“ – Die Figur sagt, sie sei „völlig erschöpft“ (Z. 12).",
+    "worked": "Begleitsatz vorn: Doppelpunkt. Eingeschoben: Kommas. Zitat mit Zeilenangabe in Klammern.",
+    "exercises": [
+     "Setze die Zeichen: Wir gehen sagte er jetzt.",
+     "Schreibe drei Sätze mit nachgestelltem Begleitsatz.",
+     "Zitiere eine Textstelle mit Zeilenangabe.",
+     "Korrigiere die Zeichensetzung in einem Dialog.",
+     "Baue ein Zitat in einen eigenen Satz ein."
+    ],
+    "test": [
+     "Welches Zeichen steht nach vorangestelltem Begleitsatz?",
+     "Wie wird ein eingeschobener Begleitsatz abgetrennt?",
+     "Wie gibt man Zeilen an?",
+     "Steht nach einem Fragesatz in der Rede ein Komma?",
+     "Setze: Ja antwortete sie."
+    ],
+    "steps": [
+     "Bestimme die Stellung des Begleitsatzes.",
+     "Setze Doppelpunkt oder Kommas und Anführungszeichen.",
+     "Ergänze bei Zitaten die Zeilenangabe.",
+     "Achtung: Ausrufe- und Fragezeichen bleiben in der Rede, das Komma folgt danach."
+    ],
+    "answers": [
+     "Ein Doppelpunkt.",
+     "Mit Kommas.",
+     "(Z. 5).",
+     "Ja, nach dem Anführungszeichen folgt ein Komma.",
+     "„Ja“, antwortete sie."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l23": {
+   "de": {
+    "title": "Kommas bei Konjunktionen",
+    "theory": "Vor entgegensetzenden Konjunktionen (aber, sondern, doch, jedoch) steht ein Komma, auch zwischen Satzteilen: Er ist klein, aber stark. Vor „und“ und „oder“ steht zwischen gleichrangigen Teilen kein Komma; verbindet „und“ Hauptsätze, ist das Komma freigestellt.",
+    "sample": "Nicht Tom, sondern Lea hat gewonnen. Wir wollten baden, doch es regnete. Ich lese und du schreibst.",
+    "worked": "sondern, doch: Komma Pflicht. und zwischen Hauptsätzen: kein Komma nötig (freigestellt).",
+    "exercises": [
+     "Setze Kommas: Das Essen war teuer aber lecker.",
+     "Setze Kommas: Er kam nicht heute sondern gestern.",
+     "Entscheide: Ich lese(,) und du schreibst.",
+     "Bilde Sätze mit jedoch und doch.",
+     "Korrigiere einen Text."
+    ],
+    "test": [
+     "Steht vor „aber“ ein Komma?",
+     "Steht vor „sondern“ ein Komma?",
+     "Ist das Komma vor „und“ zwischen Hauptsätzen Pflicht?",
+     "Setze: klein aber stark.",
+     "Nenne vier entgegensetzende Konjunktionen."
+    ],
+    "steps": [
+     "Suche die Konjunktion.",
+     "Entgegensetzend (aber, sondern, doch) → Komma.",
+     "und/oder bei gleichrangigen Teilen → kein Komma.",
+     "Achtung: „aber“ kann auch im Satz stehen: Er aber blieb. Dann kein Komma."
+    ],
+    "answers": [
+     "Ja.",
+     "Ja.",
+     "Nein, es ist freigestellt.",
+     "klein, aber stark.",
+     "aber, sondern, doch, jedoch."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l24": {
+   "de": {
+    "title": "Zahlwörter und Zeitangaben",
+    "theory": "Zahlwörter unter einer Million schreibt man klein (zwei, hundert), als Nomen groß (die Drei, eine Million). Tageszeiten nach heute, gestern, morgen schreibt man groß (heute Abend), mit -s klein (abends, montags). Ordinalzahlen als Nomen groß: der Erste.",
+    "sample": "Gestern Abend kamen drei Freunde; montags trainieren wir, und Lisa wurde Zweite.",
+    "worked": "Gestern Abend: Tageszeit nach gestern → groß. drei: Zahlwort klein. montags: -s → klein. Zweite: nominalisiert → groß.",
+    "exercises": [
+     "Schreibe richtig: heute (M/m)orgen, (M/m)orgens.",
+     "Schreibe: Er hat eine (Z/z)wei geschrieben.",
+     "Ergänze: am (A/a)bend, (D/d)ienstagabend.",
+     "Schreibe Zahlen als Wörter: 345.",
+     "Korrigiere einen Text."
+    ],
+    "test": [
+     "Wie schreibt man Zahlwörter meist?",
+     "Schreibe richtig: heute (A/a)bend.",
+     "Wie schreibt man „abends“?",
+     "Wie schreibt man „die Drei“?",
+     "Groß oder klein: der (E/e)rste."
+    ],
+    "steps": [
+     "Prüfe, ob das Zahlwort als Nomen gebraucht wird.",
+     "Tageszeit nach heute/gestern/morgen → groß.",
+     "Mit -s am Ende → klein.",
+     "Achtung: Million und Milliarde sind immer Nomen."
+    ],
+    "answers": [
+     "Klein.",
+     "heute Abend.",
+     "Klein.",
+     "Groß.",
+     "der Erste."
+    ]
+   }
+  }
+ }
+}
