@@ -2,6 +2,19 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-01 (seara) — închiderea zilei: starea traducerii pe limbi și ce urmează
+
+- **Întrebarea utilizatorului:** dacă aplicația răspunde utilizatorilor în limba lor nativă, corelată cu limba aplicației, indiferent de țară.
+- **Răspuns dat (verificat în cod):** limba se alege la prima instalare după țara telefonului (`language_first_install.mjs`, `POCKET_COUNTRY_LANGUAGES`); alegerea manuală din Setări are prioritate. Meniul are 44 de limbi, toate acoperite de traducerea AI (`eduTranslateMaterial`). Motorul UI traduce doar etichete statice din catalog (protecția datelor), cu memorare pe limbă.
+- **Limite comunicate:** limbi din afara celor 44 (ex. chineză, japoneză, arabă) nu sunt acoperite (comportamentul exact pentru țări nemapate neverificat, probabil engleză); texte compuse/dinamice pot rămâne netraduse (cazul maximei, reparat în 1.0.166); prima afișare într-o limbă cere rețea și serviciul live; conversațiile private și datele utilizatorului nu se traduc intenționat; bancurile rămân în română până la decizia utilizatorului; calitatea e mai slabă la limbi rare (feroeză, retoromană, malteză).
+- **Stare la închidere:** ramura `arena/436a0587-mypocketai`, ultimul APK de test semnat **1.0.166, versionCode 501946, `education-test-46774809870` (`6c3b8c09`)**; backend v209 neschimbat; nimic în `main`; arborele de lucru curat, totul publicat pe ramură.
+- **De continuat (dimineață):**
+  1. Feedbackul utilizatorului pe telefon pentru 1.0.166 (cadru, ✕/‹ în toate modulele, paginile barei de jos, maxima tradusă).
+  2. Audit sistematic de traducere propus (neînceput, utilizatorul nu l-a confirmat încă): toate ecranele în câteva limbi (ex. germană, spaniolă, poloneză), căutarea textelor rămase în română (texte compuse/dinamice în afara catalogului).
+  3. Decizie utilizator: traducerea automată a bancurilor (jocuri de cuvinte) sau păstrarea lor în română.
+  4. Întrebări deschise: dacă vrea înapoi gri butoanele „Creează invitație”/„Acceptă invitația” (acum albastre); „Închide” → ‹ în fereastra resurselor de engleză (fără obiecții până acum).
+  5. Merge în `main` doar la cererea explicită a utilizatorului.
+
 ## 2026-12-01 — „Maxima zilei” netradusă cu interfața în engleză + APK 1.0.166
 
 - **Cerere (utilizator, captură 19:59):** cu interfața în engleză, bannerul arăta „Thought of the day: Nu face nimic fără un scop.” — de ce motorul de traducere nu a tradus complet maxima.
