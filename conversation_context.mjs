@@ -40,7 +40,9 @@ export function contextualResearchQuery(message,history){
  while(prior.length&&prior.at(-1)===current)prior.pop();
  let topic="";
  for(const t of prior.slice(-5).reverse()){
-  if(polite.test(normal(t)))break;
+  // A conversational turn is a topic boundary: a later "why?" must not
+  // resurrect an old research subject from before the small talk.
+  if(polite.test(normal(t))||isConversationOnlyTurn(t)||/^(?:salut|buna|hello|hi|hey)[,! ]+(?:ce (?:mai )?faci|how are you)\b|^(?:ce (?:mai )?faci|cum (?:mai )?esti|cum te simti|dar tu|si tu|how are you|how about you|and you)\b/.test(normal(t)))break;
   if(!dependent(t)&&normal(t).split(/\s+/).length>=4&&t.length<340){topic=t;break;}
  }
  if(!topic)return {...unchanged,reason:"no_recent_topic"};
@@ -56,5 +58,9 @@ export function isConversationOnlyTurn(message){
  const text=normal(message);
  if(!text||text.length>240)return false;
  if(/\d/.test(text)||/\b(?:verifica\w*|cauta\w*|search|lookup|look up|sources?|surs\w*|stiri\w*|news|actualitat\w*|meteo|vrem\w*|weather|salari\w*|salary|tax\w*|impozit\w*|eveniment\w*|concert\w*|istor\w*|geograf\w*|politic\w*|medical|medicin\w*|pret\w*|price|cost\w*|lege\w*|law)\b/.test(text))return false;
- return /^(?:nu ai inteles\b|nu asta (?:am (?:cerut|intrebat|vrut)|voiam)\b|m-ai inteles\b|ai inteles (?:ce|la ce)\b|ai gresit\b|ai dat-o in bara\b|vorbesti prea mult\b|raspunde mai (?:pe scurt|concis)\b|te rog sa (?:fii mai concis|nu mai repeti|raspunzi mai scurt)\b|glumeam\b|glumesc\b|era o gluma\b|ma enervezi\b|sunt suparat\b|esti (?:tare |foarte |cam )?(?:amuzant\w*|dragut\w*|timid\w*|haioas\w*|prea serioas\w*)\b|imi place (?:de tine|personalitatea ta)\b|ce parere ai despre tine\b|you misunderstood\b|that's not what i asked\b|you got it wrong\b|you are (?:funny|cute|too serious)\b|you talk too much\b|please be (?:brief|concise)\b|i was joking\b|just kidding\b|i'm upset with you\b)/.test(text);
+ if(/^(?:nu ai inteles\b|nu asta (?:am (?:cerut|intrebat|vrut)|voiam)\b|m-ai inteles\b|ai inteles (?:ce|la ce)\b|ai gresit\b|ai dat-o in bara\b|vorbesti prea mult\b|raspunde mai (?:pe scurt|concis)\b|te rog sa (?:fii mai concis|nu mai repeti|raspunzi mai scurt)\b|glumeam\b|glumesc\b|era o gluma\b|ma enervezi\b|sunt suparat\b|esti (?:tare |foarte |cam )?(?:amuzant\w*|dragut\w*|timid\w*|haioas\w*|prea serioas\w*)\b|imi place (?:de tine|personalitatea ta)\b|ce parere ai despre tine\b|you misunderstood\b|that's not what i asked\b|you got it wrong\b|you are (?:funny|cute|too serious)\b|you talk too much\b|please be (?:brief|concise)\b|i was joking\b|just kidding\b|i'm upset with you\b)/.test(text))return true;
+ // Content-free acknowledgments and "nothing" replies: never inherit a stale
+ // research topic from history; answer conversationally in the app language.
+ return /^(?:(?:with|cu)\s+)?(?:nothing|nimic(?:ul)?|none|nada|anything|orice)\b/.test(text)
+  ||/^(?:ok(?:ay)?|k|fine|good|great|nice|cool|super|bine|foarte bine|gata|done|got it|inaeles|aha|meh|eh|wow|thanks|thank you|multumesc(?: frumos| mult|.)?|mersi|perfect|sigur|sure|poate|maybe|whatever|da|nu|yes|no)[!?. ]*$/.test(text);
 }

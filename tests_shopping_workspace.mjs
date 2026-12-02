@@ -10,7 +10,7 @@ new vm.Script(inline);
 assert.match(page,/id="pocketUnifiedModal"/,'one reusable Pocket AI dialog is present');
 assert.match(inline,/function pocketConfirm\(/,'confirmations use the shared Pocket AI dialog');
 assert.match(inline,/function pocketEdit\(/,'editing uses the shared Pocket AI dialog');
-assert.doesNotMatch(inline,/\b(?:window\.)?(?:confirm|prompt|alert)\s*\(/,'no unstyled native browser message dialogs');
+assert.doesNotMatch(inline,/(?:^|[^\w$.])(?:window\.)?(?:confirm|prompt|alert)\s*\(/,'no unstyled native browser message dialogs');
 assert.match(inline,/const shared=tasksParseSpokenDeadline\(/,'agenda reuses the task date-time parser');
 
 assert.doesNotMatch(inline,/webkitSpeechRecognition|window\.SpeechRecognition|new SpeechRecognition\(/,'no browser speech recognizer in the APK frontend');
@@ -584,14 +584,17 @@ assert.match(page,/<style id="professional-finance-workspace">/,'responsive fina
 const budgetStart=inline.indexOf("const POCKET_BUDGET_KEY='mypocketai.budget.v1'");
 const budgetEnd=inline.indexOf('const TASKS_DRAWINGS=',budgetStart);
 assert.ok(budgetStart>=0&&budgetEnd>budgetStart,'finance source is isolated');
+// Dates relative to today: the totals are for the current month (the test used to break on 1 Dec 2026).
+const budgetNow=new Date(),budgetYm=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`;
+const budgetThis=budgetYm(budgetNow)+'-01',budgetPrev=budgetYm(new Date(budgetNow.getFullYear(),budgetNow.getMonth()-1,15))+'-15';
 const budgetCtx=vm.createContext({
  Date,String,Number,Math,Boolean,Set,Map,Array,Intl,
  navigator:{language:'en-GB'},state:{language:'ro'},
  learningLabel:(a,b)=>a,shopVoiceFold:s=>String(s).toLowerCase(),localStorage:{
  getItem:key=>key==='mypocketai.budget.v1'?JSON.stringify({baseCurrency:'GBP',openingBalance:null,entries:[
- {id:'a',type:'income',title:'Wages',date:'2026-11-06',amount:3500,baseAmount:3500,currency:'GBP'},
- {id:'b',type:'expense',title:'Tesco',date:'2026-11-06',amount:45,baseAmount:45,currency:'GBP'},
- {id:'c',type:'expense',title:'Old',date:'2026-10-30',amount:10,baseAmount:10,currency:'GBP'}
+ {id:'a',type:'income',title:'Wages',date:budgetThis,amount:3500,baseAmount:3500,currency:'GBP'},
+ {id:'b',type:'expense',title:'Tesco',date:budgetThis,amount:45,baseAmount:45,currency:'GBP'},
+ {id:'c',type:'expense',title:'Old',date:budgetPrev,amount:10,baseAmount:10,currency:'GBP'}
  ]}):null
  },notify:()=>{}
 });

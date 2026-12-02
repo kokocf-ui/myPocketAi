@@ -1,0 +1,56 @@
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import {pathToFileURL} from 'node:url';
+import path from 'node:path';
+import {chromium} from 'playwright-core';
+const {default:app}=await import(process.env.POCKET_BUNDLE?pathToFileURL(path.resolve(process.env.POCKET_BUNDLE)).href:'./index.js');
+let html=await(await app.fetch(new Request('https://test.local/'))).text();
+const hook=String.raw`
+window.__mixed={
+ init(data){state.language='ro';pocketRevealMainApp();openModule('maps');state.lastTransitChoice={kind:'transit',mixedJourney:true,transitDirect:true,journeyOrigin:{latitude:51.48,longitude:.29,label:'Locația mea GPS'},transitDestination:{latitude:47.05,longitude:21.92,label:'Adresa finală Oradea'}};document.getElementById('moduleQuickLayer').classList.add('open');document.getElementById('moduleQuickLayer').setAttribute('aria-hidden','false');renderMixedUnifiedResults(data,state.lastTransitChoice)},
+ wizard(){
+  oneFieldJourneyIncoming={selected_origin:{latitude:51.48,longitude:.29,label:'District label',city:'Grays',country_code:'GB'},
+   selected_destination:{latitude:47.05,longitude:21.92,label:'Piața Unirii',city:'Oradea',country_code:'RO'}};
+  runModuleSearch=async choice=>{window.__capturedMixedChoice=choice};
+  showOneFieldJourney({kind:'transit',mixedJourney:true});
+ },
+ async select(){await selectTransitJourney(state.lastTransitResponse.transit,0)}
+};`;
+html=html.replace('function extraFunGames(){',hook+'\nfunction extraFunGames(){');
+const at=m=>new Date(Date.now()+m*60000).toISOString();
+const a={latitude:51.48,longitude:.29},via={latitude:48.85,longitude:2.35},d={latitude:47.05,longitude:21.92};
+const data={international_journey:true,flight_search_status:'candidate_results_only',transit_available:true,transit:[{
+ provider:'Fixture schedule',time_zone:'Europe/London',startDateTime:at(60),arrivalDateTime:at(600),durationMinutes:540,
+ boarding_stop:{...a,label:'London station',departure_time:at(60)},
+ legs:[{mode:'train',from:'London station',to:'Paris station',departurePoint:a,arrivalPoint:via,operator:'Eurostar',departureTime:at(60),arrivalTime:at(200)},
+ {mode:'coach',from:'Paris coach terminal',to:'Oradea terminal',departurePoint:via,arrivalPoint:d,operator:'FlixBus',departureTime:at(260),arrivalTime:at(600)}]}],
+ operator_options:[{mode:'coach',from:'London',to:'Oradea',operator:'FlixBus'}],
+ flight_candidates:[{itinerary:{completeDoorToDoor:false}}]};
+const server=createServer((req,res)=>{res.setHeader('content-type','text/html;charset=utf-8');res.end(html)});await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,headless:true,args:['--no-sandbox']});
+try{
+ for(const width of [360,393,430]){
+  const page=await browser.newPage({viewport:{width,height:817},isMobile:true,hasTouch:true}),errors=[];let external=0;
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.route('**/*',route=>{if(route.request().url().startsWith('http://127.0.0.1:'))return route.continue();external++;return route.abort()});
+  await page.goto('http://127.0.0.1:'+server.address().port+'/?nativeLaunch=1');await page.evaluate(d=>window.__mixed.init(d),data);
+  const body=page.locator('#moduleLayerBody');
+  assert.equal(await body.locator('.transit-journey-choice').count(),1,'Only the complete endpoint-anchored fixture is shown');
+  assert.equal(await body.locator('.mixed-unverified-candidate').count(),0,'Operator-only and flight-only evidence are hidden');
+  await page.evaluate(d=>window.__mixed.init(d),{...data,transit:[]});
+  assert.equal(await body.locator('.transit-journey-choice').count(),0);
+  assert.equal(await body.locator('.mixed-no-routes-note').count(),1);
+  await page.evaluate(d=>window.__mixed.init(d),{...data,transit:[{...data.transit[0],legs:[{...data.transit[0].legs[0],unverifiedConnection:true},data.transit[0].legs[1]]}]});
+  assert.equal(await body.locator('.transit-journey-choice').count(),0,'An unverified first stage is not presented as a journey');
+  const beforeWizard=external;
+  await page.evaluate(()=>window.__mixed.wizard());
+  await body.getByRole('button',{name:'Transport mixt',exact:true}).tap();
+  await body.getByRole('button',{name:'Caută trasee',exact:true}).tap();
+  const selected=await page.evaluate(()=>window.__capturedMixedChoice);
+  assert.equal(selected.journeyOrigin.city,'Grays','Actual wizard retains structured origin, not an ambiguous label');
+  assert.equal(selected.transitDestination.city,'Oradea','Actual wizard retains destination city for train/coach discovery');
+  assert.equal(external,beforeWizard,'Calendar handoff does not trigger an extra search');
+  assert.deepEqual(errors,[]);await page.close();
+ }
+ console.log('PASS production mobile 360/393/430: complete door-to-door fixtures only, incomplete alternatives withheld, wizard preserved');
+}finally{await browser.close();await new Promise(ok=>server.close(ok))}

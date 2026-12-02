@@ -119,10 +119,69 @@ assert.ok(borderRequests.some(q=>
  'A pooled flight search must not suppress independently requested direct regional services');
 assert.equal(borderResult.candidates.length,1);
 assert.equal(borderResult.candidates[0].legs[0].airline,'Wizz Air UK');
-assert.ok(borderRequests.every(q=>q.outboundDate==='2026-11-20'),
- 'Selected calendar day is never silently replaced');
+assert.deepEqual([...new Set(borderRequests.map(q=>q.outboundDate))],['2026-11-20','2026-11-19'],
+ 'The preferred day and the previous day are both explicitly checked');
 assert.ok(borderRequests.length<=9,'Flight coverage must respect the free search budget');
-assert.equal(borderResult.datesChecked[0].airportQueries.length,borderRequests.length,
+assert.equal(borderResult.datesChecked.reduce((n,d)=>n+d.airportQueries.length,0),borderRequests.length,
  'Diagnostics show exactly which pairs were checked rather than claiming full coverage');
 
 console.log('PASS: progressive earliest-day flight discovery, deduplication, optional date and opt-in');
+
+const attemptedGateways=[];
+const recoveredAirport=await discoverMixedFlightCandidates(env,{
+ origin:nearBorderOrigin,destination:nearBorderDestination,departureAt:'2026-11-20T02:00:00Z',
+ discover:airportList,maxProviderQueries:9,
+ search:async(_,q)=>{
+  attemptedGateways.push(q);
+  if(q.departureAirports.length===1&&q.departureAirports[0]==='LTN')return {status:'candidate_results_only',candidates:[wizzDirect]};
+  return {status:'invalid_airport_query',diagnostic:'Invalid airport',candidates:[]};
+ }
+});
+assert.ok(recoveredAirport.candidates.length,'One rejected airport query cannot suppress later independent gateways');
+assert.equal(recoveredAirport.airportQueryRejected,true);
+assert.equal(recoveredAirport.searchIncomplete,true);
+assert.ok(attemptedGateways.length<=9);
+assert.equal(new Set(attemptedGateways.map(q=>JSON.stringify([q.departureAirports,q.arrivalAirports,q.stops]))).size,attemptedGateways.length,
+ 'Never retry the same invalid airport query');
+for(const status of ['free_quota_not_confirmed','search_http_401','search_http_403','search_http_429','provider_error']){
+ let stops=0;
+ await discoverMixedFlightCandidates(env,{origin:nearBorderOrigin,destination:nearBorderDestination,
+  departureAt:'2026-11-20T02:00:00Z',now:Date.parse('2026-11-18T10:00:00Z'),discover:airportList,maxProviderQueries:9,
+  search:async()=>{stops++;return {status,candidates:[]}}
+ });
+ assert.equal(stops,1,status+' must stop immediately, not expand into retries');
+}
+
+// Regression: the first and cheapest domestic search must cover the nearby
+// origin and both major arrival airports before a broad six-by-six request.
+{
+ const from={latitude:47.06,longitude:21.95,country_code:'RO'},to={latitude:44.44,longitude:26.10,country_code:'RO'};
+ const observed=[];
+ const route={legs:[{from:'OMR',to:'OTP',startLocal:'2026-12-02 09:00',endLocal:'2026-12-02 10:20',flightNumber:'fixture'}]};
+ const result=await discoverMixedFlightCandidates(env,{origin:from,destination:to,
+  departureAt:'2026-12-02T01:21:00Z',now:Date.parse('2026-11-30T12:00:00Z'),maxProviderQueries:3,
+  discover:async(_,p)=>({airports:(p===from?['OMR','DEB','CLJ']:['BBU','OTP','ROU','GHV']).map(iata=>({iata,country_code:'RO'}))}),
+  search:async(_,q)=>{observed.push(q);return {status:'candidate_results_only',candidates:observed.length===1?[route]:[]}}
+ });
+ assert.deepEqual(observed[0].departureAirports,['OMR']);
+ assert.deepEqual(observed[0].arrivalAirports,['BBU','OTP']);
+ assert.equal(observed[0].stops,1);
+ assert.equal(result.candidates[0].legs[0].to,'OTP');
+ assert.ok(observed.length<=3);
+ assert.ok(observed.some(q=>q.outboundDate==='2026-12-01'),'Previous day remains in budget');
+}
+
+// A Romanian midnight departure is on the local calendar day, not the
+// preceding UTC date. Preserve the day-before search without guessing flights.
+{
+ const from={latitude:47.06,longitude:21.95,country_code:'RO'},to={latitude:44.44,longitude:26.10,country_code:'RO'};
+ const seen=[];
+ const result=await discoverMixedFlightCandidates(env,{origin:from,destination:to,
+  departureAt:'2026-12-01T22:30:00Z',now:Date.parse('2026-11-30T12:00:00Z'),maxProviderQueries:2,
+  discover:async(_,p)=>({airports:(p===from?['OMR']:['OTP']).map(iata=>({iata,country_code:'RO'}))}),
+  search:async(_,q)=>{seen.push(q.outboundDate);return {status:'candidate_results_only',candidates:[]}}
+ });
+ assert.deepEqual(seen,['2026-12-02','2026-12-01']);
+ assert.equal(result.providerSearchCount,2);
+}
+console.log('PASS selected Romanian local calendar date and stop after provider errors across multiple days');

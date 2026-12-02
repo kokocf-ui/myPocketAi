@@ -1,99 +1,34 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-
+import {mixedCompleteGroundJourney} from './mixed_complete_journey.mjs';
+import {transitStopCount} from './transit_stop_counts.mjs';
+import {transportTicketUrl} from './transport_ticket_links.mjs';
 const frontend=readFileSync(new URL('./index.js',import.meta.url),'utf8');
-const start=frontend.indexOf('function renderMixedUnifiedResults(');
-const end=frontend.indexOf('function renderTransitChoices(',start);
-assert.ok(start>0&&end>start,'One unified result view exists');
-const snippet=frontend.slice(start,end);
-assert.ok(snippet.includes('appendMixedGroundOperatorCards(host,providers,choice)'));
-assert.ok(snippet.includes('appendMixedAirCandidateCards(host,flights,choice)'));
-assert.ok(!snippet.includes('moduleStatus('),'No separate flight-only window');
-assert.ok(!snippet.includes('Actualizează legăturile terestre'),
- 'Selecting a flight must not offer a search trigger');
-assert.ok(!snippet.includes('/api/mixed-flight-connections'),
- 'No network lookup in the selected-card handler');
-
+const start=frontend.indexOf('function renderMixedUnifiedResults('),end=frontend.indexOf('function renderTransitChoices(',start);
+assert.ok(start>0&&end>start);
 class Element{
- constructor(tag){this.tag=tag;this.children=[];this.style={};this.textContent='';this.className='';
-  this.classList={add(){},remove(){}};this.attrs={};
- }
- append(...nodes){this.children.push(...nodes)}
- replaceChildren(...nodes){this.children=[...nodes]}
- setAttribute(name,value){this.attrs[name]=value}
- addEventListener(type,handler){this.events??={};this.events[type]=handler}
+ constructor(tag){this.tag=tag;this.children=[];this.style={};this.textContent='';this.className='';this.classList={add(){},remove(){}};this.attrs={}}
+ append(...nodes){this.children.push(...nodes)} replaceChildren(...nodes){this.children=[...nodes]} setAttribute(n,v){this.attrs[n]=v} addEventListener(){}
 }
-const document={createElement:tag=>new Element(tag)};
-const body=new Element('main'),layer=new Element('div');
-const $=id=>({moduleLayerBody:body,moduleQuickLayer:layer})[id];
-const state={language:'ro',lastTransitChoice:{mixedJourney:true},lastTransitResponse:null};
-let shown=0,selectedFlights=0;
-const resolver=(choice,flight,host)=>{
- selectedFlights++;
- assert.equal(flight.itinerary?.flight?.from,'STN');
- assert.equal(choice.mixedJourney,true);
- host.textContent='Itinerariu pregătit în căutarea inițială';
-};
-const run=new Function('document','state','$','renderTransitChoices','showTransitRetrySelector',
- 'dialogText','mixedFarePresentation','mixedOperatorName','resolveMixedFlightGroundOptions',
- snippet+'\nreturn {renderMixedUnifiedResults};');
-const api=run(document,state,$,()=>{shown++;body.replaceChildren();},()=>{},
- (ro,en)=>ro,item=>item.fareFrom?'De la '+item.fareFrom.amount+' '+item.fareFrom.currency:
- item.fareObserved?'Tarif orientativ: '+item.fareObserved.amount+' '+item.fareObserved.currency:'',
- name=>{const el=new Element('a');el.textContent=name;return el},resolver);
-const data={
- transit:[],
- operator_options:[{operator:'FlixBus',mode:'coach',from:'London',to:'Oradea',
-  url:'https://www.flixbus.co.uk/bus-routes/london-oradea',
-  fareFrom:{amount:92.97,currency:'GBP'},schedule_status:'unavailable'}],
- flight_candidates:[{legs:[{from:'STN',to:'CLJ',startLocal:'2026-11-20 06:15',
-  endLocal:'2026-11-20 10:55',airline:'Test airline'}],
-  fareObserved:{amount:75,currency:'GBP'},
-  itinerary:{flight:{from:'STN',to:'CLJ'},accessJourney:null,egressJourney:null,
-   completeDoorToDoor:false}}]
-};
-const choice={kind:'transit',mixedJourney:true,journeyOrigin:{label:'My home'},
- transitDestination:{label:'Final address'}};
-api.renderMixedUnifiedResults(data,choice);
-assert.equal(shown,1);
-assert.equal(body.children.filter(e=>e.className.includes('mixed-unified-section-title')).length,2);
-let cards=body.children.filter(e=>e.className.includes('mixed-unverified-candidate'));
-assert.equal(cards.length,2);
-assert.equal(cards[0].children[1].textContent,'🚌');
-assert.equal(cards[1].children[1].textContent,'✈️');
-
-cards[0].onclick();
-assert.equal(body.children[0].tag,'button','Back stays inside results');
-const link=body.children.find(e=>e.tag==='a');
-assert.equal(link?.href,'https://www.flixbus.co.uk/bus-routes/london-oradea');
-assert.equal(link?.textContent,'FlixBus');
-assert.ok(body.children.some(e=>e.className==='mixed-unverified-access-leg'));
-assert.ok(body.children.some(e=>e.className==='mixed-unverified-egress-leg'));
-body.children[0].onclick();
-assert.equal(shown,2);
-cards=body.children.filter(e=>e.className.includes('mixed-unverified-candidate'));
-cards[1].onclick();
-assert.equal(selectedFlights,1,'Tap opens PRECOMPUTED itinerary directly');
-assert.ok(body.children.some(e=>e.className==='mixed-selected-itinerary'));
-assert.ok(!body.children.some(e=>e.textContent==='Actualizează legăturile terestre'));
-
-const combined={...data,ground_connections:[{
- id:'ground-connection:0',from:'London',to:'Oradea',transferCity:'Brussels',
- segments:[{mode:'train',from:'London',to:'Brussels',operator:'Eurostar',
-  url:'https://www.eurostar.com/uk-en/train/london-to-brussels'},
-  {mode:'coach',from:'Brussels',to:'Oradea',operator:'FlixBus',
-  url:'https://www.flixbus.com/bus-routes/brussels-oradea'}],
- timetable_verified:false,door_to_door_complete:false
-}]};
-api.renderMixedUnifiedResults(combined,choice);
-cards=body.children.filter(e=>e.className.includes('mixed-unverified-candidate'));
-assert.equal(cards.length,3);
-assert.equal(cards[0].children[1].textContent,'🚆 → 🚌');
-cards[0].onclick();
-const sources=body.children.filter(e=>e.tag==='section'&&e.children.some(c=>c.tag==='a'));
-assert.equal(sources.length,2,'Both operator links remain available');
-assert.equal(sources[0].children[1].href,'https://www.eurostar.com/uk-en/train/london-to-brussels');
-assert.equal(sources[1].children[1].href,'https://www.flixbus.com/bus-routes/brussels-oradea');
-assert.ok(body.children.some(e=>e.className==='mixed-unverified-access-leg'));
-assert.ok(body.children.some(e=>e.className==='mixed-unverified-egress-leg'));
-console.log('PASS mixed results: direct flight details, FlixBus evidence, no search trigger');
+const document={createElement:t=>new Element(t),querySelector:()=>null},body=new Element('main'),state={language:'ro',lastTransitChoice:{mixedJourney:true},lastTransitResponse:null};
+const $=()=>body;let options=[];
+const run=new Function('document','state','$','renderTransitChoices','showTransitRetrySelector','clearTransitOptionsViewport','dialogText','mixedFarePresentation','mixedOperatorName','resolveMixedFlightGroundOptions','transportTicketUrl','mixedCompleteGroundJourney','transitStopCount',frontend.slice(start,end)+';return {renderMixedUnifiedResults};');
+const api=run(document,state,$,list=>{options=list;body.replaceChildren()},()=>{},()=>{},(ro,en)=>ro,()=>'',()=>new Element('a'),()=>{},transportTicketUrl,mixedCompleteGroundJourney,transitStopCount);
+const a={latitude:47,longitude:22,label:'Origin'},b={latitude:47.01,longitude:22},c={latitude:44,longitude:26},d={latitude:44.01,longitude:26,label:'Destination'};
+const at=n=>new Date(Date.parse('2026-12-02T08:00:00Z')+n*60000).toISOString();
+const walk=(from,to,i,j)=>({mode:'walking',from:'Address',to:'Stop',departurePoint:from,arrivalPoint:to,departureTime:at(i),arrivalTime:at(j),verified:true});
+const vehicle={mode:'coach',from:'Autogara Oradea',to:'Autogara Bucuresti',departurePoint:b,arrivalPoint:c,departureTime:at(20),arrivalTime:at(400)};
+const full={startDateTime:at(0),arrivalDateTime:at(420),legs:[walk(a,b,0,15),vehicle,walk(c,d,410,420)]};
+const choice={mixedJourney:true,journeyOrigin:a,transitDestination:d};
+const raw={...full,legs:[{...vehicle,from:'Oradea',departurePoint:undefined}]};
+const partial={id:'open-surface:0',completeDoorToDoor:false,legs:[vehicle]};
+const operator={mode:'coach',operator:'FlixBus',from:'Oradea',to:'Bucuresti'};
+api.renderMixedUnifiedResults({transit:[raw],operator_options:[operator],scheduled_surface_options:[partial],flight_candidates:[{itinerary:{completeDoorToDoor:false}}]},choice);
+assert.equal(options.length,0,'Unverified intercity-only, operator-only and partial flight options are not presented as door-to-door journeys');
+assert.ok(body.children.some(c=>c.className==='mixed-no-routes-note'));
+api.renderMixedUnifiedResults({transit:[raw,full]},choice);
+assert.equal(options.length,1);assert.equal(options[0],full,'Only the journey with door endpoints, boarding place and complete schedule appears');
+const missing={...full,legs:[{...full.legs[0],unverifiedConnection:true},...full.legs.slice(1)]};
+api.renderMixedUnifiedResults({transit:[missing]},choice);assert.equal(options.length,0);
+assert.match(frontend,/const onMixedProgress=\(\)=>\{\}/,'No interim options before final event');
+console.log('PASS mixed results: complete endpoint-anchored journeys only; raw city-to-city and interim options withheld');

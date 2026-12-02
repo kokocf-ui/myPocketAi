@@ -53,7 +53,7 @@ for(const id of ['eng-geo-y1-local','eng-geography-y1-sub1','eng-geography-y1-su
  assert.ok(guide.every(row=>row.length===4&&row[2].length>90&&row[3].length>90),id+' must have real bilingual theory');
 }
 // Study topics must cover more than a handful of cards for every mapped year.
-for(const [country,years] of [['RO',['4','5','6','7','8','9','10','11','12']],['GB-ENG',Array.from({length:13},(_,i)=>'Y'+(i+1))]]){
+for(const [country,years] of [['RO',['4','5','6','7','8','9','10','11','12']],['GB-ENG',Array.from({length:13},(_,i)=>'Y'+(i+1))],['MD',['5','6','7','8','9','10','11','12']],['FR',['CM1','CM2','6e','5e','4e','3e','2nde','1re','terminale']]]){
  for(const subject of ['history','geography'])for(const grade of years){
   const n=Number(String(grade).replace('Y',''));
   const level=country==='RO'?n<=4?'beginner':n<=8?'lower':'medium':n<=6?'beginner':n<=9?'lower':'medium';

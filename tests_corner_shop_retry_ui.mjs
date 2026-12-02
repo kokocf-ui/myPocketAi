@@ -5,7 +5,7 @@ const start=source.indexOf('async function fetchQuickPlaceResponse(');
 const end=source.indexOf('async function runModuleSearch(choice){',start);
 assert.ok(start>=0&&end>start,'Small-shop retry implementation is present');
 const fragment=source.slice(start,end);
-assert.match(source,/fetchQuickPlaceResponse\(body,query,searchAbort.signal,choice.kind==='places'\)/,'Every POI category gets transient retry; transit does not');
+assert.match(source,/fetchQuickPlaceResponse\(body,query,searchAbort.signal,choice.kind==='places'[,)]/,'Every POI category gets transient retry; transit does not');
 assert.doesNotMatch(source,/retry\.textContent=dialogText\('Reîncearcă căutarea'/,
  'No manual retry control appears in any Hoteluri/Hărți POI category');
 assert.match(source,/const fromSmallShop=state\.navigationReturnContext\?\.choice\?\.placeCategory==='corner_shop'/,

@@ -52,7 +52,7 @@ assert.match(backend,/assistantJourneyHandoff\(data\.message\)/);
 assert.match(backend,/exact_number_required/);
 const frontSource=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 assert.match(frontSource,/ONE_FIELD_JOURNEY_SCRIPT/);
-assert.match(frontSource,/function showJourneyMode\(choice\)\{\n if\(choice\?\.mixedJourney\)\{showOneFieldJourney/);
+assert.match(frontSource,/function showJourneyMode\(choice\)\{\n if\(choice\?\.mixedJourney\)\{showTwoFieldJourney/);
 assert.match(frontSource,/if\(state\.currentView==='assistant'\)\{const route=assistantJourneyHandoff\(message\)/);
 assert.match(frontSource,/if\(state\.currentView==='assistant'\)\{\n  const point=data\.route_context\.destination;/,'Verified Assistant POI handoff must redirect to Deplasare');
 const oneField=readFileSync(new URL('./one_field_journey_ui.mjs',import.meta.url),'utf8');

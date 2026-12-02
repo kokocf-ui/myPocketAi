@@ -15,7 +15,7 @@ const ids=PRACTICAL_COURSES.map(x=>x.id);
 assert.equal(ids.length,6,'Six useful practical learning disciplines');
 assert.equal(new Set(ids).size,6);
 assert.deepEqual(PRACTICAL_LEVELS.map(x=>x.id),['beginner','intermediate','advanced']);
-assert.equal(PRACTICAL_COUNTRIES.length,13,'Country-dependent official references');
+assert.equal(PRACTICAL_COUNTRIES.length,14,'Country-dependent official references');
 assert.deepEqual(new Set(PRACTICAL_COUNTRIES.map(x=>x[0])),new Set(EXAM_COUNTRY_CODES));
 assert.ok(PRACTICAL_STATEMENT.includes('certificare')&&PRACTICAL_STATEMENT.includes('juridică'));
 assert.ok(PRACTICAL_COUNTRIES.every(x=>x.length===3),'Country selection must not have an unrelated generic source URL');
@@ -187,4 +187,4 @@ assert.match(PRACTICAL_UI_SCRIPT,/practical-chapter-return/);
 assert.doesNotMatch(PRACTICAL_UI_SCRIPT,/panel\.append\(educationTopicPicker\(/,'The practical lesson menu has no chapter search drawer');
 assert.match(html,/\.practical-choice-tile/,'Practical tiles match the Mathematics card layout');
 
-console.log('PASS practical courses: 6 domains, 36 lessons, 13 country references, two quiz variants per chapter, scoring, PDF, Android navigation and one-tap selectors');
+console.log('PASS practical courses: 6 domains, 36 lessons, 14 country references, two quiz variants per chapter, scoring, PDF, Android navigation and one-tap selectors');

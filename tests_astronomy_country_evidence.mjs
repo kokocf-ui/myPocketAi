@@ -38,6 +38,21 @@ assert.equal(frCm2.sourceYear,2023,'2023 cycle-3 programme remains applicable in
 assert.equal(fr6.sourceYear,2023,'2023 cycle-3 programme remains applicable in 6e for 2026/27');
 assert.equal(frCm1.sourceYear,2026,'2026 cycle-3 programme applies to CM1 first');
 assert.equal(frCm2.supercessionConfirmed,false,'do not presume earlier 2023 programme expired');
+// Sciences verification round 28.11.2026: today's finished countries carry
+// verified astronomy evidence, not just framework guesses.
+const gbKs3=astronomyNationalAlignment({country:'GB-ENG',stage:'lower',grade:'Y8'});
+assert.equal(gbKs3.status,'documented-topics','England KS3 has the statutory Space physics strand');
+assert.ok(['solar','sky','stars','distances'].every(t=>gbKs3.topicIds.includes(t)),
+ 'KS3 Space physics covers sun-as-star, seasons/tilt, galaxies and the light year (gravity stays in the physics subject)');
+assert.ok(gbKs3.source.includes('national-curriculum-in-england-science-programmes-of-study'));
+assert.ok(gbKs3.sourceTitle.includes('prescribed at key-stage level'),
+ 'England KS3 astronomy stays honest: strand content is official, the Y7/Y8/Y9 allocation is school-decided');
+const md9=astronomyNationalAlignment({country:'MD',stage:'lower',grade:'9'});
+assert.equal(md9.status,'documented-topics','MD class IX teaches the Solar System inside Fizică (MECC 906/2019)');
+assert.deepEqual(md9.topicIds,['solar']);
+assert.ok(md9.source.includes('fizica_gimnaziu_ro.pdf'));
+const mdUpper=astronomyNationalAlignment({country:'MD',stage:'upper',grade:'10'});
+assert.equal(mdUpper.status,'documented-framework','MD liceu keeps the Physics/Astronomy 906/2019 framework reference');
 assert.equal(astronomyNationalAlignment({country:'SI',stage:'lower',grade:'7'}).kind,'optional-standalone');
 assert.equal(astronomyNationalAlignment({country:'SI',stage:'lower',grade:'7'}).sourceYear,1999,
  'Older officially listed elective must not be dropped because of its date');

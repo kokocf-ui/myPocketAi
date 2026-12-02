@@ -1,19 +1,25 @@
 import {HG_GENERAL_GRADE_LESSONS} from './education_general_paths.mjs';
 import {RO_GRADE_LESSONS} from './education_grade_lessons_ro.mjs';
 import {ENGLAND_GRADE_LESSONS} from './education_grade_lessons_eng.mjs';
+import {MD_GRADE_LESSONS} from './education_grade_lessons_md.mjs';
+import {FR_GRADE_LESSONS} from './education_grade_lessons_fr.mjs';
+import {IT_GRADE_LESSONS} from './education_grade_lessons_it.mjs';
+import {PL_GRADE_LESSONS} from './education_grade_lessons_pl.mjs';
+import {DE_GRADE_LESSONS} from './education_grade_lessons_de.mjs';
+import {UNIVERSITY_HG_LESSONS,UNIVERSITY_HG_YEARS} from './education_university_hg_europe.mjs';
 // Explicit country and grade mapping; only marked official where curriculum source is verified.
 export const EDUCATION_SCHOOL_YEARS={
  RO:{
   beginner:Array.from({length:4},(_,i)=>({id:String(i+1),ro:'Clasa a '+(i+1)+'-a',en:'Grade '+(i+1)})),
   lower:Array.from({length:4},(_,i)=>({id:String(i+5),ro:'Clasa a '+(i+5)+'-a',en:'Grade '+(i+5)})),
   medium:Array.from({length:4},(_,i)=>({id:String(i+9),ro:'Clasa a '+(i+9)+'-a',en:'Grade '+(i+9)})),
-  advanced:[{id:'universitate',ro:'Universitate',en:'University'}]
+  advanced:UNIVERSITY_HG_YEARS['RO']
  },
  'GB-ENG':{
   beginner:Array.from({length:6},(_,i)=>({id:'Y'+(i+1),ro:'Year '+(i+1),en:'Year '+(i+1)})),
   lower:Array.from({length:3},(_,i)=>({id:'Y'+(i+7),ro:'Year '+(i+7),en:'Year '+(i+7)})),
   medium:Array.from({length:4},(_,i)=>({id:'Y'+(i+10),ro:'Year '+(i+10),en:'Year '+(i+10)})),
-  advanced:[{id:'university',ro:'Universitate',en:'University'}]
+  advanced:UNIVERSITY_HG_YEARS['GB-ENG']
  }
 };
 export const HG_SCHOOL_PLANS={
@@ -773,7 +779,94 @@ for(const [subject,levels] of Object.entries(HG_GENERAL_GRADE_LESSONS)){
  }
 }
 
-export const HG_SCHOOL_SOURCES={RO:{history:{grades:['5','6','7','8'],source:'https://www.edu.ro/Ordin_ministru_3393_2017'},geography:{grades:[],source:'https://www.edu.ro/manuale-scolare'}},'GB-ENG':{history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9'],source:'https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study'},geography:{grades:[],source:'https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study'}}};
+// Per-grade official documents. gradeSources overrides the default source for
+// specific years: Romania's liceum programmes live under the edu.ro approved
+// manuals page, England's KS4/KS5 follow the published exam-board
+// specifications (AQA GCSE 8145/8035, A-level 7042/7037) because the
+// National Curriculum is disapplied at Key Stage 4 and 5.
+export const HG_SCHOOL_SOURCES={
+ RO:{
+  history:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://www.edu.ro/Ordin_ministru_3393_2017',
+   gradeSources:{'9':'https://www.edu.ro/manuale-scolare','10':'https://www.edu.ro/manuale-scolare',
+    '11':'https://www.edu.ro/manuale-scolare','12':'https://www.edu.ro/manuale-scolare'}},
+  geography:{grades:['4','5','6','7','8','9','10','11','12'],
+   source:'https://www.edu.ro/manuale-scolare'}
+ },
+ 'MD':{
+  history:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://mecc.gov.md/sites/default/files/istoria_rom_si_univ_gimnaziu_ro.pdf',
+   gradeSources:{'10':'https://mecc.gov.md/sites/default/files/istoria_roman_si_univ_liceu_ro.pdf',
+    '11':'https://mecc.gov.md/sites/default/files/istoria_roman_si_univ_liceu_ro.pdf',
+    '12':'https://mecc.gov.md/sites/default/files/istoria_roman_si_univ_liceu_ro.pdf'}},
+  geography:{grades:['5','6','7','8','9','10','11','12'],
+   source:'https://mecc.gov.md/sites/default/files/geografie_curriculum_gimnaziu_rom.pdf',
+   gradeSources:{'10':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf',
+    '11':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf',
+    '12':'https://mecc.gov.md/sites/default/files/geografie_liceu_ro.pdf'}}
+ },
+ 'FR':{
+  history:{grades:['CM1','CM2','6e','5e','4e','3e','2nde','1re','terminale'],
+   source:'https://ent2d.ac-bordeaux.fr/disciplines/histoire-geographie/wp-content/uploads/sites/18/2020/08/Programme-HG-cycle-3.pdf',
+   gradeSources:{'5e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
+    '4e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
+    '3e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
+    '2nde':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
+    '1re':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
+    'terminale':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf'}},
+  geography:{grades:['CM1','CM2','6e','5e','4e','3e','2nde','1re','terminale'],
+   source:'https://ent2d.ac-bordeaux.fr/disciplines/histoire-geographie/wp-content/uploads/sites/18/2020/08/Programme-HG-cycle-3.pdf',
+   gradeSources:{'5e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
+    '4e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
+    '3e':'https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4',
+    '2nde':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
+    '1re':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf',
+    'terminale':'https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf'}}
+ },
+ 'IT':{
+  history:{grades:['P3','P4','P5','M1','M2','M3','S1','S2','S3','S4','S5'],
+   source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto',
+   gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S3':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S4':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S5':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}},
+  geography:{grades:['P3','P4','P5','M1','M2','M3','S1','S2'],
+   source:'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto',
+   gradeSources:{'P3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P4':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','P5':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M1':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M2':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','M3':'https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto','S1':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf','S2':'https://www.indire.it/lucabas/lkmw_file/licei2010/STORIA%20E%20GEOGRAFIA_prof.unico.pdf'}}
+ },
+ 'PL':{
+  // Podstawa programowa: szkoła podstawowa — Dz.U. 2017 poz. 356 (historia
+  // kl. IV–VIII, geografia kl. VII–VIII); liceum/technikum — Dz.U. 2018 poz. 469.
+  history:{grades:['IV','V','VI','VII','VIII','L1','L2','L3','L4'],
+   source:'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170000356',
+   gradeSources:{'L1':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L2':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L3':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L4':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469'}},
+  geography:{grades:['VII','VIII','L1','L2','L3','L4'],
+   source:'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170000356',
+   gradeSources:{'L1':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L2':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L3':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469','L4':'https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000469'}}
+ },
+ 'DE':{
+  // Hessen as the representative Land (regional requirement is honest: Land
+  // and school type are chosen explicitly). Kerncurricula: Sekundarstufe I
+  // Gymnasium (Geschichte ab Jgst 6; Erdkunde ab Jgst 5, DGfG-based) and
+  // Kerncurriculum gymnasiale Oberstufe (KCGO, in force 2024/25 E-phase).
+  history:{grades:['6','7','8','9','10','11','12','13'],
+   source:'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf',
+   gradeSources:{'6':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','7':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','8':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','9':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','10':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/g9-geschichte.pdf','11':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','12':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf','13':'https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf'}},
+  geography:{grades:['5','6','7','8','9','10','11','12','13'],
+   source:'https://kultusministerium.hessen.de/Unterricht/Sekundarstufe-I-Kerncurricula',
+   gradeSources:{'11':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','12':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula','13':'https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/gymnasiale-oberstufe-ab-schuljahr-20242025-kerncurricula'}}
+ },
+ 'GB-ENG':{
+  history:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
+   source:'https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study',
+   gradeSources:{Y10:'https://www.aqa.org.uk/subjects/history/gcse/history-8145',
+    Y11:'https://www.aqa.org.uk/subjects/history/gcse/history-8145',
+    Y12:'https://www.aqa.org.uk/subjects/history/as-and-a-level/history-7042',
+    Y13:'https://www.aqa.org.uk/subjects/history/as-and-a-level/history-7042'}},
+  geography:{grades:['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9','Y10','Y11','Y12','Y13'],
+   source:'https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study',
+   gradeSources:{Y10:'https://www.aqa.org.uk/subjects/geography/gcse/geography-8035',
+    Y11:'https://www.aqa.org.uk/subjects/geography/gcse/geography-8035',
+    Y12:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037',
+    Y13:'https://www.aqa.org.uk/subjects/geography/as-and-a-level/geography-7037'}}
+ }};
 
 // Teaching modules supplement the English Key Stage framework with a usable
 // Year-by-Year study table. DfE publishes Key Stage content, not a mandatory
@@ -902,14 +995,16 @@ for(const [subject,years] of Object.entries(ENGLAND_YEAR_STUDY_MODULES)){
 // Add grade-specific subject lessons while retaining established chapter IDs and
 // manually authored core lessons. The mapping is a pedagogical sequence and is
 // never represented as the official mandated order for each year.
-for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LESSONS]]){
+for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LESSONS],['MD',MD_GRADE_LESSONS],['FR',FR_GRADE_LESSONS],['IT',IT_GRADE_LESSONS],['PL',PL_GRADE_LESSONS],['DE',DE_GRADE_LESSONS]]){
  for(const [subject,years] of Object.entries(packs)){
   for(const [grade,rows] of Object.entries(years)){
-   const list=HG_SCHOOL_PLANS[country]?.[subject]?.[grade];if(!list)continue;
+   HG_SCHOOL_PLANS[country]=HG_SCHOOL_PLANS[country]||{};
+   HG_SCHOOL_PLANS[country][subject]=HG_SCHOOL_PLANS[country][subject]||{};
+   const list=HG_SCHOOL_PLANS[country][subject][grade]=HG_SCHOOL_PLANS[country][subject][grade]||[];
    rows.forEach((entry,i)=>{
     const [one,two,focus]=entry;
     const ro=country==='RO'?one:two,en=country==='RO'?two:one;
-    const id=(country==='RO'?'ro':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
+    const id=(country==='RO'?'ro':country==='MD'?'md':country==='FR'?'fr':country==='IT'?'it':country==='PL'?'pl':country==='DE'?'de':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
     if(list.some(e=>e[0]===id||e[1]===ro||e[2]===en))return;
     const query=focus.trim()+' '+(subject==='history'?
       'Învățare: cronologie, terminologie, izvoare autentice, exemplu datat și exercițiu de argumentare.':
@@ -920,10 +1015,66 @@ for(const [country,packs] of [['RO',RO_GRADE_LESSONS],['GB-ENG',ENGLAND_GRADE_LE
  }
 }
 
-// Both History and Geography have statutory framework content at KS1–KS3.
-// This verifies the STAGE only; the year-by-year grouping above is pedagogic.
-HG_SCHOOL_SOURCES['GB-ENG'].geography.grades=['Y1','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9'];
+// University (Bologna first cycle) year-paths for the finished countries.
+// These packs are uniformly [en, ro, focus]; universities own the annual
+// study plans, so rows are advisory over the official disciplinary fields.
+for(const [country,packs] of Object.entries(UNIVERSITY_HG_LESSONS)){
+ for(const [subject,years] of Object.entries(packs)){
+  for(const [grade,rows] of Object.entries(years)){
+   HG_SCHOOL_PLANS[country]=HG_SCHOOL_PLANS[country]||{};
+   HG_SCHOOL_PLANS[country][subject]=HG_SCHOOL_PLANS[country][subject]||{};
+   const list=HG_SCHOOL_PLANS[country][subject][grade]=HG_SCHOOL_PLANS[country][subject][grade]||[];
+   rows.forEach((entry,i)=>{
+    const [one,two,focus]=entry;
+    const en=one,ro=two;
+    const id=(country==='RO'?'ro':country==='MD'?'md':country==='FR'?'fr':country==='IT'?'it':country==='PL'?'pl':country==='DE'?'de':'eng')+'-'+subject+'-'+grade.toLowerCase()+'-unit'+(i+1);
+    if(list.some(e=>e[0]===id||e[1]===ro||e[2]===en))return;
+    const query=focus.trim()+' '+(subject==='history'?
+      'Învățare: cronologie, terminologie, izvoare autentice, exemplu datat și exercițiu de argumentare.':
+      'Învățare: localizare pe hartă, concepte geografice, date și comparație între două locuri.');
+    list.push([id,ro,en,query,'university']);
+   });
+  }
+ }
+}
 
+// KS1–KS3 statutory framework marking now lives in HG_SCHOOL_SOURCES above,
+// extended per grade (NC PoS for KS1–KS3, AQA exam-board specifications for
+// GCSE/A-level years, and the edu.ro manuals page for the Romanian liceum).
+
+
+// University (Bologna first cycle) sources: the national framework/cycle
+// authority per country; universities own the annual study plans.
+const UNIVERSITY_SOURCES={
+ 'RO':'https://www.aracis.ro/',
+ 'GB-ENG':'https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements',
+ 'MD':'https://mecc.gov.md/',
+ 'FR':'https://www.enseignementsup-recherche.gouv.fr/',
+ 'IT':'https://www.mur.gov.it/',
+ 'PL':'https://www.gov.pl/web/nauka',
+ 'DE':'https://www.kmk.org/'
+};
+const UNIVERSITY_GRADE_IDS={
+ 'RO':['universitate-anul-1','universitate-anul-2','universitate-anul-3'],
+ 'GB-ENG':['university-year-1','university-year-2','university-year-3'],
+ 'MD':['higher-education-year-1','higher-education-year-2','higher-education-year-3'],
+ 'FR':['higher-education-year-1','higher-education-year-2','higher-education-year-3'],
+ 'IT':['higher-education-year-1','higher-education-year-2','higher-education-year-3'],
+ 'PL':['higher-education-year-1','higher-education-year-2','higher-education-year-3'],
+ 'DE':['higher-education-year-1','higher-education-year-2','higher-education-year-3']
+};
+for(const [ucountry,ugrades] of Object.entries(UNIVERSITY_GRADE_IDS)){
+ for(const usubject of ['history','geography']){
+  HG_SCHOOL_SOURCES[ucountry]=HG_SCHOOL_SOURCES[ucountry]||{};
+  if(!HG_SCHOOL_SOURCES[ucountry][usubject])HG_SCHOOL_SOURCES[ucountry][usubject]={grades:[],source:UNIVERSITY_SOURCES[ucountry],gradeSources:{}};
+  if(!Array.isArray(HG_SCHOOL_SOURCES[ucountry][usubject].grades))HG_SCHOOL_SOURCES[ucountry][usubject].grades=[];
+  if(!HG_SCHOOL_SOURCES[ucountry][usubject].gradeSources)HG_SCHOOL_SOURCES[ucountry][usubject].gradeSources={};
+  for(const ugrade of ugrades){
+   HG_SCHOOL_SOURCES[ucountry][usubject].grades.push(ugrade);
+   HG_SCHOOL_SOURCES[ucountry][usubject].gradeSources[ugrade]=UNIVERSITY_SOURCES[ucountry];
+  }
+ }
+}
 export function educationYears(country,level){
  const lv=level==='intermediate'?'medium':level;
  return EDUCATION_SCHOOL_YEARS[country]?.[lv]||[{id:'general-'+lv,ro:lv==='beginner'?'Învățare generală — primar':lv==='medium'?'Învățare generală — secundar':'Învățare generală — universitar',en:lv==='beginner'?'General primary learning':lv==='medium'?'General secondary learning':'General university learning'}];
@@ -935,6 +1086,7 @@ export function hgSchoolChapters(country,subject,level,grade){
  const data=specific||general;
  const source=HG_SCHOOL_SOURCES[country]?.[subject];
  const official=Boolean(specific&&source?.grades?.includes(String(grade)));
- return {status:official?'official-framework':'general-learning',source:official?source.source:null,
+ const officialSource=official?(source.gradeSources?.[String(grade)]||source.source):null;
+ return {status:official?'official-framework':'general-learning',source:officialSource,
   chapters:data.map(([id,ro,en,query])=>({id,ro,en,query,period:'',curriculumGrade:grade,status:official?'official-framework':'general-learning'}))};
 }

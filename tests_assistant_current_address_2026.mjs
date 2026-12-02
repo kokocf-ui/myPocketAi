@@ -56,12 +56,20 @@ try{
   }),{AI:{run:async()=>{throw Error('Address question must not call AI')}}});
   const result=await response.json();
   assert.equal(response.status,200,message);
+  if(result.language_mismatch){
+   assert.equal(result.detected_language,'en');
+   const english=await worker.fetch(new Request('https://test.invalid/api/chat',{
+    method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({message,language:'en',module:'assistant',history:[],location_requested:true,
+     location:{latitude:51.479,longitude:0.29,accuracy:5,updatedAt:Date.now()}})
+   }),{AI:{run:async()=>{throw Error('Address must not call AI')}}});
+   const location=await english.json();assert.equal(location.current_location,true,message);assert.equal(location.address_is_estimate,true);assert.equal(location.nearby_addresses.length,2);continue;
+  }
   assert.equal(result.current_location,true,JSON.stringify({message,result}));
   assert.equal(result.address_is_estimate,true);
   assert.equal(result.house_number,null);
   assert.match(result.reply,/Locație aproximativă: Mill Lane, Grays/);
-  assert.match(result.reply,/Coduri poștale din apropiere \(neconfirmate\): RM20 4YD/);
-  assert.match(result.reply,/RM20 4YE/);
+  assert.doesNotMatch(result.reply,/Coduri poștale din apropiere|RM20 4YD/);
+  assert.equal(result.postcode,null);assert.deepEqual(result.nearby_postcodes,[]);
   assert.match(result.reply,/Nu pot confirma numărul clădirii/);
   assert.match(result.reply,/12 Mill Lane/);
   assert.match(result.reply,/14 Mill Lane/);
@@ -98,4 +106,4 @@ vm.runInContext(script.slice(start,end),ctx);
 for(const q of questions)assert.equal(ctx.requestUsesLocation(q),true,'Frontend must request fresh GPS: '+q);
 for(const q of ['Ce înseamnă adresa IP?', 'Cum funcționează GPS?', 'La ce temperatură fierbe apa?'])
  assert.equal(ctx.requestUsesLocation(q),false,'Non-location question: '+q);
-console.log('PASS self-address variants, GPS requirement, nearby candidate addresses, unconfirmed postcode and honest precision');
+console.log('PASS self-address variants, GPS requirement, nearby candidate addresses, hidden unconfirmed postcodes and honest precision');

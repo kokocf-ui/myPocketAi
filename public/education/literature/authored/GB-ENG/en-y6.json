@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "beginner",
+ "grade": "Y6",
+ "sourceLanguage": "en",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study",
+ "sourceTitle": "National curriculum in England: English programmes of study (KS2)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Original tests · England · exam preparation",
+  "We learn",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check yourself",
+  "Original exercises, not an official assessment or textbook text. Read with an adult if needed.",
+  "If you did not understand: in your own words, step by step",
+  "Answers (check after you finish)"
+ ],
+ "chapters": {
+  "eu-year-gb-eng-beginner-y6-parcurs": {
+   "en": {
+    "title": "The journey to KS2 English tests",
+    "theory": "Year 6 English combines reading comprehension (retrieval, inference, vocabulary in context) and grammar, punctuation and spelling. The work follows one order: read the whole text, answer with evidence, then check technical accuracy. Writing tasks expect paragraphs planned around a purpose and audience.",
+    "sample": "Example journey: read the text twice (6 minutes), answer retrieval questions with a short quote (10 minutes), answer inference questions explaining how you know (12 minutes), grammar and punctuation section (10 minutes), proofread everything (7 minutes).",
+    "worked": "Step 1: read the text fully. Step 2: answer with a quote for every retrieval question. Step 3: for inference, give the evidence and your deduction. Step 4: apply the spelling and punctuation rules you know. Step 5: reread and correct.",
+    "exercises": [
+     "Write your own five-step plan for a reading test and apply it to a short text.",
+     "Explain why every answer needs evidence from the text.",
+     "List three punctuation marks you must check before handing in.",
+     "Practise one retrieval and one inference question and compare the answers.",
+     "Explain to a partner the difference between quoting and copying."
+    ],
+    "test": [
+     "What two skill areas does KS2 English test?",
+     "Why must answers use evidence?",
+     "What is the difference between retrieval and inference?",
+     "How long should you spend rereading?",
+     "What does planning a paragraph mean?"
+    ],
+    "steps": [
+     "Read the explanation and example, then repeat the five steps aloud.",
+     "Practise with an easy text: quotes first, deductions second.",
+     "Compare your steps with the example and fix any missing stage."
+    ],
+    "answers": [
+     "Reading comprehension and grammar, punctuation and spelling (GPS).",
+     "Evidence makes the answer checkable and stops guesses.",
+     "Retrieval copies information; inference deduces what the text implies.",
+     "Around five to seven minutes: spelling, punctuation, agreement.",
+     "Choosing the idea, the sentences and the words for a purpose."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-intelegere": {
+   "en": {
+    "title": "Reading comprehension: retrieval and inference",
+    "theory": "Retrieval questions want information written in the text; inference questions want what the text implies, proved by a detail. The method: locate, quote briefly, explain. Never answer from imagination — every idea must be traceable to words on the page.",
+    "sample": "Example: «Milan hesitated at the gate, tightening his grip on the rucksack.» Retrieval: he was at a gate. Inference: he was nervous about entering — «hesitated» and «tightening his grip» show worry through physical detail.",
+    "worked": "Question: «How does the writer show Milan's feelings?» Answer developed: the writer shows nervousness through actions rather than naming it — Milan «hesitated» and «tightened his grip»; these physical details let the reader infer anxiety. The answer quotes both details and states the deduction.",
+    "exercises": [
+     "Find three retrieval facts and two inferences in a short text, quoting for each.",
+     "Explain how a verb choice reveals a character's feeling.",
+     "Write two inference questions for a passage and answer them with evidence.",
+     "Show the difference between a quote and an explanation with one example.",
+     "Summarise a paragraph in one sentence using your own words."
+    ],
+    "test": [
+     "What does a retrieval answer need?",
+     "How do you prove an inference?",
+     "How do writers show feelings without naming them?",
+     "What is the risk of answering without evidence?",
+     "What does a one-sentence summary keep?"
+    ],
+    "steps": [
+     "Read the explanation and example: underline the quote, the deduction and the link.",
+     "Take an easy passage: mark the facts first, then look for implications.",
+     "Compare your answer with the example and add the missing deduction."
+    ],
+    "answers": [
+     "A short quote or a precise reference to where the information appears.",
+     "By naming the detail that implies it and explaining the connection.",
+     "Through actions, gestures and physical details the reader interprets.",
+     "Answers drift into imagination and lose the marks available.",
+     "The essential events, not every detail."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-narativ": {
+   "en": {
+    "title": "Narrative structure and story craft",
+    "theory": "Narrative writing at KS2 plans a shape: opening that sets character and place, a build-up, a problem, a resolution and an ending that lands. Strong narratives show feelings through actions, vary sentence openings and control the tense from first line to last.",
+    "sample": "Example plan: opening (Ada enters the empty laboratory), build-up (a note on the desk), problem (a drawer that will not open), resolution (the hidden key in the inkwell), ending (she smiles and pockets the note).",
+    "worked": "Question: «How do you show a character is scared?» Answer developed: instead of writing «she was scared», show behaviour: «Ada's hand shook as she reached for the drawer; she could hear her own breathing». The answer replaces a named emotion with visible detail.",
+    "exercises": [
+     "Plan a five-part story on a given opening and write the build-up paragraph.",
+     "Rewrite three «she was + adjective» sentences showing the feeling through action.",
+     "Vary the openings of six sentences (name, adverb, place, dialogue...).",
+     "Write an ending that answers the problem without rushing.",
+     "Check a story draft for tense slips and correct them."
+    ],
+    "test": [
+     "What shape does a full narrative follow?",
+     "How do you show rather than tell a feeling?",
+     "Why vary sentence openings?",
+     "What makes an ending satisfying?",
+     "Why must the tense stay consistent?"
+    ],
+    "steps": [
+     "Read the explanation and the example plan: copy the five parts onto your own plan.",
+     "Draft one part only — the build-up — before attempting the whole story.",
+     "Compare your build-up with the example and check the tense matches."
+    ],
+    "answers": [
+     "Opening, build-up, problem, resolution, ending.",
+     "Replace the named feeling with visible actions and physical detail.",
+     "Repetition of openers makes the writing monotonous and flat.",
+     "It resolves the problem set up earlier and feels earned.",
+     "A tense slip confuses when events happen and breaks the illusion."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-poezie": {
+   "en": {
+    "title": "Poetry: imagery, rhyme and rhythm",
+    "theory": "Poetry questions ask about imagery (similes, metaphors, personification), sound (rhyme, rhythm, alliteration) and effect. Every observation ends with what the technique makes the reader feel or picture — never just naming the device.",
+    "sample": "Example: «The moon was a silver coin dropped in the sky.» Metaphor: the moon IS a coin — the image makes it small, round, precious and isolated; the reader pictures a bright dot in a dark cloth.",
+    "worked": "Question: «What effect does the metaphor create?» Answer developed: the metaphor makes the moon a dropped coin, so it seems small, bright and valuable against the dark sky; the reader senses its isolation. The answer names the device, quotes it and explains the picture it creates.",
+    "exercises": [
+     "Find two techniques in a poem, name them and explain each effect.",
+     "Turn a simile into a metaphor and describe what changes.",
+     "Mark the rhyme pattern of a four-line stanza (ABAB...).",
+     "Explain how alliteration changes the sound of a line.",
+     "Rewrite a poetic line as plain prose and compare the effects."
+    ],
+    "test": [
+     "How do you justify a technique?",
+     "What is the difference between simile and metaphor?",
+     "What does a rhyme scheme show?",
+     "What does alliteration add?",
+     "Why compare poetry with prose?"
+    ],
+    "steps": [
+     "Read the explanation and example: separate device, quote and effect.",
+     "Take an easy poem: find the pictures first, then name the technique.",
+     "Compare your sequence with the example and complete the effect."
+    ],
+    "answers": [
+     "By naming it, quoting the words and explaining the effect on the reader.",
+     "The simile keeps «like» or «as»; the metaphor identifies directly.",
+     "Which lines rhyme with which, giving the stanza its sound shape.",
+     "It creates sound patterns that emphasise mood or movement.",
+     "Prose spreads the same ideas without line breaks, rhythm or rhyme."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-dialog": {
+   "en": {
+    "title": "Dialogue: punctuation and voice",
+    "theory": "Dialogue in stories and scripts follows punctuation rules: a new speaker starts a new line, speech opens with inverted commas, and the reporting clause is separated with punctuation. Dialogue also characterises: what people say and how they say it reveals relationships.",
+    "sample": "Example: «Where have you been?» asked Mum. / Luca stared at the floor. «Out,» he muttered. The short answer and the dropped gaze suggest guilt without stating it.",
+    "worked": "Question: «What does the dialogue reveal?» Answer developed: Mum's direct question shows worry; Luca's one-word answer and lowered gaze suggest he is hiding something — the dialogue builds tension through what is not said. The answer reads the words, the punctuation and the gesture together.",
+    "exercises": [
+     "Punctuate six lines of dialogue with correct inverted commas and reporting clauses.",
+     "Explain the difference between a reporting clause before and after the speech.",
+     "Write four lines where two characters disagree without saying who is right.",
+     "Turn a short narrative moment into a script-style exchange.",
+     "Highlight what a character's word choice reveals about them."
+    ],
+    "test": [
+     "What are the dialogue punctuation rules?",
+     "What does a reporting clause do?",
+     "How can dialogue suggest guilt?",
+     "Why start a new line for each speaker?",
+     "How does dialogue differ from narration?"
+    ],
+    "steps": [
+     "Read the explanation and the example: mark the speech marks and the commas.",
+     "Practise with two speakers only before adding stage directions.",
+     "Compare your punctuated lines with the example and fix one error."
+    ],
+    "answers": [
+     "New line per speaker; inverted commas around speech; punctuation inside the quotes.",
+     "It attributes the speech to a speaker and sets the tense of the scene.",
+     "Through short answers, hesitations and gestures the reader interprets.",
+     "Readers follow who is speaking without repeated names.",
+     "Dialogue shows speech in action; narration reports and describes."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-vocabular": {
+   "en": {
+    "title": "Vocabulary: word classes, synonyms and context",
+    "theory": "Vocabulary questions test word classes (noun, verb, adjective, adverb, preposition), synonyms and antonyms, prefixes and suffixes, and the meaning a word takes in context. The answer always ties the word to its sentence.",
+    "sample": "Example: «brisk» — in «a brisk walk» it means quick and energetic; in «brisk business» it means active and busy. The class: adjective. Family: briskly (adverb), briskness (noun).",
+    "worked": "Question: «What does «brisk» mean here?» Answer developed: in «a brisk walk» the adjective means quick and energetic — the context of walking fixes that sense, not the cold or the business senses; «briskly» confirms the manner reading. The answer gives the contextual sense and the class.",
+    "exercises": [
+     "Classify eight words from a text into word classes.",
+     "Give two synonyms of different strength for three words.",
+     "Build the word family of an adjective and use four forms in sentences.",
+     "Choose the correct meaning of a homograph using its sentence.",
+     "Replace three weak words in a paragraph with precise choices."
+    ],
+    "test": [
+     "How does context fix a word's meaning?",
+     "How do you identify a word's class?",
+     "What does a prefix tell you?",
+     "Why does synonym strength matter?",
+     "What makes a word choice precise?"
+    ],
+    "steps": [
+     "Read the explanation and example: find the sentence that fixes the sense first.",
+     "Take three easy words: class, family, then the contextual meaning.",
+     "Compare your answers with the example and add the class check."
+    ],
+    "answers": [
+     "The surrounding words and the situation narrow the possible senses.",
+     "By asking what job it does in the sentence, not how it looks.",
+     "It signals meaning (un-, sub-, inter-) and often the class.",
+     "A near-synonym can carry the wrong intensity or tone.",
+     "It picks the exact sense and strength the sentence needs."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-exprimare": {
+   "en": {
+    "title": "Grammar and punctuation (GPS)",
+    "theory": "KS2 GPS covers clauses (main and subordinate), sentence types, verb tenses, agreement, apostrophes, commas, dashes and the punctuation of complex sentences. Analysis follows the same order every time: find the verbs, find the subjects, then name the clauses.",
+    "sample": "Example: «Although the rain stopped, we stayed indoors because the field was soaked.» Subordinate clause 1: «Although the rain stopped» (concession); main clause: «we stayed indoors»; subordinate clause 2: «because the field was soaked» (reason).",
+    "worked": "Question: «Identify the clauses.» Answer developed: «Although the rain stopped» is a subordinate clause of concession introduced by the subordinator although; «we stayed indoors» is the main clause; «because the field was soaked» is a subordinate clause giving the reason. The answer names each clause with its job.",
+    "exercises": [
+     "Find the verbs and subjects in five sentences, then name each clause.",
+     "Insert commas correctly in three sentences with fronted adverbials.",
+     "Rewrite four sentences in past, present and future tenses.",
+     "Correct apostrophe errors in six phrases (possessive and contraction).",
+     "Join two main clauses three ways: comma+conjunction, semicolon, dash."
+    ],
+    "test": [
+     "How do you find the main clause?",
+     "What is a fronted adverbial?",
+     "How is tense consistency checked?",
+     "When does a possessive apostrophe go after the s?",
+     "What does a semicolon join?"
+    ],
+    "steps": [
+     "Read the explanation and example: circle the verbs before naming the clauses.",
+     "Practise on short sentences: one clause first, then two.",
+     "Compare your analysis with the example and justify each label."
+    ],
+    "answers": [
+     "It can stand alone: it has a subject and a finite verb and makes sense by itself.",
+     "An adverbial phrase placed at the start of a sentence, usually followed by a comma.",
+     "By checking every verb against the same time frame of the sentence.",
+     "On the plural form when the noun is plural (the boys' bags).",
+     "Two closely related main clauses."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-redactare": {
+   "en": {
+    "title": "Composition: purpose, audience, paragraphs",
+    "theory": "Writing tasks name a form (letter, report, story, explanation) and an audience. The plan starts from purpose: inform, persuade, entertain or explain. Each paragraph carries one idea with an opening sentence, supporting detail and a link to the next paragraph.",
+    "sample": "Example task: «Write a report for the school council about improving the library.» Purpose: inform and persuade; audience: adults who decide. Plan: what works, what does not, two concrete proposals, expected benefit.",
+    "worked": "Question: «How do you open a report to the council?» Answer developed: with a formal, purposeful sentence that names the topic and the aim: «This report explains why the library needs more seating and better lighting, and suggests two solutions». It announces the content without chatty filler. The answer shows the register and the plan preview.",
+    "exercises": [
+     "Plan a three-paragraph report on a given topic for a named audience.",
+     "Write the opening sentence of a persuasive letter to the head teacher.",
+     "Turn a bullet list into a paragraph with linking words.",
+     "Add one supporting detail and one link to a given paragraph.",
+     "Proofread a draft against the task's purpose and audience."
+    ],
+    "test": [
+     "What does the plan start from?",
+     "How does audience change the writing?",
+     "What does a paragraph need?",
+     "How do you open a formal report?",
+     "What does proofreading check?"
+    ],
+    "steps": [
+     "Read the explanation and the example task: name purpose and audience first.",
+     "Write the opening sentence before any other paragraph.",
+     "Compare your opening with the example and check the register."
+    ],
+    "answers": [
+     "From the purpose: inform, persuade, entertain or explain.",
+     "It sets the register, the vocabulary and the level of detail.",
+     "One idea, an opening sentence, support and a link onward.",
+     "A formal sentence naming the topic and the aim.",
+     "Spelling, punctuation, agreement and whether the purpose is met."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-interpretare": {
+   "en": {
+    "title": "Author's choices: comparison and effect",
+    "theory": "Beyond retrieval, KS2 reading asks why the writer chose words, structures or techniques. The method: name the choice, quote it, explain the effect — and, when asked, compare two texts or two characters on the same point.",
+    "sample": "Example: two openings — «It was a dark night» vs «The night pressed against the windows». The second personifies the night and makes it active and threatening; the first only states.",
+    "worked": "Question: «Compare the two openings.» Answer developed: the first sentence states the setting plainly with an adjective; the second personifies the night so it seems to act against the characters, creating menace from the first line. The answer names each technique and the difference in effect.",
+    "exercises": [
+     "Compare two openings or two characters on one clear point.",
+     "Explain why a writer chose a specific verb or adjective.",
+     "Identify personification, simile and metaphor in one passage with effects.",
+     "Match four techniques to their effects and justify each pairing.",
+     "Explain how a paragraph's structure guides the reader."
+    ],
+    "test": [
+     "How do you compare two texts fairly?",
+     "Why does verb choice matter?",
+     "What does personification add?",
+     "How does structure guide reading?",
+     "What finishes a comparison answer?"
+    ],
+    "steps": [
+     "Read the explanation and the example: name both choices before the effects.",
+     "Compare one thing only — openings, feelings or settings.",
+     "Compare your answer with the example and sharpen the final contrast."
+    ],
+    "answers": [
+     "Same point for both, with evidence and a stated difference of effect.",
+     "Verbs set the pace and intensity of the action in the reader's mind.",
+     "It makes an object or idea act like a living thing, creating mood.",
+     "Paragraph order, sentence length and emphasis steer attention.",
+     "A clear statement of how the effects differ."
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y6-verificare": {
+   "en": {
+    "title": "Checking your work: spelling and punctuation",
+    "theory": "KS2 checks reward accuracy: spelling patterns (suffixes, silent letters), punctuation, agreement and handwriting presentation. After every task, reread with one criterion at a time; a simulation score shows progress, it is never an official mark.",
+    "sample": "Example checklist: (1) reread for spelling of tricky words; (2) check full stops and capitals; (3) check commas after fronted adverbials; (4) check apostrophes; (5) reread for tense agreement.",
+    "worked": "Question: «How do you check a finished piece?» Answer developed: you reread five times with one criterion each — spelling, sentence punctuation, commas, apostrophes, tense; each pass has a single target, so errors surface instead of hiding in general reading. The answer turns rereading into a ruled method.",
+    "exercises": [
+     "Build your own five-pass checklist and apply it to a draft.",
+     "Correct a paragraph with planted spelling and punctuation errors.",
+     "Explain three rules you applied with their reasons.",
+     "Reread a test answer after a day and find new errors.",
+     "Keep an error log for a week and name your two recurring types."
+    ],
+    "test": [
+     "What is the five-pass method?",
+     "Why one criterion per pass?",
+     "What does an error log show?",
+     "Why reread after a day?",
+     "What does a practice score mean?"
+    ],
+    "steps": [
+     "Read the explanation and the checklist: copy the five criteria.",
+     "Correct one criterion at a time, never all at once.",
+     "Compare your checklist with the example and add the missing pass."
+    ],
+    "answers": [
+     "Reread several times, each pass with one single criterion.",
+     "Attention stays narrow, so errors surface instead of hiding.",
+     "Your recurring error types and what to revise next.",
+     "Distance makes the text unfamiliar, so real errors stand out.",
+     "An indicative measure of progress, never an official mark."
+    ]
+   }
+  }
+ },
+ "version": "39ba2528002acb50cdde35561ef06952af11e82b5e18dd1374fb0f21e75b7f38"
+}

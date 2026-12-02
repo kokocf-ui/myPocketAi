@@ -1,0 +1,364 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "medium",
+ "grade": "Y11",
+ "sourceLanguage": "en",
+ "source": "https://www.gov.uk/government/publications/gcse-english-language",
+ "sourceTitle": "GCSE English language and English literature subject content (Department for Education)",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Original tests · England · exam preparation",
+  "We learn",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check yourself",
+  "Original exercises, not an official assessment or textbook text. Read with an adult if needed.",
+  "If you did not understand: in your own words, step by step",
+  "Answers (check after you finish)"
+ ],
+ "chapters": {
+  "eu-year-gb-eng-medium-y11-parcurs": {
+   "en": {
+    "title": "GCSE English: the shape of the papers",
+    "theory": "GCSE English Language tests reading unseen fiction and non-fiction, analysis of language and structure, comparison of viewpoints and writing; English Literature tests set texts, unseen poetry and comparison. The method across all papers: read with the question in mind, plan before writing, and quote precisely.",
+    "sample": "Example journey for Language Paper 1: read the fiction extract twice (8 minutes), Q2 language analysis (10), Q3 structure (8), Q4 evaluation with evidence (20), Q5 creative writing planned then drafted (45), proofread (10).",
+    "worked": "Steps 1-5: (1) read with the questions' focus; (2) plan each answer's point-evidence-analysis shape; (3) integrate short quotes; (4) link every observation to the question's wording; (5) leave time to proofread.",
+    "exercises": [
+     "Map your own timings for one full paper onto its questions.",
+     "Write the point-evidence-analysis sequence for one language question.",
+     "Explain what Q3 structure asks that Q2 language does not.",
+     "Plan a Q5 piece in five bullet points before writing.",
+     "Compare two past questions and name the different skills."
+    ],
+    "test": [
+     "What do the two GCSE English subjects test?",
+     "What shape does a strong answer follow?",
+     "How are Q2 and Q3 different?",
+     "Why plan Q5 before writing?",
+     "What does proofreading protect?"
+    ],
+    "steps": [
+     "Read the explanation and the example journey, then map your own timings.",
+     "Practise one question at a time before running a full paper.",
+     "Compare your map with the example and adjust the planning time."
+    ],
+    "answers": [
+     "Language: unseen reading and writing; Literature: set texts and unseen poetry.",
+     "A point, precise evidence, then analysis linked to the question.",
+     "Q2 asks how words create meaning; Q3 how the whole text is built.",
+     "Planning fixes the shape, avoids mid-way drift and saves time.",
+     "Accuracy marks and the credibility of the whole response."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-intelegere": {
+   "en": {
+    "title": "Unseen fiction: analysing language",
+    "theory": "Language analysis asks how words and images create meaning and effects. The method: choose a precise quote, name the device or word class, and explain the specific effect on the reader — linking back to the question's focus (tension, character, setting).",
+    "sample": "Example: «The house watched her every step.» Personification: the house becomes a sentient threat, so the setting feels hostile rather than empty; the reader feels her vulnerability.",
+    "worked": "Question: «How does the writer create tension?» Answer developed: the personification «the house watched» turns the building into a silent observer; combined with the deliberate pace of «every step», the writer makes the setting feel hostile and her movements exposed, which builds tension. The answer quotes, names, explains and stays on the question.",
+    "exercises": [
+     "Analyse two language choices in a short extract with quote-name-effect.",
+     "Explain how a semantic field builds mood across a paragraph.",
+     "Compare two word choices the writer might have made.",
+     "Track one image across a passage and its changing effect.",
+     "Write one question-style analysis sentence that stays on the focus."
+    ],
+    "test": [
+     "What does language analysis need besides naming devices?",
+     "How do you choose the best quote?",
+     "What is a semantic field?",
+     "How do you stay on the question?",
+     "Why avoid long quotations?"
+    ],
+    "steps": [
+     "Read the explanation and example: quote, name, effect, link — in that order.",
+     "Practise on one paragraph before tackling a whole extract.",
+     "Compare your answer with the example and sharpen the final link."
+    ],
+    "answers": [
+     "The specific effect on the reader, linked back to the question.",
+     "Short quotes that carry the effect without needing context to work.",
+     "Words from one domain of meaning that build a mood together.",
+     "By repeating the focus words in your analysis sentences.",
+     "Long quotes crowd out analysis and waste time."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-narativ": {
+   "en": {
+    "title": "Creative writing: crafting narrative",
+    "theory": "GCSE creative writing rewards controlled craft: a clear situation and voice, deliberate structure (shift of time or place), show-not-tell characterisation and precise sentences. A short plan fixes the arc before the first sentence is written.",
+    "sample": "Example plan: (1) an ordinary queue; (2) the man in front drops a photograph; (3) the narrator recognises the place in it; (4) a single exchange of dialogue; (5) an ending that withholds the full story.",
+    "worked": "Question: «How do you make an ending land?» Answer developed: an ending earns its effect if it answers the opening situation with a small, concrete image rather than a summary — the photograph handed back, unexplained, leaves the reader with the emotional charge. The answer prefers concrete action to statement.",
+    "exercises": [
+     "Plan a five-beat short story from a given first line.",
+     "Rewrite three sentences replacing named emotions with shown detail.",
+     "Craft an opening that plants a question the ending will answer.",
+     "Vary sentence lengths deliberately for pace and justify the choices.",
+     "Proofread a draft for tense, person and punctuation."
+    ],
+    "test": [
+     "What fixes a narrative before writing?",
+     "How do you show not tell?",
+     "What makes an opening strong?",
+     "Why vary sentence length?",
+     "What ruins a controlled draft?"
+    ],
+    "steps": [
+     "Read the explanation and example plan: fix your five beats first.",
+     "Draft the middle beat only, then check the voice matches the opening.",
+     "Compare your ending with the example and prefer the concrete image."
+    ],
+    "answers": [
+     "A short plan: situation, shift, complication, exchange, ending image.",
+     "Replace the named emotion with action, gesture or physical detail.",
+     "It plants a question and a voice the ending can answer.",
+     "Long sentences slow tension; short ones hit the beat.",
+     "Tense slips and uncontrolled person changes."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-poezie": {
+   "en": {
+    "title": "Poetry: anthology and unseen comparison",
+    "theory": "GCSE poetry asks for analysis of set poems and comparison of two unseen or anthology poems: subject, theme, technique and effect. The comparison plans two poems side by side — point by point, not poem by poem.",
+    "sample": "Example comparison point: both poems present distance, but Poem A uses the extended image of a broken bridge while Poem B uses plain statements; A mourns elegantly, B states loss flatly — the same theme, two registers.",
+    "worked": "Question: «How do you structure a comparison?» Answer developed: by idea, not by poem — each paragraph takes one point (theme, tone, technique), quotes both poems, and states the difference in effect. The answer keeps the poems in dialogue throughout.",
+    "exercises": [
+     "Plan a three-point comparison of two short poems.",
+     "Write one comparison paragraph covering both poems on one point.",
+     "Analyse the structure of one poem: stanzas, shifts, final line.",
+     "Explain how form (rhyme, line length) shapes one poem's meaning.",
+     "Compare two techniques for the same emotion and judge the stronger."
+    ],
+    "test": [
+     "Why compare by idea rather than poem by poem?",
+     "What does a comparison paragraph need?",
+     "How does structure carry meaning?",
+     "What does form contribute?",
+     "How do you judge a stronger technique?"
+    ],
+    "steps": [
+     "Read the explanation and example point: quote both poems in one paragraph.",
+     "Practise one point at a time before writing the whole comparison.",
+     "Compare your paragraph with the example and balance the two sides."
+    ],
+    "answers": [
+     "It keeps the poems in dialogue and the comparison visible throughout.",
+     "A point, a quote from each poem, and a stated difference of effect.",
+     "Shifts in stanza, sentence and final line often carry the turn.",
+     "Line length, rhyme and stanza shape pace and emphasise the sense.",
+     "By which effect serves the poem's subject more precisely."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-dialog": {
+   "en": {
+    "title": "Drama and Shakespeare: reading an extract",
+    "theory": "Drama questions start from the extract: who is on stage, what the conflict is, how the language works (imagery, soliloquy, asides), then connect the extract to the whole play. Shakespeare's language is read as construction: metaphor, antithesis and rhythm carry character and power.",
+    "sample": "Example: a soliloquy where the character resolves to act — the imagery of sickness infects the decision, and the switch from questioning to commands marks the turn.",
+    "worked": "Question: «How does the extract show the character's change?» Answer developed: the soliloquy moves from hesitant questions to imperatives, and the sickness imagery makes the decision feel inevitable; the audience sees the character convince themselves. The answer tracks the shift and names the imagery.",
+    "exercises": [
+     "Track a character's change across an extract using verbs and imagery.",
+     "Explain the effect of one extended metaphor in a speech.",
+     "Explain what a soliloquy lets the audience know that others do not.",
+     "Mark antithesis in a speech and explain its effect.",
+     "Connect an extract to one theme of the whole play."
+    ],
+    "test": [
+     "What is a soliloquy and what does it give the audience?",
+     "How does imagery carry a decision?",
+     "What does antithesis do in a speech?",
+     "How do you link extract to whole play?",
+     "Why read Shakespeare's rhythm?"
+    ],
+    "steps": [
+     "Read the explanation and example: follow the shift from questions to commands.",
+     "Analyse one speech at a time, marking imagery first.",
+     "Compare your answer with the example and name the exact shift."
+    ],
+    "answers": [
+     "A speech alone on stage: the audience hears thoughts others cannot.",
+     "It frames the decision in emotional terms the audience feels.",
+     "It balances opposing ideas, highlighting the choice at stake.",
+     "By naming the theme the extract develops and its place in the plot.",
+     "Stress and metre mark emphasis, pace and character control."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-vocabular": {
+   "en": {
+    "title": "Precise vocabulary for analysis",
+    "theory": "GCSE analysis needs precise vocabulary: subject-specific terms (juxtaposition, semantic field, volta, volta-like turns) used correctly, and evaluative language calibrated (creates, suggests, reinforces). Precision beats quantity: one exact term with a correct explanation outweighs a list of labels.",
+    "sample": "Example: instead of «it makes it dramatic», write «the abrupt juxtaposition of the quiet kitchen and the shouting outside sharpens the intrusion, so the threat feels immediate».",
+    "worked": "Question: «How do you calibrate analysis verbs?» Answer developed: creates states that the device causes the effect; suggests marks an implication; reinforces marks repetition of an existing effect — choosing the verb matches the strength of the claim to the evidence. The answer shows calibration in action.",
+    "exercises": [
+     "Replace five vague analysis phrases with precise ones.",
+     "Use juxtaposition, semantic field and contrast correctly in three sentences.",
+     "Calibrate three claims with creates / suggests / reinforces.",
+     "Define four analysis terms and give one example of each.",
+     "Rewrite one paragraph to cut repetition and sharpen terms."
+    ],
+    "test": [
+     "Why prefer one exact term to many labels?",
+     "What distinguishes creates, suggests, reinforces?",
+     "What is a semantic field?",
+     "What is juxtaposition?",
+     "How do you avoid vague analysis?"
+    ],
+    "steps": [
+     "Read the explanation and example: match the verb's strength to the evidence.",
+     "Rewrite one sentence at a time, keeping the quote fixed.",
+     "Compare your rewrite with the example and check the claim strength."
+    ],
+    "answers": [
+     "The term carries the analysis; labels without explanation earn nothing.",
+     "They grade the claim: causing, implying, or strengthening an existing effect.",
+     "Words from one domain of meaning building mood together.",
+     "Placing contrasting elements side by side for effect.",
+     "By tying every claim to quoted evidence and exact terms."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-redactare": {
+   "en": {
+    "title": "Non-fiction writing: viewpoints and forms",
+    "theory": "Language Paper 2 writing asks for a form (article, speech, letter, essay) presenting a viewpoint. The craft: a stance in the first line, paragraphed reasons with rhetorical devices used sparingly, and a closing that lands the argument. Register matches the audience named in the task.",
+    "sample": "Example task: a speech for your year group arguing for a later school start. Opening: direct address + a concrete image («Imagine learning maths at 9:30 instead of 8:30...»); three reasons; a closing call to action.",
+    "worked": "Question: «How do you open a persuasive speech?» Answer developed: address the audience directly and give one concrete image or statistic that makes the issue immediate — then state the stance in one sentence. The opening earns attention before arguing. The answer shows address, image, stance.",
+    "exercises": [
+     "Plan a speech or article from a given task: stance, three reasons, closing.",
+     "Write an opening with direct address and one concrete image.",
+     "Deploy two rhetorical devices deliberately (rhetorical question, tricolon).",
+     "Write a closing call to action that stays on the stance.",
+     "Proofread for register slips between formal and chatty voice."
+    ],
+    "test": [
+     "What fixes the shape of persuasive writing?",
+     "How do you open a speech?",
+     "How are rhetorical devices best used?",
+     "What makes a closing land?",
+     "What does register control mean?"
+    ],
+    "steps": [
+     "Read the explanation and the example task: fix stance and audience first.",
+     "Write the opening only, then check it against the stance.",
+     "Compare your opening with the example and cut any filler."
+    ],
+    "answers": [
+     "A clear stance, paragraphed reasons and an audience-matched register.",
+     "Direct address plus one concrete image or statistic, then the stance.",
+     "Deliberately and sparingly, where they sharpen the argument.",
+     "A call to action that restates the stance in fresh words.",
+     "Keeping formality consistent with the named audience."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-interpretare": {
+   "en": {
+    "title": "Whole-text themes and context",
+    "theory": "Literature answers move from extract to whole text: theme, arc, context. Context is used to illuminate the text (what an idea would have meant when written), never to replace reading it. Whole-text answers trace one theme across beginning, middle and end.",
+    "sample": "Example: tracking ambition in a play — planted in the opening soliloquy, tested in the middle scenes through choices, punished or confirmed by the ending; context sharpens what the audience of the time would feel about it.",
+    "worked": "Question: «How do you build a whole-text answer?» Answer developed: choose one theme, then quote from three stages of the text (opening, middle, ending) and show how the theme develops or reverses; add context only where it changes the meaning of a moment. The answer gives structure and the rule for context.",
+    "exercises": [
+     "Trace one theme across three stages of a text with quotes.",
+     "Explain one contextual fact and exactly what it changes in a scene.",
+     "Build a revision map: theme → three moments → one context point.",
+     "Compare two characters on the same theme across the whole text.",
+     "Explain how an ending reframes an earlier moment."
+    ],
+    "test": [
+     "What does a whole-text answer need?",
+     "When does context belong in an answer?",
+     "How do you revise themes?",
+     "How do you compare characters on a theme?",
+     "What does an ending do to a theme?"
+    ],
+    "steps": [
+     "Read the explanation and example: fix the theme and the three stages first.",
+     "Trace one theme on one text before comparing two.",
+     "Compare your map with the example and add the context rule."
+    ],
+    "answers": [
+     "One theme traced with quotes from beginning, middle and end.",
+     "Where it changes what a moment would mean to its audience.",
+     "A theme mapped onto three concrete moments plus one context point.",
+     "Same theme, different choices — with quotes from both.",
+     "It confirms, complicates or reverses it."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-verificare": {
+   "en": {
+    "title": "Checking GCSE answers under time",
+    "theory": "Under exam timing, checking is a method, not a wish: allocate minutes to reread, verify every quote is exact, confirm each paragraph answers the question's wording, and correct slips fast. Practice scores stay indicative.",
+    "sample": "Example five-point check: (1) quotes exact? (2) every paragraph answers the question? (3) terms used correctly? (4) plan followed? (5) spelling of key terms and names?",
+    "worked": "Question: «How do you check in the last five minutes?» Answer developed: verify quotes first (a wrong quote weakens every mark it supports), then reread the first sentence of each paragraph to confirm the plan held, then scan for obvious slips. Prioritising by impact keeps the check useful. The answer orders the check by damage risk.",
+    "exercises": [
+     "Build your five-minute check list and apply it to a timed answer.",
+     "Verify three quotes against the source text word by word.",
+     "Reread paragraph openers and confirm the plan held.",
+     "Correct two term misuses (e.g. metaphor called simile).",
+     "Keep a timing log over three practices and adjust allocations."
+    ],
+    "test": [
+     "What do you check first under time pressure?",
+     "Why must quotes be exact?",
+     "How does paragraph-opener rereading help?",
+     "What slips matter most?",
+     "What does a timing log give?"
+    ],
+    "steps": [
+     "Read the explanation and the example check: order the checks by damage.",
+     "Practise the check on a timed answer, one item at a time.",
+     "Compare your order with the example and justify the ranking."
+    ],
+    "answers": [
+     "Quotes — they support the most marks and are quickest to verify.",
+     "An inexact quote undermines the analysis built on it.",
+     "It confirms the plan held without rereading everything.",
+     "Term misuse and tense slips — they change meaning.",
+     "Evidence to adjust your time allocations."
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y11-exprimare": {
+   "en": {
+    "title": "Sentence control and technical accuracy",
+    "theory": "GCSE answers are marked on technical control as well as content: varied sentence structures, correct agreement, accurate punctuation of complex sentences and consistent tense. Control is practised in the draft, not only at proofreading: choose sentence shapes deliberately — fronted adverbial, colon-led explanation, short emphatic sentence.",
+    "sample": "Before: «He was scared and he ran and it was dark and he fell.» After: «Fear took him; he ran through the dark, and the ground gave way.»",
+    "worked": "Rewriting method: find the main clause, attach one subordinate clause for the reason and one participial phrase for the action, then check every verb agrees and the tense frame holds.",
+    "exercises": [
+     "Combine three short sentence sets into one controlled complex sentence each.",
+     "Rewrite a paragraph using one fronted adverbial, one colon and one dash deliberately.",
+     "Correct the agreement slips in six sentences and explain each fix.",
+     "Convert five simple sentences into varied structures without changing tense.",
+     "Rewrite one sentence three ways and state what each version emphasises."
+    ],
+    "test": [
+     "What does a colon introduce that a semicolon does not?",
+     "How is agreement checked after a rewrite?",
+     "What can a fronted adverbial control?",
+     "Why vary sentence structures deliberately?",
+     "What is the risk of over-complex sentences?"
+    ],
+    "steps": [
+     "Read the explanation and the before-after sample: name what each change does.",
+     "Rewrite one sentence per exercise, keeping the information identical.",
+     "Compare your rewrite with the sample and check tense and agreement."
+    ],
+    "answers": [
+     "A colon introduces an explanation completing the clause; a semicolon joins two main clauses.",
+     "By re-finding each verb's subject and checking number and tense frame.",
+     "The opening focus and the pace of the reader's entry into the sentence.",
+     "Varied structures control emphasis and pace; monotony blurs meaning.",
+     "Meaning blurs, agreement slips multiply and the reader loses the thread."
+    ]
+   }
+  }
+ },
+ "version": "cb0cf474101c2d6102bbcb8d1d177c85d90cee7f848565bdbb1df7068d49679a"
+}

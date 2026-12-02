@@ -60,7 +60,7 @@ for(const code of EDUCATION_EUROPE_COUNTRIES){
 // *actual rendered investigation text*, not merely synthetic IDs or counts.
 for(const [country,gradeA,gradeB,topic] of [
  ['FR','6e','5e','energy'],['PT','7','8','energy'],
- ['RO','6','7','kinematics'],['MD','6','7','energy']
+ ['RO','6','7','kinematics'],['MD','6','7','kinematics'] // MD VI-VII official «Fenomene mecanice»/«Mişcarea şi repausul» (MECC 906/2019)
 ]){
  const years=educationCountrySchoolYears(country,'lower').years;
  const investigations=grade=>{

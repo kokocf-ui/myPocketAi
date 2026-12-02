@@ -49,9 +49,26 @@ assert.equal(journeyAnchoredToPoints({...good,legs:[{
  ...good.legs[0],departurePoint:null
  },good.legs[1]]},origin,airport,{toRadius:1200}),false,
  'Missing coordinates must never be coerced to [0,0]');
-const impossible=await planFixedPointBoardingAccess({},{
- origin,boardingPoint:airport,
+// The itineraries are informational: an impossible boarding window relaxes to
+// a search from now instead of rejecting the leg. Nothing found stays honest.
+const relaxedNothing=await planFixedPointBoardingAccess({},{ origin,boardingPoint:airport,
  earliestDeparture:'2026-11-20T04:40:00Z',latestArrival:cutoff
-},{now,planner:()=>{throw Error('Must not search impossible timeline')}});
-assert.equal(impossible.status,'boarding_deadline_infeasible');
+},{now,planner:async()=>({status:'no_journeys_returned',journeys:[]})});
+assert.equal(relaxedNothing.status,'no_connection_before_boarding');
+assert.equal(relaxedNothing.journey,null);
+// A real operator connection arriving after the boarding window is presented
+// as informational evidence, never hidden by the deadline criterion.
+const late=await planFixedPointBoardingAccess({},{ origin,boardingPoint:airport,
+ earliestDeparture:'2026-11-20T04:40:00Z',latestArrival:cutoff
+},{now,planner:async()=>({status:'success',journeys:[tooLate]})});
+assert.equal(late.status,'informational_connection_outside_deadline');
+assert.equal(late.journey,tooLate);
 console.log('PASS fixed-point access: verified boarding coordinate, usable search windows, gaps and walking data');
+// Provider failure or route-only evidence is not proof that the selected
+// departure is too late. Preserve the real source diagnostic.
+for(const status of ['quota_exceeded','route_only','local_query_budget_exhausted']){
+ const missing=await planFixedPointBoardingAccess({},
+  {origin,boardingPoint:airport,earliestDeparture:start,latestArrival:cutoff},
+  {now,planner:async()=>({status,journeys:[]})});
+ assert.equal(missing.status,status);
+}

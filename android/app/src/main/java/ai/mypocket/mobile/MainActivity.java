@@ -523,7 +523,12 @@ public final class MainActivity extends ComponentActivity {
                 }
                 double requestedRate=data.optDouble("rate",0.96);
                 if(Double.isNaN(requestedRate)||Double.isInfinite(requestedRate))requestedRate=0.96;
-                tts.setSpeechRate((float)Math.max(0.65,Math.min(1.15,requestedRate)));
+                // Stop the previous utterance before applying the next rate. Language
+                // practice deliberately uses 0.40 slow vs 0.80 normal.
+                activeTtsUtteranceId=null;
+                tts.stop();
+                int rateStatus=tts.setSpeechRate((float)Math.max(0.30,Math.min(1.15,requestedRate)));
+                if(rateStatus==TextToSpeech.ERROR){notifyVoice("error","Requested speech rate is unavailable","tts");return;}
                 String utteranceId="pocket-native-voice-"+(++nextTtsUtterance);
                 activeTtsUtteranceId=utteranceId;
                 int status=tts.speak(text,TextToSpeech.QUEUE_FLUSH,null,utteranceId);
@@ -664,9 +669,20 @@ public final class MainActivity extends ComponentActivity {
                 recorder.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);
                 if(explicit){
                     recorder.setAudioChannels(1);
-                    recorder.setAudioEncodingBitRate(64000);
-                    recorder.setAudioSamplingRate(44100);
+                    recorder.setAudioEncodingBitRate(32000);
+                    recorder.setAudioSamplingRate(24000);
                 }
+                try{
+                    long remainingBytes=COMM_VOICE_MAX_BYTES-131072L;
+                    for(File seg:commVoiceSegments)if(seg!=null)remainingBytes-=seg.length();
+                    if(remainingBytes>262144L){
+                        recorder.setMaxFileSize(remainingBytes);
+                        recorder.setOnInfoListener((mr,what,extra)->{
+                            if(what==MediaRecorder.MEDIA_RECORDER_INFO_MAX_FILESIZE_REACHED&&session==commVoiceSession)
+                                commVoiceHandler.post(()->finishCommVoice(true,true));
+                        });
+                    }
+                }catch(Exception ignored){}
                 recorder.setOutputFile(file.getAbsolutePath());
                 recorder.prepare();
                 recorder.start();
@@ -677,7 +693,7 @@ public final class MainActivity extends ComponentActivity {
                 commVoicePaused=false;
                 notifyCommVoice(resuming?"resumed":"started",session,null,-1,0,null);
                 commVoiceTimeout=()->finishCommVoice(true,true);
-                commVoiceHandler.postDelayed(commVoiceTimeout,60000L);
+                commVoiceHandler.postDelayed(commVoiceTimeout,2700000L);
                 return;
             }catch(SecurityException error){
                 failure="MIC_PERMISSION_DENIED";
@@ -1036,6 +1052,7 @@ public final class MainActivity extends ComponentActivity {
         settings.setAllowContentAccess(true); // Required for user-selected content:// images; file:// access remains disabled.
         settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         settings.setGeolocationEnabled(true);
+        settings.setMediaPlaybackRequiresUserGesture(false);
         web.setWebChromeClient(new WebChromeClient(){
             @Override public boolean onShowFileChooser(WebView view,ValueCallback<Uri[]> callback,FileChooserParams params){
                 if(web==null || !APP_HOST.equals(Uri.parse(web.getUrl()==null?"":web.getUrl()).getHost())){callback.onReceiveValue(null);return true;}
@@ -1224,12 +1241,34 @@ public final class MainActivity extends ComponentActivity {
                     try { startActivity(new Intent(Intent.ACTION_SENDTO,url)); } catch(Exception ignored) {}
                     return true;
                 }
-                if ("https".equals(url.getScheme()) && url.getHost()!=null) {
-                    try { startActivity(new Intent(Intent.ACTION_VIEW, url)); } catch(Exception ignored) {}
+                if (("https".equalsIgnoreCase(url.getScheme()) || "http".equalsIgnoreCase(url.getScheme())) && url.getHost()!=null) {
+                    try { startActivity(new Intent(Intent.ACTION_VIEW, url).addCategory(Intent.CATEGORY_BROWSABLE)); } catch(Exception ignored) {}
                 }
                 return true;
             }
         });
+        if(WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)){
+            WebViewCompat.addWebMessageListener(web,"PocketAndroidExternalLink",
+                Collections.singleton("https://"+APP_HOST),
+                (view,message,origin,isMainFrame,replyProxy)->{
+                    if(!isMainFrame||origin==null||
+                       !"https".equalsIgnoreCase(origin.getScheme())||
+                       !APP_HOST.equalsIgnoreCase(origin.getHost()))return;
+                    final String raw=message.getData();
+                    if(raw==null||raw.length()<8||raw.length()>4096)return;
+                    runOnUiThread(()->{
+                        try{
+                            Uri target=Uri.parse(raw.trim());
+                            String scheme=target.getScheme();
+                            if(("https".equalsIgnoreCase(scheme)||"http".equalsIgnoreCase(scheme))&&target.getHost()!=null){
+                                Intent intent=new Intent(Intent.ACTION_VIEW,target);
+                                intent.addCategory(Intent.CATEGORY_BROWSABLE);
+                                startActivity(intent);
+                            }
+                        }catch(Exception ignored){}
+                    });
+                });
+        }
         // Strict first-party bridge: native navigation starts ONLY after the
         // user presses Follow in Maps, while this Activity is visible.
         // It continues in an Android location foreground service across Home,
@@ -1282,6 +1321,7 @@ public final class MainActivity extends ComponentActivity {
                     });
                 });
         }
+        new PocketAttachmentExport(this,web,APP_HOST);
         // Profile bridge is available only to the app's trusted first-party page.
         // Email never enters window.__pocketNativeProfile or the AI request.
         if(WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)){
@@ -1291,6 +1331,21 @@ public final class MainActivity extends ComponentActivity {
                     if(!isMainFrame||!"https".equals(origin.getScheme())||!APP_HOST.equals(origin.getHost()))return;
                     final String payload=message.getData();
                     runOnUiThread(()->handlePocketAccount(view,payload));
+                });
+        }
+        // Communication contact names stay ON the device: the frontend sends a
+        // small {deviceId:displayName} map so private-message notifications can
+        // show the sender's name instead of the app name. The FCM payload still
+        // carries only opaque IDs; nothing is sent back to any server.
+        if(WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)){
+            WebViewCompat.addWebMessageListener(web,"PocketAndroidCommContacts",
+                Collections.singleton("https://"+APP_HOST),
+                (view,message,origin,isMainFrame,replyProxy)->{
+                    if(!isMainFrame||!"https".equals(origin.getScheme())||!APP_HOST.equals(origin.getHost()))return;
+                    final String payload=message.getData();
+                    if(payload==null||payload.length()>24000||!payload.trim().startsWith("{"))return;
+                    runOnUiThread(()->getSharedPreferences("pocket_comm_contacts",MODE_PRIVATE)
+                        .edit().putString("contact_names",payload.trim()).apply());
                 });
         }
         if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {

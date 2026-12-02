@@ -34,13 +34,26 @@ const pending=[
 const requests=[];
 const context={
  identity:{id:'my-device'},document:{visibilityState:'visible'},
+ // renderContacts lives in the main communication section; the delivery
+ // cluster only refreshes badges through it.
+ renderContacts:()=>{},
  send:async payload=>{
   requests.push(payload);
   return payload.action==='pending_messages'?{messages:pending}:{ok:true,acknowledged:payload.messageIds?.length||0}
  },
  Map,Set,console
 };
-const receive=vm.runInNewContext(ORACLE_COMMUNICATION_SCRIPT.slice(c,d)+';syncDeliveredMessages',context);
+// The combined runtime script defines the delivered-receipt cluster (state +
+// confirmFetchedDelivery) in the injected media-helper section, while
+// syncDeliveredMessages sits next to the read-receipt helpers. The VM snippet
+// joins both regions exactly as the real closure does.
+const clusterStart=ORACLE_COMMUNICATION_SCRIPT.indexOf("let deliverySyncBusy=false,deliverySyncLast=0,receiptDiagnostic='';");
+const clusterEnd=ORACLE_COMMUNICATION_SCRIPT.indexOf('async function saveMedia(',clusterStart);
+assert.ok(clusterStart>=0&&clusterEnd>clusterStart);
+const trPrelude="const tr=(ro,en)=>ro;";
+const receive=vm.runInNewContext(trPrelude
+ +ORACLE_COMMUNICATION_SCRIPT.slice(clusterStart,clusterEnd)
+ +ORACLE_COMMUNICATION_SCRIPT.slice(c,d)+';syncDeliveredMessages',context);
 await receive();
 assert.deepEqual(requests.map(x=>x.action),['pending_messages','receipt','receipt']);
 assert.equal(requests[1].receiptType,'delivered');

@@ -1,0 +1,364 @@
+{
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "sourceLanguage": "de",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf",
+ "sourceTitle": "Kerncurriculum gymnasiale Oberstufe Hessen (KCGO, 2024/25) — zentrale Abiturprüfung Deutsch",
+ "status": "original-independent-review-pending",
+ "labels": [
+  "Originaltests · Deutschland · Prüfungsvorbereitung",
+  "Wir lernen",
+  "Originalbeispiel",
+  "Erklärung",
+  "Übungen",
+  "Prüfe dich",
+  "Originalübungen — keine offizielle Bewertung und kein Schulbuchtext. Lies bei Bedarf mit einer erwachsenen Person.",
+  "Falls du es nicht verstanden hast: mit eigenen Worten, Schritt für Schritt",
+  "Antworten (erst nach dem Abschluss prüfen)"
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-parcurs": {
+   "de": {
+    "title": "Abiturfahrt Deutsch",
+    "theory": "Das hessische Abitur prüft Deutsch zentral: literarischer Text oder materialgestütztes Schreiben, drei schriftliche Prüfungen (darunter die Leistungskurse) und mündliche Formate. Der Parcours ordnet: Operatoren, Materialgrundlage, Argumentationsziel, Zeitbudget.",
+    "sample": "Schwach: sofort mit der Erörterung beginnen. Stark: Material fünf Minuten strukturieren (Thesen, Belege, Positionen sortieren), dann Gliederung fixieren und schreiben.",
+    "worked": "Methode: Prüfungslogik kennen — der Aufgabentyp diktiert die Architektur; 255 Minuten auf drei Schritte verteilen.",
+    "exercises": [
+     "Kläre für fünf Typen die geforderte Architektur.",
+     "Sortiere in einem Material Thesen und Belege.",
+     "Verteile das Zeitbudget auf drei Schritte.",
+     "Formuliere zu zwei Aufgaben Leitfragen.",
+     "Gegenlese eine Probe mit Bewertungsraster."
+    ],
+    "test": [
+     "Wie viele Prüfungen sind schriftlich?",
+     "Was diktiert die Architektur?",
+     "Wozu dient das Material-Grundieren?",
+     "Wie verteilt man die Zeit?",
+     "Was leistet das Raster beim Gegenlesen?"
+    ],
+    "steps": [
+     "Lies die Aufgabe und kläre die Operatoren.",
+     "Strukturiere dann das Material in der Randspalte.",
+     "Schreibe zuletzt nach fixierter Gliederung."
+    ],
+    "answers": [
+     "Drei (zwei Leistungskurse und das dritte Fach).",
+     "Der Aufgabentyp.",
+     "Er ordnet Belege, bevor man schreibt.",
+     "Planen, Schreiben, Gegenlesen — klar getrennt.",
+     "Ob Operatoren und Belege erfüllt sind."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-intelegere": {
+   "de": {
+    "title": "Lesen auf Abiturniveau",
+    "theory": "Abiturtexte sind dicht: Mehrstimmigkeit, Ironie, Zeitbezüge. Lesen heißt: Textsorte und Kontext klären, Schlüsselstellen markieren, Widersprüche als Chance für Deutung sehen.",
+    "sample": "Schwach: „Es geht um Konflikt.“ Stark: „Die Doppelzüngigkeit des Erzählers zeigt sich im Widerspruch zwischen Bericht und Briefstelle — Zeile 8 gegen Zeile 41.“",
+    "worked": "Methode: Erstoverview (Textsorte, Entstehung, Adressat), dann Detaillese mit Randspalte, dann Deutungshypothesen.",
+    "exercises": [
+     "Kläre zu drei Texten Sorte, Kontext, Adressat.",
+     "Markiere Schlüsselstellen und Widersprüche.",
+     "Formuliere zu jedem Text zwei Hypothesen.",
+     "Analysiere eine Ironie mit Beleg.",
+     "Verknüpfte zwei Textstellen zu einer These."
+    ],
+    "test": [
+     "Was gehört zum Overview?",
+     "Wie nutzt man Widersprüche?",
+     "Was ist eine Deutungshypothese?",
+     "Wozu dient die Randspalte?",
+     "Wie verknüpft man Stellen?"
+    ],
+    "steps": [
+     "Fixiere zuerst Textsorte und Kontext.",
+     "Lese dann mit Randspalte zeilenweise.",
+     "Prüfe zuletzt die Hypothesen am Gesamttext."
+    ],
+    "answers": [
+     "Sorte, Entstehung, Adressat.",
+     "Als Zugang zu tieferen Deutungen.",
+     "Eine prüfbare These zum Text.",
+     "Für Belege und Fragen am Rand.",
+     "Zu einer tragenden These."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-narativ": {
+   "de": {
+    "title": "Epik analysieren",
+    "theory": "Erzähltexte im Abitur: Erzählsituation, Zeitgestaltung (Erzählzeit vs. erzählte Zeit), Figurenzeichnung, Raum. Analyse ordnet Befunde zu einer These über das Werk.",
+    "sample": "Schwach: „Der Erzähler erzählt die Geschichte.“ Stark: „Die personale Erzählsituation begrenzt das Wissen auf den Protagonisten und treibt die Spannung durch Unaufgeklärtes.“",
+    "worked": "Methode: Erzähltheoretisches Raster (Wer sagt? Wie schnell? Wie viel weiß die Figur?) anwenden, dann These mit Belegen aufbauen.",
+    "exercises": [
+     "Bestimme Erzählsituationen in drei Texten.",
+     "Berechne Erzählzeit-Verhältnisse in Ausschnitten.",
+     "Zeichne Figuren mit Belegstellen.",
+     "Analysiere Raumbedeutung in einem Auszug.",
+     "Baue eine These mit drei Belegen."
+    ],
+    "test": [
+     "Welche Erzählsituationen gibt es?",
+     "Wozu dient der Zeitvergleich?",
+     "Wie zeichnet man Figuren belegt?",
+     "Was kann ein Raum bedeuten?",
+     "Was trägt eine These?"
+    ],
+    "steps": [
+     "Setze das Raster zuerst systematisch an.",
+     "Sammle Belege mit Zeilenangaben.",
+     "Formuliere die These erst nach der Sammlung."
+    ],
+    "answers": [
+     "Auktorial, personal, Ich-Erzähler.",
+     "Er zeigt Verknappung oder Dehnung.",
+     "Mit Wortwahl, Verhalten, Fremdwahrnehmung.",
+     "Stimmung, Macht, Wegmarke.",
+     "Beleg, Deutung, Verknüpfung."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-poezie": {
+   "de": {
+    "title": "Lyrik im Abitur",
+    "theory": "Gedichtanalyse im Abitur: Form und Sprechsituation, Motivtradition (Natur, Stadt, Zeit), Bildlichkeit, Metrum und Klang. Die Deutung schließt an Tradition und Kontext an.",
+    "sample": "Schwach: „Das Gedicht handelt von Natur.“ Stark: „Das Stadtgedicht kehrt das idyllische Naturbild ins Unsägliche: Der Sprecher sucht den Himmel und findet Dächer — die Verschachtelung der Verse spiegelt die Verengung.“",
+    "worked": "Methode: Dreischritt Form—Bild—Kontext, dann Tradition anbinden (Motivgeschichte), dann Thesen in ganzer Prüfungskette.",
+    "exercises": [
+     "Bestimme Sprechsituation und Metrum zweier Gedichte.",
+     "Analysiere Bildketten mit Belegen.",
+     "Verknüpfte ein Gedicht mit seiner Tradition.",
+     "Deute Reimbruch oder Metrumwechsel.",
+     "Schreibe eine komplette Analyse in vier Absätzen."
+    ],
+    "test": [
+     "Was gehört zur Sprechsituation?",
+     "Wie deutet man Bildketten?",
+     "Wozu dient die Motivtradition?",
+     "Was zeigt ein Reimbruch?",
+     "Wie baut man die Analyse auf?"
+    ],
+    "steps": [
+     "Erfasse Form und Sprecher zuerst.",
+     "Deute dann Bildketten im Zusammenhang.",
+     "Binde zuletzt Kontext und Tradition ein."
+    ],
+    "answers": [
+     "Wer spricht, zu wem, in welcher Haltung.",
+     "Als zusammenhängende Bildlogik.",
+     "Sie zeigt den Ort des Textes in der Geschichte.",
+     "Aufmerksamkeit und Deutungsvorschlag.",
+     "Form, Bilder, Tradition, These."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-dialog": {
+   "de": {
+    "title": "Dramatik analysieren",
+    "theory": "Drama ist Sprache im Raum: Monolog, Dialog, Regieanweisung, Bühnenbild. Analyse fragt nach Konfliktstruktur und Sprechhandlung — wer gewinnt Wörter, wer verliert Bühne?",
+    "sample": "Schwach: „Die Figuren streiten.“ Stark: „Der Monolog am Aktende bricht den Dialog auf: Die Figur spricht das Publikum an und verliert die Bühne der anderen.“",
+    "worked": "Methode: Sprechhandlungen klassifizieren (behaupten, fragen, befehlen), Konfliktkurve zeichnen, Regieanweisungen als Deutungsangebote lesen.",
+    "exercises": [
+     "Klassifiziere Sprechhandlungen in einer Szene.",
+     "Zeichne die Konfliktkurve eines Aktes.",
+     "Deute drei Regieanweisungen.",
+     "Vergleiche Monolog und Dialog einer Figur.",
+     "Analysiere die Bühnenbild-Signale."
+    ],
+    "test": [
+     "Was zeigt Sprechhandlung?",
+     "Was ist eine Konfliktkurve?",
+     "Wie liest man Regieanweisung?",
+     "Was trennt Monolog und Dialog?",
+     "Was kann das Bühnenbild bedeuten?"
+    ],
+    "steps": [
+     "Markiere Sprechhandlungen mit Symbolen.",
+     "Zeichne dann die Kurve mit Punkten.",
+     "Deute zuletzt die Bühnensignale."
+    ],
+    "answers": [
+     "Absicht und Macht im Gespräch.",
+     "Aufstieg und Fall des Konflikts.",
+     "Als Deutungsangebote der Textlage.",
+     "Öffnung zum Publikum vs. Bindung.",
+     "Ort, Macht, Stimmung, Zeit."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-vocabular": {
+   "de": {
+    "title": "Fachsprachlich präzis",
+    "theory": "Abiturdeutsch lebt von Fachterminologie, die den Befund präzise macht: Anapher, Chiasmus, Ironie, Erzählsituation, Sprechhandlung. Begriffe ohne Beleg sind Schmuck; Beleg ohne Begriff ist Verpasstes.",
+    "sample": "Schwach: „Wortwiederholung am Satzanfang.“ Stark: „Anapher in den Versen 3–5 verstärkt die Klage rhythmisierend.“",
+    "worked": "Methode: Terminologie-Palette pro Gattung pflegen und immer als Paar verwenden: Begriff + Zeilenbeleg.",
+    "exercises": [
+     "Präge dir je fünf Begriffe pro Gattung ein.",
+     "Setze in zehn Sätzen Begriff und Beleg.",
+     "Ersetze Alltagsbegriffe durch Fachbegriffe.",
+     "Prüfe einen Analysentext auf Begriffsmissbrauch.",
+     "Baue eine eigene Begriffs-Palette mit Beispielen."
+    ],
+    "test": [
+     "Warum Fachbegriffe mit Beleg?",
+     "Was ist eine Begriffs-Palette?",
+     "Was ist Begriffsmissbrauch?",
+     "Wozu dienen Gattungspaletten?",
+     "Wie vermeidet man Schmuck ohne Beleg?"
+    ],
+    "steps": [
+     "Sammle Begriffe gattungsweise.",
+     "Übe das Paar Begriff+Beleg.",
+     "Prüfe jeden Satz: trägt der Begriff?"
+    ],
+    "answers": [
+     "Sie machen den Befund prüfbar.",
+     "Vorbereitete Liste mit Eigenbeispielen.",
+     "Begriffe, die den Befund verstellen.",
+     "Schneller Zugriff in der Prüfung.",
+     "Jeder Begriff trägt einen Zeilenbeleg."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-exprimare": {
+   "de": {
+    "title": "Wissenschaftlicher Schreibstil",
+    "theory": "Der Abiturstil ist wissenschaftlich genügsam und genau: These, Beleg, Deutung, Überleitung — ohne rhetorische Blähe. Abgestufte Verben kalibrieren: „zeigt“, „deutet an“, „lässt vermuten“.",
+    "sample": "Schwach: „Deshalb ist der Text ganz wichtig und tief.“ Stark: „Der Text deutet eine Wende an: der Konjunktiv in Vers 9 relativiert die vorige Behauptung.“",
+    "worked": "Methode: Jede Behauptung einer Prüfung unterziehen: Beleg? Grad? Funktion im Ganzen? Was nicht trägt, wird abgestuft oder gestrichen.",
+    "exercises": [
+     "Kalibriere zehn Aussagen mit abgestuften Verben.",
+     "Schreibe fünf Nominalkonstruktionen um.",
+     "Prüfe die Gliederung von vier Absätzen.",
+     "Schreibe eine Überleitung zwischen zwei Belegen.",
+     "Kürze einen Text um ein Drittel ohne Verlust."
+    ],
+    "test": [
+     "Was macht den Stil prüfbar?",
+     "Wie kalibriert man Aussagen?",
+     "Wozu dient die Überleitung?",
+     "Was leistet Kürzen?",
+     "Warum Verbkonstruktionen?"
+    ],
+    "steps": [
+     "Prüfe zuerst Beleg und Grad.",
+     "Stufe dann Behauptungen ab oder an.",
+     "Kürze zuletzt Füllphrasen."
+    ],
+    "answers": [
+     "Belegte, abgestufte, funktionale Sätze.",
+     "Mit Verben, deren Kraft zum Beleg passt.",
+     "Sie hält die Argumentkette sichtbar.",
+     "Es zeigt, was wirklich trägt.",
+     "Sie tragen das Geschehen sichtbar."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-redactare": {
+   "de": {
+    "title": "Materialgestütztes Schreiben",
+    "theory": "Materialgestütztes Schreiben (informierend oder erörtern): Material auswerten, Positionen ordnen, eigenes Urteil begründen. Die Architektur: Einleitung mit Frage, Auswertung, Erörterung, Fazit.",
+    "sample": "Schwach: Material nacherzählen. Stark: zwei Positionen aus dem Material gegenüberstellen, mit eigenen Argumenten wägen und ein begründetes Urteil fällen.",
+    "worked": "Methode: Material in der Randspalte sortieren (These / Beleg / Position), dann Erörterung mit Pro und Kontra symmetrisch aufbauen.",
+    "exercises": [
+     "Sortiere ein Material in drei Spalten.",
+     "Schreibe eine Einleitung mit Leitfrage.",
+     "Wäge zwei Positionen mit Belegen ab.",
+     "Formuliere ein begründetes Urteil.",
+     "Gegenlese die Symmetrie der Erörterung."
+    ],
+    "test": [
+     "Was ist materialgestützt?",
+     "Wozu die Randspalte?",
+     "Wie wägt man ab?",
+     "Was macht ein Urteil begründet?",
+     "Was prüft die Symmetrie?"
+    ],
+    "steps": [
+     "Sortiere zuerst Thesen und Belege.",
+     "Wäge dann symmetrisch Pro und Kontra.",
+     "Urteile zuletzt mit dem stärksten Einwand."
+    ],
+    "answers": [
+     "Das Material trägt Belege, nicht Nacherzählung.",
+     "Sie ordnet Belege vor dem Schreiben.",
+     "Mit Belegen aus dem Material.",
+     "Mit stärkstem Gegenargument.",
+     "Gleiche Anzahl und Kraft der Argumente."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-interpretare": {
+   "de": {
+    "title": "Ganzheitliche Deutung",
+    "theory": "Interpretation im Abitur verbindet Analyse und Deutung zu einer These über das Ganze: Werkkontext, Formbefunde, Wirkungsanalyse, bewertendes Urteil mit Selbstkritik.",
+    "sample": "Schwach: Analyse und Deutung in zwei getrennten Häusern. Stark: jeder Formbefund trägt sofort seine Deutung — „die Personalsituation begrenzt Wissen (Befund) und erzeugt Mitgefühl (Wirkung).“",
+    "worked": "Methode: Viererbande — Kontext, Form, Wirkung, Urteil — in jedem Absatz durchlaufen, dann Fazit, das die eigene Deutung begrenzt.",
+    "exercises": [
+     "Verknüpfte in drei Absätzen Befund und Wirkung.",
+     "Schreibe ein Fazit mit Selbstbegrenzung.",
+     "Analysiere einen Werkkontext knapp.",
+     "Prüfe eine Interpretation auf Verknüpfung.",
+     "Formuliere eine Gesamtthese."
+    ],
+    "test": [
+     "Was verbindet Interpretation?",
+     "Wozu Selbstbegrenzung?",
+     "Wie knapp ist Kontext?",
+     "Was prüft die Verknüpfung?",
+     "Was trägt die Gesamtthese?"
+    ],
+    "steps": [
+     "Verbinde in jedem Absatz Befund und Wirkung.",
+     "Begrenze die Deutung im Fazit.",
+     "Halte die Gesamtthese im Blick."
+    ],
+    "answers": [
+     "Befund, Wirkung, Urteil in einem Zug.",
+     "Sie zeigt Bewusstsein von Deutungsgrenzen.",
+     "Kurz, aber tragfähig.",
+     "Ob kein Befund verwaist bleibt.",
+     "Alle Belege und Deutungen."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-verificare": {
+   "de": {
+    "title": "Prüfungstechnik perfektionieren",
+    "theory": "Letzte Ebene: Gegenlese als Bewertungsraster — Operatoren erfüllt? Belege vorhanden? Architektur sichtbar? Sprachrichtigkeit? Zeitreserven? Abgabe erst nach dem Raster.",
+    "sample": "Schwach: nach dem Schreiben sofort abgeben. Stark: fünf Minuten Rasterlauf am Ende — Operatoren abhaken, Belege zählen, Überleitungen prüfen, Schluss gewichten.",
+    "worked": "Methode: eigenes Raster vor der Prüfung schreiben und in Probeprüfungen trainieren, bis es automatisch läuft.",
+    "exercises": [
+     "Schreibe dein persönliches Prüfungsraster.",
+     "Teste es in einer Probe unter Zeitdruck.",
+     "Prüfe drei Probeprüfungen mit dem Raster.",
+     "Zähle Belege in jedem Absatz.",
+     "Prüfe die Schlussgewichtung zweier Arbeiten."
+    ],
+    "test": [
+     "Was prüft das Raster zuerst?",
+     "Warum unter Zeitdruck proben?",
+     "Wozu Belege zählen?",
+     "Was ist Schlussgewichtung?",
+     "Wann wird abgegeben?"
+    ],
+    "steps": [
+     "Schreibe das Raster in Friedenszeiten.",
+     "Probiere es zweimal unter Zeitdruck.",
+     "Verfeinere es nach jeder Probe."
+    ],
+    "answers": [
+     "Operatoren-Erfüllung.",
+     "Training macht den Lauf automatisch.",
+     "Jeder Absatz braucht tragende Belege.",
+     "Ob das Urteil aufwiegt.",
+     "Nach dem vollständigen Rasterlauf."
+    ]
+   }
+  }
+ },
+ "version": "52d5a160f4e74aa15ceb066ab654177303b9bb96f97d59a826002c958937d4c5",
+ "schema": "mypocket-literature-authored/v2"
+}

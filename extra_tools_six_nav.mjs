@@ -13,7 +13,7 @@ const EXTRA_TOOLS_V2_GROUPS=[
   ['fun-astro','☀️','Astrologie și zodii','Astrology and zodiac','Horoscop și astrogramă simplificată','Horoscope and simplified birth chart'],
   ['fun-maxim','📜','Maxima zilei','Quote of the day','O cugetare nouă în fiecare zi','One thought each day'],
   ['fun-jokes','😄','Bancul zilei','Joke of the day','Bancuri și colecție offline','Jokes and offline collection'],
-  ['fun-puzzles','🧩','Integrame, rebus și Sudoku','Crosswords and Sudoku','Jocuri offline pentru relaxare','Offline logic and word games']]}
+  ['fun-puzzles','🧩','Integrame și Sudoku','Crosswords and Sudoku','Jocuri offline pentru relaxare','Offline logic and word games']]}
 ];
 let extraToolsV2ReturnGroup=null;
 let extraToolsV2ActiveGroup=null;
@@ -40,7 +40,7 @@ function extraToolsV2Card(icon,ro,en,descriptionRo,descriptionEn,action,key){
 function extraToolsV2Screen(titleRo,titleEn,back){
  extraToolsStop();resetExtraToolsScreen();
  const root=$('view-module'),host=$('moduleContent');
- root.classList.remove('extra-tools-v2');
+ root.classList.remove('extra-tools-v2','extra-tools-v2-main');
  root.classList.add('extra-tools-active','extra-tools-workspace','extra-tools-v2');
  $('moduleTitle').textContent=learningLabel(titleRo,titleEn);
  $('moduleLead').textContent='';host.replaceChildren();
@@ -57,6 +57,7 @@ function extraToolsV2Main(){
  const grid=extraToolsV2Screen('Mai multe instrumente','More tools',()=>{
   const home=$('view-module')?.querySelector('.module-home-btn');if(home)home.click();
  });
+ $('view-module').classList.add('extra-tools-v2-main'); // landing: only ✕ (tools_step_nav_ui.mjs)
  for(const group of EXTRA_TOOLS_V2_GROUPS){
   grid.append(extraToolsV2Card(group.icon,group.ro,group.en,group.descriptionRo,group.descriptionEn,
     ()=>extraToolsV2OpenGroup(group.id),group.id));
