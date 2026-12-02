@@ -16,3 +16,11 @@ assert.match(css,/learning-choose\.active[^>]*>#moduleContent>\.education-grid:o
 // Organizare work pages framed like the other screens, content scrolls inside the frame.
 assert.match(css,/\.organize-panel:not\(\.tasks-panel\)\{[^}]*border:1px solid rgba\(110,186,212,\.55\)!important[^}]*overflow-y:auto!important/);
 console.log('card groups fill the work area 2026-12-02 OK');
+// Integrame și Sudoku: the two games are cards filling the frame; the button name stays the game name.
+{const {EXTRA_FUN_UI_SCRIPT,EXTRA_FUN_UI_STYLE}=await import('./extra_fun_ui.mjs');
+ assert.match(EXTRA_FUN_UI_SCRIPT,/card\('sudoku','Sudoku'/);assert.match(EXTRA_FUN_UI_SCRIPT,/card\('integrame','Integrame'/);
+ assert.match(EXTRA_FUN_UI_SCRIPT,/btn\.setAttribute\('aria-label',name\)/);
+ assert.match(EXTRA_FUN_UI_STYLE,/\.extra-fun-game-cards\{flex:1 1 auto!important;display:grid!important;grid-template-columns:minmax\(0,1fr\)!important;grid-auto-rows:minmax\(0,1fr\)!important/);
+ const {TOOLS_STEP_NAV_STYLE}=await import('./tools_step_nav_ui.mjs');
+ assert.match(TOOLS_STEP_NAV_STYLE,/\.extra-fun-dialog-head>\.pocket-tools-back\{background:linear-gradient\(145deg,#913653,#63213c\)!important/,'burgundy ‹ in game windows');
+ console.log('game cards OK');}

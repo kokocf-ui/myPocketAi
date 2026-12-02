@@ -77,6 +77,8 @@ ${M} .extra-fun-dialog-head>h2{flex:1 1 auto!important;min-width:0!important;mar
 ${M} .extra-fun-dialog-head>.pocket-tools-back{order:-1!important;flex:0 0 50px!important;width:50px!important;min-width:50px!important;max-width:50px!important;height:var(--pocket-orig-h,48px)!important;min-height:var(--pocket-orig-h,48px)!important;max-height:var(--pocket-orig-h,48px)!important;padding:0!important;margin:0!important;font-size:0!important;line-height:0!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;overflow:hidden!important}
 ${M} .extra-fun-dialog-head>.pocket-tools-back{${NAV_GLYPH_HOST}}
 ${M} .extra-fun-dialog-head>.pocket-tools-back::before{${NAV_BACK_GLYPH}}
+/* 2026-12-02: same burgundy ‹ as every other window (it was teal in Sudoku/Integrame/Bancuri). */
+html body .extra-fun-modal${FRAME}:not(#pocket-frame-c) .extra-fun-dialog-head>.pocket-tools-back{background:linear-gradient(145deg,#913653,#63213c)!important;background-color:#782844!important;border:1.5px solid #eab3c1!important;color:#fff!important;border-radius:17px!important;box-shadow:inset 0 2px 0 #ffffff20,0 4px 0 #331323,0 8px 15px #0006!important;text-shadow:none!important}
 ${M} .extra-fun-sudoku{width:min(100%,340px,max(216px,calc(100dvh - var(--pocket-header-space,84px) - var(--pocket-dock-space,92px) - 290px)))!important}
 ${M} .extra-fun-generated-grid{width:min(100%,380px,max(290px,calc(100dvh - var(--pocket-header-space,84px) - var(--pocket-dock-space,92px) - 240px)))!important}
 `;
