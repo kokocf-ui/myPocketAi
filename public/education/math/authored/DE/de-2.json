@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "beginner",
+ "grade": "2",
+ "version": "6653dff834d905c44b16d58abfd60a4a27a3018d2b0bd2580d2c6f847c6b6672",
+ "source": "https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/kerncurricula-primarstufe",
+ "sourceTitle": "Hessisches Kerncurriculum Mathematik Primarstufe (Bildungsstandards und Inhaltsfelder, verbindlich seit 2011/12): Zahl und Operation, Raum und Form, Größen und Messen, Muster und Strukturen, Daten und Zufall; KMK-Bildungsstandards Mathematik Primarbereich (2022). Klasse 2 in der Abfolge gängiger zugelassener Lehrwerke (Zahlenraum bis 100, Plus und Minus bis 100, Einmaleins, Geld, Längen, Uhrzeit, Symmetrie, Körper); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 2",
+  "Wir lernen",
+  "Beispiel",
+  "So rechnen wir",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle in der Klasse.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zahlen bis 100",
+   "keys": [
+    "eu-year-de-beginner-2-l01",
+    "eu-year-de-beginner-2-l02",
+    "eu-year-de-beginner-2-l03",
+    "eu-year-de-beginner-2-l04"
+   ]
+  },
+  {
+   "title": "Plus und Minus bis 100",
+   "keys": [
+    "eu-year-de-beginner-2-l05",
+    "eu-year-de-beginner-2-l06",
+    "eu-year-de-beginner-2-l07",
+    "eu-year-de-beginner-2-l08",
+    "eu-year-de-beginner-2-l09",
+    "eu-year-de-beginner-2-l10"
+   ]
+  },
+  {
+   "title": "Das Einmaleins",
+   "keys": [
+    "eu-year-de-beginner-2-l11",
+    "eu-year-de-beginner-2-l12",
+    "eu-year-de-beginner-2-l13",
+    "eu-year-de-beginner-2-l14",
+    "eu-year-de-beginner-2-l15",
+    "eu-year-de-beginner-2-l16"
+   ]
+  },
+  {
+   "title": "Geometrie",
+   "keys": [
+    "eu-year-de-beginner-2-l17",
+    "eu-year-de-beginner-2-l18"
+   ]
+  },
+  {
+   "title": "Größen",
+   "keys": [
+    "eu-year-de-beginner-2-l19",
+    "eu-year-de-beginner-2-l20",
+    "eu-year-de-beginner-2-l21",
+    "eu-year-de-beginner-2-l22"
+   ]
+  },
+  {
+   "title": "Daten und Kombinieren",
+   "keys": [
+    "eu-year-de-beginner-2-l23",
+    "eu-year-de-beginner-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-beginner-2-l01": {
+   "de": {
+    "title": "Zehner und Einer bis 100",
+    "theory": "Eine zweistellige Zahl besteht aus Zehnern und Einern. 47 hat 4 Zehner und 7 Einer: 47 = 40 + 7. Wir sprechen zuerst die Einer („sieben-und-vierzig“), schreiben aber zuerst die Zehner.",
+    "sample": "In einer Hundertertafel zeigen 6 Zehnerstreifen und 3 einzelne Punkte die Zahl 63.",
+    "worked": "6 Zehner sind 60, dazu 3 Einer: 60 + 3 = 63. Wir schreiben zuerst die 6, dann die 3.",
+    "exercises": [
+     "Zerlege 58 in Zehner und Einer.",
+     "Schreibe die Zahl mit 7 Zehnern und 2 Einern.",
+     "Lege die Zahl 35 mit Zehnerstangen und Würfeln.",
+     "Schreibe neunundsechzig mit Ziffern.",
+     "Wie viele Zehner hat die Zahl 100?"
+    ],
+    "test": [
+     "Wie viele Zehner hat die Zahl 84?",
+     "Welche Zahl hat 5 Zehner und 9 Einer?",
+     "Wie schreibt man dreiundsiebzig mit Ziffern?",
+     "Wie viele Einer hat die Zahl 60?",
+     "Zerlege 26 in Zehner und Einer."
+    ],
+    "steps": [
+     "Lege für jeden Zehner eine Zehnerstange.",
+     "Lege für jeden Einer einen Würfel.",
+     "Schreibe zuerst die Zehner, dann die Einer.",
+     "Achtung: Bei „dreiundsiebzig“ hört man die 3 zuerst, sie steht aber hinten: 73."
+    ],
+    "answers": [
+     "8",
+     "59",
+     "73",
+     "0",
+     "20 + 6"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l02": {
+   "de": {
+    "title": "Die Hundertertafel und der Zahlenstrahl",
+    "theory": "In der Hundertertafel stehen die Zahlen von 1 bis 100 in zehn Reihen. Geht man ein Feld nach rechts, kommt 1 dazu; geht man ein Feld nach unten, kommen 10 dazu. Auf dem Zahlenstrahl stehen größere Zahlen weiter rechts.",
+    "sample": "Von 34 ein Feld nach unten ist 44, ein Feld nach rechts ist 35.",
+    "worked": "Unten bedeutet plus 10: 34 + 10 = 44. Rechts bedeutet plus 1: 34 + 1 = 35.",
+    "exercises": [
+     "Welche Zahl steht in der Hundertertafel unter 57?",
+     "Welche Zahl steht über 81?",
+     "Welche Zahl steht links von 40?",
+     "Markiere 25, 50 und 75 auf einem Zahlenstrahl.",
+     "Zwischen welchen Zehnern liegt 68?"
+    ],
+    "test": [
+     "Welche Zahl steht unter 23?",
+     "Welche Zahl steht rechts neben 49?",
+     "Welche Zahl steht über 70?",
+     "Welcher Zehner liegt nach 68?",
+     "Welche Zahl liegt genau in der Mitte zwischen 0 und 100?"
+    ],
+    "steps": [
+     "Suche die Startzahl auf der Tafel.",
+     "Nach rechts: plus 1. Nach links: minus 1.",
+     "Nach unten: plus 10. Nach oben: minus 10.",
+     "Prüfe dein Ergebnis mit einer Rechnung."
+    ],
+    "answers": [
+     "33",
+     "50",
+     "60",
+     "70",
+     "50"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l03": {
+   "de": {
+    "title": "Zahlen vergleichen und ordnen bis 100",
+    "theory": "Bei zweistelligen Zahlen vergleichen wir zuerst die Zehner. Sind sie gleich, vergleichen wir die Einer. 52 > 49, weil 5 Zehner mehr sind als 4 Zehner. 63 < 67, weil die Zehner gleich sind und 3 Einer weniger sind als 7 Einer.",
+    "sample": "Wer hat mehr Sammelkarten: Ali mit 38 oder Emma mit 41?",
+    "worked": "Emma hat 4 Zehner, Ali nur 3 Zehner. Also ist 41 > 38, Emma hat mehr Karten.",
+    "exercises": [
+     "Setze <, > oder = ein: 72 und 27.",
+     "Setze <, > oder = ein: 55 und 58.",
+     "Ordne von klein nach groß: 91, 19, 45, 54.",
+     "Nenne alle Zahlen zwischen 86 und 92.",
+     "Welche ist die größte Zahl mit den Ziffern 3 und 8?"
+    ],
+    "test": [
+     "Welches Zeichen gehört zwischen 64 und 46?",
+     "Welches Zeichen gehört zwischen 39 und 93?",
+     "Welches Zeichen gehört zwischen 80 und 80?",
+     "Welche Zahl ist größer: 77 oder 71?",
+     "Welche ist die kleinste Zahl mit den Ziffern 5 und 2?"
+    ],
+    "steps": [
+     "Vergleiche zuerst die Zehnerziffern.",
+     "Die Zahl mit mehr Zehnern ist größer.",
+     "Bei gleichen Zehnern entscheiden die Einer.",
+     "Die Spitze des Zeichens zeigt zur kleineren Zahl."
+    ],
+    "answers": [
+     ">",
+     "<",
+     "=",
+     "77",
+     "25"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l04": {
+   "de": {
+    "title": "Gerade und ungerade Zahlen",
+    "theory": "Gerade Zahlen kann man in zwei gleiche Teile ohne Rest teilen: 2, 4, 6, 8, 10, ... Ungerade Zahlen haben beim Teilen in zwei gleiche Teile einen Rest: 1, 3, 5, 7, 9, ... Man erkennt es an der Einerziffer.",
+    "sample": "14 Kinder bilden Paare: 7 Paare, niemand bleibt übrig. 15 Kinder: 7 Paare und 1 Kind bleibt übrig.",
+    "worked": "14 endet auf 4, das ist gerade, also geht es auf. 15 endet auf 5, das ist ungerade, also bleibt eins übrig.",
+    "exercises": [
+     "Schreibe alle geraden Zahlen von 20 bis 30.",
+     "Schreibe alle ungeraden Zahlen von 41 bis 51.",
+     "Ist 76 gerade oder ungerade?",
+     "Ist 39 gerade oder ungerade?",
+     "Ist die Summe von zwei ungeraden Zahlen gerade? Probiere 3 + 5."
+    ],
+    "test": [
+     "Ist 58 gerade oder ungerade?",
+     "Ist 23 gerade oder ungerade?",
+     "Welche ist die nächste gerade Zahl nach 49?",
+     "Welche ist die größte ungerade Zahl unter 100?",
+     "An welcher Ziffer erkennt man gerade Zahlen?"
+    ],
+    "steps": [
+     "Schau nur auf die Einerziffer.",
+     "Endet die Zahl auf 0, 2, 4, 6 oder 8, ist sie gerade.",
+     "Endet sie auf 1, 3, 5, 7 oder 9, ist sie ungerade.",
+     "Prüfe mit Plättchen: Bilde Paare und schau, ob eins übrig bleibt."
+    ],
+    "answers": [
+     "gerade",
+     "ungerade",
+     "50",
+     "99",
+     "an der Einerziffer"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l05": {
+   "de": {
+    "title": "Zehner plus und minus Zehner",
+    "theory": "Wenn wir ganze Zehner rechnen, hilft die kleine Aufgabe: 30 + 40 = 70, weil 3 + 4 = 7. Ebenso 80 − 50 = 30, weil 8 − 5 = 3. Wir rechnen mit Zehnern wie mit Einern.",
+    "sample": "20 + 50: 2 Zehner und 5 Zehner sind 7 Zehner, also 70.",
+    "worked": "Wir denken an die kleine Aufgabe 2 + 5 = 7. Weil es Zehner sind, hängen wir eine 0 an: 70.",
+    "exercises": [
+     "Rechne 40 + 30.",
+     "Rechne 90 − 60.",
+     "Rechne 50 + 50.",
+     "Rechne 70 − 70.",
+     "Schreibe die kleine Aufgabe zu 60 + 20."
+    ],
+    "test": [
+     "Was ist 30 + 60?",
+     "Was ist 80 − 20?",
+     "Was ist 10 + 70?",
+     "Was ist 100 − 40?",
+     "Was ist 50 − 30?"
+    ],
+    "steps": [
+     "Schreibe die Zehnerzahlen als kleine Zahlen: 30 wird zu 3.",
+     "Rechne die kleine Aufgabe.",
+     "Hänge eine 0 an das Ergebnis.",
+     "Prüfe mit Zehnerstangen."
+    ],
+    "answers": [
+     "90",
+     "60",
+     "80",
+     "60",
+     "20"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l06": {
+   "de": {
+    "title": "Zweistellige Zahl plus Einer",
+    "theory": "Bei 34 + 5 rechnen wir die Einer zusammen: 4 + 5 = 9, also 39. Bei 37 + 6 gehen wir über den Zehner: 37 + 3 = 40, dann 40 + 3 = 43.",
+    "sample": "58 + 7: 58 + 2 = 60, dann 60 + 5 = 65.",
+    "worked": "Bis zum nächsten Zehner fehlen 2. Wir zerlegen 7 in 2 und 5. Erst 58 + 2 = 60, dann 60 + 5 = 65.",
+    "exercises": [
+     "Rechne 42 + 6.",
+     "Rechne 66 + 8.",
+     "Rechne 29 + 4.",
+     "Rechne 75 + 9.",
+     "Rechne 81 + 7."
+    ],
+    "test": [
+     "Was ist 53 + 4?",
+     "Was ist 47 + 5?",
+     "Was ist 68 + 9?",
+     "Was ist 36 + 7?",
+     "Was ist 92 + 8?"
+    ],
+    "steps": [
+     "Schau, ob die Einer zusammen mehr als 9 ergeben.",
+     "Wenn nicht: Rechne nur die Einer zusammen.",
+     "Wenn ja: Rechne zuerst bis zum nächsten Zehner.",
+     "Rechne dann den Rest dazu."
+    ],
+    "answers": [
+     "57",
+     "52",
+     "77",
+     "43",
+     "100"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l07": {
+   "de": {
+    "title": "Zweistellig plus zweistellig",
+    "theory": "Bei 34 + 25 rechnen wir schrittweise: zuerst die Zehner dazu (34 + 20 = 54), dann die Einer (54 + 5 = 59). Man kann auch Zehner und Einer getrennt addieren: 30 + 20 = 50, 4 + 5 = 9, zusammen 59.",
+    "sample": "46 + 38: 46 + 30 = 76, dann 76 + 8 = 84.",
+    "worked": "Erst die 3 Zehner dazu: 76. Dann die 8 Einer, dabei über den Zehner: 76 + 4 = 80, 80 + 4 = 84.",
+    "exercises": [
+     "Rechne 23 + 45.",
+     "Rechne 37 + 28.",
+     "Rechne 51 + 49.",
+     "Rechne 64 + 17.",
+     "Rechne 19 + 56."
+    ],
+    "test": [
+     "Was ist 32 + 46?",
+     "Was ist 27 + 35?",
+     "Was ist 58 + 24?",
+     "Was ist 45 + 45?",
+     "Was ist 66 + 19?"
+    ],
+    "steps": [
+     "Zerlege die zweite Zahl in Zehner und Einer.",
+     "Rechne zuerst die Zehner dazu.",
+     "Rechne dann die Einer dazu.",
+     "Mache einen Überschlag: Das Ergebnis muss ungefähr stimmen."
+    ],
+    "answers": [
+     "78",
+     "62",
+     "82",
+     "90",
+     "85"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l08": {
+   "de": {
+    "title": "Zweistellig minus zweistellig",
+    "theory": "Bei 68 − 23 ziehen wir schrittweise ab: zuerst die Zehner (68 − 20 = 48), dann die Einer (48 − 3 = 45). Bei 52 − 17 gehen wir über den Zehner: 52 − 10 = 42, 42 − 2 = 40, 40 − 5 = 35.",
+    "sample": "74 − 38: 74 − 30 = 44, dann 44 − 8 = 36.",
+    "worked": "Erst 3 Zehner weg: 44. Dann 8 Einer weg, dabei über den Zehner: 44 − 4 = 40, 40 − 4 = 36.",
+    "exercises": [
+     "Rechne 87 − 34.",
+     "Rechne 63 − 28.",
+     "Rechne 90 − 45.",
+     "Rechne 71 − 19.",
+     "Rechne 100 − 37."
+    ],
+    "test": [
+     "Was ist 79 − 25?",
+     "Was ist 61 − 34?",
+     "Was ist 85 − 47?",
+     "Was ist 50 − 18?",
+     "Was ist 92 − 56?"
+    ],
+    "steps": [
+     "Zerlege die zweite Zahl in Zehner und Einer.",
+     "Ziehe zuerst die Zehner ab.",
+     "Ziehe dann die Einer ab, wenn nötig über den Zehner.",
+     "Prüfe mit der Umkehraufgabe (Plus)."
+    ],
+    "answers": [
+     "54",
+     "27",
+     "38",
+     "32",
+     "36"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l09": {
+   "de": {
+    "title": "Ergänzen und Rechenwege vergleichen",
+    "theory": "Statt abzuziehen kann man auch ergänzen: Bei 72 − 68 fragt man „Wie viel fehlt von 68 bis 72?“ Das sind 4. Liegen die Zahlen nah beieinander, ist Ergänzen schneller. Jeder darf seinen geschickten Rechenweg wählen.",
+    "sample": "61 − 58: Von 58 bis 60 sind 2, von 60 bis 61 ist 1. Zusammen 3.",
+    "worked": "Wir hüpfen am Zahlenstrahl von 58 bis 61 und zählen die Sprünge: 2 + 1 = 3. Also ist 61 − 58 = 3.",
+    "exercises": [
+     "Ergänze: Wie viel fehlt von 47 bis 50?",
+     "Rechne 83 − 79 durch Ergänzen.",
+     "Rechne 100 − 96 durch Ergänzen.",
+     "Ergänze: 36 + ☐ = 60.",
+     "Vergleiche zwei Rechenwege für 54 − 29."
+    ],
+    "test": [
+     "Was ist 42 − 39?",
+     "Welche Zahl fehlt: 55 + ☐ = 70?",
+     "Was ist 90 − 86?",
+     "Welche Zahl fehlt: 28 + ☐ = 40?",
+     "Wie viel fehlt von 65 bis 100?"
+    ],
+    "steps": [
+     "Prüfe, ob die beiden Zahlen nah beieinanderliegen.",
+     "Hüpfe von der kleineren Zahl zum nächsten Zehner.",
+     "Hüpfe weiter bis zur größeren Zahl.",
+     "Addiere alle Sprünge."
+    ],
+    "answers": [
+     "3",
+     "15",
+     "4",
+     "12",
+     "35"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l10": {
+   "de": {
+    "title": "Überschlagen und Rechenvorteile",
+    "theory": "Beim Überschlagen runden wir auf ganze Zehner, um das Ergebnis ungefähr zu schätzen: 39 + 22 ist ungefähr 40 + 20 = 60. Rechenvorteil: 49 + 25 rechnen wir als 50 + 25 − 1 = 74.",
+    "sample": "Passt 47 + 38 = 75? Überschlag: 50 + 40 = 90. Das Ergebnis 75 ist zu klein!",
+    "worked": "Genau gerechnet: 47 + 38 = 85. Der Überschlag (90) liegt nahe an 85, aber weit weg von 75. Der Überschlag hilft, Fehler zu finden.",
+    "exercises": [
+     "Überschlage 61 + 28.",
+     "Überschlage 89 − 42.",
+     "Rechne geschickt: 59 + 17.",
+     "Rechne geschickt: 73 − 19.",
+     "Prüfe mit Überschlag: Ist 52 + 29 = 71 richtig?"
+    ],
+    "test": [
+     "Welcher Zehner liegt am nächsten an 38?",
+     "Überschlag zu 41 + 47: ungefähr?",
+     "Was ist 39 + 26?",
+     "Was ist 64 − 29?",
+     "Ist 33 + 48 = 71 richtig?"
+    ],
+    "steps": [
+     "Runde jede Zahl auf den nächsten Zehner.",
+     "Rechne mit den gerundeten Zahlen.",
+     "Vergleiche den Überschlag mit deinem Ergebnis.",
+     "Bei 9 am Ende: Rechne mit dem nächsten Zehner und gleiche danach aus."
+    ],
+    "answers": [
+     "40",
+     "90",
+     "65",
+     "35",
+     "Nein, 81"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l11": {
+   "de": {
+    "title": "Malnehmen verstehen",
+    "theory": "Malnehmen ist kurzes Plusrechnen mit gleichen Zahlen: 3 + 3 + 3 + 3 = 4 · 3 = 12. Der Malpunkt · heißt „mal“. 4 · 3 heißt: viermal die 3.",
+    "sample": "In einem Eierkarton sind 2 Reihen mit je 5 Eiern: 2 · 5 = 10 Eier.",
+    "worked": "Wir zählen nicht jedes Ei einzeln, sondern rechnen: 5 + 5 = 10, kurz 2 · 5 = 10.",
+    "exercises": [
+     "Schreibe als Malaufgabe: 6 + 6 + 6.",
+     "Schreibe als Plusaufgabe: 4 · 2.",
+     "Male 3 Reihen mit je 4 Punkten und rechne.",
+     "Rechne 5 · 3.",
+     "Finde eine Malaufgabe in deinem Zimmer."
+    ],
+    "test": [
+     "Wie schreibt man 7 + 7 als Malaufgabe?",
+     "Was ist 3 · 4?",
+     "Was ist 2 · 9?",
+     "Wie heißt 5 · 2 als Plusaufgabe?",
+     "Was ist 4 · 5?"
+    ],
+    "steps": [
+     "Suche gleich große Gruppen.",
+     "Zähle, wie viele Gruppen es sind.",
+     "Zähle, wie viele in einer Gruppe sind.",
+     "Schreibe: Anzahl der Gruppen · Anzahl in einer Gruppe."
+    ],
+    "answers": [
+     "2 · 7",
+     "12",
+     "18",
+     "2 + 2 + 2 + 2 + 2",
+     "20"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l12": {
+   "de": {
+    "title": "Die Zweier-, Fünfer- und Zehnerreihe",
+    "theory": "Die Kernaufgaben helfen bei allen Reihen: 1 · , 2 · , 5 · und 10 · . Die Zehnerreihe: 10, 20, 30, ... Die Fünferreihe ist die Hälfte der Zehnerreihe: 5 · 6 = 30, weil 10 · 6 = 60. Die Zweierreihe ist das Verdoppeln.",
+    "sample": "5 · 8: 10 · 8 = 80, die Hälfte davon ist 40.",
+    "worked": "Fünfmal ist die Hälfte von zehnmal. 10 · 8 = 80 ist leicht, die Hälfte von 80 ist 40.",
+    "exercises": [
+     "Sage die Zweierreihe bis 20 auf.",
+     "Sage die Fünferreihe bis 50 auf.",
+     "Rechne 10 · 7.",
+     "Rechne 5 · 9 mit Hilfe der Zehnerreihe.",
+     "Rechne 2 · 8."
+    ],
+    "test": [
+     "Was ist 2 · 6?",
+     "Was ist 5 · 7?",
+     "Was ist 10 · 9?",
+     "Was ist 5 · 4?",
+     "Was ist 2 · 10?"
+    ],
+    "steps": [
+     "Lerne zuerst die Zehnerreihe.",
+     "Für die Fünferreihe halbiere das Zehnerergebnis.",
+     "Für die Zweierreihe verdopple die Zahl.",
+     "Sage die Reihen jeden Tag einmal laut auf."
+    ],
+    "answers": [
+     "12",
+     "35",
+     "90",
+     "20",
+     "20"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l13": {
+   "de": {
+    "title": "Die Dreier-, Vierer- und Sechserreihe",
+    "theory": "Mit den Kernaufgaben findet man andere Ergebnisse: 6 · 4 = 5 · 4 + 4 = 20 + 4 = 24. Die Viererreihe ist das Doppelte der Zweierreihe, die Sechserreihe das Doppelte der Dreierreihe.",
+    "sample": "7 · 3: 5 · 3 = 15, dazu 2 · 3 = 6, zusammen 21.",
+    "worked": "Wir zerlegen 7 Dreier in 5 Dreier und 2 Dreier. 15 + 6 = 21.",
+    "exercises": [
+     "Sage die Dreierreihe bis 30 auf.",
+     "Rechne 4 · 7 als Doppeltes von 2 · 7.",
+     "Rechne 6 · 6 mit 5 · 6 + 6.",
+     "Rechne 8 · 3.",
+     "Rechne 9 · 4 mit 10 · 4 − 4."
+    ],
+    "test": [
+     "Was ist 3 · 6?",
+     "Was ist 4 · 8?",
+     "Was ist 6 · 7?",
+     "Was ist 9 · 3?",
+     "Was ist 6 · 9?"
+    ],
+    "steps": [
+     "Suche eine Kernaufgabe in der Nähe (2 ·, 5 · oder 10 ·).",
+     "Rechne die Kernaufgabe.",
+     "Gib eine Reihe dazu oder nimm eine weg.",
+     "Sage das Ergebnis laut und prüfe mit der Reihe."
+    ],
+    "answers": [
+     "18",
+     "32",
+     "42",
+     "27",
+     "54"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l14": {
+   "de": {
+    "title": "Die Siebener-, Achter- und Neunerreihe",
+    "theory": "Auch schwere Reihen lassen sich ableiten: 9 · 6 = 10 · 6 − 6 = 54. 8 · 7 = 4 · 7 verdoppelt = 28 + 28 = 56. Tauschaufgaben helfen: 7 · 3 = 3 · 7.",
+    "sample": "8 · 9: 10 · 9 = 90, minus 2 · 9 = 18, also 72.",
+    "worked": "8 Neuner sind 2 Neuner weniger als 10 Neuner. Also rechnen wir 90 − 18 = 72. Probe: 8 · 9 = 72.",
+    "exercises": [
+     "Rechne 7 · 7.",
+     "Rechne 8 · 6.",
+     "Rechne 9 · 9 mit 10 · 9 − 9.",
+     "Rechne 7 · 8.",
+     "Finde die Tauschaufgabe zu 9 · 4 und rechne."
+    ],
+    "test": [
+     "Was ist 7 · 6?",
+     "Was ist 8 · 8?",
+     "Was ist 9 · 7?",
+     "Was ist 7 · 9?",
+     "Was ist 8 · 4?"
+    ],
+    "steps": [
+     "Schau, ob die Tauschaufgabe leichter ist.",
+     "Nimm eine Kernaufgabe als Hilfe.",
+     "Rechne vor oder zurück zur gesuchten Aufgabe.",
+     "Übe schwierige Aufgaben mit Lernkarten."
+    ],
+    "answers": [
+     "42",
+     "64",
+     "63",
+     "63",
+     "32"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l15": {
+   "de": {
+    "title": "Teilen verstehen",
+    "theory": "Beim Teilen verteilen wir gerecht oder bilden gleich große Gruppen. 12 : 3 = 4 heißt: 12 aufgeteilt in 3 gleiche Teile ergibt 4 in jedem Teil. Das Zeichen : heißt „geteilt durch“. Teilen ist die Umkehrung des Malnehmens.",
+    "sample": "15 Bonbons werden an 5 Kinder verteilt. Jedes Kind bekommt 3 Bonbons: 15 : 5 = 3.",
+    "worked": "Wir denken: 5 mal wie viel ist 15? Weil 5 · 3 = 15 ist, gilt umgekehrt 15 : 5 = 3. Jedes Kind bekommt 3 Bonbons.",
+    "exercises": [
+     "Rechne 20 : 4.",
+     "Rechne 18 : 2.",
+     "Rechne 30 : 10.",
+     "Verteile 24 Stifte gerecht an 6 Kinder.",
+     "Schreibe zu 4 · 7 = 28 zwei Geteiltaufgaben."
+    ],
+    "test": [
+     "Was ist 16 : 4?",
+     "Was ist 35 : 5?",
+     "Was ist 27 : 3?",
+     "Was ist 40 : 8?",
+     "Was ist 63 : 9?"
+    ],
+    "steps": [
+     "Lies die Aufgabe als Frage: Wie oft passt die zweite Zahl in die erste?",
+     "Suche die passende Malaufgabe.",
+     "Das fehlende Malzeichen-Ergebnis ist die Lösung.",
+     "Prüfe mit der Malaufgabe."
+    ],
+    "answers": [
+     "4",
+     "7",
+     "9",
+     "5",
+     "7"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l16": {
+   "de": {
+    "title": "Sachaufgaben zum Einmaleins",
+    "theory": "Viele Alltagsaufgaben sind Mal- oder Geteiltaufgaben: gleich viele in jeder Gruppe (mal), gerecht verteilen oder Gruppen bilden (geteilt). Wir lesen genau, rechnen und schreiben einen Antwortsatz.",
+    "sample": "Ein Kinoticket kostet 6 €. Wie viel kosten 4 Tickets?",
+    "worked": "Jedes Ticket kostet gleich viel, also viermal 6 €: 4 · 6 = 24. Antwort: 4 Tickets kosten 24 €.",
+    "exercises": [
+     "In 5 Tüten sind je 8 Äpfel. Wie viele Äpfel sind es?",
+     "32 Kinder bilden Vierergruppen. Wie viele Gruppen gibt es?",
+     "Ein Heft kostet 2 €. Wie viel kosten 9 Hefte?",
+     "45 Murmeln werden an 9 Kinder verteilt. Wie viele bekommt jedes?",
+     "Erfinde eine Sachaufgabe zu 7 · 3."
+    ],
+    "test": [
+     "Ein Auto hat 4 Räder. Wie viele Räder haben 6 Autos?",
+     "24 Muffins kommen auf Teller mit je 6. Wie viele Teller braucht man?",
+     "Eine Woche hat 7 Tage. Wie viele Tage haben 3 Wochen?",
+     "36 Sticker werden an 4 Kinder verteilt. Wie viele bekommt jedes?",
+     "Ein Spinnenbein-Rätsel: 2 Spinnen haben je 8 Beine. Wie viele Beine sind es?"
+    ],
+    "steps": [
+     "Lies die Aufgabe zweimal.",
+     "Frage dich: Sind es gleich große Gruppen (mal) oder wird verteilt (geteilt)?",
+     "Schreibe die Rechnung auf.",
+     "Schreibe einen Antwortsatz."
+    ],
+    "answers": [
+     "24 Räder",
+     "4 Teller",
+     "21 Tage",
+     "9 Sticker",
+     "16 Beine"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l17": {
+   "de": {
+    "title": "Achsensymmetrie",
+    "theory": "Eine Figur ist achsensymmetrisch, wenn man sie so falten kann, dass beide Hälften genau aufeinanderliegen. Die Faltlinie heißt Symmetrieachse. Ein Schmetterling oder ein Herz sind achsensymmetrisch.",
+    "sample": "Wir falten ein Blatt, schneiden eine halbe Tanne aus und klappen auf: eine ganze, symmetrische Tanne.",
+    "worked": "Beim Aufklappen entsteht auf der anderen Seite der Faltlinie ein Spiegelbild. Deshalb sind beide Hälften gleich.",
+    "exercises": [
+     "Falte ein Papier und schneide eine symmetrische Figur aus.",
+     "Suche drei symmetrische Dinge in der Natur.",
+     "Zeichne die Symmetrieachse in ein Herz.",
+     "Ergänze eine halbe Figur auf Karopapier zur ganzen.",
+     "Prüfe mit einem Spiegel, ob ein Buchstabe symmetrisch ist."
+    ],
+    "test": [
+     "Wie heißt die Faltlinie einer symmetrischen Figur?",
+     "Ist ein Kreis achsensymmetrisch?",
+     "Wie viele Symmetrieachsen hat ein Quadrat?",
+     "Ist der Buchstabe A achsensymmetrisch?",
+     "Ist der Buchstabe F achsensymmetrisch?"
+    ],
+    "steps": [
+     "Suche eine Linie, an der man falten könnte.",
+     "Prüfe, ob beide Hälften gleich aussehen.",
+     "Stelle einen Spiegel auf die Linie.",
+     "Wenn das Spiegelbild die andere Hälfte ergibt, ist die Figur symmetrisch."
+    ],
+    "answers": [
+     "Symmetrieachse",
+     "Ja",
+     "4",
+     "Ja",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l18": {
+   "de": {
+    "title": "Körper: Würfel, Quader, Kugel, Zylinder",
+    "theory": "Körper sind räumlich. Ein Würfel hat 6 gleich große quadratische Flächen, 12 Kanten und 8 Ecken. Ein Quader hat 6 rechteckige Flächen. Eine Kugel ist ganz rund. Ein Zylinder hat zwei runde Flächen und kann rollen.",
+    "sample": "Ein Spielwürfel ist ein Würfel, ein Schuhkarton ein Quader, ein Ball eine Kugel, eine Dose ein Zylinder.",
+    "worked": "Wir prüfen Flächen und Ecken: Der Karton hat Rechtecke als Flächen, also ist er ein Quader. Die Dose hat oben und unten Kreise, also ein Zylinder.",
+    "exercises": [
+     "Suche zu jedem Körper einen Gegenstand.",
+     "Zähle die Ecken eines Würfels.",
+     "Welche Körper können rollen?",
+     "Baue aus Knete eine Kugel und einen Würfel.",
+     "Wie viele Flächen hat ein Quader?"
+    ],
+    "test": [
+     "Wie viele Flächen hat ein Würfel?",
+     "Wie viele Ecken hat ein Würfel?",
+     "Welcher Körper hat keine Ecken und keine Kanten?",
+     "Welcher Körper hat zwei Kreise als Flächen?",
+     "Wie viele Kanten hat ein Würfel?"
+    ],
+    "steps": [
+     "Nimm den Körper in die Hand.",
+     "Fühle die Flächen: Sind sie eckig oder rund?",
+     "Zähle Ecken und Kanten.",
+     "Vergleiche mit den Merkmalen der Körper."
+    ],
+    "answers": [
+     "6",
+     "8",
+     "die Kugel",
+     "der Zylinder",
+     "12"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l19": {
+   "de": {
+    "title": "Geld: Euro und Cent bis 100 €",
+    "theory": "1 Euro hat 100 Cent: 1 € = 100 ct. Preise schreiben wir mit Komma: 2,50 € heißt 2 Euro und 50 Cent. Wir rechnen Beträge zusammen und geben Wechselgeld heraus.",
+    "sample": "Ein Buch kostet 12 €, ein Stift 3 €. Wir bezahlen mit einem 20-€-Schein.",
+    "worked": "12 € + 3 € = 15 €. Von 15 € bis 20 € fehlen 5 €. Wir bekommen 5 € zurück.",
+    "exercises": [
+     "Lege 37 € mit möglichst wenig Scheinen und Münzen.",
+     "Wie viel Cent sind 1 €?",
+     "Ein Ball kostet 18 €, ein Seil 7 €. Wie viel kostet beides?",
+     "Du zahlst 50 € für 34 €. Wie viel Rückgeld?",
+     "Wie viel sind drei 20-Cent-Münzen?"
+    ],
+    "test": [
+     "Wie viele Cent sind 2 €?",
+     "Wie viel sind ein 50-€-Schein und ein 20-€-Schein?",
+     "Wie viel Rückgeld bekommt man, wenn man 10 € für 6 € zahlt?",
+     "Wie viel sind 5 Münzen zu 10 ct?",
+     "Was ist teurer: 1,50 € oder 1,05 €?"
+    ],
+    "steps": [
+     "Lies die Preise genau: Euro vor dem Komma, Cent dahinter.",
+     "Addiere alle Preise zusammen.",
+     "Für Rückgeld: Ergänze vom Preis bis zum bezahlten Betrag.",
+     "Prüfe mit Spielgeld."
+    ],
+    "answers": [
+     "200 ct",
+     "70 €",
+     "4 €",
+     "50 ct",
+     "1,50 €"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l20": {
+   "de": {
+    "title": "Längen: Meter und Zentimeter",
+    "theory": "Längen messen wir in Zentimetern (cm) und Metern (m). 1 m = 100 cm. Kurze Dinge wie Stifte misst man in cm, längere wie Zimmer oder Wege in m.",
+    "sample": "Ein Tisch ist 1 m 20 cm lang, das sind 120 cm.",
+    "worked": "Wir rechnen den Meter in Zentimeter um: 1 m sind 100 cm. Dazu kommen 20 cm: 100 + 20 = 120 cm.",
+    "exercises": [
+     "Miss deine Handspanne in cm.",
+     "Schätze und miss die Länge deines Zimmers in m.",
+     "Wie viele cm sind 2 m?",
+     "Schreibe 150 cm in m und cm.",
+     "Zeichne eine Strecke von 8 cm."
+    ],
+    "test": [
+     "Wie viele cm sind 1 m?",
+     "Wie viele cm sind 3 m?",
+     "Wie schreibt man 1 m 45 cm nur in cm?",
+     "In welcher Einheit misst man die Länge eines Radiergummis?",
+     "Was ist länger: 90 cm oder 1 m?"
+    ],
+    "steps": [
+     "Wähle die passende Einheit: kleine Dinge cm, große m.",
+     "Lege das Messgerät bei 0 an.",
+     "Lies das Ergebnis genau ab.",
+     "Zum Umrechnen: 1 m = 100 cm."
+    ],
+    "answers": [
+     "100 cm",
+     "300 cm",
+     "145 cm",
+     "in cm",
+     "1 m"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l21": {
+   "de": {
+    "title": "Uhrzeit: Stunden und Minuten",
+    "theory": "Eine Stunde hat 60 Minuten. Der lange Zeiger zeigt die Minuten: Steht er auf der 3, ist es Viertel nach, auf der 6 halb, auf der 9 Viertel vor. Von einem Strich zum nächsten Zahlenstrich sind es 5 Minuten. Der Tag hat 24 Stunden, deshalb gibt es 8 Uhr und 20 Uhr.",
+    "sample": "Der kurze Zeiger steht zwischen 4 und 5, der lange auf der 6. Es ist halb fünf (4:30 Uhr oder 16:30 Uhr).",
+    "worked": "Der lange Zeiger auf der 6 bedeutet 30 Minuten. Der kurze Zeiger ist schon über die 4 hinaus, also 4 Uhr und 30 Minuten.",
+    "exercises": [
+     "Stelle Viertel nach 7 an einer Lernuhr ein.",
+     "Schreibe halb drei in Ziffern.",
+     "Wie viele Minuten sind eine halbe Stunde?",
+     "Wie spät ist es 20 Minuten nach 9:10 Uhr?",
+     "Wie heißt 15:00 Uhr am Nachmittag anders?"
+    ],
+    "test": [
+     "Wie viele Minuten hat eine Stunde?",
+     "Wie viele Minuten sind eine Viertelstunde?",
+     "Wohin zeigt der lange Zeiger bei halb?",
+     "Wie spät ist es 30 Minuten nach 8:00 Uhr?",
+     "Wie heißt 18:00 Uhr mit kleinen Zahlen?"
+    ],
+    "steps": [
+     "Lies zuerst den langen Zeiger: Wie viele Minuten?",
+     "Zähle in Fünferschritten von der 12 aus.",
+     "Lies dann den kurzen Zeiger: Welche Stunde ist gerade vorbei?",
+     "Achtung: Bei „halb fünf“ ist es 4:30 Uhr, nicht 5:30 Uhr."
+    ],
+    "answers": [
+     "60",
+     "15",
+     "auf die 6",
+     "8:30 Uhr",
+     "6 Uhr abends"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l22": {
+   "de": {
+    "title": "Kalender: Tage, Wochen, Monate",
+    "theory": "Eine Woche hat 7 Tage, ein Jahr hat 12 Monate und 365 Tage (im Schaltjahr 366). Die Monate haben 30 oder 31 Tage, der Februar 28 oder 29. Im Kalender können wir Zeitspannen abzählen: Wie viele Tage noch bis zu einem Fest?",
+    "sample": "Heute ist Montag, der 3. Mai. In einer Woche ist wieder Montag, der 10. Mai.",
+    "worked": "Eine Woche hat 7 Tage, also rechnen wir 3 + 7 = 10. Der Wochentag bleibt gleich: Montag.",
+    "exercises": [
+     "Nenne die Wochentage der Reihe nach.",
+     "Nenne die Monate des Jahres.",
+     "Welcher Monat ist dein Geburtsmonat? Der wievielte ist er?",
+     "Wie viele Tage sind 2 Wochen?",
+     "Heute ist der 12. Juni. Welches Datum ist in 10 Tagen?"
+    ],
+    "test": [
+     "Wie viele Tage hat eine Woche?",
+     "Wie viele Monate hat ein Jahr?",
+     "Welcher Monat kommt nach April?",
+     "Wie viele Tage hat der Monat Dezember?",
+     "Heute ist Mittwoch. Welcher Tag ist übermorgen?"
+    ],
+    "steps": [
+     "Nimm einen Kalender zur Hand.",
+     "Suche das Startdatum.",
+     "Zähle die Tage oder Wochen weiter.",
+     "Achte darauf, wann ein neuer Monat beginnt."
+    ],
+    "answers": [
+     "7",
+     "12",
+     "Mai",
+     "31",
+     "Freitag"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l23": {
+   "de": {
+    "title": "Tabellen und Säulendiagramme",
+    "theory": "Daten können wir in Tabellen und Diagrammen darstellen. In einem Säulendiagramm ist jede Säule so hoch wie die Anzahl. So sieht man schnell, was am häufigsten ist.",
+    "sample": "Lieblingstiere der Klasse 2b: Hund 9, Katze 7, Pferd 5, Hase 3.",
+    "worked": "Die Säule für Hund ist am höchsten, also ist der Hund das beliebteste Tier. Hund und Katze zusammen: 9 + 7 = 16 Kinder.",
+    "exercises": [
+     "Frage 10 Personen nach ihrer Lieblingsfarbe und lege eine Tabelle an.",
+     "Zeichne ein Säulendiagramm zu deiner Tabelle.",
+     "Lies ab: Welches Tier ist am seltensten?",
+     "Wie viele Kinder wurden insgesamt befragt?",
+     "Wie viele mehr mögen Hunde als Hasen?"
+    ],
+    "test": [
+     "Welches Tier ist im Beispiel am beliebtesten?",
+     "Wie viele Kinder mögen die Katze?",
+     "Wie viele Kinder mögen Pferd und Hase zusammen?",
+     "Wie viele Kinder wurden im Beispiel befragt?",
+     "Wie viele mehr mögen Katzen als Pferde?"
+    ],
+    "steps": [
+     "Lies die Überschrift: Worum geht es?",
+     "Lies die Beschriftungen der Säulen.",
+     "Lies die Höhe jeder Säule an der Skala ab.",
+     "Vergleiche oder addiere die Werte."
+    ],
+    "answers": [
+     "der Hund",
+     "7",
+     "8",
+     "24",
+     "2"
+    ]
+   }
+  },
+  "eu-year-de-beginner-2-l24": {
+   "de": {
+    "title": "Kombinieren und Möglichkeiten finden",
+    "theory": "Bei Kombinationsaufgaben suchen wir alle Möglichkeiten, ohne eine zu vergessen. Ein Baumdiagramm oder eine Tabelle hilft, systematisch vorzugehen.",
+    "sample": "Lena hat 2 Hosen (blau, schwarz) und 3 T-Shirts (rot, gelb, grün). Wie viele Kombinationen gibt es?",
+    "worked": "Zu jeder Hose passen 3 T-Shirts: 3 Möglichkeiten mit Blau und 3 mit Schwarz. Das sind 2 · 3 = 6 Möglichkeiten.",
+    "exercises": [
+     "Finde alle Eiskugel-Kombinationen aus Vanille, Erdbeere, Schoko mit zwei verschiedenen Sorten.",
+     "Wie viele zweistellige Zahlen kannst du mit den Ziffern 1 und 2 bilden (Ziffern dürfen doppelt vorkommen)?",
+     "Zeichne ein Baumdiagramm zu 2 Brotsorten und 2 Belägen.",
+     "Wie viele Möglichkeiten gibt es, 3 Kinder in einer Reihe aufzustellen?",
+     "Erfinde eine eigene Kombinationsaufgabe."
+    ],
+    "test": [
+     "Wie viele Kombinationen ergeben 3 Hosen und 2 Pullis?",
+     "Wie viele Kombinationen ergeben 2 Säfte und 4 Brötchen?",
+     "Wie viele verschiedene Paare kann man aus 3 Kindern bilden?",
+     "Wie viele zweistellige Zahlen bildet man aus 3 und 5 ohne Wiederholung?",
+     "Wie viele Kombinationen ergeben 1 Mütze und 5 Schals?"
+    ],
+    "steps": [
+     "Schreibe alle Möglichkeiten der ersten Sache auf.",
+     "Ordne jeder davon alle Möglichkeiten der zweiten Sache zu.",
+     "Gehe der Reihe nach vor, damit nichts fehlt.",
+     "Zähle am Ende alle Möglichkeiten."
+    ],
+    "answers": [
+     "6",
+     "8",
+     "3",
+     "2 (35 und 53)",
+     "5"
+    ]
+   }
+  }
+ }
+}
