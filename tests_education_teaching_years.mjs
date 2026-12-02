@@ -35,7 +35,8 @@ assert.equal(educationSubjectYearVisible('DE','computing','7'),false,'No German 
 assert.equal(educationSubjectYearVisible('DE','physics','7'),false);
 assert.equal(educationSubjectYearVisible('DE','math','7'),true,'Mathematics keeps per-country packs');
 assert.equal(educationSubjectYearVisible('DE','literature','1'),true,'Authored German grade-1 literature pack');
-assert.equal(educationSubjectYearVisible('DE','literature','2'),false);
+assert.equal(educationSubjectYearVisible('DE','literature','2'),true,'Authored German grade-2 literature pack (Hessen KC)');
+assert.equal(educationSubjectYearVisible('DE','literature','uni-ba-1'),false);
 assert.equal(educationSubjectYearVisible('DE','exams','8'),true,'Other modules untouched');
 assert.equal(educationSubjectKey('science','astronomy'),'astronomy');
 assert.equal(educationSubjectKey('history','geography'),'geography');
@@ -91,7 +92,9 @@ for(const row of catalog.years){
  assert.ok(lit.f(row.country,row.stage).includes(String(row.grade)),'Literature pack not reachable: '+row.country+'/'+row.stage+'/'+row.grade);
 }
 assert.deepEqual(Array.from(lit.f('RO','beginner')),span(1,4));
-assert.deepEqual(Array.from(lit.f('DE','beginner')),['1']);
+assert.deepEqual(Array.from(lit.f('DE','beginner')),span(1,4));
+assert.deepEqual(Array.from(lit.f('DE','lower')),span(5,10));
+assert.deepEqual(Array.from(lit.f('DE','medium')),span(11,13));
 assert.deepEqual(Array.from(lit.f('RO','advanced')),['Universitate / cercetare']);
 console.log('education teaching years: OK');
 

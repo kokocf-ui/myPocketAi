@@ -1,0 +1,997 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "beginner",
+ "grade": "1",
+ "version": "e2430f46418c4901ea14dfbebf002ab54c68394110cd33d5f49c9febc52364c2",
+ "source": "https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene/kerncurricula/kerncurricula-primarstufe",
+ "sourceTitle": "Hessisches Kerncurriculum Mathematik Primarstufe (Bildungsstandards und Inhaltsfelder, verbindlich seit 2011/12): Zahl und Operation, Raum und Form, Größen und Messen, Muster und Strukturen, Daten und Zufall; KMK-Bildungsstandards Mathematik Primarbereich (2022). Klasse 1 in der Abfolge gängiger zugelassener Erstklass-Lehrwerke (Zahlen bis 10, bis 20, Plus und Minus, Formen, Geld, Uhr); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 1",
+  "Wir lernen",
+  "Beispiel",
+  "So rechnen wir",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle in der Klasse.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zahlen bis 10",
+   "keys": [
+    "eu-year-de-beginner-1-l01",
+    "eu-year-de-beginner-1-l02",
+    "eu-year-de-beginner-1-l03",
+    "eu-year-de-beginner-1-l04",
+    "eu-year-de-beginner-1-l05"
+   ]
+  },
+  {
+   "title": "Plus und Minus bis 10",
+   "keys": [
+    "eu-year-de-beginner-1-l06",
+    "eu-year-de-beginner-1-l07",
+    "eu-year-de-beginner-1-l08",
+    "eu-year-de-beginner-1-l09",
+    "eu-year-de-beginner-1-l10"
+   ]
+  },
+  {
+   "title": "Zahlen bis 20",
+   "keys": [
+    "eu-year-de-beginner-1-l11",
+    "eu-year-de-beginner-1-l12",
+    "eu-year-de-beginner-1-l13"
+   ]
+  },
+  {
+   "title": "Rechnen bis 20",
+   "keys": [
+    "eu-year-de-beginner-1-l14",
+    "eu-year-de-beginner-1-l15",
+    "eu-year-de-beginner-1-l16",
+    "eu-year-de-beginner-1-l17",
+    "eu-year-de-beginner-1-l18"
+   ]
+  },
+  {
+   "title": "Formen und Lage",
+   "keys": [
+    "eu-year-de-beginner-1-l19",
+    "eu-year-de-beginner-1-l20",
+    "eu-year-de-beginner-1-l21"
+   ]
+  },
+  {
+   "title": "Geld, Zeit und Längen",
+   "keys": [
+    "eu-year-de-beginner-1-l22",
+    "eu-year-de-beginner-1-l23",
+    "eu-year-de-beginner-1-l24"
+   ]
+  },
+  {
+   "title": "Daten und Sachaufgaben",
+   "keys": [
+    "eu-year-de-beginner-1-l25",
+    "eu-year-de-beginner-1-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-beginner-1-l01": {
+   "de": {
+    "title": "Zählen und Anzahlen",
+    "theory": "Wir zählen Dinge, indem wir jedes Ding genau einmal antippen und dabei eine Zahl sagen. Die letzte Zahl, die wir sagen, ist die Anzahl. Es ist egal, wo wir anfangen zu zählen.",
+    "sample": "Auf dem Tisch liegen Äpfel: eins, zwei, drei, vier. Es sind 4 Äpfel.",
+    "worked": "Wir tippen jeden Apfel einmal an: 1, 2, 3, 4. Die letzte Zahl ist 4, also liegen 4 Äpfel auf dem Tisch.",
+    "exercises": [
+     "Zähle die Stühle in deinem Zimmer.",
+     "Zähle deine Finger an einer Hand.",
+     "Lege 7 Steine hin und zähle nach.",
+     "Zähle die Fenster in deinem Klassenzimmer.",
+     "Zähle rückwärts von 10 bis 0."
+    ],
+    "test": [
+     "Wie viele Beine hat ein Hund?",
+     "Wie viele Räder hat ein Fahrrad?",
+     "Wie viele Finger hast du an zwei Händen?",
+     "Wie viele Ecken hat ein Dreieck?",
+     "Welche Zahl kommt beim Zählen nach 6?"
+    ],
+    "steps": [
+     "Zeige auf jedes Ding und sage dabei eine Zahl.",
+     "Zähle jedes Ding nur ein einziges Mal.",
+     "Die letzte Zahl, die du sagst, ist die Anzahl.",
+     "Lege gezählte Dinge zur Seite, dann verzählst du dich nicht."
+    ],
+    "answers": [
+     "4",
+     "2",
+     "10",
+     "3",
+     "7"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l02": {
+   "de": {
+    "title": "Die Ziffern 0 bis 10",
+    "theory": "Zahlen schreiben wir mit Ziffern: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Die Zahl 10 hat schon zwei Ziffern: eine 1 und eine 0. Die 0 bedeutet: nichts, keins.",
+    "sample": "Im Korb liegen keine Eier. Wir schreiben: 0 Eier.",
+    "worked": "Ein leerer Korb hat kein einziges Ei. Für „keins“ schreiben wir die Ziffer 0.",
+    "exercises": [
+     "Schreibe die Ziffern von 0 bis 9 in eine Reihe.",
+     "Male zu der Zahl 5 fünf Punkte.",
+     "Schreibe die Zahl, die zu acht Punkten passt.",
+     "Suche die Zahl 3 auf einer Uhr oder einem Lineal.",
+     "Zeige mit deinen Fingern die Zahl 6."
+    ],
+    "test": [
+     "Wie viele Ziffern hat die Zahl 10?",
+     "Welche Ziffer bedeutet „keins“?",
+     "Welche Ziffer steht für sechs Punkte?",
+     "Wie heißt die größte einstellige Zahl?",
+     "Welche Zahl zeigen zwei volle Hände?"
+    ],
+    "steps": [
+     "Schau dir die Form der Ziffer genau an.",
+     "Fahre die Ziffer mit dem Finger in der Luft nach.",
+     "Schreibe sie dann langsam in dein Heft.",
+     "Achte darauf, dass die 6 und die 9 nicht vertauscht werden."
+    ],
+    "answers": [
+     "2",
+     "0",
+     "6",
+     "9",
+     "10"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l03": {
+   "de": {
+    "title": "Zahlen vergleichen: größer, kleiner, gleich",
+    "theory": "Wir vergleichen zwei Zahlen. Das Zeichen < heißt „ist kleiner als“, das Zeichen > heißt „ist größer als“, das Zeichen = heißt „ist gleich“. Die Spitze zeigt immer zur kleineren Zahl.",
+    "sample": "Lea hat 3 Murmeln, Tom hat 5 Murmeln. 3 < 5: Lea hat weniger.",
+    "worked": "Wir legen die Murmeln paarweise nebeneinander. Bei Tom bleiben 2 übrig. Also ist 3 kleiner als 5, wir schreiben 3 < 5.",
+    "exercises": [
+     "Setze das richtige Zeichen ein: 4 und 7.",
+     "Setze das richtige Zeichen ein: 9 und 2.",
+     "Setze das richtige Zeichen ein: 5 und 5.",
+     "Nenne eine Zahl, die größer als 8 ist.",
+     "Ordne die Zahlen 6, 1, 4 von klein nach groß."
+    ],
+    "test": [
+     "Welches Zeichen gehört zwischen 2 und 6?",
+     "Welches Zeichen gehört zwischen 8 und 3?",
+     "Welches Zeichen gehört zwischen 7 und 7?",
+     "Welche Zahl ist kleiner: 9 oder 4?",
+     "Welche Zahl ist größer: 0 oder 1?"
+    ],
+    "steps": [
+     "Lege für jede Zahl Plättchen hin.",
+     "Lege die Plättchen paarweise nebeneinander.",
+     "Wo Plättchen übrig bleiben, ist die größere Zahl.",
+     "Die Spitze des Zeichens zeigt zur kleineren Zahl."
+    ],
+    "answers": [
+     "<",
+     ">",
+     "=",
+     "4",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l04": {
+   "de": {
+    "title": "Zahlen zerlegen",
+    "theory": "Eine Zahl kann man in zwei Teile zerlegen. Die 5 kann man zerlegen in 4 und 1, in 3 und 2, in 2 und 3, in 1 und 4 und in 5 und 0. Das hilft später beim Rechnen.",
+    "sample": "In einer Schachtel sind 6 Kugeln. Links liegen 4, rechts liegen 2.",
+    "worked": "Wir schütteln die Schachtel: Die 6 Kugeln teilen sich auf. Links 4 und rechts 2 sind zusammen wieder 6.",
+    "exercises": [
+     "Zerlege die 4 auf alle möglichen Arten.",
+     "Zerlege die 7 in zwei Teile.",
+     "Ergänze: 8 ist 5 und ...",
+     "Ergänze: 9 ist 3 und ...",
+     "Male ein Zerlegungshaus für die Zahl 6."
+    ],
+    "test": [
+     "10 ist 7 und wie viel?",
+     "6 ist 2 und wie viel?",
+     "5 ist 5 und wie viel?",
+     "8 ist 4 und wie viel?",
+     "7 ist 1 und wie viel?"
+    ],
+    "steps": [
+     "Lege so viele Plättchen hin, wie die Zahl sagt.",
+     "Schiebe einige Plättchen nach links.",
+     "Zähle die Plättchen links und rechts.",
+     "Probiere alle Möglichkeiten der Reihe nach aus."
+    ],
+    "answers": [
+     "3",
+     "4",
+     "0",
+     "4",
+     "6"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l05": {
+   "de": {
+    "title": "Nachbarzahlen und Ordnungszahlen",
+    "theory": "Jede Zahl hat einen Vorgänger (eins weniger) und einen Nachfolger (eins mehr). Der Vorgänger von 5 ist 4, der Nachfolger von 5 ist 6. Ordnungszahlen sagen, an welcher Stelle etwas steht: der Erste, der Zweite, der Dritte.",
+    "sample": "In der Schlange steht Mia an dritter Stelle. Vor ihr stehen 2 Kinder.",
+    "worked": "Wir zählen von vorne: Erster, Zweiter, Dritter. Mia ist die Dritte, also stehen 2 Kinder vor ihr.",
+    "exercises": [
+     "Nenne den Vorgänger von 8.",
+     "Nenne den Nachfolger von 3.",
+     "Schreibe die Nachbarzahlen von 6.",
+     "Wer ist in deiner Familie der Älteste?",
+     "Welche Zahl liegt zwischen 4 und 6?"
+    ],
+    "test": [
+     "Was ist der Vorgänger von 10?",
+     "Was ist der Nachfolger von 9?",
+     "Welche Zahl liegt zwischen 7 und 9?",
+     "Was ist der Vorgänger von 1?",
+     "An welcher Stelle steht, wer vor sich 4 Kinder hat?"
+    ],
+    "steps": [
+     "Sage die Zahlenreihe laut auf.",
+     "Der Vorgänger kommt direkt davor.",
+     "Der Nachfolger kommt direkt danach.",
+     "Zeige die Zahlen auf dem Zahlenstrahl mit dem Finger."
+    ],
+    "answers": [
+     "9",
+     "10",
+     "8",
+     "0",
+     "an fünfter Stelle"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l06": {
+   "de": {
+    "title": "Plusaufgaben verstehen",
+    "theory": "Wenn etwas dazukommt, rechnen wir plus. 3 + 2 = 5 liest man „drei plus zwei gleich fünf“. Das Ergebnis heißt Summe.",
+    "sample": "Auf der Bank sitzen 3 Vögel. Es kommen 2 dazu. Jetzt sind es 5 Vögel.",
+    "worked": "Am Anfang 3 Vögel, dazu kommen 2: Wir rechnen 3 + 2 = 5. Jetzt sitzen 5 Vögel auf der Bank.",
+    "exercises": [
+     "Rechne 4 + 3.",
+     "Rechne 2 + 5.",
+     "Rechne 6 + 1.",
+     "Erfinde eine Plusgeschichte zu 5 + 4.",
+     "Rechne 3 + 3 + 1."
+    ],
+    "test": [
+     "Was ist 5 + 2?",
+     "Was ist 1 + 8?",
+     "Was ist 4 + 4?",
+     "Was ist 0 + 6?",
+     "Was ist 3 + 7?"
+    ],
+    "steps": [
+     "Lege die erste Zahl mit Plättchen.",
+     "Lege die zweite Zahl dazu.",
+     "Zähle alle Plättchen zusammen.",
+     "Du kannst auch von der größeren Zahl aus weiterzählen."
+    ],
+    "answers": [
+     "7",
+     "9",
+     "8",
+     "6",
+     "10"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l07": {
+   "de": {
+    "title": "Minusaufgaben verstehen",
+    "theory": "Wenn etwas weggeht, rechnen wir minus. 6 − 2 = 4 liest man „sechs minus zwei gleich vier“. Das Ergebnis heißt Differenz.",
+    "sample": "Im Teich schwimmen 6 Enten. 2 fliegen weg. Es bleiben 4 Enten.",
+    "worked": "Am Anfang 6 Enten, 2 fliegen weg: 6 − 2 = 4. Im Teich schwimmen noch 4 Enten.",
+    "exercises": [
+     "Rechne 7 − 3.",
+     "Rechne 9 − 5.",
+     "Rechne 5 − 5.",
+     "Erfinde eine Minusgeschichte zu 8 − 2.",
+     "Rechne 10 − 4."
+    ],
+    "test": [
+     "Was ist 8 − 3?",
+     "Was ist 6 − 6?",
+     "Was ist 9 − 1?",
+     "Was ist 10 − 7?",
+     "Was ist 4 − 0?"
+    ],
+    "steps": [
+     "Lege die erste Zahl mit Plättchen.",
+     "Nimm so viele weg, wie die zweite Zahl sagt.",
+     "Zähle, wie viele übrig bleiben.",
+     "Achtung: Bei Minus wird es weniger, nicht mehr."
+    ],
+    "answers": [
+     "5",
+     "0",
+     "8",
+     "3",
+     "4"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l08": {
+   "de": {
+    "title": "Tauschaufgaben",
+    "theory": "Bei Plusaufgaben darf man die Zahlen tauschen, das Ergebnis bleibt gleich: 2 + 5 = 5 + 2 = 7. Das nennt man Tauschaufgabe. Es ist leichter, mit der größeren Zahl anzufangen. Bei Minus darf man nicht tauschen!",
+    "sample": "Für 1 + 6 rechnen wir lieber 6 + 1 = 7.",
+    "worked": "Von 6 aus zählen wir nur einen Schritt weiter: 7. Das geht schneller als von 1 aus sechs Schritte zu zählen.",
+    "exercises": [
+     "Schreibe die Tauschaufgabe zu 3 + 6.",
+     "Schreibe die Tauschaufgabe zu 2 + 7.",
+     "Rechne 1 + 8 mit der Tauschaufgabe.",
+     "Finde zwei Tauschaufgaben mit dem Ergebnis 9.",
+     "Warum gibt es zu 5 − 2 keine Tauschaufgabe?"
+    ],
+    "test": [
+     "Wie heißt die Tauschaufgabe zu 4 + 5?",
+     "Was ist 2 + 8?",
+     "Was ist 8 + 2?",
+     "Wie heißt die Tauschaufgabe zu 1 + 9?",
+     "Darf man bei Minusaufgaben tauschen?"
+    ],
+    "steps": [
+     "Schau, welche Zahl größer ist.",
+     "Schreibe die größere Zahl nach vorne.",
+     "Zähle von der größeren Zahl aus weiter.",
+     "Bei Minusaufgaben bleibt die Reihenfolge immer gleich."
+    ],
+    "answers": [
+     "5 + 4",
+     "10",
+     "10",
+     "9 + 1",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l09": {
+   "de": {
+    "title": "Umkehraufgaben",
+    "theory": "Plus und Minus gehören zusammen. Zu 4 + 3 = 7 gehört die Umkehraufgabe 7 − 3 = 4. Mit der Umkehraufgabe kann man sein Ergebnis überprüfen.",
+    "sample": "Ben hat 5 Bonbons und bekommt 3 dazu: 5 + 3 = 8. Isst er die 3 wieder, hat er 8 − 3 = 5.",
+    "worked": "Die Umkehraufgabe macht das Dazukommen rückgängig. Wenn wieder die Anfangszahl herauskommt, war die Rechnung richtig.",
+    "exercises": [
+     "Schreibe die Umkehraufgabe zu 2 + 6 = 8.",
+     "Schreibe die Umkehraufgabe zu 9 − 4 = 5.",
+     "Prüfe mit der Umkehraufgabe: 3 + 4 = 7.",
+     "Schreibe eine Aufgabenfamilie zu 2, 5 und 7.",
+     "Prüfe: Ist 10 − 3 = 6 richtig?"
+    ],
+    "test": [
+     "Wie heißt die Umkehraufgabe zu 6 + 3 = 9?",
+     "Wie heißt die Umkehraufgabe zu 8 − 5 = 3?",
+     "Was ist 7 − 2?",
+     "Was ergibt 5 plus 2?",
+     "Ist 10 − 3 = 6 richtig?"
+    ],
+    "steps": [
+     "Schreibe die Aufgabe ab.",
+     "Fange beim Ergebnis an.",
+     "Rechne mit dem Gegenteil: aus Plus wird Minus.",
+     "Kommt die erste Zahl wieder heraus, stimmt die Rechnung."
+    ],
+    "answers": [
+     "9 − 3 = 6",
+     "3 + 5 = 8",
+     "5",
+     "7",
+     "Nein, 10 − 3 = 7"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l10": {
+   "de": {
+    "title": "Zahlenpaare zur 10",
+    "theory": "Diese Zahlenpaare ergeben zusammen 10: 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5. Man nennt sie auch verliebte Zahlen. Wer sie auswendig kann, rechnet später viel schneller.",
+    "sample": "Auf dem Zehnerfeld sind 6 Felder rot. 4 Felder sind leer. 6 + 4 = 10.",
+    "worked": "Ein Zehnerfeld hat 10 Felder. Sind 6 voll, fehlen noch 4, bis es ganz voll ist. Also gehören 6 und 4 zusammen.",
+    "exercises": [
+     "Finde die Partnerzahl von 3 zur 10.",
+     "Finde die Partnerzahl von 8 zur 10.",
+     "Male alle Zahlenpaare zur 10 als Herzen.",
+     "Ergänze: 5 + ... = 10.",
+     "Ergänze: ... + 1 = 10."
+    ],
+    "test": [
+     "Wie viel fehlt von 7 bis 10?",
+     "Wie viel fehlt von 2 bis 10?",
+     "Welche Zahl ist ihr eigener Partner zur 10?",
+     "Was ist 4 + 6?",
+     "Wie viel fehlt von 9 bis 10?"
+    ],
+    "steps": [
+     "Nimm ein Zehnerfeld oder deine zehn Finger.",
+     "Zeige die erste Zahl.",
+     "Zähle, wie viele Felder oder Finger noch fehlen.",
+     "Übe die Paare jeden Tag, bis du sie auswendig kannst."
+    ],
+    "answers": [
+     "3",
+     "8",
+     "5",
+     "10",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l11": {
+   "de": {
+    "title": "Zehner und Einer",
+    "theory": "Zehn Einer sind ein Zehner. Die Zahl 14 hat 1 Zehner und 4 Einer. Wir lesen „vierzehn“, schreiben aber zuerst die 1 (den Zehner) und dann die 4 (die Einer).",
+    "sample": "Ein Zehnerstab und 3 Einerwürfel: Das ist die Zahl 13.",
+    "worked": "Der Zehnerstab zählt 10, dazu 3 Einer: 10 + 3 = 13. Wir schreiben 13 und sagen dreizehn.",
+    "exercises": [
+     "Wie viele Zehner und Einer hat 17?",
+     "Schreibe die Zahl mit 1 Zehner und 6 Einern.",
+     "Lege 19 mit Zehnerstab und Einern.",
+     "Schreibe die Zahl zwölf mit Ziffern.",
+     "Wie viele Einer hat die Zahl 20?"
+    ],
+    "test": [
+     "Wie viele Einer hat die Zahl 15?",
+     "Welche Zahl hat 1 Zehner und 8 Einer?",
+     "Wie viele Zehner hat die Zahl 20?",
+     "Wie schreibt man elf mit Ziffern?",
+     "Wie viele Einer sind ein Zehner?"
+    ],
+    "steps": [
+     "Lege einen Zehnerstab hin.",
+     "Lege die Einerwürfel daneben.",
+     "Schreibe zuerst die Zehner, dann die Einer.",
+     "Achtung: Bei vierzehn hört man die 4 zuerst, man schreibt sie aber hinten."
+    ],
+    "answers": [
+     "5",
+     "18",
+     "2",
+     "11",
+     "10"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l12": {
+   "de": {
+    "title": "Der Zahlenstrahl bis 20",
+    "theory": "Auf dem Zahlenstrahl stehen die Zahlen der Reihe nach, von 0 bis 20. Je weiter rechts eine Zahl steht, desto größer ist sie. Die 10 steht genau in der Mitte zwischen 0 und 20.",
+    "sample": "Ein Frosch springt auf dem Zahlenstrahl von 12 drei Schritte nach rechts. Er landet bei 15.",
+    "worked": "Von 12 aus zählen wir 13, 14, 15. Nach drei Sprüngen nach rechts ist der Frosch bei 15.",
+    "exercises": [
+     "Zeichne einen Zahlenstrahl von 0 bis 20.",
+     "Markiere die Zahlen 5, 10 und 15.",
+     "Springe von 8 aus vier Schritte nach rechts.",
+     "Springe von 17 aus fünf Schritte nach links.",
+     "Welche Zahl liegt in der Mitte zwischen 10 und 20?"
+    ],
+    "test": [
+     "Wo landet man von 11 aus mit 4 Sprüngen nach rechts?",
+     "Wo landet man von 16 aus mit 3 Sprüngen nach links?",
+     "Welche Zahl steht ganz rechts auf dem Strahl bis 20?",
+     "Welche Zahl liegt genau zwischen 0 und 20?",
+     "Welche Zahl steht weiter rechts: 13 oder 19?"
+    ],
+    "steps": [
+     "Suche die Startzahl auf dem Zahlenstrahl.",
+     "Nach rechts heißt mehr, nach links heißt weniger.",
+     "Zähle die Sprünge einzeln.",
+     "Lies die Zahl ab, auf der du landest."
+    ],
+    "answers": [
+     "15",
+     "13",
+     "20",
+     "10",
+     "19"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l13": {
+   "de": {
+    "title": "Verdoppeln und Halbieren",
+    "theory": "Verdoppeln heißt: die gleiche Zahl noch einmal dazu. Das Doppelte von 4 ist 4 + 4 = 8. Halbieren heißt: gerecht in zwei gleiche Teile teilen. Die Hälfte von 8 ist 4.",
+    "sample": "Ein Marienkäfer hat links 3 Punkte. Rechts hat er genauso viele. Zusammen sind es 6 Punkte.",
+    "worked": "Rechts sind es genauso viele wie links, also verdoppeln wir: 3 + 3 = 6. Der Käfer hat 6 Punkte.",
+    "exercises": [
+     "Verdopple 5.",
+     "Verdopple 7.",
+     "Halbiere 10.",
+     "Halbiere 16.",
+     "Verdopple 9."
+    ],
+    "test": [
+     "Was ist das Doppelte von 6?",
+     "Was ist die Hälfte von 12?",
+     "Was ist das Doppelte von 8?",
+     "Was ist die Hälfte von 20?",
+     "Was ist die Hälfte von 2?"
+    ],
+    "steps": [
+     "Verdoppeln: Lege die Zahl zweimal hin.",
+     "Zähle beide Teile zusammen.",
+     "Halbieren: Verteile die Plättchen abwechselnd auf zwei Seiten.",
+     "Prüfe, ob auf beiden Seiten gleich viele liegen."
+    ],
+    "answers": [
+     "12",
+     "6",
+     "16",
+     "10",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l14": {
+   "de": {
+    "title": "Plus ohne Zehnerübergang",
+    "theory": "Bei Aufgaben wie 13 + 4 bleibt der Zehner gleich. Wir rechnen nur mit den Einern: 3 + 4 = 7, also ist 13 + 4 = 17. Die kleine Aufgabe hilft bei der großen.",
+    "sample": "12 + 5: Die kleine Aufgabe ist 2 + 5 = 7. Also ist 12 + 5 = 17.",
+    "worked": "Der Zehner bleibt stehen. Nur die Einer werden addiert: 2 + 5 = 7. Mit dem Zehner zusammen ist das 17.",
+    "exercises": [
+     "Rechne 11 + 6.",
+     "Rechne 14 + 3.",
+     "Rechne 15 + 4.",
+     "Schreibe die kleine Aufgabe zu 16 + 2.",
+     "Rechne 10 + 9."
+    ],
+    "test": [
+     "Was ist 13 + 5?",
+     "Was ist 12 + 7?",
+     "Was ist 16 + 3?",
+     "Was ist 11 + 1?",
+     "Was ist 14 + 4?"
+    ],
+    "steps": [
+     "Schau dir die Einer der ersten Zahl an.",
+     "Rechne die kleine Aufgabe nur mit den Einern.",
+     "Setze den Zehner wieder davor.",
+     "Prüfe: Das Ergebnis darf nicht über 19 liegen."
+    ],
+    "answers": [
+     "18",
+     "19",
+     "19",
+     "12",
+     "18"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l15": {
+   "de": {
+    "title": "Minus ohne Zehnerübergang",
+    "theory": "Bei Aufgaben wie 18 − 5 bleibt der Zehner gleich. Wir rechnen nur mit den Einern: 8 − 5 = 3, also ist 18 − 5 = 13.",
+    "sample": "17 − 4: Die kleine Aufgabe ist 7 − 4 = 3. Also ist 17 − 4 = 13.",
+    "worked": "Der Zehner bleibt. Von den 7 Einern nehmen wir 4 weg, es bleiben 3. Zusammen mit dem Zehner sind es 13.",
+    "exercises": [
+     "Rechne 19 − 6.",
+     "Rechne 15 − 3.",
+     "Rechne 18 − 8.",
+     "Schreibe die kleine Aufgabe zu 16 − 5.",
+     "Rechne 14 − 2."
+    ],
+    "test": [
+     "Was ist 17 − 5?",
+     "Was ist 19 − 9?",
+     "Was ist 16 − 4?",
+     "Was ist 15 − 1?",
+     "Was ist 18 − 2?"
+    ],
+    "steps": [
+     "Schau dir die Einer der ersten Zahl an.",
+     "Rechne die kleine Aufgabe mit den Einern.",
+     "Setze den Zehner wieder davor.",
+     "Werden alle Einer weggenommen, bleibt genau 10."
+    ],
+    "answers": [
+     "12",
+     "10",
+     "12",
+     "14",
+     "16"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l16": {
+   "de": {
+    "title": "Plus mit Zehnerübergang",
+    "theory": "Bei 8 + 5 rechnen wir in zwei Schritten über die 10: Zuerst bis zur 10 (8 + 2 = 10), dann den Rest dazu (10 + 3 = 13). Dafür zerlegen wir die 5 in 2 und 3.",
+    "sample": "9 + 4: 9 + 1 = 10, dann 10 + 3 = 13.",
+    "worked": "Bis zur 10 fehlt der 9 nur 1. Die 4 zerlegen wir in 1 und 3. Erst 9 + 1 = 10, dann 10 + 3 = 13.",
+    "exercises": [
+     "Rechne 7 + 5 über die 10.",
+     "Rechne 8 + 6 über die 10.",
+     "Rechne 9 + 7 über die 10.",
+     "Zerlege die 6 passend für 6 + 6.",
+     "Rechne 5 + 8."
+    ],
+    "test": [
+     "Was ist 8 + 4?",
+     "Was ist 7 + 6?",
+     "Was ist 9 + 9?",
+     "Was ist 6 + 5?",
+     "Was ist 4 + 8?"
+    ],
+    "steps": [
+     "Überlege, wie viel bis zur 10 fehlt.",
+     "Zerlege die zweite Zahl in diesen Teil und den Rest.",
+     "Rechne zuerst bis zur 10.",
+     "Rechne dann den Rest dazu."
+    ],
+    "answers": [
+     "12",
+     "13",
+     "18",
+     "11",
+     "12"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l17": {
+   "de": {
+    "title": "Minus mit Zehnerübergang",
+    "theory": "Bei 13 − 5 rechnen wir in zwei Schritten zurück über die 10: Zuerst bis zur 10 (13 − 3 = 10), dann den Rest weg (10 − 2 = 8). Dafür zerlegen wir die 5 in 3 und 2.",
+    "sample": "12 − 4: 12 − 2 = 10, dann 10 − 2 = 8.",
+    "worked": "Von 12 bis zur 10 sind es 2. Die 4 zerlegen wir in 2 und 2. Erst 12 − 2 = 10, dann 10 − 2 = 8.",
+    "exercises": [
+     "Rechne 14 − 6 über die 10.",
+     "Rechne 11 − 3 über die 10.",
+     "Rechne 15 − 7 über die 10.",
+     "Zerlege die 8 passend für 13 − 8.",
+     "Rechne 16 − 9."
+    ],
+    "test": [
+     "Was ist 13 − 4?",
+     "Was ist 11 − 5?",
+     "Was ist 15 − 6?",
+     "Was ist 12 − 9?",
+     "Was ist 17 − 8?"
+    ],
+    "steps": [
+     "Überlege, wie viel bis zur 10 abgezogen werden muss.",
+     "Zerlege die zweite Zahl in diesen Teil und den Rest.",
+     "Rechne zuerst zurück bis 10.",
+     "Ziehe dann den Rest von 10 ab."
+    ],
+    "answers": [
+     "9",
+     "6",
+     "9",
+     "3",
+     "9"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l18": {
+   "de": {
+    "title": "Platzhalteraufgaben und Ergänzen",
+    "theory": "Manchmal fehlt in einer Aufgabe eine Zahl: 6 + ☐ = 10. Wir überlegen: Wie viel muss zu 6 dazu, damit es 10 sind? Die Antwort ist 4. Das nennt man Ergänzen.",
+    "sample": "Tim hat 7 Sticker und möchte 12 haben. 7 + ☐ = 12. Er braucht noch 5.",
+    "worked": "Von 7 bis 10 sind es 3, von 10 bis 12 sind es 2. Zusammen 3 + 2 = 5. Tim braucht noch 5 Sticker.",
+    "exercises": [
+     "Ergänze: 8 + ☐ = 11.",
+     "Ergänze: 5 + ☐ = 9.",
+     "Ergänze: ☐ + 6 = 14.",
+     "Ergänze: 15 − ☐ = 10.",
+     "Ergänze: 9 + ☐ = 20."
+    ],
+    "test": [
+     "Welche Zahl fehlt: 4 + ☐ = 10?",
+     "Welche Zahl fehlt: 9 + ☐ = 15?",
+     "Welche Zahl fehlt: 12 − ☐ = 8?",
+     "Welche Zahl fehlt: ☐ + 7 = 13?",
+     "Welche Zahl fehlt: 18 − ☐ = 10?"
+    ],
+    "steps": [
+     "Lies die Aufgabe genau.",
+     "Zähle von der ersten Zahl bis zum Ergebnis weiter.",
+     "Zähle dabei die Schritte mit den Fingern.",
+     "Setze ein und prüfe die ganze Aufgabe noch einmal."
+    ],
+    "answers": [
+     "6",
+     "6",
+     "4",
+     "6",
+     "8"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l19": {
+   "de": {
+    "title": "Ebene Figuren",
+    "theory": "Wir unterscheiden Figuren: Ein Kreis ist rund und hat keine Ecken. Ein Dreieck hat 3 Ecken und 3 Seiten. Ein Viereck hat 4 Ecken und 4 Seiten. Ein Quadrat ist ein Viereck mit vier gleich langen Seiten, ein Rechteck hat zwei lange und zwei kurze Seiten.",
+    "sample": "Ein Verkehrsschild „Vorfahrt achten“ ist ein Dreieck. Ein Fenster ist oft ein Rechteck.",
+    "worked": "Wir zählen die Ecken: Das Schild hat 3 Ecken, also ist es ein Dreieck. Das Fenster hat 4 Ecken mit zwei langen und zwei kurzen Seiten, also ist es ein Rechteck.",
+    "exercises": [
+     "Suche drei runde Dinge in deinem Zimmer.",
+     "Zeichne ein Dreieck mit dem Lineal.",
+     "Zähle die Ecken eines Buches.",
+     "Lege aus Stäbchen ein Quadrat.",
+     "Male ein Bild nur aus Kreisen und Dreiecken."
+    ],
+    "test": [
+     "Wie viele Ecken hat ein Quadrat?",
+     "Welche Figur hat keine Ecken?",
+     "Wie viele Seiten hat ein Dreieck?",
+     "Wie heißt ein Viereck mit vier gleich langen Seiten?",
+     "Wie viele Ecken haben zwei Dreiecke zusammen?"
+    ],
+    "steps": [
+     "Fahre mit dem Finger am Rand der Figur entlang.",
+     "Zähle die Ecken der Figur laut.",
+     "Vergleiche, ob die Seiten gleich lang sind.",
+     "Ordne die Figur dann dem richtigen Namen zu."
+    ],
+    "answers": [
+     "4",
+     "Kreis",
+     "3",
+     "Quadrat",
+     "6"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l20": {
+   "de": {
+    "title": "Rechts, links, oben, unten",
+    "theory": "Mit Lagewörtern beschreiben wir, wo etwas ist: rechts, links, oben, unten, vorne, hinten, neben, zwischen. Rechts ist die Hand, mit der die meisten Kinder schreiben.",
+    "sample": "Der Ball liegt unter dem Tisch. Die Lampe hängt über dem Tisch. Die Katze sitzt zwischen den Stühlen.",
+    "worked": "Jedes Lagewort sagt, wo ein Ding im Verhältnis zu einem anderen ist. „Unter dem Tisch“ heißt: Der Tisch ist oben, der Ball darunter.",
+    "exercises": [
+     "Beschreibe, was rechts neben deinem Bett steht.",
+     "Lege einen Stift zwischen zwei Bücher.",
+     "Hebe deine linke Hand.",
+     "Beschreibe, was über deinem Schreibtisch ist.",
+     "Spiele mit einem Partner: Wo habe ich den Radiergummi versteckt?"
+    ],
+    "test": [
+     "Was ist das Gegenteil von rechts?",
+     "Was ist das Gegenteil von oben?",
+     "Liegt der Teppich auf oder unter dem Boden?",
+     "Was ist das Gegenteil von vorne?",
+     "Was ist zwischen den Zahlen 4 und 6?"
+    ],
+    "steps": [
+     "Suche einen festen Gegenstand als Bezugspunkt.",
+     "Überlege, wo das Ding von dort aus liegt.",
+     "Wähle das passende Lagewort.",
+     "Für rechts und links kannst du dir ein Armband an eine Hand binden."
+    ],
+    "answers": [
+     "links",
+     "unten",
+     "auf dem Boden",
+     "hinten",
+     "5"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l21": {
+   "de": {
+    "title": "Muster erkennen und fortsetzen",
+    "theory": "Ein Muster wiederholt sich nach einer Regel. Rot, blau, rot, blau, ... geht mit Rot weiter. Auch Zahlen können ein Muster bilden: 2, 4, 6, 8, ... hier kommt immer 2 dazu.",
+    "sample": "Kreis, Dreieck, Dreieck, Kreis, Dreieck, Dreieck, ... Als Nächstes kommt ein Kreis.",
+    "worked": "Der Baustein „Kreis, Dreieck, Dreieck“ wiederholt sich. Nach zwei Dreiecken beginnt der Baustein neu, also kommt ein Kreis.",
+    "exercises": [
+     "Setze fort: rot, gelb, rot, gelb, ...",
+     "Setze fort: 1, 3, 5, 7, ...",
+     "Setze fort: 10, 9, 8, 7, ...",
+     "Erfinde ein eigenes Muster mit drei Farben.",
+     "Setze fort: 5, 10, 15, ..."
+    ],
+    "test": [
+     "Wie geht es weiter: 2, 4, 6, ...?",
+     "Wie geht es weiter: 20, 18, 16, ...?",
+     "Wie geht es weiter: A, B, A, B, ...?",
+     "Wie geht es weiter: 3, 6, 9, ...?",
+     "Wie geht es weiter: 1, 1, 2, 1, 1, 2, ...?"
+    ],
+    "steps": [
+     "Schau dir die ersten Teile genau an.",
+     "Suche den Baustein, der sich wiederholt.",
+     "Bei Zahlen: Prüfe, wie viel dazukommt oder weggeht.",
+     "Setze das Muster nach der Regel fort."
+    ],
+    "answers": [
+     "8",
+     "14",
+     "A",
+     "12",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l22": {
+   "de": {
+    "title": "Euro und Cent",
+    "theory": "Unser Geld heißt Euro (€) und Cent (ct). Es gibt Münzen zu 1 ct, 2 ct, 5 ct, 10 ct, 20 ct, 50 ct, 1 € und 2 € und Scheine zu 5 €, 10 € und 20 €. Wir können Beträge auf verschiedene Weise legen.",
+    "sample": "7 € kann man legen mit einem 5-€-Schein und einer 2-€-Münze.",
+    "worked": "5 € + 2 € = 7 €. Es geht auch mit drei 2-€-Münzen und einer 1-€-Münze: 2 + 2 + 2 + 1 = 7.",
+    "exercises": [
+     "Lege 8 € mit möglichst wenig Geld.",
+     "Lege 10 € auf zwei verschiedene Arten.",
+     "Wie viel sind ein 10-€-Schein und eine 2-€-Münze?",
+     "Ein Eis kostet 2 €. Wie viel kosten 3 Eis?",
+     "Du hast 20 € und kaufst ein Buch für 9 €. Wie viel bleibt?"
+    ],
+    "test": [
+     "Wie viel sind zwei 5-€-Scheine?",
+     "Welcher Schein ist mehr wert: 5 € oder 20 €?",
+     "Wie viel sind 10 € und 5 €?",
+     "Wie viele 1-€-Münzen sind so viel wie eine 2-€-Münze?",
+     "Was bleibt von 10 €, wenn man 4 € ausgibt?"
+    ],
+    "steps": [
+     "Schau auf die Zahl auf dem Schein oder der Münze.",
+     "Beginne mit dem größten Wert.",
+     "Lege dann kleinere Werte dazu.",
+     "Rechne alles zusammen und vergleiche mit dem Betrag."
+    ],
+    "answers": [
+     "10 €",
+     "20 €",
+     "15 €",
+     "2",
+     "6 €"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l23": {
+   "de": {
+    "title": "Die Uhr: volle Stunden",
+    "theory": "Die Uhr hat einen kurzen Zeiger für die Stunden und einen langen Zeiger für die Minuten. Zeigt der lange Zeiger genau nach oben auf die 12, ist es eine volle Stunde. Der kurze Zeiger zeigt dann, wie viel Uhr es ist.",
+    "sample": "Der kurze Zeiger zeigt auf die 7, der lange auf die 12. Es ist 7 Uhr.",
+    "worked": "Der lange Zeiger oben auf der 12 bedeutet „volle Stunde“. Der kurze Zeiger zeigt die 7, also ist es 7 Uhr.",
+    "exercises": [
+     "Stelle an einer Spieluhr 3 Uhr ein.",
+     "Zeichne eine Uhr, die 9 Uhr zeigt.",
+     "Um wie viel Uhr gehst du zur Schule?",
+     "Wie spät ist es eine Stunde nach 5 Uhr?",
+     "Um wie viel Uhr isst du zu Mittag?"
+    ],
+    "test": [
+     "Welcher Zeiger zeigt die Stunden?",
+     "Wohin zeigt der lange Zeiger bei einer vollen Stunde?",
+     "Wie spät ist es, wenn der kurze Zeiger auf der 4 steht und der lange auf der 12?",
+     "Wie spät ist es eine Stunde nach 11 Uhr?",
+     "Wie viele Stunden hat ein Tag?"
+    ],
+    "steps": [
+     "Schau zuerst auf den langen Zeiger.",
+     "Steht er auf der 12, ist es eine volle Stunde.",
+     "Lies dann ab, wohin der kurze Zeiger zeigt.",
+     "Sage: Es ist ... Uhr."
+    ],
+    "answers": [
+     "der kurze Zeiger",
+     "auf die 12",
+     "4 Uhr",
+     "12 Uhr",
+     "24"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l24": {
+   "de": {
+    "title": "Längen vergleichen und messen",
+    "theory": "Wir vergleichen Längen: länger, kürzer, gleich lang. Zum Messen können wir Körpermaße benutzen (Schritte, Handspannen, Daumenbreiten) oder ein Lineal mit Zentimetern (cm). Mit dem Lineal sind die Ergebnisse bei allen gleich.",
+    "sample": "Ein Stift ist 12 cm lang, ein Radiergummi 4 cm. Der Stift ist 8 cm länger.",
+    "worked": "Wir legen beide am Lineal bei der 0 an. Der Stift endet bei 12, der Radiergummi bei 4. 12 − 4 = 8, also ist der Stift 8 cm länger.",
+    "exercises": [
+     "Miss deinen Tisch in Handspannen.",
+     "Miss einen Stift mit dem Lineal.",
+     "Vergleiche: Wer ist größer, du oder dein Freund?",
+     "Zeichne eine Linie, die 10 cm lang ist.",
+     "Warum messen Kinder mit Schritten verschieden lange Wege?"
+    ],
+    "test": [
+     "Welches Wort passt: Ein Bus ist ... als ein Auto?",
+     "Wie heißt die Längeneinheit auf dem Lineal?",
+     "Ein Band ist 9 cm, ein anderes 6 cm lang. Wie viel länger ist das erste?",
+     "Wo legt man beim Messen am Lineal an?",
+     "Welche Linie ist länger: 15 cm oder 11 cm?"
+    ],
+    "steps": [
+     "Lege den Gegenstand genau an die 0 des Lineals.",
+     "Halte das Lineal gerade.",
+     "Lies am Ende des Gegenstands die Zahl ab.",
+     "Schreibe die Einheit cm dazu."
+    ],
+    "answers": [
+     "länger",
+     "Zentimeter (cm)",
+     "3 cm",
+     "bei der 0",
+     "15 cm"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l25": {
+   "de": {
+    "title": "Strichlisten und Bilddiagramme",
+    "theory": "Mit einer Strichliste zählen wir schnell: Für jedes Ding machen wir einen Strich. Der fünfte Strich wird quer über die ersten vier gezogen, so entsteht ein Fünferbündel. In einem Bilddiagramm steht ein Bild für ein Ding.",
+    "sample": "In der Klasse mögen 7 Kinder Äpfel: ein Fünferbündel und 2 Striche.",
+    "worked": "Das Fünferbündel zählt 5, dazu 2 einzelne Striche: 5 + 2 = 7 Kinder.",
+    "exercises": [
+     "Mache eine Strichliste für 9.",
+     "Frage deine Familie nach der Lieblingsfarbe und mache eine Strichliste.",
+     "Lies ab: Zwei Fünferbündel und 1 Strich.",
+     "Zeichne ein Bilddiagramm zu 4 Katzen und 6 Hunden.",
+     "Welches Tier ist in deinem Diagramm häufiger?"
+    ],
+    "test": [
+     "Wie viel zählt ein Fünferbündel?",
+     "Wie viele sind ein Fünferbündel und 3 Striche?",
+     "Wie viele sind zwei Fünferbündel?",
+     "Wie viele Striche braucht man für 4?",
+     "Wie viele sind drei Fünferbündel?"
+    ],
+    "steps": [
+     "Mache für jedes Ding einen Strich.",
+     "Ziehe beim fünften Strich einen Querstrich.",
+     "Zähle die Fünferbündel in Fünferschritten.",
+     "Zähle die einzelnen Striche dazu."
+    ],
+    "answers": [
+     "5",
+     "8",
+     "10",
+     "4",
+     "15"
+    ]
+   }
+  },
+  "eu-year-de-beginner-1-l26": {
+   "de": {
+    "title": "Sachaufgaben lösen",
+    "theory": "Bei einer Sachaufgabe steckt die Rechnung in einer Geschichte. Wir lesen genau, finden die Frage, suchen die wichtigen Zahlen, rechnen und schreiben einen Antwortsatz.",
+    "sample": "Im Bus sitzen 9 Kinder. An der Haltestelle steigen 4 ein. Wie viele Kinder sitzen jetzt im Bus?",
+    "worked": "Frage: Wie viele Kinder sind jetzt im Bus? Es kommen welche dazu, also Plus: 9 + 4 = 13. Antwort: Jetzt sitzen 13 Kinder im Bus.",
+    "exercises": [
+     "Lisa hat 12 Perlen und verliert 5. Wie viele hat sie noch?",
+     "Im Korb sind 6 Äpfel und 7 Birnen. Wie viel Obst ist es?",
+     "Ein Buch hat 20 Seiten. Paul hat 8 gelesen. Wie viele fehlen?",
+     "Erfinde eine Sachaufgabe zu 15 − 6.",
+     "Mia hat 3 Freunde eingeladen und jeder bringt 2 Kerzen mit. Wie viele Kerzen sind es?"
+    ],
+    "test": [
+     "Auf dem Baum sitzen 11 Vögel, 3 fliegen weg. Wie viele bleiben?",
+     "In einer Dose sind 8 Kekse, Mama legt 8 dazu. Wie viele sind es?",
+     "Tom hat 14 Murmeln und gibt 6 ab. Wie viele hat er noch?",
+     "Im Bus sind 5 Kinder, es steigen 9 ein. Wie viele sind es?",
+     "Ein Spiel kostet 18 €, Ali hat 10 €. Wie viel fehlt ihm?"
+    ],
+    "steps": [
+     "Lies die Geschichte zweimal.",
+     "Unterstreiche die Frage.",
+     "Überlege: Kommt etwas dazu (plus) oder geht etwas weg (minus)?",
+     "Rechne und schreibe einen Antwortsatz."
+    ],
+    "answers": [
+     "8 Vögel",
+     "16 Kekse",
+     "8 Murmeln",
+     "14 Kinder",
+     "8 €"
+    ]
+   }
+  }
+ }
+}

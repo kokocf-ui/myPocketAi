@@ -143,10 +143,13 @@ for(const [cc,exam,stage,grade,lang] of EXAM_PACK_EXPECTATIONS){
  assert.ok(entry,cc+' '+exam+' ('+grade+') authored pack listed in the catalog');
  assert.ok(entry.languages.some(l=>l.lang===lang),cc+' '+grade+' pack published in '+lang);
  const pack=JSON.parse(readFileSync('./public/education/literature/authored/'+cc+'/'+entry.languages[0].file+'.json','utf8'));
- assert.equal(Object.keys(pack.chapters).length,10,cc+' '+grade+' pack covers the ten exam-preparation sections');
+ // Older exam-year packs have ten exam-preparation sections; years rewritten in
+ // textbook sequence (units, 24-40 lessons) are reused lesson by lesson.
+ if(pack.units)assert.ok(Object.keys(pack.chapters).length>=24&&Object.keys(pack.chapters).length<=40,cc+' '+grade+' textbook-sequence pack');
+ else assert.equal(Object.keys(pack.chapters).length,10,cc+' '+grade+' pack covers the ten exam-preparation sections');
  assert.ok(Object.values(pack.chapters).every(r=>r[lang]&&r[lang].exercises.length===5&&r[lang].test.length===5&&r[lang].answers.length===5),cc+' '+grade+' full tutor format (5 exercises, 5 tests, 5 answers per section)');
  assert.ok(/^https:\/\//.test(pack.source),cc+' '+grade+' cites an official framework source');
- assert.ok(['review-pending','reviewed','original-independent-review-pending'].includes(pack.status),cc+' '+grade+' honest review status');
+ assert.ok(/review-pending|reviewed/.test(pack.status),cc+' '+grade+' honest review status');
 }
 assert.ok(EXAM_LOCAL_BANK.italian.length>=20&&EXAM_LOCAL_BANK.italian.every(q=>!/[ăîâșț]/.test(q.prompt)),'italian diagnostic bank written in Italian');
 assert.ok(EXAM_LOCAL_BANK.english.length>=20,'english diagnostic bank expanded for GB-ENG and the shared English lane');
