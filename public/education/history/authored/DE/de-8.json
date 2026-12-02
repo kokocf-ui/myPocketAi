@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "8",
+ "version": "350bed9b0d13ecad8a5c2955c28380634105fec8020450ac91e412ed3e3c95c1",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Geschichte Gymnasium (G9, Sekundarstufe I), Inhaltsfelder Jahrgangsstufe 8: Grundlagen der Neuzeit – Absolutismus, Aufklärung, Amerikanische und Französische Revolution, Napoleon und Reformen, Industrialisierung, Restauration und Vormärz; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Klasse 8",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Absolutismus",
+   "keys": [
+    "eu-year-de-lower-8-l01",
+    "eu-year-de-lower-8-l02",
+    "eu-year-de-lower-8-l03"
+   ]
+  },
+  {
+   "title": "Aufklärung und Amerikanische Revolution",
+   "keys": [
+    "eu-year-de-lower-8-l04",
+    "eu-year-de-lower-8-l05",
+    "eu-year-de-lower-8-l06"
+   ]
+  },
+  {
+   "title": "Die Französische Revolution",
+   "keys": [
+    "eu-year-de-lower-8-l07",
+    "eu-year-de-lower-8-l08",
+    "eu-year-de-lower-8-l09",
+    "eu-year-de-lower-8-l10",
+    "eu-year-de-lower-8-l11",
+    "eu-year-de-lower-8-l12"
+   ]
+  },
+  {
+   "title": "Napoleon und die Neuordnung Deutschlands",
+   "keys": [
+    "eu-year-de-lower-8-l13",
+    "eu-year-de-lower-8-l14",
+    "eu-year-de-lower-8-l15",
+    "eu-year-de-lower-8-l16"
+   ]
+  },
+  {
+   "title": "Industrialisierung",
+   "keys": [
+    "eu-year-de-lower-8-l17",
+    "eu-year-de-lower-8-l18",
+    "eu-year-de-lower-8-l19",
+    "eu-year-de-lower-8-l20",
+    "eu-year-de-lower-8-l21"
+   ]
+  },
+  {
+   "title": "Restauration und Vormärz",
+   "keys": [
+    "eu-year-de-lower-8-l22",
+    "eu-year-de-lower-8-l23",
+    "eu-year-de-lower-8-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-8-l01": {
+   "de": {
+    "title": "Ludwig XIV.: „Der Staat bin ich“",
+    "theory": "Im Absolutismus beanspruchte der König die ganze Staatsgewalt, losgelöst (absolutus) von Gesetzen und Ständen. Ludwig XIV. (1643–1715) regierte ohne Generalstände, stützte sich auf ein stehendes Heer, Beamte und Steuern und sah sich als König von Gottes Gnaden.",
+    "sample": "Das Porträt Ludwigs XIV. von Hyacinthe Rigaud (1701).",
+    "worked": "Hermelinmantel, Lilien, Krone und Schwert zeigen Macht und Gottesgnadentum. Das Bild sollte Bewunderung und Unterordnung erzeugen.",
+    "exercises": [
+     "Erkläre den Begriff Absolutismus.",
+     "Beschreibe das Porträt Ludwigs XIV. genau.",
+     "Welche Stützen hatte die absolute Herrschaft?",
+     "Was bedeutet Gottesgnadentum?",
+     "Prüfe, ob Ludwig wirklich ganz allein herrschte."
+    ],
+    "test": [
+     "Wer gilt als Muster des absoluten Herrschers?",
+     "Was bedeutet absolutus?",
+     "Wie lange regierte Ludwig XIV.?",
+     "Was ist ein stehendes Heer?",
+     "Berief Ludwig die Generalstände ein?"
+    ],
+    "steps": [
+     "Beschreibe das Herrschaftsverständnis.",
+     "Nenne die Machtmittel.",
+     "Analysiere ein Herrscherbild.",
+     "Beurteile die Grenzen der Macht."
+    ],
+    "answers": [
+     "Ludwig XIV.",
+     "losgelöst (von Gesetzen)",
+     "1643–1715",
+     "ein dauerhaft unterhaltenes Berufsheer",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l02": {
+   "de": {
+    "title": "Versailles: Hof und Repräsentation",
+    "theory": "Ludwig XIV. ließ das Schloss Versailles bauen. Der Hofadel lebte dort unter seiner Aufsicht und wetteiferte um seine Gunst. Ein strenges Zeremoniell regelte den Tagesablauf vom Lever bis zum Coucher. Viele deutsche Fürsten ahmten Versailles nach, etwa mit Schlössern in Kassel oder Darmstadt.",
+    "sample": "Beim Lever durften ausgewählte Adlige dem König beim Ankleiden helfen.",
+    "worked": "Das Zeremoniell machte die Nähe zum König zur Auszeichnung. So wurde der Adel beschäftigt und vom Hof abhängig.",
+    "exercises": [
+     "Beschreibe den Tagesablauf am Hof.",
+     "Warum holte Ludwig den Adel nach Versailles?",
+     "Nenne ein deutsches Schloss nach dem Vorbild Versailles.",
+     "Wer bezahlte die Pracht?",
+     "Bewerte das Zeremoniell als Herrschaftsmittel."
+    ],
+    "test": [
+     "Wo lag der Hof Ludwigs XIV.?",
+     "Was war das Lever?",
+     "Warum lebte der Adel am Hof?",
+     "Wer ahmte Versailles nach?",
+     "Wer trug die Kosten?"
+    ],
+    "steps": [
+     "Beschreibe Schloss und Hofleben.",
+     "Erkläre die Funktion des Zeremoniells.",
+     "Zeige die Wirkung auf den Adel.",
+     "Bewerte die Folgen für das Land."
+    ],
+    "answers": [
+     "in Versailles",
+     "das morgendliche Ankleiden des Königs",
+     "um in der Gunst des Königs zu stehen und kontrolliert zu werden",
+     "viele europäische Fürsten",
+     "die steuerzahlende Bevölkerung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l03": {
+   "de": {
+    "title": "Merkantilismus: Wirtschaft für den Staat",
+    "theory": "Der Finanzminister Colbert wollte möglichst viel Geld ins Land holen: Fertigwaren exportieren, Rohstoffe importieren, hohe Zölle auf fremde Waren, Manufakturen fördern, Straßen und Kanäle bauen. Diese Wirtschaftspolitik heißt Merkantilismus.",
+    "sample": "In einer Manufaktur arbeiteten viele Menschen arbeitsteilig an einem Produkt, etwa Porzellan oder Spiegeln.",
+    "worked": "Durch Arbeitsteilung entstanden mehr und gleichmäßigere Waren. Sie sollten im Ausland verkauft werden, um Geld für den Staat zu bringen.",
+    "exercises": [
+     "Erkläre die Ziele des Merkantilismus.",
+     "Was ist eine Manufaktur?",
+     "Warum wurden Zölle erhoben?",
+     "Zeichne ein Schaubild zum Merkantilismus.",
+     "Nenne Nachteile dieser Politik für die Bauern."
+    ],
+    "test": [
+     "Wer war Colbert?",
+     "Was ist Merkantilismus?",
+     "Was sollte exportiert werden?",
+     "Wozu dienten Zölle?",
+     "Wie wurde in Manufakturen gearbeitet?"
+    ],
+    "steps": [
+     "Nenne das Ziel: viel Geld in die Staatskasse.",
+     "Beschreibe die Maßnahmen.",
+     "Erkläre die Rolle der Manufakturen.",
+     "Beurteile Gewinner und Verlierer."
+    ],
+    "answers": [
+     "Finanzminister Ludwigs XIV.",
+     "eine Wirtschaftspolitik zur Stärkung der Staatskasse",
+     "Fertigwaren",
+     "zum Schutz der eigenen Wirtschaft",
+     "arbeitsteilig"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l04": {
+   "de": {
+    "title": "Aufklärung: Mut zur Vernunft",
+    "theory": "Im 18. Jahrhundert forderten Aufklärer, sich des eigenen Verstandes zu bedienen (Kant). Locke betonte natürliche Rechte auf Leben, Freiheit und Eigentum, Montesquieu die Gewaltenteilung, Rousseau die Volkssouveränität. Religiöse Toleranz und Kritik am Absolutismus verbreiteten sich in Salons, Zeitungen und Lexika.",
+    "sample": "Kant 1784: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“",
+    "worked": "Kant fordert, nicht blind Autoritäten zu folgen, sondern selbst zu denken. Das stellte Kirche und absolute Herrscher in Frage.",
+    "exercises": [
+     "Erkläre Kants Satz mit eigenen Worten.",
+     "Ordne Locke, Montesquieu und Rousseau ihre Ideen zu.",
+     "Erkläre die Gewaltenteilung mit einem Schaubild.",
+     "Warum war die Aufklärung für Herrscher gefährlich?",
+     "Wo findest du heute Ideen der Aufklärung?"
+    ],
+    "test": [
+     "Wer forderte Mut zum eigenen Verstand?",
+     "Welche drei Gewalten unterschied Montesquieu?",
+     "Welche Rechte nannte Locke?",
+     "Was bedeutet Volkssouveränität?",
+     "Wo wurden aufklärerische Ideen diskutiert?"
+    ],
+    "steps": [
+     "Nenne die wichtigsten Denker.",
+     "Fasse ihre Kernideen zusammen.",
+     "Zeige den Gegensatz zum Absolutismus.",
+     "Suche Spuren in heutigen Verfassungen."
+    ],
+    "answers": [
+     "Immanuel Kant",
+     "Gesetzgebung, Ausführung, Rechtsprechung",
+     "Leben, Freiheit und Eigentum",
+     "Alle Staatsgewalt geht vom Volk aus.",
+     "in Salons, Zeitungen und Lexika"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l05": {
+   "de": {
+    "title": "Aufgeklärter Absolutismus: Friedrich II.",
+    "theory": "Einige Herrscher übernahmen Ideen der Aufklärung, ohne ihre Macht abzugeben. Friedrich II. von Preußen nannte sich „erster Diener des Staates“, schaffte die Folter weitgehend ab und förderte religiöse Toleranz und Schulen. Zugleich führte er Kriege, etwa um Schlesien.",
+    "sample": "Friedrich II.: „Jeder soll nach seiner Façon selig werden.“",
+    "worked": "Der Satz steht für Glaubensfreiheit in Preußen. Toleranz war aber auch nützlich, weil Einwanderer wie Hugenotten die Wirtschaft stärkten.",
+    "exercises": [
+     "Erkläre den Begriff aufgeklärter Absolutismus.",
+     "Nenne Reformen Friedrichs II.",
+     "Warum war Toleranz auch wirtschaftlich nützlich?",
+     "Passt Friedrichs Kriegführung zur Aufklärung?",
+     "Vergleiche Friedrich II. mit Ludwig XIV."
+    ],
+    "test": [
+     "Wie nannte sich Friedrich II.?",
+     "Welches Land regierte Friedrich II.?",
+     "Um welches Gebiet führte er Kriege?",
+     "Was schaffte er weitgehend ab?",
+     "Gab Friedrich Macht an das Volk ab?"
+    ],
+    "steps": [
+     "Nenne das Selbstverständnis des Herrschers.",
+     "Beschreibe seine Reformen.",
+     "Zeige Widersprüche zwischen Anspruch und Handeln.",
+     "Vergleiche mit dem klassischen Absolutismus."
+    ],
+    "answers": [
+     "erster Diener des Staates",
+     "Preußen",
+     "Schlesien",
+     "die Folter",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l06": {
+   "de": {
+    "title": "Die Amerikanische Revolution",
+    "theory": "Die 13 britischen Kolonien in Nordamerika protestierten gegen Steuern ohne Mitsprache („no taxation without representation“). 1776 erklärten sie ihre Unabhängigkeit, gewannen den Krieg und gaben sich 1787 eine Verfassung mit Gewaltenteilung. Sklaverei und die Rechte der Indigenen blieben jedoch ungelöst.",
+    "sample": "Die Unabhängigkeitserklärung 1776: „Alle Menschen sind gleich geschaffen.“",
+    "worked": "Der Satz begründet Menschenrechte. Viele Verfasser hielten jedoch Sklaven; der Anspruch galt zunächst nicht für alle.",
+    "exercises": [
+     "Nenne Ursachen des Konflikts mit Großbritannien.",
+     "Was geschah bei der Boston Tea Party?",
+     "Fasse die Kernaussagen der Unabhängigkeitserklärung zusammen.",
+     "Welche Ideen der Aufklärung finden sich in der Verfassung?",
+     "Für wen galten die neuen Rechte nicht?"
+    ],
+    "test": [
+     "Wann erklärten die Kolonien ihre Unabhängigkeit?",
+     "Wie lautete der Protestspruch?",
+     "Wann wurde die Verfassung verabschiedet?",
+     "Wie viele Kolonien gab es?",
+     "Galten die Rechte für Sklaven?"
+    ],
+    "steps": [
+     "Nenne Ursachen und Anlass.",
+     "Beschreibe den Verlauf.",
+     "Analysiere die Grundsatztexte.",
+     "Beurteile Anspruch und Wirklichkeit."
+    ],
+    "answers": [
+     "1776",
+     "No taxation without representation",
+     "1787",
+     "13",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l07": {
+   "de": {
+    "title": "Ursachen der Revolution",
+    "theory": "Frankreich war hoch verschuldet. Die Gesellschaft bestand aus drei Ständen: Klerus, Adel und dem Dritten Stand (rund 98 Prozent), der fast alle Steuern trug. Missernten verteuerten das Brot. Aufklärerische Ideen und das amerikanische Vorbild verstärkten die Kritik.",
+    "sample": "Eine Karikatur zeigt einen Bauern, der einen Geistlichen und einen Adligen auf dem Rücken trägt.",
+    "worked": "Die Karikatur zeigt die ungerechte Lastenverteilung: Der Dritte Stand trägt die privilegierten Stände. Sie kritisiert die Ständeordnung.",
+    "exercises": [
+     "Zeichne die Ständepyramide.",
+     "Beschreibe die Karikatur und ihre Aussage.",
+     "Warum war Frankreich verschuldet?",
+     "Welche Rolle spielte der Brotpreis?",
+     "Nenne langfristige und kurzfristige Ursachen."
+    ],
+    "test": [
+     "Welche drei Stände gab es?",
+     "Wer zahlte fast alle Steuern?",
+     "Wie groß war der Dritte Stand?",
+     "Was verteuerte das Brot?",
+     "Welches Vorbild ermutigte die Franzosen?"
+    ],
+    "steps": [
+     "Beschreibe die Gesellschaft.",
+     "Nenne die Finanzlage.",
+     "Zeige die soziale Not der Bevölkerung.",
+     "Ordne Ursachen in lang- und kurzfristig."
+    ],
+    "answers": [
+     "Klerus, Adel und Dritter Stand",
+     "der Dritte Stand",
+     "rund 98 Prozent",
+     "Missernten",
+     "die Amerikanische Revolution"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l08": {
+   "de": {
+    "title": "1789: Generalstände, Nationalversammlung, Bastille",
+    "theory": "Ludwig XVI. berief 1789 die Generalstände ein. Der Dritte Stand erklärte sich zur Nationalversammlung und schwor im Ballhaus, nicht auseinanderzugehen, bis Frankreich eine Verfassung habe. Am 14. Juli 1789 stürmten Pariser die Bastille. Im August wurden Privilegien abgeschafft und die Menschen- und Bürgerrechte erklärt.",
+    "sample": "Artikel 1 der Erklärung: „Die Menschen werden frei und gleich an Rechten geboren.“",
+    "worked": "Der Artikel beendet die Ständeordnung rechtlich. Er bildet eine Grundlage moderner Menschenrechte.",
+    "exercises": [
+     "Warum berief der König die Generalstände ein?",
+     "Erkläre den Ballhausschwur.",
+     "Warum wurde der 14. Juli Nationalfeiertag?",
+     "Fasse drei Artikel der Menschenrechtserklärung zusammen.",
+     "Vergleiche mit dem Grundgesetz Artikel 1–3."
+    ],
+    "test": [
+     "Wann wurde die Bastille gestürmt?",
+     "Wie nannte sich der Dritte Stand?",
+     "Was schworen die Abgeordneten?",
+     "Was wurde im August 1789 erklärt?",
+     "Welcher König regierte?"
+    ],
+    "steps": [
+     "Ordne die Ereignisse 1789 chronologisch.",
+     "Erkläre die Bedeutung jedes Schritts.",
+     "Analysiere die Menschenrechtserklärung.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "am 14. Juli 1789",
+     "Nationalversammlung",
+     "eine Verfassung zu schaffen",
+     "die Menschen- und Bürgerrechte",
+     "Ludwig XVI."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l09": {
+   "de": {
+    "title": "Frauen in der Revolution",
+    "theory": "Frauen nahmen aktiv teil, etwa beim Marsch auf Versailles im Oktober 1789. Olympe de Gouges veröffentlichte 1791 die Erklärung der Rechte der Frau und Bürgerin. Doch die Revolution gab Frauen kein Wahlrecht; 1793 wurden Frauenklubs verboten, Olympe de Gouges hingerichtet.",
+    "sample": "Olympe de Gouges: „Die Frau wird frei geboren und bleibt dem Mann an Rechten gleich.“",
+    "worked": "Sie wendet den Artikel 1 der Menschenrechte auf Frauen an. Sie zeigt, dass die Erklärung von 1789 Frauen ausschloss.",
+    "exercises": [
+     "Beschreibe den Marsch auf Versailles.",
+     "Vergleiche Artikel 1 von 1789 mit Olympe de Gouges.",
+     "Warum wurden Frauenklubs verboten?",
+     "Wann erhielten Frauen in Frankreich das Wahlrecht?",
+     "Beurteile: War die Revolution für Frauen ein Fortschritt?"
+    ],
+    "test": [
+     "Wer schrieb die Erklärung der Rechte der Frau?",
+     "Wann zogen Frauen nach Versailles?",
+     "Erhielten Frauen das Wahlrecht?",
+     "Was geschah mit Olympe de Gouges?",
+     "Wann wurden Frauenklubs verboten?"
+    ],
+    "steps": [
+     "Nenne Beispiele weiblicher Beteiligung.",
+     "Analysiere die Forderungen.",
+     "Beschreibe die Reaktion der Revolutionäre.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "Olympe de Gouges",
+     "im Oktober 1789",
+     "Nein",
+     "Sie wurde 1793 hingerichtet.",
+     "1793"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l10": {
+   "de": {
+    "title": "Von der Monarchie zur Republik",
+    "theory": "Die Verfassung von 1791 machte Frankreich zur konstitutionellen Monarchie mit Zensuswahlrecht. Nach dem Fluchtversuch des Königs und Kriegen mit Österreich und Preußen wurde 1792 die Republik ausgerufen. Ludwig XVI. wurde 1793 hingerichtet.",
+    "sample": "Die Flucht der Königsfamilie endete 1791 in Varennes.",
+    "worked": "Der Fluchtversuch zerstörte das Vertrauen in den König. Viele hielten ihn nun für einen Verräter, was den Weg zur Republik ebnete.",
+    "exercises": [
+     "Erkläre den Begriff konstitutionelle Monarchie.",
+     "Was ist ein Zensuswahlrecht?",
+     "Welche Folgen hatte die Flucht nach Varennes?",
+     "Warum führte der Krieg zur Radikalisierung?",
+     "Beurteile die Hinrichtung des Königs."
+    ],
+    "test": [
+     "Was machte die Verfassung von 1791 aus Frankreich?",
+     "Wann wurde die Republik ausgerufen?",
+     "Wo wurde die Königsfamilie gestoppt?",
+     "Wann wurde Ludwig XVI. hingerichtet?",
+     "Durften alle Männer 1791 wählen?"
+    ],
+    "steps": [
+     "Beschreibe die Verfassung von 1791.",
+     "Nenne Ereignisse, die zur Republik führten.",
+     "Erkläre die Rolle des Krieges.",
+     "Bewerte das Ende der Monarchie."
+    ],
+    "answers": [
+     "eine konstitutionelle Monarchie",
+     "1792",
+     "in Varennes",
+     "1793",
+     "Nein, nur Steuerzahler"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l11": {
+   "de": {
+    "title": "Die Schreckensherrschaft der Jakobiner",
+    "theory": "Unter dem Druck von Krieg und Aufständen übernahm der Wohlfahrtsausschuss unter Robespierre 1793/94 die Macht. Zehntausende wurden als „Feinde der Revolution“ hingerichtet. Zugleich gab es Höchstpreise und eine allgemeine Wehrpflicht. Im Juli 1794 wurde Robespierre gestürzt und hingerichtet.",
+    "sample": "Robespierre: „Der Terror ist nichts anderes als die rasche, strenge Gerechtigkeit.“",
+    "worked": "Robespierre rechtfertigt Gewalt als Tugend. Die Quelle zeigt, wie Ideale zur Begründung von Terror missbraucht wurden.",
+    "exercises": [
+     "Wer waren die Jakobiner?",
+     "Warum kam es zur Schreckensherrschaft?",
+     "Analysiere Robespierres Rechtfertigung.",
+     "Welche Maßnahmen ergriff der Wohlfahrtsausschuss?",
+     "Diskutiere: Darf man Freiheit mit Gewalt verteidigen?"
+    ],
+    "test": [
+     "Wer führte den Wohlfahrtsausschuss?",
+     "Wann herrschte der Terror?",
+     "Mit welchem Gerät wurde hingerichtet?",
+     "Wann wurde Robespierre gestürzt?",
+     "Was führte die Regierung zur Kriegsführung ein?"
+    ],
+    "steps": [
+     "Nenne die Lage 1793.",
+     "Beschreibe die Maßnahmen.",
+     "Analysiere die Rechtfertigung.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "Robespierre",
+     "1793/94",
+     "mit der Guillotine",
+     "im Juli 1794",
+     "die allgemeine Wehrpflicht"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l12": {
+   "de": {
+    "title": "Methode: Karikaturen der Revolution deuten",
+    "theory": "Karikaturen übertreiben Personen und Zustände, um Kritik zu üben. Man beschreibt zuerst genau (Personen, Gegenstände, Texte), deutet dann die Symbole und die Aussage und ordnet schließlich in den historischen Zusammenhang ein. Wichtig sind Zeichner, Zeit und Zielgruppe.",
+    "sample": "Eine englische Karikatur zeigt Revolutionäre als blutrünstige Kannibalen.",
+    "worked": "Die britische Karikatur ist antirevolutionär. Sie zeigt, wie Gegner die Revolution als Schreckensherrschaft darstellten, und dient zugleich der Abschreckung im eigenen Land.",
+    "exercises": [
+     "Beschreibe eine Karikatur in drei Schritten.",
+     "Erkläre, was Symbole wie die Jakobinermütze bedeuten.",
+     "Warum muss man die Herkunft einer Karikatur kennen?",
+     "Zeichne eine eigene Karikatur zur Ständegesellschaft.",
+     "Vergleiche eine französische und eine englische Karikatur."
+    ],
+    "test": [
+     "Was machen Karikaturen?",
+     "Was beschreibt man zuerst?",
+     "Was symbolisiert die rote Mütze?",
+     "Warum ist der Zeichner wichtig?",
+     "Sind Karikaturen neutrale Quellen?"
+    ],
+    "steps": [
+     "Beschreibe alle Bildelemente.",
+     "Deute Symbole und Übertreibungen.",
+     "Formuliere die Aussage.",
+     "Ordne Zeichner, Zeit und Absicht ein."
+    ],
+    "answers": [
+     "Sie übertreiben, um Kritik zu üben.",
+     "die Bildelemente",
+     "die Freiheit (Jakobinermütze)",
+     "weil er eine Absicht verfolgt",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l13": {
+   "de": {
+    "title": "Napoleon: vom General zum Kaiser",
+    "theory": "Napoleon Bonaparte stieg als erfolgreicher General auf, übernahm 1799 durch einen Staatsstreich die Macht und krönte sich 1804 zum Kaiser. Der Code civil (1804) sicherte Rechtsgleichheit, Eigentum und Zivilehe und wurde in vielen Ländern übernommen.",
+    "sample": "Bei der Kaiserkrönung setzte Napoleon sich die Krone selbst auf.",
+    "worked": "Die Geste zeigt, dass Napoleon seine Macht nicht vom Papst, sondern von sich selbst und dem Volk ableiten wollte.",
+    "exercises": [
+     "Beschreibe Napoleons Aufstieg.",
+     "Was regelte der Code civil?",
+     "Deute die Selbstkrönung.",
+     "War Napoleon Vollender oder Verräter der Revolution?",
+     "Wo gilt der Code civil bis heute nach?"
+    ],
+    "test": [
+     "Wann übernahm Napoleon die Macht?",
+     "Wann krönte er sich zum Kaiser?",
+     "Wie heißt sein Gesetzbuch?",
+     "Wer setzte ihm die Krone auf?",
+     "Was sicherte der Code civil?"
+    ],
+    "steps": [
+     "Ordne seinen Aufstieg zeitlich.",
+     "Nenne seine Reformen.",
+     "Deute Symbole seiner Herrschaft.",
+     "Beurteile sein Verhältnis zur Revolution."
+    ],
+    "answers": [
+     "1799",
+     "1804",
+     "Code civil",
+     "er selbst",
+     "Rechtsgleichheit und Eigentum"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l14": {
+   "de": {
+    "title": "Das Ende des Heiligen Römischen Reiches",
+    "theory": "Napoleon ordnete Deutschland neu: Geistliche Gebiete und viele kleine Herrschaften verschwanden (Reichsdeputationshauptschluss 1803). 16 Fürsten bildeten 1806 den Rheinbund unter französischem Schutz. Kaiser Franz II. legte die Reichskrone nieder; das Heilige Römische Reich endete. Hessen-Darmstadt wurde Großherzogtum.",
+    "sample": "Eine Karte Deutschlands 1789 und 1812 im Vergleich.",
+    "worked": "Die Karte zeigt, wie aus über 300 Herrschaften wenige mittelgroße Staaten wurden. Das vereinfachte später die Einigung Deutschlands.",
+    "exercises": [
+     "Vergleiche Karten von 1789 und 1812.",
+     "Beschreibe die Rolle des Rheinbunds.",
+     "Warum endete 1806 das Heilige Römische Reich?",
+     "Welche Gebiete verschwanden durch die Säkularisation?",
+     "Wie veränderte sich Hessen?"
+    ],
+    "test": [
+     "Wann endete das Heilige Römische Reich?",
+     "Was war der Rheinbund?",
+     "Wer legte die Kaiserkrone nieder?",
+     "Was geschah 1803?",
+     "Was wurde Hessen-Darmstadt?"
+    ],
+    "steps": [
+     "Vergleiche die Karten von 1789 und 1812.",
+     "Nenne die Maßnahmen Napoleons.",
+     "Erkläre das Ende des Reiches.",
+     "Bewerte die langfristigen Folgen."
+    ],
+    "answers": [
+     "1806",
+     "ein Bund deutscher Fürsten unter französischem Schutz",
+     "Franz II.",
+     "der Reichsdeputationshauptschluss",
+     "ein Großherzogtum"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l15": {
+   "de": {
+    "title": "Preußische Reformen: Revolution von oben?",
+    "theory": "Nach der Niederlage gegen Napoleon 1806 reformierten Stein und Hardenberg Preußen: Bauernbefreiung (1807), Städteordnung mit Selbstverwaltung, Gewerbefreiheit, Gleichstellung der Juden (1812) und Bildungsreform (Humboldt). Ziel war, den Staat zu modernisieren, ohne eine Revolution.",
+    "sample": "Hardenberg schrieb von einer „Revolution im guten Sinn“, die von der Regierung ausgehen solle.",
+    "worked": "Hardenberg will Ideen der Französischen Revolution übernehmen, aber von oben steuern. So sollte ein Umsturz verhindert werden.",
+    "exercises": [
+     "Nenne fünf preußische Reformen.",
+     "Erkläre den Ausdruck „Revolution von oben“.",
+     "Profitierten alle Bauern von der Bauernbefreiung?",
+     "Was verbesserte Humboldts Bildungsreform?",
+     "Vergleiche mit der Französischen Revolution."
+    ],
+    "test": [
+     "Wer leitete die preußischen Reformen?",
+     "Wann begann die Bauernbefreiung?",
+     "Wer reformierte die Bildung?",
+     "Was erhielten die Städte?",
+     "Warum begann man Reformen?"
+    ],
+    "steps": [
+     "Nenne Anlass und Ziel.",
+     "Beschreibe die Reformen.",
+     "Prüfe, wer profitierte.",
+     "Beurteile den Begriff Revolution von oben."
+    ],
+    "answers": [
+     "Stein und Hardenberg",
+     "1807",
+     "Wilhelm von Humboldt",
+     "Selbstverwaltung",
+     "nach der Niederlage gegen Napoleon"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l16": {
+   "de": {
+    "title": "Befreiungskriege und Wiener Kongress",
+    "theory": "Nach dem gescheiterten Russlandfeldzug 1812 erhoben sich Preußen und andere Staaten. In der Völkerschlacht bei Leipzig 1813 wurde Napoleon besiegt. Der Wiener Kongress 1814/15 ordnete Europa nach den Grundsätzen Restauration, Legitimität und Gleichgewicht. Statt eines Nationalstaats entstand der Deutsche Bund mit 39 Staaten.",
+    "sample": "Eine Karikatur zeigt die Monarchen in Wien beim Tanzen und Verteilen Europas.",
+    "worked": "Die Karikatur kritisiert, dass die Fürsten über die Köpfe der Völker hinweg Grenzen festlegten. „Der Kongress tanzt“ wurde zum geflügelten Wort.",
+    "exercises": [
+     "Warum scheiterte der Russlandfeldzug?",
+     "Welche Hoffnungen hatten Freiwillige in den Befreiungskriegen?",
+     "Erkläre die Grundsätze des Wiener Kongresses.",
+     "Was war der Deutsche Bund?",
+     "Wurden die Hoffnungen auf Einheit erfüllt?"
+    ],
+    "test": [
+     "Wann war die Völkerschlacht bei Leipzig?",
+     "Wann tagte der Wiener Kongress?",
+     "Wie viele Staaten hatte der Deutsche Bund?",
+     "Was bedeutet Restauration?",
+     "Wurde 1815 ein deutscher Nationalstaat gegründet?"
+    ],
+    "steps": [
+     "Beschreibe Napoleons Niederlage.",
+     "Nenne die Grundsätze des Kongresses.",
+     "Beschreibe die neue Ordnung.",
+     "Vergleiche Hoffnungen und Ergebnisse."
+    ],
+    "answers": [
+     "1813",
+     "1814/15",
+     "39",
+     "Wiederherstellung der alten Ordnung",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l17": {
+   "de": {
+    "title": "Die Industrielle Revolution beginnt in England",
+    "theory": "Ab etwa 1760 veränderte sich in England die Produktion: Dampfmaschine (James Watt), Spinnmaschinen und mechanische Webstühle ersetzten Handarbeit. Voraussetzungen waren Kohle und Eisen, Kapital, Kolonien als Märkte, Bevölkerungswachstum und ein günstiges politisches Klima.",
+    "sample": "Eine Dampfmaschine treibt über Riemen viele Maschinen in einer Fabrik an.",
+    "worked": "Die Dampfmaschine machte Fabriken unabhängig von Wasserkraft. Produktion konnte nun überall und in großem Maßstab stattfinden.",
+    "exercises": [
+     "Nenne Voraussetzungen für die Industrialisierung in England.",
+     "Erkläre die Bedeutung der Dampfmaschine.",
+     "Warum begann die Industrialisierung in der Textilindustrie?",
+     "Was ist eine Fabrik?",
+     "Vergleiche Handwerk, Manufaktur und Fabrik."
+    ],
+    "test": [
+     "Wo begann die Industrialisierung?",
+     "Wer verbesserte die Dampfmaschine?",
+     "Welche Rohstoffe waren entscheidend?",
+     "In welcher Branche begann sie?",
+     "Ab wann etwa veränderte sich die Produktion?"
+    ],
+    "steps": [
+     "Nenne die Voraussetzungen.",
+     "Beschreibe die technischen Neuerungen.",
+     "Erkläre den Wandel der Produktion.",
+     "Vergleiche mit der früheren Arbeit."
+    ],
+    "answers": [
+     "in England",
+     "James Watt",
+     "Kohle und Eisen",
+     "in der Textilindustrie",
+     "um 1760"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l18": {
+   "de": {
+    "title": "Industrialisierung in Deutschland: Eisenbahn und Zollverein",
+    "theory": "In Deutschland setzte die Industrialisierung später ein. Der Deutsche Zollverein (1834) schuf einen gemeinsamen Markt. Die Eisenbahn (erste Strecke Nürnberg–Fürth 1835) war Motor: Sie brauchte Kohle, Eisen und Maschinen. Zentren waren Ruhrgebiet, Sachsen und Oberschlesien.",
+    "sample": "Eine Statistik zeigt die Länge des deutschen Eisenbahnnetzes: 1840 rund 500 km, 1870 rund 19 000 km.",
+    "worked": "Die Zahlen zeigen ein rasantes Wachstum. Die Eisenbahn verband Märkte und trieb Bergbau und Schwerindustrie an.",
+    "exercises": [
+     "Erkläre die Bedeutung des Zollvereins.",
+     "Warum war die Eisenbahn ein Motor der Industrialisierung?",
+     "Werte die Statistik zum Eisenbahnnetz aus.",
+     "Nenne Industriezentren in Deutschland.",
+     "Welche Rolle spielte die Main-Neckar-Bahn für Hessen?"
+    ],
+    "test": [
+     "Wann wurde der Zollverein gegründet?",
+     "Welche Strecke war die erste Eisenbahn?",
+     "Welche Region wurde Zentrum des Bergbaus?",
+     "Wie lang war das Netz 1870 etwa?",
+     "Was schuf der Zollverein?"
+    ],
+    "steps": [
+     "Nenne die Ausgangslage in Deutschland.",
+     "Erkläre die Rolle des Zollvereins.",
+     "Zeige die Wirkung der Eisenbahn.",
+     "Werte die Zahlen der Statistik aus."
+    ],
+    "answers": [
+     "1834",
+     "Nürnberg–Fürth",
+     "das Ruhrgebiet",
+     "rund 19 000 km",
+     "einen gemeinsamen Markt"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l19": {
+   "de": {
+    "title": "Die soziale Frage",
+    "theory": "In den Fabriken arbeiteten Männer, Frauen und Kinder bis zu 16 Stunden täglich für geringe Löhne, ohne Schutz bei Krankheit oder Unfall. In schnell wachsenden Städten herrschten Wohnungsnot und Elend. Diese Probleme nannte man die soziale Frage.",
+    "sample": "Ein Bericht über eine Textilfabrik 1840: Kinder ab acht Jahren arbeiten zwölf Stunden.",
+    "worked": "Der Bericht zeigt die Ausbeutung von Kindern. Er löste Diskussionen aus und führte in Preußen 1839 zu ersten Kinderschutzgesetzen.",
+    "exercises": [
+     "Beschreibe die Arbeitsbedingungen in Fabriken.",
+     "Warum arbeiteten Kinder in Fabriken?",
+     "Was war die soziale Frage?",
+     "Beschreibe die Wohnverhältnisse in Arbeitervierteln.",
+     "Vergleiche mit Arbeitsbedingungen heute."
+    ],
+    "test": [
+     "Wie lange arbeiteten Fabrikarbeiter oft?",
+     "Gab es Schutz bei Krankheit?",
+     "Wann wurde in Preußen Kinderarbeit erstmals eingeschränkt?",
+     "Wo herrschte Wohnungsnot?",
+     "Wie nennt man die Probleme der Arbeiter?"
+    ],
+    "steps": [
+     "Beschreibe Arbeit und Wohnen.",
+     "Nenne betroffene Gruppen.",
+     "Werte eine Quelle aus.",
+     "Fasse die soziale Frage zusammen."
+    ],
+    "answers": [
+     "bis zu 16 Stunden",
+     "Nein",
+     "1839",
+     "in den schnell wachsenden Städten",
+     "die soziale Frage"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l20": {
+   "de": {
+    "title": "Antworten auf die soziale Frage",
+    "theory": "Verschiedene Gruppen suchten Lösungen: Unternehmer wie Krupp boten Werkswohnungen und Kassen, die Kirchen gründeten Hilfswerke (Kolping, Wichern), Arbeiter schlossen sich in Gewerkschaften und Genossenschaften zusammen. Marx und Engels forderten im Kommunistischen Manifest 1848 die Revolution.",
+    "sample": "Das Kommunistische Manifest endet: „Proletarier aller Länder, vereinigt euch!“",
+    "worked": "Der Aufruf richtet sich an Arbeiter weltweit. Marx und Engels sahen die Lösung nicht in Reformen, sondern in einer neuen Gesellschaftsordnung.",
+    "exercises": [
+     "Ordne Lösungsvorschläge Unternehmern, Kirchen und Arbeitern zu.",
+     "Was ist eine Gewerkschaft?",
+     "Fasse die Ideen von Marx zusammen.",
+     "Vergleiche Reform und Revolution als Antwort.",
+     "Welche Lösungen gibt es heute bei sozialen Problemen?"
+    ],
+    "test": [
+     "Wer schrieb das Kommunistische Manifest?",
+     "Wann erschien es?",
+     "Was ist eine Genossenschaft?",
+     "Welcher Priester gründete Gesellenvereine?",
+     "Was boten manche Unternehmer?"
+    ],
+    "steps": [
+     "Nenne die beteiligten Akteure.",
+     "Beschreibe ihre Lösungen.",
+     "Vergleiche die Ansätze.",
+     "Beurteile ihre Wirkung."
+    ],
+    "answers": [
+     "Marx und Engels",
+     "1848",
+     "ein Zusammenschluss zur gegenseitigen Hilfe",
+     "Adolph Kolping",
+     "Werkswohnungen und Kassen"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l21": {
+   "de": {
+    "title": "Umwelt und Alltag im Industriezeitalter",
+    "theory": "Die Industrialisierung veränderte Landschaft und Alltag: Zechen, Schlote und Flüsse voller Abwasser, aber auch neue Waren, Gaslicht und schnellere Reisen. Die Bevölkerung wuchs, viele zogen vom Land in die Städte (Urbanisierung). Arbeitszeit und Freizeit trennten sich.",
+    "sample": "Ein Gemälde zeigt rauchende Schlote über einer Stadt im Ruhrgebiet.",
+    "worked": "Für die Zeitgenossen war der Rauch auch Zeichen von Fortschritt und Arbeit. Heute sehen wir darin vor allem Umweltbelastung.",
+    "exercises": [
+     "Nenne Folgen der Industrialisierung für die Umwelt.",
+     "Erkläre den Begriff Urbanisierung.",
+     "Wie veränderte sich der Alltag der Menschen?",
+     "Deute das Gemälde aus damaliger und heutiger Sicht.",
+     "Gibt es heute eine neue industrielle Revolution?"
+    ],
+    "test": [
+     "Was bedeutet Urbanisierung?",
+     "Wohin zogen viele Menschen?",
+     "Welche Umweltprobleme entstanden?",
+     "Welche Neuerung erhellte die Straßen?",
+     "Trennten sich Arbeit und Freizeit?"
+    ],
+    "steps": [
+     "Nenne Veränderungen in Landschaft und Umwelt.",
+     "Beschreibe den neuen Alltag.",
+     "Vergleiche Sichtweisen damals und heute.",
+     "Ziehe Bezüge zur Gegenwart."
+    ],
+    "answers": [
+     "das Wachstum der Städte",
+     "vom Land in die Städte",
+     "Luft- und Wasserverschmutzung",
+     "das Gaslicht",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l22": {
+   "de": {
+    "title": "Wartburgfest und Karlsbader Beschlüsse",
+    "theory": "Studenten forderten nationale Einheit und Freiheit, etwa 1817 beim Wartburgfest. Die Fürsten antworteten mit Unterdrückung: Die Karlsbader Beschlüsse 1819 brachten Zensur, Überwachung der Universitäten und Verbot der Burschenschaften. Metternich war der führende Kopf dieser Politik.",
+    "sample": "Eine Karikatur zeigt den „Denkerclub“: Männer mit Maulkörben.",
+    "worked": "Die Karikatur verspottet die Zensur. Sie zeigt, dass Denken und Reden unter Strafe gestellt waren.",
+    "exercises": [
+     "Was forderten die Studenten auf der Wartburg?",
+     "Was beinhalteten die Karlsbader Beschlüsse?",
+     "Deute die Karikatur des Denkerclubs.",
+     "Wer war Metternich?",
+     "Woher stammen die Farben Schwarz-Rot-Gold?"
+    ],
+    "test": [
+     "Wann fand das Wartburgfest statt?",
+     "Wann wurden die Karlsbader Beschlüsse gefasst?",
+     "Wer war der führende Politiker der Restauration?",
+     "Was wurde verboten?",
+     "Was forderten die Burschenschaften?"
+    ],
+    "steps": [
+     "Nenne die Forderungen der Nationalbewegung.",
+     "Beschreibe die Reaktion der Fürsten.",
+     "Werte eine Karikatur aus.",
+     "Bewerte die Restaurationspolitik."
+    ],
+    "answers": [
+     "1817",
+     "1819",
+     "Metternich",
+     "die Burschenschaften",
+     "Einheit und Freiheit"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l23": {
+   "de": {
+    "title": "Hambacher Fest und Vormärz",
+    "theory": "1832 versammelten sich rund 30 000 Menschen auf dem Hambacher Schloss und forderten Einheit, Freiheit und Volkssouveränität; Schwarz-Rot-Gold wurde Symbol. In Hessen kämpfte Georg Büchner mit dem „Hessischen Landboten“ (1834) gegen soziale Not. Die Zeit bis zur Revolution 1848 heißt Vormärz.",
+    "sample": "Büchners Landbote: „Friede den Hütten! Krieg den Palästen!“",
+    "worked": "Der Aufruf richtet sich an die hessischen Bauern gegen die Fürsten. Er verbindet nationale und soziale Forderungen und war verboten.",
+    "exercises": [
+     "Beschreibe das Hambacher Fest.",
+     "Was forderte Büchner im Hessischen Landboten?",
+     "Erkläre den Begriff Vormärz.",
+     "Warum wurde Schwarz-Rot-Gold zum Symbol?",
+     "Was geschah mit Büchner nach dem Landboten?"
+    ],
+    "test": [
+     "Wann war das Hambacher Fest?",
+     "Wer schrieb den Hessischen Landboten?",
+     "Wie heißt die Zeit vor 1848?",
+     "Welche Farben wurden Symbol der Bewegung?",
+     "An wen richtete sich der Landbote?"
+    ],
+    "steps": [
+     "Ordne die Ereignisse zeitlich ein.",
+     "Nenne Forderungen und Symbole.",
+     "Analysiere eine Quelle aus Hessen.",
+     "Erkläre den Weg zur Revolution."
+    ],
+    "answers": [
+     "1832",
+     "Georg Büchner",
+     "Vormärz",
+     "Schwarz-Rot-Gold",
+     "an die hessischen Bauern"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l24": {
+   "de": {
+    "title": "Biedermeier: Rückzug ins Private",
+    "theory": "Viele Bürger zogen sich in der Restaurationszeit ins Private zurück: Familie, Hausmusik, Lesezirkel und gemütliche Wohnstuben prägten das Biedermeier. Zugleich wuchsen Vereine, in denen auch politische Ideen weiterlebten, etwa Turn- und Gesangvereine.",
+    "sample": "Ein Gemälde zeigt eine Familie beim Musizieren im Wohnzimmer.",
+    "worked": "Das Bild zeigt das Ideal bürgerlicher Häuslichkeit. Es spiegelt den Rückzug aus der Politik unter Zensur und Überwachung.",
+    "exercises": [
+     "Beschreibe das Leben im Biedermeier.",
+     "Warum zogen sich viele ins Private zurück?",
+     "Welche Rolle spielten Vereine?",
+     "Vergleiche Biedermeier und Vormärz.",
+     "Deute das Gemälde der musizierenden Familie."
+    ],
+    "test": [
+     "Was kennzeichnet das Biedermeier?",
+     "Wohin zogen sich viele Bürger zurück?",
+     "Welche Vereine waren verbreitet?",
+     "War das Biedermeier unpolitisch?",
+     "In welcher Zeit spielte das Biedermeier?"
+    ],
+    "steps": [
+     "Beschreibe Alltag und Kultur.",
+     "Erkläre den Zusammenhang mit der Politik.",
+     "Nenne Gegenbewegungen.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "Rückzug ins Private, Familie und Gemütlichkeit",
+     "ins Private",
+     "Turn- und Gesangvereine",
+     "nicht ganz, in Vereinen lebten politische Ideen",
+     "zwischen 1815 und 1848"
+    ]
+   }
+  }
+ }
+}
