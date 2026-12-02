@@ -12,6 +12,7 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - **Verificare (headless 360×800, pl și ro):** Răspuns complet → ‹ vișiniu stânga 50×50 în ambele limbi; Limbă conversație → ‹; Cont → neschimbat; harta (sintetic) ‹ stânga + ✕ dreapta. Gate local: model apelat 0 ori pentru anunț.
 - **Teste:** `tests_assistant_language_gate.mjs` extins (44 de limbi, cereri de schimbare, texte scurte, locuri); nou `tests_window_nav_20261202.mjs` (poarta APK + deploy). Poarta APK 104/104, deploy 81/81 + 45/45, wrangler dry-run OK.
 - **Merge/deploy:** PR #564 → deploy `46873861421` SUCCESS. Primul APK (run `46873870499`) oprit înainte de semnare: stratul nou schimba `aria-label` („← Revenire” → „Revenire”) și testul `tests_education_input_browser` nu mai găsea butonul → numele accesibil rămâne acum neatins (test adăugat).
+- PR #565 → deploy `46875210398` SUCCESS. **APK:** run `46875221749` SUCCESS (`d331bf2`, = `main`; prima încercare Gradle a eșuat fără eroare Java, reluarea a reușit), versionCode **501950**, UI **1.0.170**, aceeași cheie: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-46875221749/myPocketAI-signed-education-test.apk
 - **Limite:** detecția pentru propoziții de 1–2 cuvinte rămâne prudentă (fără verdict → fără anunț); ferestrele cu butoane fără antet (ex. confirmarea de ieșire) nu sunt atinse intenționat.
 
 ## 2026-12-02 — motorul de traducere pentru întreaga aplicație (toată Europa) + merge în main + APK 1.0.169
