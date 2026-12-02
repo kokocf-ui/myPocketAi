@@ -2,7 +2,7 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
-## 2026-12-02 — motorul de traducere pentru întreaga aplicație (toată Europa) + APK 1.0.168
+## 2026-12-02 — motorul de traducere pentru întreaga aplicație (toată Europa) + merge în main + APK 1.0.169
 
 - **Cerere:** „aplicația nu este pentru vreo țară sau alta, este pentru toată Europa, trebuie ca motorul de traducere să funcționeze pentru întreaga aplicație”.
 - **Ramură/bază:** `arena/436a0587-mypocketai`, de la `160f29f` (APK 1.0.167). Backend v209 neschimbat; fără merge în `main` încă.
@@ -14,6 +14,8 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - **Limite:** traducerile reale vin de la serviciul online (`/api/chat`, `education_translate`); offline se afișează textul sursă până la prima traducere, apoi din cache. Calitatea traducerii automate nu a fost verificată pe telefon.
 - **Merge în `main` (aprobat):** PR #560 (`215793e`). Deploy `46864331223`: backend OK, frontend oprit înainte de publicare de 2 probleme preexistente pe linie (din integrarea `a6fc11b`): (1) anii universitari adăugați pentru Istorie/Geografie (`higher-education-year-N`) înlocuiau anii 1–4 la Matematică pentru IT/PL/MD/FR/DE/GB-ENG → 23 de pachete universitare de matematică nu mai erau accesibile; corectat în `math_country_grade_areas.mjs` (Matematica păstrează anii 1–N), manifestul/pachetele regenerate (54 de pachete de științe aveau surse noi, restul doar `packVersion`); (2) `tests_quick_places_categories` aștepta vechea ordine Hărți, dar linia are „Transport public național” primul (cerut și de `tests_transit_bus_stops_browser`) → test aliniat. Local: pașii de verificare ai deploy-ului (81+44) OK, dry-run Wrangler + nume bundle OK, poarta APK 103/103.
 - PR #561 merge → deploy `46866130710` oprit la verificarea de proveniență: `gh api compare` întorcea patch-urile pachetelor (fișiere JSON mari pe o linie) → `ENOBUFS`. `scripts/check_latest_test_base.mjs` cere acum doar `{status,ahead_by,behind_by}` (+ `maxBuffer`); local: Provenance OK pe `main`.
+- PR #562 → deploy [`46866414933`](https://github.com/kokocf-ui/myPocketAi/actions/runs/46866414933) **SUCCESS** (frontend + backend live).
+- **APK final aliniat cu `main`:** UI **1.0.169**, versionCode **501949**, run `46866802567` SUCCESS din `882ffca`, aceeași cheie: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-46866802567/myPocketAI-signed-education-test.apk (înlocuiește 1.0.168 pentru testul pe telefon).
 
 ## 2026-12-02 — corecturi după testul pe telefon al 1.0.166 (✕/‹ centrate, cadre până la dock, butoanele „Creează imagini”) + APK 1.0.167
 
