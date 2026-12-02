@@ -73,7 +73,8 @@ function mathNationalRender(stage,host){
  const panel=document.createElement('div');panel.className='math-choice-panel math-national-panel';
  const where=String(educationCountrySelection?.label||pack.country);
  const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
- const yearLabel=/^uni-ba-[1-4]$/.test(pack.grade)?mathNationalLabel('Licență Matematică · anul '+roman[Number(pack.grade.slice(-1))],'Mathematics bachelor · Year '+pack.grade.slice(-1)):
+ const ownYear=pack.country!=='RO'&&Array.isArray(pack.labels)&&typeof pack.labels[0]==='string'?pack.labels[0].split(' · ').pop().trim():'';
+ const yearLabel=ownYear?ownYear:/^uni-ba-[1-4]$/.test(pack.grade)?mathNationalLabel('Licență Matematică · anul '+roman[Number(pack.grade.slice(-1))],'Mathematics bachelor · Year '+pack.grade.slice(-1)):
   /^\d+$/.test(pack.grade)?mathNationalLabel((pack.grade==='1'?'Clasa I':'Clasa a '+(roman[Number(pack.grade)]||pack.grade)+'-a')+(pack.stage==='medium'&&pack.country==='RO'?' · matematică-informatică':''),'Grade '+pack.grade):pack.grade;
  const add=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;panel.append(n);return n};
  if(stage==='national-lesson'){
