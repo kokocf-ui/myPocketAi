@@ -2,6 +2,17 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — anunțul de limbă în limba detectată + butoane unificate în toate ferestrele + UI 1.0.170
+
+- **Cerere (captură 11:16, UI în poloneză):** (1) mesajul asistentului când limba scrisă diferă de limba conversației trebuie să fie în limba identificată și să trimită la Setări pentru schimbare (modelul inventase „Nie mogę zmienić języka… skontaktuj się z zespołem wsparcia”); (2) butonul de sus „Powrót” din „Răspuns complet” era roșu — aceeași culoare vișinie și aceleași reguli ✕/‹ în toate ferestrele aplicației.
+- **Ramură/bază:** `arena/436a0587-mypocketai`, de la `635cc5b` (= `main` după PR #563, APK 1.0.169).
+- **Cauze:** (1) pentru limbile fără text fix, anunțul era tradus de model (`env.AI.run`), iar apoi traducătorul generic al răspunsurilor (`json()`, fr/de/it/es/pt/nl/ru/pl) îl rescria — de aici textul halucinat; (2) stratul de culoare vișinie recunoștea butoanele de revenire doar după cuvinte ro/en și câteva limbi („Powrót”, „Voltar”, „Terug”, „Вернуться”… rămâneau pe stilul roșu vechi).
+- **Remediu (1):** `assistant_language_gate.mjs` rescris: detecție și pentru texte scurte (alfabet + litere proprii + cuvinte frecvente, nume de locuri ignorate), text fix pentru toate cele 44 de limbi scris în limba DETECTATĂ, cu calea „Setări → Limba conversației” în limba interfeței (ex. UI pl + mesaj ro: „Mesajul tău este în română, dar limba conversației este poloneză. Deschide „Ustawienia → Język rozmowy” și alege română.”); cererile explicite „vorbește în română”/„mów po rumuńsku” primesc aceeași îndrumare. `backend.js`: fără model (determinist), `translation_status:'localized'` ca să nu mai fie retradus.
+- **Remediu (2):** `window_nav_ui.mjs` nou (încărcat ultimul): în orice fereastră neacoperită de Educație/Instrumente/Hărți-Hoteluri (Răspuns complet, panouri de alegere, harta traseului, foto, figuri, ghid vocal, alegerea limbii…), butonul de revenire/închidere din antet devine ‹ vișiniu la STÂNGA; dacă fereastra are și propriul ‹, închiderea devine ✕ vișiniu la DREAPTA; înălțimea originală păstrată, nume accesibil păstrat. `navigation_return_accent.mjs`: cuvintele de revenire în toate limbile interfeței + orice buton care începe cu „←”.
+- **Verificare (headless 360×800, pl și ro):** Răspuns complet → ‹ vișiniu stânga 50×50 în ambele limbi; Limbă conversație → ‹; Cont → neschimbat; harta (sintetic) ‹ stânga + ✕ dreapta. Gate local: model apelat 0 ori pentru anunț.
+- **Teste:** `tests_assistant_language_gate.mjs` extins (44 de limbi, cereri de schimbare, texte scurte, locuri); nou `tests_window_nav_20261202.mjs` (poarta APK + deploy). Poarta APK 104/104, deploy 81/81 + 45/45, wrangler dry-run OK.
+- **Limite:** detecția pentru propoziții de 1–2 cuvinte rămâne prudentă (fără verdict → fără anunț); ferestrele cu butoane fără antet (ex. confirmarea de ieșire) nu sunt atinse intenționat.
+
 ## 2026-12-02 — motorul de traducere pentru întreaga aplicație (toată Europa) + merge în main + APK 1.0.169
 
 - **Cerere:** „aplicația nu este pentru vreo țară sau alta, este pentru toată Europa, trebuie ca motorul de traducere să funcționeze pentru întreaga aplicație”.

@@ -197,11 +197,23 @@ export const NAV_RETURN_ACCENT_SCRIPT=String.raw`
 
  const fold=value=>String(value||'').replace(/^[\s←⟵‹«❮↩]+/u,'').trim()
   .normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ');
+ const BACK_WORDS=new RegExp('^(?:'+[
+  'inapoi','revenire','intoarcere','anterior','acasa','home','back','go back','previous','return','retour','revenir','precedent','accueil',
+  'zuruck','vorherige','startseite','indietro','precedente','torna','volver','atras','regresar','inicio','voltar','retroceder','terug','vorige',
+  'назад','вернуться','предыдущ\\p{L}*','главная','на главную','powrot','wstecz','poprzedni\\p{L}*','wroc','cofnij','strona g[lł]owna','vissza','elozo','kezdolap',
+  'geri','geri don','onceki','ana sayfa','повернутися','попередн\\p{L}*','головна','обратно','предишн\\p{L}*','начало','nazad','natrag','prethodn\\p{L}*','nazaj','prejsnj\\p{L}*',
+  'zpet','predchozi','spat','predchadzajuc\\p{L}*','πισω','επιστροφη','προηγουμεν\\p{L}*','αρχικη','tillbaka','foregaende','tilbake','tilbage','forrige',
+  'takaisin','edellinen','tagasi','eelmine','atpakal','ieprieksej\\p{L}*','atgal','ankstesn\\p{L}*','siar','ar ais','lura','kthehu','mbrapa','prapa',
+  'enrere','tornar','atzera','itzuli','aurrekoa','yn ol','zereck','вярнуцца','назад','հետ','վերադառնալ','უკან','დაბრუნება','til baka','fyrri'
+ ].join('|')+')(?:$|\\s+(?:la|to|catre|spre|au|aux|a|al|alla|ai|in|din|do|zu|zur|zum|naar|na|к|ко|в|на|до|til|till|aan|ao|aos|à|alle|te|ke|v|vo|u|s|σε|στο|στη|στις|en|sur|nach|op|di|da|del|de|ad|ar|az|ya|ve|atpakal|uz|i|on|og|och|ja|mot|tagasi|takaisin)(?=\\s|$))','u');
  const matches=button=>{
   if(button.closest?.('.bottom-nav')||button.matches?.('[data-nav]'))return false;
   if(button.id==='moduleLayerBack'||button.hasAttribute?.('data-back'))return true;
   const label=fold(button.getAttribute?.('aria-label')||button.textContent||button.title||'');
   if(/^(?:acasa|inapoi|anterior|revenire|home|back|previous|return|retour|zuruck|indietro|volver|atras|wstecz|vissza|geri|назад)(?:$|\s+(?:la|to|catre|spre|aux?|al|in|din)\b)/u.test(label))return true;
+  // 2026-12-02: the same words in every interface language (the Polish "Powrót" stayed red).
+  if(BACK_WORDS.test(label))return true;
+  if(/^\s*(?:←|⟵|‹|«|❮)\s*\p{L}/u.test(String(button.textContent||'')))return true;
   // Icon-only back controls: never infer from a rotation/zoom arrow.
   const glyph=String(button.textContent||'').trim();
   return /^(?:❮|‹|⟵|←)$/.test(glyph)&&
