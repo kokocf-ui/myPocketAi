@@ -20,17 +20,19 @@ const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'math',stora
 assert.equal(urls[0],'/education/math/authored/catalog.json');
 const allowedBy={RO:{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  // Germany (Hessen KC Primarstufe / Sek I Gymnasium G9 / KCGO), written in German.
- DE:{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
+ DE:{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ // France (BO cycles 2/3/4, lycée 2nde/1re spé/Terminale spé, Licence Sorbonne), written in French.
+ FR:{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
 let lessons=0;
 for(const entry of loaded.years){
  const allowed=allowedBy[entry.country];
  assert.ok(allowed,'national Math pack country: '+entry.country);
  assert.ok(allowed[entry.stage]?.includes(entry.grade),entry.country+' Math pack year: '+entry.stage+' '+entry.grade);
- const lang=entry.country==='RO'?'ro':'de';
+ const lang=entry.country==='RO'?'ro':entry.country==='FR'?'fr':'de';
  const pack=await literatureLoadNationalYear(entry,lang,{subject:'math',storage:null,fetcher});
  assert.ok(urls.at(-1).startsWith('/education/math/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(entry.country==='RO'?30:24),'lessons per year: '+entry.grade);
- assert.match(pack.labels[0],entry.country==='RO'?/Matematic/:/Mathematik/);
+ assert.match(pack.labels[0],entry.country==='RO'?/Matematic/:entry.country==='FR'?/Mathématiques/:/Mathematik/);
  for(const key of Object.keys(pack.chapters)){
   const row=pack.chapters[key][lang];lessons++;
   if(entry.country==='RO')assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);

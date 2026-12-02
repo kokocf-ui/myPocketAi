@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "cef0611975ae48257f7f643dc72616a139e15f25e503f0bff2bab37c261438af",
+ "source": "https://exed.alliance.sorbonne-universite.fr/nos-formations/licence-de-mathematiques-parcours-mono-disciplinaire/",
+ "sourceTitle": "Sorbonne Université, Licence de mathématiques, parcours mono-disciplinaire, troisième année : topologie et calcul différentiel, intégration de Lebesgue et probabilités, analyse complexe, algèbre (groupes, anneaux, corps), analyse hilbertienne",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · Licence L3",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Topologie et calcul différentiel",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l01",
+    "eu-year-fr-advanced-uni-ba-3-l02",
+    "eu-year-fr-advanced-uni-ba-3-l03",
+    "eu-year-fr-advanced-uni-ba-3-l04",
+    "eu-year-fr-advanced-uni-ba-3-l05",
+    "eu-year-fr-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Intégration et probabilités",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l07",
+    "eu-year-fr-advanced-uni-ba-3-l08",
+    "eu-year-fr-advanced-uni-ba-3-l09",
+    "eu-year-fr-advanced-uni-ba-3-l10",
+    "eu-year-fr-advanced-uni-ba-3-l11",
+    "eu-year-fr-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Analyse complexe et hilbertienne",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l13",
+    "eu-year-fr-advanced-uni-ba-3-l14",
+    "eu-year-fr-advanced-uni-ba-3-l15",
+    "eu-year-fr-advanced-uni-ba-3-l16",
+    "eu-year-fr-advanced-uni-ba-3-l17",
+    "eu-year-fr-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Algèbre",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l19",
+    "eu-year-fr-advanced-uni-ba-3-l20",
+    "eu-year-fr-advanced-uni-ba-3-l21",
+    "eu-year-fr-advanced-uni-ba-3-l22",
+    "eu-year-fr-advanced-uni-ba-3-l23",
+    "eu-year-fr-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-3-l01": {
+   "fr": {
+    "title": "Espaces métriques",
+    "theory": "Un espace métrique (E, d) est un ensemble muni d’une distance. On y définit ouverts, fermés, adhérence, suites convergentes et continuité. Une application est continue si l’image réciproque de tout ouvert est un ouvert.",
+    "sample": "Dans un espace métrique, une suite convergente a une limite unique.",
+    "worked": "Si uₙ → ℓ et uₙ → ℓ′, alors d(ℓ, ℓ′) ≤ d(ℓ, uₙ) + d(uₙ, ℓ′), qui tend vers 0. Donc d(ℓ, ℓ′) = 0 et ℓ = ℓ′.",
+    "exercises": [
+     "Montre que la distance discrète est une distance.",
+     "Caractérise les fermés par les suites.",
+     "Montre qu’une application lipschitzienne est continue.",
+     "Décris les boules de ℝ² pour la distance ‖·‖∞.",
+     "Montre qu’une intersection quelconque de fermés est fermée."
+    ],
+    "test": [
+     "Inégalité triangulaire ?",
+     "Une réunion quelconque d’ouverts est-elle ouverte ?",
+     "Dans la distance discrète, toute partie est ?",
+     "Lipschitzienne implique ?",
+     "Une intersection infinie d’ouverts est-elle toujours ouverte ?"
+    ],
+    "steps": [
+     "Rappelle les définitions.",
+     "Utilise l’inégalité triangulaire.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "d(x, z) ≤ d(x, y) + d(y, z)",
+     "oui",
+     "ouverte et fermée",
+     "continue",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l02": {
+   "fr": {
+    "title": "Complétude et théorème du point fixe",
+    "theory": "Un espace métrique est complet si toute suite de Cauchy converge. ℝⁿ et les espaces de fonctions continues sur un segment munis de la norme uniforme sont complets. Théorème de Picard : une contraction d’un espace complet a un unique point fixe.",
+    "sample": "L’application x ↦ cos x a un unique point fixe sur [0 ; 1].",
+    "worked": "cos envoie [0 ; 1] dans lui-même et |cos′| = |sin| ≤ sin 1 < 1 : c’est une contraction de l’espace complet [0 ; 1], donc un unique point fixe.",
+    "exercises": [
+     "Montre que ℚ n’est pas complet.",
+     "Montre que C([0 ; 1]) avec ‖·‖∞ est complet.",
+     "Applique le théorème de Picard à une équation intégrale.",
+     "Démontre l’unicité du point fixe d’une contraction.",
+     "Démontre Cauchy-Lipschitz par le point fixe."
+    ],
+    "test": [
+     "Une suite de Cauchy de ℝ converge-t-elle ?",
+     "ℚ est-il complet ?",
+     "Une contraction a un rapport ?",
+     "Un fermé d’un complet est-il complet ?",
+     "Banach = espace vectoriel normé ?"
+    ],
+    "steps": [
+     "Vérifie la complétude.",
+     "Montre que l’application est contractante.",
+     "Applique le théorème."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "k < 1",
+     "oui",
+     "complet"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l03": {
+   "fr": {
+    "title": "Compacité et connexité",
+    "theory": "Un espace métrique est compact si toute suite admet une sous-suite convergente (Bolzano-Weierstrass) ; une fonction continue sur un compact est uniformément continue (Heine). Un espace est connexe s’il ne se décompose pas en deux ouverts disjoints non vides ; les connexes de ℝ sont les intervalles.",
+    "sample": "L’image d’un connexe par une application continue est connexe.",
+    "worked": "Si f(E) = U ∪ V avec U, V ouverts disjoints non vides, alors E = f⁻¹(U) ∪ f⁻¹(V) serait une partition de E en ouverts disjoints non vides : contradiction.",
+    "exercises": [
+     "Démontre le théorème de Heine.",
+     "Montre que le cercle unité est compact et connexe.",
+     "Montre que ℝ et ℝ² ne sont pas homéomorphes.",
+     "Montre que GLₙ(ℝ) n’est pas connexe.",
+     "Montre qu’un connexe par arcs est connexe."
+    ],
+    "test": [
+     "Connexes de ℝ ?",
+     "Image d’un compact par une application continue ?",
+     "Heine : continue sur compact implique ?",
+     "[0 ; 1] ∪ [2 ; 3] est-il connexe ?",
+     "Compact implique fermé ?"
+    ],
+    "steps": [
+     "Rappelle la définition.",
+     "Utilise la caractérisation séquentielle ou par recouvrement.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "les intervalles",
+     "compacte",
+     "uniformément continue",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l04": {
+   "fr": {
+    "title": "Différentiabilité dans les espaces normés",
+    "theory": "f : U ⊂ E → F est différentiable en a s’il existe une application linéaire continue df(a) telle que f(a + h) = f(a) + df(a)(h) + o(‖h‖). On utilise la règle de la chaîne, l’inégalité des accroissements finis et les différentielles d’ordre supérieur (théorème de Schwarz).",
+    "sample": "La différentielle de l’application M ↦ M² sur les matrices est H ↦ MH + HM.",
+    "worked": "(M + H)² = M² + MH + HM + H². Le terme H² est un o(‖H‖), donc df(M)(H) = MH + HM.",
+    "exercises": [
+     "Calcule la différentielle de M ↦ ᵗMM.",
+     "Calcule la différentielle du déterminant en I.",
+     "Applique l’inégalité des accroissements finis sur un convexe.",
+     "Vérifie le théorème de Schwarz sur un exemple.",
+     "Calcule la différentielle de l’inversion M ↦ M⁻¹ en I."
+    ],
+    "test": [
+     "Différentielle d’une application linéaire ?",
+     "d(det)(I)(H) ?",
+     "Schwarz : dérivées croisées ?",
+     "Différentiable implique continue ?",
+     "Différentielle de M ↦ M⁻¹ en I ?"
+    ],
+    "steps": [
+     "D’abord : Développe f(a + h).",
+     "Isole la partie linéaire.",
+     "Pour finir : Contrôle le reste."
+    ],
+    "answers": [
+     "elle-même",
+     "tr H",
+     "égales si C²",
+     "oui",
+     "H ↦ −H"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l05": {
+   "fr": {
+    "title": "Inversion locale et fonctions implicites",
+    "theory": "Théorème d’inversion locale : si f est C¹ et df(a) est inversible, f est un C¹-difféomorphisme au voisinage de a. Théorème des fonctions implicites : si F(a, b) = 0 et ∂F/∂y(a, b) est inversible, alors localement F(x, y) = 0 équivaut à y = φ(x) avec φ de classe C¹.",
+    "sample": "Près de (0 ; 1), l’équation x² + y² = 1 définit y comme fonction de x.",
+    "worked": "∂F/∂y = 2y vaut 2 ≠ 0 en (0 ; 1). Par le théorème des fonctions implicites, y = φ(x) = √(1 − x²) localement, avec φ′(x) = −x/y.",
+    "exercises": [
+     "Montre que (x ; y) ↦ (eˣ cos y ; eˣ sin y) est un difféomorphisme local.",
+     "Étudie la courbe x³ + y³ − 3xy = 0 près d’un point.",
+     "Calcule φ′ pour une fonction implicite.",
+     "Applique l’inversion locale aux coordonnées polaires.",
+     "Étudie les extremums liés par la méthode de Lagrange."
+    ],
+    "test": [
+     "Hypothèse de l’inversion locale ?",
+     "∂F/∂y pour x² + y² − 1 ?",
+     "φ′(x) pour le cercle ?",
+     "Un difféomorphisme local est-il global ?",
+     "Lagrange : ∇f colinéaire à ?"
+    ],
+    "steps": [
+     "Vérifie la régularité.",
+     "Vérifie l’inversibilité de la différentielle.",
+     "Applique le théorème et calcule la dérivée."
+    ],
+    "answers": [
+     "df(a) inversible",
+     "2y",
+     "−x/y",
+     "pas forcément",
+     "∇g"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l06": {
+   "fr": {
+    "title": "Sous-variétés et extremums liés",
+    "theory": "Une sous-variété de ℝⁿ se décrit localement par des équations à différentielles indépendantes. L’espace tangent est le noyau de la différentielle des équations. Aux extremums de f sur une sous-variété, ∇f est orthogonal à l’espace tangent.",
+    "sample": "Le maximum de x + y sur le cercle unité vaut √2.",
+    "worked": "Par Lagrange, (1 ; 1) = λ(2x ; 2y), donc x = y = ±1/√2. Le maximum vaut 2/√2 = √2.",
+    "exercises": [
+     "Trouve l’espace tangent à la sphère en un point.",
+     "Maximise xyz sous x + y + z = 1.",
+     "Montre que SLₙ(ℝ) est une sous-variété.",
+     "Trouve le minimum de x² + y² sur une droite.",
+     "Étudie les extremums d’une forme quadratique sur la sphère."
+    ],
+    "test": [
+     "Espace tangent à la sphère en p ?",
+     "Maximum de x + y sur le cercle unité ?",
+     "Dimension de la sphère de ℝ³ ?",
+     "Extremum d’une forme quadratique sur la sphère ?",
+     "Condition de Lagrange avec une contrainte ?"
+    ],
+    "steps": [
+     "Décris la sous-variété par des équations.",
+     "Écris la condition de Lagrange.",
+     "Résous et compare les valeurs."
+    ],
+    "answers": [
+     "l’orthogonal de p",
+     "√2",
+     "2",
+     "une valeur propre",
+     "∇f = λ∇g"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l07": {
+   "fr": {
+    "title": "Tribus et mesures",
+    "theory": "Une tribu sur Ω est une famille de parties stable par complémentaire et réunion dénombrable. Une mesure est une application σ-additive sur une tribu. La mesure de Lebesgue sur ℝ prolonge la longueur des intervalles ; les ensembles dénombrables y sont de mesure nulle.",
+    "sample": "L’ensemble ℚ est de mesure de Lebesgue nulle.",
+    "worked": "ℚ est dénombrable : ℚ = {q₁, q₂, …}. Par σ-additivité, λ(ℚ) = Σ λ({qₙ}) = Σ 0 = 0.",
+    "exercises": [
+     "Montre que la tribu engendrée par les intervalles contient les ouverts.",
+     "Montre la continuité monotone d’une mesure.",
+     "Calcule la mesure de l’ensemble de Cantor.",
+     "Construis une mesure de comptage.",
+     "Montre qu’une réunion dénombrable d’ensembles négligeables est négligeable."
+    ],
+    "test": [
+     "λ([a ; b]) ?",
+     "Que vaut λ(ℚ) ?",
+     "Une tribu est stable par réunion ?",
+     "Mesure de Cantor ?",
+     "Mesure de comptage d’un ensemble fini ?"
+    ],
+    "steps": [
+     "Vérifie les axiomes.",
+     "Utilise la σ-additivité.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "b − a",
+     "0",
+     "dénombrable",
+     "0",
+     "son cardinal"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l08": {
+   "fr": {
+    "title": "Intégrale de Lebesgue et théorèmes de convergence",
+    "theory": "L’intégrale de Lebesgue se définit pour les fonctions mesurables positives puis intégrables. Théorèmes clés : convergence monotone (Beppo Levi), lemme de Fatou, convergence dominée. Ils permettent d’intervertir limite et intégrale.",
+    "sample": "Pour fₙ(x) = xⁿ sur [0 ; 1], l’intégrale de fₙ tend vers 0.",
+    "worked": "fₙ(x) = xⁿ tend vers 0 presque partout sur [0 ; 1] et |fₙ| ≤ 1 intégrable. Par convergence dominée, l’intégrale tend vers 0.",
+    "exercises": [
+     "Calcule la limite de l’intégrale de 0 à +∞ de e^(−x)/(1 + x/n).",
+     "Applique Beppo Levi à une série de fonctions positives.",
+     "Montre un exemple où l’interversion échoue sans domination.",
+     "Applique le lemme de Fatou.",
+     "Montre la continuité d’une intégrale à paramètre par convergence dominée."
+    ],
+    "test": [
+     "Hypothèse de la convergence monotone ?",
+     "Hypothèse de la convergence dominée ?",
+     "Fatou : intégrale de lim inf ≤ ?",
+     "Presque partout signifie ?",
+     "L’intégrale de Lebesgue étend-elle celle de Riemann ?"
+    ],
+    "steps": [
+     "Étudie la convergence simple.",
+     "Trouve une domination intégrable.",
+     "Applique le théorème."
+    ],
+    "answers": [
+     "suite croissante de fonctions positives",
+     "domination par une fonction intégrable",
+     "lim inf des intégrales",
+     "sauf sur un ensemble de mesure nulle",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l09": {
+   "fr": {
+    "title": "Fubini et changement de variables",
+    "theory": "Le théorème de Fubini-Tonelli permet d’intégrer successivement une fonction positive mesurable sur un produit ; Fubini-Lebesgue fait de même pour une fonction intégrable. Le changement de variables fait intervenir la valeur absolue du jacobien d’un difféomorphisme.",
+    "sample": "L’intégrale de Gauss sur ℝ vaut √π.",
+    "worked": "Par Tonelli et les coordonnées polaires, le carré de l’intégrale vaut l’intégrale sur ℝ² de e^(−(x² + y²)), soit 2π × 1/2 = π.",
+    "exercises": [
+     "Calcule l’intégrale de e^(−x²) sur ℝ.",
+     "Calcule le volume de la boule unité de ℝ³.",
+     "Vérifie l’hypothèse d’intégrabilité avant Fubini.",
+     "Montre un contre-exemple à Fubini sans intégrabilité.",
+     "Calcule la loi de la somme de deux variables à densité."
+    ],
+    "test": [
+     "Tonelli exige ?",
+     "Jacobien des coordonnées sphériques ?",
+     "Volume de la boule unité de ℝ³ ?",
+     "Intégrale de Gauss ?",
+     "Fubini-Lebesgue exige ?"
+    ],
+    "steps": [
+     "Vérifie positivité ou intégrabilité.",
+     "Choisis l’ordre ou le changement de variables.",
+     "Pour finir : Calcule."
+    ],
+    "answers": [
+     "la positivité et la mesurabilité",
+     "r² sin φ",
+     "4π/3",
+     "√π",
+     "l’intégrabilité"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l10": {
+   "fr": {
+    "title": "Espaces Lᵖ",
+    "theory": "Lᵖ est l’espace des fonctions dont la puissance p-ième de la valeur absolue est intégrable, modulo l’égalité presque partout. Inégalités de Hölder et de Minkowski ; Lᵖ est complet (Riesz-Fischer). L² est un espace de Hilbert.",
+    "sample": "Sur [0 ; 1], L² est inclus dans L¹.",
+    "worked": "Par Cauchy-Schwarz, l’intégrale de |f| = intégrale de |f| × 1 ≤ ‖f‖₂ × ‖1‖₂ = ‖f‖₂, car la mesure de [0 ; 1] vaut 1.",
+    "exercises": [
+     "Démontre l’inégalité de Hölder.",
+     "Montre que L¹ ⊄ L² sur [0 ; 1] avec un exemple.",
+     "Montre que L² ⊄ L¹ sur ℝ.",
+     "Démontre l’inégalité de Minkowski.",
+     "Montre que les fonctions continues à support compact sont denses dans L¹."
+    ],
+    "test": [
+     "Exposants conjugués de Hölder : 1/p + 1/q = ?",
+     "L² est-il un espace de Hilbert ?",
+     "x^(−1/2) est-elle dans L¹([0 ; 1]) ?",
+     "x^(−1/2) est-elle dans L²([0 ; 1]) ?",
+     "Lᵖ est-il complet ?"
+    ],
+    "steps": [
+     "Rappelle les inégalités.",
+     "Applique-les au cas étudié.",
+     "Conclus sur l’appartenance ou l’inclusion."
+    ],
+    "answers": [
+     "1",
+     "oui",
+     "oui",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l11": {
+   "fr": {
+    "title": "Probabilités : variables à densité",
+    "theory": "Une variable aléatoire réelle a une fonction de répartition F(x) = P(X ≤ x). Si elle a une densité f, P(a ≤ X ≤ b) est l’intégrale de f sur [a ; b]. Lois usuelles : uniforme, exponentielle, normale. L’espérance se calcule par le théorème de transfert.",
+    "sample": "Si X suit une loi exponentielle de paramètre λ, alors E(X) = 1/λ.",
+    "worked": "E(X) = intégrale de 0 à +∞ de x λ e^(−λx) dx. Par intégration par parties, on obtient 1/λ.",
+    "exercises": [
+     "Calcule la variance d’une loi exponentielle.",
+     "Montre que la loi exponentielle est sans mémoire.",
+     "Calcule la loi de aX + b pour X normale.",
+     "Calcule la densité de X² pour X uniforme sur [0 ; 1].",
+     "Calcule E(e^(tX)) pour X normale centrée réduite."
+    ],
+    "test": [
+     "E(X) pour une loi uniforme sur [0 ; 1] ?",
+     "Densité de la loi normale centrée réduite ?",
+     "V(X) pour une exponentielle de paramètre λ ?",
+     "F est-elle croissante ?",
+     "Limite de F en +∞ ?"
+    ],
+    "steps": [
+     "D’abord : Identifie la loi.",
+     "Ensuite : Écris l’intégrale.",
+     "Calcule avec le théorème de transfert."
+    ],
+    "answers": [
+     "1/2",
+     "e^(−x²/2)/√(2π)",
+     "1/λ²",
+     "oui",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l12": {
+   "fr": {
+    "title": "Théorèmes limites",
+    "theory": "Loi forte des grands nombres : pour des variables i.i.d. intégrables, la moyenne empirique converge presque sûrement vers l’espérance. Théorème central limite : √n(X̄ₙ − μ)/σ converge en loi vers la loi normale centrée réduite.",
+    "sample": "Pour n lancers de pièce, la proportion de piles est proche de 1/2 avec une erreur d’ordre 1/√n.",
+    "worked": "Le TCL donne √n(X̄ₙ − 1/2)/(1/2) proche d’une loi normale. L’écart typique de X̄ₙ à 1/2 est donc environ 1/(2√n).",
+    "exercises": [
+     "Construis un intervalle de confiance asymptotique pour une proportion.",
+     "Démontre la loi faible des grands nombres par Bienaymé-Tchebychev.",
+     "Applique le TCL à une somme de variables de Poisson.",
+     "Simule le TCL numériquement.",
+     "Compare convergence presque sûre, en probabilité et en loi."
+    ],
+    "test": [
+     "Convergence de la loi forte ?",
+     "Convergence du TCL ?",
+     "Ordre de l’erreur dans le TCL ?",
+     "Hypothèse sur les variables ?",
+     "Loi limite du TCL ?"
+    ],
+    "steps": [
+     "Vérifie les hypothèses i.i.d.",
+     "Ensuite : Normalise la somme.",
+     "Applique le théorème limite."
+    ],
+    "answers": [
+     "presque sûre",
+     "en loi",
+     "1/√n",
+     "indépendantes et de même loi",
+     "normale centrée réduite"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l13": {
+   "fr": {
+    "title": "Fonctions holomorphes",
+    "theory": "Une fonction f d’un ouvert de ℂ dans ℂ est holomorphe si elle est dérivable au sens complexe. Cela équivaut aux équations de Cauchy-Riemann : ∂P/∂x = ∂Q/∂y et ∂P/∂y = −∂Q/∂x pour f = P + iQ. Les séries entières sont holomorphes sur leur disque de convergence.",
+    "sample": "La fonction z ↦ z̄ n’est holomorphe nulle part.",
+    "worked": "Avec P = x et Q = −y, ∂P/∂x = 1 et ∂Q/∂y = −1 : les équations de Cauchy-Riemann ne sont jamais vérifiées.",
+    "exercises": [
+     "Vérifie Cauchy-Riemann pour z ↦ z².",
+     "Montre que exp est holomorphe sur ℂ.",
+     "Trouve une fonction holomorphe de partie réelle x² − y².",
+     "Montre que la partie réelle d’une fonction holomorphe est harmonique.",
+     "Étudie z ↦ |z|²."
+    ],
+    "test": [
+     "z ↦ z² est-elle holomorphe ?",
+     "z ↦ z̄ est-elle holomorphe ?",
+     "Partie réelle de z² ?",
+     "Une série entière est-elle holomorphe sur son disque ?",
+     "Laplacien d’une partie réelle holomorphe ?"
+    ],
+    "steps": [
+     "D’abord : Écris f = P + iQ.",
+     "Vérifie Cauchy-Riemann.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "x² − y²",
+     "oui",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l14": {
+   "fr": {
+    "title": "Théorème de Cauchy et formule intégrale",
+    "theory": "Pour f holomorphe sur un ouvert étoilé, l’intégrale de f sur tout lacet fermé est nulle. La formule intégrale de Cauchy exprime f(a) comme intégrale sur un cercle autour de a de f(z)/(z − a), divisée par 2iπ. Conséquence : une fonction holomorphe est analytique.",
+    "sample": "L’intégrale de 1/z sur le cercle unité vaut 2iπ.",
+    "worked": "On paramètre z = e^(it), dz = i e^(it) dt. L’intégrale devient l’intégrale de 0 à 2π de i dt = 2iπ.",
+    "exercises": [
+     "Calcule l’intégrale de z² sur le cercle unité.",
+     "Calcule l’intégrale de e^z/z sur le cercle unité.",
+     "Démontre le théorème de Liouville.",
+     "Déduis le théorème de d’Alembert-Gauss de Liouville.",
+     "Montre le principe du maximum sur un exemple."
+    ],
+    "test": [
+     "Intégrale de 1/z sur le cercle unité ?",
+     "Intégrale de z sur le cercle unité ?",
+     "Liouville : holomorphe bornée sur ℂ implique ?",
+     "Une fonction holomorphe est-elle C∞ ?",
+     "Formule de Cauchy : f(a) = ?"
+    ],
+    "steps": [
+     "Vérifie l’holomorphie sur le domaine.",
+     "Paramètre le chemin ou applique la formule.",
+     "Pour finir : Calcule."
+    ],
+    "answers": [
+     "2iπ",
+     "0",
+     "constante",
+     "oui",
+     "(1/2iπ) × intégrale de f(z)/(z − a)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l15": {
+   "fr": {
+    "title": "Théorème des résidus",
+    "theory": "Pour f holomorphe sauf en des pôles isolés, l’intégrale sur un lacet vaut 2iπ fois la somme des résidus des pôles entourés. Le résidu en un pôle simple a vaut la limite de (z − a)f(z). On calcule ainsi des intégrales réelles.",
+    "sample": "L’intégrale de −∞ à +∞ de dx/(1 + x²) vaut π.",
+    "worked": "On intègre 1/(1 + z²) sur un demi-cercle supérieur. Le seul pôle entouré est i, de résidu 1/(2i). L’intégrale vaut 2iπ × 1/(2i) = π.",
+    "exercises": [
+     "Calcule l’intégrale réelle de dx/(1 + x⁴).",
+     "Calcule le résidu de e^z/z² en 0.",
+     "Calcule l’intégrale de 0 à 2π de dθ/(2 + cos θ).",
+     "Calcule l’intégrale de cos x/(1 + x²) sur ℝ.",
+     "Justifie la nullité de l’intégrale sur le grand arc."
+    ],
+    "test": [
+     "Résidu de 1/z en 0 ?",
+     "Résidu de 1/(z − 2) en 2 ?",
+     "Pôles de 1/(1 + z²) ?",
+     "Résidu de 1/(1 + z²) en i ?",
+     "Intégrale de 1/(1 + x²) sur ℝ ?"
+    ],
+    "steps": [
+     "Repère les pôles entourés.",
+     "Calcule les résidus.",
+     "Applique le théorème et passe à la limite."
+    ],
+    "answers": [
+     "1",
+     "1",
+     "i et −i",
+     "1/(2i)",
+     "π"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l16": {
+   "fr": {
+    "title": "Espaces de Hilbert",
+    "theory": "Un espace de Hilbert est un espace préhilbertien complet. Le théorème de projection sur un convexe fermé, le théorème de représentation de Riesz et les bases hilbertiennes (égalité de Parseval) en sont les résultats fondamentaux.",
+    "sample": "Dans L²(0 ; 2π), les fonctions eₙ(t) = e^(int)/√(2π) forment une base hilbertienne.",
+    "worked": "Elles sont orthonormées pour le produit scalaire de L², et leur famille est totale : toute fonction de L² est limite de ses sommes de Fourier.",
+    "exercises": [
+     "Démontre le théorème de projection sur un sous-espace fermé.",
+     "Applique le théorème de Riesz à une forme linéaire continue.",
+     "Démontre l’inégalité de Bessel.",
+     "Utilise Parseval pour calculer Σ 1/n⁴.",
+     "Montre que ℓ² est un espace de Hilbert."
+    ],
+    "test": [
+     "Hilbert = préhilbertien et ?",
+     "Bessel : Σ |⟨x, eₙ⟩|² ≤ ?",
+     "Parseval : égalité dans quel cas ?",
+     "Riesz : toute forme linéaire continue s’écrit ?",
+     "Σ 1/n⁴ = ?"
+    ],
+    "steps": [
+     "Rappelle la structure hilbertienne.",
+     "Applique le théorème adapté.",
+     "Pour finir : Calcule ou conclus."
+    ],
+    "answers": [
+     "complet",
+     "‖x‖²",
+     "base hilbertienne",
+     "x ↦ ⟨x, a⟩",
+     "π⁴/90"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l17": {
+   "fr": {
+    "title": "Transformée de Fourier",
+    "theory": "Pour f intégrable sur ℝ, la transformée de Fourier est f̂(ξ) = intégrale de f(x) e^(−ixξ) dx. Elle transforme la dérivation en multiplication et la convolution en produit. La gaussienne est, à constante près, sa propre transformée.",
+    "sample": "La transformée de Fourier de e^(−x²/2) est √(2π) e^(−ξ²/2).",
+    "worked": "On montre que f̂ vérifie une équation différentielle f̂′ = −ξ f̂ par dérivation sous l’intégrale, avec f̂(0) = √(2π).",
+    "exercises": [
+     "Calcule la transformée de Fourier de la fonction indicatrice de [−1 ; 1].",
+     "Montre le lemme de Riemann-Lebesgue sur un exemple.",
+     "Calcule la transformée d’une convolution.",
+     "Résous l’équation de la chaleur par Fourier.",
+     "Énonce la formule d’inversion."
+    ],
+    "test": [
+     "Transformée d’une dérivée ?",
+     "Transformée d’une convolution ?",
+     "Riemann-Lebesgue : f̂ tend vers ?",
+     "Transformée de la gaussienne ?",
+     "f̂(0) = ?"
+    ],
+    "steps": [
+     "Écris l’intégrale de définition.",
+     "Utilise les propriétés.",
+     "Pour finir : Calcule."
+    ],
+    "answers": [
+     "iξ f̂",
+     "produit des transformées",
+     "0 à l’infini",
+     "une gaussienne",
+     "intégrale de f"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l18": {
+   "fr": {
+    "title": "Équations aux dérivées partielles (introduction)",
+    "theory": "Les EDP classiques sont l’équation de la chaleur ∂ₜu = ∂ₓₓu, l’équation des ondes ∂ₜₜu = c²∂ₓₓu et l’équation de Laplace Δu = 0. On les résout par séparation des variables, séries de Fourier ou transformée de Fourier.",
+    "sample": "La fonction u(x, t) = e^(−t) sin x est solution de l’équation de la chaleur.",
+    "worked": "∂ₜu = −e^(−t) sin x et ∂ₓₓu = −e^(−t) sin x. Les deux sont égales.",
+    "exercises": [
+     "Résous l’équation de la chaleur sur [0 ; π] avec conditions de Dirichlet.",
+     "Vérifie la formule de d’Alembert pour l’équation des ondes.",
+     "Montre le principe du maximum pour Laplace sur un exemple.",
+     "Sépare les variables dans l’équation des ondes.",
+     "Résous la chaleur sur ℝ par Fourier."
+    ],
+    "test": [
+     "∂ₜu pour e^(−t) sin x ?",
+     "Équation de Laplace ?",
+     "Solution générale de d’Alembert ?",
+     "Méthode de séparation : u = ?",
+     "La chaleur régularise-t-elle ?"
+    ],
+    "steps": [
+     "Identifie le type d’EDP.",
+     "Ensuite : Choisis la méthode.",
+     "Vérifie la solution."
+    ],
+    "answers": [
+     "−e^(−t) sin x",
+     "Δu = 0",
+     "F(x − ct) + G(x + ct)",
+     "X(x)T(t)",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l19": {
+   "fr": {
+    "title": "Actions de groupes",
+    "theory": "Un groupe G agit sur un ensemble X si chaque g définit une permutation compatible avec la loi. Orbites et stabilisateurs vérifient |orbite(x)| = |G|/|Stab(x)|. La formule de Burnside compte les orbites.",
+    "sample": "Le nombre de colliers de 4 perles bicolores, à rotation près, vaut 6.",
+    "worked": "Burnside avec le groupe cyclique d’ordre 4 : (2⁴ + 2 + 2² + 2)/4 = 24/4 = 6.",
+    "exercises": [
+     "Compte les coloriages d’un carré à rotation près avec 3 couleurs.",
+     "Démontre la formule orbite-stabilisateur.",
+     "Étudie l’action de conjugaison de 𝔖₃ sur lui-même.",
+     "Montre qu’un p-groupe a un centre non trivial.",
+     "Applique la formule des classes."
+    ],
+    "test": [
+     "|orbite| × |stabilisateur| = ?",
+     "Nombre de colliers bicolores de 4 perles ?",
+     "Orbite d’un point fixe ?",
+     "Classes de conjugaison de 𝔖₃ ?",
+     "Burnside compte quoi ?"
+    ],
+    "steps": [
+     "D’abord : Décris l’action.",
+     "Calcule orbites ou points fixes.",
+     "Applique la formule."
+    ],
+    "answers": [
+     "|G|",
+     "6",
+     "réduite à ce point",
+     "3",
+     "les orbites"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l20": {
+   "fr": {
+    "title": "Théorèmes de Sylow",
+    "theory": "Pour un groupe fini d’ordre pᵃm avec p premier ne divisant pas m, il existe des sous-groupes d’ordre pᵃ (p-Sylow), tous conjugués, et leur nombre nₚ divise m et vérifie nₚ ≡ 1 modulo p.",
+    "sample": "Tout groupe d’ordre 15 est cyclique.",
+    "worked": "n₃ divise 5 et n₃ ≡ 1 (mod 3), donc n₃ = 1 ; n₅ divise 3 et n₅ ≡ 1 (mod 5), donc n₅ = 1. Les deux Sylow sont distingués, le groupe est ℤ/3ℤ × ℤ/5ℤ ≅ ℤ/15ℤ.",
+    "exercises": [
+     "Montre qu’un groupe d’ordre 21 n’est pas simple.",
+     "Détermine les 2-Sylow de 𝔖₃.",
+     "Montre qu’un groupe d’ordre p² est abélien.",
+     "Classifie les groupes d’ordre 6.",
+     "Montre qu’un groupe d’ordre 12 a un Sylow distingué."
+    ],
+    "test": [
+     "nₚ ≡ ? modulo p",
+     "nₚ divise ?",
+     "Un p-Sylow unique est ?",
+     "Nombre de 3-Sylow de 𝔖₃ ?",
+     "Groupe d’ordre 15 ?"
+    ],
+    "steps": [
+     "Factorise l’ordre du groupe.",
+     "Applique les contraintes sur nₚ.",
+     "Conclus sur la structure."
+    ],
+    "answers": [
+     "1",
+     "m",
+     "distingué",
+     "1",
+     "cyclique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l21": {
+   "fr": {
+    "title": "Anneaux, idéaux et quotients",
+    "theory": "Un idéal I d’un anneau commutatif A permet de former l’anneau quotient A/I. I est premier si A/I est intègre, maximal si A/I est un corps. Dans un anneau principal, comme ℤ ou K[X], tout idéal est engendré par un élément.",
+    "sample": "L’anneau ℝ[X]/(X² + 1) est isomorphe à ℂ.",
+    "worked": "Le morphisme P ↦ P(i) de ℝ[X] dans ℂ est surjectif et de noyau (X² + 1). Comme X² + 1 est irréductible sur ℝ, le quotient est un corps isomorphe à ℂ.",
+    "exercises": [
+     "Montre que (X) est premier dans ℤ[X] mais pas maximal.",
+     "Montre que ℤ/nℤ est intègre si et seulement si n est premier.",
+     "Construis un corps à 4 éléments.",
+     "Montre que ℤ[i] est euclidien.",
+     "Montre que K[X] est principal."
+    ],
+    "test": [
+     "ℤ/6ℤ est-il intègre ?",
+     "Idéal maximal implique premier ?",
+     "ℝ[X]/(X² + 1) ≅ ?",
+     "ℤ est-il principal ?",
+     "Nombre d’éléments de 𝔽₂[X]/(X² + X + 1) ?"
+    ],
+    "steps": [
+     "D’abord : Identifie l’idéal.",
+     "Ensuite : Étudie le quotient.",
+     "Conclus sur sa nature."
+    ],
+    "answers": [
+     "non",
+     "oui",
+     "ℂ",
+     "oui",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l22": {
+   "fr": {
+    "title": "Corps et extensions",
+    "theory": "Une extension L/K est un corps L contenant K ; son degré est la dimension de L comme K-espace vectoriel. Un élément algébrique a un polynôme minimal irréductible. Les degrés se multiplient dans une tour d’extensions.",
+    "sample": "Le degré de ℚ(√2, √3) sur ℚ vaut 4.",
+    "worked": "[ℚ(√2) : ℚ] = 2. √3 n’est pas dans ℚ(√2), donc [ℚ(√2, √3) : ℚ(√2)] = 2. Par multiplicativité, le degré vaut 4.",
+    "exercises": [
+     "Trouve le polynôme minimal de √2 + √3 sur ℚ.",
+     "Montre que ∛2 est de degré 3 sur ℚ.",
+     "Montre qu’on ne peut pas dupliquer le cube à la règle et au compas.",
+     "Construis le corps à 8 éléments.",
+     "Montre que 𝔽ₚⁿ existe et est unique à isomorphisme près."
+    ],
+    "test": [
+     "[ℚ(√2) : ℚ] ?",
+     "Polynôme minimal de √2 ?",
+     "[ℂ : ℝ] ?",
+     "Degré de ∛2 sur ℚ ?",
+     "Cardinal d’un corps fini de caractéristique p ?"
+    ],
+    "steps": [
+     "Trouve un polynôme annulateur.",
+     "Montre son irréductibilité.",
+     "Utilise la multiplicativité des degrés."
+    ],
+    "answers": [
+     "2",
+     "X² − 2",
+     "2",
+     "3",
+     "une puissance de p"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l23": {
+   "fr": {
+    "title": "Théorie de Galois (introduction)",
+    "theory": "Pour une extension galoisienne finie L/K, le groupe de Galois Gal(L/K) a pour ordre [L : K]. La correspondance de Galois associe bijectivement sous-groupes et corps intermédiaires. Elle explique la non-résolubilité par radicaux de l’équation générale de degré 5.",
+    "sample": "Le groupe de Galois de ℚ(√2, √3)/ℚ est isomorphe à (ℤ/2ℤ)².",
+    "worked": "Un automorphisme envoie √2 sur ±√2 et √3 sur ±√3 : 4 possibilités, chacune d’ordre au plus 2. Le groupe est donc (ℤ/2ℤ)².",
+    "exercises": [
+     "Calcule le groupe de Galois de X³ − 2 sur ℚ.",
+     "Liste les corps intermédiaires de ℚ(√2, √3).",
+     "Montre que l’extension ℚ(∛2)/ℚ n’est pas galoisienne.",
+     "Décris le groupe de Galois d’une extension de corps finis.",
+     "Explique le lien avec les polygones constructibles."
+    ],
+    "test": [
+     "|Gal(L/K)| pour une extension galoisienne ?",
+     "Gal(ℂ/ℝ) ?",
+     "Nombre de corps intermédiaires de ℚ(√2, √3) (stricts) ?",
+     "Gal(𝔽ₚⁿ/𝔽ₚ) ?",
+     "Le degré 5 est-il toujours résoluble par radicaux ?"
+    ],
+    "steps": [
+     "Détermine l’extension.",
+     "Calcule les automorphismes.",
+     "Applique la correspondance."
+    ],
+    "answers": [
+     "[L : K]",
+     "ℤ/2ℤ",
+     "3",
+     "ℤ/nℤ",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l24": {
+   "fr": {
+    "title": "Problèmes de synthèse L3",
+    "theory": "Les problèmes de L3 combinent topologie, intégration, analyse complexe et algèbre. On structure une démonstration longue en lemmes, on vérifie soigneusement les hypothèses des grands théorèmes et on rédige avec précision.",
+    "sample": "Le calcul de Σ 1/n² = π²/6 peut se faire par Parseval ou par les résidus.",
+    "worked": "Avec Parseval appliqué à f(t) = t sur ]−π ; π[, ou avec la fonction π cot(πz)/z², on obtient la même valeur, ce qui illustre l’unité des méthodes.",
+    "exercises": [
+     "Calcule Σ 1/n² par deux méthodes.",
+     "Démontre un théorème de point fixe et applique-le à une EDO.",
+     "Étudie une intégrale à paramètre par convergence dominée et analyse complexe.",
+     "Classe les groupes d’ordre 8.",
+     "Rédige une preuve complète en lemmes intermédiaires."
+    ],
+    "test": [
+     "Σ 1/n² par Parseval ?",
+     "Fonction utilisée par la méthode des résidus ?",
+     "Faut-il vérifier les hypothèses des grands théorèmes ?",
+     "Nombre de groupes d’ordre 8 à isomorphisme près ?",
+     "Une preuve longue se structure en ?"
+    ],
+    "steps": [
+     "Identifie les théorèmes utiles.",
+     "Vérifie les hypothèses.",
+     "Pour finir : Rédige en lemmes."
+    ],
+    "answers": [
+     "π²/6",
+     "π cot(πz)/z²",
+     "oui",
+     "5",
+     "lemmes"
+    ]
+   }
+  }
+ }
+}

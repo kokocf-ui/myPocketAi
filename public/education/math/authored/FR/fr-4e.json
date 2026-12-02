@@ -3,7 +3,7 @@
  "country": "FR",
  "stage": "lower",
  "grade": "4e",
- "version": "",
+ "version": "7f45950058cde2ca8682a65276e670117509d0d381501e763076e1ff27f205d7",
  "source": "https://www.education.gouv.fr/les-programmes-du-college-470408",
  "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 4 (BO spécial n° 11 du 26 novembre 2015, en vigueur en 4e jusqu’à l’entrée en application du nouveau programme en 2027-2028) : nombres et calculs, organisation et gestion de données, fonctions, grandeurs et mesures, espace et géométrie, algorithmique et programmation",
  "status": "partial-original-material-independent-review-pending",
@@ -490,9 +490,9 @@
     "test": [
      "Hypoténuse pour 3 et 4 ?",
      "Où est l’hypoténuse ?",
-     "√49 ?",
+     "Que vaut √49 ?",
      "Côté si hypoténuse 10 et autre côté 6 ?",
-     "5² ?"
+     "Que vaut 5² ?"
     ],
     "steps": [
      "Repère l’angle droit et l’hypoténuse.",
@@ -526,7 +526,7 @@
      "Le triangle 2, 3, 4 est-il rectangle ?",
      "Quel côté met-on au carré seul ?",
      "6² + 8² ?",
-     "10² ?"
+     "Que vaut 10² ?"
     ],
     "steps": [
      "Repère le plus grand côté.",
@@ -828,10 +828,10 @@
      "Calcule √(9 + 16)."
     ],
     "test": [
-     "√25 ?",
-     "√100 ?",
-     "√1 ?",
-     "√0 ?",
+     "Que vaut √25 ?",
+     "Que vaut √100 ?",
+     "Que vaut √1 ?",
+     "Que vaut √0 ?",
      "Entre quels entiers est √10 ?"
     ],
     "steps": [
@@ -863,7 +863,7 @@
     ],
     "test": [
      "Diagonale d’un carré de côté 1 (arrondi) ?",
-     "√169 ?",
+     "Que vaut √169 ?",
      "Que fait-on d’abord dans un problème long ?",
      "Unité d’un volume en m ?",
      "12² + 5² ?"

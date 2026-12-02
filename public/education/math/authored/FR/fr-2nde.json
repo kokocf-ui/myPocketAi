@@ -3,7 +3,7 @@
  "country": "FR",
  "stage": "medium",
  "grade": "2nde",
- "version": "",
+ "version": "8393e384402f6de0d4431cc2c43259c86eb5fd8c2e38972957dd16f391c92ac0",
  "source": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A",
  "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques de la classe de seconde générale et technologique (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026, applicable à la rentrée 2026) : nombres et calculs, géométrie, fonctions, statistiques et probabilités, algorithmique et programmation en Python",
  "status": "partial-original-material-independent-review-pending",
@@ -114,8 +114,8 @@
      "Écris [4 ; 10] sous la forme |x − c| ≤ r."
     ],
     "test": [
-     "|−3| ?",
-     "|0| ?",
+     "Que vaut |−3| ?",
+     "Que vaut |0| ?",
      "Distance entre 2 et 7 ?",
      "Solutions de |x| = 0 ?",
      "|x − 2| ≤ 1 donne quel intervalle ?"
@@ -151,7 +151,7 @@
      "Simplifie √8.",
      "2³ × 2² ?",
      "√(4/9) ?",
-     "(√5)² ?",
+     "Que vaut (√5)² ?",
      "10⁻² × 10⁵ ?"
     ],
     "steps": [
@@ -524,9 +524,9 @@
     "test": [
      "Minimum de x² ?",
      "La fonction inverse est-elle définie en 0 ?",
-     "√16 ?",
-     "(−2)³ ?",
-     "|−4| ?"
+     "Que vaut √16 ?",
+     "Que vaut (−2)³ ?",
+     "Que vaut |−4| ?"
     ],
     "steps": [
      "Identifie la fonction de référence.",

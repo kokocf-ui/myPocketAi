@@ -218,20 +218,21 @@ async function eduEnsureCurriculumPack(subject,country,grade,stage){
 }
 // Outside Romania, a year with an authored national pack (written after the
 // official curriculum) no longer loads the older generic curriculum pack.
-function eduAuthoredNationalYear(subject,country,grade){
+function eduAuthoredNationalYear(subject,country,grade,stage){
  const c=String(country||'').toUpperCase(),s=subject==='mathematics'?'math':String(subject||'');
  const years=typeof EDU_AUTHORED_SCHOOL_YEARS==='object'?EDU_AUTHORED_SCHOOL_YEARS:null;
  if(c==='RO')return false;
  if((years?.[s]?.[c]||[]).includes(String(grade||'')))return true;
  // University study years (Sciences: univ-N) with an authored Bachelor pack uni-ba-N.
- const uni=/^univ-(\d)$/.exec(String(grade||''));
+ // Mathematics university selector years 1..4 map to the uni-ba-N packs.
+ const uni=/^univ-(\d)$/.exec(String(grade||''))||(s==='math'&&stage==='advanced'?/^([1-4])$/.exec(String(grade||'')):null);
  const uniYears=typeof EDU_AUTHORED_UNI_YEARS==='object'?EDU_AUTHORED_UNI_YEARS:null;
  return !!uni&&!!(uniYears?.[s]?.[c]||[]).includes('uni-ba-'+uni[1]);
 }
 function eduRunWithCurriculumPack(subject,country,grade,proceed,stage){
  const serial=++EDU_CURRICULUM_NAVIGATION_SERIAL;
  const key=eduCurriculumPackKey(subject,country,grade,stage);
- if(!key||!EDU_REMOTE_PACK_KEYS.has(key)||eduAuthoredNationalYear(subject,country,grade)){
+ if(!key||!EDU_REMOTE_PACK_KEYS.has(key)||eduAuthoredNationalYear(subject,country,grade,stage)){
   proceed();return;
  }
  const host=typeof document!=='undefined'?document.getElementById('moduleContent'):null;
@@ -1075,7 +1076,7 @@ function educationGradeGate(moduleKey,level,proceed,back){
  try{
   const prefSubj=eduActiveSubjectCode(moduleKey);
   for(const opt of (options||[]).slice(0,8)){
-   if(opt?.id&&!eduAuthoredNationalYear(prefSubj,country,opt.id)&&!eduReadLocalCurriculumPack(eduCurriculumPackKey(prefSubj,country,opt.id,level)))
+   if(opt?.id&&!eduAuthoredNationalYear(prefSubj,country,opt.id,level)&&!eduReadLocalCurriculumPack(eduCurriculumPackKey(prefSubj,country,opt.id,level)))
     eduEnsureCurriculumPack(prefSubj,country,opt.id,level);
   }
  }catch{}

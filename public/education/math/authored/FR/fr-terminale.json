@@ -3,7 +3,7 @@
  "country": "FR",
  "stage": "medium",
  "grade": "terminale",
- "version": "",
+ "version": "3b6f3a1369e09091ce802d615897fce9853c6a65358020bfb9197c6ac49fa654",
  "source": "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt",
  "sourceTitle": "Ministère de l’Éducation nationale, programme de l’enseignement de spécialité de mathématiques de la classe terminale de la voie générale (BO spécial n° 8 du 25 juillet 2019, en vigueur en 2026-2027 ; le nouveau programme du BO n° 14 du 2 avril 2026 s’applique à partir de 2027-2028) : algèbre et géométrie, analyse, probabilités, algorithmique et programmation",
  "status": "partial-original-material-independent-review-pending",
@@ -284,8 +284,8 @@
      "Étudie les variations de g(x) = ln(x) − x."
     ],
     "test": [
-     "ln 1 ?",
-     "ln e ?",
+     "Que vaut ln 1 ?",
+     "Que vaut ln e ?",
      "Dérivée de ln x ?",
      "ln(e³) ?",
      "ln(ab) = ?"
@@ -318,8 +318,8 @@
      "Étudie f(x) = x − sin x sur [0 ; +∞[."
     ],
     "test": [
-     "sin′ ?",
-     "cos′ ?",
+     "Quelle est la dérivée du sinus ?",
+     "Quelle est la dérivée du cosinus ?",
      "sin(0) ?",
      "cos(π) ?",
      "Limite de sin(x)/x en 0 ?"
@@ -624,7 +624,7 @@
      "Démontre la relation de Pascal sur un exemple."
     ],
     "test": [
-     "3! ?",
+     "Que vaut 3! ?",
      "C(5, 2) ?",
      "C(n, 0) ?",
      "Nombre de mots de 3 lettres avec A et B ?",

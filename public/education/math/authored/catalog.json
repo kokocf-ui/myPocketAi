@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "3a9d964c24b487824c9671f73c8d01f659eb674a4fe980140de6465ae67206b1",
+ "version": "ad0760557d11954b37a6ae53b0a3e20ca09decc50e3f9a2f741bfae34b3c1c22",
  "years": [
   {
    "country": "DE",
@@ -207,6 +207,201 @@
      "name": "Deutsch",
      "file": "de-13",
      "version": "0d4f408231b65d3707661e036d9c9d87b0abcf99b0aa12a54236bc1696d9b66f"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-1",
+     "version": "928f222de24d9b5fc4116149adde8472ff688e65fbfa913a23b7421aff27888f"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-2",
+     "version": "d2ccb22cac23de95f37dd7079d794d7956c08d502fbc6b318c508fd9fdd3f1b9"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-3",
+     "version": "cef0611975ae48257f7f643dc72616a139e15f25e503f0bff2bab37c261438af"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CP",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cp",
+     "version": "9a779a4aaa6bcfe22f345e5770595db789f704871169192d815524acedefea27"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CE1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-ce1",
+     "version": "ccc5e79ebc85840060fc22fb1a693fe53edc840e76a059899d9141cebede285e"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CE2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-ce2",
+     "version": "208abfdac49949ea11d830da377416510e09f0a1d10de38c4ca6e985253b9282"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm1",
+     "version": "90d7a99180df5eae59830c6d69b0db10ff20eaef6d7c8109c7bed6ce066350ea"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm2",
+     "version": "d2d39cdb6e5a8c41fc1d393412320a4b499d521eef8d98f2fb944aae16aa65ba"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "6e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-6e",
+     "version": "1c3fa35318ad0b9a3063b85a1fe425999575045bf809469e582dca0b31134b2f"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "5e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-5e",
+     "version": "b3a38e3caaf61ebb16f9cd224e12da646f7ab4715f061456fe6908717c0cd182"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "4e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-4e",
+     "version": "7f45950058cde2ca8682a65276e670117509d0d381501e763076e1ff27f205d7"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "3e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-3e",
+     "version": "e15d9d533f09ef13650b14155ebaf830e257805e7b7daea1f264bb26b3af71bc"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "2nde",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-2nde",
+     "version": "8393e384402f6de0d4431cc2c43259c86eb5fd8c2e38972957dd16f391c92ac0"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "1re",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-1re",
+     "version": "47b9fe0ab71f381ce3c13497b846961f579223f2c0d944200a2c68565f8fcb50"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "terminale",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-terminale",
+     "version": "3b6f3a1369e09091ce802d615897fce9853c6a65358020bfb9197c6ac49fa654"
     }
    ]
   },

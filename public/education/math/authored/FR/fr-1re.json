@@ -3,7 +3,7 @@
  "country": "FR",
  "stage": "medium",
  "grade": "1re",
- "version": "",
+ "version": "47b9fe0ab71f381ce3c13497b846961f579223f2c0d944200a2c68565f8fcb50",
  "source": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A",
  "sourceTitle": "Ministère de l’Éducation nationale, programme de l’enseignement de spécialité de mathématiques de la classe de première de la voie générale (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026, applicable à la rentrée 2026) : algèbre, analyse, géométrie, probabilités et statistiques, algorithmique et programmation",
  "status": "partial-original-material-independent-review-pending",
@@ -386,7 +386,7 @@
      "Montre que (eⁿ) est une suite géométrique."
     ],
     "test": [
-     "e⁰ ?",
+     "Que vaut e⁰ ?",
      "Signe de eˣ ?",
      "Dérivée de eˣ ?",
      "e² × e³ ?",
@@ -421,7 +421,7 @@
     ],
     "test": [
      "π rad en degrés ?",
-     "cos 0 ?",
+     "Que vaut cos 0 ?",
      "sin(π/2) ?",
      "cos² x + sin² x ?",
      "Période de cosinus ?"
@@ -862,7 +862,7 @@
      "Écris un programme Python qui vérifie une conjecture."
     ],
     "test": [
-     "0,9² ?",
+     "Que vaut 0,9² ?",
      "Une suite géométrique de raison 0,9 est ?",
      "Vers quoi tend 0,9ⁿ ?",
      "u₀ pour 1 000 × 0,9ⁿ + 200 ?",

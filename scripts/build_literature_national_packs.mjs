@@ -50,7 +50,9 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
  // (lower) follow OMEN 3393/2017; the older RO5/RO678 course is only a fallback.
  math:{'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen): Grundschule 1-4, Sek I 5-10, Oberstufe 11-13 (G9), Bachelor Mathematik years 1..3.
-  'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: cycle 2 CP-CE2 (BO 41/2024), cycle 3 CM1-6e (BO 16/2025), cycle 4 5e-3e, lycée 2nde/1re spé/Terminale spé, Licence L1-L3 (Sorbonne).
+  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Sciences (index.js scienceYearGroups): RO Biology primary = Științe ale
  // naturii III–IV, Biology from grade 5, Physics from 6, Chemistry from 7.
  physics:{'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
