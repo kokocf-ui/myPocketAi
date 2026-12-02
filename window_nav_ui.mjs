@@ -67,7 +67,7 @@ export const WINDOW_NAV_SCRIPT = String.raw`
  const apply=(b,cls,head)=>{
   keepHeight(b);
   const name=label(b).replace(/^[←⟵‹«❮×✕✖\s]+/u,'')||b.title||'';
-  if(name&&b.getAttribute('aria-label')!==name)b.setAttribute('aria-label',name);
+  // The accessible name stays exactly as the app wrote it (the hidden text or aria-label).
   if(name&&!b.title)b.title=name;
   b.classList.add(cls);inlineFix(b);
   if(head&&head!==b.closest('dialog,section,[role="dialog"]')&&!head.classList.contains('pocket-win-head')){
