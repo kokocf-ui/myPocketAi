@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques de la classe de seconde générale et technologique (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026, applicable à la rentrée 2026) : nombres et calculs, géométrie, fonctions, statistiques et probabilités, algorithmique et programmation en Python",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · Seconde",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Nombres et calculs",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "Géométrie et vecteurs",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Fonctions",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18"
+   ]
+  },
+  {
+   "title": "Statistiques et probabilités",
+   "keys": [
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "Ensembles de nombres et intervalles",
+    "theory": "On distingue les ensembles ℕ (entiers naturels), ℤ (entiers relatifs), 𝔻 (décimaux), ℚ (rationnels) et ℝ (réels), avec ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. Un intervalle comme [2 ; 5[ représente les réels x tels que 2 ≤ x < 5.",
+    "sample": "Le nombre 1/3 est rationnel mais pas décimal.",
+    "worked": "1/3 est un quotient d’entiers, donc rationnel. Son écriture décimale 0,333… est illimitée, donc il n’est pas décimal.",
+    "exercises": [
+     "Classe 7 ; −3 ; 2,5 ; 1/7 ; √2 dans le plus petit ensemble possible.",
+     "Écris sous forme d’intervalle : −1 < x ≤ 4.",
+     "Représente ]−∞ ; 3] sur une droite.",
+     "Détermine [1 ; 5] ∩ [3 ; 8].",
+     "Détermine [−2 ; 0] ∪ [−1 ; 3]."
+    ],
+    "test": [
+     "√2 est-il rationnel ?",
+     "−5 appartient-il à ℕ ?",
+     "0,25 est-il décimal ?",
+     "3 appartient-il à [3 ; 4[ ?",
+     "4 appartient-il à [3 ; 4[ ?"
+    ],
+    "steps": [
+     "Identifie la nature du nombre.",
+     "Choisis l’ensemble le plus petit.",
+     "Écris avec les notations."
+    ],
+    "answers": [
+     "non",
+     "non",
+     "oui",
+     "oui",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "Valeur absolue et distance",
+    "theory": "La valeur absolue de x, notée |x|, est la distance entre x et 0 sur la droite réelle. La distance entre deux réels a et b est |a − b|. Ainsi |x − 3| ≤ 2 signifie que x est à une distance au plus 2 de 3, soit x ∈ [1 ; 5].",
+    "sample": "L’inégalité |x − 3| ≤ 2 équivaut à x ∈ [1 ; 5].",
+    "worked": "Les réels à distance au plus 2 de 3 vont de 3 − 2 = 1 à 3 + 2 = 5, bornes comprises.",
+    "exercises": [
+     "Calcule |−7| et |4 − 9|.",
+     "Résous |x| = 5.",
+     "Résous |x − 1| < 3 sous forme d’intervalle.",
+     "Distance entre −2 et 6 ?",
+     "Écris [4 ; 10] sous la forme |x − c| ≤ r."
+    ],
+    "test": [
+     "|−3| ?",
+     "|0| ?",
+     "Distance entre 2 et 7 ?",
+     "Solutions de |x| = 0 ?",
+     "|x − 2| ≤ 1 donne quel intervalle ?"
+    ],
+    "steps": [
+     "Interprète la valeur absolue comme une distance.",
+     "Repère le centre et le rayon.",
+     "Pour finir : Écris l’intervalle."
+    ],
+    "answers": [
+     "3",
+     "0",
+     "5",
+     "0",
+     "[1 ; 3]"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "Puissances et racines carrées",
+    "theory": "Les règles des puissances s’étendent aux exposants entiers relatifs : aⁿ × aᵐ = aⁿ⁺ᵐ, (ab)ⁿ = aⁿbⁿ. Pour a et b positifs, √(ab) = √a × √b et √(a/b) = √a/√b, mais √(a + b) n’est en général pas égal à √a + √b.",
+    "sample": "La simplification √72 = 6√2.",
+    "worked": "72 = 36 × 2 et 36 est un carré parfait. Donc √72 = √36 × √2 = 6√2.",
+    "exercises": [
+     "Simplifie √48.",
+     "Écris 2⁻³ × 2⁵ sous forme d’une puissance de 2.",
+     "Rends rationnel le dénominateur de 1/√3.",
+     "Montre que √9 + √16 ≠ √25 n’est pas une contradiction.",
+     "Calcule (3 × 10⁻⁴)² en notation scientifique."
+    ],
+    "test": [
+     "Simplifie √8.",
+     "2³ × 2² ?",
+     "√(4/9) ?",
+     "(√5)² ?",
+     "10⁻² × 10⁵ ?"
+    ],
+    "steps": [
+     "Repère les carrés parfaits ou les bases communes.",
+     "Ensuite : Applique la règle.",
+     "Pour finir : Simplifie."
+    ],
+    "answers": [
+     "2√2",
+     "2⁵",
+     "2/3",
+     "5",
+     "10³"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "Calcul littéral et identités",
+    "theory": "On développe et on factorise à l’aide de la distributivité et des identités remarquables. On choisit la forme la plus adaptée : forme factorisée pour résoudre f(x) = 0, forme développée pour calculer f(0).",
+    "sample": "La factorisation x² − 6x + 9 = (x − 3)².",
+    "worked": "On reconnaît a² − 2ab + b² avec a = x et b = 3, car 2 × x × 3 = 6x et 3² = 9.",
+    "exercises": [
+     "Développe (2x + 1)(x − 4).",
+     "Factorise 4x² − 25.",
+     "Factorise (x + 1)² − 9.",
+     "Choisis la forme adaptée pour résoudre (x − 2)(x + 5) = 0.",
+     "Développe (3x − 2)²."
+    ],
+    "test": [
+     "Factorise x² − 16.",
+     "Développe (x − 1)².",
+     "Factorise x² + 4x + 4.",
+     "Factorise 3x² − 6x.",
+     "Développe (x + 2)(x − 2)."
+    ],
+    "steps": [
+     "Observe la forme de l’expression.",
+     "Choisis la technique.",
+     "Vérifie en redéveloppant."
+    ],
+    "answers": [
+     "(x − 4)(x + 4)",
+     "x² − 2x + 1",
+     "(x + 2)²",
+     "3x(x − 2)",
+     "x² − 4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "Équations et inéquations",
+    "theory": "On résout des équations du premier degré, des équations produit nul et des équations du type x² = a. On résout des inéquations du premier degré et on étudie le signe d’un produit à l’aide d’un tableau de signes.",
+    "sample": "L’inéquation (x − 1)(x + 2) < 0 a pour solutions ]−2 ; 1[.",
+    "worked": "Les facteurs s’annulent en 1 et en −2. Le tableau de signes montre que le produit est négatif entre −2 et 1.",
+    "exercises": [
+     "Résous 3x − 7 = 5x + 1.",
+     "Résous x² = 7.",
+     "Résous (2x − 4)(x + 3) = 0.",
+     "Résous 5 − 2x ≥ 1.",
+     "Dresse le tableau de signes de (x + 4)(3 − x)."
+    ],
+    "test": [
+     "Solutions de x² = 9 ?",
+     "Solutions de x² = −1 ?",
+     "Signe de 2x − 6 pour x > 3 ?",
+     "Résous −x ≥ 2.",
+     "Solutions de x(x − 5) = 0 ?"
+    ],
+    "steps": [
+     "Transforme pour isoler ou factoriser.",
+     "Dresse un tableau de signes si besoin.",
+     "Écris l’ensemble des solutions."
+    ],
+    "answers": [
+     "−3 ou 3",
+     "aucune",
+     "positif",
+     "x ≤ −2",
+     "0 ou 5"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Divisibilité et nombres premiers",
+    "theory": "Un entier a est multiple de b s’il existe un entier k tel que a = kb. La somme de deux multiples de b est un multiple de b. On démontre des propriétés sur les entiers pairs (2k) et impairs (2k + 1).",
+    "sample": "Le carré d’un nombre impair est impair.",
+    "worked": "Si n = 2k + 1, alors n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, qui est de la forme 2m + 1 : il est impair.",
+    "exercises": [
+     "Démontre que la somme de deux impairs est paire.",
+     "Démontre que le produit de deux entiers consécutifs est pair.",
+     "Décompose 2 520 en facteurs premiers.",
+     "Montre que 10ⁿ − 1 est divisible par 9 pour n = 1, 2, 3.",
+     "Écris un programme Python qui teste si un entier est premier."
+    ],
+    "test": [
+     "Écriture d’un multiple de 3 ?",
+     "(2k + 1) + (2k + 1) est-il pair ?",
+     "Plus petit nombre premier ?",
+     "91 = 7 × 13 : est-il premier ?",
+     "Un multiple de 6 est-il multiple de 3 ?"
+    ],
+    "steps": [
+     "Écris les nombres avec une lettre.",
+     "Transforme l’expression.",
+     "Conclus sur la forme obtenue."
+    ],
+    "answers": [
+     "3k",
+     "oui",
+     "2",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "Les vecteurs",
+    "theory": "La translation qui transforme A en B est associée au vecteur AB, défini par une direction, un sens et une norme. Deux vecteurs sont égaux s’ils ont même direction, même sens et même norme : AB = DC équivaut à ABCD parallélogramme.",
+    "sample": "Si AB = DC (vecteurs), alors ABCD est un parallélogramme.",
+    "worked": "Les vecteurs égaux traduisent la même translation : le déplacement de A vers B est le même que de D vers C, ce qui caractérise le parallélogramme ABCD.",
+    "exercises": [
+     "Construis le point D tel que AB = CD (vecteurs).",
+     "Démontre que ABCD est un parallélogramme avec des vecteurs.",
+     "Construis la somme de deux vecteurs.",
+     "Simplifie AB + BC + CD (relation de Chasles).",
+     "Construis le vecteur −2u."
+    ],
+    "test": [
+     "AB + BC = ?",
+     "Vecteur opposé à AB ?",
+     "AB + BA = ?",
+     "Norme de 3u si ‖u‖ = 2 ?",
+     "Vecteurs colinéaires : même direction ?"
+    ],
+    "steps": [
+     "Traduis la situation en vecteurs.",
+     "Utilise la relation de Chasles.",
+     "Conclus géométriquement."
+    ],
+    "answers": [
+     "AC",
+     "BA",
+     "le vecteur nul",
+     "6",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "Coordonnées de vecteurs",
+    "theory": "Dans un repère, le vecteur AB a pour coordonnées (xB − xA ; yB − yA). Le milieu de [AB] a pour coordonnées ((xA + xB)/2 ; (yA + yB)/2). Dans un repère orthonormé, AB = √((xB − xA)² + (yB − yA)²).",
+    "sample": "Avec A(1 ; 2) et B(4 ; 6), AB = 5.",
+    "worked": "Le vecteur AB a pour coordonnées (3 ; 4). La distance vaut √(3² + 4²) = √25 = 5.",
+    "exercises": [
+     "Calcule les coordonnées de AB pour A(−2 ; 3) et B(5 ; −1).",
+     "Calcule le milieu de [AB] pour A(2 ; −4) et B(6 ; 0).",
+     "Calcule AB pour A(0 ; 0) et B(5 ; 12).",
+     "Démontre qu’un triangle est rectangle avec les distances.",
+     "Trouve D pour que ABCD soit un parallélogramme."
+    ],
+    "test": [
+     "Coordonnées de AB pour A(0 ; 0), B(2 ; 3) ?",
+     "Milieu de A(0 ; 0) et B(4 ; 2) ?",
+     "AB pour A(0 ; 0) et B(3 ; 4) ?",
+     "Coordonnées de 2u si u(1 ; −3) ?",
+     "u + v si u(1 ; 2) et v(3 ; 4) ?"
+    ],
+    "steps": [
+     "Écris les coordonnées des points.",
+     "Applique la formule.",
+     "Interprète le résultat."
+    ],
+    "answers": [
+     "(2 ; 3)",
+     "(2 ; 1)",
+     "5",
+     "(2 ; −6)",
+     "(4 ; 6)"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "Colinéarité",
+    "theory": "Deux vecteurs u(x ; y) et v(x′ ; y′) sont colinéaires si et seulement si leur déterminant xy′ − x′y est nul. La colinéarité permet de prouver que trois points sont alignés ou que deux droites sont parallèles.",
+    "sample": "Les vecteurs u(2 ; 3) et v(4 ; 6) sont colinéaires.",
+    "worked": "Le déterminant vaut 2 × 6 − 4 × 3 = 12 − 12 = 0. Donc u et v sont colinéaires : v = 2u.",
+    "exercises": [
+     "u(3 ; −1) et v(−6 ; 2) sont-ils colinéaires ?",
+     "Les points A(1 ; 1), B(3 ; 5), C(4 ; 7) sont-ils alignés ?",
+     "Les droites (AB) et (CD) sont-elles parallèles ?",
+     "Trouve m pour que u(m ; 4) et v(3 ; 6) soient colinéaires.",
+     "Démontre un alignement avec des vecteurs."
+    ],
+    "test": [
+     "Déterminant de u(1 ; 2), v(2 ; 4) ?",
+     "Déterminant de u(1 ; 0), v(0 ; 1) ?",
+     "Déterminant nul signifie ?",
+     "Le vecteur nul est-il colinéaire à tout vecteur ?",
+     "v = −3u : colinéaires ?"
+    ],
+    "steps": [
+     "Calcule les coordonnées des vecteurs.",
+     "Calcule le déterminant.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "0",
+     "1",
+     "les vecteurs sont colinéaires",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "Équations de droites",
+    "theory": "Une droite non parallèle à l’axe des ordonnées a une équation réduite y = mx + p, où m est le coefficient directeur et p l’ordonnée à l’origine. Une droite parallèle à l’axe des ordonnées a pour équation x = c. Toute droite a une équation cartésienne ax + by + c = 0.",
+    "sample": "La droite passant par A(1 ; 3) et B(3 ; 7) a pour équation y = 2x + 1.",
+    "worked": "m = (7 − 3)/(3 − 1) = 2. Comme A est sur la droite, 3 = 2 × 1 + p, donc p = 1.",
+    "exercises": [
+     "Équation de la droite passant par A(0 ; −2) et B(4 ; 6) ?",
+     "Trace la droite d’équation y = −x + 3.",
+     "Le point C(2 ; 5) est-il sur y = 2x + 1 ?",
+     "Donne un vecteur directeur de 2x − y + 4 = 0.",
+     "Les droites y = 3x + 1 et y = 3x − 5 sont-elles parallèles ?"
+    ],
+    "test": [
+     "Coefficient directeur de y = 4x − 1 ?",
+     "Ordonnée à l’origine de y = 4x − 1 ?",
+     "Équation de l’axe des abscisses ?",
+     "Droites parallèles : même quoi ?",
+     "m entre (0 ; 0) et (2 ; 6) ?"
+    ],
+    "steps": [
+     "Calcule le coefficient directeur.",
+     "Trouve l’ordonnée à l’origine.",
+     "Vérifie avec un point."
+    ],
+    "answers": [
+     "4",
+     "−1",
+     "y = 0",
+     "le coefficient directeur",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "Systèmes de deux équations",
+    "theory": "Un système de deux équations linéaires à deux inconnues se résout par substitution ou par combinaison. Géométriquement, sa solution correspond au point d’intersection de deux droites.",
+    "sample": "Le système x + y = 10 et x − y = 2 a pour solution (6 ; 4).",
+    "worked": "En additionnant les deux équations : 2x = 12, donc x = 6. Puis y = 10 − 6 = 4. On vérifie : 6 − 4 = 2.",
+    "exercises": [
+     "Résous x + 2y = 7 et 3x − y = 7.",
+     "Résous par substitution y = 2x − 1 et x + y = 5.",
+     "Interprète graphiquement un système sans solution.",
+     "Mets en système : 3 cafés et 2 croissants coûtent 8,40 € ; 2 cafés et 3 croissants 8,10 €.",
+     "Résous 2x + 3y = 12 et 4x + 6y = 24."
+    ],
+    "test": [
+     "Solution de x = 2 et y = 3 ?",
+     "x + y = 4 et x = 1 donne y = ?",
+     "Deux droites parallèles distinctes : combien de solutions ?",
+     "Deux droites sécantes : combien de solutions ?",
+     "x − y = 0 et x + y = 2 ?"
+    ],
+    "steps": [
+     "Choisis une méthode.",
+     "Élimine une inconnue.",
+     "Calcule l’autre et vérifie."
+    ],
+    "answers": [
+     "(2 ; 3)",
+     "3",
+     "aucune",
+     "une",
+     "(1 ; 1)"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "Géométrie dans le plan et projeté orthogonal",
+    "theory": "Le projeté orthogonal d’un point M sur une droite (d) est le point H de (d) tel que (MH) ⊥ (d). La distance MH est la plus courte distance de M à la droite. On utilise aussi les formules de trigonométrie dans le triangle rectangle.",
+    "sample": "Le projeté orthogonal H de M sur (d) réalise la distance minimale de M à (d).",
+    "worked": "Pour tout point P de (d) différent de H, le triangle MHP est rectangle en H, donc MP est l’hypoténuse et MP > MH.",
+    "exercises": [
+     "Construis le projeté orthogonal d’un point sur une droite.",
+     "Calcule la distance d’un point à une droite dans un triangle rectangle.",
+     "Calcule une hauteur avec le sinus.",
+     "Démontre que MH est la plus courte distance.",
+     "Calcule l’aire d’un triangle avec une hauteur."
+    ],
+    "test": [
+     "Angle entre (MH) et (d) ?",
+     "MH est-elle la plus courte distance ?",
+     "Dans MHP rectangle en H, quel côté est le plus long ?",
+     "sin(B) = ?",
+     "Aire d’un triangle avec base b et hauteur h ?"
+    ],
+    "steps": [
+     "Trace la perpendiculaire à la droite.",
+     "Repère le point d’intersection.",
+     "Calcule la distance."
+    ],
+    "answers": [
+     "90°",
+     "oui",
+     "MP",
+     "opposé/hypoténuse",
+     "b × h ÷ 2"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "Généralités sur les fonctions",
+    "theory": "Une fonction f définie sur un ensemble D associe à tout x de D un unique réel f(x). Sa courbe représentative est l’ensemble des points (x ; f(x)). On lit graphiquement images, antécédents et solutions d’équations f(x) = k.",
+    "sample": "Le point (2 ; 5) appartient à la courbe de f si f(2) = 5.",
+    "worked": "Par définition de la courbe représentative, un point (a ; b) est sur la courbe exactement quand b = f(a).",
+    "exercises": [
+     "Détermine l’ensemble de définition de f(x) = 1/(x − 2).",
+     "Le point A(−1 ; 4) est-il sur la courbe de f(x) = x² + 3 ?",
+     "Résous graphiquement f(x) = 2.",
+     "Trouve les antécédents de 0 par f(x) = x² − 4.",
+     "Écris une fonction Python qui calcule f(x)."
+    ],
+    "test": [
+     "f(3) pour f(x) = 2x − 1 ?",
+     "Antécédents de 9 par f(x) = x² ?",
+     "Valeur interdite de 1/x ?",
+     "Un réel peut-il avoir deux images ?",
+     "f(0) pour f(x) = x² + 1 ?"
+    ],
+    "steps": [
+     "Calcule ou lis les images.",
+     "Ensuite : Résous l’équation.",
+     "Interprète graphiquement."
+    ],
+    "answers": [
+     "5",
+     "−3 et 3",
+     "0",
+     "non",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "Fonctions de référence",
+    "theory": "Les fonctions de référence sont x ↦ x², x ↦ x³, x ↦ 1/x, x ↦ √x et x ↦ |x|. On connaît leurs courbes, leurs variations et leurs propriétés : la fonction carré est paire, la fonction cube est impaire.",
+    "sample": "La fonction carré est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[.",
+    "worked": "Pour des réels négatifs, plus x est grand, plus x² est petit ; pour des positifs, x² augmente avec x. Le minimum 0 est atteint en 0.",
+    "exercises": [
+     "Compare 2,1² et 2,2² sans calcul.",
+     "Compare 1/3 et 1/π en utilisant la fonction inverse.",
+     "Résous x² ≤ 4.",
+     "Résous √x = 3.",
+     "Trace les courbes de x² et x³ sur [−2 ; 2]."
+    ],
+    "test": [
+     "Minimum de x² ?",
+     "La fonction inverse est-elle définie en 0 ?",
+     "√16 ?",
+     "(−2)³ ?",
+     "|−4| ?"
+    ],
+    "steps": [
+     "Identifie la fonction de référence.",
+     "Utilise ses variations.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "0",
+     "non",
+     "4",
+     "−8",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "Variations et extremums",
+    "theory": "Une fonction f est croissante sur un intervalle si, pour a < b, f(a) ≤ f(b). On résume les variations dans un tableau. Un maximum est la plus grande valeur prise par f sur un intervalle, un minimum la plus petite.",
+    "sample": "Si f est croissante sur [0 ; 3] et décroissante sur [3 ; 5], alors f(3) est un maximum sur [0 ; 5].",
+    "worked": "f augmente jusqu’en 3 puis diminue. Aucune valeur ne dépasse f(3) sur [0 ; 5] : c’est le maximum.",
+    "exercises": [
+     "Dresse le tableau de variations d’une courbe donnée.",
+     "Lis le minimum d’une fonction sur un graphique.",
+     "Compare f(1) et f(2) si f est décroissante.",
+     "Trouve le maximum de f(x) = −(x − 2)² + 5.",
+     "Écris un programme qui cherche le maximum par balayage."
+    ],
+    "test": [
+     "f croissante : si a < b, alors ?",
+     "Maximum de −x² ?",
+     "Minimum de (x − 1)² ?",
+     "f décroissante, f(1) … f(4) ?",
+     "Où est le minimum de x² + 3 ?"
+    ],
+    "steps": [
+     "Observe la courbe ou l’expression.",
+     "Repère les changements de sens.",
+     "Dresse le tableau et lis les extremums."
+    ],
+    "answers": [
+     "f(a) ≤ f(b)",
+     "0",
+     "0",
+     "≥",
+     "en 0"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Signe d’une fonction affine et produits",
+    "theory": "La fonction affine f(x) = mx + p s’annule en x = −p/m. Elle est du signe de m à droite de cette valeur et du signe contraire à gauche. On en déduit le signe d’un produit ou d’un quotient par un tableau de signes.",
+    "sample": "La fonction f(x) = 2x − 6 est positive pour x > 3.",
+    "worked": "f s’annule en x = 3. Comme m = 2 > 0, f est négative avant 3 et positive après.",
+    "exercises": [
+     "Étudie le signe de −3x + 9.",
+     "Dresse le tableau de signes de (x − 2)(x + 1).",
+     "Résous (2x + 1)/(x − 3) ≥ 0.",
+     "Résous (1 − x)(x + 4) > 0.",
+     "Étudie le signe de x² − 9 en factorisant."
+    ],
+    "test": [
+     "Zéro de x − 4 ?",
+     "Signe de 3x + 3 pour x > −1 ?",
+     "Zéro de −2x + 8 ?",
+     "Signe de −x + 1 pour x > 1 ?",
+     "Valeur interdite de 1/(x − 3) ?"
+    ],
+    "steps": [
+     "Cherche les valeurs qui annulent chaque facteur.",
+     "Détermine le signe de chaque facteur.",
+     "Applique la règle des signes."
+    ],
+    "answers": [
+     "4",
+     "positif",
+     "4",
+     "négatif",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "Modéliser avec des fonctions",
+    "theory": "De nombreuses situations se modélisent par des fonctions : aire en fonction d’une longueur, coût en fonction d’une quantité. On choisit la variable, on exprime la fonction, on étudie ses variations pour optimiser.",
+    "sample": "Avec 20 m de grillage, un enclos rectangulaire de largeur x a une aire A(x) = x(10 − x), maximale pour x = 5.",
+    "worked": "Le périmètre impose longueur = 10 − x. A(x) = −(x − 5)² + 25, donc le maximum 25 m² est atteint pour x = 5.",
+    "exercises": [
+     "Exprime l’aire d’un carré en fonction de son périmètre.",
+     "Un forfait coûte 10 € plus 2 € par heure : écris le coût.",
+     "Trouve la largeur qui maximise A(x) = x(12 − x).",
+     "Modélise une boîte obtenue en découpant des carrés dans une feuille.",
+     "Compare deux tarifs graphiquement."
+    ],
+    "test": [
+     "A(x) = x(10 − x) pour x = 2 ?",
+     "Coût de 3 h avec 10 € + 2 €/h ?",
+     "Maximum de −(x − 5)² + 25 ?",
+     "Variable dans « aire en fonction de x » ?",
+     "Ensemble de définition réaliste d’une longueur ?"
+    ],
+    "steps": [
+     "Choisis la variable.",
+     "Exprime la fonction.",
+     "Étudie et interprète."
+    ],
+    "answers": [
+     "16",
+     "16 €",
+     "25",
+     "x",
+     "des réels positifs"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "Algorithmique en Python",
+    "theory": "En Python, on utilise des variables, des affectations (x = 3), des instructions conditionnelles (if, else), des boucles bornées (for) et non bornées (while), et des fonctions (def). On écrit des algorithmes de calcul, de seuil ou de balayage.",
+    "sample": "La boucle for i in range(1, 6) parcourt i = 1, 2, 3, 4, 5.",
+    "worked": "range(1, 6) commence à 1 et s’arrête avant 6. La boucle s’exécute donc 5 fois.",
+    "exercises": [
+     "Écris une fonction Python qui renvoie le maximum de deux nombres.",
+     "Écris une boucle qui calcule 1 + 2 + … + 100.",
+     "Écris un programme qui cherche le premier n tel que 2ⁿ > 1 000.",
+     "Écris une fonction qui teste si un nombre est pair.",
+     "Écris un algorithme de balayage pour approcher √2."
+    ],
+    "test": [
+     "Combien de tours pour range(10) ?",
+     "Quel mot-clé définit une fonction ?",
+     "Quelle boucle pour un nombre de tours inconnu ?",
+     "Valeur de x après x = 2 puis x = x + 3 ?",
+     "Que renvoie 7 % 2 ?"
+    ],
+    "steps": [
+     "Analyse le problème.",
+     "Ensuite : Écris le code.",
+     "Teste avec plusieurs valeurs."
+    ],
+    "answers": [
+     "10",
+     "def",
+     "while",
+     "5",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "Statistiques descriptives",
+    "theory": "On résume une série par des indicateurs de position (moyenne, médiane, quartiles) et de dispersion (étendue, écart interquartile, écart type). La moyenne est sensible aux valeurs extrêmes, la médiane beaucoup moins.",
+    "sample": "Pour la série 2, 4, 5, 7, 9, 10, 13, la médiane est 7, Q1 = 4 et Q3 = 10.",
+    "worked": "Il y a 7 valeurs. La médiane est la 4e : 7. Q1 est la plus petite valeur couvrant au moins 25 % (rang 2) : 4. Q3 au rang 6 : 10.",
+    "exercises": [
+     "Calcule la moyenne et l’écart type d’une série avec la calculatrice.",
+     "Détermine les quartiles d’une série de 12 valeurs.",
+     "Calcule l’écart interquartile.",
+     "Compare deux séries avec médiane et écart interquartile.",
+     "Calcule une moyenne pondérée par des effectifs."
+    ],
+    "test": [
+     "Écart interquartile si Q1 = 4 et Q3 = 10 ?",
+     "Médiane de 1, 2, 3, 4, 100 ?",
+     "Moyenne de 1, 2, 3, 4, 100 ?",
+     "Indicateur le moins sensible aux extrêmes ?",
+     "Rang de la médiane pour 9 valeurs ?"
+    ],
+    "steps": [
+     "D’abord : Range la série.",
+     "Calcule les indicateurs.",
+     "Interprète la position et la dispersion."
+    ],
+    "answers": [
+     "6",
+     "3",
+     "22",
+     "la médiane",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "Évolutions et pourcentages",
+    "theory": "Une évolution de t % correspond au coefficient multiplicateur 1 + t/100. Des évolutions successives se composent en multipliant les coefficients. L’évolution réciproque d’une hausse de 25 % est une baisse de 20 %.",
+    "sample": "Une hausse de 25 % suivie d’une baisse de 20 % ramène à la valeur initiale.",
+    "worked": "Coefficients : 1,25 et 0,8. Produit : 1,25 × 0,8 = 1. La valeur finale est égale à la valeur initiale.",
+    "exercises": [
+     "Coefficient global de +10 % puis +20 % ?",
+     "Taux d’évolution de 80 à 100 ?",
+     "Taux réciproque d’une baisse de 50 % ?",
+     "Une proportion de 30 % parmi 40 % : proportion globale ?",
+     "Prix initial si après +8 % il vaut 54 € ?"
+    ],
+    "test": [
+     "Coefficient pour −25 % ?",
+     "Coefficient pour +5 % ?",
+     "1,1 × 1,1 ?",
+     "Taux d’évolution de 50 à 60 ?",
+     "30 % de 40 % ?"
+    ],
+    "steps": [
+     "Traduis en coefficient multiplicateur.",
+     "Multiplie ou divise.",
+     "Retraduis en pourcentage."
+    ],
+    "answers": [
+     "0,75",
+     "1,05",
+     "1,21",
+     "+20 %",
+     "12 %"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "Probabilités sur un ensemble fini",
+    "theory": "Une loi de probabilité associe à chaque issue un nombre entre 0 et 1, de somme 1. Pour des évènements A et B : P(A ∪ B) = P(A) + P(B) − P(A ∩ B) et P(Ā) = 1 − P(A).",
+    "sample": "Avec P(A) = 0,5, P(B) = 0,4 et P(A ∩ B) = 0,2, on a P(A ∪ B) = 0,7.",
+    "worked": "On applique la formule : 0,5 + 0,4 − 0,2 = 0,7. On retire l’intersection comptée deux fois.",
+    "exercises": [
+     "Dans un jeu de 32 cartes, P(roi ou cœur) ?",
+     "Complète la loi de probabilité d’un dé truqué.",
+     "Calcule P(Ā) si P(A) = 0,35.",
+     "A et B incompatibles avec P(A) = 0,2 et P(B) = 0,5 : P(A ∪ B) ?",
+     "Construis un tableau croisé d’effectifs et calcule une probabilité."
+    ],
+    "test": [
+     "Somme des probabilités d’une loi ?",
+     "P(Ā) si P(A) = 0,6 ?",
+     "P(A ∩ B) si A et B incompatibles ?",
+     "P(A ∪ B) si P(A) = P(B) = 0,3 et incompatibles ?",
+     "Une probabilité peut-elle être négative ?"
+    ],
+    "steps": [
+     "Définis les évènements.",
+     "Ensuite : Choisis la formule.",
+     "Calcule et vérifie que le résultat est entre 0 et 1."
+    ],
+    "answers": [
+     "1",
+     "0,4",
+     "0",
+     "0,6",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Arbres et tableaux",
+    "theory": "Pour des expériences à plusieurs épreuves, on utilise des arbres ou des tableaux à double entrée pour dénombrer les issues. Dans un arbre, la probabilité d’un chemin est le produit des probabilités le long du chemin, en situation d’indépendance.",
+    "sample": "On lance deux fois une pièce : P(au moins un pile) = 3/4.",
+    "worked": "L’évènement contraire est « deux faces », de probabilité 1/2 × 1/2 = 1/4. Donc P = 1 − 1/4 = 3/4.",
+    "exercises": [
+     "Construis l’arbre de deux tirages avec remise dans une urne de 3 rouges et 2 noires.",
+     "Calcule P(deux rouges).",
+     "Avec deux dés, construis le tableau des sommes.",
+     "Calcule P(somme ≥ 10) avec deux dés.",
+     "Code tes issues avec des listes Python."
+    ],
+    "test": [
+     "P(deux faces) avec deux pièces ?",
+     "Nombre d’issues avec trois pièces ?",
+     "P(somme 2) avec deux dés ?",
+     "P(au moins une face) avec deux pièces ?",
+     "P(six puis six) avec un dé ?"
+    ],
+    "steps": [
+     "Construis l’arbre ou le tableau.",
+     "Repère les issues favorables.",
+     "Calcule la probabilité."
+    ],
+    "answers": [
+     "1/4",
+     "8",
+     "1/36",
+     "3/4",
+     "1/36"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Échantillonnage et simulation",
+    "theory": "Un échantillon de taille n est obtenu en répétant n fois une expérience. La fréquence observée fluctue d’un échantillon à l’autre, mais se rapproche de la probabilité quand n augmente. On simule des échantillons en Python.",
+    "sample": "Sur 1 000 lancers simulés, la fréquence de pile vaut 0,507.",
+    "worked": "La probabilité est 0,5. L’écart de 0,007 est une fluctuation normale ; plus n est grand, plus la fréquence se rapproche de 0,5.",
+    "exercises": [
+     "Simule 100 lancers de pièce en Python et calcule la fréquence.",
+     "Répète la simulation 50 fois et observe les fluctuations.",
+     "Calcule la proportion d’échantillons dont la fréquence est à moins de 1/√n de p.",
+     "Compare les fluctuations pour n = 100 et n = 10 000.",
+     "Interprète un écart important entre fréquence et probabilité."
+    ],
+    "test": [
+     "La fréquence fluctue-t-elle ?",
+     "Quand n augmente, la fréquence se rapproche de ?",
+     "1/√100 ?",
+     "Fonction Python pour un entier aléatoire ?",
+     "Probabilité de pile ?"
+    ],
+    "steps": [
+     "Simule un échantillon.",
+     "Calcule la fréquence.",
+     "Compare à la probabilité."
+    ],
+    "answers": [
+     "oui",
+     "la probabilité",
+     "0,1",
+     "randint",
+     "0,5"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Problèmes mêlant fonctions et probabilités",
+    "theory": "On combine les outils de l’année pour résoudre des problèmes : modéliser par une fonction, étudier un signe, calculer une probabilité, simuler. On rédige une réponse argumentée qui précise les hypothèses du modèle.",
+    "sample": "Un jeu coûte 2 € ; on gagne 10 € avec probabilité 0,15. Le gain moyen par partie est −0,50 €.",
+    "worked": "Gain net moyen : 0,15 × 10 − 2 = 1,50 − 2 = −0,50 €. En moyenne, le joueur perd 50 centimes par partie.",
+    "exercises": [
+     "Calcule le gain moyen d’un jeu de dé.",
+     "Trouve le prix de vente qui maximise un bénéfice modélisé.",
+     "Simule un jeu en Python sur 10 000 parties.",
+     "Détermine pour quelles valeurs une fonction est positive dans un contexte.",
+     "Rédige une conclusion argumentée sur un modèle."
+    ],
+    "test": [
+     "0,15 × 10 ?",
+     "Gain moyen négatif signifie ?",
+     "Un modèle est-il toujours exact ?",
+     "Combien de parties pour une bonne simulation ?",
+     "1,50 − 2 ?"
+    ],
+    "steps": [
+     "Identifie le modèle.",
+     "Ensuite : Calcule ou simule.",
+     "Interprète dans le contexte."
+    ],
+    "answers": [
+     "1,5",
+     "on perd en moyenne",
+     "non",
+     "un grand nombre",
+     "−0,5"
+    ]
+   }
+  }
+ }
+}

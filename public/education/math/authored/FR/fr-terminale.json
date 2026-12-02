@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "terminale",
+ "version": "",
+ "source": "https://eduscol.education.gouv.fr/5817/programmes-et-ressources-en-mathematiques-voie-gt",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de l’enseignement de spécialité de mathématiques de la classe terminale de la voie générale (BO spécial n° 8 du 25 juillet 2019, en vigueur en 2026-2027 ; le nouveau programme du BO n° 14 du 2 avril 2026 s’applique à partir de 2027-2028) : algèbre et géométrie, analyse, probabilités, algorithmique et programmation",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · Terminale",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Suites, limites et continuité",
+   "keys": [
+    "eu-year-fr-medium-terminale-l01",
+    "eu-year-fr-medium-terminale-l02",
+    "eu-year-fr-medium-terminale-l03",
+    "eu-year-fr-medium-terminale-l04",
+    "eu-year-fr-medium-terminale-l05",
+    "eu-year-fr-medium-terminale-l06"
+   ]
+  },
+  {
+   "title": "Analyse : logarithme, primitives, intégrales",
+   "keys": [
+    "eu-year-fr-medium-terminale-l07",
+    "eu-year-fr-medium-terminale-l08",
+    "eu-year-fr-medium-terminale-l09",
+    "eu-year-fr-medium-terminale-l10",
+    "eu-year-fr-medium-terminale-l11",
+    "eu-year-fr-medium-terminale-l12"
+   ]
+  },
+  {
+   "title": "Géométrie dans l’espace",
+   "keys": [
+    "eu-year-fr-medium-terminale-l13",
+    "eu-year-fr-medium-terminale-l14",
+    "eu-year-fr-medium-terminale-l15",
+    "eu-year-fr-medium-terminale-l16",
+    "eu-year-fr-medium-terminale-l17",
+    "eu-year-fr-medium-terminale-l18"
+   ]
+  },
+  {
+   "title": "Probabilités",
+   "keys": [
+    "eu-year-fr-medium-terminale-l19",
+    "eu-year-fr-medium-terminale-l20",
+    "eu-year-fr-medium-terminale-l21",
+    "eu-year-fr-medium-terminale-l22",
+    "eu-year-fr-medium-terminale-l23",
+    "eu-year-fr-medium-terminale-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-terminale-l01": {
+   "fr": {
+    "title": "Raisonnement par récurrence",
+    "theory": "Pour démontrer qu’une propriété P(n) est vraie pour tout n ≥ n₀, on vérifie l’initialisation P(n₀), puis l’hérédité : si P(n) est vraie pour un n quelconque, alors P(n + 1) est vraie. On conclut par le principe de récurrence.",
+    "sample": "Pour tout n ≥ 1, 1 + 2 + … + n = n(n + 1)/2.",
+    "worked": "Initialisation : pour n = 1, 1 = 1 × 2/2. Hérédité : si la formule est vraie au rang n, alors la somme au rang n + 1 vaut n(n + 1)/2 + (n + 1) = (n + 1)(n + 2)/2.",
+    "exercises": [
+     "Démontre que 1 + 3 + … + (2n − 1) = n².",
+     "Démontre que 4ⁿ − 1 est divisible par 3.",
+     "Démontre que uₙ ≤ 2 pour u₀ = 0 et uₙ₊₁ = √(uₙ + 2).",
+     "Démontre l’inégalité de Bernoulli (1 + a)ⁿ ≥ 1 + na pour a > 0.",
+     "Trouve l’erreur d’une fausse récurrence."
+    ],
+    "test": [
+     "Première étape d’une récurrence ?",
+     "Deuxième étape ?",
+     "4¹ − 1 est-il divisible par 3 ?",
+     "1 + 3 + 5 = ?",
+     "L’hérédité suffit-elle seule ?"
+    ],
+    "steps": [
+     "D’abord : Énonce P(n).",
+     "Vérifie l’initialisation.",
+     "Démontre l’hérédité et conclus."
+    ],
+    "answers": [
+     "l’initialisation",
+     "l’hérédité",
+     "oui",
+     "9",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l02": {
+   "fr": {
+    "title": "Limites de suites",
+    "theory": "Une suite tend vers ℓ si tout intervalle ouvert contenant ℓ contient tous ses termes à partir d’un certain rang. Elle peut aussi tendre vers +∞ ou −∞. On utilise les opérations sur les limites, les théorèmes de comparaison et des gendarmes.",
+    "sample": "La suite uₙ = (2n + 1)/(n + 3) tend vers 2.",
+    "worked": "On factorise par n : uₙ = (2 + 1/n)/(1 + 3/n). Quand n tend vers +∞, 1/n et 3/n tendent vers 0, donc uₙ tend vers 2.",
+    "exercises": [
+     "Limite de uₙ = n² − 3n ?",
+     "Limite de (3n² + 1)/(n² + 5) ?",
+     "Limite de sin(n)/n par les gendarmes ?",
+     "Limite de qⁿ pour q = 0,7 et q = 1,2 ?",
+     "Montre qu’une suite minorée par n tend vers +∞."
+    ],
+    "test": [
+     "Limite de 1/n ?",
+     "Limite de n² ?",
+     "Limite de 0,5ⁿ ?",
+     "Limite de 3 + 1/n ?",
+     "Limite de 2ⁿ ?"
+    ],
+    "steps": [
+     "Identifie une forme indéterminée.",
+     "Factorise ou compare.",
+     "Conclus avec les théorèmes."
+    ],
+    "answers": [
+     "0",
+     "+∞",
+     "0",
+     "3",
+     "+∞"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l03": {
+   "fr": {
+    "title": "Suites monotones et convergence",
+    "theory": "Toute suite croissante et majorée converge ; toute suite décroissante et minorée converge. Pour une suite récurrente uₙ₊₁ = f(uₙ) avec f continue, la limite ℓ vérifie ℓ = f(ℓ).",
+    "sample": "La suite u₀ = 1, uₙ₊₁ = 0,5uₙ + 3 converge vers 6.",
+    "worked": "On montre par récurrence qu’elle est croissante et majorée par 6, donc convergente. Sa limite vérifie ℓ = 0,5ℓ + 3, soit ℓ = 6.",
+    "exercises": [
+     "Étudie la suite u₀ = 0, uₙ₊₁ = √(2 + uₙ).",
+     "Trouve la limite possible de uₙ₊₁ = 2uₙ/(1 + uₙ).",
+     "Utilise une suite auxiliaire géométrique vₙ = uₙ − 6.",
+     "Écris un programme Python qui calcule les termes et estime la limite.",
+     "Montre qu’une suite croissante non majorée tend vers +∞."
+    ],
+    "test": [
+     "Croissante et majorée implique ?",
+     "ℓ = 0,5ℓ + 3 donne ℓ = ?",
+     "Décroissante et minorée implique ?",
+     "Une suite convergente est-elle bornée ?",
+     "ℓ = √(2 + ℓ) avec ℓ ≥ 0 donne ?"
+    ],
+    "steps": [
+     "Étudie la monotonie.",
+     "Trouve un majorant ou un minorant.",
+     "Calcule la limite par l’équation du point fixe."
+    ],
+    "answers": [
+     "elle converge",
+     "6",
+     "elle converge",
+     "oui",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l04": {
+   "fr": {
+    "title": "Limites de fonctions",
+    "theory": "On étudie les limites d’une fonction en ±∞ et en un réel. Une limite infinie en a donne une asymptote verticale x = a ; une limite finie ℓ en ±∞ donne une asymptote horizontale y = ℓ. Les croissances comparées : eˣ/xⁿ → +∞ et ln(x)/x → 0 en +∞.",
+    "sample": "La fonction f(x) = (2x + 1)/(x − 3) a une asymptote horizontale y = 2 et verticale x = 3.",
+    "worked": "En ±∞, f(x) se comporte comme 2x/x = 2. En 3, le dénominateur tend vers 0 et le numérateur vers 7, donc f tend vers l’infini.",
+    "exercises": [
+     "Limite de x² eˣ en −∞ ?",
+     "Limite de eˣ/x³ en +∞ ?",
+     "Limite de (x² − 1)/(x − 1) en 1 ?",
+     "Asymptotes de f(x) = 1/(x + 2) + 3 ?",
+     "Limite de x ln(x) en 0⁺ ?"
+    ],
+    "test": [
+     "Limite de eˣ en −∞ ?",
+     "Limite de ln(x) en 0⁺ ?",
+     "Limite de 1/x en +∞ ?",
+     "Limite de eˣ/x en +∞ ?",
+     "Asymptote horizontale de 3 + 1/x ?"
+    ],
+    "steps": [
+     "Repère la forme indéterminée.",
+     "Factorise ou utilise les croissances comparées.",
+     "Interprète graphiquement."
+    ],
+    "answers": [
+     "0",
+     "−∞",
+     "0",
+     "+∞",
+     "y = 3"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l05": {
+   "fr": {
+    "title": "Continuité et théorème des valeurs intermédiaires",
+    "theory": "Une fonction est continue sur un intervalle si sa courbe se trace sans lever le crayon. Si f est continue et strictement monotone sur [a ; b], alors pour tout k entre f(a) et f(b), l’équation f(x) = k a une unique solution dans [a ; b].",
+    "sample": "L’équation x³ + x − 1 = 0 a une unique solution dans [0 ; 1].",
+    "worked": "f(x) = x³ + x − 1 est continue et strictement croissante (f′(x) = 3x² + 1 > 0). f(0) = −1 < 0 et f(1) = 1 > 0, donc une unique solution.",
+    "exercises": [
+     "Montre que eˣ = 3 − x a une unique solution.",
+     "Encadre la solution de x³ + x − 1 = 0 à 0,01 près par dichotomie.",
+     "Écris l’algorithme de dichotomie en Python.",
+     "Donne un exemple de fonction non continue.",
+     "Applique le corollaire du TVI avec un tableau de variations."
+    ],
+    "test": [
+     "f(0) pour x³ + x − 1 ?",
+     "f(1) pour x³ + x − 1 ?",
+     "Une fonction dérivable est-elle continue ?",
+     "Faut-il la stricte monotonie pour l’unicité ?",
+     "La fonction partie entière est-elle continue sur ℝ ?"
+    ],
+    "steps": [
+     "Vérifie continuité et monotonie.",
+     "Calcule les images aux bornes.",
+     "Applique le théorème et encadre."
+    ],
+    "answers": [
+     "−1",
+     "1",
+     "oui",
+     "oui",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l06": {
+   "fr": {
+    "title": "Dérivation : composition et convexité",
+    "theory": "La dérivée de g∘u est u′ × g′∘u : (eᵘ)′ = u′eᵘ, (uⁿ)′ = nu′uⁿ⁻¹, (√u)′ = u′/(2√u). Une fonction est convexe si sa courbe est au-dessus de ses tangentes, ce qui équivaut à f″ ≥ 0. Un point d’inflexion correspond à un changement de signe de f″.",
+    "sample": "La fonction f(x) = x³ a un point d’inflexion en 0.",
+    "worked": "f″(x) = 6x change de signe en 0 : f est concave sur ]−∞ ; 0] et convexe sur [0 ; +∞[. La tangente en 0 traverse la courbe.",
+    "exercises": [
+     "Dérive f(x) = e^(x²).",
+     "Dérive g(x) = (3x − 1)⁵.",
+     "Étudie la convexité de h(x) = x eˣ.",
+     "Trouve les points d’inflexion de x⁴ − 6x².",
+     "Utilise la convexité pour montrer eˣ ≥ 1 + x."
+    ],
+    "test": [
+     "Dérivée de e^(2x) ?",
+     "Dérivée de (x + 1)² ?",
+     "f″ ≥ 0 signifie ?",
+     "f″(x) pour x³ ?",
+     "eˣ est-elle convexe ?"
+    ],
+    "steps": [
+     "Identifie la composition.",
+     "Applique la formule de dérivation.",
+     "Étudie le signe de f″."
+    ],
+    "answers": [
+     "2e^(2x)",
+     "2(x + 1)",
+     "f convexe",
+     "6x",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l07": {
+   "fr": {
+    "title": "La fonction logarithme népérien",
+    "theory": "La fonction ln est définie sur ]0 ; +∞[ : pour x > 0, ln(x) est l’unique réel y tel que eʸ = x. Elle vérifie ln(ab) = ln a + ln b, ln(aⁿ) = n ln a, ln(1) = 0, et (ln x)′ = 1/x.",
+    "sample": "L’équation eˣ = 5 a pour solution x = ln 5.",
+    "worked": "La fonction ln est la réciproque de l’exponentielle : eˣ = 5 équivaut à x = ln 5 ≈ 1,609.",
+    "exercises": [
+     "Simplifie ln 8 − ln 2.",
+     "Résous ln(2x − 1) = 0.",
+     "Résous 3 × 1,05ⁿ > 6 avec ln.",
+     "Dérive f(x) = x ln x.",
+     "Étudie les variations de g(x) = ln(x) − x."
+    ],
+    "test": [
+     "ln 1 ?",
+     "ln e ?",
+     "Dérivée de ln x ?",
+     "ln(e³) ?",
+     "ln(ab) = ?"
+    ],
+    "steps": [
+     "Utilise les propriétés algébriques.",
+     "Résous avec la réciproque.",
+     "Vérifie le domaine de définition."
+    ],
+    "answers": [
+     "0",
+     "1",
+     "1/x",
+     "3",
+     "ln a + ln b"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l08": {
+   "fr": {
+    "title": "Fonctions trigonométriques",
+    "theory": "Les fonctions sinus et cosinus sont définies sur ℝ, 2π-périodiques ; cos est paire et sin impaire. Leurs dérivées : sin′ = cos et cos′ = −sin. On a sin(x)/x → 1 quand x → 0.",
+    "sample": "La dérivée de f(x) = sin(2x) est 2cos(2x).",
+    "worked": "On applique la dérivée d’une composée : la dérivée de sin(ax + b) est a cos(ax + b), avec a = 2.",
+    "exercises": [
+     "Dérive g(x) = cos(3x + 1).",
+     "Étudie les variations de cos sur [0 ; π].",
+     "Résous sin x = √2/2 sur [0 ; 2π].",
+     "Montre que cos est paire.",
+     "Étudie f(x) = x − sin x sur [0 ; +∞[."
+    ],
+    "test": [
+     "sin′ ?",
+     "cos′ ?",
+     "sin(0) ?",
+     "cos(π) ?",
+     "Limite de sin(x)/x en 0 ?"
+    ],
+    "steps": [
+     "Identifie la fonction composée.",
+     "Ensuite : Dérive attentivement tout ton travail.",
+     "Étudie le signe ou résous."
+    ],
+    "answers": [
+     "cos",
+     "−sin",
+     "0",
+     "−1",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l09": {
+   "fr": {
+    "title": "Primitives et équations différentielles",
+    "theory": "F est une primitive de f si F′ = f. Les solutions de y′ = ay sont les fonctions x ↦ Ceᵃˣ ; celles de y′ = ay + b sont x ↦ Ceᵃˣ − b/a. Une condition initiale fixe la constante C.",
+    "sample": "La solution de y′ = 2y avec y(0) = 3 est y = 3e²ˣ.",
+    "worked": "Les solutions sont y = Ce²ˣ. La condition y(0) = 3 donne C × 1 = 3, donc C = 3.",
+    "exercises": [
+     "Donne une primitive de 3x² + 2x.",
+     "Donne une primitive de e^(−x).",
+     "Donne une primitive de 1/x sur ]0 ; +∞[.",
+     "Résous y′ = −0,5y + 2 avec y(0) = 0.",
+     "Modélise le refroidissement d’un café par une équation différentielle."
+    ],
+    "test": [
+     "Primitive de 2x ?",
+     "Primitive de eˣ ?",
+     "Primitive de cos x ?",
+     "Solutions de y′ = y ?",
+     "Primitive de 1 ?"
+    ],
+    "steps": [
+     "D’abord : Reconnais la forme.",
+     "Écris les solutions générales.",
+     "Utilise la condition initiale."
+    ],
+    "answers": [
+     "x²",
+     "eˣ",
+     "sin x",
+     "Ceˣ",
+     "x"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l10": {
+   "fr": {
+    "title": "Intégrale d’une fonction",
+    "theory": "Pour f continue et positive sur [a ; b], l’intégrale de a à b de f est l’aire sous la courbe, en unités d’aire. Si F est une primitive de f, cette intégrale vaut F(b) − F(a). L’intégrale est linéaire et vérifie la relation de Chasles.",
+    "sample": "L’intégrale de 0 à 2 de x² vaut 8/3.",
+    "worked": "Une primitive de x² est x³/3. Donc l’intégrale vaut 2³/3 − 0³/3 = 8/3 ≈ 2,67 unités d’aire.",
+    "exercises": [
+     "Calcule l’intégrale de 1 à 3 de (2x + 1).",
+     "Calcule l’intégrale de 0 à 1 de eˣ.",
+     "Calcule l’aire entre deux courbes.",
+     "Calcule la valeur moyenne de f sur [a ; b].",
+     "Approche une intégrale par la méthode des rectangles en Python."
+    ],
+    "test": [
+     "Intégrale de 0 à 1 de 1 ?",
+     "Intégrale de 0 à 1 de x ?",
+     "Intégrale de a à a ?",
+     "Intégrale de 0 à π de sin x ?",
+     "Intégrale de 1 à e de 1/x ?"
+    ],
+    "steps": [
+     "Trouve une primitive.",
+     "Calcule F(b) − F(a).",
+     "Pour finir : Interprète en aire."
+    ],
+    "answers": [
+     "1",
+     "1/2",
+     "0",
+     "2",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l11": {
+   "fr": {
+    "title": "Intégration par parties et propriétés",
+    "theory": "L’intégration par parties : l’intégrale de uv′ vaut [uv] − intégrale de u′v. On utilise aussi la positivité et la croissance de l’intégrale pour encadrer, ainsi que les suites d’intégrales.",
+    "sample": "L’intégrale de 0 à 1 de x eˣ vaut 1.",
+    "worked": "On pose u = x et v′ = eˣ. Alors [x eˣ] de 0 à 1 vaut e et l’intégrale de eˣ vaut e − 1. Résultat : e − (e − 1) = 1.",
+    "exercises": [
+     "Calcule l’intégrale de 1 à e de ln x par parties.",
+     "Calcule l’intégrale de 0 à π de x sin x.",
+     "Encadre l’intégrale de 0 à 1 de e^(−x²).",
+     "Étudie une suite d’intégrales Iₙ.",
+     "Calcule une aire avec une intégration par parties."
+    ],
+    "test": [
+     "Formule de l’intégration par parties ?",
+     "f ≥ 0 implique intégrale ?",
+     "f ≤ g implique ?",
+     "Primitive de ln x ?",
+     "u et v′ pour x eˣ ?"
+    ],
+    "steps": [
+     "D’abord : Choisis u et v′.",
+     "Applique la formule.",
+     "Calcule les crochets."
+    ],
+    "answers": [
+     "[uv] − intégrale de u′v",
+     "≥ 0",
+     "intégrale de f ≤ intégrale de g",
+     "x ln x − x",
+     "u = x, v′ = eˣ"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l12": {
+   "fr": {
+    "title": "Modélisation en analyse",
+    "theory": "Les outils de terminale modélisent des phénomènes : croissance de population (exponentielle, logistique), désintégration radioactive, pharmacocinétique, coûts. On étudie les fonctions, on résout des équations différentielles et on calcule des intégrales.",
+    "sample": "La masse radioactive m(t) = m₀ e^(−λt) diminue de moitié en t = ln 2/λ.",
+    "worked": "On résout m₀ e^(−λt) = m₀/2, soit e^(−λt) = 1/2, donc −λt = −ln 2 et t = ln 2/λ : c’est la demi-vie.",
+    "exercises": [
+     "Calcule la demi-vie du carbone 14 avec λ donné.",
+     "Modélise une population avec y′ = 0,02y.",
+     "Calcule une concentration moyenne avec une intégrale.",
+     "Étudie une fonction logistique.",
+     "Interprète une asymptote dans un modèle."
+    ],
+    "test": [
+     "ln(1/2) ?",
+     "Demi-vie si λ = ln 2 ?",
+     "Solution de y′ = 0,02y ?",
+     "e^(−λt) quand t → +∞ ?",
+     "Une population exponentielle est-elle bornée ?"
+    ],
+    "steps": [
+     "Modélise la situation.",
+     "Résous avec les outils d’analyse.",
+     "Interprète dans le contexte."
+    ],
+    "answers": [
+     "−ln 2",
+     "1",
+     "Ce^(0,02t)",
+     "0",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l13": {
+   "fr": {
+    "title": "Vecteurs, droites et plans de l’espace",
+    "theory": "Dans l’espace, des vecteurs sont coplanaires si l’un s’écrit comme combinaison des deux autres. Une droite est définie par un point et un vecteur directeur ; un plan par un point et deux vecteurs non colinéaires. On étudie les positions relatives.",
+    "sample": "Les vecteurs u, v et w = 2u − v sont coplanaires.",
+    "worked": "w s’écrit comme combinaison linéaire de u et v, donc les trois vecteurs sont dans un même plan vectoriel.",
+    "exercises": [
+     "Montre que quatre points sont coplanaires.",
+     "Étudie la position relative de deux droites de l’espace.",
+     "Démontre qu’une droite est parallèle à un plan.",
+     "Construis la section d’un cube par un plan.",
+     "Exprime un vecteur dans une base de l’espace."
+    ],
+    "test": [
+     "Deux droites non coplanaires sont dites ?",
+     "Combien de vecteurs dans une base de l’espace ?",
+     "Deux plans non parallèles se coupent selon ?",
+     "Trois points non alignés définissent ?",
+     "Un vecteur directeur d’une droite est-il unique ?"
+    ],
+    "steps": [
+     "Identifie les vecteurs utiles.",
+     "Cherche une combinaison linéaire.",
+     "Conclus sur les positions."
+    ],
+    "answers": [
+     "non coplanaires",
+     "3",
+     "une droite",
+     "un plan",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l14": {
+   "fr": {
+    "title": "Repérage et représentations paramétriques",
+    "theory": "Dans un repère de l’espace, la droite passant par A(xA ; yA ; zA) de vecteur directeur u(a ; b ; c) a pour représentation paramétrique x = xA + at, y = yA + bt, z = zA + ct, avec t réel.",
+    "sample": "La droite passant par A(1 ; 0 ; 2) de vecteur u(2 ; −1 ; 3) contient le point B(3 ; −1 ; 5).",
+    "worked": "Pour t = 1 : x = 1 + 2 = 3, y = 0 − 1 = −1, z = 2 + 3 = 5. Donc B est sur la droite.",
+    "exercises": [
+     "Écris une représentation paramétrique de (AB) avec A(0 ; 1 ; 2) et B(3 ; 1 ; −1).",
+     "Le point C(5 ; −2 ; 8) est-il sur la droite de l’exemple ?",
+     "Étudie l’intersection de deux droites paramétrées.",
+     "Calcule le milieu de [AB] dans l’espace.",
+     "Montre que deux droites sont parallèles."
+    ],
+    "test": [
+     "Point pour t = 0 ?",
+     "Vecteur directeur de x = 1 + 2t, y = 3t, z = 4 ?",
+     "Milieu de (0 ; 0 ; 0) et (2 ; 4 ; 6) ?",
+     "Combien de paramètres pour une droite ?",
+     "Coordonnées de AB pour A(1 ; 1 ; 1), B(2 ; 3 ; 4) ?"
+    ],
+    "steps": [
+     "Choisis un point et un vecteur directeur.",
+     "Écris le système paramétrique.",
+     "Vérifie avec un point."
+    ],
+    "answers": [
+     "A",
+     "(2 ; 3 ; 0)",
+     "(1 ; 2 ; 3)",
+     "1",
+     "(1 ; 2 ; 3)"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l15": {
+   "fr": {
+    "title": "Produit scalaire dans l’espace",
+    "theory": "Dans un repère orthonormé de l’espace, u · v = xx′ + yy′ + zz′ et ‖u‖ = √(x² + y² + z²). Deux vecteurs sont orthogonaux si leur produit scalaire est nul. On calcule des longueurs et des angles.",
+    "sample": "Les vecteurs u(1 ; 2 ; −1) et v(3 ; −1 ; 1) sont orthogonaux.",
+    "worked": "u · v = 1 × 3 + 2 × (−1) + (−1) × 1 = 3 − 2 − 1 = 0. Donc u ⊥ v.",
+    "exercises": [
+     "Calcule ‖u‖ pour u(2 ; −2 ; 1).",
+     "Calcule l’angle entre deux vecteurs de l’espace.",
+     "Montre qu’une droite est orthogonale à deux droites sécantes d’un plan.",
+     "Calcule la longueur d’une diagonale d’un pavé.",
+     "Trouve m pour que u(m ; 1 ; 2) et v(1 ; 3 ; −1) soient orthogonaux."
+    ],
+    "test": [
+     "u · v pour u(1 ; 0 ; 0), v(0 ; 0 ; 1) ?",
+     "‖u‖ pour u(1 ; 2 ; 2) ?",
+     "Produit scalaire nul signifie ?",
+     "u · u = ?",
+     "u(1 ; 1 ; 1) · v(1 ; 1 ; 1) ?"
+    ],
+    "steps": [
+     "Écris les coordonnées.",
+     "Calcule le produit scalaire.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "0",
+     "3",
+     "orthogonalité",
+     "‖u‖²",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l16": {
+   "fr": {
+    "title": "Équation cartésienne d’un plan",
+    "theory": "Un vecteur normal n(a ; b ; c) à un plan est orthogonal à toutes ses directions. Le plan a alors une équation ax + by + cz + d = 0. Une droite est orthogonale à un plan si son vecteur directeur est colinéaire à n.",
+    "sample": "Le plan passant par A(1 ; 2 ; 3) de vecteur normal n(2 ; −1 ; 1) a pour équation 2x − y + z − 3 = 0.",
+    "worked": "L’équation est 2x − y + z + d = 0. A est dans le plan : 2 − 2 + 3 + d = 0, donc d = −3.",
+    "exercises": [
+     "Équation du plan passant par O de vecteur normal (1 ; 1 ; 1) ?",
+     "Intersection d’une droite paramétrée et d’un plan.",
+     "Projeté orthogonal d’un point sur un plan.",
+     "Distance d’un point à un plan par le projeté.",
+     "Deux plans sont-ils perpendiculaires ?"
+    ],
+    "test": [
+     "Vecteur normal à x + 2y − z = 4 ?",
+     "O appartient-il à x + y + z = 1 ?",
+     "Plans parallèles : vecteurs normaux ?",
+     "Équation du plan (xOy) ?",
+     "d pour le plan passant par O ?"
+    ],
+    "steps": [
+     "Identifie un vecteur normal.",
+     "Écris l’équation avec d.",
+     "Utilise un point pour trouver d."
+    ],
+    "answers": [
+     "(1 ; 2 ; −1)",
+     "non",
+     "colinéaires",
+     "z = 0",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l17": {
+   "fr": {
+    "title": "Dénombrement",
+    "theory": "Le nombre de k-uplets d’un ensemble à n éléments est nᵏ. Le nombre de permutations est n! ; le nombre d’arrangements de k parmi n est n!/(n − k)! ; le nombre de combinaisons est C(n, k) = n!/(k!(n − k)!).",
+    "sample": "Le nombre de façons de choisir 2 délégués dans une classe de 30 est 435.",
+    "worked": "L’ordre des deux délégués ne compte pas, on compte des combinaisons : C(30, 2) = 30 × 29/2 = 435.",
+    "exercises": [
+     "Nombre de codes à 4 chiffres ?",
+     "Nombre de façons de ranger 5 livres ?",
+     "Nombre de podiums avec 10 coureurs ?",
+     "Nombre de mains de 5 cartes dans un jeu de 32 ?",
+     "Démontre la relation de Pascal sur un exemple."
+    ],
+    "test": [
+     "3! ?",
+     "C(5, 2) ?",
+     "C(n, 0) ?",
+     "Nombre de mots de 3 lettres avec A et B ?",
+     "C(4, 4) ?"
+    ],
+    "steps": [
+     "Identifie si l’ordre compte.",
+     "Identifie les répétitions.",
+     "Pour finir : Choisis la formule."
+    ],
+    "answers": [
+     "6",
+     "10",
+     "1",
+     "8",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l18": {
+   "fr": {
+    "title": "Algorithmique : listes et dénombrement en Python",
+    "theory": "En Python, on génère des listes d’issues, on compte des configurations, on implémente des algorithmes de dichotomie, de seuil et de simulation. On utilise des fonctions récursives ou des boucles imbriquées.",
+    "sample": "Deux boucles imbriquées sur range(6) parcourent les 36 couples de résultats de deux dés.",
+    "worked": "Pour chaque valeur i de 0 à 5, la boucle intérieure parcourt j de 0 à 5 : 6 × 6 = 36 couples au total.",
+    "exercises": [
+     "Écris une fonction qui calcule n! de façon itérative.",
+     "Écris une fonction récursive pour C(n, k) avec Pascal.",
+     "Liste toutes les combinaisons de 2 éléments parmi 4.",
+     "Programme la méthode de dichotomie.",
+     "Simule une loi binomiale et compare aux probabilités."
+    ],
+    "test": [
+     "Nombre de tours de deux boucles range(3) imbriquées ?",
+     "Valeur de factorielle(4) ?",
+     "Une fonction récursive s’appelle-t-elle elle-même ?",
+     "Condition d’arrêt nécessaire ?",
+     "len(range(10)) ?"
+    ],
+    "steps": [
+     "Décompose le problème.",
+     "Choisis boucle ou récursivité.",
+     "Teste sur de petits cas."
+    ],
+    "answers": [
+     "9",
+     "24",
+     "oui",
+     "oui",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l19": {
+   "fr": {
+    "title": "Épreuve de Bernoulli et loi binomiale",
+    "theory": "Une épreuve de Bernoulli a deux issues : succès (probabilité p) et échec. En répétant n fois une épreuve de Bernoulli de façon indépendante, le nombre de succès X suit la loi binomiale B(n, p) : P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ.",
+    "sample": "On lance 4 fois une pièce : P(X = 2) = 6/16 = 3/8.",
+    "worked": "X suit B(4 ; 0,5). P(X = 2) = C(4, 2) × 0,5² × 0,5² = 6 × 1/16 = 3/8.",
+    "exercises": [
+     "X suit B(10 ; 0,3) : calcule P(X = 3).",
+     "Calcule P(X ≥ 1) pour B(5 ; 0,2).",
+     "Calcule E(X) et V(X) pour B(20 ; 0,4).",
+     "Justifie qu’une situation suit une loi binomiale.",
+     "Trouve le plus petit n tel que P(X ≥ 1) > 0,99."
+    ],
+    "test": [
+     "E(X) pour B(n, p) ?",
+     "V(X) pour B(n, p) ?",
+     "P(X = 0) pour B(3 ; 0,5) ?",
+     "E(X) pour B(10 ; 0,5) ?",
+     "Nombre d’issues d’une épreuve de Bernoulli ?"
+    ],
+    "steps": [
+     "Vérifie les conditions de la loi binomiale.",
+     "Ensuite : Identifie n et p.",
+     "Applique la formule ou la calculatrice."
+    ],
+    "answers": [
+     "np",
+     "np(1 − p)",
+     "1/8",
+     "5",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l20": {
+   "fr": {
+    "title": "Sommes de variables aléatoires",
+    "theory": "Pour des variables aléatoires X et Y : E(X + Y) = E(X) + E(Y) et E(aX) = aE(X). Si X et Y sont indépendantes, V(X + Y) = V(X) + V(Y). Une loi binomiale est une somme de n variables de Bernoulli indépendantes.",
+    "sample": "Si E(X) = 3 et E(Y) = 5, alors E(2X + Y) = 11.",
+    "worked": "Par linéarité de l’espérance, sans hypothèse d’indépendance : E(2X + Y) = 2E(X) + E(Y) = 2 × 3 + 5 = 11.",
+    "exercises": [
+     "Calcule E(X + Y) pour deux dés.",
+     "Calcule V(X + Y) pour deux dés indépendants.",
+     "Retrouve E(X) = np pour une loi binomiale.",
+     "Calcule E(3X − 2) et V(3X − 2).",
+     "Étudie la moyenne Mₙ de n variables identiques."
+    ],
+    "test": [
+     "E(X + Y) si E(X) = 1 et E(Y) = 2 ?",
+     "V(2X) si V(X) = 1 ?",
+     "E(aX + b) ?",
+     "V(X + b) ?",
+     "V(X + Y) si indépendantes et V(X) = V(Y) = 1 ?"
+    ],
+    "steps": [
+     "Identifie les variables.",
+     "Applique la linéarité.",
+     "Vérifie l’indépendance pour la variance."
+    ],
+    "answers": [
+     "3",
+     "4",
+     "aE(X) + b",
+     "V(X)",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l21": {
+   "fr": {
+    "title": "Inégalité de Bienaymé-Tchebychev",
+    "theory": "Pour une variable aléatoire X d’espérance μ et de variance V, et pour tout δ > 0 : P(|X − μ| ≥ δ) ≤ V/δ². Cette inégalité de concentration montre qu’il est peu probable de s’éloigner beaucoup de l’espérance.",
+    "sample": "Si E(X) = 50 et V(X) = 25, alors P(|X − 50| ≥ 10) ≤ 0,25.",
+    "worked": "On applique l’inégalité de Bienaymé-Tchebychev avec δ = 10 : V/δ² = 25/100 = 0,25.",
+    "exercises": [
+     "Majore P(|X − 20| ≥ 5) si V(X) = 4.",
+     "Minore P(30 < X < 70) si E(X) = 50 et V(X) = 100.",
+     "Applique l’inégalité à une loi binomiale.",
+     "Trouve n pour que la moyenne soit proche de p avec probabilité 0,95.",
+     "Compare la majoration avec la probabilité exacte."
+    ],
+    "test": [
+     "V/δ² pour V = 9 et δ = 3 ?",
+     "V/δ² pour V = 1 et δ = 2 ?",
+     "La majoration peut-elle dépasser 1 ?",
+     "Que majore l’inégalité ?",
+     "δ doit être ?"
+    ],
+    "steps": [
+     "Identifie μ, V et δ.",
+     "Applique l’inégalité.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "1",
+     "0,25",
+     "oui, elle est alors inutile",
+     "la probabilité de s’éloigner de μ",
+     "strictement positif"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l22": {
+   "fr": {
+    "title": "Loi des grands nombres",
+    "theory": "Si X₁, …, Xₙ sont indépendantes de même loi, d’espérance μ, la moyenne Mₙ = (X₁ + … + Xₙ)/n vérifie, pour tout δ > 0, P(|Mₙ − μ| ≥ δ) → 0 quand n → +∞. La moyenne d’un échantillon se rapproche de l’espérance.",
+    "sample": "En lançant un dé un très grand nombre de fois, la moyenne des résultats se rapproche de 3,5.",
+    "worked": "L’espérance d’un lancer est (1 + 2 + 3 + 4 + 5 + 6)/6 = 3,5. D’après la loi des grands nombres, Mₙ se concentre autour de 3,5.",
+    "exercises": [
+     "Simule 10 000 lancers de dé en Python et calcule la moyenne.",
+     "Calcule V(Mₙ) en fonction de V(X).",
+     "Applique Bienaymé-Tchebychev à Mₙ.",
+     "Explique le principe d’un sondage.",
+     "Trouve n pour que P(|Mₙ − μ| ≥ 0,1) ≤ 0,05."
+    ],
+    "test": [
+     "Espérance d’un lancer de dé ?",
+     "V(Mₙ) = ?",
+     "Que devient P(|Mₙ − μ| ≥ δ) quand n grandit ?",
+     "Les Xᵢ doivent-elles être indépendantes ?",
+     "Mₙ estime quoi ?"
+    ],
+    "steps": [
+     "D’abord : Identifie μ et V.",
+     "Calcule V(Mₙ) = V/n.",
+     "Applique l’inégalité de concentration."
+    ],
+    "answers": [
+     "3,5",
+     "V(X)/n",
+     "elle tend vers 0",
+     "oui",
+     "l’espérance"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l23": {
+   "fr": {
+    "title": "Probabilités conditionnelles et arbres (révision approfondie)",
+    "theory": "Les probabilités conditionnelles se combinent à la loi binomiale et aux suites : chaînes d’états, tirages successifs, tests. Une suite de probabilités pₙ peut vérifier une relation de récurrence pₙ₊₁ = apₙ + b.",
+    "sample": "Si pₙ₊₁ = 0,8pₙ + 0,1, alors pₙ tend vers 0,5.",
+    "worked": "La limite ℓ vérifie ℓ = 0,8ℓ + 0,1, soit 0,2ℓ = 0,1 et ℓ = 0,5. La suite pₙ − 0,5 est géométrique de raison 0,8.",
+    "exercises": [
+     "Construis l’arbre de deux jours d’une météo à deux états.",
+     "Établis la relation pₙ₊₁ = 0,8pₙ + 0,1 à partir d’un arbre.",
+     "Étudie la suite auxiliaire pₙ − 0,5.",
+     "Calcule une probabilité inverse avec la formule de Bayes.",
+     "Interprète la limite dans le contexte."
+    ],
+    "test": [
+     "ℓ = 0,8ℓ + 0,1 donne ?",
+     "Raison de pₙ − 0,5 ?",
+     "0,8ⁿ tend vers ?",
+     "P_A(B) × P(A) = ?",
+     "Somme des probabilités d’une partition ?"
+    ],
+    "steps": [
+     "D’abord : Construis l’arbre.",
+     "Établis la récurrence.",
+     "Étudie la suite et conclus."
+    ],
+    "answers": [
+     "0,5",
+     "0,8",
+     "0",
+     "P(A ∩ B)",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l24": {
+   "fr": {
+    "title": "Problèmes de type baccalauréat",
+    "theory": "L’épreuve de spécialité combine les thèmes : suites et récurrence, fonctions (exponentielle, logarithme), intégrales, géométrie dans l’espace, probabilités. On rédige avec rigueur, on justifie chaque étape et on vérifie la cohérence des résultats.",
+    "sample": "Une étude de f(x) = x e^(−x) montre un maximum 1/e en x = 1.",
+    "worked": "f′(x) = (1 − x)e^(−x), du signe de 1 − x : positif avant 1, négatif après. Maximum en 1 : f(1) = e^(−1) = 1/e.",
+    "exercises": [
+     "Étudie complètement une fonction avec logarithme.",
+     "Résous un exercice de géométrie dans l’espace avec plans et droites.",
+     "Traite un exercice de loi binomiale avec seuil.",
+     "Étudie une suite définie par une intégrale.",
+     "Rédige une démonstration par récurrence complète."
+    ],
+    "test": [
+     "Signe de e^(−x) ?",
+     "f(1) pour x e^(−x) ?",
+     "Dérivée de x e^(−x) ?",
+     "Combien de grands thèmes au programme ?",
+     "Faut-il justifier chaque étape ?"
+    ],
+    "steps": [
+     "D’abord : Lis tout l’énoncé.",
+     "Traite les questions dans l’ordre.",
+     "Pour finir : Rédige et vérifie."
+    ],
+    "answers": [
+     "positif",
+     "1/e",
+     "(1 − x)e^(−x)",
+     "4",
+     "oui"
+    ]
+   }
+  }
+ }
+}
