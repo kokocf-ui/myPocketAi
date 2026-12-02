@@ -1,0 +1,8 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: All 12 Romanian school-year buttons must appear in actual UI",
+  "browserErrors": [
+    "console: Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+  ],
+  "url": "http://127.0.0.1:3879/?nativeLaunch=1&astronomyQa=1",
+  "stage": "← Acasă\n← Înapoi\nȘtiințe · Astronomie\n⚖️ Legi, constante și principii\nAlege clasa / anul de studiu\n\nRomânia · Selectează clasa sau anul pentru materia aleasă. Astronomia poate fi integrată în alte discipline; o programă mai veche nu încetează automat să fie valabilă.\n\nClasele apar doar unde materia se predă cu manual și lecțiile sunt gata.\n\nUniversitate și specializări\n3 ani · parcurs universitar orientativ\n4 ani · parcurs universitar orientativ\nAnul universitar 1\nAnul universitar 2\nAnul universitar 3\n\nAstronomia/astrofizica universitară depinde de facultate, profil şi credite. Acest model nu este acreditat şi nu înlocuieşte programa universităţii."
+}
