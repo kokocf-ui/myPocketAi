@@ -1,0 +1,1007 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "5",
+ "version": "c16119dfddf260161e03e3d1effb13064a2adfab3a2b6b020dd6e31884045d94",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_deutsch_gymnasium.pdf",
+ "sourceTitle": "Kerncurriculum Hessen Sekundarstufe I – Gymnasium, Deutsch (Bildungsstandards und Inhaltsfelder, Jahrgangsstufen 5/6) und KMK-Bildungsstandards Deutsch ESA/MSA (i. d. F. vom 23.06.2022). Klasse 5 nach der Abfolge gängiger zugelassener Deutschbücher für das Gymnasium: Gespräche und Erzählen, Beschreiben, Märchen, Gedichte, Jugendbuch, Sachtexte, Theater, Wortarten, Satzglieder, Rechtschreibung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 5",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Neu am Gymnasium: miteinander sprechen",
+   "keys": [
+    "eu-year-de-lower-5-l01",
+    "eu-year-de-lower-5-l02"
+   ]
+  },
+  {
+   "title": "Erzählen",
+   "keys": [
+    "eu-year-de-lower-5-l03",
+    "eu-year-de-lower-5-l04",
+    "eu-year-de-lower-5-l05"
+   ]
+  },
+  {
+   "title": "Beschreiben und informieren",
+   "keys": [
+    "eu-year-de-lower-5-l06",
+    "eu-year-de-lower-5-l07",
+    "eu-year-de-lower-5-l08"
+   ]
+  },
+  {
+   "title": "Märchen",
+   "keys": [
+    "eu-year-de-lower-5-l09",
+    "eu-year-de-lower-5-l10",
+    "eu-year-de-lower-5-l11"
+   ]
+  },
+  {
+   "title": "Gedichte",
+   "keys": [
+    "eu-year-de-lower-5-l12",
+    "eu-year-de-lower-5-l13",
+    "eu-year-de-lower-5-l14"
+   ]
+  },
+  {
+   "title": "Lesen: Jugendbuch, Sachtexte, Theater",
+   "keys": [
+    "eu-year-de-lower-5-l15",
+    "eu-year-de-lower-5-l16",
+    "eu-year-de-lower-5-l17"
+   ]
+  },
+  {
+   "title": "Grammatik: Wortarten",
+   "keys": [
+    "eu-year-de-lower-5-l18",
+    "eu-year-de-lower-5-l19",
+    "eu-year-de-lower-5-l20",
+    "eu-year-de-lower-5-l21"
+   ]
+  },
+  {
+   "title": "Grammatik: Sätze",
+   "keys": [
+    "eu-year-de-lower-5-l22",
+    "eu-year-de-lower-5-l23"
+   ]
+  },
+  {
+   "title": "Rechtschreibung",
+   "keys": [
+    "eu-year-de-lower-5-l24",
+    "eu-year-de-lower-5-l25",
+    "eu-year-de-lower-5-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-5-l01": {
+   "de": {
+    "title": "Sich und andere vorstellen",
+    "theory": "In einer neuen Klasse stellen wir uns vor: Name, Alter, Hobbys, was uns wichtig ist. Bei einem Partnerinterview fragen wir gezielt nach und stellen dann den Partner der Klasse vor – in der dritten Person (Sie/Er heißt …).",
+    "sample": "Interviewfragen: Was machst du gern in deiner Freizeit? Was war dein schönstes Erlebnis in der Grundschule? Vorstellung: „Das ist Amir. Er spielt Schach und liebt Fantasybücher.“",
+    "worked": "Offene Fragen (Was? Wie? Warum?) liefern mehr Informationen als Ja/Nein-Fragen. Bei der Vorstellung wählen wir die interessantesten Antworten aus und sprechen in der dritten Person.",
+    "exercises": [
+     "Formuliere fünf offene Interviewfragen.",
+     "Führe ein Partnerinterview.",
+     "Stelle deinen Partner in drei Sätzen vor.",
+     "Wandle in eine offene Frage um: Spielst du Fußball?",
+     "Gestalte einen Steckbrief über dich."
+    ],
+    "test": [
+     "Was ist eine offene Frage?",
+     "In welcher Person stellst du den Partner vor?",
+     "Warum sind Ja/Nein-Fragen weniger ergiebig?",
+     "Was gehört in eine Vorstellung?",
+     "Was macht Amir gern?"
+    ],
+    "steps": [
+     "Bereite offene Fragen vor (Was? Wie? Warum?).",
+     "Notiere die Antworten in Stichwörtern.",
+     "Wähle das Interessanteste aus und stelle in der dritten Person vor.",
+     "Achtung: Frage nach, wenn eine Antwort kurz ist („Warum gefällt dir das?“)."
+    ],
+    "answers": [
+     "Eine Frage, auf die man nicht nur mit Ja oder Nein antworten kann.",
+     "In der dritten Person.",
+     "Man erfährt nur Ja oder Nein.",
+     "Name, Alter, Hobbys, Besonderes.",
+     "Schach spielen und Fantasybücher lesen."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l02": {
+   "de": {
+    "title": "Gesprächsregeln und Klassenrat",
+    "theory": "Im Klassenrat besprechen wir gemeinsam Probleme und Wünsche der Klasse. Es gibt Rollen: Leitung, Protokoll, Zeitwächter. Wir halten Gesprächsregeln ein, begründen Vorschläge und stimmen am Ende ab. Das Protokoll hält die Beschlüsse fest.",
+    "sample": "Tagesordnungspunkt: Lärm in der Pause. Vorschlag von Lea: „Wir sollten eine Ruhezone einrichten, weil manche lesen möchten.“ Beschluss: angenommen mit 20 zu 6 Stimmen.",
+    "worked": "Lea nennt einen Vorschlag mit Begründung. Die Klasse stimmt ab, und das Protokoll notiert den Beschluss mit dem Ergebnis.",
+    "exercises": [
+     "Nenne die Rollen im Klassenrat.",
+     "Formuliere einen begründeten Vorschlag.",
+     "Schreibe ein kurzes Protokoll eines Beschlusses.",
+     "Entwirf drei Gesprächsregeln für deine Klasse.",
+     "Spielt eine Klassenratssitzung."
+    ],
+    "test": [
+     "Wozu dient der Klassenrat?",
+     "Was macht der Protokollant?",
+     "Wie wird entschieden?",
+     "Was ist Leas Begründung?",
+     "Was hält ein Protokoll fest?"
+    ],
+    "steps": [
+     "Sammle die Themen in einer Tagesordnung.",
+     "Diskutiere mit begründeten Vorschlägen.",
+     "Stimmt ab und haltet den Beschluss fest.",
+     "Achtung: Kritik sachlich äußern, keine Personen beleidigen."
+    ],
+    "answers": [
+     "Gemeinsam Probleme und Wünsche zu besprechen.",
+     "Er schreibt die Beschlüsse auf.",
+     "Durch Abstimmung.",
+     "Manche möchten lesen.",
+     "Die Beschlüsse."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l03": {
+   "de": {
+    "title": "Erzählen: Aufbau und Spannungsbogen",
+    "theory": "Eine gute Erzählung hat Einleitung (Figuren, Ort, Zeit), Hauptteil mit steigender Spannung bis zum Höhepunkt und Schluss. Der Spannungsbogen steigt langsam und fällt nach dem Höhepunkt schnell ab. Wir erzählen im Präteritum.",
+    "sample": "Einleitung: An einem stürmischen Novemberabend war Lukas allein zu Hause. Steigerung: Ein Knarren auf der Treppe … ein Schatten … Höhepunkt: Die Tür sprang auf – und herein kam seine Katze. Schluss: Erleichtert lachte er.",
+    "worked": "Die Spannung wird durch Geräusche und Andeutungen aufgebaut. Der Höhepunkt bringt die Auflösung, der Schluss ist kurz.",
+    "exercises": [
+     "Zeichne den Spannungsbogen zu einer Geschichte.",
+     "Schreibe eine Einleitung mit Ort, Zeit und Figur.",
+     "Sammle fünf Wörter, die Spannung erzeugen.",
+     "Schreibe einen überraschenden Höhepunkt.",
+     "Formuliere einen kurzen Schluss."
+    ],
+    "test": [
+     "Welche drei Teile hat eine Erzählung?",
+     "Wo ist die Spannung am größten?",
+     "In welcher Zeitform erzählen wir?",
+     "Wie lang sollte der Schluss sein?",
+     "Was löst die Spannung im Beispiel auf?"
+    ],
+    "steps": [
+     "Plane Einleitung, Hauptteil und Schluss.",
+     "Steigere die Spannung Schritt für Schritt.",
+     "Löse am Höhepunkt auf und schließe kurz ab.",
+     "Achtung: Verrate den Höhepunkt nicht schon in der Einleitung."
+    ],
+    "answers": [
+     "Einleitung, Hauptteil, Schluss.",
+     "Am Höhepunkt.",
+     "Im Präteritum.",
+     "Kurz.",
+     "Die Katze kommt herein."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l04": {
+   "de": {
+    "title": "Anschaulich erzählen: Sinne, Gefühle, wörtliche Rede",
+    "theory": "Erzählungen werden lebendig, wenn wir Sinneseindrücke (sehen, hören, riechen, fühlen), Gedanken und Gefühle beschreiben und Figuren in wörtlicher Rede sprechen lassen. Treffende Verben und Adjektive ersetzen allgemeine Wörter.",
+    "sample": "Statt „Es war unheimlich.“: Der Wind heulte um das Haus, mein Herz pochte, und ich roch den feuchten Keller. „Ist da jemand?“, flüsterte ich.",
+    "worked": "Hören (heulte), Fühlen (Herz pochte), Riechen (feuchter Keller) und wörtliche Rede (flüsterte) machen die Szene lebendig.",
+    "exercises": [
+     "Beschreibe einen Jahrmarkt mit allen fünf Sinnen.",
+     "Ersetze „ging“ dreimal durch treffendere Verben.",
+     "Schreibe einen Gedanken einer Figur.",
+     "Füge wörtliche Rede in eine Szene ein.",
+     "Verbessere: Es war schön im Wald."
+    ],
+    "test": [
+     "Welche Sinne kannst du beschreiben?",
+     "Was macht eine Erzählung lebendig?",
+     "Welcher Sinn: Ich roch den Keller?",
+     "Was ist ein treffendes Verb für leises Sprechen?",
+     "Warum vermeiden wir „schön“?"
+    ],
+    "steps": [
+     "Stell dir die Szene genau vor.",
+     "Beschreibe, was die Figur sieht, hört, riecht und fühlt.",
+     "Ergänze Gedanken und wörtliche Rede.",
+     "Achtung: Nicht übertreiben – wenige genaue Details wirken stärker als viele."
+    ],
+    "answers": [
+     "Sehen, hören, riechen, schmecken, fühlen.",
+     "Sinne, Gefühle, wörtliche Rede, treffende Wörter.",
+     "Riechen.",
+     "flüstern.",
+     "Es ist zu allgemein."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l05": {
+   "de": {
+    "title": "Nach Bildern und Reizwörtern erzählen",
+    "theory": "Zu Bildergeschichten oder Reizwörtern erzählen wir eine zusammenhängende Geschichte. Wir erfinden Übergänge zwischen den Bildern, geben den Figuren Namen und Gefühle und finden eine Überschrift, die neugierig macht.",
+    "sample": "Reizwörter: Leuchtturm – Flaschenpost – Gewitter. Idee: Mila findet am Strand eine Flaschenpost mit einem Hilferuf und folgt der Spur zum alten Leuchtturm, während ein Gewitter aufzieht.",
+    "worked": "Alle Reizwörter sind sinnvoll verknüpft: Die Flaschenpost löst die Handlung aus, der Leuchtturm ist das Ziel, das Gewitter steigert die Spannung.",
+    "exercises": [
+     "Erzähle zu den Reizwörtern: Schlüssel, Dachboden, Brief.",
+     "Erfinde einen Übergang zwischen zwei Bildern.",
+     "Gib zwei Figuren Namen und Eigenschaften.",
+     "Finde drei Überschriften und wähle die beste.",
+     "Überarbeite deine Geschichte mit einem Partner."
+    ],
+    "test": [
+     "Was sind Reizwörter?",
+     "Was musst du zwischen Bildern ergänzen?",
+     "Welche Rolle spielt das Gewitter im Beispiel?",
+     "Was macht eine gute Überschrift?",
+     "Was löst die Handlung aus?"
+    ],
+    "steps": [
+     "Verknüpfe die Bilder oder Wörter zu einer Handlung.",
+     "Erfinde Übergänge, Namen und Gefühle.",
+     "Baue Spannung auf und finde eine Überschrift.",
+     "Achtung: Reizwörter sollen wichtig für die Handlung sein, nicht nur kurz erwähnt."
+    ],
+    "answers": [
+     "Wörter, die eine Geschichte anregen.",
+     "Übergänge.",
+     "Es steigert die Spannung.",
+     "Sie macht neugierig, ohne das Ende zu verraten.",
+     "Die Flaschenpost."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l06": {
+   "de": {
+    "title": "Gegenstände und Tiere beschreiben",
+    "theory": "Eine Beschreibung ist sachlich und genau. Wir gehen vom Gesamteindruck zu den Einzelheiten, beschreiben Größe, Form, Farbe, Material und Besonderheiten in sinnvoller Reihenfolge (z. B. von oben nach unten). Wir schreiben im Präsens und verwenden Fachwörter.",
+    "sample": "Mein Fahrrad ist ein blaues Jugendrad mit 26-Zoll-Rädern. Der Rahmen besteht aus Aluminium. Am Lenker befindet sich eine silberne Klingel, unter dem Sattel hängt eine kleine schwarze Werkzeugtasche.",
+    "worked": "Erst der Gesamteindruck (blaues Jugendrad), dann Einzelheiten von vorn nach hinten (Lenker, Sattel). Fachwörter (Rahmen, Lenker) und Präsens.",
+    "exercises": [
+     "Beschreibe deinen Schulrucksack.",
+     "Sammle Fachwörter für ein Fahrrad.",
+     "Beschreibe ein Tier so genau, dass man es erkennt.",
+     "Finde Alternativen zu „hat“ und „ist“.",
+     "Überprüfe eine Beschreibung auf Gefühlswörter."
+    ],
+    "test": [
+     "In welcher Zeitform beschreiben wir?",
+     "Womit beginnt eine Beschreibung?",
+     "Was sind Fachwörter?",
+     "Nenne eine sinnvolle Reihenfolge.",
+     "Woraus besteht der Rahmen?"
+    ],
+    "steps": [
+     "Nenne zuerst den Gesamteindruck.",
+     "Beschreibe Einzelheiten in fester Reihenfolge.",
+     "Nutze Fachwörter und abwechslungsreiche Verben (befindet sich, besteht aus).",
+     "Achtung: Keine Meinung wie „schön“ oder „cool“."
+    ],
+    "answers": [
+     "Im Präsens.",
+     "Mit dem Gesamteindruck.",
+     "Genaue Wörter eines Sachgebiets.",
+     "Von oben nach unten.",
+     "Aus Aluminium."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l07": {
+   "de": {
+    "title": "Wege beschreiben",
+    "theory": "Bei einer Wegbeschreibung erklären wir einem Fremden den Weg genau: Startpunkt, Richtungen (links, rechts, geradeaus), Entfernungen und markante Punkte (Ampel, Kirche). Wir sprechen den Leser mit „du“ oder „Sie“ an und halten die Reihenfolge ein.",
+    "sample": "Vom Bahnhof gehen Sie geradeaus bis zur Ampel. Dort biegen Sie links in die Lindenstraße ein. Nach etwa 200 Metern sehen Sie rechts die Schule mit dem roten Dach.",
+    "worked": "Start (Bahnhof), Richtungen (geradeaus, links), Entfernung (200 Meter) und ein markantes Ziel (rotes Dach) machen den Weg eindeutig.",
+    "exercises": [
+     "Beschreibe deinen Schulweg.",
+     "Ergänze markante Punkte in einer Wegbeschreibung.",
+     "Zeichne eine Skizze zu deiner Beschreibung.",
+     "Formuliere höflich mit „Sie“.",
+     "Lass einen Partner nach deiner Beschreibung laufen."
+    ],
+    "test": [
+     "Was nennt eine Wegbeschreibung zuerst?",
+     "Was sind markante Punkte?",
+     "Wie lang ist der Weg in der Lindenstraße?",
+     "Welche Wörter zeigen Richtungen?",
+     "Warum ist die Reihenfolge wichtig?"
+    ],
+    "steps": [
+     "Nenne den Startpunkt.",
+     "Beschreibe jeden Abschnitt mit Richtung und Orientierungspunkt.",
+     "Gib Entfernungen an und nenne das Ziel.",
+     "Achtung: Rechts und links aus Sicht des Gehenden angeben."
+    ],
+    "answers": [
+     "Den Startpunkt.",
+     "Auffällige Orientierungspunkte.",
+     "Etwa 200 Meter.",
+     "links, rechts, geradeaus.",
+     "Sonst verläuft man sich."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l08": {
+   "de": {
+    "title": "Briefe und E-Mails schreiben",
+    "theory": "Persönliche Briefe richten sich an Bekannte, formelle an Fremde oder Behörden. Ein Brief hat Ort/Datum, Anrede, Text, Grußformel und Unterschrift. In E-Mails kommt ein aussagekräftiger Betreff hinzu. Die Sprache passt zum Empfänger.",
+    "sample": "Betreff: Anfrage Führung für Klasse 5b / Sehr geehrte Damen und Herren, unsere Klasse möchte im Mai Ihr Museum besuchen. Bieten Sie Führungen für Schulklassen an? Mit freundlichen Grüßen, Jana Schmidt",
+    "worked": "Formelle Anrede, klare Anfrage, höfliche Grußformel. Ein persönlicher Brief würde „Liebe …“ und „Viele Grüße“ verwenden.",
+    "exercises": [
+     "Schreibe einen persönlichen Brief an deine Grundschullehrerin.",
+     "Formuliere einen Betreff für eine Anfrage.",
+     "Wandle eine lockere Nachricht in eine formelle E-Mail um.",
+     "Vergleiche persönliche und formelle Anreden.",
+     "Prüfe eine E-Mail auf Höflichkeit."
+    ],
+    "test": [
+     "Was steht in einem Betreff?",
+     "Wie lautet eine formelle Anrede?",
+     "Was ist eine Grußformel für formelle Briefe?",
+     "Wann schreibt man einen persönlichen Brief?",
+     "Was erfragt Jana?"
+    ],
+    "steps": [
+     "Kläre, wer der Empfänger ist.",
+     "Wähle passende Anrede und Sprache.",
+     "Formuliere dein Anliegen klar und schließe höflich.",
+     "Achtung: Anredepronomen Sie, Ihnen, Ihr großschreiben."
+    ],
+    "answers": [
+     "Kurz das Thema.",
+     "Sehr geehrte Damen und Herren,",
+     "Mit freundlichen Grüßen.",
+     "An Bekannte und Freunde.",
+     "Ob es Führungen für Schulklassen gibt."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l09": {
+   "de": {
+    "title": "Merkmale der Volksmärchen",
+    "theory": "Volksmärchen wurden mündlich überliefert und von den Brüdern Grimm gesammelt. Merkmale: formelhafter Anfang und Schluss, unbestimmter Ort und unbestimmte Zeit, Gut und Böse, Zauberwesen, magische Zahlen (3, 7, 12), Aufgaben und Prüfungen, sprechende Tiere und ein gutes Ende.",
+    "sample": "Ein armer Fischer fängt einen Fisch, der sprechen kann. Dreimal darf er sich etwas wünschen. Seine gierige Frau will immer mehr – am Ende verlieren sie alles.",
+    "worked": "Typisch: sprechendes Tier, Zahl drei, Wunsch als Prüfung, Strafe für Gier. Ort und Zeit bleiben unbestimmt.",
+    "exercises": [
+     "Erstelle eine Liste der Märchenmerkmale.",
+     "Untersuche ein Grimm-Märchen auf Merkmale.",
+     "Welche Rolle spielt die Zahl drei?",
+     "Erkläre, was die Frau falsch macht.",
+     "Erzähle ein bekanntes Märchen kurz nach."
+    ],
+    "test": [
+     "Wer sammelte deutsche Volksmärchen?",
+     "Nenne drei Märchenmerkmale.",
+     "Wie werden Ort und Zeit dargestellt?",
+     "Was wird im Beispiel bestraft?",
+     "Wie enden Märchen meist?"
+    ],
+    "steps": [
+     "Lies das Märchen und markiere Anfang und Schluss.",
+     "Suche Figuren, Zauber, Zahlen und Prüfungen.",
+     "Ordne sie in einer Tabelle den Merkmalen zu.",
+     "Achtung: Nicht alle Merkmale kommen in jedem Märchen vor."
+    ],
+    "answers": [
+     "Die Brüder Grimm.",
+     "Zauberwesen, magische Zahlen, gutes Ende.",
+     "Unbestimmt.",
+     "Die Gier.",
+     "Gut."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l10": {
+   "de": {
+    "title": "Figuren und Handlungsschritte im Märchen",
+    "theory": "Märchenfiguren sind meist einfach gezeichnet: ganz gut oder ganz böse, oft ohne Namen (der König, die Stiefmutter). Die Handlung folgt einem Muster: Ausgangslage – Aufgabe oder Notlage – Hilfe (Helfer, Zauber) – Bewährung – Lösung und Belohnung.",
+    "sample": "Ausgangslage: Ein Mädchen lebt bei seiner bösen Stiefmutter. Notlage: Es muss Linsen aus der Asche lesen. Hilfe: Tauben helfen. Lösung: Es heiratet den Prinzen.",
+    "worked": "Die Handlung folgt dem Muster genau. Die Stiefmutter verkörpert das Böse, die Tauben sind Helfer.",
+    "exercises": [
+     "Ordne die Handlungsschritte eines Märchens.",
+     "Unterscheide Helfer und Gegenspieler.",
+     "Beschreibe eine typische Märchenfigur.",
+     "Zeichne die Handlungsschritte als Weg.",
+     "Ergänze in einer Tabelle Gut und Böse."
+    ],
+    "test": [
+     "Wie sind Märchenfiguren gezeichnet?",
+     "Nenne die Handlungsschritte.",
+     "Wer hilft im Beispiel?",
+     "Welche Rolle hat die Stiefmutter?",
+     "Was steht am Ende?"
+    ],
+    "steps": [
+     "Bestimme die Ausgangslage.",
+     "Finde Aufgabe, Hilfe und Bewährung.",
+     "Benenne Lösung und Belohnung oder Strafe.",
+     "Achtung: Märchenfiguren entwickeln sich kaum – sie stehen für Eigenschaften."
+    ],
+    "answers": [
+     "Einfach: ganz gut oder ganz böse.",
+     "Ausgangslage, Aufgabe, Hilfe, Bewährung, Lösung.",
+     "Die Tauben.",
+     "Gegenspielerin, das Böse.",
+     "Belohnung (Hochzeit)."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l11": {
+   "de": {
+    "title": "Ein Märchen umschreiben oder neu erfinden",
+    "theory": "Wir können Märchen weiterschreiben, aus einer anderen Perspektive erzählen oder in die Gegenwart verlegen. Dabei bleiben typische Merkmale erkennbar, wenn wir ein Märchen schreiben; beim modernen Märchen spielen wir bewusst mit ihnen.",
+    "sample": "Rotkäppchen aus Sicht des Wolfs: „Ich hatte seit Tagen nichts gegessen, als ich das Mädchen mit dem roten Käppchen sah …“",
+    "worked": "Durch die Perspektive des Wolfs erfahren wir seine Gedanken. Die bekannte Handlung bleibt, wirkt aber neu.",
+    "exercises": [
+     "Erzähle ein Märchen aus der Sicht einer Nebenfigur.",
+     "Verlege ein Märchen in deine Stadt.",
+     "Erfinde ein Märchen mit drei Prüfungen.",
+     "Schreibe einen neuen Schluss.",
+     "Vergleiche Original und Umschreibung."
+    ],
+    "test": [
+     "Wie kann man ein Märchen umschreiben?",
+     "Aus wessen Sicht wird im Beispiel erzählt?",
+     "Was ändert die Perspektive?",
+     "Was bleibt beim Umschreiben?",
+     "Was ist ein modernes Märchen?"
+    ],
+    "steps": [
+     "Wähle eine Art: Perspektive, Gegenwart, neuer Schluss.",
+     "Plane die Handlung nach dem Märchenmuster.",
+     "Schreibe und prüfe, ob Merkmale erkennbar sind.",
+     "Achtung: In der Ich-Perspektive weiß die Figur nur, was sie selbst erlebt."
+    ],
+    "answers": [
+     "Perspektive wechseln, verlegen, weiterschreiben.",
+     "Aus Sicht des Wolfs.",
+     "Wir erfahren andere Gedanken.",
+     "Die bekannte Handlung oder die Merkmale.",
+     "Ein Märchen, das in der Gegenwart spielt."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l12": {
+   "de": {
+    "title": "Gedichte untersuchen: Vers, Strophe, Reim",
+    "theory": "Gedichte bestehen aus Versen und Strophen. Reimschemata: Paarreim (aabb), Kreuzreim (abab), umarmender Reim (abba). Ein lyrisches Ich kann sprechen, das nicht mit dem Dichter gleichzusetzen ist.",
+    "sample": "Im Garten blüht der Flieder (a), / die Amsel singt im Baum (b), / sie singt die alten Lieder (a), / ich höre sie im Traum (b).",
+    "worked": "Flieder/Lieder und Baum/Traum reimen sich über Kreuz: abab. Das lyrische Ich hört die Amsel im Traum.",
+    "exercises": [
+     "Bestimme das Reimschema eines Gedichts.",
+     "Schreibe eine Strophe im Paarreim.",
+     "Finde Reimwörter zu „Licht“.",
+     "Erkläre: Was ist das lyrische Ich?",
+     "Zeichne zu jeder Strophe ein Bild."
+    ],
+    "test": [
+     "Was ist ein Kreuzreim?",
+     "Was ist ein umarmender Reim?",
+     "Welches Reimschema hat das Beispiel?",
+     "Was ist ein Vers?",
+     "Ist das lyrische Ich der Dichter?"
+    ],
+    "steps": [
+     "Markiere die letzten Wörter jedes Verses.",
+     "Gib gleichen Reimen den gleichen Buchstaben.",
+     "Lies das Schema ab (aabb, abab, abba).",
+     "Achtung: Ein unreiner Reim (Liebe – Triebe) zählt auch als Reim."
+    ],
+    "answers": [
+     "abab.",
+     "abba.",
+     "Kreuzreim (abab).",
+     "Eine Gedichtzeile.",
+     "Nein, nicht unbedingt."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l13": {
+   "de": {
+    "title": "Rhythmus und Metrum",
+    "theory": "Gedichte haben einen Rhythmus aus betonten und unbetonten Silben. Wiederholt sich ein Muster regelmäßig, sprechen wir vom Metrum. Jambus: unbetont-betont (x X), Trochäus: betont-unbetont (X x). Beim Vortrag hilft es, das Metrum zu klopfen.",
+    "sample": "Der Mond ist aufgegangen: der MOND ist AUF ge GAN gen → x X x X x X x (Jambus).",
+    "worked": "Die betonten Silben wechseln regelmäßig mit unbetonten; der Vers beginnt unbetont – das ist ein Jambus.",
+    "exercises": [
+     "Klopfe den Rhythmus deines Namens.",
+     "Bestimme das Metrum: „Sonne, Wolken, Regen“.",
+     "Markiere betonte Silben in einem Vers.",
+     "Schreibe zwei Verse im Trochäus.",
+     "Trage ein Gedicht im Rhythmus vor."
+    ],
+    "test": [
+     "Was ist ein Metrum?",
+     "Wie ist ein Jambus aufgebaut?",
+     "Wie ist ein Trochäus aufgebaut?",
+     "Womit beginnt ein jambischer Vers?",
+     "Wie findest du die Betonung?"
+    ],
+    "steps": [
+     "Sprich den Vers langsam und übertrieben.",
+     "Markiere betonte Silben mit X, unbetonte mit x.",
+     "Suche das wiederkehrende Muster.",
+     "Achtung: Betone nach der natürlichen Aussprache, nicht nach Gefühl."
+    ],
+    "answers": [
+     "Ein regelmäßiges Muster betonter und unbetonter Silben.",
+     "unbetont-betont.",
+     "betont-unbetont.",
+     "Mit einer unbetonten Silbe.",
+     "Durch lautes, übertriebenes Sprechen und Klopfen."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l14": {
+   "de": {
+    "title": "Sprachbilder in Naturgedichten",
+    "theory": "Naturgedichte beschreiben Jahreszeiten, Landschaften und Stimmungen. Sprachbilder: Vergleich (wie, als ob), Metapher (verkürzter Vergleich: das Meer der Blätter), Personifikation (der Herbst malt). Sie erzeugen Bilder und Stimmungen.",
+    "sample": "Der Herbst malt bunte Wälder, / die Blätter tanzen wie Gold im Wind.",
+    "worked": "„Der Herbst malt“: Personifikation. „tanzen wie Gold“: Vergleich. Stimmung: farbenfroh und lebendig.",
+    "exercises": [
+     "Finde Sprachbilder in einem Herbstgedicht.",
+     "Erfinde eine Metapher für den Winter.",
+     "Schreibe einen Vergleich für Regen.",
+     "Beschreibe die Stimmung eines Gedichts.",
+     "Verfasse ein eigenes Jahreszeitengedicht."
+    ],
+    "test": [
+     "Was ist eine Metapher?",
+     "Was ist eine Personifikation?",
+     "Welches Sprachbild: tanzen wie Gold?",
+     "Welche Stimmung erzeugt das Beispiel?",
+     "Woran erkennst du einen Vergleich?"
+    ],
+    "steps": [
+     "Suche Wörter wie „wie“ → Vergleich.",
+     "Prüfe, ob Dinge menschlich handeln → Personifikation.",
+     "Erkläre, welches Bild und welche Stimmung entstehen.",
+     "Achtung: Eine Metapher hat kein „wie“."
+    ],
+    "answers": [
+     "Ein Bild ohne „wie“, verkürzter Vergleich.",
+     "Dinge handeln wie Menschen.",
+     "Vergleich.",
+     "Farbenfroh, lebendig.",
+     "Am Wort „wie“."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l15": {
+   "de": {
+    "title": "Ein Jugendbuch erschließen",
+    "theory": "Bei einer Ganzschrift untersuchen wir Figuren (Eigenschaften, Beziehungen), Handlungsorte und den Handlungsverlauf. Hilfsmittel sind ein Lesetagebuch, eine Figurenkonstellation (Schaubild der Beziehungen) und Kapitelzusammenfassungen.",
+    "sample": "Figurenkonstellation: Hauptfigur Jana – beste Freundin Ella (vertraut) – neuer Mitschüler Ben (misstrauisch, später Freund) – Lehrer Herr Ott (unterstützend).",
+    "worked": "Das Schaubild zeigt Beziehungen und ihre Veränderung (Ben: misstrauisch → Freund). So behalten wir den Überblick über das Buch.",
+    "exercises": [
+     "Erstelle eine Figurenkonstellation zu deinem Buch.",
+     "Fasse ein Kapitel in fünf Sätzen zusammen.",
+     "Beschreibe die Hauptfigur mit Textbelegen.",
+     "Notiere, wie sich eine Beziehung verändert.",
+     "Schreibe eine Buchempfehlung."
+    ],
+    "test": [
+     "Was zeigt eine Figurenkonstellation?",
+     "Wie verändert sich die Beziehung zu Ben?",
+     "Was ist eine Ganzschrift?",
+     "Wozu dient eine Kapitelzusammenfassung?",
+     "Was ist ein Textbeleg?"
+    ],
+    "steps": [
+     "Lies kapitelweise und notiere Wichtiges.",
+     "Stelle Figuren und Beziehungen in einem Schaubild dar.",
+     "Belege Aussagen mit Seitenzahlen.",
+     "Achtung: Eigenschaften immer mit Textstellen begründen."
+    ],
+    "answers": [
+     "Die Beziehungen der Figuren.",
+     "Von misstrauisch zu Freund.",
+     "Ein ganzes Buch.",
+     "Den Überblick zu behalten.",
+     "Eine Textstelle als Beweis."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l16": {
+   "de": {
+    "title": "Sachtexte lesen und auswerten",
+    "theory": "Sachtexte informieren. Mit der Fünf-Schritt-Lesemethode erschließen wir sie: 1. Überblick verschaffen, 2. Fragen stellen, 3. gründlich lesen und markieren, 4. Abschnitte zusammenfassen, 5. das Wichtigste wiederholen. Diagramme und Bilder ergänzen den Text.",
+    "sample": "Text über Wölfe: Abschnitt 1 – Lebensraum, Abschnitt 2 – Rudel, Abschnitt 3 – Rückkehr nach Deutschland. Zusammenfassung: Wölfe leben in Rudeln und kehren seit dem Jahr 2000 nach Deutschland zurück.",
+    "worked": "Jeder Abschnitt erhält eine Zwischenüberschrift; die Zusammenfassung enthält nur die Kernaussagen.",
+    "exercises": [
+     "Wende die Fünf-Schritt-Methode auf einen Sachtext an.",
+     "Finde Zwischenüberschriften.",
+     "Markiere Schlüsselbegriffe.",
+     "Werte ein Diagramm aus.",
+     "Erstelle ein Lernplakat."
+    ],
+    "test": [
+     "Nenne die fünf Schritte.",
+     "Was steht in einer Zusammenfassung?",
+     "Was sind Schlüsselbegriffe?",
+     "Wozu dienen Zwischenüberschriften?",
+     "Wie leben Wölfe?"
+    ],
+    "steps": [
+     "Verschaffe dir einen Überblick (Überschrift, Bilder).",
+     "Lies gründlich und markiere sparsam.",
+     "Fasse jeden Abschnitt zusammen.",
+     "Achtung: Eigene Meinung gehört nicht in die Zusammenfassung."
+    ],
+    "answers": [
+     "Überblick, Fragen, Lesen, Zusammenfassen, Wiederholen.",
+     "Die Kernaussagen.",
+     "Die wichtigsten Wörter.",
+     "Sie gliedern den Text.",
+     "In Rudeln."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l17": {
+   "de": {
+    "title": "Theater spielen: Szenen gestalten",
+    "theory": "Ein Theatertext (Drama) besteht aus Dialogen und Regieanweisungen. Beim szenischen Spiel setzen wir Stimme, Mimik, Gestik und Körperhaltung ein. Standbilder (eingefrorene Szenen) zeigen Beziehungen zwischen Figuren.",
+    "sample": "Szene: Mia (verlegen, schaut zu Boden): Ich habe deine Jacke kaputtgemacht. / Tom (verschränkt die Arme): Das glaube ich nicht!",
+    "worked": "Die Regieanweisungen zeigen Gefühle (verlegen, verärgert). Im Standbild stünde Mia gebeugt, Tom mit verschränkten Armen.",
+    "exercises": [
+     "Baut ein Standbild zu einem Streit.",
+     "Schreibe eine Szene mit Regieanweisungen.",
+     "Sprich einen Satz mit drei Gefühlen.",
+     "Spielt eine Szene vor.",
+     "Gebt euch Rückmeldung zu Mimik und Gestik."
+    ],
+    "test": [
+     "Was sind Regieanweisungen?",
+     "Was ist ein Standbild?",
+     "Wie fühlt sich Mia?",
+     "Was zeigt Tom mit verschränkten Armen?",
+     "Womit gestalten Schauspieler eine Rolle?"
+    ],
+    "steps": [
+     "Lies die Szene und kläre die Gefühle.",
+     "Probiere Stimme, Mimik und Gestik aus.",
+     "Spiele und lass dir Rückmeldung geben.",
+     "Achtung: Sprich zum Publikum und nicht zu leise."
+    ],
+    "answers": [
+     "Hinweise, wie gespielt und gesprochen wird.",
+     "Eine eingefrorene Szene.",
+     "Verlegen.",
+     "Ablehnung, Ärger.",
+     "Stimme, Mimik, Gestik, Körperhaltung."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l18": {
+   "de": {
+    "title": "Nomen, Artikel und Kasus",
+    "theory": "Nomen haben ein Genus (maskulin, feminin, neutrum), einen Numerus (Singular, Plural) und stehen in einem Kasus: Nominativ (wer/was?), Genitiv (wessen?), Dativ (wem?), Akkusativ (wen/was?). Die Kasusendung zeigen oft Artikel und Endung: des Baumes.",
+    "sample": "Der Hund des Nachbarn bringt dem Kind den Ball.",
+    "worked": "Der Hund: Nominativ. des Nachbarn: Genitiv. dem Kind: Dativ. den Ball: Akkusativ.",
+    "exercises": [
+     "Dekliniere „das Fenster“ im Singular.",
+     "Bestimme die Kasus: Ich schenke meiner Schwester ein Buch.",
+     "Bilde den Genitiv: der Lehrer.",
+     "Bestimme Genus und Numerus: die Mäuse.",
+     "Schreibe einen Satz mit allen vier Kasus."
+    ],
+    "test": [
+     "Wie fragst du nach dem Genitiv?",
+     "Welcher Kasus: dem Kind?",
+     "Was ist das Genus von „Tisch“?",
+     "Was bedeutet Numerus?",
+     "Welcher Kasus: den Ball?"
+    ],
+    "steps": [
+     "Suche zuerst das Prädikat im Satz.",
+     "Frage mit wer/wessen/wem/wen nach dem Nomen.",
+     "Bestimme Kasus an Artikel und Endung.",
+     "Achtung: Im Genitiv bekommen maskuline und neutrale Nomen oft -s oder -es."
+    ],
+    "answers": [
+     "Wessen?",
+     "Dativ.",
+     "Maskulin.",
+     "Einzahl oder Mehrzahl.",
+     "Akkusativ."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l19": {
+   "de": {
+    "title": "Pronomen: Personal-, Possessiv-, Demonstrativpronomen",
+    "theory": "Personalpronomen ersetzen Nomen (ich, du, er, sie, es …). Possessivpronomen zeigen Besitz (mein, dein, sein, ihr …). Demonstrativpronomen weisen auf etwas hin (dieser, jener, derjenige). Pronomen machen Texte flüssiger.",
+    "sample": "Dieses Buch gehört meiner Freundin. Sie hat es von ihrem Opa bekommen.",
+    "worked": "Dieses: Demonstrativpronomen. meiner, ihrem: Possessivpronomen. Sie, es: Personalpronomen.",
+    "exercises": [
+     "Ersetze die Nomen durch Personalpronomen.",
+     "Setze Possessivpronomen ein: Das ist ___ Fahrrad (gehört uns).",
+     "Finde Demonstrativpronomen in einem Text.",
+     "Verbessere einen Text mit vielen Wiederholungen.",
+     "Bestimme die Pronomen: Jener Hund dort ist seiner."
+    ],
+    "test": [
+     "Was ersetzen Personalpronomen?",
+     "Was zeigen Possessivpronomen?",
+     "Nenne ein Demonstrativpronomen.",
+     "Bestimme: ihrem.",
+     "Warum verwenden wir Pronomen?"
+    ],
+    "steps": [
+     "Frage: Ersetzt das Wort ein Nomen? → Personalpronomen.",
+     "Zeigt es Besitz? → Possessivpronomen.",
+     "Weist es hin? → Demonstrativpronomen.",
+     "Achtung: Der Bezug muss eindeutig bleiben."
+    ],
+    "answers": [
+     "Nomen.",
+     "Besitz.",
+     "dieser.",
+     "Possessivpronomen.",
+     "Für einen flüssigen Text ohne Wiederholungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l20": {
+   "de": {
+    "title": "Verben: Tempus und Stammformen",
+    "theory": "Verben bilden sechs Tempora: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I und Futur II. Die Stammformen (Infinitiv, Präteritum, Partizip II) helfen bei der Bildung: gehen – ging – gegangen. Starke Verben wechseln den Stammvokal, schwache bilden -te.",
+    "sample": "Morgen werde ich das Buch gelesen haben. Gestern hatte ich schon die Hälfte gelesen.",
+    "worked": "werde gelesen haben: Futur II (abgeschlossen in der Zukunft). hatte gelesen: Plusquamperfekt (vor einem vergangenen Zeitpunkt).",
+    "exercises": [
+     "Bilde alle Tempora von „schreiben“ in der 1. Person Singular.",
+     "Nenne die Stammformen von „bleiben“.",
+     "Bestimme das Tempus: Sie war gelaufen.",
+     "Bilde das Futur II: wir fahren.",
+     "Ordne zehn Verben in stark und schwach."
+    ],
+    "test": [
+     "Wie viele Tempora gibt es?",
+     "Was drückt das Futur II aus?",
+     "Stammformen von „gehen“?",
+     "Welches Tempus: hatte gelesen?",
+     "Woran erkennst du schwache Verben?"
+    ],
+    "steps": [
+     "Bestimme das Hilfsverb (haben, sein, werden).",
+     "Prüfe, ob ein Partizip II dabei ist.",
+     "Ordne das Tempus zu.",
+     "Achtung: Futur II = werden + Partizip II + haben/sein."
+    ],
+    "answers": [
+     "Sechs.",
+     "Etwas ist in der Zukunft abgeschlossen.",
+     "gehen, ging, gegangen.",
+     "Plusquamperfekt.",
+     "Präteritum auf -te."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l21": {
+   "de": {
+    "title": "Adjektive und Adverbien",
+    "theory": "Adjektive beschreiben Eigenschaften und können gesteigert und dekliniert werden (das schnelle Auto). Adverbien geben Umstände an – Ort (dort), Zeit (morgen), Art (gern), Grund (deshalb) – und werden nicht dekliniert.",
+    "sample": "Morgen fährt das schnelle Auto dort sehr vorsichtig.",
+    "worked": "schnell, vorsichtig: Adjektive (Eigenschaft). morgen (Zeit), dort (Ort), sehr (Grad): Adverbien.",
+    "exercises": [
+     "Steigere: hoch, gut, nah.",
+     "Finde die Adverbien: Gestern waren wir dort.",
+     "Dekliniere: der kleine Hund (Singular).",
+     "Unterscheide Adjektiv und Adverb in einem Satz.",
+     "Schreibe einen Satz mit drei Adverbien."
+    ],
+    "test": [
+     "Was beschreiben Adjektive?",
+     "Was geben Adverbien an?",
+     "Werden Adverbien dekliniert?",
+     "Bestimme: morgen.",
+     "Steigere „gut“."
+    ],
+    "steps": [
+     "Frage: Wie ist etwas? → Adjektiv.",
+     "Frage: Wann, wo, wie, warum geschieht es? → oft Adverb.",
+     "Prüfe: Lässt es sich deklinieren? Dann Adjektiv.",
+     "Achtung: Adjektive können auch adverbial gebraucht werden: Er läuft schnell."
+    ],
+    "answers": [
+     "Eigenschaften.",
+     "Umstände wie Ort, Zeit, Art, Grund.",
+     "Nein.",
+     "Adverb der Zeit.",
+     "gut, besser, am besten."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l22": {
+   "de": {
+    "title": "Satzglieder und Umstellprobe",
+    "theory": "Satzglieder erkennt man mit der Umstellprobe. Wir bestimmen Subjekt, Prädikat, Objekte (Akkusativ, Dativ, Genitiv) und adverbiale Bestimmungen (Zeit, Ort, Art und Weise, Grund). Das Prädikat steht im Aussagesatz an zweiter Stelle.",
+    "sample": "Wegen des Regens spielten die Kinder gestern in der Halle Fußball.",
+    "worked": "Prädikat: spielten. Subjekt: die Kinder. Akkusativobjekt: Fußball. Grund: wegen des Regens. Zeit: gestern. Ort: in der Halle.",
+    "exercises": [
+     "Stelle den Beispielsatz dreimal um.",
+     "Bestimme alle Satzglieder: Am Montag schreibt die Klasse eine Arbeit.",
+     "Erfrage die adverbiale Bestimmung des Grundes.",
+     "Bilde einen Satz mit Dativ- und Akkusativobjekt.",
+     "Finde einen Satz mit Genitivobjekt (gedenken)."
+    ],
+    "test": [
+     "Wozu dient die Umstellprobe?",
+     "Welche Frage gehört zur adverbialen Bestimmung des Ortes?",
+     "Bestimme: wegen des Regens.",
+     "Wo steht das Prädikat im Aussagesatz?",
+     "Bestimme: Fußball."
+    ],
+    "steps": [
+     "Stelle um und markiere, was zusammenbleibt.",
+     "Bestimme Prädikat und Subjekt.",
+     "Erfrage Objekte und Adverbiale.",
+     "Achtung: Ein Satzglied kann aus mehreren Wörtern bestehen."
+    ],
+    "answers": [
+     "Satzglieder zu erkennen.",
+     "Wo?",
+     "Adverbiale Bestimmung des Grundes.",
+     "An zweiter Stelle.",
+     "Akkusativobjekt."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l23": {
+   "de": {
+    "title": "Satzreihe und Satzgefüge",
+    "theory": "Eine Satzreihe verbindet zwei Hauptsätze (oft mit und, oder, aber, denn). Ein Satzgefüge verbindet Haupt- und Nebensatz (mit weil, dass, wenn, obwohl …); im Nebensatz steht das finite Verb am Ende. Zwischen den Teilsätzen steht meist ein Komma.",
+    "sample": "Satzreihe: Es regnet, aber wir gehen spazieren. Satzgefüge: Wir gehen spazieren, obwohl es regnet.",
+    "worked": "aber verbindet zwei Hauptsätze (Verb an zweiter Stelle). obwohl leitet einen Nebensatz ein (Verb „regnet“ am Ende).",
+    "exercises": [
+     "Bilde eine Satzreihe mit „denn“.",
+     "Bilde ein Satzgefüge mit „weil“.",
+     "Bestimme: Ich weiß, dass du kommst.",
+     "Setze die Kommas in drei Sätzen.",
+     "Verwandle eine Satzreihe in ein Satzgefüge."
+    ],
+    "test": [
+     "Was ist eine Satzreihe?",
+     "Was ist ein Satzgefüge?",
+     "Wo steht das Verb im Nebensatz?",
+     "Ist „denn“ eine Nebensatzkonjunktion?",
+     "Bestimme: Ich bleibe, weil es regnet."
+    ],
+    "steps": [
+     "Prüfe die Stellung des Verbs in jedem Teilsatz.",
+     "Verb an zweiter Stelle → Hauptsatz; am Ende → Nebensatz.",
+     "Setze das Komma zwischen die Teilsätze.",
+     "Achtung: „denn“ verbindet Hauptsätze, „weil“ leitet einen Nebensatz ein."
+    ],
+    "answers": [
+     "Zwei verbundene Hauptsätze.",
+     "Hauptsatz mit Nebensatz.",
+     "Am Ende.",
+     "Nein.",
+     "Satzgefüge."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l24": {
+   "de": {
+    "title": "Schärfung und Dehnung",
+    "theory": "Nach einem kurzen Vokal folgen meist zwei Konsonanten; hört man nur einen, wird er verdoppelt (Mitte, kommen) – statt kk steht ck, statt zz tz. Lange Vokale bleiben oft unmarkiert (Name), manchmal mit Dehnungs-h (Zahl), Doppelvokal (Boot) oder ie (Liebe).",
+    "sample": "Im Boot zählen wir die Wellen, während die Möwen über dem Meer kreisen.",
+    "worked": "Boot (Doppelvokal), zählen (Dehnungs-h), Wellen (kurzes e → ll), Meer (Doppelvokal).",
+    "exercises": [
+     "Ordne: Kamm, Kahn, Kran, Kanne nach Länge des Vokals.",
+     "Ergänze ck oder k: Bä_er, Bal_on.",
+     "Finde fünf Wörter mit Doppelvokal.",
+     "Erkläre die Schreibung von „Mitte“.",
+     "Diktiert euch zehn Wörter mit Dehnung und Schärfung."
+    ],
+    "test": [
+     "Was folgt nach kurzem Vokal?",
+     "Was steht statt kk?",
+     "Nenne ein Wort mit Doppelvokal.",
+     "Wie wird langes i meist geschrieben?",
+     "Warum schreibt man „zählen“ mit h?"
+    ],
+    "steps": [
+     "Sprich das Wort und bestimme die Vokallänge.",
+     "Kurz: Folgen zwei Konsonanten? Sonst verdoppeln.",
+     "Lang: Prüfe ie, h oder Doppelvokal mit dem Wörterbuch.",
+     "Achtung: Nach l, n, r steht kein ck oder tz."
+    ],
+    "answers": [
+     "Zwei Konsonanten.",
+     "ck.",
+     "Boot.",
+     "ie.",
+     "Es ist ein Merkwort mit Dehnungs-h."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l25": {
+   "de": {
+    "title": "Groß- und Kleinschreibung",
+    "theory": "Großgeschrieben werden Satzanfänge, Nomen, Eigennamen und Nominalisierungen. Nominalisierte Verben und Adjektive erkennt man an Begleitern: Artikel (das Schwimmen), Präpositionen mit Artikel (beim Lesen), Mengenwörter (etwas Gutes, nichts Neues), Possessivpronomen (dein Lachen).",
+    "sample": "Beim Wandern erlebten wir viel Schönes und nichts Langweiliges.",
+    "worked": "beim → Wandern; viel → Schönes; nichts → Langweiliges. Ohne Begleiter: Wir wandern; es war schön.",
+    "exercises": [
+     "Schreibe richtig: das (L/l)aufen fällt ihm schwer.",
+     "Finde die Begleiter in drei Sätzen.",
+     "Bilde Nominalisierungen mit „etwas“.",
+     "Verbessere: Zum lesen fehlt mir die zeit.",
+     "Schreibe einen Text mit fünf Nominalisierungen."
+    ],
+    "test": [
+     "Was wird großgeschrieben?",
+     "Woran erkennt man Nominalisierungen?",
+     "Groß oder klein: nichts (N/n)eues?",
+     "Groß oder klein: Wir (L/l)esen.",
+     "Nenne drei Begleiter."
+    ],
+    "steps": [
+     "Suche vor dem Wort einen Begleiter.",
+     "Mit Begleiter → großschreiben.",
+     "Ohne Begleiter → Wortart prüfen.",
+     "Achtung: Begleiter können „versteckt“ sein: beim = bei dem."
+    ],
+    "answers": [
+     "Satzanfänge, Nomen, Eigennamen, Nominalisierungen.",
+     "An Begleitern.",
+     "Groß: nichts Neues.",
+     "Klein.",
+     "das, beim, etwas."
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l26": {
+   "de": {
+    "title": "Kommas bei Aufzählungen, Anreden und Satzgefügen",
+    "theory": "Kommas stehen bei Aufzählungen (nicht vor und/oder), bei Anreden und Ausrufen (Paul, komm!), zwischen Hauptsätzen ohne und/oder und zwischen Haupt- und Nebensatz.",
+    "sample": "Lisa, bring bitte Brot, Käse und Tomaten mit, weil wir heute picknicken.",
+    "worked": "Lisa: Anrede. Brot, Käse und Tomaten: Aufzählung ohne Komma vor „und“. weil wir heute picknicken: Nebensatz.",
+    "exercises": [
+     "Setze die Kommas: Max kommst du mit ins Kino?",
+     "Setze die Kommas: Wir kaufen Äpfel Birnen und Pflaumen.",
+     "Setze die Kommas: Ich weiß dass du recht hast.",
+     "Erkläre jede Kommaregel mit einem Beispiel.",
+     "Korrigiere einen Text mit fehlenden Kommas."
+    ],
+    "test": [
+     "Steht vor „und“ in einer Aufzählung ein Komma?",
+     "Wie wird eine Anrede abgetrennt?",
+     "Steht vor „weil“ ein Komma?",
+     "Nenne zwei Kommaregeln.",
+     "Setze ein: Oh_ das ist schön!"
+    ],
+    "steps": [
+     "Suche Aufzählungen, Anreden und Ausrufe.",
+     "Suche Nebensätze (Verb am Ende).",
+     "Setze die Kommas nach den Regeln.",
+     "Achtung: Kein Komma vor „und“ bei einfacher Aufzählung."
+    ],
+    "answers": [
+     "Nein.",
+     "Mit Komma.",
+     "Ja.",
+     "Aufzählung, Nebensatz.",
+     "Oh, das ist schön!"
+    ]
+   }
+  }
+ }
+}

@@ -3,7 +3,7 @@
  "country": "DE",
  "stage": "beginner",
  "grade": "2",
- "version": "5a0849f756742f231e462b9bd92e8c1991ba399bd4ca4dd268868ee1bc800644",
+ "version": "097a9ca05757b15be5218359ad0b5d51b14a7c11603586f0d06b53cf1737f7ba",
  "source": "https://deutsches-schulportal.de/content/uploads/2022/06/WeBis_D_M_P-SI_Beschluss_378KMK_23062022.pdf",
  "sourceTitle": "KMK: Bildungsstandards im Fach Deutsch für den Primarbereich (i. d. F. vom 23.06.2022) und Kerncurriculum Hessen Primarstufe Deutsch: Sprechen und Zuhören; Schreiben; Lesen – mit Texten und Medien umgehen; Sprache und Sprachgebrauch untersuchen. Klasse 2 nach der Abfolge gängiger zugelassener Sprach- und Lesebücher (ABC und Wörterbuch, Wortarten, Satzzeichen, Rechtschreibstrategien, Erzählen, Gedichte, Sachtexte); eigene Materialien, kein Text aus einem Schulbuch",
  "status": "partial-original-material-independent-review-pending",
@@ -200,7 +200,7 @@
     "title": "Im Wörterbuch nachschlagen",
     "theory": "Im Wörterbuch stehen die Wörter nach dem ABC. Oben auf der Seite stehen Leitwörter: das erste und das letzte Wort der Seite. So weißt du schnell, ob dein Wort auf dieser Seite steht. Nomen findest du in der Einzahl, Verben in der Grundform.",
     "sample": "Ich suche das Wort „Kerze“. Ich schlage bei K auf. Die Leitwörter heißen „Keks – Kino“. Kerze steht dazwischen.",
-    "worked": "Kerze beginnt mit Ke. Keks beginnt auch mit Ke, aber s kommt nach r? Nein: r kommt vor s. Also steht Kerze vor Keks. Ich blättere eine Seite zurück.",
+    "worked": "Kerze und Keks beginnen beide mit Ke. Dann vergleiche ich den dritten Buchstaben: k (Keks) kommt im Alphabet vor r (Kerze). Also steht Kerze nach Keks und vor Kino – auf dieser Seite.",
     "exercises": [
      "Schlage das Wort „Garten“ nach.",
      "Auf welcher Seite steht „Löwe“?",
