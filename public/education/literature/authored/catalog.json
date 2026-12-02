@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "1785a5b67d91a2b0fd678ad8095bb34d7bfdbd11a26e9dcdcf301b5d9a98ed00",
+ "version": "c3ec3513fb4932ca3ef1d36b36abfaf9227de63935184ef5fa8b933baea45857",
  "years": [
   {
    "country": "AD",
@@ -171,6 +171,45 @@
      "name": "Čeština",
      "file": "cs-1",
      "version": "659f92d1c27df0db8620077466e859d591a88e6baead922570c8e2d9447fcdcd"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-1",
+     "version": "5eaadea0308594e358c7afede57102b15742cc19d4c371e284a12246114c9207"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-2",
+     "version": "e3924eedda329834b4c8af70e72df9511f7a3b5c8272d02248fb6b7499c49152"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-3",
+     "version": "ea49b7a421dc3c1c9989551b4caf0297cf44874e6093859f82e103a1c36e8b87"
     }
    ]
   },

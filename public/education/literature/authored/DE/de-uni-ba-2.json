@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "e3924eedda329834b4c8af70e72df9511f7a3b5c8272d02248fb6b7499c49152",
+ "source": "https://www.uni-frankfurt.de/169960708/05_BA_HF_Germanistik_mit_Unterschrift.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor of Arts Germanistik (Hauptfach), Studiengangspezifischer Anhang vom 12. Februar 2025, 2. Studienjahr: Qualifizierungsphase I mit GER Q-1 Ältere deutsche Literatur I, GER Q-2 Neuere deutsche Literatur I, GER Q-3 Kinder- und Jugendliteratur I, GER Q-4 Sprachwissenschaft I: Sprachwissenschaftliche Grundlagen; jede Universität hat einen eigenen Studienplan, Reihenfolge und Bezeichnungen können abweichen; eigene Materialien, kein Text aus einem Lehrbuch oder einer Vorlesung",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Germanistik · Bachelor, 2. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Studienplan, keine offizielle Prüfung und kein Text aus einem Lehrbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "GER Q-1: Ältere deutsche Literatur I",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04",
+    "eu-year-de-advanced-uni-ba-2-l05"
+   ]
+  },
+  {
+   "title": "GER Q-2: Literaturtheorie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07",
+    "eu-year-de-advanced-uni-ba-2-l08",
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10"
+   ]
+  },
+  {
+   "title": "GER Q-2: Neuere deutsche Literatur I – Werke und Gattungen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12",
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15"
+   ]
+  },
+  {
+   "title": "GER Q-3: Kinder- und Jugendliteratur I",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18",
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20"
+   ]
+  },
+  {
+   "title": "GER Q-4: Sprachwissenschaftliche Grundlagen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24",
+    "eu-year-de-advanced-uni-ba-2-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Handschriften, Überlieferung und Edition",
+    "theory": "Mittelalterliche Texte sind in Handschriften (Codices) aus Pergament oder Papier überliefert, die von Schreibern abgeschrieben wurden; jede Abschrift kann Abweichungen (Varianten) enthalten. Die Kodikologie untersucht die Handschrift als Gegenstand, die Paläographie die Schrift. Karl Lachmann versuchte im 19. Jahrhundert, aus den Varianten einen ursprünglichen Text zu rekonstruieren. Die „New Philology“ betont dagegen die Gleichwertigkeit der Fassungen (Varianz). Wichtige Sammelhandschriften sind die Große Heidelberger Liederhandschrift (Codex Manesse) und die Nibelungenhandschriften A, B und C.",
+    "sample": "Eine Strophe Walthers steht in drei Handschriften in jeweils anderer Reihenfolge.",
+    "worked": "Eine rekonstruierende Edition wählt eine Reihenfolge als ursprünglich. Eine fassungsorientierte Edition druckt die Fassungen nebeneinander, weil jede eine eigene Gebrauchsform sein kann.",
+    "exercises": [
+     "Erkläre die Begriffe Kodikologie und Paläographie.",
+     "Vergleiche Lachmanns Methode mit der New Philology.",
+     "Was ist der Codex Manesse?",
+     "Beschreibe den Apparat einer kritischen Edition.",
+     "Warum sind Varianten für die Deutung wichtig?"
+    ],
+    "test": [
+     "Was ist ein Codex?",
+     "Was untersucht die Paläographie?",
+     "Was wollte Lachmann rekonstruieren?",
+     "Was betont die New Philology?",
+     "Wie geht eine fassungsorientierte Edition mit Varianten um?"
+    ],
+    "steps": [
+     "Bestimme die Überlieferung.",
+     "Vergleiche die Fassungen.",
+     "Beschreibe die Editionsentscheidung.",
+     "Beurteile die Folgen für die Deutung."
+    ],
+    "answers": [
+     "ein gebundenes Handschriftenbuch",
+     "die Schrift",
+     "einen ursprünglichen Text",
+     "die Gleichwertigkeit der Fassungen",
+     "sie druckt die Fassungen nebeneinander"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Wolfram von Eschenbach: Parzival",
+    "theory": "Wolframs „Parzival“ (um 1200–1210) erzählt vom tumben Toren, den seine Mutter Herzeloyde fern von Rittertum aufzieht. Er wird Ritter, versäumt aber auf der Gralsburg die Mitleidsfrage an den leidenden König Anfortas und wird verflucht. Nach Jahren der Gottesferne findet er durch Belehrung beim Einsiedler Trevrizent zu Demut und darf schließlich die Frage stellen und Gralskönig werden. Parallel erzählt der Roman von Gawan, dem vorbildlichen Artusritter. Der Erzähler tritt oft selbstironisch hervor.",
+    "sample": "Parzival schweigt vor Anfortas, weil Gurnemanz ihm geraten hat, nicht zu viel zu fragen.",
+    "worked": "Er befolgt eine höfische Regel mechanisch und übersieht das Leiden des anderen. Der Roman zeigt, dass äußere Regeln ohne Mitleid (triuwe, erbärmde) nicht genügen.",
+    "exercises": [
+     "Fasse Parzivals Weg in Stationen zusammen.",
+     "Warum stellt Parzival die Frage nicht?",
+     "Welche Rolle spielt Trevrizent?",
+     "Vergleiche Parzival und Gawan.",
+     "Untersuche die Rolle des Erzählers in einer Passage."
+    ],
+    "test": [
+     "Wer zog Parzival fern vom Rittertum auf?",
+     "Welche Frage versäumt Parzival?",
+     "Wer belehrt ihn über Demut?",
+     "Warum schweigt Parzival vor Anfortas?",
+     "Wer ist der zweite Held des Romans?"
+    ],
+    "steps": [
+     "Gliedere den Handlungsweg.",
+     "Danach: Bestimme die Krise.",
+     "Untersuche die Lösung.",
+     "Deute das Menschenbild."
+    ],
+    "answers": [
+     "seine Mutter Herzeloyde",
+     "die Mitleidsfrage",
+     "der Einsiedler Trevrizent",
+     "er befolgt eine Regel mechanisch",
+     "Gawan"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Gottfried von Straßburg: Tristan",
+    "theory": "Gottfrieds „Tristan“ (um 1210, unvollendet) erzählt von Tristan und Isolde, die durch einen Minnetrank unauflöslich verbunden sind, obwohl Isolde König Marke heiratet. Gottfried widmet sein Werk den „edelen herzen“, die Liebe als Einheit von Freude und Leid verstehen. Die Liebe gerät in Konflikt mit Ehe, Treue gegenüber dem König und höfischer Ehre. Berühmt ist die Minnegrotte als idealer Ort der Liebe. Gottfrieds Stil ist kunstvoll, mit Wortspielen und Antithesen; im Literaturexkurs bewertet er Zeitgenossen.",
+    "sample": "Isolde lässt beim Gottesurteil Tristan als Pilger verkleidet auftreten und schwört, nur in den Armen ihres Mannes und dieses Pilgers gelegen zu haben.",
+    "worked": "Der Schwur ist wörtlich wahr und doch eine List. Gottfried kommentiert, Christus sei „wintschaffen“ wie ein Ärmel; so wird das Gottesurteil ironisch infrage gestellt.",
+    "exercises": [
+     "Fasse die Handlung bis zur Minnegrotte zusammen.",
+     "Erkläre die Bedeutung des Minnetranks.",
+     "Deute die Szene des Gottesurteils.",
+     "Wen meint Gottfried mit den „edelen herzen“?",
+     "Vergleiche Tristanliebe und Minnesang."
+    ],
+    "test": [
+     "Was verbindet Tristan und Isolde?",
+     "Wen heiratet Isolde?",
+     "Wem widmet Gottfried sein Werk?",
+     "Warum ist Isoldes Schwur eine List?",
+     "Wie heißt der ideale Ort der Liebe?"
+    ],
+    "steps": [
+     "Bestimme den Konflikt.",
+     "Untersuche die Rolle des Erzählers.",
+     "Analysiere Stilmittel.",
+     "Deute das Liebeskonzept."
+    ],
+    "answers": [
+     "ein Minnetrank",
+     "König Marke",
+     "den edlen Herzen",
+     "er ist wörtlich wahr, aber täuschend",
+     "die Minnegrotte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Walther von der Vogelweide: Sangspruchdichtung",
+    "theory": "Neben dem Minnesang verfasste Walther Sangsprüche: einstrophige, gesungene Dichtungen zu Politik, Moral und Religion. Im „Reichston“ („Ich saz ûf eime steine“) denkt er über das Verhältnis von Ehre, Besitz und Gottes Gnade nach und beklagt den Thronstreit nach 1198. Walther stand im Dienst wechselnder Herren und kommentierte Kaiser und Papst. Der Sangspruch ist damit eine frühe Form politischer Lyrik; Walther stellt sich selbst als nachdenkenden Sprecher dar.",
+    "sample": "„Ich saz ûf eime steine, / und dahte bein mit beine“",
+    "worked": "Das Bild des sitzenden, nachdenkenden Sängers (Denkerpose) wurde berühmt, auch durch die Miniatur im Codex Manesse. Es eröffnet eine politische Reflexion über eine Welt ohne Frieden und Recht.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Minnesang und Sangspruch.",
+     "Übersetze die ersten vier Verse des Reichstons.",
+     "Welchen politischen Konflikt kommentiert Walther?",
+     "Wie stellt sich Walther selbst dar?",
+     "Warum war Walther von Gönnern abhängig?"
+    ],
+    "test": [
+     "Was ist ein Sangspruch?",
+     "Wie beginnt der Reichston?",
+     "Wen kommentierte Walther?",
+     "Welche Pose zeigt der Anfang?",
+     "Wo ist Walther in dieser Pose abgebildet?"
+    ],
+    "steps": [
+     "Bestimme die Gattung.",
+     "Danach: Übersetze den Text.",
+     "Beziehe den historischen Kontext ein.",
+     "Deute die Sprecherrolle."
+    ],
+    "answers": [
+     "eine gesungene Dichtung zu Politik, Moral und Religion",
+     "„Ich saz ûf eime steine“",
+     "Kaiser und Papst",
+     "eine Denkerpose",
+     "im Codex Manesse"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Heldenepik und Artusroman im Vergleich",
+    "theory": "Heldenepik und Artusroman sind die großen erzählenden Gattungen um 1200. Die Heldenepik (Nibelungenlied, Kudrun, Dietrichepik) ist anonym, stofflich in einer heroischen Vorzeit verwurzelt, strophisch und oft tragisch. Der Artusroman (Hartmann, Wolfram) nennt seinen Autor, beruht auf französischen Vorlagen, ist in Reimpaarversen verfasst und endet versöhnlich mit der Wiederherstellung der höfischen Ordnung. In beiden geht es um Ehre, aber ihre Weltdeutung ist verschieden.",
+    "sample": "Das Nibelungenlied endet mit „daz ist der Nibelunge nôt“, der „Erec“ mit Fest und Herrschaft.",
+    "worked": "Die Heldenepik erzählt den Untergang, der Artusroman die Bewährung und Integration des Helden. Gattungswahl ist damit auch eine Weltdeutung.",
+    "exercises": [
+     "Vergleiche Heldenepik und Artusroman in einer Tabelle.",
+     "Warum ist die Heldenepik anonym?",
+     "Was bedeutet Reimpaarvers?",
+     "Wie gehen beide Gattungen mit Gewalt um?",
+     "Erkläre den Ausdruck „der Nibelunge nôt“."
+    ],
+    "test": [
+     "Welche Versform hat der Artusroman?",
+     "Wie enden Heldenepen oft?",
+     "Woher stammen die Vorlagen des Artusromans?",
+     "Was erzählt der Artusroman am Ende?",
+     "Nenne ein Heldenepos außer dem Nibelungenlied."
+    ],
+    "steps": [
+     "Bestimme die Gattung.",
+     "Vergleiche Form und Autorschaft.",
+     "Vergleiche den Schluss.",
+     "Deute die Weltsicht."
+    ],
+    "answers": [
+     "Reimpaarverse",
+     "tragisch",
+     "aus Frankreich",
+     "die Wiederherstellung der höfischen Ordnung",
+     "die Kudrun"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Hermeneutik",
+    "theory": "Die Hermeneutik ist die Lehre vom Verstehen. Schleiermacher verband grammatische und psychologische Auslegung; Dilthey begründete die Geisteswissenschaften auf dem Verstehen. Gadamer beschreibt Verstehen als Horizontverschmelzung zwischen Text und Leser; Vorurteile sind Bedingung des Verstehens. Der hermeneutische Zirkel besagt, dass das Ganze aus den Teilen und die Teile aus dem Ganzen verstanden werden. Die werkimmanente Interpretation der Nachkriegszeit konzentrierte sich auf den Text selbst.",
+    "sample": "Eine Leserin versteht den Schluss eines Romans erst nach der zweiten Lektüre anders.",
+    "worked": "Mit dem Wissen um das Ganze erhalten Einzelstellen neue Bedeutung, die wiederum das Gesamtverständnis verändern – der hermeneutische Zirkel.",
+    "exercises": [
+     "Erkläre den hermeneutischen Zirkel an einem Text.",
+     "Was meint Gadamer mit Horizontverschmelzung?",
+     "Warum sind Vorurteile für Gadamer nicht nur negativ?",
+     "Was ist werkimmanente Interpretation?",
+     "Nenne eine Kritik an der Hermeneutik."
+    ],
+    "test": [
+     "Was ist Hermeneutik?",
+     "Wer prägte den Begriff Horizontverschmelzung?",
+     "Was besagt der hermeneutische Zirkel?",
+     "Was zeigt die zweite Lektüre im Beispiel?",
+     "Worauf konzentriert sich die werkimmanente Interpretation?"
+    ],
+    "steps": [
+     "Bilde ein erstes Verständnis.",
+     "Prüfe Einzelstellen.",
+     "Korrigiere das Gesamtverständnis.",
+     "Reflektiere den eigenen Standpunkt."
+    ],
+    "answers": [
+     "die Lehre vom Verstehen",
+     "Hans-Georg Gadamer",
+     "das Ganze und die Teile erklären sich gegenseitig",
+     "Einzelstellen bekommen neue Bedeutung",
+     "auf den Text selbst"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Strukturalismus und Formalismus",
+    "theory": "Der russische Formalismus untersuchte, was Literatur zu Literatur macht (Literarizität). Šklovskij beschrieb die Verfremdung, durch die Gewohntes neu wahrgenommen wird. Der Strukturalismus übernimmt Saussures Zeichenmodell: Bedeutung entsteht aus Unterschieden im System. Jakobson beschreibt die poetische Funktion als Projektion des Prinzips der Äquivalenz von der Achse der Selektion auf die Achse der Kombination. Propp ermittelte 31 Funktionen im Zaubermärchen; die strukturalistische Erzähltheorie sucht allgemeine Muster.",
+    "sample": "In vielen Märchen verlässt der Held sein Zuhause, besteht Prüfungen, erhält ein Zaubermittel und kehrt verwandelt zurück.",
+    "worked": "Propp zeigt, dass unterschiedliche Figuren dieselben Funktionen erfüllen. Nicht wer handelt ist entscheidend, sondern welche Rolle die Handlung in der Struktur hat.",
+    "exercises": [
+     "Erkläre Šklovskijs Begriff der Verfremdung.",
+     "Was ist Literarizität?",
+     "Erkläre Jakobsons poetische Funktion an einem Werbeslogan.",
+     "Wende fünf Funktionen Propps auf ein Grimm-Märchen an.",
+     "Wie entsteht Bedeutung im Strukturalismus?"
+    ],
+    "test": [
+     "Was untersuchte der Formalismus?",
+     "Wer beschrieb die Verfremdung?",
+     "Wie viele Funktionen fand Propp?",
+     "Was zeigt das Märchenbeispiel?",
+     "Woraus entsteht Bedeutung im Strukturalismus?"
+    ],
+    "steps": [
+     "Suche wiederkehrende Elemente.",
+     "Ordne sie Funktionen zu.",
+     "Beschreibe das System.",
+     "Zum Schluss: Deute die Struktur."
+    ],
+    "answers": [
+     "was Literatur zu Literatur macht",
+     "Viktor Šklovskij",
+     "31",
+     "gleiche Funktionen trotz verschiedener Figuren",
+     "aus Unterschieden im System"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Rezeptionsästhetik",
+    "theory": "Die Rezeptionsästhetik der Konstanzer Schule rückt den Leser in den Mittelpunkt. Hans Robert Jauß beschreibt den Erwartungshorizont, vor dem ein Werk aufgenommen wird; ästhetische Distanz entsteht, wenn ein Werk Erwartungen bricht. Wolfgang Iser untersucht Leerstellen, die Leser füllen müssen, und den impliziten Leser als im Text angelegte Rolle. Die Bedeutung eines Textes entsteht in der Interaktion von Text und Leser und kann sich historisch wandeln.",
+    "sample": "Der „Werther“ wurde 1774 von manchen als Aufforderung zum Selbstmord gelesen, heute eher als psychologische Studie.",
+    "worked": "Der Erwartungshorizont hat sich verändert. Die Rezeptionsgeschichte zeigt, dass Bedeutung auch von Lesern und ihrer Zeit abhängt.",
+    "exercises": [
+     "Erkläre Jauß’ Begriff des Erwartungshorizonts.",
+     "Was sind Leerstellen bei Iser?",
+     "Suche drei Leerstellen in einer Kurzgeschichte.",
+     "Was ist der implizite Leser?",
+     "Vergleiche die Rezeption eines Werks in zwei Epochen."
+    ],
+    "test": [
+     "Wer steht im Mittelpunkt der Rezeptionsästhetik?",
+     "Was ist der Erwartungshorizont?",
+     "Was füllen Leser nach Iser?",
+     "Wie zeigt der „Werther“ Rezeptionswandel?",
+     "Aus welcher Universität kommt die Schule?"
+    ],
+    "steps": [
+     "Bestimme den Erwartungshorizont.",
+     "Danach: Suche Leerstellen.",
+     "Beschreibe Leserreaktionen.",
+     "Vergleiche historische Lesarten."
+    ],
+    "answers": [
+     "der Leser",
+     "die Erwartungen, vor denen ein Werk aufgenommen wird",
+     "Leerstellen",
+     "die Lesarten änderten sich mit der Zeit",
+     "Konstanz"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Poststrukturalismus und Diskursanalyse",
+    "theory": "Der Poststrukturalismus bestreitet feste Bedeutungen. Roland Barthes verkündete den „Tod des Autors“: Der Text ist ein Gewebe von Zitaten, seine Einheit liegt beim Leser. Jacques Derrida zeigt mit der Dekonstruktion, dass Texte ihre eigenen Gegensätze unterlaufen. Michel Foucault fragt in der Diskursanalyse, welche Aussagen in einer Epoche möglich sind und wie Wissen und Macht zusammenhängen. Julia Kristeva prägte den Begriff Intertextualität.",
+    "sample": "Ein Roman stellt die Vernunft als männlich und das Gefühl als weiblich dar.",
+    "worked": "Eine dekonstruktive Lektüre zeigt Stellen, an denen diese Ordnung zusammenbricht, etwa wenn der vernünftige Held von Gefühlen beherrscht wird. Der Gegensatz ist instabil.",
+    "exercises": [
+     "Erkläre Barthes’ These vom „Tod des Autors“.",
+     "Was macht eine dekonstruktive Lektüre?",
+     "Was ist ein Diskurs bei Foucault?",
+     "Erkläre Intertextualität an einem Beispiel.",
+     "Nenne eine Kritik am Poststrukturalismus."
+    ],
+    "test": [
+     "Wer verkündete den „Tod des Autors“?",
+     "Wer begründete die Dekonstruktion?",
+     "Wonach fragt die Diskursanalyse?",
+     "Wer prägte den Begriff Intertextualität?",
+     "Was zeigt die dekonstruktive Lektüre im Beispiel?"
+    ],
+    "steps": [
+     "Suche zentrale Gegensätze.",
+     "Prüfe ihre Hierarchie.",
+     "Suche Brüche im Text.",
+     "Formuliere die Deutung."
+    ],
+    "answers": [
+     "Roland Barthes",
+     "Jacques Derrida",
+     "welche Aussagen möglich sind und wie Wissen und Macht zusammenhängen",
+     "Julia Kristeva",
+     "der Gegensatz ist instabil"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Gender Studies und kulturwissenschaftliche Ansätze",
+    "theory": "Die feministische Literaturwissenschaft fragt nach Frauenbildern, vergessenen Autorinnen und männlich geprägtem Kanon. Die Gender Studies untersuchen Geschlecht als soziale und kulturelle Konstruktion; Judith Butler beschreibt Geschlecht als performativ. Die Kulturwissenschaft liest Literatur im Zusammenhang mit anderen Texten und Praktiken; der New Historicism (Greenblatt) verbindet literarische und nichtliterarische Texte. Postkoloniale Ansätze (Said) untersuchen Fremdbilder und Machtverhältnisse.",
+    "sample": "Eine Seminargruppe fragt, warum Autorinnen wie Annette von Droste-Hülshoff lange am Rand des Kanons standen.",
+    "worked": "Die Kanonbildung hängt von Institutionen, Rezensionen und Geschlechterbildern ab. Feministische Ansätze machen diese Bedingungen sichtbar.",
+    "exercises": [
+     "Was ist ein literarischer Kanon?",
+     "Erkläre Butlers Begriff der Performativität.",
+     "Untersuche das Frauenbild in einem Drama.",
+     "Was verbindet der New Historicism?",
+     "Was untersuchen postkoloniale Ansätze?"
+    ],
+    "test": [
+     "Was untersucht die feministische Literaturwissenschaft?",
+     "Wie beschreibt Butler Geschlecht?",
+     "Wer begründete den New Historicism?",
+     "Wovon hängt Kanonbildung ab?",
+     "Wer schrieb über den „Orientalismus“?"
+    ],
+    "steps": [
+     "Wähle eine Fragestellung.",
+     "Untersuche Figuren und Darstellung.",
+     "Beziehe Kontexte ein.",
+     "Reflektiere Machtverhältnisse."
+    ],
+    "answers": [
+     "Frauenbilder, Autorinnen und Kanon",
+     "als performativ",
+     "Stephen Greenblatt",
+     "von Institutionen und Geschlechterbildern",
+     "Edward Said"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Goethe: Faust I",
+    "theory": "Goethes „Faust. Der Tragödie erster Teil“ (1808) beginnt mit einem Prolog im Himmel, in dem Mephisto mit Gott um Faust wettet. Faust, ein Gelehrter, der an der Grenze des Wissens verzweifelt, schließt einen Pakt: Er verliert seine Seele, wenn er einen Augenblick festhalten will. Die Gretchentragödie zeigt die Verführung eines jungen Mädchens, ihren Kindsmord und ihre Verurteilung. Am Ende ruft eine Stimme „Ist gerettet!“. Das Werk verbindet Gelehrten- und Liebestragödie.",
+    "sample": "Faust sagt: „Werd’ ich zum Augenblicke sagen: / Verweile doch! du bist so schön! / Dann magst du mich in Fesseln schlagen“.",
+    "worked": "Die Wette bindet Faust an sein rastloses Streben. Solange er nicht stehen bleibt, ist er nicht verloren; das Streben selbst ist zentrales Thema.",
+    "exercises": [
+     "Erkläre die Funktion des Prologs im Himmel.",
+     "Vergleiche Pakt und Wette.",
+     "Analysiere die Gretchenfrage.",
+     "Ist Gretchen schuldig? Begründe.",
+     "Erkläre Fausts Streben als Leitmotiv."
+    ],
+    "test": [
+     "Wer wettet im Prolog im Himmel?",
+     "Was ist die Bedingung der Wette?",
+     "Was geschieht mit Gretchen?",
+     "Welche Worte enden Teil I?",
+     "Welche beiden Tragödien verbindet das Werk?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Szene.",
+     "Analysiere Figurenrede.",
+     "Beziehe die Gesamtstruktur ein.",
+     "Zum Schluss: Deute das Thema."
+    ],
+    "answers": [
+     "Gott und Mephisto",
+     "Faust will einen Augenblick festhalten",
+     "sie wird nach Kindsmord verurteilt",
+     "„Ist gerettet!“",
+     "Gelehrten- und Liebestragödie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Heinrich von Kleist: Novellen und Dramen",
+    "theory": "Kleist (1777–1811) stellt in Novellen und Dramen eine unsichere, zufallsbestimmte Welt dar. In „Das Erdbeben in Chili“ rettet ein Erdbeben zwei Liebende vor dem Tod, doch danach werden sie von einer Menge erschlagen. „Michael Kohlhaas“ erzählt von einem Rosshändler, der aus verletztem Rechtsgefühl zum Mordbrenner wird. Kleists Sätze sind lang, verschachtelt und voller Wendungen; Erkenntnisunsicherheit verbindet man mit seiner „Kant-Krise“.",
+    "sample": "Kohlhaas wird als „einer der rechtschaffensten zugleich und entsetzlichsten Menschen seiner Zeit“ eingeführt.",
+    "worked": "Das Paradox kündigt das Thema an: Gerade sein Rechtsgefühl macht Kohlhaas zum Verbrecher. Die Erzählung fragt nach den Grenzen der Selbstjustiz.",
+    "exercises": [
+     "Fasse „Das Erdbeben in Chili“ zusammen.",
+     "Deute das Paradox im ersten Satz des „Michael Kohlhaas“.",
+     "Analysiere Kleists Satzbau an einem Beispiel.",
+     "Was versteht man unter Kleists Kant-Krise?",
+     "Welche Rolle spielt der Zufall bei Kleist?"
+    ],
+    "test": [
+     "Wann lebte Kleist?",
+     "Wer wird zum Mordbrenner?",
+     "Wie endet das „Erdbeben in Chili“ für die Liebenden?",
+     "Was kündigt der erste Satz des „Kohlhaas“ an?",
+     "Wie sind Kleists Sätze gebaut?"
+    ],
+    "steps": [
+     "Fasse die Handlung zusammen.",
+     "Analysiere Wendepunkte.",
+     "Untersuche den Stil.",
+     "Zum Schluss: Deute das Weltbild."
+    ],
+    "answers": [
+     "1777 bis 1811",
+     "Michael Kohlhaas",
+     "sie werden von einer Menge erschlagen",
+     "dass Rechtsgefühl zum Verbrechen führt",
+     "lang und verschachtelt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Georg Büchner: Woyzeck und Lenz",
+    "theory": "Büchner (1813–1837) verbindet politische Kritik mit genauer Darstellung psychischen Leidens. „Woyzeck“, ein Fragment, zeigt einen armen Soldaten, der von Doktor und Hauptmann gedemütigt, ausgebeutet und schließlich zum Mörder an Marie wird. Die Szenen sind offen, die Sprache knapp. Die Erzählung „Lenz“ schildert den Wahnsinn des Dichters J. M. R. Lenz aus der Innensicht. Büchner nimmt Merkmale des Naturalismus und der Moderne vorweg.",
+    "sample": "Der Hauptmann sagt zu Woyzeck: „Er hat keine Moral“, Woyzeck antwortet: „Wir arme Leut…“.",
+    "worked": "Woyzeck zeigt, dass Moral ein Luxus der Besitzenden ist. Die Szene macht soziale Bedingungen als Ursache seines Elends sichtbar.",
+    "exercises": [
+     "Erkläre, warum „Woyzeck“ ein offenes Drama ist.",
+     "Untersuche die Rolle des Doktors.",
+     "Deute Woyzecks Satz „Wir arme Leut“.",
+     "Analysiere die Innensicht in „Lenz“.",
+     "Warum gilt Büchner als Vorläufer der Moderne?"
+    ],
+    "test": [
+     "Welche Form hat „Woyzeck“?",
+     "Wen tötet Woyzeck?",
+     "Was zeigt Woyzecks Antwort an den Hauptmann?",
+     "Wessen Wahnsinn schildert „Lenz“?",
+     "Wann starb Büchner?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Szene.",
+     "Analysiere die Figurenrede.",
+     "Untersuche soziale Bedingungen.",
+     "Zum Schluss: Deute die Wirkung."
+    ],
+    "answers": [
+     "ein Fragment aus offenen Szenen",
+     "Marie",
+     "dass Moral ein Luxus der Besitzenden ist",
+     "des Dichters J. M. R. Lenz",
+     "1837"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Die Novelle als Gattung",
+    "theory": "Die Novelle ist eine kürzere Erzählung, die nach Goethe von einer „sich ereigneten unerhörten Begebenheit“ berichtet. Paul Heyse formulierte die Falkentheorie: Eine Novelle brauche ein prägnantes Dingsymbol (den „Falken“). Typisch sind straffe Handlung, ein Wendepunkt und oft eine Rahmenerzählung. Wichtige Beispiele sind Goethes „Novelle“, Storms „Der Schimmelreiter“, Kellers „Romeo und Julia auf dem Dorfe“ und Droste-Hülshoffs „Die Judenbuche“.",
+    "sample": "In Storms „Der Schimmelreiter“ wird die Geschichte Hauke Haiens mehrfach gerahmt erzählt.",
+    "worked": "Die Rahmen schaffen Distanz und Unsicherheit: Ist der Schimmelreiter Spuk oder Aberglaube? Die Novelle lässt Vernunft und Sage nebeneinander stehen.",
+    "exercises": [
+     "Erkläre Goethes Definition der Novelle.",
+     "Was ist die Falkentheorie?",
+     "Untersuche die Rahmenstruktur im „Schimmelreiter“.",
+     "Suche das Dingsymbol in einer Novelle.",
+     "Vergleiche Novelle und Roman."
+    ],
+    "test": [
+     "Was erzählt eine Novelle nach Goethe?",
+     "Wer formulierte die Falkentheorie?",
+     "Was ist ein Dingsymbol?",
+     "Was bewirkt die Rahmung im „Schimmelreiter“?",
+     "Wer schrieb „Die Judenbuche“?"
+    ],
+    "steps": [
+     "Bestimme die unerhörte Begebenheit.",
+     "Suche Wendepunkt und Dingsymbol.",
+     "Untersuche die Rahmung.",
+     "Deute die Gattungsmerkmale."
+    ],
+    "answers": [
+     "eine unerhörte Begebenheit",
+     "Paul Heyse",
+     "ein prägnantes Symbol",
+     "Distanz und Unsicherheit",
+     "Annette von Droste-Hülshoff"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Heinrich Heine und die politische Lyrik",
+    "theory": "Heinrich Heine (1797–1856) verbindet romantische Motive mit Ironie. Im „Buch der Lieder“ bricht er Stimmungen oft in der letzten Zeile (Stimmungsbrechung). „Deutschland. Ein Wintermärchen“ (1844) ist eine satirische Reise durch das reaktionäre Deutschland. Im Pariser Exil wurde Heine zum scharfen Kritiker von Zensur und Nationalismus. „Die schlesischen Weber“ ist ein Beispiel für politische Lyrik des Vormärz.",
+    "sample": "„Denk ich an Deutschland in der Nacht, / Dann bin ich um den Schlaf gebracht“.",
+    "worked": "Die Verse aus „Nachtgedanken“ verbinden Heimweh und politische Sorge. Die Sehnsucht gilt der Mutter, die Kritik dem politischen Zustand.",
+    "exercises": [
+     "Erkläre Heines Stimmungsbrechung an einem Gedicht.",
+     "Was kritisiert das „Wintermärchen“?",
+     "Analysiere „Die schlesischen Weber“.",
+     "Warum lebte Heine in Paris?",
+     "Deute die „Nachtgedanken“."
+    ],
+    "test": [
+     "Wann lebte Heine?",
+     "Was ist Stimmungsbrechung?",
+     "Wann erschien das „Wintermärchen“?",
+     "Was verbinden die „Nachtgedanken“?",
+     "Wo lebte Heine im Exil?"
+    ],
+    "steps": [
+     "Bestimme die Stimmung.",
+     "Danach: Suche den Bruch.",
+     "Beziehe den politischen Kontext ein.",
+     "Zum Schluss: Deute die Ironie."
+    ],
+    "answers": [
+     "1797 bis 1856",
+     "ein ironischer Bruch einer Stimmung",
+     "1844",
+     "Heimweh und politische Sorge",
+     "in Paris"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Was ist Kinder- und Jugendliteratur?",
+    "theory": "Kinder- und Jugendliteratur (KJL) umfasst Texte, die für Kinder und Jugendliche geschrieben, ihnen empfohlen oder von ihnen gelesen werden. Man unterscheidet intentionale KJL (für Kinder verfasst) und nichtintentionale (später angeeignete Werke wie „Robinson Crusoe“). Typisch ist die asymmetrische Kommunikation: Erwachsene schreiben, verlegen und vermitteln. Die KJL umfasst alle Gattungen und Medien, vom Bilderbuch bis zum Jugendroman, und verbindet literarische mit pädagogischen Funktionen.",
+    "sample": "Ein Kinderbuch wird von Lehrkräften empfohlen, von Eltern gekauft und von Kindern gelesen.",
+    "worked": "Die Vermittler entscheiden mit, was Kinder lesen. Diese Mehrfachadressierung prägt Themen, Sprache und Bewertung von KJL.",
+    "exercises": [
+     "Unterscheide intentionale und nichtintentionale KJL.",
+     "Was bedeutet asymmetrische Kommunikation?",
+     "Erkläre Mehrfachadressierung an einem Bilderbuch.",
+     "Welche Funktionen hat KJL?",
+     "Ordne fünf Werke den Gattungen der KJL zu."
+    ],
+    "test": [
+     "Was ist intentionale KJL?",
+     "Wer schreibt und vermittelt KJL?",
+     "Was ist nichtintentionale KJL?",
+     "Wer entscheidet im Beispiel mit?",
+     "Welche Funktionen verbindet KJL?"
+    ],
+    "steps": [
+     "Bestimme Adressaten.",
+     "Bestimme Vermittler.",
+     "Untersuche die Funktion.",
+     "Ordne die Gattung zu."
+    ],
+    "answers": [
+     "für Kinder geschriebene Literatur",
+     "Erwachsene",
+     "später angeeignete Werke",
+     "Lehrkräfte und Eltern",
+     "literarische und pädagogische"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Geschichte der Kinder- und Jugendliteratur",
+    "theory": "Eine eigene KJL entsteht in der Aufklärung, als Kindheit als besondere Lebensphase verstanden wird; Joachim Heinrich Campe bearbeitete „Robinson der Jüngere“ (1779) pädagogisch. Die Romantik sammelt Märchen (Grimm, ab 1812). Im 19. Jahrhundert entstehen Heinrich Hoffmanns „Struwwelpeter“ (1845) und Wilhelm Buschs „Max und Moritz“. Im 20. Jahrhundert prägen Erich Kästner, nach 1945 Astrid Lindgren in Übersetzung, Michael Ende und die problemorientierte Jugendliteratur der 1970er Jahre.",
+    "sample": "Der „Struwwelpeter“ zeigt Kinder, die für Ungehorsam drastisch bestraft werden.",
+    "worked": "Die Geschichten sind Warngeschichten der Erziehung des 19. Jahrhunderts. Heute liest man sie auch als Übertreibung und Parodie.",
+    "exercises": [
+     "Warum entsteht KJL in der Aufklärung?",
+     "Was veränderte Campe am „Robinson“?",
+     "Deute eine Geschichte aus dem „Struwwelpeter“.",
+     "Vergleiche Kästner und die KJL des 19. Jahrhunderts.",
+     "Was ist problemorientierte Jugendliteratur?"
+    ],
+    "test": [
+     "In welcher Epoche entsteht eine eigene KJL?",
+     "Wer schrieb „Robinson der Jüngere“?",
+     "Wann erschien der „Struwwelpeter“?",
+     "Was sind die Struwwelpeter-Geschichten?",
+     "Wer schrieb „Max und Moritz“?"
+    ],
+    "steps": [
+     "Ordne das Werk zeitlich ein.",
+     "Bestimme das Kindheitsbild.",
+     "Untersuche die Erziehungsabsicht.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "in der Aufklärung",
+     "Joachim Heinrich Campe",
+     "1845",
+     "Warngeschichten",
+     "Wilhelm Busch"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Märchen: Volksmärchen und Kunstmärchen",
+    "theory": "Das Volksmärchen ist anonym und mündlich überliefert; die Brüder Grimm sammelten und bearbeiteten es in den „Kinder- und Hausmärchen“. Typisch sind Eindimensionalität (Wunderbares wird nicht bestaunt), Flächenhaftigkeit der Figuren, feste Zahlen (drei, sieben) und ein gutes Ende (Max Lüthi). Das Kunstmärchen hat einen Autor und ist oft vielschichtiger und offener, etwa Hauffs „Kalif Storch“, Andersens Märchen oder Hoffmanns „Der goldne Topf“.",
+    "sample": "In „Hänsel und Gretel“ wundert sich niemand über ein Haus aus Brot und Kuchen.",
+    "worked": "Das zeigt die Eindimensionalität: Natürliches und Wunderbares stehen auf einer Ebene. Diese Darstellungsweise ist typisch für das Volksmärchen.",
+    "exercises": [
+     "Nenne Lüthis Merkmale des Volksmärchens.",
+     "Vergleiche ein Grimm-Märchen mit einem Kunstmärchen.",
+     "Wie bearbeiteten die Grimms ihre Märchen?",
+     "Untersuche die Zahlensymbolik in einem Märchen.",
+     "Warum gibt es Kritik an Märchen in der Erziehung?"
+    ],
+    "test": [
+     "Wer sammelte die „Kinder- und Hausmärchen“?",
+     "Was bedeutet Eindimensionalität?",
+     "Was unterscheidet das Kunstmärchen?",
+     "Was zeigt das Lebkuchenhaus?",
+     "Wer beschrieb die Merkmale des Volksmärchens?"
+    ],
+    "steps": [
+     "Bestimme die Märchenart.",
+     "Suche typische Merkmale.",
+     "Untersuche Figuren und Zahlen.",
+     "Deute die Botschaft."
+    ],
+    "answers": [
+     "die Brüder Grimm",
+     "Wunderbares wird nicht bestaunt",
+     "es hat einen Autor",
+     "Eindimensionalität",
+     "Max Lüthi"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Das Bilderbuch",
+    "theory": "Im Bilderbuch erzählen Text und Bild gemeinsam. Bild-Text-Beziehungen sind parallel (Bild wiederholt den Text), komplementär (beide ergänzen sich) oder kontrapunktisch (Bild widerspricht dem Text). Wichtig sind Seitenumbruch, Doppelseite, Farbe, Perspektive und die Leserichtung von links nach rechts. Bekannte Beispiele sind Maurice Sendaks „Wo die wilden Kerle wohnen“ und Wolf Erlbruchs „Ente, Tod und Tulpe“. Bilderbücher werden oft vorgelesen und sind mehrfach adressiert.",
+    "sample": "In einem Bilderbuch sagt der Text „Alles war ruhig“, das Bild zeigt ein Monster hinter dem Kind.",
+    "worked": "Das ist eine kontrapunktische Bild-Text-Beziehung. Das Kind erkennt mehr als der Text sagt; Spannung und Humor entstehen aus dem Widerspruch.",
+    "exercises": [
+     "Unterscheide drei Bild-Text-Beziehungen.",
+     "Analysiere eine Doppelseite eines Bilderbuchs.",
+     "Welche Rolle spielt das Umblättern?",
+     "Untersuche Farbe und Perspektive in „Ente, Tod und Tulpe“.",
+     "Warum sind Bilderbücher mehrfach adressiert?"
+    ],
+    "test": [
+     "Wer erzählt im Bilderbuch?",
+     "Was ist eine komplementäre Beziehung?",
+     "Welche Beziehung zeigt das Monster-Beispiel?",
+     "Wer schrieb „Wo die wilden Kerle wohnen“?",
+     "Welche Leserichtung prägt das Bilderbuch?"
+    ],
+    "steps": [
+     "Betrachte Text und Bild getrennt.",
+     "Danach: Vergleiche sie.",
+     "Bestimme die Beziehung.",
+     "Zum Schluss: Deute die Wirkung."
+    ],
+    "answers": [
+     "Text und Bild gemeinsam",
+     "beide ergänzen sich",
+     "eine kontrapunktische",
+     "Maurice Sendak",
+     "von links nach rechts"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Der Adoleszenzroman",
+    "theory": "Der Adoleszenzroman erzählt von Jugendlichen in der Übergangsphase zum Erwachsensein: Identitätssuche, erste Liebe, Konflikte mit Eltern und Gesellschaft, Krisen. Klassische Vorbilder sind Salingers „Der Fänger im Roggen“ und Plenzdorfs „Die neuen Leiden des jungen W.“. Moderne Beispiele sind Wolfgang Herrndorfs „Tschick“. Oft wird in der Ich-Form und in Jugendsprache erzählt; das Ende ist häufig offen. Der Adoleszenzroman verbindet KJL und Allgemeinliteratur (All-Age).",
+    "sample": "In „Tschick“ fahren zwei Außenseiter in einem gestohlenen Lada durch Ostdeutschland.",
+    "worked": "Die Reise wird zur Initiation: Maik gewinnt Selbstvertrauen und Freundschaft. Ich-Erzählung und lakonische Jugendsprache machen seine Perspektive glaubwürdig.",
+    "exercises": [
+     "Nenne Merkmale des Adoleszenzromans.",
+     "Untersuche die Erzählweise in „Tschick“.",
+     "Vergleiche „Tschick“ mit „Der Fänger im Roggen“.",
+     "Was bedeutet All-Age-Literatur?",
+     "Welche Funktion hat das offene Ende?"
+    ],
+    "test": [
+     "Wovon erzählt der Adoleszenzroman?",
+     "Wer schrieb „Tschick“?",
+     "Was wird die Reise in „Tschick“?",
+     "Welche Erzählform ist typisch?",
+     "Wer schrieb „Die neuen Leiden des jungen W.“?"
+    ],
+    "steps": [
+     "Bestimme die Entwicklung der Hauptfigur.",
+     "Untersuche Erzählweise und Sprache.",
+     "Analysiere Konflikte.",
+     "Zum Schluss: Deute das Ende."
+    ],
+    "answers": [
+     "vom Übergang zum Erwachsensein",
+     "Wolfgang Herrndorf",
+     "eine Initiation",
+     "die Ich-Form",
+     "Ulrich Plenzdorf"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Valenz und Dependenz",
+    "theory": "Die Valenztheorie (Tesnière) beschreibt, wie viele und welche Ergänzungen ein Verb fordert. „schlafen“ ist einwertig (jemand schläft), „lesen“ zweiwertig, „geben“ dreiwertig (jemand gibt jemandem etwas). Ergänzungen (Aktanten) sind valenzgebunden, Angaben sind frei hinzufügbar. In der Dependenzgrammatik ist das Verb Zentrum des Satzes, von dem andere Wörter abhängen; man stellt dies im Stemma dar. Die Weglassprobe hilft, obligatorische Ergänzungen zu erkennen.",
+    "sample": "Im Satz „Paul legt das Buch auf den Tisch“ wird die Weglassprobe angewandt.",
+    "worked": "„*Paul legt das Buch“ ist unvollständig. „auf den Tisch“ ist daher eine obligatorische Ergänzung, keine Angabe. „legen“ ist dreiwertig.",
+    "exercises": [
+     "Bestimme die Wertigkeit von fünf Verben.",
+     "Unterscheide Ergänzung und Angabe.",
+     "Zeichne ein Dependenzstemma.",
+     "Wende die Weglassprobe an.",
+     "Warum ist das Verb Zentrum des Satzes?"
+    ],
+    "test": [
+     "Wer begründete die Valenztheorie?",
+     "Wie viele Ergänzungen fordert „geben“?",
+     "Was ist eine Angabe?",
+     "Warum ist „auf den Tisch“ eine Ergänzung?",
+     "Wie stellt man Dependenzen dar?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme das Verb.",
+     "Wende die Weglassprobe an.",
+     "Trenne Ergänzungen und Angaben.",
+     "Zum Schluss: Zeichne das Stemma."
+    ],
+    "answers": [
+     "Lucien Tesnière",
+     "drei",
+     "eine frei hinzufügbare Bestimmung",
+     "ohne sie ist der Satz unvollständig",
+     "im Stemma"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Tempus, Modus und Genus verbi",
+    "theory": "Das Deutsche hat sechs Tempusformen: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I und Futur II. Tempus und Zeit sind nicht identisch: Das Präsens kann Vergangenes (historisches Präsens) oder Zukünftiges ausdrücken. Modi sind Indikativ, Konjunktiv I (indirekte Rede) und Konjunktiv II (Irreales, Höflichkeit). Das Genus verbi unterscheidet Aktiv, Vorgangspassiv (wird gebaut) und Zustandspassiv (ist gebaut). Das Passiv rückt das Geschehen in den Vordergrund.",
+    "sample": "Ein Zeitungsartikel schreibt: „Der Minister sagte, er habe nichts gewusst.“",
+    "worked": "Der Konjunktiv I „habe“ markiert die indirekte Rede. Die Zeitung gibt die Aussage wieder, ohne sie als wahr zu behaupten.",
+    "exercises": [
+     "Bilde von „gehen“ alle sechs Tempusformen.",
+     "Erkläre das historische Präsens.",
+     "Unterscheide Konjunktiv I und II.",
+     "Unterscheide Vorgangs- und Zustandspassiv.",
+     "Wandle drei Aktivsätze ins Passiv um."
+    ],
+    "test": [
+     "Wie viele Tempusformen hat das Deutsche?",
+     "Wofür steht der Konjunktiv I?",
+     "Was ist das Zustandspassiv?",
+     "Was zeigt „habe“ im Beispiel?",
+     "Kann das Präsens Vergangenes ausdrücken?"
+    ],
+    "steps": [
+     "Bestimme die Verbform.",
+     "Bestimme Tempus und Modus.",
+     "Bestimme das Genus verbi.",
+     "Erkläre die Funktion."
+    ],
+    "answers": [
+     "sechs",
+     "für die indirekte Rede",
+     "„ist gebaut“",
+     "indirekte Rede",
+     "ja, als historisches Präsens"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Spracherwerb",
+    "theory": "Kinder erwerben ihre Erstsprache in typischen Phasen: Lallphase, Einwortphase (um 1 Jahr), Zweiwortphase (um 1,5–2 Jahre), danach Mehrwortsätze und Flexion. Der Nativismus (Chomsky) nimmt eine angeborene Universalgrammatik an; der Interaktionismus betont Kommunikation mit Bezugspersonen; gebrauchsbasierte Ansätze (Tomasello) sehen Spracherwerb als Lernen aus dem Input. Übergeneralisierungen wie „gehte“ zeigen, dass Kinder Regeln bilden. Mehrsprachiger Erwerb ist weltweit der Normalfall.",
+    "sample": "Ein dreijähriges Kind sagt: „Ich habe getrinkt.“",
+    "worked": "Das Kind wendet die Regel für schwache Verben auf ein starkes Verb an. Der „Fehler“ zeigt, dass es eine Regel erkannt hat.",
+    "exercises": [
+     "Beschreibe die Phasen des Spracherwerbs.",
+     "Vergleiche Nativismus und gebrauchsbasierte Ansätze.",
+     "Erkläre Übergeneralisierung an zwei Beispielen.",
+     "Was bedeutet doppelter Erstspracherwerb?",
+     "Welche Rolle spielen Bezugspersonen?"
+    ],
+    "test": [
+     "Wann beginnt die Einwortphase?",
+     "Was nimmt Chomsky an?",
+     "Was zeigt „getrinkt“?",
+     "Wer vertritt gebrauchsbasierte Ansätze?",
+     "Was ist weltweit der Normalfall?"
+    ],
+    "steps": [
+     "Beschreibe die Äußerung.",
+     "Danach: Bestimme die Phase.",
+     "Danach: Suche Regelbildung.",
+     "Ordne einer Theorie zu."
+    ],
+    "answers": [
+     "um ein Jahr",
+     "eine angeborene Universalgrammatik",
+     "das Kind hat eine Regel erkannt",
+     "Michael Tomasello",
+     "mehrsprachiger Erwerb"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Psycholinguistik und Neurolinguistik",
+    "theory": "Die Psycholinguistik untersucht, wie Sprache im Kopf verarbeitet wird: Sprachproduktion (Levelt: Konzeptualisierung, Formulierung, Artikulation), Sprachverstehen und das mentale Lexikon. Versprecher geben Einblick in Planungsprozesse. Holzwegsätze zeigen, dass wir Sätze schrittweise analysieren. Die Neurolinguistik untersucht die Grundlagen im Gehirn; Schädigungen können zu Aphasien führen: Broca-Aphasie (stockende, agrammatische Sprache) und Wernicke-Aphasie (flüssige, aber inhaltsarme Sprache).",
+    "sample": "Jemand sagt „Der Kuss des Kellners“ statt „Der Kellner des Kusses“ – oder „Sie fährt einen Kaffee“ statt „Sie trinkt einen Kaffee“.",
+    "worked": "Versprecher zeigen, dass Wörter vor dem Sprechen geplant und mental verknüpft werden. Vertauschungen und Ersetzungen geben Hinweise auf das mentale Lexikon.",
+    "exercises": [
+     "Beschreibe Levelts Modell der Sprachproduktion.",
+     "Was verraten Versprecher?",
+     "Erkläre einen Holzwegsatz.",
+     "Unterscheide Broca- und Wernicke-Aphasie.",
+     "Was ist das mentale Lexikon?"
+    ],
+    "test": [
+     "Was untersucht die Psycholinguistik?",
+     "Was zeigen Versprecher?",
+     "Was ist eine Broca-Aphasie?",
+     "Was ist ein Holzwegsatz?",
+     "Wer entwarf ein Modell der Sprachproduktion?"
+    ],
+    "steps": [
+     "Beschreibe die Erscheinung.",
+     "Ordne einer Verarbeitungsstufe zu.",
+     "Erkläre den Prozess.",
+     "Zum Schluss: Ziehe Schlüsse."
+    ],
+    "answers": [
+     "die Verarbeitung von Sprache im Kopf",
+     "die Planung von Äußerungen",
+     "stockende, agrammatische Sprache",
+     "ein Satz, der zuerst falsch analysiert wird",
+     "Willem Levelt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Sprachgeschichte: Germanisch bis Althochdeutsch",
+    "theory": "Das Deutsche gehört zur germanischen Gruppe der indogermanischen Sprachen. Die Erste (germanische) Lautverschiebung trennte das Germanische vom Indogermanischen: p, t, k wurden zu f, þ, h (lat. pater – engl. father). Die Zweite (hochdeutsche) Lautverschiebung (etwa 6.–8. Jh.) trennte das Hochdeutsche vom Niederdeutschen und Englischen: p, t, k wurden je nach Stellung zu pf/ff, tz/ss, ch (engl. apple – Apfel, water – Wasser, make – machen). Die Benrather Linie markiert ihre Grenze.",
+    "sample": "Englisch „ten“, niederdeutsch „tein“, hochdeutsch „zehn“ werden verglichen.",
+    "worked": "Im Hochdeutschen wurde anlautendes t durch die Zweite Lautverschiebung zur Affrikate z [ts]. Englisch und Niederdeutsch haben das t bewahrt.",
+    "exercises": [
+     "Erkläre die Erste Lautverschiebung an drei Beispielen.",
+     "Erkläre die Zweite Lautverschiebung an drei Wortpaaren.",
+     "Was ist die Benrather Linie?",
+     "Ordne das Deutsche in die indogermanische Sprachfamilie ein.",
+     "Warum ähneln sich Englisch und Niederdeutsch?"
+    ],
+    "test": [
+     "Zu welcher Sprachfamilie gehört das Deutsche?",
+     "Was wurde in der Ersten Lautverschiebung aus p?",
+     "Was trennte die Zweite Lautverschiebung?",
+     "Warum heißt es „zehn“ und nicht „ten“?",
+     "Was markiert die Benrather Linie?"
+    ],
+    "steps": [
+     "Vergleiche Wortpaare.",
+     "Bestimme die Lautentsprechung.",
+     "Ordne die Lautverschiebung zu.",
+     "Formuliere die Regel."
+    ],
+    "answers": [
+     "zur indogermanischen",
+     "f",
+     "Hochdeutsch von Niederdeutsch und Englisch",
+     "wegen der Zweiten Lautverschiebung",
+     "die Grenze der Zweiten Lautverschiebung"
+    ]
+   }
+  }
+ }
+}

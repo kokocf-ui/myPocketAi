@@ -126,7 +126,17 @@ if(typeof litOpen==='function'&&typeof LIT_TOPICS==='object'&&
    const list=panel?.querySelector?.('.lit-options');
    if(list){
     list.replaceChildren();
-    for(const year of LIT_UNIVERSITY_YEARS){
+    // Outside Romania, a country whose national catalog already has authored
+    // Bachelor years (e.g. DE Germanistik years 1-3) lists only those years,
+    // so the selector shows exactly the study years with original lessons.
+    let uniYears=LIT_UNIVERSITY_YEARS;
+    try{
+     const cc=typeof litJourney!=='undefined'?litJourney.country:'';
+     const cat=(cc&&cc!=='RO'&&typeof litNationalCatalogNow==='function')?litNationalCatalogNow():null;
+     const authored=new Set((cat?.years||[]).filter(y=>y.country===cc&&y.stage==='advanced'&&Array.isArray(y.languages)&&y.languages.length).map(y=>String(y.grade)));
+     if(authored.size)uniYears=LIT_UNIVERSITY_YEARS.filter(y=>authored.has(y.id));
+    }catch{}
+    for(const year of uniYears){
      const card=document.createElement('button');card.type='button';
      card.className='secondary-btn lit-option lit-choice-card';
      card.textContent=(typeof state!=='undefined'&&state.language==='ro')?year.ro:year.en;

@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,
+import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_YEARS,EDUCATION_AUTHORED_UNI_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,
  educationSubjectYearVisible,educationSubjectKey} from './education_teaching_years.mjs';
 import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {EDUCATION_EUROPE_COUNTRIES} from './education_all_country_subject_matrix.mjs';
@@ -42,6 +42,8 @@ assert.equal(educationSubjectYearVisible('DE','math','7'),true,'Mathematics keep
 assert.equal(educationSubjectYearVisible('DE','literature','1'),true,'Authored German grade-1 literature pack');
 assert.equal(educationSubjectYearVisible('DE','literature','2'),true,'Authored German grade-2 literature pack (Hessen KC)');
 assert.equal(educationSubjectYearVisible('DE','literature','uni-ba-1'),false);
+// Germanistik (Goethe-Uni Frankfurt BA HF) years 1-3 are authored national packs.
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.literature.DE),['uni-ba-1','uni-ba-2','uni-ba-3']);
 assert.equal(educationSubjectYearVisible('DE','exams','8'),true,'Other modules untouched');
 assert.equal(educationSubjectKey('science','astronomy'),'astronomy');
 assert.equal(educationSubjectKey('history','geography'),'geography');
