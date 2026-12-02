@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "8",
+ "version": "c3499629a26b6f58ca89ea1407b21805b1afa1b38755a7894d719b7404760a44",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_chemie_gymnasium-1.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Chemie Gymnasium Sekundarstufe I, Einstieg Jahrgangsstufe 8: Stoffe und ihre Eigenschaften, Stofftrennung, Teilchenmodell, chemische Reaktion, Luft und Verbrennung, Wasser und Wasserstoff; Basiskonzepte Stoff-Teilchen, chemische Reaktion, Energie; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Klasse 8",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Stoffe und ihre Eigenschaften",
+   "keys": [
+    "eu-year-de-lower-8-l01",
+    "eu-year-de-lower-8-l02",
+    "eu-year-de-lower-8-l03",
+    "eu-year-de-lower-8-l04",
+    "eu-year-de-lower-8-l05"
+   ]
+  },
+  {
+   "title": "Gemische und Stofftrennung",
+   "keys": [
+    "eu-year-de-lower-8-l06",
+    "eu-year-de-lower-8-l07",
+    "eu-year-de-lower-8-l08",
+    "eu-year-de-lower-8-l09",
+    "eu-year-de-lower-8-l10"
+   ]
+  },
+  {
+   "title": "Die chemische Reaktion",
+   "keys": [
+    "eu-year-de-lower-8-l11",
+    "eu-year-de-lower-8-l12",
+    "eu-year-de-lower-8-l13",
+    "eu-year-de-lower-8-l14",
+    "eu-year-de-lower-8-l15"
+   ]
+  },
+  {
+   "title": "Luft und Verbrennung",
+   "keys": [
+    "eu-year-de-lower-8-l16",
+    "eu-year-de-lower-8-l17",
+    "eu-year-de-lower-8-l18",
+    "eu-year-de-lower-8-l19",
+    "eu-year-de-lower-8-l20"
+   ]
+  },
+  {
+   "title": "Wasser und Wasserstoff",
+   "keys": [
+    "eu-year-de-lower-8-l21",
+    "eu-year-de-lower-8-l22",
+    "eu-year-de-lower-8-l23",
+    "eu-year-de-lower-8-l24",
+    "eu-year-de-lower-8-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-8-l01": {
+   "de": {
+    "title": "Sicheres Arbeiten im Chemieraum",
+    "theory": "Im Chemieraum gelten feste Regeln: Schutzbrille tragen, lange Haare zusammenbinden, nichts essen oder trinken und nur nach Anweisung der Lehrkraft experimentieren. Gefahrstoffe sind mit Piktogrammen gekennzeichnet, zum Beispiel Flamme für entzündbar oder Totenkopf für giftig. Den Gasbrenner zündet man mit geschlossener Luftzufuhr und öffnet sie dann für die heiße, rauschende Flamme.",
+    "sample": "Ein Schüler will eine Flüssigkeit im Reagenzglas erhitzen.",
+    "worked": "Er hält das Glas schräg, die Öffnung zeigt von Personen weg, und er schüttelt leicht. So kann kein Siedeverzug Flüssigkeit herausschleudern.",
+    "exercises": [
+     "Nenne fünf Regeln für das Experimentieren im Chemieraum.",
+     "Zeichne die Piktogramme für entzündbar und ätzend.",
+     "Beschreibe das Zünden des Gasbrenners Schritt für Schritt.",
+     "Warum darf man im Chemieraum nicht essen?",
+     "Wo befinden sich Feuerlöscher und Augendusche in deinem Fachraum?"
+    ],
+    "test": [
+     "Was trägt man beim Experimentieren immer?",
+     "Was bedeutet das Flammen-Piktogramm?",
+     "Wohin zeigt die Öffnung beim Erhitzen im Reagenzglas?",
+     "Mit welcher Luftzufuhr zündet man den Brenner?",
+     "Warum schüttelt man beim Erhitzen leicht?"
+    ],
+    "steps": [
+     "Lies die Versuchsanleitung vollständig.",
+     "Prüfe die Gefahrstoffkennzeichnung.",
+     "Lege die Schutzausrüstung an.",
+     "Experimentiere nur nach Anweisung."
+    ],
+    "answers": [
+     "eine Schutzbrille",
+     "entzündbarer Stoff",
+     "von Personen weg",
+     "mit geschlossener Luftzufuhr",
+     "um einen Siedeverzug zu vermeiden"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l02": {
+   "de": {
+    "title": "Stoffe mit den Sinnen und mit Messungen untersuchen",
+    "theory": "Stoffe erkennt man an ihren Eigenschaften. Mit den Sinnen prüft man Farbe, Glanz, Geruch (nur fächeln!) und Verformbarkeit; geschmeckt wird im Chemieraum nie. Genauer sind messbare Eigenschaften: Schmelz- und Siedetemperatur, Dichte, elektrische Leitfähigkeit, Wärmeleitfähigkeit, Löslichkeit in Wasser und Härte. Erst die Kombination mehrerer Eigenschaften kennzeichnet einen Stoff eindeutig.",
+    "sample": "Zwei weiße Pulver sehen gleich aus: Zucker und Kochsalz.",
+    "worked": "Beim Erhitzen schmilzt Zucker schnell und wird braun, Kochsalz bleibt unverändert. Die Schmelztemperatur unterscheidet die Stoffe.",
+    "exercises": [
+     "Erstelle einen Steckbrief für Kupfer.",
+     "Unterscheide Zucker, Salz und Mehl durch Versuche.",
+     "Prüfe verschiedene Gegenstände auf elektrische Leitfähigkeit.",
+     "Wie fächelt man richtig, um einen Geruch zu prüfen?",
+     "Warum reicht die Farbe allein nicht zur Stofferkennung?"
+    ],
+    "test": [
+     "Welche Sinnesprobe ist im Chemieraum verboten?",
+     "Nenne zwei messbare Stoffeigenschaften.",
+     "Wodurch unterscheiden sich Zucker und Kochsalz beim Erhitzen?",
+     "Was kennzeichnet einen Stoff eindeutig?",
+     "Leiten Metalle den elektrischen Strom?"
+    ],
+    "steps": [
+     "Beobachte mit den erlaubten Sinnen.",
+     "Plane eine Messung einer Eigenschaft.",
+     "Führe den Versuch sicher durch.",
+     "Vergleiche die Ergebnisse mit Tabellenwerten."
+    ],
+    "answers": [
+     "die Geschmacksprobe",
+     "zum Beispiel Schmelztemperatur und Dichte",
+     "Zucker schmilzt und wird braun, Salz nicht",
+     "die Kombination mehrerer Eigenschaften",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l03": {
+   "de": {
+    "title": "Aggregatzustände und Übergänge",
+    "theory": "Stoffe können fest, flüssig oder gasförmig sein. Beim Schmelzen wird ein Feststoff flüssig, beim Sieden und Verdampfen eine Flüssigkeit gasförmig; die umgekehrten Vorgänge heißen Erstarren und Kondensieren. Manche Stoffe wie Iod oder Trockeneis gehen direkt vom festen in den gasförmigen Zustand über (Sublimieren, umgekehrt Resublimieren). Bei der Schmelz- und Siedetemperatur bleibt die Temperatur konstant, solange der Übergang läuft.",
+    "sample": "Wasser wird gleichmäßig erhitzt und die Temperatur jede Minute gemessen.",
+    "worked": "Die Temperatur steigt bis 100 °C und bleibt dann gleich, obwohl weiter Wärme zugeführt wird. Die Energie wird für das Sieden verbraucht.",
+    "exercises": [
+     "Zeichne ein Schema aller Übergänge zwischen den Aggregatzuständen.",
+     "Zeichne eine Siedekurve von Wasser.",
+     "Erkläre, warum ein Spiegel im Bad beschlägt.",
+     "Wo kommt Sublimation im Alltag vor?",
+     "In welchem Zustand ist Ethanol bei 90 °C?"
+    ],
+    "test": [
+     "Wie heißt der Übergang von flüssig zu gasförmig?",
+     "Was passiert bei der Sublimation?",
+     "Wie verhält sich die Temperatur während des Siedens?",
+     "Wie heißt der Übergang von gasförmig zu flüssig?",
+     "Wofür wird die Energie beim Sieden verbraucht?"
+    ],
+    "steps": [
+     "Bestimme den Ausgangszustand.",
+     "Bestimme den Endzustand.",
+     "Benenne den Übergang.",
+     "Gib an, ob Energie zugeführt oder abgegeben wird."
+    ],
+    "answers": [
+     "Verdampfen beziehungsweise Sieden",
+     "ein Feststoff wird direkt gasförmig",
+     "sie bleibt konstant",
+     "Kondensieren",
+     "für den Übergang in den gasförmigen Zustand"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l04": {
+   "de": {
+    "title": "Dichte",
+    "theory": "Die Dichte gibt an, welche Masse ein Stoff in einem bestimmten Volumen hat: ρ = m : V, Einheit g/cm³. Sie ist eine Stoffeigenschaft: Ein kleiner und ein großer Eisenwürfel haben dieselbe Dichte. Stoffe mit kleinerer Dichte als Wasser (1 g/cm³) schwimmen, mit größerer gehen unter. Das Volumen unregelmäßiger Körper bestimmt man mit dem Überlaufgefäß oder Messzylinder.",
+    "sample": "Ein Metallstück hat die Masse 54 g und verdrängt 20 cm³ Wasser.",
+    "worked": "Die Dichte ist 54 g : 20 cm³ = 2,7 g/cm³. Das passt zu Aluminium.",
+    "exercises": [
+     "Berechne die Dichte eines Steins mit 75 g und 30 cm³.",
+     "Bestimme die Dichte eines Radiergummis experimentell.",
+     "Warum schwimmt Eis auf Wasser?",
+     "Wie groß ist die Masse von 2 L Wasser?",
+     "Ordne Holz, Eisen und Öl nach ihrer Dichte."
+    ],
+    "test": [
+     "Wie lautet die Formel für die Dichte?",
+     "Welche Dichte hat Wasser?",
+     "Welche Dichte hat das Metallstück aus dem Beispiel?",
+     "Schwimmt ein Stoff mit 0,8 g/cm³ auf Wasser?",
+     "Wie bestimmt man das Volumen eines unregelmäßigen Körpers?"
+    ],
+    "steps": [
+     "Bestimme die Masse mit der Waage.",
+     "Bestimme das Volumen.",
+     "Teile die Masse durch das Volumen.",
+     "Vergleiche mit einer Dichtetabelle."
+    ],
+    "answers": [
+     "ρ = m : V",
+     "1 g/cm³",
+     "2,7 g/cm³",
+     "ja, er schwimmt",
+     "mit Überlaufgefäß oder Messzylinder"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l05": {
+   "de": {
+    "title": "Löslichkeit und Lösungen",
+    "theory": "Löst sich ein Stoff in Wasser, entsteht eine Lösung, die klar ist, auch wenn sie gefärbt sein kann. Die Löslichkeit gibt an, wie viel Gramm eines Stoffes sich höchstens in 100 g Wasser lösen; dann ist die Lösung gesättigt. Bei den meisten Feststoffen steigt die Löslichkeit mit der Temperatur, bei Gasen sinkt sie. Wasser ist ein gutes Lösungsmittel für Salze und Zucker, Benzin für Fette.",
+    "sample": "In 100 g Wasser von 20 °C lösen sich etwa 36 g Kochsalz.",
+    "worked": "Gibt man 40 g hinzu, bleiben etwa 4 g ungelöst am Boden. Die Lösung darüber ist gesättigt.",
+    "exercises": [
+     "Untersuche, wie viel Zucker sich in 50 mL Wasser löst.",
+     "Warum perlt warme Limonade schneller aus?",
+     "Zeichne eine Löslichkeitskurve aus einer Wertetabelle.",
+     "Welche Lösungsmittel lösen Fettflecken?",
+     "Wie erkennt man eine gesättigte Lösung?"
+    ],
+    "test": [
+     "Wie sieht eine Lösung aus?",
+     "Was bedeutet gesättigt?",
+     "Wie viel Kochsalz löst sich in 100 g Wasser bei 20 °C?",
+     "Wie ändert sich die Löslichkeit von Gasen mit der Temperatur?",
+     "Welches Lösungsmittel eignet sich für Fette?"
+    ],
+    "steps": [
+     "Zuerst: Wiege den Stoff ab.",
+     "Gib ihn portionsweise ins Wasser.",
+     "Rühre und beobachte den Bodensatz.",
+     "Gib die Löslichkeit pro 100 g Wasser an."
+    ],
+    "answers": [
+     "klar, eventuell gefärbt",
+     "es löst sich nichts mehr",
+     "etwa 36 g",
+     "sie sinkt",
+     "zum Beispiel Benzin"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l06": {
+   "de": {
+    "title": "Reinstoffe und Gemische",
+    "theory": "Ein Reinstoff besteht aus nur einem Stoff und hat feste Eigenschaften, etwa destilliertes Wasser oder Kupfer. Ein Gemisch enthält mehrere Stoffe. In heterogenen Gemischen erkennt man die Bestandteile (Gemenge, Suspension, Emulsion, Rauch, Nebel, Schaum), in homogenen nicht (Lösung, Legierung, Gasgemisch). Gemische haben keine feste Siedetemperatur.",
+    "sample": "Milch sieht einheitlich aus, unter dem Mikroskop erkennt man aber Fetttröpfchen im Wasser.",
+    "worked": "Milch ist also eine Emulsion und damit ein heterogenes Gemisch, auch wenn man es mit bloßem Auge nicht sieht.",
+    "exercises": [
+     "Ordne Granit, Luft, Messing, Orangensaft und Nebel den Gemischarten zu.",
+     "Warum ist Mineralwasser kein Reinstoff?",
+     "Stelle eine Emulsion aus Öl und Wasser her.",
+     "Was ist der Unterschied zwischen Suspension und Lösung?",
+     "Nenne eine Legierung aus dem Alltag."
+    ],
+    "test": [
+     "Was ist ein Reinstoff?",
+     "Woran erkennt man ein heterogenes Gemisch?",
+     "Zu welcher Gemischart gehört Milch?",
+     "Ist Luft homogen oder heterogen?",
+     "Haben Gemische eine feste Siedetemperatur?"
+    ],
+    "steps": [
+     "Betrachte das Gemisch genau.",
+     "Prüfe, ob Bestandteile erkennbar sind.",
+     "Bestimme die Zustände der Bestandteile.",
+     "Ordne die Gemischart zu."
+    ],
+    "answers": [
+     "ein Stoff mit festen Eigenschaften",
+     "man erkennt die Bestandteile",
+     "zu den Emulsionen",
+     "homogen",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l07": {
+   "de": {
+    "title": "Trennverfahren I: Sieben, Dekantieren, Filtrieren",
+    "theory": "Gemische trennt man, indem man unterschiedliche Eigenschaften der Bestandteile nutzt. Beim Sieben trennt man nach Teilchengröße, beim Sedimentieren und Dekantieren nach Dichte: Feststoff setzt sich ab und die Flüssigkeit wird abgegossen. Beim Filtrieren hält das Filterpapier den Feststoff zurück (Rückstand), die Flüssigkeit läuft durch (Filtrat). Mit einem Magneten trennt man Eisen ab.",
+    "sample": "Ein Gemisch aus Sand, Salz und Eisenspänen soll getrennt werden.",
+    "worked": "Zuerst zieht ein Magnet das Eisen heraus. Dann löst man das Salz in Wasser, filtriert den Sand ab und erhält das Salz durch Eindampfen.",
+    "exercises": [
+     "Trenne ein Gemisch aus Sand und Wasser.",
+     "Welche Eigenschaft nutzt man beim Sieben?",
+     "Plane die Trennung von Kies, Sand und Eisen.",
+     "Wie funktioniert eine Kaffeefiltermaschine?",
+     "Was ist ein Filtrat?"
+    ],
+    "test": [
+     "Nach welcher Eigenschaft trennt das Sieben?",
+     "Was bleibt beim Filtrieren im Filter?",
+     "Wie trennt man Eisenspäne ab?",
+     "Was macht man beim Dekantieren?",
+     "Wie erhält man das Salz aus der Lösung zurück?"
+    ],
+    "steps": [
+     "Nenne die Bestandteile.",
+     "Suche unterschiedliche Eigenschaften.",
+     "Wähle passende Trennverfahren.",
+     "Lege die Reihenfolge fest."
+    ],
+    "answers": [
+     "nach der Teilchengröße",
+     "der Rückstand",
+     "mit einem Magneten",
+     "die Flüssigkeit vom Bodensatz abgießen",
+     "durch Eindampfen"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l08": {
+   "de": {
+    "title": "Trennverfahren II: Eindampfen, Destillieren, Chromatografie",
+    "theory": "Gelöste Stoffe lassen sich nicht abfiltrieren. Beim Eindampfen verdampft das Lösungsmittel und der Feststoff bleibt zurück. Bei der Destillation wird das Gemisch erhitzt; der Stoff mit der niedrigeren Siedetemperatur verdampft zuerst, wird im Kühler kondensiert und als Destillat aufgefangen. Bei der Chromatografie wandern Farbstoffe unterschiedlich schnell mit einem Laufmittel über Papier.",
+    "sample": "Ein schwarzer Filzstiftpunkt wird auf Filterpapier gesetzt und das Papier in Wasser gestellt.",
+    "worked": "Das Wasser steigt auf und trennt die Farbe in blaue, gelbe und rote Bestandteile. Schwarz war ein Farbstoffgemisch.",
+    "exercises": [
+     "Zeichne eine Destillationsapparatur und beschrifte sie.",
+     "Wie gewinnt man Trinkwasser aus Meerwasser?",
+     "Führe eine Papierchromatografie mit Filzstiften durch.",
+     "Warum gelingt die Trennung von Wasser und Ethanol durch Destillation?",
+     "Wozu dient der Kühler bei der Destillation?"
+    ],
+    "test": [
+     "Was bleibt beim Eindampfen zurück?",
+     "Welcher Stoff verdampft bei der Destillation zuerst?",
+     "Wie heißt die aufgefangene Flüssigkeit?",
+     "Was zeigt die Chromatografie des schwarzen Filzstifts?",
+     "Welche Eigenschaft nutzt die Destillation?"
+    ],
+    "steps": [
+     "Prüfe, ob ein Stoff gelöst ist.",
+     "Vergleiche die Siedetemperaturen.",
+     "Wähle Eindampfen oder Destillation.",
+     "Fange das Destillat getrennt auf."
+    ],
+    "answers": [
+     "der gelöste Feststoff",
+     "der mit der niedrigeren Siedetemperatur",
+     "Destillat",
+     "Schwarz ist ein Gemisch mehrerer Farbstoffe",
+     "unterschiedliche Siedetemperaturen"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l09": {
+   "de": {
+    "title": "Das Teilchenmodell",
+    "theory": "Alle Stoffe bestehen aus kleinsten Teilchen, die man sich als Kugeln vorstellt. Teilchen eines Reinstoffs sind gleich, die verschiedener Stoffe unterscheiden sich in Größe und Masse. Die Teilchen sind ständig in Bewegung; je höher die Temperatur, desto schneller. Im Feststoff sind sie regelmäßig angeordnet und schwingen nur, in Flüssigkeiten verschiebbar, im Gas frei beweglich mit großen Abständen.",
+    "sample": "Ein Tropfen Tinte verteilt sich in warmem Wasser schneller als in kaltem.",
+    "worked": "Die Teilchen bewegen sich im warmen Wasser schneller und durchmischen sich daher rascher. Diese Durchmischung heißt Diffusion.",
+    "exercises": [
+     "Zeichne die Teilchenanordnung in den drei Aggregatzuständen.",
+     "Erkläre das Schmelzen mit dem Teilchenmodell.",
+     "Warum riecht man Parfüm im ganzen Raum?",
+     "Mische 50 mL Wasser und 50 mL Ethanol und erkläre das Ergebnis.",
+     "Wo stößt das Kugelteilchenmodell an Grenzen?"
+    ],
+    "test": [
+     "Woraus bestehen alle Stoffe?",
+     "Wie hängen Temperatur und Teilchenbewegung zusammen?",
+     "Wie heißt die selbstständige Durchmischung?",
+     "Wie sind die Teilchen im Feststoff angeordnet?",
+     "Warum verteilt sich die Tinte in warmem Wasser schneller?"
+    ],
+    "steps": [
+     "Nenne den Aggregatzustand.",
+     "Beschreibe Anordnung und Abstand der Teilchen.",
+     "Beschreibe die Bewegung.",
+     "Erkläre damit die Beobachtung."
+    ],
+    "answers": [
+     "aus kleinsten Teilchen",
+     "höhere Temperatur bedeutet schnellere Bewegung",
+     "Diffusion",
+     "regelmäßig, sie schwingen nur",
+     "die Teilchen bewegen sich schneller"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l10": {
+   "de": {
+    "title": "Stofftrennung im Alltag und in der Technik",
+    "theory": "Trennverfahren werden überall genutzt. In der Kläranlage entfernt ein Rechen grobe Stoffe, im Sandfang und Absetzbecken sinken Schwebstoffe ab, Bakterien bauen gelöste Stoffe ab. Im Wasserwerk filtert man durch Kies und Sand. In der Raffinerie wird Erdöl durch Destillation in Fraktionen zerlegt. Bei der Mülltrennung sortiert man nach Material, um Stoffe wiederzuverwerten.",
+    "sample": "In einer Kläranlage fließt Abwasser zuerst durch den Rechen.",
+    "worked": "Der Rechen siebt grobe Gegenstände wie Lappen aus. Das ist ein Sieben im Großen.",
+    "exercises": [
+     "Beschreibe die Stufen einer Kläranlage.",
+     "Welche Trennverfahren nutzt ein Wasserwerk?",
+     "Was entsteht in der Erdöldestillation?",
+     "Warum ist Mülltrennung sinnvoll?",
+     "Wie wird Salz aus Meerwasser in Salzgärten gewonnen?"
+    ],
+    "test": [
+     "Was macht der Rechen in der Kläranlage?",
+     "Wie wird Erdöl in der Raffinerie getrennt?",
+     "Wodurch werden gelöste Stoffe in der Kläranlage abgebaut?",
+     "Wozu dient der Sandfang?",
+     "Warum trennt man Müll?"
+    ],
+    "steps": [
+     "Nenne den technischen Prozess.",
+     "Bestimme die Bestandteile des Gemischs.",
+     "Ordne jedem Schritt ein Trennverfahren zu.",
+     "Bewerte den Nutzen für die Umwelt."
+    ],
+    "answers": [
+     "er siebt grobe Stoffe aus",
+     "durch Destillation in Fraktionen",
+     "durch Bakterien",
+     "damit Sand und Schwebstoffe absinken",
+     "um Stoffe wiederzuverwerten"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l11": {
+   "de": {
+    "title": "Physikalischer Vorgang oder chemische Reaktion?",
+    "theory": "Bei einem physikalischen Vorgang ändert sich nur der Zustand oder die Form eines Stoffes, etwa beim Schmelzen von Eis. Bei einer chemischen Reaktion entstehen neue Stoffe mit neuen Eigenschaften. Kennzeichen sind Farbänderung, Gasentwicklung, Leuchterscheinungen und ein Energieumsatz. Die Ausgangsstoffe heißen Edukte, die neuen Stoffe Produkte; man schreibt: Edukte → Produkte.",
+    "sample": "Kupfer und Schwefel werden zusammen erhitzt.",
+    "worked": "Das Gemisch glüht auf, und es entsteht ein schwarzer, spröder Stoff: Kupfersulfid. Er hat ganz andere Eigenschaften als die Edukte.",
+    "exercises": [
+     "Ordne zu: Kerze brennt, Wasser verdampft, Eisen rostet, Zucker löst sich.",
+     "Beschreibe die Reaktion von Kupfer mit Schwefel.",
+     "Nenne drei Kennzeichen einer chemischen Reaktion.",
+     "Schreibe das Wortschema für die Bildung von Kupfersulfid.",
+     "Ist das Backen eines Kuchens eine chemische Reaktion?"
+    ],
+    "test": [
+     "Was entsteht bei einer chemischen Reaktion?",
+     "Wie nennt man die Ausgangsstoffe?",
+     "Ist das Schmelzen von Eis eine chemische Reaktion?",
+     "Welcher Stoff entsteht aus Kupfer und Schwefel?",
+     "Nenne ein Kennzeichen einer chemischen Reaktion."
+    ],
+    "steps": [
+     "Vergleiche die Eigenschaften vorher und nachher.",
+     "Prüfe, ob neue Stoffe entstanden sind.",
+     "Achte auf Energieumsatz.",
+     "Entscheide und begründe."
+    ],
+    "answers": [
+     "neue Stoffe",
+     "Edukte",
+     "nein, ein physikalischer Vorgang",
+     "Kupfersulfid",
+     "zum Beispiel eine Gasentwicklung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l12": {
+   "de": {
+    "title": "Energie bei chemischen Reaktionen",
+    "theory": "Bei jeder chemischen Reaktion wird Energie umgesetzt. Wird Energie an die Umgebung abgegeben, etwa als Wärme oder Licht, ist die Reaktion exotherm. Muss dauernd Energie zugeführt werden, ist sie endotherm. Viele exotherme Reaktionen brauchen trotzdem zum Start eine Aktivierungsenergie, etwa das Streichholz an der Kerze. Ein Katalysator senkt die Aktivierungsenergie und wird nicht verbraucht.",
+    "sample": "Ein Streichholz muss angerissen werden, dann brennt es von selbst weiter.",
+    "worked": "Die Reibungswärme liefert die Aktivierungsenergie. Danach gibt die Verbrennung mehr Energie ab, als zum Start nötig war: Sie ist exotherm.",
+    "exercises": [
+     "Zeichne ein Energiediagramm einer exothermen Reaktion.",
+     "Nenne eine endotherme Reaktion.",
+     "Warum brennt Holz nicht von allein?",
+     "Was bewirkt ein Katalysator im Auto?",
+     "Untersuche, ob sich ein Taschenwärmer erwärmt."
+    ],
+    "test": [
+     "Was bedeutet exotherm?",
+     "Was bedeutet endotherm?",
+     "Wozu braucht man Aktivierungsenergie?",
+     "Was bewirkt ein Katalysator?",
+     "Welche Energie liefert das Anreißen des Streichholzes?"
+    ],
+    "steps": [
+     "Beobachte die Temperatur.",
+     "Prüfe, ob Energie dauernd zugeführt werden muss.",
+     "Ordne exotherm oder endotherm zu.",
+     "Zeichne das Energiediagramm."
+    ],
+    "answers": [
+     "Energie wird abgegeben",
+     "Energie muss zugeführt werden",
+     "um die Reaktion zu starten",
+     "er senkt die Aktivierungsenergie",
+     "die Aktivierungsenergie"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l13": {
+   "de": {
+    "title": "Gesetz von der Erhaltung der Masse",
+    "theory": "Bei einer chemischen Reaktion ist die Masse der Produkte gleich der Masse der Edukte, wenn nichts entweichen kann. Dieses Gesetz von der Erhaltung der Masse fand Antoine Lavoisier. Im Teilchenmodell erklärt man es so: Die Teilchen werden nur neu angeordnet, keines geht verloren oder kommt hinzu. Scheinbare Massenänderungen entstehen, wenn Gase entweichen oder aufgenommen werden.",
+    "sample": "Streichholzköpfe werden in einem verschlossenen Rundkolben mit Luftballon auf der Waage gezündet.",
+    "worked": "Die Waage zeigt vorher und nachher dieselbe Masse. Im offenen Gefäß würde die Masse abnehmen, weil Gase entweichen.",
+    "exercises": [
+     "Erkläre, warum Holzasche leichter ist als das Holz.",
+     "Warum wird Eisenwolle beim Verbrennen schwerer?",
+     "Plane einen Versuch zur Massenerhaltung.",
+     "Wer war Antoine Lavoisier?",
+     "Erkläre die Massenerhaltung mit dem Teilchenmodell."
+    ],
+    "test": [
+     "Was sagt das Gesetz von der Erhaltung der Masse?",
+     "Wer formulierte dieses Gesetz?",
+     "Warum bleibt die Masse im geschlossenen Kolben gleich?",
+     "Wie ändert sich die Masse im offenen Gefäß beim Verbrennen von Streichhölzern?",
+     "Was passiert mit den Teilchen bei einer Reaktion?"
+    ],
+    "steps": [
+     "Wiege das geschlossene System vorher.",
+     "Führe die Reaktion durch.",
+     "Danach: Wiege nachher.",
+     "Vergleiche und erkläre mit Teilchen."
+    ],
+    "answers": [
+     "Masse der Edukte gleich Masse der Produkte",
+     "Antoine Lavoisier",
+     "nichts kann entweichen",
+     "sie nimmt ab",
+     "sie werden neu angeordnet"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l14": {
+   "de": {
+    "title": "Elemente und Verbindungen",
+    "theory": "Reinstoffe teilt man in Elemente und Verbindungen ein. Elemente lassen sich chemisch nicht weiter zerlegen, zum Beispiel Eisen, Schwefel, Sauerstoff. Jedes Element hat ein Symbol, etwa Fe, S, O. Verbindungen entstehen aus Elementen und lassen sich wieder zerlegen. Die Bildung einer Verbindung heißt Synthese, ihre Zerlegung Analyse. Silberoxid zerfällt beim Erhitzen in Silber und Sauerstoff.",
+    "sample": "Silberoxid, ein schwarzes Pulver, wird erhitzt.",
+    "worked": "Es entsteht glänzendes Silber, und ein Gas lässt einen glimmenden Span aufflammen: Sauerstoff. Silberoxid ist also eine Verbindung.",
+    "exercises": [
+     "Nenne zehn Elemente mit Symbolen.",
+     "Ist Wasser ein Element oder eine Verbindung?",
+     "Beschreibe die Analyse von Silberoxid.",
+     "Was ist eine Synthese?",
+     "Ordne zu: Kupfer, Kochsalz, Schwefel, Kohlenstoffdioxid."
+    ],
+    "test": [
+     "Was ist ein Element?",
+     "Welches Symbol hat Eisen?",
+     "Wie heißt die Zerlegung einer Verbindung?",
+     "In welche Stoffe zerfällt Silberoxid?",
+     "Wie weist man Sauerstoff nach?"
+    ],
+    "steps": [
+     "Prüfe, ob der Stoff zerlegbar ist.",
+     "Ordne Element oder Verbindung zu.",
+     "Schreibe Symbole oder Namen.",
+     "Formuliere Synthese oder Analyse."
+    ],
+    "answers": [
+     "ein chemisch nicht zerlegbarer Reinstoff",
+     "Fe",
+     "Analyse",
+     "in Silber und Sauerstoff",
+     "mit der Glimmspanprobe"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l15": {
+   "de": {
+    "title": "Atome bei der chemischen Reaktion (Dalton)",
+    "theory": "John Dalton stellte um 1808 ein Atommodell auf: Elemente bestehen aus gleichen Atomen, Atome verschiedener Elemente unterscheiden sich in Masse und Größe. Bei chemischen Reaktionen werden Atome nicht zerstört oder neu gebildet, sondern umgruppiert. Verbindungen bestehen aus Atomen verschiedener Elemente in festem Zahlenverhältnis. Damit erklärt man die Massenerhaltung und konstante Zusammensetzung.",
+    "sample": "In Kupfersulfid kommen Kupfer- und Schwefelatome immer im gleichen Verhältnis vor.",
+    "worked": "Deshalb reagieren Kupfer und Schwefel stets im gleichen Massenverhältnis. Überschüssiger Stoff bleibt übrig.",
+    "exercises": [
+     "Fasse Daltons Atomhypothese in vier Sätzen zusammen.",
+     "Erkläre mit Atomen, warum bei einer Reaktion die Masse erhalten bleibt.",
+     "Warum bleibt bei falschem Mengenverhältnis Stoff übrig?",
+     "Zeichne die Bildung von Kupfersulfid mit Kugelmodellen.",
+     "Wodurch unterscheiden sich Atome verschiedener Elemente nach Dalton?"
+    ],
+    "test": [
+     "Wer stellte das Atommodell um 1808 auf?",
+     "Werden Atome bei Reaktionen zerstört?",
+     "Was ist eine Verbindung im Atommodell?",
+     "Was passiert mit den Atomen bei einer Reaktion?",
+     "Warum reagieren Kupfer und Schwefel im festen Verhältnis?"
+    ],
+    "steps": [
+     "Stelle die Edukte als Atome dar.",
+     "Gruppiere die Atome um.",
+     "Zähle die Atome auf beiden Seiten.",
+     "Prüfe die Erhaltung."
+    ],
+    "answers": [
+     "John Dalton",
+     "nein",
+     "Atome verschiedener Elemente in festem Verhältnis",
+     "sie werden umgruppiert",
+     "weil die Atome im festen Zahlenverhältnis vorkommen"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l16": {
+   "de": {
+    "title": "Die Zusammensetzung der Luft",
+    "theory": "Luft ist ein Gasgemisch. Sie besteht zu etwa 78 % aus Stickstoff, 21 % Sauerstoff, knapp 1 % Argon und weiteren Edelgasen sowie etwa 0,04 % Kohlenstoffdioxid. Sauerstoff unterhält die Verbrennung und weist man mit der Glimmspanprobe nach. Kohlenstoffdioxid trübt Kalkwasser. Stickstoff ist reaktionsträge und erstickt Flammen.",
+    "sample": "Eine Kerze brennt unter einem umgestülpten Glas über Wasser.",
+    "worked": "Nach kurzer Zeit erlischt sie, weil der Sauerstoff verbraucht ist. Das Wasser steigt ein Stück im Glas hoch.",
+    "exercises": [
+     "Zeichne ein Kreisdiagramm der Luftzusammensetzung.",
+     "Wie weist man Kohlenstoffdioxid nach?",
+     "Warum ist Stickstoff für Lebensmittelverpackungen geeignet?",
+     "Berechne das Sauerstoffvolumen in einem Klassenraum von 200 m³.",
+     "Warum erlischt die Kerze unter dem Glas?"
+    ],
+    "test": [
+     "Wie viel Prozent Stickstoff enthält die Luft?",
+     "Wie viel Prozent Sauerstoff enthält die Luft?",
+     "Womit weist man Sauerstoff nach?",
+     "Was zeigt getrübtes Kalkwasser an?",
+     "Welches Gas ist in der Luft reaktionsträge?"
+    ],
+    "steps": [
+     "Nenne das gesuchte Gas.",
+     "Wähle die Nachweisreaktion.",
+     "Führe den Nachweis durch.",
+     "Deute die Beobachtung."
+    ],
+    "answers": [
+     "etwa 78 %",
+     "etwa 21 %",
+     "mit der Glimmspanprobe",
+     "Kohlenstoffdioxid",
+     "Stickstoff"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l17": {
+   "de": {
+    "title": "Verbrennung als Reaktion mit Sauerstoff",
+    "theory": "Eine Verbrennung ist eine chemische Reaktion eines Stoffes mit Sauerstoff, bei der Licht und Wärme frei werden. Die Produkte heißen Oxide; diese Reaktion nennt man Oxidation. Metalle bilden Metalloxide, zum Beispiel Magnesiumoxid, Nichtmetalle Nichtmetalloxide wie Kohlenstoffdioxid und Schwefeldioxid. In reinem Sauerstoff verbrennen Stoffe heftiger als an der Luft.",
+    "sample": "Magnesiumband wird in die Brennerflamme gehalten.",
+    "worked": "Es verbrennt mit grellweißem Licht zu weißem Magnesiumoxid. Man darf nicht direkt in die Flamme schauen.",
+    "exercises": [
+     "Schreibe die Wortgleichung für die Verbrennung von Magnesium.",
+     "Warum brennt Eisenwolle, ein Eisennagel aber nicht?",
+     "Vergleiche die Verbrennung von Schwefel an Luft und in Sauerstoff.",
+     "Nenne drei Nichtmetalloxide.",
+     "Erkläre, warum man bei einer Verbrennung von Oxidation spricht."
+    ],
+    "test": [
+     "Mit welchem Stoff reagiert ein Brennstoff bei der Verbrennung?",
+     "Wie heißen die Produkte einer Verbrennung?",
+     "Was entsteht beim Verbrennen von Magnesium?",
+     "Warum verbrennen Stoffe in reinem Sauerstoff heftiger?",
+     "Was entsteht beim Verbrennen von Kohlenstoff?"
+    ],
+    "steps": [
+     "Nenne den Brennstoff.",
+     "Ergänze Sauerstoff als Reaktionspartner.",
+     "Danach: Benenne das Oxid.",
+     "Schreibe die Wortgleichung."
+    ],
+    "answers": [
+     "mit Sauerstoff",
+     "Oxide",
+     "Magnesiumoxid",
+     "es stehen mehr Sauerstoffteilchen zur Verfügung",
+     "Kohlenstoffdioxid"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l18": {
+   "de": {
+    "title": "Brandbedingungen und Brandbekämpfung",
+    "theory": "Ein Feuer brennt nur, wenn drei Bedingungen erfüllt sind: brennbarer Stoff, genügend Sauerstoff und die Zündtemperatur. Fehlt eine Bedingung, erlischt das Feuer. Löschen heißt daher: Brennstoff entfernen, Sauerstoff fernhalten (Löschdecke, Schaum, Kohlenstoffdioxid) oder unter die Zündtemperatur abkühlen (Wasser). Brennendes Fett oder Öl darf nie mit Wasser gelöscht werden.",
+    "sample": "In einer Pfanne brennt Öl.",
+    "worked": "Man legt einen Deckel auf und schaltet den Herd aus. Wasser würde schlagartig verdampfen und brennendes Öl herausschleudern (Fettexplosion).",
+    "exercises": [
+     "Zeichne das Verbrennungsdreieck.",
+     "Erkläre, wie eine Löschdecke wirkt.",
+     "Warum löscht man Fettbrände nie mit Wasser?",
+     "Wie verhält man sich bei einem Brand in der Schule?",
+     "Wie wirkt ein Kohlenstoffdioxid-Löscher?"
+    ],
+    "test": [
+     "Welche drei Bedingungen braucht ein Feuer?",
+     "Wie löscht Wasser ein Feuer?",
+     "Was tut man bei brennendem Öl in der Pfanne?",
+     "Was ist eine Fettexplosion?",
+     "Welche Bedingung entfernt eine Löschdecke?"
+    ],
+    "steps": [
+     "Bestimme Brennstoff, Sauerstoff und Temperatur.",
+     "Wähle die Bedingung, die entfernt werden soll.",
+     "Wähle das Löschmittel.",
+     "Prüfe Gefahren wie Fettbrände."
+    ],
+    "answers": [
+     "Brennstoff, Sauerstoff und Zündtemperatur",
+     "durch Abkühlen unter die Zündtemperatur",
+     "Deckel drauf und Herd aus",
+     "ein Wasser-Fett-Gemisch verdampft explosionsartig",
+     "den Sauerstoff"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l19": {
+   "de": {
+    "title": "Zerteilungsgrad und Zündtemperatur",
+    "theory": "Wie leicht ein Stoff brennt, hängt vom Zerteilungsgrad ab. Je feiner ein Stoff verteilt ist, desto größer ist seine Oberfläche, und desto mehr Sauerstoff kann gleichzeitig angreifen. Deshalb brennt Eisenwolle, Holzspäne entzünden sich leichter als Holzscheite, und Mehlstaub oder Kohlestaub können explodieren. Jeder Stoff hat eine eigene Zündtemperatur, ab der er sich entzündet.",
+    "sample": "Ein Löffel Mehl brennt in der Flamme kaum, aufgewirbeltes Mehl verpufft mit einer Stichflamme.",
+    "worked": "Fein verteilt hat das Mehl eine riesige Oberfläche. Es reagiert schlagartig mit Sauerstoff: eine Staubexplosion.",
+    "exercises": [
+     "Warum zündet man ein Lagerfeuer mit dünnen Zweigen an?",
+     "Erkläre Staubexplosionen in Mühlen.",
+     "Vergleiche die Zündtemperaturen von Papier und Holz.",
+     "Warum brennt ein Eisennagel nicht, Eisenwolle aber schon?",
+     "Wie schützt man Getreidesilos vor Explosionen?"
+    ],
+    "test": [
+     "Was bedeutet Zerteilungsgrad?",
+     "Warum brennt fein verteilter Stoff besser?",
+     "Was passiert mit aufgewirbeltem Mehl in der Flamme?",
+     "Was ist die Zündtemperatur?",
+     "Warum entzünden sich Holzspäne leichter als Scheite?"
+    ],
+    "steps": [
+     "Bestimme die Oberfläche des Stoffes.",
+     "Vergleiche den Zerteilungsgrad.",
+     "Beurteile die Brennbarkeit.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "wie fein ein Stoff verteilt ist",
+     "die Oberfläche ist größer",
+     "es verpufft explosionsartig",
+     "die Temperatur, ab der sich ein Stoff entzündet",
+     "sie haben eine größere Oberfläche"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l20": {
+   "de": {
+    "title": "Luftverschmutzung und Klimaschutz",
+    "theory": "Verbrennungen setzen Kohlenstoffdioxid frei. Der steigende Anteil in der Luft verstärkt den Treibhauseffekt und erwärmt das Klima. Bei der Verbrennung von Kohle und Öl entstehen auch Schwefeldioxid und Stickoxide, die sauren Regen und Smog verursachen. Feinstaub schadet der Lunge. Filter, Katalysatoren, erneuerbare Energien und Energiesparen verringern die Belastung.",
+    "sample": "Ein Auto verbrennt pro 100 km etwa 6 L Benzin.",
+    "worked": "Dabei entstehen ungefähr 14 kg Kohlenstoffdioxid. Kürzere Wege mit dem Fahrrad sparen dieses Gas vollständig ein.",
+    "exercises": [
+     "Erkläre den natürlichen und den verstärkten Treibhauseffekt.",
+     "Woher stammen Stickoxide in Städten?",
+     "Nenne fünf Maßnahmen zum Klimaschutz im Alltag.",
+     "Wie entsteht saurer Regen?",
+     "Was bewirkt ein Abgaskatalysator?"
+    ],
+    "test": [
+     "Welches Gas verstärkt den Treibhauseffekt?",
+     "Was verursachen Schwefeldioxid und Stickoxide?",
+     "Wie viel Kohlenstoffdioxid entsteht etwa bei 6 L Benzin?",
+     "Warum ist Feinstaub gefährlich?",
+     "Nenne eine Maßnahme gegen Luftverschmutzung."
+    ],
+    "steps": [
+     "Nenne den Schadstoff.",
+     "Bestimme seine Quelle.",
+     "Beschreibe die Wirkung.",
+     "Schlage Gegenmaßnahmen vor."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid",
+     "sauren Regen und Smog",
+     "etwa 14 kg",
+     "er schadet der Lunge",
+     "zum Beispiel erneuerbare Energien"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l21": {
+   "de": {
+    "title": "Wasser – ein besonderer Stoff",
+    "theory": "Wasser kommt als Eis, flüssiges Wasser und Wasserdampf vor. Es siedet bei 100 °C und erstarrt bei 0 °C. Eine Besonderheit ist die Dichteanomalie: Wasser hat bei 4 °C die größte Dichte, Eis ist leichter als flüssiges Wasser. Deshalb frieren Seen von oben zu, und Fische überleben am Grund. Wasser ist ein hervorragendes Lösungsmittel und für alle Lebewesen unverzichtbar.",
+    "sample": "Eine volle, verschlossene Glasflasche Wasser wird ins Gefrierfach gelegt.",
+    "worked": "Beim Gefrieren dehnt sich das Wasser aus, und die Flasche platzt. Eis braucht mehr Platz als flüssiges Wasser.",
+    "exercises": [
+     "Warum frieren Seen von oben zu?",
+     "Erkläre Frostschäden an Straßen.",
+     "Weise Wasser mit weißem Kupfersulfat nach.",
+     "Wie viel Wasser trinkst du täglich?",
+     "Warum ist Wasser ein gutes Lösungsmittel für Salze?"
+    ],
+    "test": [
+     "Bei welcher Temperatur hat Wasser die größte Dichte?",
+     "Bei welcher Temperatur siedet Wasser?",
+     "Warum platzt die volle Flasche im Gefrierfach?",
+     "Womit weist man Wasser nach?",
+     "Ist Eis schwerer als Wasser?"
+    ],
+    "steps": [
+     "Nenne die Eigenschaft.",
+     "Beschreibe die Besonderheit.",
+     "Erkläre die Folge im Alltag.",
+     "Begründe mit der Dichte."
+    ],
+    "answers": [
+     "bei 4 °C",
+     "bei 100 °C",
+     "Wasser dehnt sich beim Gefrieren aus",
+     "mit weißem Kupfersulfat, das blau wird",
+     "nein, Eis ist leichter"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l22": {
+   "de": {
+    "title": "Wasser als Verbindung: Analyse und Synthese",
+    "theory": "Wasser ist eine Verbindung aus Wasserstoff und Sauerstoff. Mit elektrischem Strom kann man Wasser im Hofmann-Apparat zerlegen: Es entstehen Wasserstoff und Sauerstoff im Volumenverhältnis 2 : 1. Umgekehrt verbrennt Wasserstoff mit Sauerstoff wieder zu Wasser (Synthese). Ein Gemisch aus beiden Gasen heißt Knallgas und reagiert explosionsartig.",
+    "sample": "Im Hofmann-Apparat sammeln sich an einer Elektrode 20 mL Gas, an der anderen 10 mL.",
+    "worked": "Die größere Menge ist Wasserstoff, die kleinere Sauerstoff. Das Verhältnis 2 : 1 zeigt die Zusammensetzung des Wassers.",
+    "exercises": [
+     "Beschreibe die Elektrolyse von Wasser.",
+     "Schreibe die Wortgleichungen für Analyse und Synthese von Wasser.",
+     "Warum ist Knallgas gefährlich?",
+     "Wie weist man die beiden Gase im Hofmann-Apparat nach?",
+     "Wie viel Sauerstoff entsteht, wenn 30 mL Wasserstoff gebildet werden?"
+    ],
+    "test": [
+     "Aus welchen Elementen besteht Wasser?",
+     "In welchem Volumenverhältnis entstehen die Gase?",
+     "Was ist Knallgas?",
+     "Wie heißt das Gerät zur Wasserzerlegung?",
+     "Was entsteht bei der Verbrennung von Wasserstoff?"
+    ],
+    "steps": [
+     "Baue den Apparat auf.",
+     "Lege Gleichspannung an.",
+     "Miss die Gasvolumina.",
+     "Weise die Gase nach."
+    ],
+    "answers": [
+     "aus Wasserstoff und Sauerstoff",
+     "2 : 1",
+     "ein Gemisch aus Wasserstoff und Sauerstoff",
+     "Hofmann-Apparat",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l23": {
+   "de": {
+    "title": "Wasserstoff – Eigenschaften und Nachweis",
+    "theory": "Wasserstoff ist das leichteste Gas, farb- und geruchlos und brennbar. Man weist ihn mit der Knallgasprobe nach: Ein mit dem Gas gefülltes Reagenzglas wird an die Flamme gehalten; ein pfeifendes Geräusch zeigt Wasserstoff an, ein leises Ploppen reinen Wasserstoff. Im Labor entsteht Wasserstoff aus Zink und Salzsäure. Er gilt als Energieträger der Zukunft, wenn er mit Ökostrom erzeugt wird.",
+    "sample": "Ein Reagenzglas mit gesammeltem Gas wird mit der Öffnung nach unten an die Flamme gehalten.",
+    "worked": "Es ertönt ein leises Ploppen. Das Gas ist reiner Wasserstoff; mit Luft gemischt hätte es laut gepfiffen.",
+    "exercises": [
+     "Warum hält man das Reagenzglas mit Wasserstoff mit der Öffnung nach unten?",
+     "Beschreibe die Knallgasprobe.",
+     "Wie stellt man im Labor Wasserstoff her?",
+     "Was ist grüner Wasserstoff?",
+     "Warum stiegen früher Zeppeline mit Wasserstoff auf?"
+    ],
+    "test": [
+     "Wie weist man Wasserstoff nach?",
+     "Was zeigt ein leises Ploppen an?",
+     "Ist Wasserstoff leichter als Luft?",
+     "Woraus entsteht im Labor Wasserstoff?",
+     "Wann ist Wasserstoff klimafreundlich?"
+    ],
+    "steps": [
+     "Sammle das Gas im Reagenzglas.",
+     "Halte die Öffnung nach unten.",
+     "Führe die Glas an die Flamme.",
+     "Zum Schluss: Deute das Geräusch."
+    ],
+    "answers": [
+     "mit der Knallgasprobe",
+     "reinen Wasserstoff",
+     "ja, er ist das leichteste Gas",
+     "aus Zink und Salzsäure",
+     "wenn er mit Ökostrom erzeugt wird"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l24": {
+   "de": {
+    "title": "Redoxreaktionen: Sauerstoffübertragung",
+    "theory": "Manche Metalloxide geben ihren Sauerstoff an einen anderen Stoff ab. Kupferoxid reagiert mit Wasserstoff oder Kohlenstoff zu Kupfer. Die Abgabe von Sauerstoff heißt Reduktion, die Aufnahme Oxidation. Beide laufen gleichzeitig ab: Redoxreaktion. Der Stoff, der Sauerstoff aufnimmt, ist das Reduktionsmittel. Unedle Metalle wie Magnesium binden Sauerstoff stärker als edle wie Kupfer.",
+    "sample": "Schwarzes Kupferoxid wird mit Holzkohlepulver erhitzt.",
+    "worked": "Es glüht auf, und rotes Kupfer entsteht; das Gas trübt Kalkwasser. Kohlenstoff hat dem Kupferoxid den Sauerstoff entzogen.",
+    "exercises": [
+     "Schreibe die Wortgleichung für Kupferoxid und Kohlenstoff.",
+     "Kennzeichne Oxidation und Reduktion.",
+     "Welcher Stoff ist das Reduktionsmittel?",
+     "Beschreibe die Thermitreaktion von Aluminium mit Eisenoxid.",
+     "Ordne Kupfer, Eisen, Magnesium nach ihrer Neigung, Sauerstoff zu binden."
+    ],
+    "test": [
+     "Was ist eine Reduktion?",
+     "Was ist eine Oxidation?",
+     "Was entsteht aus Kupferoxid und Kohlenstoff?",
+     "Wie heißt der Stoff, der Sauerstoff aufnimmt?",
+     "Welche Metalle binden Sauerstoff stärker?"
+    ],
+    "steps": [
+     "Bestimme, wer Sauerstoff abgibt.",
+     "Bestimme, wer Sauerstoff aufnimmt.",
+     "Kennzeichne Oxidation und Reduktion.",
+     "Benenne das Reduktionsmittel."
+    ],
+    "answers": [
+     "die Abgabe von Sauerstoff",
+     "die Aufnahme von Sauerstoff",
+     "Kupfer und Kohlenstoffdioxid",
+     "Reduktionsmittel",
+     "unedle Metalle"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l25": {
+   "de": {
+    "title": "Metallgewinnung im Hochofen",
+    "theory": "Die meisten Metalle kommen in der Natur als Oxide in Erzen vor. Eisen gewinnt man im Hochofen: Koks verbrennt zu Kohlenstoffmonooxid, das dem Eisenoxid den Sauerstoff entzieht. Es entsteht flüssiges Roheisen, die Gangart bildet Schlacke. Roheisen enthält viel Kohlenstoff und ist spröde; durch Frischen mit Sauerstoff wird daraus Stahl. Recycling von Schrott spart viel Energie.",
+    "sample": "Im Hochofen fließt unten flüssiges Roheisen ab, darauf schwimmt die Schlacke.",
+    "worked": "Die Schlacke hat eine geringere Dichte als Eisen und kann getrennt abgestochen werden. Sie wird im Straßenbau verwendet.",
+    "exercises": [
+     "Zeichne einen Hochofen und beschrifte die Zonen.",
+     "Welche Rolle spielt Kohlenstoffmonooxid?",
+     "Wie wird aus Roheisen Stahl?",
+     "Warum spart Recycling von Stahl Energie?",
+     "Was ist Schlacke und wofür wird sie genutzt?"
+    ],
+    "test": [
+     "In welcher Form kommen Metalle in Erzen vor?",
+     "Welcher Stoff entzieht im Hochofen dem Eisenoxid den Sauerstoff?",
+     "Warum ist Roheisen spröde?",
+     "Wie wird Roheisen zu Stahl?",
+     "Warum schwimmt die Schlacke auf dem Roheisen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Erz.",
+     "Bestimme das Reduktionsmittel.",
+     "Beschreibe die Redoxreaktion.",
+     "Nenne Produkte und Nebenprodukte."
+    ],
+    "answers": [
+     "als Oxide",
+     "Kohlenstoffmonooxid",
+     "es enthält viel Kohlenstoff",
+     "durch Frischen mit Sauerstoff",
+     "sie hat eine geringere Dichte"
+    ]
+   }
+  }
+ }
+}

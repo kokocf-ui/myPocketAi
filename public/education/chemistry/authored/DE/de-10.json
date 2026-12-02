@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "version": "8cc8604e327d93ed7b0d9c89c8ae2e085311edcf2b16f5e4c259f5bd06762f5d",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_chemie_gymnasium-1.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Chemie Gymnasium Sekundarstufe I, Jahrgangsstufe 10: saure und alkalische Lösungen, Neutralisation, Kohlenwasserstoffe, Alkohole und Carbonsäuren, Ester, Fette und Seifen, Kunststoffe, Energieträger und Nachhaltigkeit; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Klasse 10",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Saure und alkalische Lösungen",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02",
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04",
+    "eu-year-de-lower-10-l05"
+   ]
+  },
+  {
+   "title": "Kohlenwasserstoffe",
+   "keys": [
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08",
+    "eu-year-de-lower-10-l09",
+    "eu-year-de-lower-10-l10"
+   ]
+  },
+  {
+   "title": "Alkohole und Carbonsäuren",
+   "keys": [
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13",
+    "eu-year-de-lower-10-l14",
+    "eu-year-de-lower-10-l15"
+   ]
+  },
+  {
+   "title": "Fette, Seifen und Kunststoffe",
+   "keys": [
+    "eu-year-de-lower-10-l16",
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18",
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20"
+   ]
+  },
+  {
+   "title": "Energieträger und Nachhaltigkeit",
+   "keys": [
+    "eu-year-de-lower-10-l21",
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24",
+    "eu-year-de-lower-10-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-l01": {
+   "de": {
+    "title": "Säuren im Alltag und Indikatoren",
+    "theory": "Saure Lösungen schmecken sauer, sind ätzend und reagieren mit unedlen Metallen. Beispiele sind Zitronensaft, Essig und Salzsäure. Alkalische Lösungen (Laugen) fühlen sich seifig an und sind ebenfalls ätzend, etwa Natronlauge oder Seifenlauge. Indikatoren zeigen durch ihre Farbe an, ob eine Lösung sauer, neutral oder alkalisch ist: Universalindikator färbt sich rot, grün oder blau, Rotkohlsaft rot, violett oder grün.",
+    "sample": "Rotkohlsaft wird zu Essig, Leitungswasser und Seifenlösung gegeben.",
+    "worked": "Im Essig wird er rot, im Wasser bleibt er violett, in der Seifenlösung wird er grün. So erkennt man saure und alkalische Lösungen.",
+    "exercises": [
+     "Stelle einen Rotkohlindikator her und teste Haushaltsstoffe.",
+     "Nenne fünf saure Lebensmittel.",
+     "Warum darf man Laugen nicht anfassen?",
+     "Welche Farbe zeigt Universalindikator in Natronlauge?",
+     "Ordne Abflussreiniger, Cola und Mineralwasser zu."
+    ],
+    "test": [
+     "Wie reagieren saure Lösungen mit unedlen Metallen?",
+     "Wie fühlen sich Laugen an?",
+     "Was zeigen Indikatoren an?",
+     "Welche Farbe zeigt Rotkohlsaft in Essig?",
+     "Welche Farbe zeigt Universalindikator in neutraler Lösung?"
+    ],
+    "steps": [
+     "Gib einige Tropfen Indikator zur Probe.",
+     "Beobachte die Farbe.",
+     "Vergleiche mit der Farbskala.",
+     "Ordne sauer, neutral oder alkalisch zu."
+    ],
+    "answers": [
+     "es entsteht Wasserstoff",
+     "seifig",
+     "ob eine Lösung sauer, neutral oder alkalisch ist",
+     "rot",
+     "grün"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l02": {
+   "de": {
+    "title": "Oxonium- und Hydroxid-Ionen",
+    "theory": "Saure Lösungen enthalten Oxonium-Ionen H₃O⁺. Sie entstehen, wenn Säuremoleküle ein Proton an Wassermoleküle abgeben, etwa HCl + H₂O → H₃O⁺ + Cl⁻. Alkalische Lösungen enthalten Hydroxid-Ionen OH⁻; sie entstehen beim Lösen von Metallhydroxiden oder wenn Stoffe wie Ammoniak ein Proton vom Wasser aufnehmen. Beide Lösungen leiten den Strom, weil sie Ionen enthalten.",
+    "sample": "Chlorwasserstoffgas wird in Wasser eingeleitet.",
+    "worked": "Die Lösung wird sauer und leitet den Strom. Es haben sich Oxonium-Ionen und Chlorid-Ionen gebildet: Salzsäure.",
+    "exercises": [
+     "Formuliere die Reaktion von Chlorwasserstoff mit Wasser.",
+     "Was entsteht, wenn Natriumhydroxid sich löst?",
+     "Formuliere die Reaktion von Ammoniak mit Wasser.",
+     "Warum leiten saure Lösungen den Strom?",
+     "Erkläre den Springbrunnenversuch mit Chlorwasserstoff."
+    ],
+    "test": [
+     "Welche Ionen machen eine Lösung sauer?",
+     "Welche Ionen machen eine Lösung alkalisch?",
+     "Was gibt ein Säuremolekül an Wasser ab?",
+     "Wie heißt die Lösung von Chlorwasserstoff in Wasser?",
+     "Warum leiten alkalische Lösungen den Strom?"
+    ],
+    "steps": [
+     "Nenne den Ausgangsstoff.",
+     "Bestimme, ob er Protonen abgibt oder aufnimmt.",
+     "Formuliere die Reaktion mit Wasser.",
+     "Benenne die entstehenden Ionen."
+    ],
+    "answers": [
+     "Oxonium-Ionen",
+     "Hydroxid-Ionen",
+     "ein Proton",
+     "Salzsäure",
+     "sie enthalten Ionen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l03": {
+   "de": {
+    "title": "Der pH-Wert",
+    "theory": "Der pH-Wert gibt an, wie sauer oder alkalisch eine Lösung ist. Die Skala reicht meist von 0 bis 14. Neutral ist pH 7, darunter sauer, darüber alkalisch. Je kleiner der pH-Wert, desto mehr Oxonium-Ionen enthält die Lösung; eine Stufe entspricht dem zehnfachen Unterschied. Man misst den pH-Wert mit Indikatorpapier oder genauer mit einem pH-Meter.",
+    "sample": "Eine Lösung mit pH 3 wird mit einer mit pH 5 verglichen.",
+    "worked": "Die Lösung mit pH 3 ist hundertmal saurer, denn zwei Stufen entsprechen dem Faktor 10 · 10 = 100.",
+    "exercises": [
+     "Miss den pH-Wert von Speichel, Cola und Seife.",
+     "Wie ändert sich der pH-Wert beim Verdünnen einer Säure?",
+     "Wie viel saurer ist pH 2 als pH 5?",
+     "Warum ist der pH-Wert der Haut leicht sauer?",
+     "Welchen pH-Wert hat Magensaft ungefähr?"
+    ],
+    "test": [
+     "Welcher pH-Wert ist neutral?",
+     "Ist eine Lösung mit pH 10 sauer oder alkalisch?",
+     "Was bedeutet ein kleiner pH-Wert?",
+     "Wie viel saurer ist pH 3 als pH 5?",
+     "Womit misst man den pH-Wert genau?"
+    ],
+    "steps": [
+     "Zuerst: Miss den pH-Wert.",
+     "Danach: Vergleiche mit 7.",
+     "Ordne sauer oder alkalisch zu.",
+     "Vergleiche Lösungen über den Faktor 10 pro Stufe."
+    ],
+    "answers": [
+     "pH 7",
+     "alkalisch",
+     "viele Oxonium-Ionen",
+     "hundertmal",
+     "mit einem pH-Meter"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l04": {
+   "de": {
+    "title": "Wichtige Säuren und Laugen",
+    "theory": "Wichtige Säuren sind Salzsäure (HCl), Schwefelsäure (H₂SO₄), Salpetersäure (HNO₃), Phosphorsäure (H₃PO₄) und Kohlensäure (H₂CO₃). Ihre Säurerest-Ionen heißen Chlorid, Sulfat, Nitrat, Phosphat und Carbonat. Wichtige Laugen sind Natronlauge, Kalilauge, Kalkwasser und Ammoniaklösung. Beim Verdünnen konzentrierter Säuren gilt: Erst das Wasser, dann die Säure!",
+    "sample": "Konzentrierte Schwefelsäure soll verdünnt werden.",
+    "worked": "Man gießt die Säure langsam ins Wasser. Umgekehrt würde das Wasser durch die starke Wärmeentwicklung sieden und Säure verspritzen.",
+    "exercises": [
+     "Ordne jeder Säure ihr Säurerest-Ion zu.",
+     "Wofür wird Phosphorsäure in Getränken verwendet?",
+     "Wie stellt man Kalkwasser her?",
+     "Erkläre die Merkregel zum Verdünnen.",
+     "Wo kommt Kohlensäure im Alltag vor?"
+    ],
+    "test": [
+     "Welche Formel hat Schwefelsäure?",
+     "Wie heißt das Säurerest-Ion der Salpetersäure?",
+     "Wie verdünnt man konzentrierte Säuren?",
+     "Was ist Kalkwasser?",
+     "Welches Säurerest-Ion bildet die Phosphorsäure?"
+    ],
+    "steps": [
+     "Nenne die Säure oder Lauge.",
+     "Schreibe die Formel.",
+     "Bestimme die Ionen in Lösung.",
+     "Beachte die Sicherheitsregeln."
+    ],
+    "answers": [
+     "H₂SO₄",
+     "Nitrat",
+     "Säure ins Wasser gießen",
+     "eine Calciumhydroxidlösung",
+     "Phosphat"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l05": {
+   "de": {
+    "title": "Neutralisation und Titration",
+    "theory": "Gibt man eine saure zu einer alkalischen Lösung, reagieren Oxonium- und Hydroxid-Ionen zu Wasser: H₃O⁺ + OH⁻ → 2 H₂O. Diese Neutralisation ist exotherm. Zurück bleibt eine Salzlösung, etwa Natriumchloridlösung aus Salzsäure und Natronlauge. Bei der Titration bestimmt man die Konzentration einer Lösung, indem man bis zum Farbumschlag des Indikators eine Maßlösung zutropft.",
+    "sample": "10 mL Natronlauge werden mit Salzsäure der Konzentration 0,1 mol/L titriert; bis zum Umschlag braucht man 20 mL.",
+    "worked": "Es wurden 0,002 mol Oxonium-Ionen verbraucht, also enthielt die Lauge 0,002 mol OH⁻. Die Konzentration ist 0,002 mol : 0,01 L = 0,2 mol/L.",
+    "exercises": [
+     "Formuliere die Neutralisation von Salzsäure mit Natronlauge.",
+     "Wie wirkt ein Mittel gegen Sodbrennen?",
+     "Berechne die Konzentration einer Salzsäure aus Titrationsdaten.",
+     "Warum kalkt man saure Böden?",
+     "Welches Salz entsteht aus Schwefelsäure und Kalilauge?"
+    ],
+    "test": [
+     "Was entsteht bei der Neutralisation aus Oxonium- und Hydroxid-Ionen?",
+     "Ist die Neutralisation exotherm oder endotherm?",
+     "Was bleibt nach der Neutralisation zurück?",
+     "Wozu dient eine Titration?",
+     "Welche Konzentration hatte die Natronlauge im Beispiel?"
+    ],
+    "steps": [
+     "Lege die Probe mit Indikator vor.",
+     "Tropfe die Maßlösung zu.",
+     "Lies das Volumen am Umschlag ab.",
+     "Berechne die Konzentration."
+    ],
+    "answers": [
+     "Wasser",
+     "exotherm",
+     "eine Salzlösung",
+     "um eine Konzentration zu bestimmen",
+     "0,2 mol/L"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l06": {
+   "de": {
+    "title": "Organische Chemie und Alkane",
+    "theory": "Die organische Chemie ist die Chemie der Kohlenstoffverbindungen. Kohlenstoffatome bilden vier Bindungen und lange Ketten. Alkane sind Kohlenwasserstoffe mit Einfachbindungen und der allgemeinen Formel CₙH₂ₙ₊₂: Methan, Ethan, Propan, Butan, Pentan, Hexan und so weiter. Sie bilden eine homologe Reihe, in der sich die Glieder um eine CH₂-Gruppe unterscheiden.",
+    "sample": "Propan hat drei Kohlenstoffatome.",
+    "worked": "Nach CₙH₂ₙ₊₂ hat es 2 · 3 + 2 = 8 Wasserstoffatome: C₃H₈. Es ist der Hauptbestandteil von Campinggas.",
+    "exercises": [
+     "Schreibe die Strukturformeln der ersten fünf Alkane.",
+     "Berechne die Formel von Decan.",
+     "Was ist eine homologe Reihe?",
+     "Wo kommen Methan und Butan im Alltag vor?",
+     "Zeichne die Halbstrukturformel von Hexan."
+    ],
+    "test": [
+     "Womit beschäftigt sich die organische Chemie?",
+     "Wie viele Bindungen bildet ein Kohlenstoffatom?",
+     "Wie lautet die allgemeine Formel der Alkane?",
+     "Welche Formel hat Propan?",
+     "Worin unterscheiden sich aufeinanderfolgende Alkane?"
+    ],
+    "steps": [
+     "Zähle die Kohlenstoffatome.",
+     "Danach: Wende CₙH₂ₙ₊₂ an.",
+     "Zeichne die Kette mit Einfachbindungen.",
+     "Zum Schluss: Benenne das Alkan."
+    ],
+    "answers": [
+     "mit Kohlenstoffverbindungen",
+     "vier",
+     "CₙH₂ₙ₊₂",
+     "C₃H₈",
+     "um eine CH₂-Gruppe"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l07": {
+   "de": {
+    "title": "Eigenschaften der Alkane und Isomerie",
+    "theory": "Alkane sind unpolar. Zwischen ihren Molekülen wirken nur Van-der-Waals-Kräfte, die mit der Kettenlänge wachsen. Deshalb steigen Siede- und Schmelztemperaturen: Kurze Alkane sind Gase, mittlere Flüssigkeiten, lange fest wie Kerzenwachs. Alkane sind wasserunlöslich und brennbar. Ab Butan gibt es Isomere: gleiche Summenformel, verschiedene Struktur, etwa n-Butan und Isobutan.",
+    "sample": "n-Pentan siedet bei 36 °C, das verzweigte Neopentan bei 10 °C.",
+    "worked": "Verzweigte Moleküle sind kugeliger und haben weniger Kontaktfläche. Die Van-der-Waals-Kräfte sind schwächer, die Siedetemperatur niedriger.",
+    "exercises": [
+     "Zeichne alle Isomere von Pentan.",
+     "Erkläre den Anstieg der Siedetemperatur mit der Kettenlänge.",
+     "Benenne 2-Methylpropan nach IUPAC.",
+     "Warum mischt sich Benzin nicht mit Wasser?",
+     "Warum ist Kerzenwachs fest?"
+    ],
+    "test": [
+     "Welche Kräfte wirken zwischen Alkanmolekülen?",
+     "Wie ändert sich die Siedetemperatur mit der Kettenlänge?",
+     "Was sind Isomere?",
+     "Ab welchem Alkan gibt es Isomere?",
+     "Warum siedet Neopentan niedriger als n-Pentan?"
+    ],
+    "steps": [
+     "Zeichne die Strukturformel.",
+     "Bestimme Kettenlänge und Verzweigung.",
+     "Vergleiche die Kontaktfläche.",
+     "Leite die Siedetemperatur ab."
+    ],
+    "answers": [
+     "Van-der-Waals-Kräfte",
+     "sie steigt",
+     "Stoffe mit gleicher Summenformel und verschiedener Struktur",
+     "ab Butan",
+     "es ist kugeliger und hat weniger Kontaktfläche"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l08": {
+   "de": {
+    "title": "Reaktionen der Alkane",
+    "theory": "Alkane verbrennen mit ausreichend Sauerstoff vollständig zu Kohlenstoffdioxid und Wasser: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Bei Sauerstoffmangel entstehen giftiges Kohlenstoffmonooxid und Ruß. Mit Halogenen reagieren Alkane unter Licht in einer Substitution: Ein Wasserstoffatom wird durch ein Halogenatom ersetzt, etwa CH₄ + Br₂ → CH₃Br + HBr.",
+    "sample": "Hexan wird mit Bromwasser im Licht geschüttelt.",
+    "worked": "Die braune Farbe verschwindet langsam, und feuchtes Indikatorpapier färbt sich rot. Es hat sich Bromwasserstoff gebildet: eine Substitution.",
+    "exercises": [
+     "Formuliere die vollständige Verbrennung von Propan.",
+     "Warum ist Kohlenstoffmonooxid gefährlich?",
+     "Beschreibe die Bromierung von Methan.",
+     "Warum braucht die Substitution Licht?",
+     "Wie verhindert man unvollständige Verbrennung in Heizungen?"
+    ],
+    "test": [
+     "Was entsteht bei der vollständigen Verbrennung von Alkanen?",
+     "Was entsteht bei Sauerstoffmangel?",
+     "Was passiert bei einer Substitution?",
+     "Woran erkennt man die Bromierung?",
+     "Welches Gas färbt das Indikatorpapier rot?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme das Alkan.",
+     "Wähle den Reaktionspartner.",
+     "Ordne Verbrennung oder Substitution zu.",
+     "Stelle die Reaktionsgleichung auf."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid und Wasser",
+     "Kohlenstoffmonooxid und Ruß",
+     "ein H-Atom wird durch ein anderes Atom ersetzt",
+     "Bromwasser wird entfärbt",
+     "Bromwasserstoff"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l09": {
+   "de": {
+    "title": "Alkene und Alkine",
+    "theory": "Alkene enthalten eine C=C-Doppelbindung und haben die Formel CₙH₂ₙ, etwa Ethen. Alkine haben eine Dreifachbindung, etwa Ethin. Diese Mehrfachbindungen machen die Stoffe reaktiver. Typisch ist die Addition: Brom lagert sich an die Doppelbindung an und Bromwasser wird schnell entfärbt, auch im Dunkeln. So unterscheidet man ungesättigte von gesättigten Kohlenwasserstoffen.",
+    "sample": "Ethen wird in Bromwasser eingeleitet.",
+    "worked": "Die Lösung entfärbt sich sofort. Es entsteht 1,2-Dibromethan durch Addition an die Doppelbindung.",
+    "exercises": [
+     "Zeichne die Strukturformeln von Ethen, Propen und Ethin.",
+     "Vergleiche Substitution und Addition.",
+     "Wie unterscheidet man Hexan und Hexen experimentell?",
+     "Wofür nutzt man Ethen in der Industrie?",
+     "Warum lässt Ethen Obst reifen?"
+    ],
+    "test": [
+     "Welche Bindung kennzeichnet Alkene?",
+     "Wie lautet die allgemeine Formel der Alkene?",
+     "Was ist eine Addition?",
+     "Was entsteht aus Ethen und Brom?",
+     "Welche Bindung kennzeichnet Alkine?"
+    ],
+    "steps": [
+     "Prüfe auf Mehrfachbindungen.",
+     "Danach: Gib Bromwasser zu.",
+     "Beobachte die Entfärbungsgeschwindigkeit.",
+     "Ordne gesättigt oder ungesättigt zu."
+    ],
+    "answers": [
+     "eine C=C-Doppelbindung",
+     "CₙH₂ₙ",
+     "die Anlagerung an eine Mehrfachbindung",
+     "1,2-Dibromethan",
+     "eine Dreifachbindung"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l10": {
+   "de": {
+    "title": "Erdöl und Erdgas",
+    "theory": "Erdöl und Erdgas sind fossile Rohstoffe aus Resten von Meereslebewesen, die vor Millionen Jahren unter Luftabschluss umgewandelt wurden. Erdöl ist ein Gemisch vieler Kohlenwasserstoffe. In der Raffinerie trennt man es durch fraktionierte Destillation in Gas, Benzin, Kerosin, Diesel, Heizöl und Bitumen. Durch Cracken spaltet man lange Moleküle in kürzere, begehrtere Benzinmoleküle.",
+    "sample": "Im Destillationsturm steigen die Dämpfe nach oben und kühlen ab.",
+    "worked": "Stoffe mit niedriger Siedetemperatur kondensieren weit oben, langkettige weiter unten. So erhält man die Fraktionen.",
+    "exercises": [
+     "Zeichne einen Destillationsturm mit Fraktionen.",
+     "Was passiert beim Cracken?",
+     "Wie ist Erdöl entstanden?",
+     "Nenne Produkte, die aus Erdöl hergestellt werden.",
+     "Warum sind fossile Rohstoffe begrenzt?"
+    ],
+    "test": [
+     "Woraus ist Erdöl entstanden?",
+     "Wie trennt man Erdöl in der Raffinerie?",
+     "Wo kondensieren Stoffe mit niedriger Siedetemperatur?",
+     "Was ist Cracken?",
+     "Ist Erdöl ein Reinstoff?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Fraktion.",
+     "Bestimme ihre Kettenlänge.",
+     "Ordne die Siedetemperatur zu.",
+     "Nenne die Verwendung."
+    ],
+    "answers": [
+     "aus Resten von Meereslebewesen",
+     "durch fraktionierte Destillation",
+     "weit oben im Turm",
+     "das Spalten langer Moleküle in kürzere",
+     "nein, ein Gemisch"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Ethanol und alkoholische Gärung",
+    "theory": "Ethanol C₂H₅OH ist der bekannteste Alkohol. Er entsteht bei der alkoholischen Gärung: Hefepilze wandeln Zucker unter Luftabschluss in Ethanol und Kohlenstoffdioxid um. Ethanol ist eine farblose, brennbare Flüssigkeit, die sich mit Wasser mischt. Er ist ein Zellgift; Alkoholkonsum schädigt besonders bei Jugendlichen Gehirn und Leber.",
+    "sample": "Traubensaft mit Hefe steht einige Tage warm in einem Gefäß mit Gärröhrchen.",
+    "worked": "Es steigen Gasblasen auf, die Kalkwasser trüben. Im Saft entsteht Ethanol, das man durch Destillation abtrennen kann.",
+    "exercises": [
+     "Formuliere die Wortgleichung der alkoholischen Gärung.",
+     "Wie weist man das Gas bei der Gärung nach?",
+     "Warum ist Alkohol für Jugendliche besonders schädlich?",
+     "Wie trennt man Ethanol aus einer Maische ab?",
+     "Wofür wird Ethanol außer in Getränken verwendet?"
+    ],
+    "test": [
+     "Welche Formel hat Ethanol?",
+     "Welche Lebewesen bewirken die alkoholische Gärung?",
+     "Welche Produkte entstehen bei der Gärung?",
+     "Mischt sich Ethanol mit Wasser?",
+     "Welche Organe schädigt Alkohol besonders?"
+    ],
+    "steps": [
+     "Nenne die Edukte der Gärung.",
+     "Nenne die Bedingungen.",
+     "Danach: Nenne die Produkte.",
+     "Beschreibe den Nachweis."
+    ],
+    "answers": [
+     "C₂H₅OH",
+     "Hefepilze",
+     "Ethanol und Kohlenstoffdioxid",
+     "ja",
+     "Gehirn und Leber"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Die Hydroxygruppe und die Alkanole",
+    "theory": "Alkohole enthalten die Hydroxygruppe –OH als funktionelle Gruppe. Die Alkanole bilden eine homologe Reihe: Methanol, Ethanol, Propanol, Butanol. Die Hydroxygruppe ist polar und bildet Wasserstoffbrücken, deshalb haben Alkohole höhere Siedetemperaturen als Alkane ähnlicher Größe. Kurze Alkohole mischen sich mit Wasser, mit wachsender Kette überwiegt der unpolare Rest.",
+    "sample": "Ethanol siedet bei 78 °C, das etwa gleich schwere Propan bei −42 °C.",
+    "worked": "Ethanolmoleküle bilden über ihre Hydroxygruppen Wasserstoffbrücken. Um sie zu trennen, braucht man viel mehr Energie.",
+    "exercises": [
+     "Zeichne die Strukturformeln von Methanol bis Butanol.",
+     "Erkläre die Löslichkeit der Alkanole in Wasser und Benzin.",
+     "Warum ist Methanol gefährlich?",
+     "Was sind mehrwertige Alkohole? Nenne Glycerin als Beispiel.",
+     "Ordne Alkanole nach steigender Siedetemperatur."
+    ],
+    "test": [
+     "Wie heißt die funktionelle Gruppe der Alkohole?",
+     "Warum sieden Alkohole höher als Alkane?",
+     "Wie ändert sich die Wasserlöslichkeit mit der Kettenlänge?",
+     "Bei welcher Temperatur siedet Ethanol?",
+     "Wie heißt der einfachste Alkohol?"
+    ],
+    "steps": [
+     "Erkenne die Hydroxygruppe.",
+     "Bestimme die Kettenlänge.",
+     "Benenne den Alkohol.",
+     "Leite Siedetemperatur und Löslichkeit ab."
+    ],
+    "answers": [
+     "Hydroxygruppe",
+     "sie bilden Wasserstoffbrücken",
+     "sie nimmt ab",
+     "bei 78 °C",
+     "Methanol"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Oxidation von Alkoholen",
+    "theory": "Primäre Alkohole lassen sich oxidieren. Ethanol wird zuerst zu Ethanal (einem Aldehyd mit der Gruppe –CHO) und weiter zu Ethansäure (Essigsäure) oxidiert. Im Labor nutzt man heißes Kupferoxid, das dabei zu Kupfer reduziert wird. Im Alltag oxidieren Essigsäurebakterien Wein zu Essig. In der Leber baut der Körper Ethanol über Ethanal ab.",
+    "sample": "Ein heißes, schwarzes Kupferblech wird in Ethanol getaucht.",
+    "worked": "Es wird wieder kupferrot, und es riecht stechend nach Ethanal. Ethanol wurde oxidiert, Kupferoxid reduziert.",
+    "exercises": [
+     "Formuliere die Oxidation von Ethanol zu Ethanal.",
+     "Wie entsteht Essig aus Wein?",
+     "Warum führt Alkohol zu einem Kater?",
+     "Kennzeichne Oxidation und Reduktion beim Kupferoxid-Versuch.",
+     "Zeichne die Aldehydgruppe."
+    ],
+    "test": [
+     "Was entsteht bei der ersten Oxidation von Ethanol?",
+     "Was entsteht bei der weiteren Oxidation?",
+     "Welche Farbe hat das Kupferblech nach dem Eintauchen?",
+     "Welche Bakterien machen Wein zu Essig?",
+     "Welche funktionelle Gruppe hat Ethanal?"
+    ],
+    "steps": [
+     "Bestimme den Alkohol.",
+     "Wähle das Oxidationsmittel.",
+     "Bestimme das Oxidationsprodukt.",
+     "Formuliere die Gleichung."
+    ],
+    "answers": [
+     "Ethanal",
+     "Ethansäure",
+     "kupferrot",
+     "Essigsäurebakterien",
+     "die Aldehydgruppe –CHO"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Carbonsäuren",
+    "theory": "Carbonsäuren enthalten die Carboxygruppe –COOH. In Wasser geben sie das Proton der Carboxygruppe ab, deshalb sind ihre Lösungen sauer. Die Alkansäuren bilden eine homologe Reihe: Methansäure (Ameisensäure), Ethansäure (Essigsäure), Propansäure, Butansäure. Carbonsäuren reagieren mit unedlen Metallen, Kalk und Laugen. Ihre Salze heißen bei der Essigsäure Acetate.",
+    "sample": "Essigsäure wird zu Kalkstein gegeben.",
+    "worked": "Es schäumt, das Gas trübt Kalkwasser. Essig löst Kalk; deshalb entkalkt man Wasserkocher mit Essig.",
+    "exercises": [
+     "Zeichne die Carboxygruppe und erkläre die saure Reaktion.",
+     "Warum entkalkt Essig den Wasserkocher?",
+     "Wo kommt Ameisensäure in der Natur vor?",
+     "Nenne Carbonsäuren in Lebensmitteln.",
+     "Formuliere die Reaktion von Essigsäure mit Natronlauge in Worten."
+    ],
+    "test": [
+     "Wie heißt die funktionelle Gruppe der Carbonsäuren?",
+     "Warum sind Carbonsäurelösungen sauer?",
+     "Wie heißt Ethansäure im Alltag?",
+     "Was passiert, wenn Essigsäure auf Kalk trifft?",
+     "Wie heißen die Salze der Essigsäure?"
+    ],
+    "steps": [
+     "Erkenne die Carboxygruppe.",
+     "Danach: Benenne die Säure.",
+     "Formuliere die Protonenabgabe.",
+     "Nenne typische Reaktionen."
+    ],
+    "answers": [
+     "Carboxygruppe",
+     "sie geben ein Proton ab",
+     "Essigsäure",
+     "es entsteht Kohlenstoffdioxid",
+     "Acetate"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Ester",
+    "theory": "Carbonsäuren und Alkohole reagieren unter Abspaltung von Wasser zu Estern. Diese Veresterung ist eine Kondensationsreaktion und wird durch Schwefelsäure katalysiert; sie ist umkehrbar. Ester riechen oft fruchtig und werden als Aromastoffe verwendet, etwa Ethansäureethylester (Klebstofflösungsmittel) oder Pentylacetat (Bananenaroma). Auch Fette und Wachse sind Ester.",
+    "sample": "Ethanol und Essigsäure werden mit etwas Schwefelsäure erwärmt.",
+    "worked": "Es entsteht ein Stoff mit klebstoffartigem Geruch: Ethansäureethylester und Wasser.",
+    "exercises": [
+     "Formuliere die Veresterung von Essigsäure mit Ethanol.",
+     "Welche Rolle spielt die Schwefelsäure?",
+     "Wo werden Ester im Alltag verwendet?",
+     "Was ist eine Hydrolyse von Estern?",
+     "Benenne den Ester aus Methanol und Butansäure."
+    ],
+    "test": [
+     "Was entsteht aus Carbonsäure und Alkohol?",
+     "Welcher Stoff wird bei der Veresterung abgespalten?",
+     "Wie riechen viele Ester?",
+     "Was katalysiert die Veresterung?",
+     "Welcher Ester riecht nach Banane?"
+    ],
+    "steps": [
+     "Nenne Säure und Alkohol.",
+     "Spalte Wasser zwischen den Gruppen ab.",
+     "Verbinde zur Estergruppe.",
+     "Zum Schluss: Benenne den Ester."
+    ],
+    "answers": [
+     "ein Ester",
+     "Wasser",
+     "fruchtig",
+     "Schwefelsäure",
+     "Pentylacetat"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Fette und Öle",
+    "theory": "Fette sind Ester aus Glycerin und drei Fettsäuren. Fette mit gesättigten Fettsäuren sind bei Raumtemperatur fest, Öle mit ungesättigten Fettsäuren flüssig, weil die Doppelbindungen die Ketten knicken. Fette sind wichtige Energiespeicher und liefern pro Gramm etwa doppelt so viel Energie wie Kohlenhydrate. Mehrfach ungesättigte Fettsäuren sind für den Menschen essenziell.",
+    "sample": "Olivenöl und Butter werden mit Bromwasser geschüttelt.",
+    "worked": "Das Öl entfärbt Bromwasser deutlich stärker. Es enthält mehr Doppelbindungen, also mehr ungesättigte Fettsäuren.",
+    "exercises": [
+     "Zeichne die Struktur eines Fettmoleküls schematisch.",
+     "Warum ist Öl flüssig und Butter fest?",
+     "Was bedeutet essenziell?",
+     "Weise Fett mit der Fettfleckprobe nach.",
+     "Wie viel Energie liefert ein Gramm Fett?"
+    ],
+    "test": [
+     "Woraus bestehen Fette?",
+     "Warum sind Öle flüssig?",
+     "Wie weist man ungesättigte Fettsäuren nach?",
+     "Welches Fett enthält im Beispiel mehr Doppelbindungen?",
+     "Wozu dienen Fette im Körper?"
+    ],
+    "steps": [
+     "Bestimme die Fettsäuren.",
+     "Prüfe auf Doppelbindungen.",
+     "Leite den Aggregatzustand ab.",
+     "Bewerte die Ernährung."
+    ],
+    "answers": [
+     "aus Glycerin und drei Fettsäuren",
+     "die Doppelbindungen knicken die Ketten",
+     "mit Bromwasser",
+     "das Olivenöl",
+     "als Energiespeicher"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Seifen und Tenside",
+    "theory": "Seifen entstehen, wenn man Fette mit Natronlauge kocht (Verseifung). Seifen-Anionen haben einen unpolaren Kohlenwasserstoffschwanz und einen polaren Kopf. Solche Tenside senken die Oberflächenspannung des Wassers. Der Schwanz löst sich im Fett, der Kopf im Wasser; so werden Fetttröpfchen in Micellen eingeschlossen und abgewaschen. In hartem Wasser bildet Seife Kalkseife.",
+    "sample": "Ein Tropfen Spülmittel wird auf Wasser mit Pfefferkörnern gegeben.",
+    "worked": "Der Pfeffer weicht schlagartig zum Rand aus. Das Tensid hat die Oberflächenspannung gesenkt.",
+    "exercises": [
+     "Zeichne ein Seifen-Anion und eine Micelle.",
+     "Beschreibe die Herstellung von Seife.",
+     "Warum wäscht Seife in hartem Wasser schlecht?",
+     "Erkläre den Waschvorgang Schritt für Schritt.",
+     "Warum sind Tenside für Gewässer problematisch?"
+    ],
+    "test": [
+     "Wie entsteht Seife?",
+     "Welcher Teil des Tensids ist unpolar?",
+     "Was bewirken Tenside an der Wasseroberfläche?",
+     "Was ist eine Micelle?",
+     "Was entsteht aus Seife in hartem Wasser?"
+    ],
+    "steps": [
+     "Beschreibe den Bau des Tensids.",
+     "Ordne Kopf und Schwanz Wasser und Fett zu.",
+     "Erkläre die Micellenbildung.",
+     "Erkläre das Ablösen des Schmutzes."
+    ],
+    "answers": [
+     "durch Kochen von Fett mit Natronlauge",
+     "der Kohlenwasserstoffschwanz",
+     "sie senken die Oberflächenspannung",
+     "ein Kügelchen aus Tensiden um Fett",
+     "Kalkseife"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Kunststoffe: Aufbau und Eigenschaften",
+    "theory": "Kunststoffe bestehen aus Makromolekülen, die aus vielen kleinen Monomeren aufgebaut sind. Thermoplaste bestehen aus unvernetzten Ketten und werden beim Erwärmen weich und formbar. Duroplaste sind engmaschig vernetzt, hart und zersetzen sich beim Erhitzen. Elastomere sind weitmaschig vernetzt und gummielastisch. Kunststoffe sind leicht, korrosionsfest und vielseitig.",
+    "sample": "Ein Joghurtbecher und ein Steckdosengehäuse werden erhitzt.",
+    "worked": "Der Becher wird weich und lässt sich verformen: ein Thermoplast. Das Gehäuse bleibt fest und verkohlt schließlich: ein Duroplast.",
+    "exercises": [
+     "Ordne PET-Flasche, Steckdose und Fahrradschlauch zu.",
+     "Zeichne die Struktur von Thermoplast, Duroplast und Elastomer.",
+     "Warum lassen sich nur Thermoplaste einschmelzen?",
+     "Nenne Vor- und Nachteile von Kunststoffen.",
+     "Was ist ein Monomer?"
+    ],
+    "test": [
+     "Woraus bestehen Kunststoffe?",
+     "Was passiert mit Thermoplasten beim Erwärmen?",
+     "Wie sind Duroplaste aufgebaut?",
+     "Welche Eigenschaft haben Elastomere?",
+     "Zu welcher Gruppe gehört der Joghurtbecher?"
+    ],
+    "steps": [
+     "Untersuche das Verhalten beim Erwärmen.",
+     "Prüfe die Elastizität.",
+     "Ordne die Kunststoffklasse zu.",
+     "Begründe mit der Vernetzung."
+    ],
+    "answers": [
+     "aus Makromolekülen",
+     "sie werden weich und formbar",
+     "engmaschig vernetzt",
+     "sie sind gummielastisch",
+     "zu den Thermoplasten"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Polymerisation und Polykondensation",
+    "theory": "Bei der Polymerisation verbinden sich Monomere mit Doppelbindung zu langen Ketten, ohne dass etwas abgespalten wird: Aus Ethen entsteht Polyethen, aus Propen Polypropen. Bei der Polykondensation reagieren Monomere mit zwei funktionellen Gruppen unter Abspaltung kleiner Moleküle wie Wasser, etwa zu Polyestern (PET) oder Polyamiden (Nylon).",
+    "sample": "Viele Ethenmoleküle werden mit einem Starter verbunden.",
+    "worked": "Die Doppelbindungen öffnen sich, und die Moleküle verketten sich zu Polyethen, aus dem Plastiktüten bestehen.",
+    "exercises": [
+     "Zeichne einen Ausschnitt aus Polyethen.",
+     "Vergleiche Polymerisation und Polykondensation.",
+     "Stelle Nylon aus zwei Lösungen her (Nylonseiltrick).",
+     "Welche Monomere braucht man für PET?",
+     "Warum braucht Polymerisation eine Doppelbindung?"
+    ],
+    "test": [
+     "Was passiert bei der Polymerisation?",
+     "Welcher Kunststoff entsteht aus Ethen?",
+     "Was wird bei der Polykondensation abgespalten?",
+     "Welche Kunststoffe entstehen durch Polykondensation?",
+     "Welche Monomere eignen sich für die Polymerisation?"
+    ],
+    "steps": [
+     "Erkenne die funktionellen Gruppen oder Doppelbindungen.",
+     "Ordne die Reaktionsart zu.",
+     "Verknüpfe die Monomere.",
+     "Zeichne einen Kettenausschnitt."
+    ],
+    "answers": [
+     "Monomere verketten sich ohne Abspaltung",
+     "Polyethen",
+     "kleine Moleküle wie Wasser",
+     "Polyester und Polyamide",
+     "Monomere mit Doppelbindung"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Kunststoffe und Umwelt",
+    "theory": "Kunststoffe zersetzen sich in der Natur nur sehr langsam; Mikroplastik gelangt in Meere und Nahrungsketten. Möglichkeiten sind Vermeidung, Mehrweg, werkstoffliches Recycling (Einschmelzen sortenreiner Thermoplaste), rohstoffliches Recycling (Zerlegen in Grundstoffe) und energetische Verwertung (Verbrennung). Biobasierte und biologisch abbaubare Kunststoffe sind Alternativen, aber nicht in jedem Fall besser.",
+    "sample": "Eine PET-Flasche wird gesammelt und recycelt.",
+    "worked": "Sie wird zerkleinert, gewaschen, eingeschmolzen und zu neuen Flaschen oder Fasern verarbeitet. Das spart Erdöl und Energie.",
+    "exercises": [
+     "Vergleiche die drei Recyclingwege.",
+     "Wie entsteht Mikroplastik?",
+     "Was bedeuten die Recyclingcodes auf Verpackungen?",
+     "Bewerte biologisch abbaubare Kunststoffe.",
+     "Erstelle einen Plan zur Plastikvermeidung in deiner Klasse."
+    ],
+    "test": [
+     "Warum sind Kunststoffe in der Umwelt problematisch?",
+     "Was ist werkstoffliches Recycling?",
+     "Was ist rohstoffliches Recycling?",
+     "Was passiert bei der energetischen Verwertung?",
+     "Was geschieht mit einer recycelten PET-Flasche?"
+    ],
+    "steps": [
+     "Nenne den Kunststoff.",
+     "Prüfe Vermeidung und Wiederverwendung.",
+     "Wähle einen Verwertungsweg.",
+     "Bewerte ökologische Folgen."
+    ],
+    "answers": [
+     "sie zersetzen sich nur sehr langsam",
+     "Einschmelzen sortenreiner Thermoplaste",
+     "Zerlegen in Grundstoffe",
+     "der Kunststoff wird verbrannt",
+     "sie wird zu neuen Flaschen oder Fasern"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Fossile Energieträger und Kohlenstoffkreislauf",
+    "theory": "Kohle, Erdöl und Erdgas speichern Sonnenenergie aus vergangenen Erdzeitaltern. Bei ihrer Verbrennung wird Kohlenstoff, der Millionen Jahre gebunden war, als Kohlenstoffdioxid frei. Im natürlichen Kohlenstoffkreislauf binden Pflanzen durch Fotosynthese CO₂, Lebewesen setzen es durch Atmung wieder frei. Der zusätzliche Eintrag aus fossilen Quellen erhöht die CO₂-Konzentration der Atmosphäre.",
+    "sample": "Seit 1850 stieg der CO₂-Anteil der Luft von etwa 280 ppm auf über 420 ppm.",
+    "worked": "Der Anstieg geht vor allem auf die Verbrennung fossiler Energieträger zurück. Er verstärkt den Treibhauseffekt.",
+    "exercises": [
+     "Zeichne den Kohlenstoffkreislauf mit Fotosynthese und Atmung.",
+     "Woher stammt die Energie in Kohle?",
+     "Erkläre den Anstieg der CO₂-Konzentration.",
+     "Vergleiche die CO₂-Bilanz von Holz und Kohle.",
+     "Nenne Senken für Kohlenstoffdioxid."
+    ],
+    "test": [
+     "Woher stammt die Energie fossiler Energieträger?",
+     "Welcher Vorgang bindet Kohlenstoffdioxid?",
+     "Wie hoch ist der CO₂-Anteil heute etwa?",
+     "Warum verändert fossiles CO₂ den Kreislauf?",
+     "Was setzt die Atmung frei?"
+    ],
+    "steps": [
+     "Nenne Quellen von Kohlenstoffdioxid.",
+     "Danach: Nenne Senken.",
+     "Bilanziere den Kreislauf.",
+     "Bewerte den menschlichen Einfluss."
+    ],
+    "answers": [
+     "aus Sonnenenergie vergangener Zeitalter",
+     "die Fotosynthese",
+     "über 420 ppm",
+     "er war lange gebunden und kommt zusätzlich hinzu",
+     "Kohlenstoffdioxid"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Treibstoffe und Biokraftstoffe",
+    "theory": "Benzin und Diesel sind Gemische aus Kohlenwasserstoffen. Die Klopffestigkeit von Benzin wird mit der Oktanzahl angegeben. Biokraftstoffe wie Bioethanol und Biodiesel werden aus Pflanzen hergestellt; bei ihrer Verbrennung wird nur so viel CO₂ frei, wie die Pflanzen gebunden haben. Ihr Anbau kann aber mit Nahrungsmitteln um Flächen konkurrieren.",
+    "sample": "E10-Benzin enthält bis zu 10 % Bioethanol.",
+    "worked": "Ein Teil des fossilen Benzins wird durch Ethanol aus Zuckerrüben oder Getreide ersetzt. Das senkt die CO₂-Bilanz etwas.",
+    "exercises": [
+     "Erkläre, warum ein Benzin mit hoher Oktanzahl seltener klopft.",
+     "Wie wird Biodiesel aus Rapsöl hergestellt?",
+     "Bewerte Biokraftstoffe aus ökologischer und sozialer Sicht.",
+     "Was bedeutet E10?",
+     "Vergleiche den Energiegehalt von Ethanol und Benzin."
+    ],
+    "test": [
+     "Woraus bestehen Benzin und Diesel?",
+     "Was gibt die Oktanzahl an?",
+     "Woraus wird Bioethanol hergestellt?",
+     "Was ist ein Problem beim Anbau von Energiepflanzen?",
+     "Wie viel Bioethanol enthält E10?"
+    ],
+    "steps": [
+     "Nenne den Kraftstoff.",
+     "Bestimme seine Herkunft.",
+     "Danach: Bilanziere das CO₂.",
+     "Bewerte Vor- und Nachteile."
+    ],
+    "answers": [
+     "aus Kohlenwasserstoffgemischen",
+     "die Klopffestigkeit",
+     "aus Zuckerrüben oder Getreide",
+     "Konkurrenz mit Nahrungsmitteln",
+     "bis zu 10 %"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Wasserstoff und Brennstoffzelle",
+    "theory": "Wasserstoff verbrennt zu Wasser, ohne CO₂ freizusetzen. In der Brennstoffzelle reagieren Wasserstoff und Sauerstoff kontrolliert an getrennten Elektroden; die Energie wird direkt als elektrischer Strom frei. Klimafreundlich ist das nur, wenn der Wasserstoff durch Elektrolyse mit Strom aus erneuerbaren Quellen erzeugt wird (grüner Wasserstoff). Speicherung und Transport sind technisch anspruchsvoll.",
+    "sample": "Ein Brennstoffzellenauto fährt 100 km.",
+    "worked": "Aus dem Auspuff kommt nur Wasserdampf. Die Klimabilanz hängt aber davon ab, wie der Wasserstoff hergestellt wurde.",
+    "exercises": [
+     "Beschreibe den Aufbau einer Brennstoffzelle.",
+     "Vergleiche grünen, grauen und blauen Wasserstoff.",
+     "Warum ist die Speicherung von Wasserstoff schwierig?",
+     "Vergleiche Brennstoffzelle und Batterie im Auto.",
+     "Formuliere die Gesamtreaktion der Brennstoffzelle."
+    ],
+    "test": [
+     "Was entsteht bei der Verbrennung von Wasserstoff?",
+     "Was liefert eine Brennstoffzelle?",
+     "Was ist grüner Wasserstoff?",
+     "Was kommt aus dem Auspuff eines Brennstoffzellenautos?",
+     "Wovon hängt die Klimabilanz ab?"
+    ],
+    "steps": [
+     "Nenne den Energieträger.",
+     "Beschreibe die Energieumwandlung.",
+     "Prüfe die Herstellung des Wasserstoffs.",
+     "Bewerte die Klimabilanz."
+    ],
+    "answers": [
+     "Wasser",
+     "elektrischen Strom",
+     "Wasserstoff aus Elektrolyse mit Ökostrom",
+     "Wasserdampf",
+     "von der Herstellung des Wasserstoffs"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Chemie und Nachhaltigkeit: Grüne Chemie",
+    "theory": "Grüne Chemie versucht, chemische Produkte und Verfahren umweltfreundlich zu gestalten: Abfälle vermeiden, nachwachsende Rohstoffe und ungefährliche Stoffe nutzen, Energie sparen und Katalysatoren einsetzen. Die Atomökonomie gibt an, welcher Anteil der Edukte im gewünschten Produkt landet. Lebenszyklusanalysen bewerten ein Produkt von der Rohstoffgewinnung bis zur Entsorgung.",
+    "sample": "Zwei Verfahren stellen dasselbe Produkt her; eines erzeugt pro Kilogramm Produkt 5 kg Abfall, das andere 0,5 kg.",
+    "worked": "Das zweite Verfahren nutzt die Rohstoffe besser und belastet die Umwelt weniger. Es entspricht eher den Prinzipien der grünen Chemie.",
+    "exercises": [
+     "Nenne fünf Prinzipien der grünen Chemie.",
+     "Was ist Atomökonomie?",
+     "Vergleiche eine Papiertüte und eine Plastiktüte mit einer Lebenszyklusanalyse.",
+     "Warum sind Katalysatoren nachhaltig?",
+     "Finde ein Beispiel für nachwachsende Rohstoffe in der Chemie."
+    ],
+    "test": [
+     "Was ist das Ziel der grünen Chemie?",
+     "Was gibt die Atomökonomie an?",
+     "Was bewertet eine Lebenszyklusanalyse?",
+     "Welches Verfahren im Beispiel ist nachhaltiger?",
+     "Warum spart ein Katalysator Energie?"
+    ],
+    "steps": [
+     "Nenne Rohstoffe und Produkte.",
+     "Bestimme Abfälle und Energiebedarf.",
+     "Vergleiche Alternativen.",
+     "Bewerte nach den Prinzipien der grünen Chemie."
+    ],
+    "answers": [
+     "umweltfreundliche Produkte und Verfahren",
+     "den Anteil der Edukte im Produkt",
+     "ein Produkt von der Herstellung bis zur Entsorgung",
+     "das mit 0,5 kg Abfall",
+     "er senkt die Aktivierungsenergie"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l25": {
+   "de": {
+    "title": "Chemie in Lebensmitteln und Kosmetik",
+    "theory": "Lebensmittel enthalten Nährstoffe (Kohlenhydrate, Fette, Proteine), Vitamine, Mineralstoffe und oft Zusatzstoffe mit E-Nummern, etwa Konservierungsstoffe, Farbstoffe oder Emulgatoren. Kosmetika bestehen meist aus Emulsionen von Öl und Wasser mit Emulgatoren. Auf der Verpackung stehen die Inhaltsstoffe nach Menge geordnet; so kann man Produkte kritisch vergleichen.",
+    "sample": "Auf einer Mayonnaise steht: Rapsöl, Wasser, Eigelb, Essig, Salz.",
+    "worked": "Das Eigelb enthält Lecithin, einen Emulgator. Es verbindet Öl und Wasser zu einer stabilen Emulsion.",
+    "exercises": [
+     "Stelle eine Mayonnaise her und erkläre die Rolle des Eigelbs.",
+     "Was bedeuten E-Nummern?",
+     "Weise Stärke in Lebensmitteln mit Iod nach.",
+     "Vergleiche die Zutatenliste zweier Cremes.",
+     "Welche Konservierungsmethoden kennst du?"
+    ],
+    "test": [
+     "Welche Nährstoffe enthalten Lebensmittel?",
+     "Was ist ein Emulgator?",
+     "Welcher Emulgator ist im Eigelb?",
+     "Wie sind Zutaten auf der Verpackung geordnet?",
+     "Woraus bestehen viele Cremes?"
+    ],
+    "steps": [
+     "Lies die Zutatenliste.",
+     "Ordne die Stoffe Stoffgruppen zu.",
+     "Erkläre ihre Funktion.",
+     "Bewerte das Produkt."
+    ],
+    "answers": [
+     "Kohlenhydrate, Fette und Proteine",
+     "ein Stoff, der Öl und Wasser verbindet",
+     "Lecithin",
+     "nach der Menge",
+     "aus Emulsionen von Öl und Wasser"
+    ]
+   }
+  }
+ }
+}

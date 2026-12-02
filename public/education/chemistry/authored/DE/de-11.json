@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "26ff8a78d1beaa4a46fef8bdf28af07c3a06e5dc5958342f21c241fce21b04e2",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-chemie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Chemie gymnasiale Oberstufe (ab 2024/25), Einführungsphase: Kohlenstoffverbindungen und funktionelle Gruppen, Oxidationszahlen, Reaktionsmechanismen, Reaktionsgeschwindigkeit, chemisches Gleichgewicht, Energetik; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Einführungsphase (Klasse 11)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Funktionelle Gruppen und Nomenklatur",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05"
+   ]
+  },
+  {
+   "title": "Reaktionsmechanismen",
+   "keys": [
+    "eu-year-de-medium-11-l06",
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09",
+    "eu-year-de-medium-11-l10"
+   ]
+  },
+  {
+   "title": "Reaktionsgeschwindigkeit",
+   "keys": [
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12",
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15"
+   ]
+  },
+  {
+   "title": "Chemisches Gleichgewicht",
+   "keys": [
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20"
+   ]
+  },
+  {
+   "title": "Energetik chemischer Reaktionen",
+   "keys": [
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24",
+    "eu-year-de-medium-11-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Nomenklatur organischer Verbindungen",
+    "theory": "Nach den IUPAC-Regeln sucht man die längste Kohlenstoffkette (Stammname), nummeriert sie so, dass funktionelle Gruppen oder Verzweigungen möglichst kleine Nummern erhalten, und nennt Seitenketten alphabetisch mit ihrer Position. Die funktionelle Gruppe mit der höchsten Priorität bestimmt die Endung: -säure, -al, -on, -ol. Mehrere gleiche Gruppen kennzeichnet man mit di-, tri-, tetra-.",
+    "sample": "Gesucht ist der Name von CH₃–CH(OH)–CH₂–CH₃.",
+    "worked": "Die längste Kette hat vier C-Atome (Butan), die OH-Gruppe sitzt am C2. Der Name lautet Butan-2-ol.",
+    "exercises": [
+     "Benenne CH₃–CH(CH₃)–CH₂–OH.",
+     "Zeichne 3-Methylpentan-2-on.",
+     "Warum nummeriert man von der Seite der funktionellen Gruppe?",
+     "Benenne CH₃–CH₂–CHO.",
+     "Zeichne Propan-1,2,3-triol und nenne den Trivialnamen."
+    ],
+    "test": [
+     "Was bestimmt den Stammnamen?",
+     "Welche Endung haben Alkohole?",
+     "Welche Endung haben Ketone?",
+     "Wie lautet der Name von CH₃–CH(OH)–CH₂–CH₃?",
+     "Wie kennzeichnet man zwei gleiche Gruppen?"
+    ],
+    "steps": [
+     "Suche die längste Kette.",
+     "Bestimme die funktionelle Gruppe mit höchster Priorität.",
+     "Nummeriere mit kleinsten Positionen.",
+     "Setze den Namen zusammen."
+    ],
+    "answers": [
+     "die längste Kohlenstoffkette",
+     "-ol",
+     "-on",
+     "Butan-2-ol",
+     "mit der Vorsilbe di-"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Oxidationszahlen in organischen Molekülen",
+    "theory": "Oxidationszahlen zeigen, wie die Bindungselektronen formal verteilt sind. Man ordnet jedes Bindungselektronenpaar dem elektronegativeren Partner zu; bei gleichen Atomen wird geteilt. Die Oxidationszahl ist die Differenz zwischen Valenzelektronen des freien Atoms und zugeordneten Elektronen. Steigt die Oxidationszahl, liegt eine Oxidation vor. Am C-Atom der funktionellen Gruppe steigt sie von Alkohol (−I) über Aldehyd (+I) zur Säure (+III).",
+    "sample": "Ethanol wird zu Ethanal oxidiert.",
+    "worked": "Das C-Atom mit der OH-Gruppe hat in Ethanol die Oxidationszahl −I, in Ethanal +I. Es hat zwei Elektronen abgegeben.",
+    "exercises": [
+     "Bestimme die Oxidationszahlen aller C-Atome in Ethansäure.",
+     "Stelle die Redoxgleichung für Ethanol mit Kupferoxid auf.",
+     "Welche Oxidationszahl hat C in Methan und in CO₂?",
+     "Warum lässt sich ein tertiärer Alkohol nicht leicht oxidieren?",
+     "Bestimme die Oxidationszahl des Carbonyl-C in Propanon."
+    ],
+    "test": [
+     "Wem ordnet man Bindungselektronen zu?",
+     "Was zeigt eine steigende Oxidationszahl an?",
+     "Welche Oxidationszahl hat das funktionelle C-Atom in Ethanol?",
+     "Welche Oxidationszahl hat es in Ethanal?",
+     "Wie werden Elektronen zwischen gleichen Atomen verteilt?"
+    ],
+    "steps": [
+     "Zeichne die Strukturformel.",
+     "Ordne jedes Bindungspaar dem elektronegativeren Atom zu.",
+     "Zähle die zugeordneten Elektronen.",
+     "Berechne die Oxidationszahl."
+    ],
+    "answers": [
+     "dem elektronegativeren Partner",
+     "eine Oxidation",
+     "−I",
+     "+I",
+     "sie werden geteilt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Primäre, sekundäre und tertiäre Alkohole",
+    "theory": "Alkohole unterscheidet man nach der Zahl der C-Atome, die an das C-Atom mit der Hydroxygruppe gebunden sind. Primäre Alkohole werden zu Aldehyden und weiter zu Carbonsäuren oxidiert, sekundäre zu Ketonen; tertiäre Alkohole lassen sich mit milden Oxidationsmitteln nicht oxidieren. Mit angesäuerter Kaliumdichromatlösung (orange → grün) unterscheidet man sie.",
+    "sample": "Butan-1-ol, Butan-2-ol und 2-Methylpropan-2-ol werden mit Kaliumdichromat erwärmt.",
+    "worked": "Die ersten beiden färben die Lösung grün, das tertiäre nicht. Butan-2-ol liefert Butanon, Butan-1-ol Butanal.",
+    "exercises": [
+     "Ordne Propan-1-ol, Propan-2-ol und 2-Methylpropan-2-ol zu.",
+     "Formuliere die Oxidationsprodukte von Butan-2-ol.",
+     "Warum ist ein tertiärer Alkohol schwer oxidierbar?",
+     "Beschreibe den Farbumschlag des Dichromats.",
+     "Welche Isomere von C₄H₁₀O sind Alkohole?"
+    ],
+    "test": [
+     "Wonach unterscheidet man primäre, sekundäre und tertiäre Alkohole?",
+     "Was entsteht bei der Oxidation eines sekundären Alkohols?",
+     "Welche Alkohole sind schwer oxidierbar?",
+     "Welche Farbe zeigt Dichromat nach der Reaktion?",
+     "Was entsteht aus Butan-1-ol bei milder Oxidation?"
+    ],
+    "steps": [
+     "Suche das C-Atom mit der OH-Gruppe.",
+     "Zähle die gebundenen C-Atome.",
+     "Ordne die Alkoholklasse zu.",
+     "Leite das Oxidationsprodukt ab."
+    ],
+    "answers": [
+     "nach den C-Nachbarn des OH-tragenden C-Atoms",
+     "ein Keton",
+     "tertiäre Alkohole",
+     "grün",
+     "Butanal"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Aldehyde und Ketone",
+    "theory": "Aldehyde und Ketone enthalten die Carbonylgruppe C=O. Bei Aldehyden steht sie am Kettenende (–CHO), bei Ketonen innerhalb der Kette. Aldehyde wirken reduzierend: Die Fehling-Probe ergibt einen ziegelroten Niederschlag, die Tollens-Probe einen Silberspiegel. Ketone reagieren negativ. Methanal ist ein Konservierungsmittel, Propanon (Aceton) ein wichtiges Lösungsmittel.",
+    "sample": "Eine unbekannte Probe gibt mit Tollens-Reagenz einen Silberspiegel.",
+    "worked": "Die Probe enthält eine Aldehydgruppe. Sie wurde zur Carbonsäure oxidiert, während Silber-Ionen zu Silber reduziert wurden.",
+    "exercises": [
+     "Zeichne Ethanal und Propanon.",
+     "Beschreibe die Fehling-Probe.",
+     "Wie unterscheidet man Propanal und Propanon?",
+     "Warum zeigt Glucose eine positive Fehling-Probe?",
+     "Wofür wird Aceton verwendet?"
+    ],
+    "test": [
+     "Welche Gruppe enthalten Aldehyde und Ketone?",
+     "Wo steht die Carbonylgruppe bei Aldehyden?",
+     "Was zeigt ein Silberspiegel an?",
+     "Was beobachtet man bei positiver Fehling-Probe?",
+     "Welches Keton ist ein bekanntes Lösungsmittel?"
+    ],
+    "steps": [
+     "Führe die Nachweisprobe durch.",
+     "Beobachte Niederschlag oder Silberspiegel.",
+     "Ordne Aldehyd oder Keton zu.",
+     "Formuliere die Redoxreaktion."
+    ],
+    "answers": [
+     "die Carbonylgruppe",
+     "am Kettenende",
+     "eine Aldehydgruppe",
+     "einen ziegelroten Niederschlag",
+     "Propanon"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Säurestärke von Carbonsäuren",
+    "theory": "Carbonsäuren geben das Proton der Carboxygruppe ab; das entstehende Carboxylat-Anion ist durch Mesomerie stabilisiert. Die Säurestärke wird mit dem pKs-Wert angegeben: Je kleiner, desto stärker die Säure. Elektronenziehende Substituenten wie Chlor erhöhen die Säurestärke (Chloressigsäure ist stärker als Essigsäure), längere Alkylreste senken sie leicht.",
+    "sample": "Essigsäure hat pKs 4,76, Trichloressigsäure pKs 0,7.",
+    "worked": "Die drei Chloratome ziehen Elektronen ab und stabilisieren das Anion. Trichloressigsäure ist viel stärker.",
+    "exercises": [
+     "Ordne Methansäure, Ethansäure und Propansäure nach Säurestärke.",
+     "Erkläre die Mesomerie im Acetat-Ion.",
+     "Warum ist Chloressigsäure stärker als Essigsäure?",
+     "Was bedeutet ein kleiner pKs-Wert?",
+     "Vergleiche Säurestärke von Ethanol und Essigsäure."
+    ],
+    "test": [
+     "Was gibt der pKs-Wert an?",
+     "Was stabilisiert das Carboxylat-Anion?",
+     "Wie wirken elektronenziehende Substituenten?",
+     "Welche Säure ist im Beispiel stärker?",
+     "Wie wirken längere Alkylreste?"
+    ],
+    "steps": [
+     "Zeichne Säure und Anion.",
+     "Prüfe die Stabilisierung des Anions.",
+     "Berücksichtige Substituenten.",
+     "Vergleiche die pKs-Werte."
+    ],
+    "answers": [
+     "die Säurestärke",
+     "die Mesomerie",
+     "sie erhöhen die Säurestärke",
+     "Trichloressigsäure",
+     "sie senken die Säurestärke leicht"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Radikalische Substitution",
+    "theory": "Alkane reagieren mit Halogenen unter Licht in einer radikalischen Substitution. Start: Licht spaltet Halogenmoleküle homolytisch in Radikale. Kettenfortpflanzung: Ein Halogenradikal entreißt dem Alkan ein H-Atom, das Alkylradikal reagiert mit einem Halogenmolekül, wobei ein neues Halogenradikal entsteht. Abbruch: Zwei Radikale vereinigen sich. Es entstehen Gemische mehrfach substituierter Produkte.",
+    "sample": "Methan reagiert mit Chlor im Licht.",
+    "worked": "Cl₂ wird zu 2 Cl·. Cl· + CH₄ → HCl + CH₃·; CH₃· + Cl₂ → CH₃Cl + Cl·. Die Kette läuft, bis sich Radikale treffen.",
+    "exercises": [
+     "Formuliere alle Schritte der Bromierung von Ethan.",
+     "Was ist eine homolytische Spaltung?",
+     "Warum entstehen Produktgemische?",
+     "Formuliere drei mögliche Abbruchreaktionen.",
+     "Warum läuft die Reaktion im Dunkeln nicht ab?"
+    ],
+    "test": [
+     "Was startet die radikalische Substitution?",
+     "Was ist ein Radikal?",
+     "Was passiert bei der Kettenfortpflanzung?",
+     "Wie endet die Kettenreaktion?",
+     "Welches Produkt entsteht zuerst aus Methan und Chlor?"
+    ],
+    "steps": [
+     "Formuliere die Startreaktion.",
+     "Formuliere die Kettenfortpflanzung.",
+     "Formuliere Abbruchreaktionen.",
+     "Benenne die Produkte."
+    ],
+    "answers": [
+     "Licht spaltet Halogenmoleküle",
+     "ein Teilchen mit ungepaartem Elektron",
+     "Radikale werden immer neu gebildet",
+     "zwei Radikale vereinigen sich",
+     "Chlormethan"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Elektrophile Addition",
+    "theory": "Die elektronenreiche Doppelbindung der Alkene wird von Elektrophilen angegriffen. Bei der Bromaddition wird ein Brommolekül polarisiert; das positive Ende bildet mit der Doppelbindung ein Bromonium-Ion, das ein Bromid-Ion von der Rückseite angreift (trans-Addition). Halogenwasserstoffe und Wasser addieren ebenfalls; nach der Regel von Markownikow geht das H-Atom an das wasserstoffreichere C-Atom.",
+    "sample": "Propen reagiert mit Bromwasserstoff.",
+    "worked": "Das Proton bindet an das endständige C-Atom, das stabilere sekundäre Carbokation entsteht. Hauptprodukt ist 2-Brompropan.",
+    "exercises": [
+     "Formuliere den Mechanismus der Bromaddition an Ethen.",
+     "Warum ist die Doppelbindung elektronenreich?",
+     "Wende die Markownikow-Regel auf But-1-en mit HCl an.",
+     "Wie stellt man Ethanol aus Ethen her?",
+     "Warum entsteht bei Bromwasser auch Bromalkohol?"
+    ],
+    "test": [
+     "Welches Teilchen greift die Doppelbindung an?",
+     "Welches Zwischenprodukt entsteht bei der Bromaddition?",
+     "Was besagt die Markownikow-Regel?",
+     "Welches Hauptprodukt entsteht aus Propen und HBr?",
+     "Von welcher Seite greift das Bromid-Ion an?"
+    ],
+    "steps": [
+     "Erkenne die Doppelbindung.",
+     "Bestimme das Elektrophil.",
+     "Formuliere das Zwischenprodukt.",
+     "Formuliere den nukleophilen Angriff."
+    ],
+    "answers": [
+     "ein Elektrophil",
+     "ein Bromonium-Ion",
+     "H geht an das wasserstoffreichere C-Atom",
+     "2-Brompropan",
+     "von der Rückseite"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Nukleophile Substitution",
+    "theory": "Halogenalkane besitzen ein positiv polarisiertes C-Atom, an das Nukleophile wie OH⁻ angreifen. Das Halogenid wird als Abgangsgruppe verdrängt. Beim SN2-Mechanismus geschieht das in einem Schritt mit Rückseitenangriff, typisch für primäre Halogenalkane. Beim SN1-Mechanismus bildet sich zuerst ein Carbokation; das ist bei tertiären Halogenalkanen begünstigt.",
+    "sample": "Brommethan reagiert mit Natronlauge.",
+    "worked": "Das Hydroxid-Ion greift von der Rückseite an, gleichzeitig verlässt Bromid das Molekül. Es entsteht Methanol (SN2).",
+    "exercises": [
+     "Formuliere den SN2-Mechanismus für Bromethan und OH⁻.",
+     "Formuliere den SN1-Mechanismus für 2-Brom-2-methylpropan.",
+     "Warum reagieren tertiäre Halogenalkane bevorzugt nach SN1?",
+     "Was ist ein Nukleophil?",
+     "Warum ist das C-Atom am Halogen positiv polarisiert?"
+    ],
+    "test": [
+     "Was ist eine Abgangsgruppe?",
+     "Welche Halogenalkane reagieren bevorzugt nach SN2?",
+     "Welches Zwischenprodukt tritt bei SN1 auf?",
+     "Was entsteht aus Brommethan und Natronlauge?",
+     "Wie verläuft der Angriff beim SN2-Mechanismus?"
+    ],
+    "steps": [
+     "Erkenne das polarisierte C-Atom.",
+     "Wähle das Nukleophil.",
+     "Entscheide SN1 oder SN2.",
+     "Formuliere den Mechanismus."
+    ],
+    "answers": [
+     "die Gruppe, die das Molekül verlässt",
+     "primäre",
+     "ein Carbokation",
+     "Methanol",
+     "als Rückseitenangriff in einem Schritt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Eliminierung",
+    "theory": "Bei der Eliminierung werden aus einem Molekül zwei Atome oder Gruppen benachbarter C-Atome abgespalten, und es entsteht eine Doppelbindung. Alkohole spalten beim Erhitzen mit konzentrierter Schwefelsäure Wasser ab (Dehydratisierung), Halogenalkane spalten mit starken Basen Halogenwasserstoff ab. Eliminierung konkurriert mit der Substitution; hohe Temperaturen begünstigen sie.",
+    "sample": "Ethanol wird mit konzentrierter Schwefelsäure auf 170 °C erhitzt.",
+    "worked": "Es entsteht Ethen und Wasser. Das Gas entfärbt Bromwasser und beweist die Doppelbindung.",
+    "exercises": [
+     "Formuliere die Dehydratisierung von Propan-2-ol.",
+     "Vergleiche Eliminierung und Addition.",
+     "Welche Bedingungen begünstigen Eliminierung gegenüber Substitution?",
+     "Welche Produkte entstehen aus 2-Brombutan mit Kaliumhydroxid in Ethanol?",
+     "Wie weist man das entstandene Alken nach?"
+    ],
+    "test": [
+     "Was entsteht bei einer Eliminierung?",
+     "Was wird bei der Dehydratisierung abgespalten?",
+     "Welches Produkt entsteht aus Ethanol bei 170 °C mit Schwefelsäure?",
+     "Womit konkurriert die Eliminierung?",
+     "Was begünstigt die Eliminierung?"
+    ],
+    "steps": [
+     "Erkenne die abspaltbaren Gruppen.",
+     "Prüfe die Nachbarstellung.",
+     "Formuliere die Doppelbindung.",
+     "Nenne die Reaktionsbedingungen."
+    ],
+    "answers": [
+     "eine Doppelbindung",
+     "Wasser",
+     "Ethen",
+     "mit der Substitution",
+     "hohe Temperaturen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Veresterung und Esterhydrolyse",
+    "theory": "Die Veresterung ist eine Kondensation: Das O-Atom des Alkohols greift nukleophil am Carbonyl-C der protonierten Carbonsäure an, Wasser wird abgespalten. Säuren katalysieren den Vorgang. Die Rückreaktion, die Esterhydrolyse, liefert wieder Säure und Alkohol. Mit Laugen verläuft die Hydrolyse vollständig, weil das Carboxylat-Anion nicht mehr zurückreagiert (Verseifung).",
+    "sample": "Markiert man den Sauerstoff des Alkohols mit dem Isotop ¹⁸O, findet man ihn im Ester, nicht im Wasser.",
+    "worked": "Das zeigt, dass die OH-Gruppe aus der Säure stammt. Der Alkohol liefert nur sein H-Atom zum Wasser.",
+    "exercises": [
+     "Formuliere den Mechanismus der säurekatalysierten Veresterung.",
+     "Warum ist die alkalische Esterhydrolyse vollständig?",
+     "Was beweist das Isotopenexperiment?",
+     "Wie kann man die Esterausbeute erhöhen?",
+     "Formuliere die Verseifung von Ethylacetat."
+    ],
+    "test": [
+     "Was wird bei der Veresterung abgespalten?",
+     "Was katalysiert die Veresterung?",
+     "Wie heißt die Rückreaktion?",
+     "Woher stammt die OH-Gruppe im abgespaltenen Wasser?",
+     "Warum verläuft die Verseifung vollständig?"
+    ],
+    "steps": [
+     "Protoniere die Carbonsäure.",
+     "Formuliere den nukleophilen Angriff des Alkohols.",
+     "Danach: Spalte Wasser ab.",
+     "Deprotoniere zum Ester."
+    ],
+    "answers": [
+     "Wasser",
+     "Säuren",
+     "Esterhydrolyse",
+     "aus der Carbonsäure",
+     "das Carboxylat reagiert nicht zurück"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Reaktionsgeschwindigkeit messen",
+    "theory": "Die Reaktionsgeschwindigkeit gibt an, wie schnell sich die Konzentration eines Stoffes ändert: v = Δc : Δt, Einheit mol/(L·s). Man misst sie zum Beispiel über das Volumen eines entstehenden Gases, eine Massenabnahme, Farbänderungen oder die Leitfähigkeit. Die Geschwindigkeit ist am Anfang am größten und nimmt ab, weil die Edukte verbraucht werden.",
+    "sample": "Magnesium reagiert mit Salzsäure; nach 20 s sind 30 mL Wasserstoff entstanden, nach 40 s 50 mL.",
+    "worked": "In den ersten 20 s entstanden 1,5 mL/s, in den nächsten 20 s nur noch 1 mL/s. Die Reaktion wird langsamer.",
+    "exercises": [
+     "Zeichne ein Volumen-Zeit-Diagramm für die Magnesiumreaktion.",
+     "Bestimme die Momentangeschwindigkeit über eine Tangente.",
+     "Plane eine Messung über den Massenverlust.",
+     "Warum nimmt die Geschwindigkeit ab?",
+     "Berechne v, wenn c in 50 s von 0,8 auf 0,3 mol/L sinkt."
+    ],
+    "test": [
+     "Wie ist die Reaktionsgeschwindigkeit definiert?",
+     "Welche Einheit hat sie?",
+     "Wann ist die Geschwindigkeit am größten?",
+     "Nenne eine Messmethode.",
+     "Wie groß war die Durchschnittsgeschwindigkeit in den ersten 20 s?"
+    ],
+    "steps": [
+     "Wähle eine messbare Größe.",
+     "Miss sie in Zeitabständen.",
+     "Trage die Werte auf.",
+     "Zum Schluss: Berechne Δc : Δt."
+    ],
+    "answers": [
+     "Konzentrationsänderung pro Zeit",
+     "mol/(L·s)",
+     "am Anfang",
+     "zum Beispiel das Gasvolumen",
+     "1,5 mL/s"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Stoßtheorie, Konzentration und Zerteilungsgrad",
+    "theory": "Teilchen reagieren nur, wenn sie zusammenstoßen, und zwar mit ausreichender Energie und passender Orientierung (wirksame Stöße). Je höher die Konzentration, desto häufiger stoßen die Teilchen zusammen und desto schneller ist die Reaktion. Bei Feststoffen erhöht ein größerer Zerteilungsgrad die Oberfläche und damit die Zahl der möglichen Stöße.",
+    "sample": "Marmorstücke und Marmorpulver gleicher Masse reagieren mit Salzsäure.",
+    "worked": "Das Pulver reagiert viel schneller, weil die Säureteilchen an einer viel größeren Oberfläche angreifen können.",
+    "exercises": [
+     "Erkläre den Einfluss der Konzentration mit der Stoßtheorie.",
+     "Warum löst sich Würfelzucker langsamer als Puderzucker?",
+     "Plane einen Versuch zum Einfluss der Konzentration.",
+     "Was ist ein wirksamer Stoß?",
+     "Warum explodieren Staubwolken?"
+    ],
+    "test": [
+     "Wann führt ein Zusammenstoß zur Reaktion?",
+     "Wie wirkt eine höhere Konzentration?",
+     "Warum reagiert Marmorpulver schneller?",
+     "Was erhöht der Zerteilungsgrad?",
+     "Welche zwei Bedingungen muss ein wirksamer Stoß erfüllen?"
+    ],
+    "steps": [
+     "Nenne die veränderte Bedingung.",
+     "Beschreibe die Wirkung auf die Stoßzahl.",
+     "Beschreibe die Wirkung auf wirksame Stöße.",
+     "Folgere die Geschwindigkeitsänderung."
+    ],
+    "answers": [
+     "bei genügend Energie und passender Orientierung",
+     "die Teilchen stoßen häufiger zusammen",
+     "es hat eine größere Oberfläche",
+     "die Oberfläche",
+     "genug Energie und richtige Orientierung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Temperatur und Aktivierungsenergie",
+    "theory": "Mit steigender Temperatur bewegen sich die Teilchen schneller, und ein größerer Anteil hat die nötige Aktivierungsenergie. Deshalb steigt die Reaktionsgeschwindigkeit stark: Nach der RGT-Regel verdoppelt bis vervierfacht sie sich bei 10 K Temperaturerhöhung. Die Boltzmann-Verteilung zeigt, wie sich die Energien der Teilchen verteilen und wie sich der Anteil über der Aktivierungsenergie verschiebt.",
+    "sample": "Eine Reaktion dauert bei 20 °C 80 s.",
+    "worked": "Nach der RGT-Regel (Faktor 2) dauert sie bei 30 °C etwa 40 s und bei 40 °C etwa 20 s.",
+    "exercises": [
+     "Skizziere die Energieverteilung bei zwei Temperaturen.",
+     "Warum verderben Lebensmittel im Kühlschrank langsamer?",
+     "Wende die RGT-Regel auf eine Temperaturerhöhung um 30 K an.",
+     "Erkläre den Begriff Aktivierungsenergie.",
+     "Plane einen Versuch zur Temperaturabhängigkeit mit Natriumthiosulfat."
+    ],
+    "test": [
+     "Was besagt die RGT-Regel?",
+     "Warum beschleunigt Wärme Reaktionen?",
+     "Was zeigt die Boltzmann-Verteilung?",
+     "Wie lange dauert die Reaktion aus dem Beispiel bei 30 °C?",
+     "Was ist die Aktivierungsenergie?"
+    ],
+    "steps": [
+     "Bestimme die Temperaturänderung.",
+     "Wende die RGT-Regel an.",
+     "Erkläre mit der Energieverteilung.",
+     "Berechne die neue Reaktionszeit."
+    ],
+    "answers": [
+     "Verdopplung bis Vervierfachung pro 10 K",
+     "mehr Teilchen haben die Aktivierungsenergie",
+     "die Verteilung der Teilchenenergien",
+     "etwa 40 s",
+     "die Mindestenergie für einen wirksamen Stoß"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Katalyse",
+    "theory": "Ein Katalysator erhöht die Reaktionsgeschwindigkeit, indem er einen Reaktionsweg mit niedrigerer Aktivierungsenergie ermöglicht. Er geht unverändert aus der Reaktion hervor und verschiebt nicht die Lage eines Gleichgewichts. Bei homogener Katalyse liegt er im gleichen Zustand vor wie die Edukte, bei heterogener an einer Oberfläche, etwa Platin im Autokatalysator. Enzyme sind Biokatalysatoren.",
+    "sample": "Wasserstoffperoxid zersetzt sich bei Zugabe von Braunstein heftig.",
+    "worked": "Braunstein senkt die Aktivierungsenergie der Zersetzung zu Wasser und Sauerstoff. Am Ende liegt er unverändert vor.",
+    "exercises": [
+     "Zeichne Energiediagramme mit und ohne Katalysator.",
+     "Wie funktioniert ein Abgaskatalysator?",
+     "Vergleiche homogene und heterogene Katalyse.",
+     "Weise nach, dass Braunstein nicht verbraucht wird.",
+     "Warum sind Katalysatoren in der Industrie wichtig?"
+    ],
+    "test": [
+     "Wie wirkt ein Katalysator?",
+     "Wird ein Katalysator verbraucht?",
+     "Was ist heterogene Katalyse?",
+     "Was zersetzt sich bei Zugabe von Braunstein?",
+     "Wie heißen Biokatalysatoren?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Reaktion.",
+     "Nenne den Katalysator.",
+     "Ordne homogen oder heterogen zu.",
+     "Erkläre die Wirkung im Energiediagramm."
+    ],
+    "answers": [
+     "er senkt die Aktivierungsenergie",
+     "nein",
+     "Katalyse an einer Oberfläche",
+     "Wasserstoffperoxid",
+     "Enzyme"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Enzyme als Biokatalysatoren",
+    "theory": "Enzyme sind Proteine, die Reaktionen in Lebewesen katalysieren. Das Substrat bindet im aktiven Zentrum nach dem Schlüssel-Schloss-Prinzip; das Enzym ist substrat- und wirkungsspezifisch. Die Enzymaktivität hängt von Temperatur und pH-Wert ab: Bei zu hohen Temperaturen denaturiert das Protein. Hemmstoffe können das aktive Zentrum blockieren.",
+    "sample": "Amylase aus Speichel baut Stärke zu Malzzucker ab.",
+    "worked": "Bei 37 °C verläuft die Reaktion schnell, bei 80 °C gar nicht mehr. Das Enzym wurde durch Hitze denaturiert.",
+    "exercises": [
+     "Untersuche die Wirkung von Speichel auf Stärke mit Iod.",
+     "Zeichne ein Diagramm der Enzymaktivität über die Temperatur.",
+     "Erkläre das Schlüssel-Schloss-Prinzip.",
+     "Wie wirkt ein kompetitiver Hemmstoff?",
+     "Warum hat Pepsin sein Optimum bei pH 2?"
+    ],
+    "test": [
+     "Woraus bestehen Enzyme?",
+     "Wo bindet das Substrat?",
+     "Was bedeutet substratspezifisch?",
+     "Was passiert mit Enzymen bei hoher Temperatur?",
+     "Welches Enzym baut Stärke ab?"
+    ],
+    "steps": [
+     "Nenne Enzym und Substrat.",
+     "Beschreibe die Bindung im aktiven Zentrum.",
+     "Prüfe Temperatur und pH-Wert.",
+     "Erkläre die Aktivitätsänderung."
+    ],
+    "answers": [
+     "aus Proteinen",
+     "im aktiven Zentrum",
+     "es setzt nur ein bestimmtes Substrat um",
+     "sie denaturieren",
+     "Amylase"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Umkehrbare Reaktionen und dynamisches Gleichgewicht",
+    "theory": "Viele Reaktionen sind umkehrbar: Hin- und Rückreaktion laufen gleichzeitig ab. In einem geschlossenen System stellt sich ein chemisches Gleichgewicht ein, wenn beide gleich schnell sind. Die Konzentrationen ändern sich dann nicht mehr, obwohl die Reaktionen weiterlaufen: Das Gleichgewicht ist dynamisch. Es kann von beiden Seiten aus erreicht werden.",
+    "sample": "Iod verteilt sich zwischen Wasser und Heptan, bis die Farben beider Schichten konstant bleiben.",
+    "worked": "Weiterhin wechseln Iodmoleküle ständig die Phase, aber in beide Richtungen gleich viele. Ein dynamisches Gleichgewicht liegt vor.",
+    "exercises": [
+     "Erkläre das Gleichgewicht mit einem Modellversuch (Stechheber).",
+     "Warum stellt sich im offenen Gefäß oft kein Gleichgewicht ein?",
+     "Zeichne Konzentrations-Zeit-Diagramme für Hin- und Rückreaktion.",
+     "Was bedeutet dynamisch?",
+     "Nenne eine umkehrbare Reaktion."
+    ],
+    "test": [
+     "Was ist eine umkehrbare Reaktion?",
+     "Wann ist das Gleichgewicht erreicht?",
+     "Warum heißt das Gleichgewicht dynamisch?",
+     "In welchem System stellt es sich ein?",
+     "Ändern sich die Konzentrationen im Gleichgewicht?"
+    ],
+    "steps": [
+     "Formuliere Hin- und Rückreaktion.",
+     "Prüfe, ob das System geschlossen ist.",
+     "Vergleiche die Geschwindigkeiten.",
+     "Beschreibe den Gleichgewichtszustand."
+    ],
+    "answers": [
+     "Hin- und Rückreaktion laufen ab",
+     "wenn beide Reaktionen gleich schnell sind",
+     "die Reaktionen laufen weiter",
+     "in einem geschlossenen System",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Das Massenwirkungsgesetz",
+    "theory": "Für eine Gleichgewichtsreaktion a A + b B ⇌ c C + d D gilt im Gleichgewicht: K = c(C)ᶜ · c(D)ᵈ : (c(A)ᵃ · c(B)ᵇ). Die Gleichgewichtskonstante K hängt nur von der Temperatur ab. Ist K viel größer als 1, liegt das Gleichgewicht auf der Seite der Produkte, ist K viel kleiner als 1, auf der Seite der Edukte.",
+    "sample": "Für H₂ + I₂ ⇌ 2 HI gelten bei 450 °C: c(H₂) = c(I₂) = 0,1 mol/L, c(HI) = 0,7 mol/L.",
+    "worked": "K = 0,7² : (0,1 · 0,1) = 49. Das Gleichgewicht liegt auf der Seite des Iodwasserstoffs.",
+    "exercises": [
+     "Stelle das MWG für die Ammoniaksynthese auf.",
+     "Berechne K für die Esterbildung aus Gleichgewichtskonzentrationen.",
+     "Was bedeutet K = 0,001?",
+     "Berechne eine fehlende Gleichgewichtskonzentration.",
+     "Warum hat K für die Rückreaktion den Kehrwert?"
+    ],
+    "test": [
+     "Wovon hängt K ab?",
+     "Was bedeutet ein großes K?",
+     "Wie lautet K für H₂ + I₂ ⇌ 2 HI allgemein?",
+     "Welchen Wert hat K im Beispiel?",
+     "Wo stehen die Produkte im MWG?"
+    ],
+    "steps": [
+     "Stelle die Reaktionsgleichung auf.",
+     "Schreibe das MWG mit Exponenten.",
+     "Setze die Gleichgewichtskonzentrationen ein.",
+     "Deute den Wert von K."
+    ],
+    "answers": [
+     "nur von der Temperatur",
+     "das Gleichgewicht liegt bei den Produkten",
+     "K = c(HI)² : (c(H₂) · c(I₂))",
+     "49",
+     "im Zähler"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Prinzip von Le Chatelier: Konzentration",
+    "theory": "Übt man auf ein Gleichgewicht einen Zwang aus, verschiebt es sich so, dass der Zwang verringert wird (Prinzip von Le Chatelier). Erhöht man die Konzentration eines Edukts, wird mehr Produkt gebildet; entfernt man ein Produkt, ebenfalls. So steigert man Ausbeuten, etwa bei der Veresterung durch Überschuss an Alkohol oder Abdestillieren des Esters.",
+    "sample": "Zum Gleichgewicht Fe³⁺ + 3 SCN⁻ ⇌ Fe(SCN)₃ (blutrot) gibt man Eisen(III)-chlorid.",
+    "worked": "Die Lösung wird dunkler rot. Das Gleichgewicht verschiebt sich zum Produkt und baut den Überschuss an Fe³⁺ ab.",
+    "exercises": [
+     "Was passiert, wenn man zum Eisenthiocyanat-Gleichgewicht Kaliumthiocyanat gibt?",
+     "Wie erhöht man die Esterausbeute?",
+     "Begründe die Verschiebung mit dem MWG.",
+     "Warum ändert sich K dabei nicht?",
+     "Was passiert beim Entfernen eines Produkts?"
+    ],
+    "test": [
+     "Was besagt das Prinzip von Le Chatelier?",
+     "Was passiert bei Erhöhung einer Eduktkonzentration?",
+     "Warum wird die Lösung im Beispiel dunkler?",
+     "Wie wirkt das Entfernen eines Produkts?",
+     "Ändert eine Konzentrationsänderung den Wert von K?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Zwang.",
+     "Bestimme, welche Reaktion ihn verringert.",
+     "Gib die Verschiebungsrichtung an.",
+     "Beschreibe die Beobachtung."
+    ],
+    "answers": [
+     "das Gleichgewicht weicht dem Zwang aus",
+     "es entsteht mehr Produkt",
+     "es bildet sich mehr Fe(SCN)₃",
+     "es entsteht mehr Produkt",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Druck und Temperatur im Gleichgewicht",
+    "theory": "Bei Gasreaktionen verschiebt eine Druckerhöhung das Gleichgewicht zur Seite mit der kleineren Teilchenzahl. Eine Temperaturerhöhung begünstigt die endotherme Richtung und ändert dabei auch den Wert von K; Abkühlen begünstigt die exotherme Richtung. Ein Katalysator beschleunigt nur die Einstellung des Gleichgewichts, verschiebt es aber nicht.",
+    "sample": "Stickstoffdioxid (braun) steht im Gleichgewicht mit farblosem Distickstofftetroxid: 2 NO₂ ⇌ N₂O₄, die Hinreaktion ist exotherm.",
+    "worked": "Im Eiswasser wird das Gas heller, im heißen Wasser dunkler. Wärme begünstigt die endotherme Rückreaktion zu NO₂.",
+    "exercises": [
+     "Wie wirkt eine Druckerhöhung auf 2 NO₂ ⇌ N₂O₄?",
+     "Warum ändert die Temperatur den Wert von K?",
+     "Wie wirkt Druck auf H₂ + I₂ ⇌ 2 HI?",
+     "Warum verschiebt ein Katalysator das Gleichgewicht nicht?",
+     "Fasse alle Einflüsse in einer Tabelle zusammen."
+    ],
+    "test": [
+     "Wohin verschiebt Druckerhöhung ein Gasgleichgewicht?",
+     "Welche Richtung begünstigt eine Temperaturerhöhung?",
+     "Warum wird NO₂ im Eiswasser heller?",
+     "Verschiebt ein Katalysator das Gleichgewicht?",
+     "Welche Größe ändert sich nur durch die Temperatur?"
+    ],
+    "steps": [
+     "Bestimme Teilchenzahlen beider Seiten.",
+     "Bestimme die exotherme Richtung.",
+     "Wende Le Chatelier an.",
+     "Gib die Verschiebung an."
+    ],
+    "answers": [
+     "zur Seite mit weniger Teilchen",
+     "die endotherme",
+     "die exotherme Bildung von N₂O₄ wird begünstigt",
+     "nein",
+     "die Gleichgewichtskonstante K"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Ammoniaksynthese nach Haber und Bosch",
+    "theory": "Ammoniak wird aus Stickstoff und Wasserstoff hergestellt: N₂ + 3 H₂ ⇌ 2 NH₃, die Reaktion ist exotherm. Hoher Druck (etwa 200 bar) verschiebt das Gleichgewicht zum Ammoniak. Niedrige Temperatur wäre für die Ausbeute günstig, aber zu langsam; man arbeitet bei etwa 450 °C mit einem Eisenkatalysator als Kompromiss und entfernt Ammoniak laufend. Ammoniak ist Grundstoff für Düngemittel.",
+    "sample": "Bei 450 °C und 200 bar enthält das Gleichgewichtsgemisch nur etwa 15 % Ammoniak.",
+    "worked": "Deshalb kühlt man das Gas ab, verflüssigt das Ammoniak und führt die nicht umgesetzten Gase im Kreislauf zurück.",
+    "exercises": [
+     "Begründe die gewählten Bedingungen mit Le Chatelier und Kinetik.",
+     "Warum braucht man einen Katalysator?",
+     "Welche Bedeutung hat Ammoniak für die Welternährung?",
+     "Warum führt man die Gase im Kreislauf?",
+     "Bewerte den Energiebedarf des Verfahrens."
+    ],
+    "test": [
+     "Wie lautet die Reaktionsgleichung der Ammoniaksynthese?",
+     "Warum arbeitet man bei hohem Druck?",
+     "Warum nicht bei niedriger Temperatur?",
+     "Welcher Katalysator wird verwendet?",
+     "Wofür nutzt man Ammoniak vor allem?"
+    ],
+    "steps": [
+     "Formuliere die Gleichgewichtsreaktion.",
+     "Prüfe Teilchenzahl und Energieumsatz.",
+     "Wäge Ausbeute und Geschwindigkeit ab.",
+     "Begründe die technischen Bedingungen."
+    ],
+    "answers": [
+     "N₂ + 3 H₂ ⇌ 2 NH₃",
+     "das Gleichgewicht verschiebt sich zum Ammoniak",
+     "die Reaktion wäre zu langsam",
+     "ein Eisenkatalysator",
+     "für Düngemittel"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Innere Energie und Reaktionsenthalpie",
+    "theory": "Jeder Stoff besitzt innere Energie. Bei konstantem Druck heißt die bei einer Reaktion ausgetauschte Wärme Reaktionsenthalpie ΔH. Bei exothermen Reaktionen ist ΔH negativ, das System gibt Energie ab; bei endothermen positiv. Die Enthalpie wird in kJ/mol angegeben und bezieht sich auf die Formelumsätze der Reaktionsgleichung.",
+    "sample": "Bei der Verbrennung von 1 mol Methan werden 890 kJ frei.",
+    "worked": "Die Reaktionsenthalpie beträgt ΔH = −890 kJ/mol. Das negative Vorzeichen zeigt die Abgabe von Energie.",
+    "exercises": [
+     "Zeichne ein Enthalpiediagramm für die Methanverbrennung.",
+     "Wie viel Energie wird bei 2 mol Methan frei?",
+     "Was bedeutet ein positives ΔH?",
+     "Nenne eine endotherme Reaktion mit ΔH > 0.",
+     "Unterscheide System und Umgebung."
+    ],
+    "test": [
+     "Was ist die Reaktionsenthalpie?",
+     "Welches Vorzeichen hat ΔH bei exothermen Reaktionen?",
+     "In welcher Einheit gibt man ΔH an?",
+     "Wie groß ist ΔH bei der Methanverbrennung?",
+     "Was bedeutet ein positives Vorzeichen?"
+    ],
+    "steps": [
+     "Formuliere die Reaktionsgleichung.",
+     "Bestimme die ausgetauschte Wärme.",
+     "Lege das Vorzeichen fest.",
+     "Gib ΔH in kJ/mol an."
+    ],
+    "answers": [
+     "die bei konstantem Druck ausgetauschte Wärme",
+     "negativ",
+     "in kJ/mol",
+     "−890 kJ/mol",
+     "das System nimmt Energie auf"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Kalorimetrie",
+    "theory": "Reaktionswärmen misst man im Kalorimeter. Die Wärme erwärmt eine bekannte Wassermenge: Q = m · c · ΔT mit c(Wasser) = 4,19 J/(g·K). Teilt man durch die umgesetzte Stoffmenge, erhält man die molare Reaktionsenthalpie. Wärmeverluste an die Umgebung verfälschen das Ergebnis; ein gut isoliertes Kalorimeter verringert diesen Fehler.",
+    "sample": "Beim Verbrennen von 0,01 mol Ethanol erwärmen sich 200 g Wasser um 15 K.",
+    "worked": "Q = 200 g · 4,19 J/(g·K) · 15 K ≈ 12,6 kJ. Pro Mol sind das etwa 1260 kJ; ΔH ≈ −1260 kJ/mol, wegen Verlusten weniger als der Tabellenwert.",
+    "exercises": [
+     "Berechne die Wärme, wenn 100 g Wasser sich um 8 K erwärmen.",
+     "Bestimme die Neutralisationsenthalpie aus Messwerten.",
+     "Warum ist der gemessene Wert oft zu klein?",
+     "Baue ein einfaches Kalorimeter aus einem Styroporbecher.",
+     "Was ist die Wärmekapazität des Kalorimeters?"
+    ],
+    "test": [
+     "Wie lautet die Formel für die Wärme im Kalorimeter?",
+     "Welche spezifische Wärmekapazität hat Wasser?",
+     "Wie erhält man die molare Enthalpie?",
+     "Welchen Wert ergab das Ethanolbeispiel ungefähr?",
+     "Was verfälscht kalorimetrische Messungen?"
+    ],
+    "steps": [
+     "Miss Masse und Temperaturänderung des Wassers.",
+     "Berechne Q = m · c · ΔT.",
+     "Teile durch die Stoffmenge.",
+     "Setze das Vorzeichen."
+    ],
+    "answers": [
+     "Q = m · c · ΔT",
+     "4,19 J/(g·K)",
+     "Wärme durch Stoffmenge teilen",
+     "etwa −1260 kJ/mol",
+     "Wärmeverluste"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Satz von Hess und Bildungsenthalpien",
+    "theory": "Die Reaktionsenthalpie hängt nur vom Anfangs- und Endzustand ab, nicht vom Weg (Satz von Hess). So berechnet man Enthalpien, die man nicht direkt messen kann. Mit Standardbildungsenthalpien gilt: ΔH = Σ ΔfH(Produkte) − Σ ΔfH(Edukte). Elemente im Standardzustand haben die Bildungsenthalpie null.",
+    "sample": "Gesucht ist ΔH der Verbrennung von Kohlenstoff zu CO, die man nicht sauber messen kann.",
+    "worked": "Man misst C → CO₂ (−393 kJ/mol) und CO → CO₂ (−283 kJ/mol). Nach Hess gilt ΔH = −393 − (−283) = −110 kJ/mol.",
+    "exercises": [
+     "Berechne ΔH der Methanverbrennung aus Bildungsenthalpien.",
+     "Erkläre den Satz von Hess mit einem Bergwanderungsvergleich.",
+     "Warum ist die Bildungsenthalpie von O₂ null?",
+     "Berechne ΔH für eine Reaktion aus zwei Teilschritten.",
+     "Zeichne einen Enthalpiekreis für die CO-Bildung."
+    ],
+    "test": [
+     "Was besagt der Satz von Hess?",
+     "Welche Bildungsenthalpie haben Elemente im Standardzustand?",
+     "Wie berechnet man ΔH aus Bildungsenthalpien?",
+     "Welchen Wert hat ΔH für C → CO?",
+     "Wozu nutzt man den Satz von Hess?"
+    ],
+    "steps": [
+     "Formuliere die Zielreaktion.",
+     "Kombiniere bekannte Teilreaktionen.",
+     "Addiere die Enthalpien mit Vorzeichen.",
+     "Prüfe, ob die Zielgleichung entsteht."
+    ],
+    "answers": [
+     "ΔH ist unabhängig vom Weg",
+     "null",
+     "Produkte minus Edukte",
+     "−110 kJ/mol",
+     "um nicht messbare Enthalpien zu berechnen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Entropie und freiwilliger Ablauf",
+    "theory": "Nicht nur exotherme Reaktionen laufen freiwillig ab: Auch manche endotherme Vorgänge, etwa das Lösen von Ammoniumnitrat in Wasser, geschehen von selbst. Entscheidend ist zusätzlich die Entropie S, ein Maß für die Zahl der Verteilungsmöglichkeiten. Sie nimmt zu, wenn Gase entstehen, Stoffe sich lösen oder mischen. Die Gibbs-Helmholtz-Gleichung ΔG = ΔH − T · ΔS entscheidet: ΔG < 0 bedeutet freiwillig.",
+    "sample": "Ammoniumnitrat löst sich in Wasser, das sich dabei deutlich abkühlt.",
+    "worked": "Der Vorgang ist endotherm, läuft aber freiwillig ab, weil die Entropie stark zunimmt. T · ΔS überwiegt ΔH.",
+    "exercises": [
+     "Erkläre den Kältebeutel mit Ammoniumnitrat.",
+     "Wann nimmt die Entropie zu?",
+     "Berechne ΔG für ΔH = +20 kJ/mol, ΔS = +0,1 kJ/(mol·K), T = 298 K.",
+     "Warum schmilzt Eis oberhalb 0 °C freiwillig?",
+     "Was bedeutet ΔG > 0?"
+    ],
+    "test": [
+     "Was misst die Entropie?",
+     "Wann ist eine Reaktion freiwillig?",
+     "Wie lautet die Gibbs-Helmholtz-Gleichung?",
+     "Warum löst sich Ammoniumnitrat trotz Abkühlung?",
+     "Nimmt die Entropie beim Entstehen von Gasen zu?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme ΔH.",
+     "Schätze das Vorzeichen von ΔS ab.",
+     "Danach: Berechne ΔG.",
+     "Entscheide über den freiwilligen Ablauf."
+    ],
+    "answers": [
+     "die Zahl der Verteilungsmöglichkeiten",
+     "wenn ΔG < 0",
+     "ΔG = ΔH − T · ΔS",
+     "die Entropie nimmt stark zu",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l25": {
+   "de": {
+    "title": "Energieträger im Vergleich",
+    "theory": "Brennstoffe vergleicht man über ihren Heizwert in kJ/g oder kJ/mol und über die freigesetzte Menge Kohlenstoffdioxid pro Kilojoule. Wasserstoff hat einen sehr hohen Heizwert pro Masse, aber einen niedrigen pro Volumen. Kohle setzt pro Energieeinheit am meisten CO₂ frei, Erdgas am wenigsten unter den fossilen Brennstoffen. Die Bewertung berücksichtigt auch Gewinnung, Transport und Speicherung.",
+    "sample": "Methan liefert etwa 55 kJ/g, Kohlenstoff etwa 33 kJ/g.",
+    "worked": "Pro Mol CO₂ liefert Methan 890 kJ, Kohlenstoff nur 393 kJ. Erdgas ist deshalb klimafreundlicher als Kohle, aber nicht klimaneutral.",
+    "exercises": [
+     "Berechne den Heizwert von Ethanol in kJ/g aus ΔH = −1367 kJ/mol.",
+     "Vergleiche CO₂ pro Kilojoule für Methan und Kohlenstoff.",
+     "Warum ist Wasserstoff schwer zu speichern?",
+     "Bewerte drei Energieträger für die Heizung.",
+     "Was ist der Unterschied zwischen Heizwert und Brennwert?"
+    ],
+    "test": [
+     "In welcher Einheit gibt man Heizwerte an?",
+     "Welcher Brennstoff hat den höchsten Heizwert pro Masse?",
+     "Welcher fossile Brennstoff setzt pro Energie am meisten CO₂ frei?",
+     "Wie viel kJ pro Mol CO₂ liefert Methan?",
+     "Was muss eine Bewertung außer dem Heizwert berücksichtigen?"
+    ],
+    "steps": [
+     "Bestimme die Verbrennungsenthalpie.",
+     "Danach: Rechne in kJ/g um.",
+     "Berechne CO₂ pro Kilojoule.",
+     "Bewerte ganzheitlich."
+    ],
+    "answers": [
+     "in kJ/g oder kJ/mol",
+     "Wasserstoff",
+     "Kohle",
+     "890 kJ",
+     "Gewinnung, Transport und Speicherung"
+    ]
+   }
+  }
+ }
+}

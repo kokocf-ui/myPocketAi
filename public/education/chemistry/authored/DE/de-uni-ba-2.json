@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "2b01bddd2a2ffa8e3a3c84331471d3d7fb972cf0ab9a0c4b474f2cc8c1231e6a",
+ "source": "https://www.fb14.uni-frankfurt.de/76851730/Studienaufbau",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Chemie (PO 2019, Studienaufbau): 2. Studienjahr – Organische Chemie (Reaktionen und Synthese), Physikalische Chemie (Thermodynamik, Kinetik, Quantenchemie und Spektroskopie) mit Praktikum, Anorganische Molekül- und Festkörperchemie, präparative Synthese, instrumentelle Analytik; Beginn der Wahlpflicht; eigene Materialien, kein Text aus einem Lehrbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Bachelor Chemie, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Organische Chemie: Reaktionen und Synthese",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04",
+    "eu-year-de-advanced-uni-ba-2-l05",
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07"
+   ]
+  },
+  {
+   "title": "Physikalische Chemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l08",
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10",
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12",
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14"
+   ]
+  },
+  {
+   "title": "Anorganische Molekül- und Festkörperchemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l15",
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18",
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20"
+   ]
+  },
+  {
+   "title": "Instrumentelle Analytik und Praktikum",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24",
+    "eu-year-de-advanced-uni-ba-2-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Nukleophile Addition an Carbonylverbindungen",
+    "theory": "Das Carbonyl-C-Atom ist positiv polarisiert und wird von Nukleophilen angegriffen. Es entsteht ein tetraedrisches Alkoholat, das protoniert wird. So bilden sich aus Aldehyden mit Alkoholen Halbacetale und Acetale, mit Aminen Imine, mit Cyanid Cyanhydrine. Aldehyde reagieren schneller als Ketone, weil sie sterisch weniger gehindert und elektronisch weniger stabilisiert sind. Säuren aktivieren die Carbonylgruppe durch Protonierung.",
+    "sample": "Benzaldehyd reagiert mit Methanol unter Säurekatalyse.",
+    "worked": "Zuerst entsteht ein Halbacetal, dann unter Wasserabspaltung das Dimethylacetal. Acetale dienen als Schutzgruppen für Aldehyde.",
+    "exercises": [
+     "Formuliere den Mechanismus der Acetalbildung.",
+     "Warum reagieren Aldehyde schneller als Ketone?",
+     "Formuliere die Iminbildung aus Aceton und Methylamin.",
+     "Wie entfernt man eine Acetalschutzgruppe?",
+     "Warum bilden Zucker cyclische Halbacetale?"
+    ],
+    "test": [
+     "Warum ist das Carbonyl-C elektrophil?",
+     "Was entsteht aus einem Aldehyd und einem Alkohol zuerst?",
+     "Was entsteht aus Carbonylverbindungen und primären Aminen?",
+     "Wie wirken Säuren auf die Carbonylgruppe?",
+     "Wozu verwendet man Acetale?"
+    ],
+    "steps": [
+     "Aktiviere die Carbonylgruppe.",
+     "Formuliere den nukleophilen Angriff.",
+     "Protoniere das Alkoholat.",
+     "Formuliere Folgereaktionen."
+    ],
+    "answers": [
+     "es ist positiv polarisiert",
+     "ein Halbacetal",
+     "Imine",
+     "sie protonieren und aktivieren sie",
+     "als Schutzgruppen für Aldehyde"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Enole, Enolate und Aldolreaktion",
+    "theory": "H-Atome am α-C-Atom von Carbonylverbindungen sind acide (pKs ≈ 20), weil das Enolat-Anion mesomeriestabilisiert ist. Keto- und Enolform stehen im Gleichgewicht (Tautomerie). Enolate sind Nukleophile: In der Aldolreaktion greifen sie eine zweite Carbonylverbindung an; es entsteht ein β-Hydroxycarbonyl, das zur α,β-ungesättigten Verbindung kondensieren kann. Mit LDA bildet man Enolate kontrolliert.",
+    "sample": "Zwei Moleküle Ethanal reagieren in verdünnter Natronlauge.",
+    "worked": "Das Enolat eines Moleküls greift das zweite an; es entsteht 3-Hydroxybutanal (Aldol). Beim Erwärmen spaltet sich Wasser ab zu But-2-enal.",
+    "exercises": [
+     "Formuliere den Mechanismus der Aldoladdition.",
+     "Warum sind α-H-Atome acide?",
+     "Was ist eine gekreuzte Aldolreaktion und welches Problem tritt auf?",
+     "Erkläre die Keto-Enol-Tautomerie.",
+     "Wozu nutzt man LDA?"
+    ],
+    "test": [
+     "Welchen pKs haben α-H-Atome etwa?",
+     "Was stabilisiert das Enolat?",
+     "Was entsteht bei der Aldoladdition?",
+     "Was entsteht bei der Aldolkondensation?",
+     "Was ist Tautomerie?"
+    ],
+    "steps": [
+     "Zuerst: Erzeuge das Enolat.",
+     "Formuliere den Angriff auf das Carbonyl.",
+     "Protoniere das Alkoholat.",
+     "Prüfe eine mögliche Kondensation."
+    ],
+    "answers": [
+     "etwa 20",
+     "die Mesomerie",
+     "ein β-Hydroxycarbonyl",
+     "eine α,β-ungesättigte Carbonylverbindung",
+     "ein Gleichgewicht zwischen Konstitutionsisomeren durch Protonenwanderung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Carbonsäurederivate",
+    "theory": "Carbonsäurederivate reagieren über nukleophile Acylsubstitution: Addition an das Carbonyl, dann Eliminierung der Abgangsgruppe. Die Reaktivität sinkt von Säurechloriden über Anhydride, Ester bis zu Amiden, weil die Abgangsgruppe schlechter und die Mesomeriestabilisierung größer wird. Daher lassen sich reaktive Derivate in weniger reaktive umwandeln, aber nicht umgekehrt. Nitrile gehören ebenfalls zu dieser Familie.",
+    "sample": "Acetylchlorid reagiert heftig mit Wasser, Acetamid kaum.",
+    "worked": "Chlorid ist eine gute Abgangsgruppe und das Säurechlorid kaum mesomeriestabilisiert. Im Amid stabilisiert das N-Elektronenpaar die Carbonylgruppe stark.",
+    "exercises": [
+     "Ordne die Derivate nach Reaktivität und begründe.",
+     "Formuliere die Bildung eines Amids aus einem Säurechlorid.",
+     "Wie stellt man ein Säurechlorid aus einer Carbonsäure her?",
+     "Formuliere die Claisen-Kondensation zweier Ester.",
+     "Warum ist die Peptidbindung so stabil?"
+    ],
+    "test": [
+     "Nach welchem Mechanismus reagieren Carbonsäurederivate?",
+     "Welches Derivat ist am reaktivsten?",
+     "Welches Derivat ist am wenigsten reaktiv?",
+     "Warum reagiert Acetamid kaum mit Wasser?",
+     "In welche Richtung lassen sich Derivate umwandeln?"
+    ],
+    "steps": [
+     "Bestimme Derivat und Nukleophil.",
+     "Formuliere die Addition.",
+     "Formuliere die Eliminierung der Abgangsgruppe.",
+     "Prüfe die Reaktivitätsreihe."
+    ],
+    "answers": [
+     "nukleophile Acylsubstitution",
+     "das Säurechlorid",
+     "das Amid",
+     "das Amid ist stark mesomeriestabilisiert",
+     "von reaktiveren zu weniger reaktiven"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Metallorganische Reagenzien",
+    "theory": "Grignard-Verbindungen R–MgX und Organolithiumverbindungen enthalten ein stark negativ polarisiertes C-Atom (Umpolung). Sie sind starke Nukleophile und Basen. Mit Aldehyden entstehen sekundäre, mit Ketonen tertiäre Alkohole, mit CO₂ Carbonsäuren. Man arbeitet unter Wasserausschluss, da Wasser das Reagenz protoniert. Cuprate addieren bevorzugt 1,4 an α,β-ungesättigte Carbonylverbindungen.",
+    "sample": "Methylmagnesiumbromid wird mit Aceton umgesetzt und wässrig aufgearbeitet.",
+    "worked": "Die Methylgruppe greift das Carbonyl-C an. Nach Protonierung entsteht 2-Methylpropan-2-ol, ein tertiärer Alkohol.",
+    "exercises": [
+     "Plane die Synthese von 2-Phenylpropan-2-ol mit Grignard.",
+     "Warum muss man unter Wasserausschluss arbeiten?",
+     "Was bedeutet Umpolung?",
+     "Wie stellt man eine Grignard-Verbindung her?",
+     "Vergleiche 1,2- und 1,4-Addition."
+    ],
+    "test": [
+     "Welche Polarität hat das C-Atom in Grignard-Verbindungen?",
+     "Was entsteht aus Grignard-Reagenz und Keton?",
+     "Was entsteht mit CO₂?",
+     "Warum stört Wasser?",
+     "Welche Reagenzien addieren bevorzugt 1,4?"
+    ],
+    "steps": [
+     "Wähle Grignard-Reagenz und Elektrophil.",
+     "Formuliere den nukleophilen Angriff.",
+     "Arbeite wässrig auf.",
+     "Bestimme das Produkt."
+    ],
+    "answers": [
+     "negativ polarisiert",
+     "ein tertiärer Alkohol",
+     "Carbonsäuren",
+     "es protoniert das Reagenz",
+     "Cuprate"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Oxidationen und Reduktionen in der organischen Synthese",
+    "theory": "Primäre Alkohole oxidiert man mit PCC oder nach Swern selektiv zu Aldehyden, mit Chrom(VI) in Wasser zu Carbonsäuren. Ketone entstehen aus sekundären Alkoholen. Zur Reduktion nutzt man Hydride: NaBH₄ reduziert Aldehyde und Ketone, LiAlH₄ auch Ester und Amide. Alkene werden katalytisch hydriert, mit OsO₄ dihydroxyliert oder mit Ozon gespalten (Ozonolyse).",
+    "sample": "Ein Ester soll zum primären Alkohol reduziert werden.",
+    "worked": "NaBH₄ ist dafür zu schwach. Mit LiAlH₄ in trockenem Ether entsteht nach Aufarbeitung der Alkohol.",
+    "exercises": [
+     "Wähle Reagenzien für Butan-1-ol → Butanal und Butan-1-ol → Butansäure.",
+     "Vergleiche NaBH₄ und LiAlH₄.",
+     "Formuliere die Ozonolyse von 2-Methylbut-2-en.",
+     "Wie erhält man ein cis-Diol aus einem Alken?",
+     "Warum reduziert man Alkene katalytisch?"
+    ],
+    "test": [
+     "Womit oxidiert man primäre Alkohole selektiv zu Aldehyden?",
+     "Was reduziert NaBH₄?",
+     "Was reduziert LiAlH₄ zusätzlich?",
+     "Was bewirkt die Ozonolyse?",
+     "Womit reduziert man Ester zu Alkoholen?"
+    ],
+    "steps": [
+     "Bestimme die funktionelle Gruppe.",
+     "Bestimme die gewünschte Oxidationsstufe.",
+     "Wähle ein selektives Reagenz.",
+     "Formuliere das Produkt."
+    ],
+    "answers": [
+     "mit PCC oder nach Swern",
+     "Aldehyde und Ketone",
+     "Ester und Amide",
+     "die Spaltung von Doppelbindungen",
+     "mit LiAlH₄"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Pericyclische Reaktionen",
+    "theory": "Pericyclische Reaktionen verlaufen konzertiert über einen cyclischen Übergangszustand ohne Zwischenstufen. Die wichtigste ist die Diels-Alder-Reaktion: Ein Dien reagiert mit einem Dienophil zu einem Cyclohexen ([4+2]-Cycloaddition). Elektronenziehende Gruppen am Dienophil beschleunigen sie; die Reaktion ist stereospezifisch, und bevorzugt entsteht das endo-Produkt. Die Woodward-Hoffmann-Regeln erklären, welche Reaktionen thermisch erlaubt sind.",
+    "sample": "Cyclopentadien reagiert mit Maleinsäureanhydrid schon bei Raumtemperatur.",
+    "worked": "Es entsteht ein bicyclisches Produkt, überwiegend als endo-Isomer. Die cis-Anordnung der Anhydridgruppe bleibt erhalten.",
+    "exercises": [
+     "Formuliere die Diels-Alder-Reaktion von Butadien mit Ethen.",
+     "Warum muss das Dien in s-cis-Konformation vorliegen?",
+     "Erkläre die endo-Regel.",
+     "Was bedeutet stereospezifisch?",
+     "Nenne eine sigmatrope Umlagerung."
+    ],
+    "test": [
+     "Wie verlaufen pericyclische Reaktionen?",
+     "Was entsteht bei einer Diels-Alder-Reaktion?",
+     "Welche Gruppen beschleunigen die Reaktion am Dienophil?",
+     "Welches Isomer entsteht bevorzugt?",
+     "Welche Regeln erklären erlaubte pericyclische Reaktionen?"
+    ],
+    "steps": [
+     "Erkenne Dien und Dienophil.",
+     "Prüfe die s-cis-Konformation.",
+     "Formuliere die neuen σ-Bindungen.",
+     "Bestimme Stereochemie und endo/exo."
+    ],
+    "answers": [
+     "konzertiert über einen cyclischen Übergangszustand",
+     "ein Cyclohexenring",
+     "elektronenziehende Gruppen",
+     "das endo-Produkt",
+     "die Woodward-Hoffmann-Regeln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Retrosynthese und Schutzgruppen",
+    "theory": "In der Retrosynthese zerlegt man ein Zielmolekül gedanklich in einfachere Bausteine (Synthons) und sucht passende Reagenzien. Wichtig sind C–C-Verknüpfungen wie Grignard, Aldol, Wittig und Diels-Alder. Störende funktionelle Gruppen schützt man vorübergehend: Alkohole als Silylether, Aldehyde als Acetale, Amine als Carbamate (Boc). Gute Synthesen sind kurz, selektiv und atomökonomisch.",
+    "sample": "Zielmolekül: 1-Phenylethanol.",
+    "worked": "Retrosynthetisch trennt man die Bindung zwischen Carbinol-C und Methyl: Benzaldehyd plus Methylmagnesiumbromid. Alternativ reduziert man Acetophenon mit NaBH₄.",
+    "exercises": [
+     "Entwirf eine Retrosynthese für 4-Phenylbutan-2-on.",
+     "Wann braucht man eine Schutzgruppe? Nenne ein Beispiel.",
+     "Formuliere die Wittig-Reaktion zur Synthese eines Alkens.",
+     "Was ist ein Synthon?",
+     "Bewerte zwei Syntheserouten nach Stufenzahl und Ausbeute."
+    ],
+    "test": [
+     "Was ist Retrosynthese?",
+     "Wie schützt man Alkohole?",
+     "Wie schützt man Amine?",
+     "Welche Bausteine liefern 1-Phenylethanol?",
+     "Welche Merkmale hat eine gute Synthese?"
+    ],
+    "steps": [
+     "Analysiere das Zielmolekül.",
+     "Trenne strategische Bindungen.",
+     "Wähle Reagenzien und Schutzgruppen.",
+     "Prüfe die Vorwärtssynthese."
+    ],
+    "answers": [
+     "die gedankliche Zerlegung des Zielmoleküls",
+     "als Silylether",
+     "als Carbamate",
+     "Benzaldehyd und Methylmagnesiumbromid",
+     "kurz, selektiv und atomökonomisch"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Hauptsätze der Thermodynamik",
+    "theory": "Der erste Hauptsatz besagt ΔU = q + w: Energie bleibt erhalten. Die Enthalpie H = U + pV beschreibt Wärme bei konstantem Druck. Der zweite Hauptsatz besagt, dass die Entropie eines abgeschlossenen Systems bei spontanen Vorgängen zunimmt; dS = δq(rev) : T. Der dritte Hauptsatz setzt die Entropie eines perfekten Kristalls bei 0 K auf null. Für Prozesse bei konstantem T und p entscheidet ΔG = ΔH − TΔS.",
+    "sample": "Ein Mol ideales Gas expandiert isotherm und reversibel bei 300 K auf das doppelte Volumen.",
+    "worked": "w = −nRT ln 2 ≈ −1,73 kJ; da ΔU = 0, nimmt das Gas q = 1,73 kJ Wärme auf. ΔS = nR ln 2 ≈ 5,76 J/K.",
+    "exercises": [
+     "Berechne die Volumenarbeit einer isobaren Expansion.",
+     "Leite ΔS für die isotherme Expansion her.",
+     "Berechne ΔG für das Schmelzen von Eis bei −10 °C und +10 °C.",
+     "Was ist eine Zustandsfunktion?",
+     "Erkläre den Carnot-Wirkungsgrad."
+    ],
+    "test": [
+     "Wie lautet der erste Hauptsatz?",
+     "Was besagt der zweite Hauptsatz?",
+     "Was besagt der dritte Hauptsatz?",
+     "Wie groß ist ΔS im Beispiel?",
+     "Was entscheidet bei konstantem T und p über Freiwilligkeit?"
+    ],
+    "steps": [
+     "Bestimme den Prozesstyp.",
+     "Wähle die passenden Gleichungen.",
+     "Berechne q, w, ΔU, ΔH, ΔS.",
+     "Bestimme ΔG und deute."
+    ],
+    "answers": [
+     "ΔU = q + w",
+     "die Entropie eines abgeschlossenen Systems nimmt zu",
+     "S eines perfekten Kristalls bei 0 K ist null",
+     "etwa 5,76 J/K",
+     "ΔG"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Phasengleichgewichte und Phasendiagramme",
+    "theory": "Ein Phasendiagramm zeigt, welche Phase bei gegebenem Druck und Temperatur stabil ist. Phasengrenzlinien beschreibt die Clausius-Clapeyron-Gleichung. Am Tripelpunkt koexistieren drei Phasen, oberhalb des kritischen Punkts gibt es keinen Unterschied zwischen Flüssigkeit und Gas (überkritisches Fluid). Die Gibbssche Phasenregel F = K − P + 2 gibt die Freiheitsgrade an.",
+    "sample": "Die Schmelzlinie von Wasser hat eine negative Steigung.",
+    "worked": "Eis hat ein größeres Molvolumen als flüssiges Wasser. Druckerhöhung begünstigt die Flüssigkeit und senkt die Schmelztemperatur.",
+    "exercises": [
+     "Zeichne das Phasendiagramm von CO₂ und erkläre Trockeneis.",
+     "Berechne mit Clausius-Clapeyron den Dampfdruck von Wasser bei 90 °C.",
+     "Wende die Phasenregel am Tripelpunkt an.",
+     "Was ist ein überkritisches Fluid und wofür nutzt man es?",
+     "Warum hat die Schmelzlinie von Wasser eine negative Steigung?"
+    ],
+    "test": [
+     "Was zeigt ein Phasendiagramm?",
+     "Was ist der Tripelpunkt?",
+     "Was passiert oberhalb des kritischen Punkts?",
+     "Wie lautet die Phasenregel?",
+     "Welche Gleichung beschreibt Phasengrenzlinien?"
+    ],
+    "steps": [
+     "Lies Druck und Temperatur ab.",
+     "Bestimme die stabile Phase.",
+     "Wende Clausius-Clapeyron an.",
+     "Prüfe mit der Phasenregel."
+    ],
+    "answers": [
+     "die stabile Phase bei p und T",
+     "Koexistenz von drei Phasen",
+     "Flüssigkeit und Gas sind ununterscheidbar",
+     "F = K − P + 2",
+     "die Clausius-Clapeyron-Gleichung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Mischphasen und kolligative Eigenschaften",
+    "theory": "In idealen Lösungen gilt das Raoultsche Gesetz: p(i) = x(i) · p*(i). Gelöste nichtflüchtige Stoffe senken den Dampfdruck, erhöhen die Siedetemperatur und senken die Gefriertemperatur proportional zur Teilchenzahl (kolligative Eigenschaften): ΔT = K · b · i. Der osmotische Druck folgt π = c · R · T. Reale Mischungen zeigen Abweichungen und Azeotrope.",
+    "sample": "58,5 g Kochsalz werden in 1 kg Wasser gelöst (Kryoskopische Konstante 1,86 K·kg/mol).",
+    "worked": "b = 1 mol/kg, NaCl liefert i = 2 Teilchen. ΔT = 1,86 · 1 · 2 = 3,72 K; die Lösung gefriert bei etwa −3,7 °C.",
+    "exercises": [
+     "Berechne die Siedepunktserhöhung einer Zuckerlösung.",
+     "Bestimme eine molare Masse durch Kryoskopie.",
+     "Berechne den osmotischen Druck einer 0,15-mol/L-NaCl-Lösung bei 37 °C.",
+     "Was ist ein Azeotrop?",
+     "Warum streut man Salz auf vereiste Straßen?"
+    ],
+    "test": [
+     "Wie lautet das Raoultsche Gesetz?",
+     "Wovon hängen kolligative Eigenschaften ab?",
+     "Wie berechnet man den osmotischen Druck?",
+     "Bei welcher Temperatur gefriert die Lösung im Beispiel?",
+     "Was gibt der Faktor i an?"
+    ],
+    "steps": [
+     "Berechne die Molalität.",
+     "Bestimme den Van’t-Hoff-Faktor.",
+     "Setze in die Formel ein.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "p(i) = x(i) · p*(i)",
+     "von der Teilchenzahl",
+     "π = c · R · T",
+     "etwa −3,7 °C",
+     "die Zahl der Teilchen pro Formeleinheit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Reaktionskinetik und Mechanismen",
+    "theory": "Das Geschwindigkeitsgesetz v = k · c(A)ᵃ · c(B)ᵇ wird experimentell bestimmt; die Exponenten sind die Reaktionsordnungen. Für zweite Ordnung gilt 1 : c = 1 : c₀ + kt. Komplexe Reaktionen bestehen aus Elementarschritten; der langsamste bestimmt die Geschwindigkeit. Mit der Quasistationaritätsnäherung (Bodenstein) behandelt man reaktive Zwischenstufen, etwa in Kettenreaktionen oder der Enzymkinetik nach Michaelis-Menten.",
+    "sample": "Bei Verdopplung von c(A) vervierfacht sich die Anfangsgeschwindigkeit, c(B) hat keinen Einfluss.",
+    "worked": "Die Reaktion ist zweiter Ordnung in A und nullter Ordnung in B: v = k · c(A)².",
+    "exercises": [
+     "Bestimme Reaktionsordnungen aus Anfangsgeschwindigkeiten.",
+     "Leite das integrierte Zeitgesetz zweiter Ordnung her.",
+     "Wende die Bodenstein-Näherung auf A → I → P an.",
+     "Leite die Michaelis-Menten-Gleichung her.",
+     "Was ist ein geschwindigkeitsbestimmender Schritt?"
+    ],
+    "test": [
+     "Wie bestimmt man Reaktionsordnungen?",
+     "Wie lautet das integrierte Gesetz zweiter Ordnung?",
+     "Was besagt die Quasistationaritätsnäherung?",
+     "Welches Geschwindigkeitsgesetz ergibt sich im Beispiel?",
+     "Welcher Schritt bestimmt die Geschwindigkeit?"
+    ],
+    "steps": [
+     "Miss Anfangsgeschwindigkeiten.",
+     "Variiere die Konzentrationen einzeln.",
+     "Bestimme die Ordnungen.",
+     "Formuliere das Geschwindigkeitsgesetz."
+    ],
+    "answers": [
+     "experimentell",
+     "1 : c = 1 : c₀ + kt",
+     "die Konzentration reaktiver Zwischenstufen bleibt konstant",
+     "v = k · c(A)²",
+     "der langsamste Elementarschritt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Temperaturabhängigkeit: Arrhenius und Eyring",
+    "theory": "Die Geschwindigkeitskonstante steigt mit der Temperatur nach Arrhenius: k = A · e^(−Ea : RT). Aus der Auftragung ln k gegen 1 : T erhält man die Aktivierungsenergie. Die Theorie des Übergangszustands (Eyring) deutet k über die Aktivierungsenthalpie ΔH‡ und -entropie ΔS‡. Eine stark negative ΔS‡ deutet auf einen geordneten, assoziativen Übergangszustand hin.",
+    "sample": "k verdoppelt sich zwischen 300 K und 310 K.",
+    "worked": "ln 2 = (Ea : R) · (1/300 − 1/310). Daraus folgt Ea ≈ 53,6 kJ/mol.",
+    "exercises": [
+     "Bestimme Ea aus einem Arrhenius-Plot.",
+     "Berechne k bei 350 K aus Ea und k(300 K).",
+     "Deute ein negatives ΔS‡.",
+     "Vergleiche Arrhenius- und Eyring-Gleichung.",
+     "Warum beschleunigen Katalysatoren, ohne das Gleichgewicht zu ändern?"
+    ],
+    "test": [
+     "Wie lautet die Arrhenius-Gleichung?",
+     "Was trägt man im Arrhenius-Plot auf?",
+     "Welche Aktivierungsenergie ergibt sich im Beispiel?",
+     "Welche Größen nutzt die Eyring-Theorie?",
+     "Worauf deutet ein stark negatives ΔS‡ hin?"
+    ],
+    "steps": [
+     "Miss k bei mehreren Temperaturen.",
+     "Trage ln k gegen 1 : T auf.",
+     "Bestimme die Steigung.",
+     "Zum Schluss: Berechne Ea."
+    ],
+    "answers": [
+     "k = A · e^(−Ea : RT)",
+     "ln k gegen 1 : T",
+     "etwa 53,6 kJ/mol",
+     "ΔH‡ und ΔS‡",
+     "auf einen geordneten Übergangszustand"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Quantenmechanische Modelle",
+    "theory": "Die Schrödinger-Gleichung Ĥψ = Eψ beschreibt stationäre Zustände. Das Teilchen im eindimensionalen Kasten hat Energien Eₙ = n²h² : (8mL²); die Energien sind quantisiert und der Abstand sinkt mit der Kastenlänge. Damit erklärt man die Farbe konjugierter Polyene. Der harmonische Oszillator (Eᵥ = hν(v + ½)) beschreibt Molekülschwingungen, der starre Rotor Rotationen.",
+    "sample": "Ein Polyen hat sechs π-Elektronen in einem Kasten der Länge 0,7 nm.",
+    "worked": "Die Elektronen füllen n = 1 bis 3. Der Übergang 3 → 4 benötigt ΔE = 7h² : (8mL²) ≈ 8,6 · 10⁻¹⁹ J, entsprechend etwa 230 nm.",
+    "exercises": [
+     "Berechne die Energieniveaus eines Elektrons im 1-nm-Kasten.",
+     "Erkläre mit dem Kastenmodell, warum längere Polyene farbig sind.",
+     "Was ist die Nullpunktsenergie des Oszillators?",
+     "Skizziere die Wellenfunktionen für n = 1 bis 3.",
+     "Wie hängen Rotationsniveaus vom Trägheitsmoment ab?"
+    ],
+    "test": [
+     "Wie lautet die zeitunabhängige Schrödinger-Gleichung?",
+     "Wie hängen die Energien im Kasten von n ab?",
+     "Wie wirkt eine größere Kastenlänge?",
+     "Wie lautet die Energie des harmonischen Oszillators?",
+     "Welche Wellenlänge ergibt sich im Beispiel etwa?"
+    ],
+    "steps": [
+     "Wähle das passende Modell.",
+     "Stelle die Energieformel auf.",
+     "Besetze die Niveaus.",
+     "Berechne die Übergangsenergie."
+    ],
+    "answers": [
+     "Ĥψ = Eψ",
+     "quadratisch",
+     "die Abstände werden kleiner",
+     "Eᵥ = hν(v + ½)",
+     "etwa 230 nm"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Rotations- und Schwingungsspektroskopie",
+    "theory": "Mikrowellen regen Rotationen an; aus den Linienabständen 2B bestimmt man Bindungslängen. Infrarotstrahlung regt Schwingungen an, wenn sich dabei das Dipolmoment ändert. Die Wellenzahl hängt von der Kraftkonstante und der reduzierten Masse ab: ν̃ = (1 : 2πc) · √(k : μ). Raman-Spektroskopie erfasst Schwingungen, bei denen sich die Polarisierbarkeit ändert, und ergänzt die IR-Spektroskopie.",
+    "sample": "HCl absorbiert bei 2886 cm⁻¹, DCl bei etwa 2090 cm⁻¹.",
+    "worked": "Deuterium verdoppelt fast die reduzierte Masse; die Wellenzahl sinkt um etwa den Faktor √2. Die Kraftkonstante bleibt gleich.",
+    "exercises": [
+     "Berechne die Kraftkonstante von HCl.",
+     "Warum ist N₂ IR-inaktiv, aber Raman-aktiv?",
+     "Bestimme die Bindungslänge aus einem Rotationsspektrum.",
+     "Wie viele Normalschwingungen hat CO₂?",
+     "Erkläre den Isotopeneffekt in IR-Spektren."
+    ],
+    "test": [
+     "Was regen Mikrowellen an?",
+     "Wann ist eine Schwingung IR-aktiv?",
+     "Wovon hängt die Schwingungswellenzahl ab?",
+     "Warum absorbiert DCl bei kleinerer Wellenzahl?",
+     "Welche Schwingungen erfasst die Raman-Spektroskopie?"
+    ],
+    "steps": [
+     "Bestimme die reduzierte Masse.",
+     "Wende die Oszillatorformel an.",
+     "Prüfe die Auswahlregeln.",
+     "Zum Schluss: Deute das Spektrum."
+    ],
+    "answers": [
+     "Rotationen",
+     "wenn sich das Dipolmoment ändert",
+     "von Kraftkonstante und reduzierter Masse",
+     "die reduzierte Masse ist größer",
+     "solche mit Änderung der Polarisierbarkeit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Koordinationsverbindungen: Struktur und Isomerie",
+    "theory": "Übergangsmetallkomplexe haben typische Koordinationszahlen: 4 (tetraedrisch oder quadratisch-planar) und 6 (oktaedrisch). Bei der Nomenklatur nennt man Liganden alphabetisch vor dem Metall mit Oxidationsstufe. Isomerie tritt als cis/trans-, fac/mer-, optische Isomerie sowie als Bindungs- und Ionisationsisomerie auf. Der Chelateffekt beruht vor allem auf dem Entropiegewinn.",
+    "sample": "Cisplatin [PtCl₂(NH₃)₂] ist ein Krebsmedikament, das trans-Isomer ist unwirksam.",
+    "worked": "Nur im cis-Isomer liegen die beiden Chloridliganden benachbart. Nach Austausch gegen Wasser bindet Platin an zwei benachbarte DNA-Basen.",
+    "exercises": [
+     "Benenne K₃[Fe(CN)₆] und [Co(NH₃)₅Cl]Cl₂.",
+     "Zeichne fac- und mer-[Co(NH₃)₃Cl₃].",
+     "Welche Isomere hat [Co(en)₃]³⁺?",
+     "Erkläre den Chelateffekt mit der Entropie.",
+     "Warum ist trans-Platin unwirksam?"
+    ],
+    "test": [
+     "Welche Geometrie hat Koordinationszahl 6?",
+     "Wie benennt man Komplexe?",
+     "Welche Isomere hat [PtCl₂(NH₃)₂]?",
+     "Worauf beruht der Chelateffekt?",
+     "Warum wirkt Cisplatin?"
+    ],
+    "steps": [
+     "Bestimme Zentralion und Oxidationsstufe.",
+     "Bestimme die Koordinationszahl.",
+     "Benenne den Komplex.",
+     "Prüfe mögliche Isomere."
+    ],
+    "answers": [
+     "oktaedrisch",
+     "Liganden alphabetisch vor dem Metall mit Oxidationsstufe",
+     "cis und trans",
+     "auf dem Entropiegewinn",
+     "es bindet an benachbarte DNA-Basen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Kristallfeld- und Ligandenfeldtheorie",
+    "theory": "Im oktaedrischen Ligandenfeld spalten die fünf d-Orbitale in drei energieärmere t₂g- und zwei energiereichere e_g-Orbitale auf; der Abstand ist Δo. Die spektrochemische Reihe ordnet Liganden nach ihrer Feldstärke: I⁻ < Cl⁻ < H₂O < NH₃ < CN⁻ < CO. Ist Δo größer als die Spinpaarungsenergie, entstehen low-spin-Komplexe, sonst high-spin. Die Ligandenfeldstabilisierungsenergie erklärt Strukturvorlieben.",
+    "sample": "[Fe(H₂O)₆]²⁺ ist paramagnetisch mit vier ungepaarten Elektronen, [Fe(CN)₆]⁴⁻ diamagnetisch.",
+    "worked": "Wasser ist ein schwacher Ligand: high-spin t₂g⁴ e_g². Cyanid erzeugt eine große Aufspaltung: low-spin t₂g⁶ ohne ungepaarte Elektronen.",
+    "exercises": [
+     "Bestimme die d-Elektronenkonfiguration von [Co(NH₃)₆]³⁺.",
+     "Zeichne das Aufspaltungsschema für tetraedrische Komplexe.",
+     "Berechne die LFSE eines d⁶-low-spin-Komplexes.",
+     "Warum sind tetraedrische Komplexe fast immer high-spin?",
+     "Erkläre die Jahn-Teller-Verzerrung bei Cu²⁺."
+    ],
+    "test": [
+     "In welche Orbitalsätze spalten d-Orbitale oktaedrisch auf?",
+     "Was ordnet die spektrochemische Reihe?",
+     "Wann entsteht ein low-spin-Komplex?",
+     "Wie viele ungepaarte Elektronen hat [Fe(H₂O)₆]²⁺?",
+     "Welcher Ligand ist feldstärker: H₂O oder CN⁻?"
+    ],
+    "steps": [
+     "Bestimme die d-Elektronenzahl.",
+     "Bestimme die Ligandenfeldstärke.",
+     "Entscheide high- oder low-spin.",
+     "Besetze die Orbitale."
+    ],
+    "answers": [
+     "t₂g und e_g",
+     "die Liganden nach Feldstärke",
+     "wenn Δo größer als die Spinpaarungsenergie ist",
+     "vier",
+     "CN⁻"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Farbe und Magnetismus von Komplexen",
+    "theory": "Komplexe sind farbig, weil Licht d-d-Übergänge anregt; die absorbierte Energie entspricht Δo. Sehr intensive Farben stammen von Charge-Transfer-Übergängen, etwa beim Permanganat. Laporte- und Spinverbot erklären, warum d-d-Banden schwach sind. Das magnetische Moment μ ≈ √(n(n + 2)) μB gibt die Zahl ungepaarter Elektronen; man misst es mit der Gouy-Waage oder Evans-Methode.",
+    "sample": "[Ti(H₂O)₆]³⁺ absorbiert bei 500 nm und ist violett.",
+    "worked": "Das d¹-Elektron wird von t₂g nach e_g angeregt. Δo entspricht etwa 20000 cm⁻¹ beziehungsweise 239 kJ/mol.",
+    "exercises": [
+     "Berechne Δo aus einem Absorptionsmaximum.",
+     "Warum ist Permanganat so intensiv gefärbt?",
+     "Berechne μ für drei ungepaarte Elektronen.",
+     "Warum sind Zn²⁺-Komplexe farblos?",
+     "Erkläre das Laporte-Verbot."
+    ],
+    "test": [
+     "Warum sind Übergangsmetallkomplexe farbig?",
+     "Was sind Charge-Transfer-Übergänge?",
+     "Warum sind d-d-Banden schwach?",
+     "Wie berechnet man das Spin-only-Moment?",
+     "Welchem Übergang entspricht die Farbe von [Ti(H₂O)₆]³⁺?"
+    ],
+    "steps": [
+     "Bestimme das Absorptionsmaximum.",
+     "Rechne in Energie um.",
+     "Ordne den Übergang zu.",
+     "Bestimme die ungepaarten Elektronen magnetisch."
+    ],
+    "answers": [
+     "wegen d-d-Übergängen",
+     "Elektronenübertragung zwischen Ligand und Metall",
+     "sie sind Laporte-verboten",
+     "μ ≈ √(n(n + 2)) μB",
+     "dem t₂g → e_g-Übergang"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Metallorganische Chemie und Katalyse",
+    "theory": "Metallorganische Verbindungen enthalten Metall-Kohlenstoff-Bindungen. Die 18-Elektronen-Regel beschreibt stabile Komplexe wie Ni(CO)₄ oder Ferrocen. Carbonylliganden binden über σ-Donation und π-Rückbindung. Elementarschritte der homogenen Katalyse sind oxidative Addition, reduktive Eliminierung, Insertion und Ligandenaustausch. Beispiele: Hydroformylierung, Ziegler-Natta-Polymerisation, Kreuzkupplungen.",
+    "sample": "Ferrocen Fe(C₅H₅)₂ ist ungewöhnlich stabil.",
+    "worked": "Fe(II) bringt sechs, jeder Cyclopentadienyl-Anion-Ligand sechs Elektronen: insgesamt 18 Valenzelektronen.",
+    "exercises": [
+     "Zähle die Valenzelektronen von Cr(CO)₆ und Fe(CO)₅.",
+     "Erkläre die π-Rückbindung beim CO-Liganden.",
+     "Formuliere den Katalysezyklus einer Suzuki-Kupplung.",
+     "Was passiert bei einer oxidativen Addition?",
+     "Wofür nutzt man die Hydroformylierung?"
+    ],
+    "test": [
+     "Was besagt die 18-Elektronen-Regel?",
+     "Wie binden Carbonylliganden?",
+     "Wie viele Valenzelektronen hat Ferrocen?",
+     "Was ist eine reduktive Eliminierung?",
+     "Nenne eine homogen katalysierte Reaktion."
+    ],
+    "steps": [
+     "Bestimme Metall und Oxidationsstufe.",
+     "Zähle die Elektronen der Liganden.",
+     "Prüfe die 18-Elektronen-Regel.",
+     "Ordne Elementarschritte im Zyklus."
+    ],
+    "answers": [
+     "stabile Komplexe haben 18 Valenzelektronen",
+     "über σ-Donation und π-Rückbindung",
+     "18",
+     "zwei Liganden verknüpfen sich und verlassen das Metall",
+     "zum Beispiel die Hydroformylierung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Festkörperstrukturen",
+    "theory": "Metalle kristallisieren oft in dichtesten Kugelpackungen (hexagonal oder kubisch-flächenzentriert) mit Raumerfüllung 74 % oder kubisch-raumzentriert (68 %). Ionenkristalle beschreibt man als Packungen großer Anionen mit Kationen in Lücken: NaCl-Typ (Oktaederlücken), CsCl-Typ, Zinkblende. Das Radienverhältnis und die Madelung-Konstante helfen bei der Erklärung. Die Gitterenergie bestimmt man mit dem Born-Haber-Kreisprozess.",
+    "sample": "Kupfer kristallisiert kubisch-flächenzentriert mit a = 361 pm.",
+    "worked": "Die Elementarzelle enthält vier Atome. Die Dichte ergibt sich zu 4 · 63,5 g/mol : (6,022 · 10²³ · (3,61 · 10⁻⁸ cm)³) ≈ 8,9 g/cm³.",
+    "exercises": [
+     "Berechne die Raumerfüllung einer kubisch-flächenzentrierten Packung.",
+     "Bestimme die Zahl der Formeleinheiten in der NaCl-Elementarzelle.",
+     "Stelle den Born-Haber-Kreisprozess für NaCl auf.",
+     "Welche Struktur erwartet man nach dem Radienverhältnis für CsCl?",
+     "Was sind Oktaeder- und Tetraederlücken?"
+    ],
+    "test": [
+     "Wie groß ist die Raumerfüllung dichtester Kugelpackungen?",
+     "Wie viele Atome enthält eine kubisch-flächenzentrierte Zelle?",
+     "Welche Lücken besetzen die Kationen im NaCl-Typ?",
+     "Womit bestimmt man Gitterenergien?",
+     "Welche Dichte ergibt sich für Kupfer?"
+    ],
+    "steps": [
+     "Bestimme den Gittertyp.",
+     "Zähle die Teilchen pro Elementarzelle.",
+     "Berechne Volumen und Masse der Zelle.",
+     "Berechne die Dichte."
+    ],
+    "answers": [
+     "74 %",
+     "vier",
+     "Oktaederlücken",
+     "mit dem Born-Haber-Kreisprozess",
+     "etwa 8,9 g/cm³"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Bioanorganische Chemie",
+    "theory": "Viele Lebensprozesse brauchen Metall-Ionen. Eisen im Häm des Hämoglobins bindet Sauerstoff reversibel; Kohlenstoffmonooxid bindet stärker und blockiert den Transport. Magnesium sitzt im Chlorophyll, Zink in Enzymen wie der Carboanhydrase, Kupfer in Elektronentransportproteinen, Cobalt im Vitamin B₁₂. Spurenelemente sind in kleinen Mengen lebensnotwendig, in großen Mengen giftig.",
+    "sample": "Bei einer CO-Vergiftung ist ein Teil des Hämoglobins blockiert.",
+    "worked": "CO bindet etwa 200-mal stärker an das Häm-Eisen als O₂. Behandelt wird mit reinem Sauerstoff, der CO allmählich verdrängt.",
+    "exercises": [
+     "Beschreibe die Sauerstoffbindung im Hämoglobin.",
+     "Welche Rolle spielt Zink in der Carboanhydrase?",
+     "Warum sind Schwermetalle wie Quecksilber giftig?",
+     "Welches Metall enthält Vitamin B₁₂?",
+     "Erkläre die Kooperativität der Sauerstoffbindung."
+    ],
+    "test": [
+     "Welches Metall bindet im Hämoglobin Sauerstoff?",
+     "Warum ist CO giftig?",
+     "Welches Metall sitzt im Chlorophyll?",
+     "Welches Enzym enthält Zink?",
+     "Wie behandelt man eine CO-Vergiftung?"
+    ],
+    "steps": [
+     "Nenne das Metall-Ion.",
+     "Beschreibe die Koordinationsumgebung.",
+     "Erkläre die biologische Funktion.",
+     "Leite Störungen und Vergiftungen ab."
+    ],
+    "answers": [
+     "Eisen",
+     "es bindet stärker als O₂ an Häm",
+     "Magnesium",
+     "die Carboanhydrase",
+     "mit reinem Sauerstoff"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "NMR-Spektroskopie für Fortgeschrittene",
+    "theory": "Neben ¹H-NMR liefert ¹³C-NMR die Zahl verschiedener Kohlenstoffatome; meist wird protonenentkoppelt gemessen. Kopplungskonstanten J in Hz geben Auskunft über Nachbarschaft und Geometrie (Karplus-Beziehung, cis/trans an Doppelbindungen). DEPT unterscheidet CH, CH₂ und CH₃. Zweidimensionale Spektren wie COSY (H–H-Kopplungen) und HSQC (C–H-Direktbindungen) setzen das Molekülgerüst zusammen.",
+    "sample": "Zwei olefinische Protonen koppeln mit J = 16 Hz.",
+    "worked": "Eine so große Kopplung ist typisch für trans-ständige Protonen (12–18 Hz). Bei cis wären es etwa 6–12 Hz.",
+    "exercises": [
+     "Sage das ¹³C-NMR-Spektrum von Ethylacetat voraus.",
+     "Was zeigt ein COSY-Spektrum?",
+     "Unterscheide CH₂ und CH₃ mit DEPT.",
+     "Erkläre die Karplus-Beziehung.",
+     "Kombiniere HSQC und COSY zur Strukturaufklärung."
+    ],
+    "test": [
+     "Was liefert das ¹³C-NMR?",
+     "Was geben Kopplungskonstanten an?",
+     "Was unterscheidet DEPT?",
+     "Was zeigt ein HSQC-Spektrum?",
+     "Welche Geometrie zeigt J = 16 Hz an?"
+    ],
+    "steps": [
+     "Zuerst: Zähle die Signale.",
+     "Werte Verschiebungen und Kopplungen aus.",
+     "Nutze DEPT und 2D-Spektren.",
+     "Setze das Gerüst zusammen."
+    ],
+    "answers": [
+     "die Zahl verschiedener C-Atome",
+     "Nachbarschaft und Geometrie",
+     "CH, CH₂ und CH₃",
+     "C–H-Direktbindungen",
+     "trans"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Massenspektrometrie: Ionisierung und Analysatoren",
+    "theory": "Die Elektronenstoßionisation (EI) erzeugt viele Fragmente und eignet sich für kleine, flüchtige Moleküle. Sanfte Methoden wie Elektrospray (ESI) und MALDI ionisieren auch große Biomoleküle meist ohne Fragmentierung. Analysatoren trennen nach m/z: Quadrupol, Flugzeit (TOF), Orbitrap. Hochauflösende Massenspektrometrie bestimmt exakte Massen und damit Summenformeln.",
+    "sample": "Ein Peptid wird mit ESI gemessen und zeigt Peaks bei m/z 1001 und 501.",
+    "worked": "Das sind das einfach und das zweifach protonierte Molekül [M+H]⁺ und [M+2H]²⁺. M beträgt 1000 g/mol.",
+    "exercises": [
+     "Vergleiche EI und ESI.",
+     "Berechne M aus mehrfach geladenen Ionen.",
+     "Wie funktioniert ein Flugzeitanalysator?",
+     "Unterscheide C₂H₄ und N₂ über die exakte Masse.",
+     "Wofür nutzt man MALDI?"
+    ],
+    "test": [
+     "Wofür eignet sich die Elektronenstoßionisation?",
+     "Welche Methoden ionisieren sanft?",
+     "Wonach trennen Analysatoren?",
+     "Welche Masse hat das Peptid im Beispiel?",
+     "Was liefert hochauflösende MS?"
+    ],
+    "steps": [
+     "Wähle die Ionisierungsmethode.",
+     "Bestimme die Ladungszustände.",
+     "Berechne die Molekülmasse.",
+     "Prüfe die Summenformel über die exakte Masse."
+    ],
+    "answers": [
+     "für kleine, flüchtige Moleküle",
+     "ESI und MALDI",
+     "nach m/z",
+     "1000 g/mol",
+     "exakte Massen und Summenformeln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Hochleistungsflüssigkeitschromatographie",
+    "theory": "In der HPLC wird eine flüssige mobile Phase unter hohem Druck durch eine Säule mit feinen Partikeln gepumpt. In der Umkehrphasen-Chromatographie (RP) ist die stationäre Phase unpolar (C18), die mobile polar; unpolare Stoffe werden länger zurückgehalten. Detektoren sind UV-Vis, Fluoreszenz oder Massenspektrometer. Quantifiziert wird über Peakflächen und Kalibrierung.",
+    "sample": "Coffein und Theobromin werden mit RP-HPLC getrennt.",
+    "worked": "Theobromin ist polarer und eluiert zuerst. Über die Peakfläche bestimmt man den Coffeingehalt eines Getränks.",
+    "exercises": [
+     "Erkläre die Elutionsreihenfolge in der RP-HPLC.",
+     "Was ist eine Gradientenelution?",
+     "Berechne die Auflösung zweier Peaks.",
+     "Erstelle eine Kalibrierung für Coffein.",
+     "Vergleiche HPLC und Gaschromatographie."
+    ],
+    "test": [
+     "Welche stationäre Phase nutzt die RP-HPLC?",
+     "Welche Stoffe werden in der RP-HPLC länger zurückgehalten?",
+     "Welche Detektoren nutzt man?",
+     "Welcher Stoff eluiert im Beispiel zuerst?",
+     "Wie quantifiziert man in der HPLC?"
+    ],
+    "steps": [
+     "Wähle Säule und mobile Phase.",
+     "Optimiere die Trennung.",
+     "Identifiziere Peaks über Retentionszeiten.",
+     "Quantifiziere über Peakflächen."
+    ],
+    "answers": [
+     "eine unpolare C18-Phase",
+     "unpolare Stoffe",
+     "UV-Vis, Fluoreszenz, Massenspektrometer",
+     "Theobromin",
+     "über Peakflächen und Kalibrierung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Arbeitstechniken der präparativen organischen Chemie",
+    "theory": "Im organischen Praktikum braucht man Rückflusskochen, Destillation (auch fraktioniert und im Vakuum), Extraktion im Scheidetrichter, Trocknen organischer Phasen, Umkristallisieren und Säulenchromatographie. Den Reaktionsfortschritt verfolgt man mit Dünnschichtchromatographie. Produkte werden über Schmelzpunkt, Brechungsindex und Spektren charakterisiert. Lösungsmittel werden nach Möglichkeit recycelt.",
+    "sample": "Nach einer Veresterung liegt das Produkt mit Säure und Alkohol im Reaktionsgemisch vor.",
+    "worked": "Man wäscht im Scheidetrichter mit Natriumhydrogencarbonatlösung (entfernt Säure) und Wasser, trocknet über Natriumsulfat und destilliert den Ester.",
+    "exercises": [
+     "Plane die Aufarbeitung einer Grignard-Reaktion.",
+     "Wann destilliert man im Vakuum?",
+     "Beschreibe die Säulenchromatographie Schritt für Schritt.",
+     "Wie verfolgt man eine Reaktion mit DC?",
+     "Wie bestimmt man die Reinheit über den Schmelzpunkt?"
+    ],
+    "test": [
+     "Wozu dient das Rückflusskochen?",
+     "Wie entfernt man Säurereste aus einer organischen Phase?",
+     "Womit trocknet man organische Phasen?",
+     "Wie verfolgt man den Reaktionsfortschritt?",
+     "Wie charakterisiert man Produkte?"
+    ],
+    "steps": [
+     "Plane die Reaktion mit Gefährdungsbeurteilung.",
+     "Führe die Reaktion unter Kontrolle durch.",
+     "Arbeite auf und reinige.",
+     "Charakterisiere das Produkt."
+    ],
+    "answers": [
+     "zum Erhitzen ohne Lösungsmittelverlust",
+     "durch Waschen mit Hydrogencarbonatlösung",
+     "mit Natriumsulfat",
+     "mit Dünnschichtchromatographie",
+     "über Schmelzpunkt und Spektren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Physikalisch-chemisches Praktikum und Protokoll",
+    "theory": "Im physikalisch-chemischen Praktikum misst man Größen wie Reaktionsgeschwindigkeiten, Dampfdrücke, Leitfähigkeiten oder Spektren und wertet sie quantitativ aus. Ein Protokoll enthält Ziel, Theorie, Durchführung, Messwerte, Auswertung mit Fehlerrechnung und Diskussion. Grafiken mit beschrifteten Achsen und Ausgleichsfunktionen sowie die Fehlerfortpflanzung nach Gauß gehören zum Standard.",
+    "sample": "Die Leitfähigkeit schwacher Elektrolyte wird bei verschiedenen Konzentrationen gemessen.",
+    "worked": "Mit dem Ostwaldschen Verdünnungsgesetz trägt man 1 : Λ gegen c · Λ auf und bestimmt aus Achsenabschnitt und Steigung Λ₀ und Ks.",
+    "exercises": [
+     "Schreibe ein vollständiges Protokoll zu einem Kinetikversuch.",
+     "Wende die Gaußsche Fehlerfortpflanzung auf k = ln 2 : t½ an.",
+     "Werte Leitfähigkeitsdaten nach Ostwald aus.",
+     "Wie gestaltet man ein gutes Diagramm?",
+     "Was gehört in die Diskussion eines Protokolls?"
+    ],
+    "test": [
+     "Welche Teile hat ein Protokoll?",
+     "Wie pflanzen sich unabhängige Fehler fort?",
+     "Was bestimmt man aus der Ostwald-Auftragung?",
+     "Was gehört zu einer guten Grafik?",
+     "Was wird in der Diskussion bewertet?"
+    ],
+    "steps": [
+     "Zuerst: Plane die Messung.",
+     "Erfasse Messwerte mit Unsicherheiten.",
+     "Werte grafisch und rechnerisch aus.",
+     "Diskutiere Ergebnisse und Fehler."
+    ],
+    "answers": [
+     "Ziel, Theorie, Durchführung, Messwerte, Auswertung, Diskussion",
+     "nach der Gaußschen Fehlerfortpflanzung",
+     "Λ₀ und Ks",
+     "beschriftete Achsen und Ausgleichsfunktion",
+     "Ergebnisse, Abweichungen und Fehlerquellen"
+    ]
+   }
+  }
+ }
+}

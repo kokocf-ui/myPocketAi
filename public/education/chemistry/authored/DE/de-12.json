@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "e9164da9234bc2394520bbc5e55d12aa5854cd75374522885fb33bc076b514e1",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-chemie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Chemie gymnasiale Oberstufe (ab 2024/25), Qualifikationsphase Q1/Q2: Säure-Base-Gleichgewichte (Brønsted, pH-Berechnung, Titration, Puffer) und Elektrochemie (Redoxreaktionen, Standardpotentiale, Nernst-Gleichung, Elektrolyse, Batterien, Akkumulatoren, Brennstoffzellen, Korrosion); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Qualifikationsphase Q1/Q2 (Klasse 12)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Säure-Base-Theorie nach Brønsted",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05"
+   ]
+  },
+  {
+   "title": "Titration und Puffer",
+   "keys": [
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10"
+   ]
+  },
+  {
+   "title": "Redoxreaktionen und Spannungsreihe",
+   "keys": [
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15"
+   ]
+  },
+  {
+   "title": "Elektrolyse",
+   "keys": [
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Mobile Energiequellen",
+   "keys": [
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24",
+    "eu-year-de-medium-12-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Säuren und Basen nach Brønsted",
+    "theory": "Nach Brønsted sind Säuren Protonendonatoren und Basen Protonenakzeptoren. Bei einer Säure-Base-Reaktion (Protolyse) wird ein Proton übertragen. Aus der Säure entsteht ihre korrespondierende Base, aus der Base ihre korrespondierende Säure; zusammen bilden sie Säure-Base-Paare. Ampholyte wie Wasser oder das Hydrogencarbonat-Ion können sowohl als Säure als auch als Base reagieren.",
+    "sample": "Ammoniak reagiert mit Wasser: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.",
+    "worked": "Wasser gibt ein Proton ab und ist hier die Säure, Ammoniak nimmt es auf und ist die Base. Die Paare sind NH₄⁺/NH₃ und H₂O/OH⁻.",
+    "exercises": [
+     "Bestimme die Säure-Base-Paare bei HCl + H₂O.",
+     "Zeige, dass Wasser ein Ampholyt ist.",
+     "Formuliere die Protolyse von Essigsäure mit Wasser.",
+     "Ist das Carbonat-Ion eine Säure oder eine Base?",
+     "Vergleiche den Säurebegriff von Arrhenius und Brønsted."
+    ],
+    "test": [
+     "Was ist eine Säure nach Brønsted?",
+     "Was ist eine Base nach Brønsted?",
+     "Was ist ein Ampholyt?",
+     "Welche Rolle spielt Wasser bei der Reaktion mit Ammoniak?",
+     "Was entsteht aus einer Säure nach der Protonenabgabe?"
+    ],
+    "steps": [
+     "Suche das Teilchen, das ein Proton abgibt.",
+     "Suche das Teilchen, das es aufnimmt.",
+     "Formuliere die korrespondierenden Paare.",
+     "Prüfe auf Ampholyte."
+    ],
+    "answers": [
+     "ein Protonendonator",
+     "ein Protonenakzeptor",
+     "ein Teilchen, das Säure oder Base sein kann",
+     "die einer Säure",
+     "ihre korrespondierende Base"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Autoprotolyse des Wassers und pH-Wert",
+    "theory": "Wasser reagiert in geringem Maße mit sich selbst: 2 H₂O ⇌ H₃O⁺ + OH⁻. Das Ionenprodukt beträgt bei 25 °C Kw = c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴ mol²/L². Der pH-Wert ist der negative dekadische Logarithmus der Oxonium-Ionen-Konzentration: pH = −lg c(H₃O⁺). Entsprechend gilt pOH = −lg c(OH⁻) und pH + pOH = 14.",
+    "sample": "Eine Lösung enthält c(OH⁻) = 10⁻³ mol/L.",
+    "worked": "pOH = 3, also pH = 14 − 3 = 11. Die Lösung ist alkalisch, c(H₃O⁺) = 10⁻¹¹ mol/L.",
+    "exercises": [
+     "Berechne den pH-Wert für c(H₃O⁺) = 2,5 · 10⁻⁴ mol/L.",
+     "Berechne c(OH⁻) bei pH 5.",
+     "Warum ist reines Wasser bei 25 °C neutral?",
+     "Wie ändert sich Kw mit der Temperatur?",
+     "Formuliere die Autoprotolyse mit Strukturformeln."
+    ],
+    "test": [
+     "Wie lautet das Ionenprodukt des Wassers bei 25 °C?",
+     "Wie ist der pH-Wert definiert?",
+     "Wie hängen pH und pOH zusammen?",
+     "Welchen pH-Wert hat die Lösung im Beispiel?",
+     "Welche Ionen entstehen bei der Autoprotolyse?"
+    ],
+    "steps": [
+     "Bestimme die gegebene Konzentration.",
+     "Berechne den negativen Logarithmus.",
+     "Nutze pH + pOH = 14.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "10⁻¹⁴ mol²/L²",
+     "pH = −lg c(H₃O⁺)",
+     "pH + pOH = 14",
+     "11",
+     "H₃O⁺ und OH⁻"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Säurestärke: Ks und pKs",
+    "theory": "Starke Säuren wie Salzsäure protolysieren in Wasser vollständig, schwache wie Essigsäure nur teilweise. Das Gleichgewicht HA + H₂O ⇌ H₃O⁺ + A⁻ beschreibt die Säurekonstante Ks = c(H₃O⁺) · c(A⁻) : c(HA); pKs = −lg Ks. Analog gibt es Kb und pKb für Basen. Für ein korrespondierendes Paar gilt pKs + pKb = 14: Je stärker die Säure, desto schwächer ihre korrespondierende Base.",
+    "sample": "Essigsäure hat pKs = 4,76, Ammonium pKs = 9,25.",
+    "worked": "Essigsäure ist die stärkere Säure. Das Acetat-Ion hat pKb = 9,24 und ist eine schwache Base, Ammoniak mit pKb = 4,75 eine stärkere.",
+    "exercises": [
+     "Ordne fünf Säuren nach ihrem pKs-Wert.",
+     "Berechne pKb des Acetat-Ions.",
+     "Stelle Ks für Flusssäure auf.",
+     "Warum ist das Chlorid-Ion praktisch keine Base?",
+     "Was bedeutet pKs < 0?"
+    ],
+    "test": [
+     "Was unterscheidet starke von schwachen Säuren?",
+     "Wie ist der pKs-Wert definiert?",
+     "Wie hängen pKs und pKb eines Paares zusammen?",
+     "Welche Säure ist im Beispiel stärker?",
+     "Welchen pKb-Wert hat Ammoniak?"
+    ],
+    "steps": [
+     "Formuliere das Protolysegleichgewicht.",
+     "Danach: Stelle Ks auf.",
+     "Danach: Berechne pKs.",
+     "Vergleiche Säure- und Basenstärke."
+    ],
+    "answers": [
+     "starke protolysieren vollständig",
+     "pKs = −lg Ks",
+     "pKs + pKb = 14",
+     "Essigsäure",
+     "4,75"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "pH-Berechnung starker und schwacher Säuren",
+    "theory": "Bei starken Säuren ist c(H₃O⁺) gleich der Ausgangskonzentration c₀: pH = −lg c₀. Bei schwachen Säuren nutzt man die Näherung c(H₃O⁺) = √(Ks · c₀), also pH = ½ (pKs − lg c₀). Für Basen rechnet man entsprechend mit pOH und pKb. Die Näherung gilt, solange nur ein kleiner Teil der Säure protolysiert.",
+    "sample": "Gesucht ist der pH einer Essigsäure mit c₀ = 0,1 mol/L.",
+    "worked": "pH = ½ (4,76 − lg 0,1) = ½ (4,76 + 1) = 2,88. Eine gleich konzentrierte Salzsäure hätte pH 1.",
+    "exercises": [
+     "Berechne den pH einer Salzsäure mit 0,02 mol/L.",
+     "Berechne den pH einer Ammoniaklösung mit 0,1 mol/L.",
+     "Vergleiche pH-Werte gleich konzentrierter Salzsäure und Essigsäure.",
+     "Berechne den Protolysegrad der Essigsäure aus dem Beispiel.",
+     "Wann versagt die Näherungsformel?"
+    ],
+    "test": [
+     "Wie berechnet man den pH starker Säuren?",
+     "Wie lautet die Näherung für schwache Säuren?",
+     "Welchen pH hat Essigsäure mit 0,1 mol/L?",
+     "Welchen pH hat Salzsäure mit 0,1 mol/L?",
+     "Wie rechnet man bei schwachen Basen?"
+    ],
+    "steps": [
+     "Entscheide stark oder schwach.",
+     "Wähle die passende Formel.",
+     "Setze c₀ und pKs ein.",
+     "Berechne den pH-Wert."
+    ],
+    "answers": [
+     "pH = −lg c₀",
+     "pH = ½ (pKs − lg c₀)",
+     "2,88",
+     "1",
+     "mit pOH und pKb"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Salzlösungen und ihre pH-Werte",
+    "theory": "Salzlösungen sind nicht immer neutral. Enthält das Salz das Anion einer schwachen Säure, etwa Acetat, reagiert die Lösung alkalisch, weil das Anion Protonen vom Wasser aufnimmt. Enthält es das Kation einer schwachen Base, etwa Ammonium, reagiert sie sauer. Salze aus starker Säure und starker Base wie Natriumchlorid ergeben neutrale Lösungen.",
+    "sample": "Natriumacetatlösung färbt Universalindikator blaugrün.",
+    "worked": "Acetat-Ionen reagieren als Base: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. Die Lösung ist schwach alkalisch.",
+    "exercises": [
+     "Sage den pH-Bereich von Ammoniumchloridlösung voraus.",
+     "Warum reagiert Sodalösung alkalisch?",
+     "Berechne den pH einer Natriumacetatlösung mit 0,1 mol/L.",
+     "Prüfe verschiedene Salzlösungen mit Indikator.",
+     "Warum ist Kochsalzlösung neutral?"
+    ],
+    "test": [
+     "Warum reagiert Natriumacetatlösung alkalisch?",
+     "Wie reagiert Ammoniumchloridlösung?",
+     "Welche Salzlösungen sind neutral?",
+     "Welche Rolle spielt das Acetat-Ion im Beispiel?",
+     "Welches Teilchen macht Ammoniumchloridlösung sauer?"
+    ],
+    "steps": [
+     "Zerlege das Salz in Ionen.",
+     "Prüfe, ob ein Ion als Säure oder Base reagiert.",
+     "Formuliere die Protolyse.",
+     "Sage den pH-Bereich voraus."
+    ],
+    "answers": [
+     "das Acetat-Ion nimmt Protonen auf",
+     "sauer",
+     "Salze aus starker Säure und starker Base",
+     "es reagiert als Base",
+     "das Ammonium-Ion"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Titrationskurven starker Säuren",
+    "theory": "Bei der Titration misst man den pH-Wert in Abhängigkeit vom zugetropften Volumen der Maßlösung. Bei der Titration einer starken Säure mit einer starken Base steigt der pH erst langsam, dann am Äquivalenzpunkt sprunghaft. Dieser liegt bei pH 7, weil nur Wasser und eine neutrale Salzlösung vorliegen. Am Äquivalenzpunkt gilt n(Säure) = n(Base).",
+    "sample": "20 mL Salzsäure werden mit Natronlauge 0,1 mol/L titriert; der Sprung liegt bei 16 mL.",
+    "worked": "n(NaOH) = 0,0016 mol = n(HCl). Die Salzsäure hatte c = 0,0016 mol : 0,02 L = 0,08 mol/L.",
+    "exercises": [
+     "Skizziere die Titrationskurve Salzsäure/Natronlauge.",
+     "Berechne den pH-Wert vor Beginn der Titration im Beispiel.",
+     "Warum liegt der Äquivalenzpunkt bei pH 7?",
+     "Bestimme den Äquivalenzpunkt grafisch mit der Tangentenmethode.",
+     "Berechne den pH nach Zugabe von 24 mL Lauge."
+    ],
+    "test": [
+     "Was misst man bei einer pH-metrischen Titration?",
+     "Wo liegt der Äquivalenzpunkt bei starker Säure und starker Base?",
+     "Was gilt am Äquivalenzpunkt?",
+     "Welche Konzentration hatte die Salzsäure im Beispiel?",
+     "Wie verläuft der pH am Äquivalenzpunkt?"
+    ],
+    "steps": [
+     "Nimm die Titrationskurve auf.",
+     "Bestimme den Äquivalenzpunkt.",
+     "Berechne die Stoffmenge der Maßlösung.",
+     "Berechne die gesuchte Konzentration."
+    ],
+    "answers": [
+     "den pH-Wert in Abhängigkeit vom Volumen",
+     "bei pH 7",
+     "n(Säure) = n(Base)",
+     "0,08 mol/L",
+     "er steigt sprunghaft"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Titrationskurven schwacher Säuren",
+    "theory": "Titriert man eine schwache Säure wie Essigsäure mit Natronlauge, beginnt die Kurve bei höherem pH und flacht im Pufferbereich ab. Am Halbäquivalenzpunkt sind Säure und korrespondierende Base gleich konzentriert, dort gilt pH = pKs. Der Äquivalenzpunkt liegt im alkalischen Bereich, weil die Acetat-Ionen als Base reagieren. So kann man pKs-Werte experimentell bestimmen.",
+    "sample": "Bei einer Essigsäuretitration liegt der Äquivalenzpunkt bei 10 mL Lauge.",
+    "worked": "Bei 5 mL ist der Halbäquivalenzpunkt erreicht; dort misst man pH 4,8. Das ist der pKs-Wert der Essigsäure.",
+    "exercises": [
+     "Vergleiche die Titrationskurven von Salzsäure und Essigsäure.",
+     "Bestimme pKs aus einer Titrationskurve.",
+     "Warum liegt der Äquivalenzpunkt im alkalischen Bereich?",
+     "Skizziere die Kurve der Titration von Ammoniak mit Salzsäure.",
+     "Wie viele Sprünge zeigt die Titration von Phosphorsäure?"
+    ],
+    "test": [
+     "Wo beginnt die Kurve einer schwachen Säure?",
+     "Was gilt am Halbäquivalenzpunkt?",
+     "Wo liegt der Äquivalenzpunkt bei Essigsäure und Natronlauge?",
+     "Welcher pKs ergibt sich im Beispiel?",
+     "Wie heißt der flache Bereich der Kurve?"
+    ],
+    "steps": [
+     "Bestimme den Äquivalenzpunkt.",
+     "Halbiere das Volumen.",
+     "Lies dort den pH ab.",
+     "Zum Schluss: Setze pH = pKs."
+    ],
+    "answers": [
+     "bei höherem pH",
+     "pH = pKs",
+     "im alkalischen Bereich",
+     "4,8",
+     "Pufferbereich"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Säure-Base-Indikatoren",
+    "theory": "Indikatoren sind selbst schwache Säuren, deren Säure- und Baseform verschieden gefärbt sind: HInd ⇌ H⁺ + Ind⁻. Der Farbumschlag erfolgt im Bereich pH = pKs(Ind) ± 1. Für eine Titration wählt man einen Indikator, dessen Umschlagsbereich im steilen Sprung um den Äquivalenzpunkt liegt, etwa Phenolphthalein für die Titration von Essigsäure mit Natronlauge.",
+    "sample": "Methylorange schlägt bei pH 3,1 bis 4,4 um, Phenolphthalein bei 8,2 bis 10.",
+    "worked": "Für die Titration von Essigsäure mit Natronlauge (Äquivalenzpunkt etwa pH 8,7) eignet sich Phenolphthalein, Methylorange würde zu früh umschlagen.",
+    "exercises": [
+     "Wähle einen Indikator für die Titration von Ammoniak mit Salzsäure.",
+     "Erkläre den Farbumschlag mit dem Gleichgewicht.",
+     "Warum eignet sich Bromthymolblau für starke Säure/starke Base?",
+     "Wie funktioniert ein Universalindikator?",
+     "Bestimme den Umschlagsbereich bei pKs(Ind) = 7,1."
+    ],
+    "test": [
+     "Was sind Indikatoren chemisch?",
+     "In welchem Bereich schlägt ein Indikator um?",
+     "Welcher Indikator passt zur Essigsäuretitration?",
+     "Warum ist Methylorange dafür ungeeignet?",
+     "Wo muss der Umschlagsbereich liegen?"
+    ],
+    "steps": [
+     "Bestimme den pH am Äquivalenzpunkt.",
+     "Suche Indikatoren mit passendem Umschlagsbereich.",
+     "Prüfe die Lage im Sprung.",
+     "Wähle den Indikator."
+    ],
+    "answers": [
+     "schwache Säuren mit farbigen Formen",
+     "pH = pKs(Ind) ± 1",
+     "Phenolphthalein",
+     "es schlägt zu früh um",
+     "im steilen Sprung am Äquivalenzpunkt"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Puffersysteme",
+    "theory": "Ein Puffer ist eine Lösung aus einer schwachen Säure und ihrer korrespondierenden Base in ähnlichen Konzentrationen, etwa Essigsäure/Acetat. Er hält den pH-Wert bei Zugabe kleiner Mengen Säure oder Base nahezu konstant: Zugegebene H₃O⁺-Ionen werden von der Base abgefangen, OH⁻-Ionen von der Säure. Den pH berechnet man mit der Henderson-Hasselbalch-Gleichung pH = pKs + lg (c(A⁻) : c(HA)).",
+    "sample": "Ein Puffer enthält 0,1 mol/L Essigsäure und 0,2 mol/L Natriumacetat.",
+    "worked": "pH = 4,76 + lg 2 = 4,76 + 0,30 = 5,06. Nach Zugabe weniger Tropfen Salzsäure bleibt der pH fast gleich.",
+    "exercises": [
+     "Berechne den pH eines Ammoniak/Ammonium-Puffers 1 : 1.",
+     "Formuliere die Abfangreaktionen im Acetatpuffer.",
+     "Was ist die Pufferkapazität?",
+     "Stelle einen Puffer mit pH 4,5 her.",
+     "Vergleiche die pH-Änderung in Wasser und im Puffer bei Säurezugabe."
+    ],
+    "test": [
+     "Woraus besteht ein Puffer?",
+     "Wie lautet die Henderson-Hasselbalch-Gleichung?",
+     "Was fängt im Acetatpuffer die H₃O⁺-Ionen ab?",
+     "Welchen pH hat der Puffer im Beispiel?",
+     "Wann hat ein Puffer pH = pKs?"
+    ],
+    "steps": [
+     "Wähle das Säure-Base-Paar.",
+     "Bestimme das Konzentrationsverhältnis.",
+     "Setze in Henderson-Hasselbalch ein.",
+     "Prüfe die Abfangreaktionen."
+    ],
+    "answers": [
+     "aus einer schwachen Säure und ihrer korrespondierenden Base",
+     "pH = pKs + lg (c(A⁻) : c(HA))",
+     "die Acetat-Ionen",
+     "5,06",
+     "bei gleichen Konzentrationen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Puffer im Blut und in der Umwelt",
+    "theory": "Das Blut wird durch den Kohlensäure-Hydrogencarbonat-Puffer bei pH 7,4 gehalten. Überschüssiges Kohlenstoffdioxid wird abgeatmet, Hydrogencarbonat über die Niere reguliert. Schon kleine Abweichungen (Azidose, Alkalose) sind lebensgefährlich. In Böden und Gewässern puffern Carbonate saure Einträge ab; die Versauerung der Ozeane durch CO₂ schädigt kalkbildende Organismen.",
+    "sample": "Bei schneller Atmung (Hyperventilation) wird viel CO₂ abgeatmet.",
+    "worked": "Das Gleichgewicht CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ verschiebt sich nach links, der pH des Blutes steigt: eine Alkalose.",
+    "exercises": [
+     "Formuliere die Gleichgewichte des Kohlensäurepuffers.",
+     "Was passiert bei Atemstillstand mit dem Blut-pH?",
+     "Erkläre die Versauerung der Ozeane.",
+     "Warum kalkt man Waldböden?",
+     "Berechne das Verhältnis c(HCO₃⁻) : c(H₂CO₃) bei pH 7,4 mit pKs = 6,1."
+    ],
+    "test": [
+     "Welcher Puffer hält den Blut-pH konstant?",
+     "Welchen pH hat Blut?",
+     "Was passiert bei Hyperventilation?",
+     "Was puffert saure Einträge in Böden?",
+     "Welche Organismen schädigt die Ozeanversauerung?"
+    ],
+    "steps": [
+     "Formuliere das Puffergleichgewicht.",
+     "Bestimme die Störung.",
+     "Wende Le Chatelier an.",
+     "Beschreibe die biologische Folge."
+    ],
+    "answers": [
+     "der Kohlensäure-Hydrogencarbonat-Puffer",
+     "7,4",
+     "der pH steigt, Alkalose",
+     "Carbonate",
+     "kalkbildende Organismen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Redoxgleichungen mit Oxidationszahlen",
+    "theory": "Komplexe Redoxgleichungen stellt man schrittweise auf: Oxidationszahlen bestimmen, Teilgleichungen für Oxidation und Reduktion formulieren, Elektronenzahl angeben, Ladungen mit H₃O⁺ (sauer) oder OH⁻ (alkalisch) ausgleichen, Atombilanz mit Wasser ausgleichen, dann beide Teilgleichungen so multiplizieren, dass die Elektronen sich aufheben.",
+    "sample": "Permanganat oxidiert in saurer Lösung Eisen(II)-Ionen.",
+    "worked": "Reduktion: MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O. Oxidation: Fe²⁺ → Fe³⁺ + e⁻ (mal 5). Gesamt: MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O.",
+    "exercises": [
+     "Stelle die Redoxgleichung für Dichromat mit Ethanol auf.",
+     "Bestimme die Oxidationszahl von Mn in MnO₄⁻.",
+     "Gleiche die Reaktion von Kupfer mit Salpetersäure aus.",
+     "Warum gleicht man in saurer Lösung mit H₃O⁺ aus?",
+     "Formuliere die Reduktion von Permanganat in alkalischer Lösung zu MnO₂."
+    ],
+    "test": [
+     "Was bestimmt man zuerst beim Aufstellen?",
+     "Womit gleicht man Ladungen in saurer Lösung aus?",
+     "Wie viele Elektronen nimmt Permanganat zu Mn²⁺ auf?",
+     "Womit gleicht man die Atombilanz aus?",
+     "Was muss bei der Addition der Teilgleichungen gelten?"
+    ],
+    "steps": [
+     "Bestimme die Oxidationszahlen.",
+     "Formuliere beide Teilgleichungen.",
+     "Gleiche Ladungen und Atome aus.",
+     "Multipliziere und addiere."
+    ],
+    "answers": [
+     "die Oxidationszahlen",
+     "mit H₃O⁺",
+     "fünf",
+     "mit Wasser",
+     "die Elektronen heben sich auf"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Galvanische Zellen und Zellspannung",
+    "theory": "Eine galvanische Zelle besteht aus zwei Halbzellen, verbunden durch einen Stromschlüssel oder ein Diaphragma. An der Anode (Minuspol) findet die Oxidation statt, an der Kathode (Pluspol) die Reduktion. Die Elektronen fließen im äußeren Leiter von der Anode zur Kathode, Ionen wandern durch den Stromschlüssel. Die Zellspannung hängt von den Halbzellen und den Konzentrationen ab.",
+    "sample": "Eine Silber- und eine Kupferhalbzelle werden verbunden.",
+    "worked": "Kupfer ist unedler und wird oxidiert (Anode), Silber-Ionen werden reduziert (Kathode). Die Spannung beträgt etwa 0,46 V.",
+    "exercises": [
+     "Zeichne eine Zink-Silber-Zelle mit allen Beschriftungen.",
+     "Wozu dient der Stromschlüssel?",
+     "Formuliere die Zellreaktion der Kupfer-Silber-Zelle.",
+     "Gib das Zellsymbol nach IUPAC an.",
+     "Wie ändert sich die Spannung, wenn die Zelle Strom liefert?"
+    ],
+    "test": [
+     "Wo findet in der galvanischen Zelle die Oxidation statt?",
+     "Welcher Pol ist die Kathode?",
+     "In welche Richtung fließen die Elektronen?",
+     "Welches Metall ist im Beispiel die Anode?",
+     "Was wandert durch den Stromschlüssel?"
+    ],
+    "steps": [
+     "Bestimme das unedlere Metall.",
+     "Ordne Anode und Kathode zu.",
+     "Formuliere die Teilreaktionen.",
+     "Bestimme die Zellspannung."
+    ],
+    "answers": [
+     "an der Anode",
+     "der Pluspol",
+     "von der Anode zur Kathode",
+     "Kupfer",
+     "Ionen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Standardpotentiale und Spannungsreihe",
+    "theory": "Das Potential einer Halbzelle misst man gegen die Standard-Wasserstoffelektrode, der man 0 V zuordnet. Unter Standardbedingungen (1 mol/L, 25 °C, 1013 hPa) erhält man Standardpotentiale E°. Geordnet ergeben sie die elektrochemische Spannungsreihe. Die Zellspannung ist ΔE = E°(Kathode) − E°(Anode). Ein Redoxpaar mit höherem Potential oxidiert die reduzierte Form eines Paares mit niedrigerem Potential.",
+    "sample": "E°(Zn/Zn²⁺) = −0,76 V, E°(Cu/Cu²⁺) = +0,34 V.",
+    "worked": "ΔE = 0,34 V − (−0,76 V) = 1,10 V. Das ist die Spannung des Daniell-Elements.",
+    "exercises": [
+     "Berechne ΔE für eine Magnesium-Kupfer-Zelle.",
+     "Beschreibe den Aufbau der Standard-Wasserstoffelektrode.",
+     "Kann Iod Bromid-Ionen oxidieren? Begründe mit E°.",
+     "Ordne fünf Redoxpaare in die Spannungsreihe ein.",
+     "Warum lösen sich manche Metalle in Salzsäure, andere nicht?"
+    ],
+    "test": [
+     "Welches Potential hat die Standard-Wasserstoffelektrode?",
+     "Was sind Standardbedingungen?",
+     "Wie berechnet man die Zellspannung?",
+     "Welche Spannung hat das Daniell-Element?",
+     "Welches Paar oxidiert welches?"
+    ],
+    "steps": [
+     "Suche die Standardpotentiale.",
+     "Ordne Kathode (höheres E°) und Anode zu.",
+     "Danach: Berechne ΔE.",
+     "Formuliere die freiwillige Reaktion."
+    ],
+    "answers": [
+     "0 V",
+     "1 mol/L, 25 °C, 1013 hPa",
+     "ΔE = E°(Kathode) − E°(Anode)",
+     "1,10 V",
+     "das höhere oxidiert die reduzierte Form des niedrigeren"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Nichtmetall-Halbzellen und Vorhersagen",
+    "theory": "Auch Nichtmetalle bilden Redoxpaare, etwa Cl₂/Cl⁻ (E° = +1,36 V), Br₂/Br⁻ (+1,07 V), I₂/I⁻ (+0,54 V). Man nutzt inerte Platin- oder Graphitelektroden. Mit der Spannungsreihe sagt man voraus, welche Reaktionen freiwillig ablaufen: Chlor oxidiert Bromid- und Iodid-Ionen, Iod aber kein Bromid. Bei pH-abhängigen Paaren wie MnO₄⁻/Mn²⁺ ändert sich das Potential mit der Säurekonzentration.",
+    "sample": "Chlorwasser wird zu Kaliumiodidlösung gegeben.",
+    "worked": "Die Lösung wird braun: Chlor oxidiert Iodid zu Iod, weil E°(Cl₂/Cl⁻) größer ist als E°(I₂/I⁻).",
+    "exercises": [
+     "Sage voraus, ob Brom Iodid oxidiert.",
+     "Warum braucht eine Chlorhalbzelle eine Platinelektrode?",
+     "Berechne ΔE einer Zink-Chlor-Zelle.",
+     "Warum ist Permanganat in saurer Lösung ein stärkeres Oxidationsmittel?",
+     "Ordne die Halogene nach ihrer Oxidationskraft."
+    ],
+    "test": [
+     "Welche Elektroden nutzt man für Nichtmetallhalbzellen?",
+     "Welches Standardpotential hat Cl₂/Cl⁻?",
+     "Warum wird die Iodidlösung im Beispiel braun?",
+     "Kann Iod Bromid oxidieren?",
+     "Was beeinflusst das Potential von MnO₄⁻/Mn²⁺?"
+    ],
+    "steps": [
+     "Suche beide Redoxpaare.",
+     "Vergleiche ihre Potentiale.",
+     "Entscheide über den freiwilligen Ablauf.",
+     "Formuliere die Reaktion."
+    ],
+    "answers": [
+     "inerte Platin- oder Graphitelektroden",
+     "+1,36 V",
+     "Chlor oxidiert Iodid zu Iod",
+     "nein",
+     "die Säurekonzentration"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Die Nernst-Gleichung",
+    "theory": "Das Potential einer Halbzelle hängt von der Konzentration ab: E = E° + (0,059 V : z) · lg (c(Ox) : c(Red)) bei 25 °C. Für Metallhalbzellen ist c(Red) = 1. Verdünnt man die Ionenlösung, sinkt das Potential. Eine Konzentrationszelle aus zwei gleichen Halbzellen mit verschiedenen Konzentrationen liefert eine Spannung; die verdünntere Halbzelle ist der Minuspol.",
+    "sample": "Eine Kupferhalbzelle enthält c(Cu²⁺) = 0,01 mol/L.",
+    "worked": "E = 0,34 V + (0,059 V : 2) · lg 0,01 = 0,34 V − 0,059 V = 0,28 V.",
+    "exercises": [
+     "Berechne das Potential einer Silberhalbzelle mit 0,001 mol/L Ag⁺.",
+     "Berechne die Spannung einer Kupfer-Konzentrationszelle 1 : 0,001.",
+     "Leite die pH-Abhängigkeit der Wasserstoffelektrode her.",
+     "Wie funktioniert eine pH-Elektrode im Prinzip?",
+     "Warum ist die verdünntere Halbzelle der Minuspol?"
+    ],
+    "test": [
+     "Wie lautet die Nernst-Gleichung bei 25 °C?",
+     "Wie ändert sich das Potential beim Verdünnen?",
+     "Welches Potential hat die Kupferhalbzelle im Beispiel?",
+     "Was ist eine Konzentrationszelle?",
+     "Welche Halbzelle ist in der Konzentrationszelle der Minuspol?"
+    ],
+    "steps": [
+     "Zuerst: Bestimme E° und z.",
+     "Setze die Konzentrationen ein.",
+     "Berechne das Potential.",
+     "Berechne gegebenenfalls ΔE."
+    ],
+    "answers": [
+     "E = E° + (0,059 V : z) · lg (c(Ox) : c(Red))",
+     "es sinkt",
+     "0,28 V",
+     "zwei gleiche Halbzellen mit verschiedener Konzentration",
+     "die verdünntere"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Elektrolyse und Zersetzungsspannung",
+    "theory": "Bei der Elektrolyse erzwingt eine äußere Spannungsquelle eine nicht freiwillige Redoxreaktion. Am Minuspol (Kathode) wird reduziert, am Pluspol (Anode) oxidiert. Die Elektrolyse beginnt erst ab der Zersetzungsspannung, die mindestens der Spannung der entgegengesetzten galvanischen Zelle entspricht. Durch Überspannungen, besonders bei Gasen, liegt sie meist höher.",
+    "sample": "Zinkbromidlösung wird elektrolysiert.",
+    "worked": "Erst ab etwa 1,8 V scheiden sich Zink und Brom ab. Das entspricht etwa der Spannung der galvanischen Zelle Zink/Brom.",
+    "exercises": [
+     "Nimm eine Stromstärke-Spannungs-Kurve auf und bestimme die Zersetzungsspannung.",
+     "Vergleiche Pole bei galvanischer Zelle und Elektrolyse.",
+     "Was ist Überspannung?",
+     "Formuliere die Elektrodenreaktionen bei der Zinkbromidelektrolyse.",
+     "Warum entsteht beim Elektrolysieren eine Gegenspannung?"
+    ],
+    "test": [
+     "Was erzwingt die Elektrolyse?",
+     "Was passiert an der Kathode einer Elektrolyse?",
+     "Was ist die Zersetzungsspannung?",
+     "Ab welcher Spannung beginnt die Zinkbromidelektrolyse etwa?",
+     "Warum liegt die Zersetzungsspannung oft höher als berechnet?"
+    ],
+    "steps": [
+     "Formuliere die möglichen Elektrodenreaktionen.",
+     "Berechne die theoretische Zersetzungsspannung.",
+     "Berücksichtige Überspannungen.",
+     "Bestimme die tatsächlichen Produkte."
+    ],
+    "answers": [
+     "eine nicht freiwillige Redoxreaktion",
+     "Reduktion",
+     "die Mindestspannung für die Elektrolyse",
+     "etwa 1,8 V",
+     "wegen Überspannungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Abscheidungsreihenfolge",
+    "theory": "Enthält eine Lösung mehrere Ionen, wird an der Kathode zuerst das Teilchen mit dem höchsten Potential reduziert, an der Anode das mit dem niedrigsten oxidiert. Wasser konkurriert mit: Aus Natriumchloridlösung entsteht an der Kathode Wasserstoff statt Natrium. An der Anode entsteht wegen der hohen Überspannung von Sauerstoff Chlor, obwohl Wasser rechnerisch leichter oxidierbar wäre.",
+    "sample": "Kupfersulfatlösung wird mit Kupferelektroden elektrolysiert.",
+    "worked": "An der Kathode scheidet sich Kupfer ab, an der Anode löst sich Kupfer auf. So reinigt man Rohkupfer.",
+    "exercises": [
+     "Sage die Produkte der Elektrolyse von Kaliumiodidlösung voraus.",
+     "Warum entsteht aus NaCl-Lösung kein Natrium?",
+     "Erkläre die Kupferraffination.",
+     "Welche Rolle spielt die Überspannung bei der Chloralkali-Elektrolyse?",
+     "Was passiert mit Silber und Gold im Anodenschlamm?"
+    ],
+    "test": [
+     "Welches Teilchen wird an der Kathode zuerst reduziert?",
+     "Was entsteht an der Kathode bei NaCl-Lösung?",
+     "Warum entsteht an der Anode Chlor statt Sauerstoff?",
+     "Wozu dient die Elektrolyse mit Kupferelektroden?",
+     "Welches Teilchen wird an der Anode zuerst oxidiert?"
+    ],
+    "steps": [
+     "Liste alle reduzierbaren Teilchen.",
+     "Liste alle oxidierbaren Teilchen.",
+     "Vergleiche Potentiale und Überspannungen.",
+     "Bestimme die Produkte."
+    ],
+    "answers": [
+     "das mit dem höchsten Potential",
+     "Wasserstoff",
+     "wegen der Überspannung von Sauerstoff",
+     "zur Reinigung von Kupfer",
+     "das mit dem niedrigsten Potential"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Faraday-Gesetze",
+    "theory": "Die abgeschiedene Stoffmenge ist proportional zur geflossenen Ladung Q = I · t. Für die Abscheidung von 1 mol eines Stoffes mit z übertragenen Elektronen pro Teilchen braucht man die Ladung z · F, wobei F = 96485 C/mol die Faraday-Konstante ist. Es gilt n = I · t : (z · F). So berechnet man Abscheidungsmassen und Elektrolysezeiten.",
+    "sample": "Ein Strom von 2 A fließt 30 min durch Kupfersulfatlösung.",
+    "worked": "Q = 2 A · 1800 s = 3600 C. n(Cu) = 3600 : (2 · 96485) mol ≈ 0,0187 mol, also etwa 1,19 g Kupfer.",
+    "exercises": [
+     "Berechne die Masse Silber, die 1 A in 1 h abscheidet.",
+     "Wie lange dauert es, 10 g Aluminium mit 100 A abzuscheiden?",
+     "Bestimme z aus einem Abscheidungsversuch.",
+     "Wie viel Wasserstoffgas entsteht bei 5 A in 10 min?",
+     "Erkläre die Faraday-Konstante."
+    ],
+    "test": [
+     "Wie berechnet man die Ladung?",
+     "Wie groß ist die Faraday-Konstante?",
+     "Wie lautet die Formel für die abgeschiedene Stoffmenge?",
+     "Wie viel Kupfer wird im Beispiel abgeschieden?",
+     "Was bedeutet z?"
+    ],
+    "steps": [
+     "Berechne die Ladung Q = I · t.",
+     "Bestimme z aus der Teilgleichung.",
+     "Berechne n = Q : (z · F).",
+     "Rechne in die Masse um."
+    ],
+    "answers": [
+     "Q = I · t",
+     "96485 C/mol",
+     "n = I · t : (z · F)",
+     "etwa 1,19 g",
+     "die Zahl der übertragenen Elektronen pro Teilchen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Technische Elektrolysen",
+    "theory": "Die Chloralkali-Elektrolyse erzeugt aus Natriumchloridlösung Chlor, Wasserstoff und Natronlauge; heute nutzt man das Membranverfahren. Aluminium gewinnt man durch Schmelzflusselektrolyse von Aluminiumoxid in Kryolith bei etwa 950 °C. Galvanisieren überzieht Gegenstände mit Metallschichten. Die Wasserelektrolyse liefert grünen Wasserstoff, wenn erneuerbarer Strom genutzt wird.",
+    "sample": "Bei der Aluminiumherstellung werden pro Kilogramm etwa 13 bis 15 kWh Strom benötigt.",
+    "worked": "Deshalb spart Aluminiumrecycling etwa 95 % der Energie. Recyceltes Aluminium muss nur eingeschmolzen werden.",
+    "exercises": [
+     "Beschreibe das Membranverfahren der Chloralkali-Elektrolyse.",
+     "Warum löst man Aluminiumoxid in Kryolith?",
+     "Plane das Verkupfern eines Schlüssels.",
+     "Bewerte die Energiebilanz der Aluminiumherstellung.",
+     "Welche Produkte der Chloralkali-Elektrolyse nutzt die Industrie?"
+    ],
+    "test": [
+     "Welche Produkte liefert die Chloralkali-Elektrolyse?",
+     "Wie gewinnt man Aluminium?",
+     "Was ist Galvanisieren?",
+     "Wie viel Energie spart Aluminiumrecycling?",
+     "Welches Verfahren nutzt man heute für die Chloralkali-Elektrolyse?"
+    ],
+    "steps": [
+     "Nenne Edukte und Produkte.",
+     "Formuliere die Elektrodenreaktionen.",
+     "Beschreibe die technische Umsetzung.",
+     "Bewerte Energiebedarf und Umwelt."
+    ],
+    "answers": [
+     "Chlor, Wasserstoff und Natronlauge",
+     "durch Schmelzflusselektrolyse",
+     "das Überziehen mit Metallschichten",
+     "etwa 95 %",
+     "das Membranverfahren"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Korrosion als elektrochemischer Vorgang",
+    "theory": "Korrosion von Eisen ist ein elektrochemischer Vorgang in einem Lokalelement. An einer Stelle wird Eisen oxidiert (Fe → Fe²⁺ + 2 e⁻), an einer anderen wird Sauerstoff reduziert (Sauerstoffkorrosion) oder in saurer Lösung Wasserstoff gebildet (Säurekorrosion). Das Wasser mit gelösten Salzen wirkt als Elektrolyt. Kathodischer Schutz mit Opferanoden oder Fremdstrom verhindert die Oxidation des Eisens.",
+    "sample": "Ein verzinkter Eisenträger wird zerkratzt.",
+    "worked": "Zink ist unedler und wird statt des Eisens oxidiert; das Eisen bleibt Kathode und rostet nicht. Bei verzinntem Eisen wäre es umgekehrt.",
+    "exercises": [
+     "Formuliere die Teilreaktionen der Sauerstoffkorrosion.",
+     "Erkläre den Unterschied zwischen verzinktem und verzinntem Eisen.",
+     "Wie funktioniert kathodischer Korrosionsschutz durch Fremdstrom?",
+     "Zeichne ein Lokalelement aus Eisen und Kupfer mit Elektronenfluss.",
+     "Weise Fe²⁺-Ionen bei einem Korrosionsversuch nach."
+    ],
+    "test": [
+     "Was ist ein Lokalelement?",
+     "Was wird bei der Sauerstoffkorrosion reduziert?",
+     "Warum rostet verzinktes Eisen an Kratzern nicht?",
+     "Was wirkt bei der Korrosion als Elektrolyt?",
+     "Wie heißt der Schutz mit unedlen Metallen?"
+    ],
+    "steps": [
+     "Bestimme die Metalle.",
+     "Ordne Anode und Kathode zu.",
+     "Formuliere die Teilreaktionen.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "eine kurzgeschlossene galvanische Zelle",
+     "Sauerstoff",
+     "Zink wird statt Eisen oxidiert",
+     "Wasser mit gelösten Salzen",
+     "kathodischer Schutz mit Opferanoden"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Primärelemente: Zink-Kohle- und Alkali-Mangan-Batterie",
+    "theory": "Primärelemente sind nicht wiederaufladbare Batterien. In der Alkali-Mangan-Batterie ist Zinkpulver die Anode, Mangandioxid die Kathode, Kalilauge der Elektrolyt; die Spannung beträgt 1,5 V. Die Zink-Kohle-Batterie arbeitet ähnlich mit Ammoniumchlorid als Elektrolyt, liefert aber weniger Energie. Knopfzellen mit Silberoxid oder Lithium liefern konstante Spannungen für Uhren und Geräte.",
+    "sample": "Eine Alkali-Mangan-Batterie wird in einer Fernbedienung genutzt.",
+    "worked": "Zink wird oxidiert, Mangandioxid reduziert. Wenn das Zink verbraucht ist, ist die Batterie leer und muss gesammelt werden.",
+    "exercises": [
+     "Formuliere die Elektrodenreaktionen der Alkali-Mangan-Batterie.",
+     "Vergleiche Zink-Kohle- und Alkali-Mangan-Batterie.",
+     "Warum darf man Primärelemente nicht laden?",
+     "Warum gehören Batterien nicht in den Hausmüll?",
+     "Wofür nutzt man Lithium-Knopfzellen?"
+    ],
+    "test": [
+     "Was sind Primärelemente?",
+     "Welches Material ist in der Alkali-Mangan-Batterie die Anode?",
+     "Welche Spannung liefert sie?",
+     "Welcher Elektrolyt wird verwendet?",
+     "Was ist die Kathode der Alkali-Mangan-Batterie?"
+    ],
+    "steps": [
+     "Nenne Anode, Kathode und Elektrolyt.",
+     "Formuliere die Teilreaktionen.",
+     "Bestimme die Spannung.",
+     "Bewerte Einsatz und Entsorgung."
+    ],
+    "answers": [
+     "nicht wiederaufladbare Batterien",
+     "Zink",
+     "1,5 V",
+     "Kalilauge",
+     "Mangandioxid"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Akkumulatoren: Bleiakku",
+    "theory": "Akkumulatoren sind wiederaufladbar: Beim Laden wird die Entladereaktion durch Elektrolyse umgekehrt. Im Bleiakku besteht die Anode aus Blei, die Kathode aus Bleidioxid, der Elektrolyt aus Schwefelsäure. Beim Entladen entsteht an beiden Elektroden Bleisulfat, und die Säure wird verdünnt; eine Zelle liefert etwa 2 V. Autobatterien enthalten sechs Zellen in Reihe.",
+    "sample": "Die Säuredichte eines Autoakkus wird gemessen und ist niedrig.",
+    "worked": "Beim Entladen wird Schwefelsäure verbraucht und Wasser gebildet. Eine niedrige Säuredichte zeigt einen entladenen Akku an.",
+    "exercises": [
+     "Formuliere die Entladereaktionen des Bleiakkus.",
+     "Was passiert beim Laden?",
+     "Warum misst man den Ladezustand über die Säuredichte?",
+     "Welche Spannung liefert eine Autobatterie?",
+     "Bewerte Blei aus Umweltsicht."
+    ],
+    "test": [
+     "Was unterscheidet Akkus von Primärelementen?",
+     "Was entsteht beim Entladen an beiden Elektroden?",
+     "Welche Spannung liefert eine Bleiakkuzelle?",
+     "Wie viele Zellen hat eine Autobatterie?",
+     "Was zeigt eine niedrige Säuredichte an?"
+    ],
+    "steps": [
+     "Formuliere die Entladereaktion.",
+     "Formuliere die Ladereaktion als Umkehrung.",
+     "Bestimme die Spannung pro Zelle.",
+     "Berechne die Gesamtspannung."
+    ],
+    "answers": [
+     "sie sind wiederaufladbar",
+     "Bleisulfat",
+     "etwa 2 V",
+     "sechs",
+     "einen entladenen Akku"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Lithium-Ionen-Akku",
+    "theory": "Im Lithium-Ionen-Akku wandern Lithium-Ionen beim Entladen von der Graphitanode durch einen organischen Elektrolyten zur Kathode aus einem Metalloxid wie LiCoO₂ und lagern sich dort ein; die Elektronen fließen durch den äußeren Stromkreis. Beim Laden kehrt sich der Vorgang um. Die Zellen liefern etwa 3,6 V und haben eine hohe Energiedichte. Überhitzung kann zu Bränden führen.",
+    "sample": "Ein Smartphone-Akku wird geladen.",
+    "worked": "Lithium-Ionen wandern aus dem Kathodenmaterial zurück in die Graphitschichten. Ein Lademanagement verhindert Überladung und Überhitzung.",
+    "exercises": [
+     "Beschreibe die Vorgänge beim Entladen des Lithium-Ionen-Akkus.",
+     "Warum nutzt man keinen wässrigen Elektrolyten?",
+     "Vergleiche Energiedichten von Blei- und Lithium-Ionen-Akku.",
+     "Welche Rohstoffprobleme gibt es bei Lithium und Cobalt?",
+     "Wie verhindert man Brände von Akkus?"
+    ],
+    "test": [
+     "Woraus besteht die Anode im Lithium-Ionen-Akku?",
+     "Was wandert beim Entladen durch den Elektrolyten?",
+     "Welche Spannung liefert eine Zelle?",
+     "Welchen Vorteil haben Lithium-Ionen-Akkus?",
+     "Welche Gefahr besteht bei Überhitzung?"
+    ],
+    "steps": [
+     "Nenne Anoden- und Kathodenmaterial.",
+     "Beschreibe die Ionenwanderung.",
+     "Beschreibe den Elektronenfluss.",
+     "Bewerte Vor- und Nachteile."
+    ],
+    "answers": [
+     "aus Graphit",
+     "Lithium-Ionen",
+     "etwa 3,6 V",
+     "eine hohe Energiedichte",
+     "Brandgefahr"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Brennstoffzellen",
+    "theory": "In der Brennstoffzelle werden Brennstoff und Oxidationsmittel kontinuierlich zugeführt. In der PEM-Brennstoffzelle wird Wasserstoff an der Anode zu H⁺ oxidiert; die Protonen wandern durch eine Membran zur Kathode, wo Sauerstoff zu Wasser reduziert wird. Die Spannung beträgt theoretisch 1,23 V. Der Wirkungsgrad ist höher als bei Verbrennungsmotoren, Produkt ist nur Wasser.",
+    "sample": "Ein Stapel aus 300 Brennstoffzellen treibt ein Auto an.",
+    "worked": "Jede Zelle liefert unter Last etwa 0,7 V, in Reihe ergeben sich rund 210 V. Wasserstoff kommt aus einem Drucktank.",
+    "exercises": [
+     "Formuliere die Elektrodenreaktionen der PEM-Brennstoffzelle.",
+     "Warum ist die Spannung unter Last kleiner als 1,23 V?",
+     "Vergleiche Brennstoffzelle und Akku.",
+     "Was ist eine Direktmethanol-Brennstoffzelle?",
+     "Bewerte Wasserstoff als Energiespeicher."
+    ],
+    "test": [
+     "Was wird in der Brennstoffzelle kontinuierlich zugeführt?",
+     "Was passiert an der Anode der PEM-Zelle?",
+     "Was wandert durch die Membran?",
+     "Welche theoretische Spannung hat die Zelle?",
+     "Welches Produkt entsteht?"
+    ],
+    "steps": [
+     "Nenne Brennstoff und Oxidationsmittel.",
+     "Formuliere die Teilreaktionen.",
+     "Berechne die Spannung.",
+     "Bewerte den Einsatz."
+    ],
+    "answers": [
+     "Brennstoff und Oxidationsmittel",
+     "Wasserstoff wird oxidiert",
+     "Protonen",
+     "1,23 V",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l25": {
+   "de": {
+    "title": "Energiespeicher der Zukunft",
+    "theory": "Für die Energiewende braucht man Speicher, die Strom aus Wind und Sonne zeitlich verschieben. Neben Lithium-Ionen-Akkus werden Natrium-Ionen-Akkus, Redox-Flow-Batterien mit flüssigen Elektrolyten in Tanks und Power-to-Gas-Verfahren entwickelt, bei denen Wasserstoff oder Methan erzeugt werden. Bewertet werden Energiedichte, Wirkungsgrad, Lebensdauer, Kosten, Sicherheit und Rohstoffverfügbarkeit.",
+    "sample": "Eine Redox-Flow-Batterie speichert Energie in zwei Vanadiumlösungen in großen Tanks.",
+    "worked": "Die Kapazität hängt nur von der Tankgröße ab, die Leistung von der Zellfläche. Das eignet sich für stationäre Großspeicher.",
+    "exercises": [
+     "Vergleiche Lithium- und Natrium-Ionen-Akkus.",
+     "Beschreibe das Prinzip der Redox-Flow-Batterie.",
+     "Was ist Power-to-Gas?",
+     "Erstelle eine Bewertungsmatrix für drei Speichertechniken.",
+     "Warum ist Recycling von Akkus wichtig?"
+    ],
+    "test": [
+     "Wozu braucht man Energiespeicher in der Energiewende?",
+     "Wovon hängt die Kapazität einer Redox-Flow-Batterie ab?",
+     "Was entsteht bei Power-to-Gas?",
+     "Welchen Vorteil haben Natrium-Ionen-Akkus?",
+     "Nenne ein Bewertungskriterium für Speicher."
+    ],
+    "steps": [
+     "Nenne den Speichertyp.",
+     "Beschreibe das chemische Prinzip.",
+     "Bewerte nach Kriterien.",
+     "Ziehe ein begründetes Fazit."
+    ],
+    "answers": [
+     "um Wind- und Solarstrom zeitlich zu verschieben",
+     "von der Tankgröße",
+     "Wasserstoff oder Methan",
+     "Natrium ist häufig und billig",
+     "zum Beispiel der Wirkungsgrad"
+    ]
+   }
+  }
+ }
+}

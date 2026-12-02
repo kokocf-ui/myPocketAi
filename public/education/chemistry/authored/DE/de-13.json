@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "5ba78c5efbf893f48864a206feda56a2842b7282d442c60ed271c566239bc8a2",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-chemie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Chemie gymnasiale Oberstufe (ab 2024/25), Qualifikationsphase Q3/Q4: Aromaten und Mesomerie, Farbstoffe, Naturstoffe (Kohlenhydrate, Aminosäuren, Proteine), Kunststoffe und Makromoleküle, instrumentelle Analytik; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Qualifikationsphase Q3/Q4 (Klasse 13)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Aromaten",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05"
+   ]
+  },
+  {
+   "title": "Farbstoffe",
+   "keys": [
+    "eu-year-de-medium-13-l06",
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08",
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10"
+   ]
+  },
+  {
+   "title": "Naturstoffe",
+   "keys": [
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12",
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15"
+   ]
+  },
+  {
+   "title": "Kunststoffe und Makromoleküle",
+   "keys": [
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18",
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20"
+   ]
+  },
+  {
+   "title": "Instrumentelle Analytik",
+   "keys": [
+    "eu-year-de-medium-13-l21",
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24",
+    "eu-year-de-medium-13-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Benzol und das Mesomeriemodell",
+    "theory": "Benzol C₆H₆ ist ein ringförmiges Molekül aus sechs Kohlenstoffatomen. Kekulé schlug abwechselnde Einfach- und Doppelbindungen vor, doch alle Bindungen sind gleich lang (139 pm) und Benzol entfärbt Bromwasser nicht. Erklärung: Die sechs π-Elektronen sind über den ganzen Ring delokalisiert. Man beschreibt das mit mesomeren Grenzformeln oder einem Kreis im Sechseck.",
+    "sample": "Die Hydrierung von Cyclohexen setzt 120 kJ/mol frei, die von Benzol nur 208 kJ/mol statt erwarteter 360 kJ/mol.",
+    "worked": "Benzol ist um etwa 150 kJ/mol energieärmer als ein hypothetisches Cyclohexatrien. Diese Mesomerieenergie erklärt seine Stabilität.",
+    "exercises": [
+     "Zeichne die beiden Kekulé-Grenzformeln von Benzol.",
+     "Berechne die Mesomerieenergie aus Hydrierungsenthalpien.",
+     "Warum entfärbt Benzol Bromwasser nicht?",
+     "Was bedeutet Delokalisierung?",
+     "Warum ist Benzol gesundheitsschädlich?"
+    ],
+    "test": [
+     "Welche Summenformel hat Benzol?",
+     "Wie lang sind die C–C-Bindungen im Benzol?",
+     "Wie viele π-Elektronen sind delokalisiert?",
+     "Wie groß ist die Mesomerieenergie etwa?",
+     "Wer schlug die Ringformel mit Doppelbindungen vor?"
+    ],
+    "steps": [
+     "Zeichne die Grenzformeln.",
+     "Vergleiche Bindungslängen.",
+     "Vergleiche die Hydrierungsenthalpien.",
+     "Erkläre die Stabilität mit Delokalisierung."
+    ],
+    "answers": [
+     "C₆H₆",
+     "139 pm, alle gleich",
+     "sechs",
+     "etwa 150 kJ/mol",
+     "Kekulé"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Aromatizität und Hückel-Regel",
+    "theory": "Aromatisch ist ein Molekül, wenn es ringförmig, planar und vollständig konjugiert ist und (4n + 2) π-Elektronen enthält (Hückel-Regel), also 2, 6, 10 und so weiter. Benzol (6), Naphthalin (10) und Pyridin sind aromatisch; Cyclobutadien mit 4 π-Elektronen ist es nicht. Aromaten kommen in Arzneimitteln, Farbstoffen, Kunststoffen und Biomolekülen wie DNA-Basen vor.",
+    "sample": "Pyridin ist ein Sechsring mit einem Stickstoffatom.",
+    "worked": "Es ist planar und hat sechs delokalisierte π-Elektronen, das freie Elektronenpaar am Stickstoff gehört nicht dazu. Pyridin ist aromatisch.",
+    "exercises": [
+     "Prüfe Naphthalin auf Aromatizität.",
+     "Warum ist Cyclooctatetraen nicht aromatisch?",
+     "Nenne aromatische Biomoleküle.",
+     "Zeichne Phenol und Toluol.",
+     "Prüfe das Cyclopentadienyl-Anion mit der Hückel-Regel."
+    ],
+    "test": [
+     "Wie lautet die Hückel-Regel?",
+     "Welche Voraussetzungen muss ein aromatischer Ring erfüllen?",
+     "Ist Cyclobutadien aromatisch?",
+     "Wie viele π-Elektronen hat Naphthalin?",
+     "Ist Pyridin aromatisch?"
+    ],
+    "steps": [
+     "Prüfe, ob der Ring planar ist.",
+     "Prüfe die durchgehende Konjugation.",
+     "Zähle die π-Elektronen.",
+     "Wende die Hückel-Regel an."
+    ],
+    "answers": [
+     "(4n + 2) π-Elektronen",
+     "ringförmig, planar, konjugiert",
+     "nein",
+     "zehn",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Elektrophile aromatische Substitution",
+    "theory": "Aromaten reagieren bevorzugt durch Substitution, weil dabei das aromatische System erhalten bleibt. Bei der Bromierung von Benzol polarisiert ein Katalysator wie FeBr₃ das Brommolekül. Das Elektrophil Br⁺ greift den Ring an, es bildet sich ein mesomeriestabilisierter σ-Komplex; durch Abspaltung eines Protons entsteht wieder ein Aromat, Brombenzol. Ähnlich verlaufen Nitrierung und Sulfonierung.",
+    "sample": "Benzol reagiert mit Brom nur in Gegenwart von Eisen(III)-bromid.",
+    "worked": "Ohne Katalysator ist Brom kein ausreichend starkes Elektrophil. FeBr₃ erzeugt Br⁺, das den stabilen Ring angreifen kann.",
+    "exercises": [
+     "Formuliere den Mechanismus der Bromierung von Benzol.",
+     "Warum findet keine Addition statt?",
+     "Formuliere die Bildung des Nitronium-Ions bei der Nitrierung.",
+     "Zeichne die Grenzformeln des σ-Komplexes.",
+     "Vergleiche die Reaktion von Benzol und Cyclohexen mit Brom."
+    ],
+    "test": [
+     "Warum reagieren Aromaten durch Substitution?",
+     "Welche Rolle spielt FeBr₃?",
+     "Welches Zwischenprodukt tritt auf?",
+     "Was entsteht bei der Bromierung von Benzol?",
+     "Welches Elektrophil wirkt bei der Nitrierung?"
+    ],
+    "steps": [
+     "Erzeuge das Elektrophil.",
+     "Formuliere den Angriff auf den Ring.",
+     "Formuliere den σ-Komplex.",
+     "Spalte das Proton ab."
+    ],
+    "answers": [
+     "das aromatische System bleibt erhalten",
+     "es polarisiert das Brommolekül",
+     "ein σ-Komplex",
+     "Brombenzol",
+     "das Nitronium-Ion NO₂⁺"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Zweitsubstitution und Substituenteneffekte",
+    "theory": "Ein bereits vorhandener Substituent beeinflusst Geschwindigkeit und Ort der Zweitsubstitution. Elektronenschiebende Gruppen wie –OH, –NH₂ oder –CH₃ aktivieren den Ring und dirigieren nach ortho und para. Elektronenziehende Gruppen wie –NO₂, –COOH desaktivieren und dirigieren nach meta. Halogene desaktivieren, dirigieren aber nach ortho/para. Grund sind induktive und mesomere Effekte.",
+    "sample": "Phenol reagiert mit Bromwasser schon ohne Katalysator zu 2,4,6-Tribromphenol.",
+    "worked": "Die OH-Gruppe schiebt über ihren +M-Effekt Elektronendichte in den Ring, besonders an ortho- und para-Positionen. Der Ring ist stark aktiviert.",
+    "exercises": [
+     "Sage das Hauptprodukt der Nitrierung von Toluol voraus.",
+     "Erkläre die meta-Dirigierung der Nitrogruppe mit Grenzformeln.",
+     "Warum reagiert Phenol schneller als Benzol?",
+     "Was ist der Unterschied zwischen +I- und +M-Effekt?",
+     "Plane die Synthese von 3-Nitrobrombenzol in sinnvoller Reihenfolge."
+    ],
+    "test": [
+     "Welche Gruppen aktivieren den Ring?",
+     "Wohin dirigieren aktivierende Gruppen?",
+     "Wohin dirigiert die Nitrogruppe?",
+     "Was entsteht aus Phenol und Bromwasser?",
+     "Wie wirken Halogene als Erstsubstituenten?"
+    ],
+    "steps": [
+     "Bestimme den Erstsubstituenten.",
+     "Ordne seinen Effekt zu.",
+     "Bestimme die bevorzugte Position.",
+     "Formuliere das Hauptprodukt."
+    ],
+    "answers": [
+     "elektronenschiebende Gruppen",
+     "nach ortho und para",
+     "nach meta",
+     "2,4,6-Tribromphenol",
+     "desaktivierend, aber ortho/para-dirigierend"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Phenol und Anilin",
+    "theory": "Phenol ist Benzol mit einer OH-Gruppe. Es ist schwach sauer (pKs 10), viel saurer als Alkohole, weil das Phenolat-Anion durch Mesomerie stabilisiert ist. Anilin ist Benzol mit einer NH₂-Gruppe und eine schwache Base, schwächer als Ammoniak, weil das freie Elektronenpaar teilweise im Ring delokalisiert ist. Beide sind Ausgangsstoffe für Kunststoffe, Arzneimittel und Farbstoffe.",
+    "sample": "Phenol löst sich in Natronlauge, Cyclohexanol nicht.",
+    "worked": "Phenol gibt sein Proton an OH⁻ ab, das Phenolat ist mesomeriestabilisiert und löst sich als Salz. Cyclohexanol ist zu schwach sauer.",
+    "exercises": [
+     "Zeichne die Grenzformeln des Phenolat-Ions.",
+     "Vergleiche die Säurestärke von Ethanol, Phenol und Essigsäure.",
+     "Warum ist Anilin eine schwächere Base als Ammoniak?",
+     "Nenne Produkte, die aus Phenol hergestellt werden.",
+     "Wie trennt man Phenol und Anilin durch Extraktion?"
+    ],
+    "test": [
+     "Welchen pKs-Wert hat Phenol etwa?",
+     "Warum ist Phenol saurer als Alkohole?",
+     "Ist Anilin eine Säure oder eine Base?",
+     "Warum löst sich Phenol in Natronlauge?",
+     "Warum ist Anilin eine schwache Base?"
+    ],
+    "steps": [
+     "Zeichne Säure oder Base und konjugiertes Teilchen.",
+     "Prüfe die Mesomeriestabilisierung.",
+     "Vergleiche mit Referenzstoffen.",
+     "Ordne die Stärke ein."
+    ],
+    "answers": [
+     "etwa 10",
+     "das Phenolat ist mesomeriestabilisiert",
+     "eine Base",
+     "es bildet ein lösliches Phenolat",
+     "das Elektronenpaar ist im Ring delokalisiert"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Licht und Farbe",
+    "theory": "Weißes Licht enthält alle Wellenlängen von etwa 400 bis 750 nm. Ein Stoff erscheint farbig, wenn er einen Teil des sichtbaren Lichts absorbiert; wir sehen die Komplementärfarbe. Absorbiert ein Stoff Licht um 450 nm (blau), erscheint er gelb-orange. Ein Absorptionsspektrum zeigt, welche Wellenlängen wie stark absorbiert werden.",
+    "sample": "Eine Lösung absorbiert am stärksten bei 520 nm (grün).",
+    "worked": "Sie erscheint in der Komplementärfarbe Purpur. Am Farbkreis liegt Purpur gegenüber Grün.",
+    "exercises": [
+     "Bestimme die Farbe eines Stoffes mit Absorption bei 600 nm.",
+     "Erkläre den Farbkreis.",
+     "Nimm ein Absorptionsspektrum einer Farbstofflösung auf.",
+     "Warum erscheint Chlorophyll grün?",
+     "Was ist der Unterschied zwischen additiver und subtraktiver Farbmischung?"
+    ],
+    "test": [
+     "Welchen Wellenlängenbereich umfasst sichtbares Licht?",
+     "Wann erscheint ein Stoff farbig?",
+     "Welche Farbe sieht man bei Absorption von Blau?",
+     "Was zeigt ein Absorptionsspektrum?",
+     "Welche Farbe hat die Lösung aus dem Beispiel?"
+    ],
+    "steps": [
+     "Bestimme das Absorptionsmaximum.",
+     "Ordne die absorbierte Farbe zu.",
+     "Suche die Komplementärfarbe.",
+     "Benenne die wahrgenommene Farbe."
+    ],
+    "answers": [
+     "etwa 400 bis 750 nm",
+     "wenn er einen Teil des Lichts absorbiert",
+     "Gelb-Orange",
+     "welche Wellenlängen absorbiert werden",
+     "Purpur"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Farbigkeit und Molekülstruktur",
+    "theory": "Organische Farbstoffe besitzen ausgedehnte konjugierte π-Elektronensysteme (Chromophore). Je länger das konjugierte System, desto kleiner ist der Energieabstand zwischen den Elektronenzuständen und desto langwelliger das absorbierte Licht. Elektronenschiebende (Auxochrome wie –NH₂, –OH) und elektronenziehende Gruppen (Antiauxochrome wie –NO₂) an den Enden verstärken diesen Effekt.",
+    "sample": "β-Carotin besitzt elf konjugierte Doppelbindungen.",
+    "worked": "Es absorbiert blaues Licht bei etwa 450 nm und erscheint orange. Kurze Polyene mit zwei Doppelbindungen sind farblos.",
+    "exercises": [
+     "Erkläre mit dem Elektronengasmodell die Farbe von Polyenen.",
+     "Was sind Chromophore und Auxochrome?",
+     "Warum ist Benzol farblos, β-Carotin aber orange?",
+     "Welche Wirkung hat eine zusätzliche Aminogruppe?",
+     "Berechne die Energie eines Photons bei 450 nm."
+    ],
+    "test": [
+     "Was ist ein Chromophor?",
+     "Wie wirkt eine Verlängerung des konjugierten Systems?",
+     "Was sind Auxochrome?",
+     "Wie viele konjugierte Doppelbindungen hat β-Carotin?",
+     "Welche Farbe hat β-Carotin?"
+    ],
+    "steps": [
+     "Bestimme das konjugierte System.",
+     "Suche Auxochrome und Antiauxochrome.",
+     "Schätze die Absorption ab.",
+     "Zum Schluss: Leite die Farbe ab."
+    ],
+    "answers": [
+     "ein konjugiertes π-System, das Licht absorbiert",
+     "das Absorptionsmaximum wird langwelliger",
+     "elektronenschiebende Gruppen",
+     "elf",
+     "orange"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Azofarbstoffe",
+    "theory": "Azofarbstoffe enthalten die Azogruppe –N=N–, die zwei aromatische Ringe verbindet. Man stellt sie in zwei Schritten her: Diazotierung eines aromatischen Amins mit Natriumnitrit und Salzsäure in der Kälte zum Diazonium-Ion, dann Azokupplung mit einem aktivierten Aromaten wie Phenol oder einem Amin. Viele Azofarbstoffe dienen als Textilfarben und Indikatoren, etwa Methylorange.",
+    "sample": "Anilin wird diazotiert und mit 2-Naphthol gekuppelt.",
+    "worked": "Es entsteht ein orangeroter Niederschlag eines Azofarbstoffs. Das Diazonium-Ion wirkt als Elektrophil.",
+    "exercises": [
+     "Formuliere die Diazotierung von Anilin.",
+     "Warum arbeitet man bei der Diazotierung im Eisbad?",
+     "Formuliere die Azokupplung mit Phenol.",
+     "Erkläre den Farbumschlag von Methylorange strukturell.",
+     "Warum sind manche Azofarbstoffe verboten?"
+    ],
+    "test": [
+     "Welche funktionelle Gruppe kennzeichnet Azofarbstoffe?",
+     "Was entsteht bei der Diazotierung?",
+     "Wie heißt der zweite Schritt der Synthese?",
+     "Welche Rolle spielt das Diazonium-Ion bei der Kupplung?",
+     "Welcher Indikator ist ein Azofarbstoff?"
+    ],
+    "steps": [
+     "Wähle das aromatische Amin.",
+     "Diazotiere in der Kälte.",
+     "Wähle die Kupplungskomponente.",
+     "Formuliere den Farbstoff."
+    ],
+    "answers": [
+     "die Azogruppe –N=N–",
+     "ein Diazonium-Ion",
+     "Azokupplung",
+     "es wirkt als Elektrophil",
+     "Methylorange"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Weitere Farbstoffklassen und Färben",
+    "theory": "Neben Azofarbstoffen gibt es Triphenylmethanfarbstoffe (Phenolphthalein, Kristallviolett), Carbonylfarbstoffe wie Indigo und natürliche Farbstoffe wie Anthocyane. Beim Färben müssen Farbstoff und Faser zusammenpassen: Direktfarbstoffe haften über zwischenmolekulare Kräfte, Reaktivfarbstoffe binden kovalent an Baumwolle, Küpenfarbstoffe wie Indigo werden reduziert gelöst und auf der Faser oxidiert.",
+    "sample": "Jeans werden mit Indigo gefärbt.",
+    "worked": "Das unlösliche Indigo wird zu löslichem Leukoindigo reduziert und auf die Faser gebracht. An der Luft wird es wieder zu blauem Indigo oxidiert.",
+    "exercises": [
+     "Beschreibe die Küpenfärbung mit Indigo.",
+     "Warum ändert Phenolphthalein seine Farbe?",
+     "Vergleiche Direkt- und Reaktivfärbung.",
+     "Warum ändern Anthocyane ihre Farbe mit dem pH?",
+     "Färbe Wolle mit einem Naturfarbstoff."
+    ],
+    "test": [
+     "Zu welcher Klasse gehört Phenolphthalein?",
+     "Wie bindet ein Reaktivfarbstoff an die Faser?",
+     "Wie wird Indigo in Lösung gebracht?",
+     "Was passiert mit Leukoindigo an der Luft?",
+     "Welche natürlichen Farbstoffe ändern ihre Farbe mit dem pH?"
+    ],
+    "steps": [
+     "Bestimme die Farbstoffklasse.",
+     "Bestimme die Faserart.",
+     "Wähle das Färbeverfahren.",
+     "Erkläre die Bindung an die Faser."
+    ],
+    "answers": [
+     "zu den Triphenylmethanfarbstoffen",
+     "kovalent",
+     "durch Reduktion",
+     "es wird zu Indigo oxidiert",
+     "Anthocyane"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Fotometrie und Lambert-Beer-Gesetz",
+    "theory": "Mit einem Fotometer misst man, wie viel Licht einer bestimmten Wellenlänge eine Lösung absorbiert. Die Extinktion E ist proportional zur Konzentration c und zur Schichtdicke d: E = ε · c · d (Lambert-Beer-Gesetz), ε ist der stoffspezifische Extinktionskoeffizient. Mit einer Kalibriergeraden aus Lösungen bekannter Konzentration bestimmt man unbekannte Konzentrationen.",
+    "sample": "Eine Farbstofflösung zeigt E = 0,45; die Kalibriergerade hat die Steigung 0,9 L/mmol.",
+    "worked": "c = 0,45 : 0,9 L/mmol = 0,5 mmol/L. Die Messung erfolgt beim Absorptionsmaximum.",
+    "exercises": [
+     "Erstelle eine Kalibriergerade aus fünf Messwerten.",
+     "Berechne c bei E = 0,3, ε = 15000 L/(mol·cm), d = 1 cm.",
+     "Warum misst man beim Absorptionsmaximum?",
+     "Bestimme den Farbstoffgehalt eines Getränks.",
+     "Wo gilt das Lambert-Beer-Gesetz nicht mehr?"
+    ],
+    "test": [
+     "Was misst ein Fotometer?",
+     "Wie lautet das Lambert-Beer-Gesetz?",
+     "Was ist ε?",
+     "Welche Konzentration ergibt sich im Beispiel?",
+     "Wozu dient eine Kalibriergerade?"
+    ],
+    "steps": [
+     "Wähle die Messwellenlänge.",
+     "Erstelle die Kalibriergerade.",
+     "Miss die Extinktion der Probe.",
+     "Berechne die Konzentration."
+    ],
+    "answers": [
+     "die Lichtabsorption einer Lösung",
+     "E = ε · c · d",
+     "der Extinktionskoeffizient",
+     "0,5 mmol/L",
+     "zur Bestimmung unbekannter Konzentrationen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Monosaccharide",
+    "theory": "Kohlenhydrate haben meist die Formel Cₙ(H₂O)ₙ. Monosaccharide wie Glucose und Fructose sind Einfachzucker. Glucose ist eine Aldohexose, Fructose eine Ketohexose. In Lösung liegen sie überwiegend als Ringe vor (Haworth-Projektion); Glucose bildet α- und β-Form, die sich ineinander umwandeln (Mutarotation). Die Fischer-Projektion zeigt die offene Kette und die D-/L-Konfiguration.",
+    "sample": "Glucose zeigt eine positive Fehling-Probe.",
+    "worked": "In Lösung steht der Ring im Gleichgewicht mit der offenen Kettenform, die eine Aldehydgruppe hat. Diese reduziert die Kupfer(II)-Ionen.",
+    "exercises": [
+     "Zeichne Glucose in der Fischer-Projektion.",
+     "Zeichne α- und β-Glucose in der Haworth-Projektion.",
+     "Was ist Mutarotation?",
+     "Warum ist auch Fructose Fehling-positiv?",
+     "Was bedeutet D-Glucose?"
+    ],
+    "test": [
+     "Welche allgemeine Formel haben Kohlenhydrate?",
+     "Ist Glucose eine Aldose oder Ketose?",
+     "In welcher Form liegt Glucose in Lösung überwiegend vor?",
+     "Wie heißt die Umwandlung von α- und β-Form?",
+     "Warum ist Glucose Fehling-positiv?"
+    ],
+    "steps": [
+     "Zeichne die offene Kettenform.",
+     "Bestimme die funktionelle Gruppe.",
+     "Danach: Bilde den Ring.",
+     "Bestimme α- oder β-Stellung."
+    ],
+    "answers": [
+     "Cₙ(H₂O)ₙ",
+     "eine Aldose",
+     "als Ring",
+     "Mutarotation",
+     "die offene Form hat eine Aldehydgruppe"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Disaccharide und Polysaccharide",
+    "theory": "Zwei Monosaccharide verbinden sich unter Wasserabspaltung über eine glykosidische Bindung zu Disacchariden: Maltose (zwei Glucose, α-1,4), Saccharose (Glucose und Fructose) und Lactose. Polysaccharide sind Makromoleküle: Stärke aus Amylose und Amylopektin dient als Speicher, Cellulose mit β-1,4-Bindungen bildet Pflanzenfasern. Stärke weist man mit Iod-Kaliumiodid nach (blauviolett).",
+    "sample": "Saccharose ist Fehling-negativ, Maltose Fehling-positiv.",
+    "worked": "In Saccharose sind beide reduzierenden Gruppen an der glykosidischen Bindung beteiligt, der Ring kann sich nicht öffnen. Maltose hat ein freies halbacetalisches C-Atom.",
+    "exercises": [
+     "Zeichne Maltose mit der α-1,4-glykosidischen Bindung.",
+     "Warum kann der Mensch Cellulose nicht verdauen?",
+     "Weise Stärke in einer Kartoffel nach.",
+     "Vergleiche Amylose und Amylopektin.",
+     "Erkläre, warum Saccharose nicht reduzierend wirkt."
+    ],
+    "test": [
+     "Wie heißt die Bindung zwischen Monosacchariden?",
+     "Aus welchen Bausteinen besteht Saccharose?",
+     "Welche Bindung liegt in Cellulose vor?",
+     "Womit weist man Stärke nach?",
+     "Welches Disaccharid ist Fehling-negativ?"
+    ],
+    "steps": [
+     "Bestimme die Bausteine.",
+     "Bestimme die Art der glykosidischen Bindung.",
+     "Prüfe auf freie reduzierende Gruppen.",
+     "Leite Eigenschaften ab."
+    ],
+    "answers": [
+     "glykosidische Bindung",
+     "Glucose und Fructose",
+     "β-1,4-glykosidische Bindungen",
+     "mit Iod-Kaliumiodid",
+     "Saccharose"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Aminosäuren",
+    "theory": "Aminosäuren tragen eine Amino- und eine Carboxygruppe am selben C-Atom (α-Aminosäuren). Proteine bestehen aus 20 proteinogenen Aminosäuren, die sich in ihrem Rest unterscheiden. In Wasser liegen sie als Zwitterionen vor; am isoelektrischen Punkt ist die Nettoladung null. In saurer Lösung sind sie positiv, in alkalischer negativ geladen. Bis auf Glycin sind sie chiral; in Proteinen kommen L-Aminosäuren vor.",
+    "sample": "Alanin wird in einer Elektrophorese bei pH 2 untersucht.",
+    "worked": "Bei pH 2 liegt Alanin als Kation vor und wandert zur Kathode. Am isoelektrischen Punkt (pH 6,0) würde es nicht wandern.",
+    "exercises": [
+     "Zeichne Alanin als Zwitterion.",
+     "Formuliere die Ladungszustände von Glycin bei pH 1, 6 und 12.",
+     "Warum ist Glycin nicht chiral?",
+     "Trenne Aminosäuren durch Elektrophorese.",
+     "Was sind essenzielle Aminosäuren?"
+    ],
+    "test": [
+     "Welche funktionellen Gruppen besitzen Aminosäuren?",
+     "Wie viele proteinogene Aminosäuren gibt es?",
+     "Was ist ein Zwitterion?",
+     "Was gilt am isoelektrischen Punkt?",
+     "Welche Aminosäure ist nicht chiral?"
+    ],
+    "steps": [
+     "Zeichne die Aminosäure.",
+     "Bestimme den pH-Wert der Umgebung.",
+     "Bestimme den Ladungszustand.",
+     "Leite das Verhalten im elektrischen Feld ab."
+    ],
+    "answers": [
+     "Amino- und Carboxygruppe",
+     "20",
+     "ein Molekül mit positiver und negativer Ladung",
+     "die Nettoladung ist null",
+     "Glycin"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Peptidbindung und Proteinstruktur",
+    "theory": "Aminosäuren verknüpfen sich unter Wasserabspaltung über Peptidbindungen –CO–NH– zu Peptiden und Proteinen. Die Peptidbindung ist durch Mesomerie planar. Die Primärstruktur ist die Aminosäuresequenz, die Sekundärstruktur entsteht durch Wasserstoffbrücken (α-Helix, β-Faltblatt), die Tertiärstruktur durch Wechselwirkungen der Reste (Disulfidbrücken, Ionenbindungen, Van-der-Waals), die Quartärstruktur durch Zusammenlagerung mehrerer Ketten.",
+    "sample": "Ein Ei wird gekocht und das Eiweiß wird fest und weiß.",
+    "worked": "Die Hitze zerstört Sekundär- und Tertiärstruktur der Proteine: Sie denaturieren. Die Primärstruktur bleibt erhalten.",
+    "exercises": [
+     "Formuliere die Bildung des Dipeptids Gly-Ala.",
+     "Warum ist die Peptidbindung planar?",
+     "Beschreibe die vier Strukturebenen am Beispiel Hämoglobin.",
+     "Weise Proteine mit der Biuretreaktion nach.",
+     "Welche Faktoren denaturieren Proteine?"
+    ],
+    "test": [
+     "Wie heißt die Bindung zwischen Aminosäuren?",
+     "Was ist die Primärstruktur?",
+     "Welche Bindungen stabilisieren die Sekundärstruktur?",
+     "Was passiert beim Kochen eines Eis?",
+     "Was ist die Quartärstruktur?"
+    ],
+    "steps": [
+     "Verknüpfe die Aminosäuren.",
+     "Bestimme die Strukturebene.",
+     "Nenne die stabilisierenden Wechselwirkungen.",
+     "Erkläre die Wirkung von Denaturierung."
+    ],
+    "answers": [
+     "Peptidbindung",
+     "die Aminosäuresequenz",
+     "Wasserstoffbrücken",
+     "die Proteine denaturieren",
+     "die Zusammenlagerung mehrerer Ketten"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Chiralität und optische Aktivität",
+    "theory": "Moleküle mit einem asymmetrischen C-Atom (vier verschiedene Substituenten) sind chiral: Sie verhalten sich zueinander wie Bild und Spiegelbild (Enantiomere). Enantiomere drehen die Ebene linear polarisierten Lichts um den gleichen Betrag in entgegengesetzte Richtungen. In Lebewesen wirken sie oft unterschiedlich, weil Enzyme und Rezeptoren selbst chiral sind; das ist für Arzneimittel wichtig.",
+    "sample": "Milchsäure besitzt ein asymmetrisches C-Atom.",
+    "worked": "Es gibt L- und D-Milchsäure. Im Muskel entsteht L-Milchsäure, ein Gemisch beider Formen dreht das Licht nicht (Racemat).",
+    "exercises": [
+     "Markiere asymmetrische C-Atome in Glucose.",
+     "Zeichne die Enantiomere der Milchsäure in Fischer-Projektion.",
+     "Erkläre, warum ein Racemat optisch inaktiv ist.",
+     "Wie funktioniert ein Polarimeter?",
+     "Warum ist Chiralität bei Arzneimitteln wichtig?"
+    ],
+    "test": [
+     "Wann ist ein C-Atom asymmetrisch?",
+     "Was sind Enantiomere?",
+     "Wie wirken Enantiomere auf polarisiertes Licht?",
+     "Was ist ein Racemat?",
+     "Welche Form der Milchsäure entsteht im Muskel?"
+    ],
+    "steps": [
+     "Suche C-Atome mit vier verschiedenen Substituenten.",
+     "Zeichne die Spiegelbilder.",
+     "Bestimme die Konfiguration.",
+     "Beurteile die optische Aktivität."
+    ],
+    "answers": [
+     "wenn es vier verschiedene Substituenten trägt",
+     "Bild- und Spiegelbildmoleküle",
+     "sie drehen in entgegengesetzte Richtungen",
+     "ein 1:1-Gemisch der Enantiomere",
+     "L-Milchsäure"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Radikalische Polymerisation",
+    "theory": "Viele Kunststoffe entstehen durch radikalische Polymerisation von Monomeren mit C=C-Doppelbindung. Ein Starter (Initiator) wie ein Peroxid zerfällt in Radikale, die an die Doppelbindung addieren. Das neue Radikal addiert an das nächste Monomer (Kettenwachstum), bis zwei Radikale sich verbinden (Kettenabbruch). So entstehen Polyethen, Polypropen, Polystyrol und PVC.",
+    "sample": "Styrol wird mit einem Peroxid erwärmt.",
+    "worked": "Das Peroxid liefert Radikale, die eine Kettenreaktion starten. Es entsteht Polystyrol, das zu Verpackungen oder Styropor verarbeitet wird.",
+    "exercises": [
+     "Formuliere den Mechanismus der Polymerisation von Ethen.",
+     "Zeichne einen Ausschnitt aus PVC.",
+     "Wie beeinflusst die Starterkonzentration die Kettenlänge?",
+     "Wie entsteht Styropor?",
+     "Was unterscheidet LDPE von HDPE?"
+    ],
+    "test": [
+     "Welche Monomere eignen sich für die radikalische Polymerisation?",
+     "Was macht der Starter?",
+     "Wie heißt der Schritt, in dem die Kette wächst?",
+     "Was entsteht aus Styrol?",
+     "Wie endet die Kettenreaktion?"
+    ],
+    "steps": [
+     "Formuliere den Starterzerfall.",
+     "Formuliere den Kettenstart.",
+     "Formuliere das Kettenwachstum.",
+     "Formuliere den Abbruch."
+    ],
+    "answers": [
+     "Monomere mit C=C-Doppelbindung",
+     "er liefert Radikale",
+     "Kettenwachstum",
+     "Polystyrol",
+     "zwei Radikale verbinden sich"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Polykondensation: Polyester und Polyamide",
+    "theory": "Bei der Polykondensation reagieren Monomere mit zwei funktionellen Gruppen unter Abspaltung kleiner Moleküle. Diole und Dicarbonsäuren bilden Polyester wie PET, Diamine und Dicarbonsäuren Polyamide wie Nylon 6,6. Die Ketten werden durch Wasserstoffbrücken zwischen den Amidgruppen zusammengehalten, was Polyamide reißfest macht.",
+    "sample": "Hexandisäuredichlorid in Heptan wird auf Hexan-1,6-diaminlösung geschichtet.",
+    "worked": "An der Grenzfläche entsteht ein Nylonfaden, den man herausziehen kann. Dabei wird Chlorwasserstoff abgespalten.",
+    "exercises": [
+     "Formuliere die Bildung von PET aus Ethandiol und Terephthalsäure.",
+     "Erkläre den Nylonseiltrick.",
+     "Warum sind Polyamide reißfest?",
+     "Was bedeuten die Zahlen in Nylon 6,6?",
+     "Vergleiche Polyester und Polyamide."
+    ],
+    "test": [
+     "Was wird bei der Polykondensation abgespalten?",
+     "Aus welchen Monomeren entsteht ein Polyester?",
+     "Aus welchen Monomeren entsteht ein Polyamid?",
+     "Was entsteht im Grenzflächenversuch?",
+     "Was macht Polyamide reißfest?"
+    ],
+    "steps": [
+     "Bestimme die funktionellen Gruppen der Monomere.",
+     "Verknüpfe sie unter Abspaltung.",
+     "Zeichne die Wiederholungseinheit.",
+     "Erkläre die Eigenschaften."
+    ],
+    "answers": [
+     "kleine Moleküle wie Wasser",
+     "aus Diolen und Dicarbonsäuren",
+     "aus Diaminen und Dicarbonsäuren",
+     "ein Nylonfaden",
+     "Wasserstoffbrücken zwischen Amidgruppen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Struktur und Eigenschaften von Kunststoffen",
+    "theory": "Die Eigenschaften von Kunststoffen hängen von Kettenlänge, Verzweigung, Vernetzung und zwischenmolekularen Kräften ab. Lineare Ketten können sich parallel anordnen und kristalline Bereiche bilden; das erhöht Dichte und Festigkeit. Weichmacher schieben sich zwischen die Ketten und machen Kunststoffe biegsam. Die Glastemperatur gibt an, ab wann amorphe Bereiche weich werden.",
+    "sample": "HDPE ist steifer als LDPE.",
+    "worked": "HDPE besteht aus kaum verzweigten Ketten, die dicht gepackt sind. LDPE ist stark verzweigt und deshalb weicher und weniger dicht.",
+    "exercises": [
+     "Erkläre die Wirkung von Weichmachern in PVC.",
+     "Was ist die Glastemperatur?",
+     "Vergleiche amorphe und teilkristalline Kunststoffe.",
+     "Warum werden manche Weichmacher kritisch bewertet?",
+     "Ordne Kunststoffe nach Vernetzungsgrad."
+    ],
+    "test": [
+     "Wovon hängen die Eigenschaften von Kunststoffen ab?",
+     "Warum ist HDPE steifer als LDPE?",
+     "Wie wirken Weichmacher?",
+     "Was gibt die Glastemperatur an?",
+     "Was bewirken kristalline Bereiche?"
+    ],
+    "steps": [
+     "Beschreibe Kettenbau und Verzweigung.",
+     "Bestimme die zwischenmolekularen Kräfte.",
+     "Prüfe Vernetzung und Zusätze.",
+     "Leite die Eigenschaften ab."
+    ],
+    "answers": [
+     "von Kettenbau, Vernetzung und zwischenmolekularen Kräften",
+     "seine Ketten sind kaum verzweigt",
+     "sie schieben sich zwischen die Ketten",
+     "ab wann amorphe Bereiche weich werden",
+     "höhere Dichte und Festigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Biologisch abbaubare und biobasierte Kunststoffe",
+    "theory": "Biobasierte Kunststoffe werden aus nachwachsenden Rohstoffen hergestellt, etwa Polymilchsäure (PLA) aus Maisstärke. Biologisch abbaubar sind Kunststoffe, die Mikroorganismen zu CO₂ und Wasser zersetzen können; das hängt von der Struktur ab, nicht von der Rohstoffquelle. PLA ist ein Polyester, dessen Esterbindungen hydrolysiert werden können, aber oft nur in Industriekompostanlagen.",
+    "sample": "Ein PLA-Becher wird in den Gartenkompost gelegt.",
+    "worked": "Nach Monaten ist er kaum zerfallen. PLA braucht die höheren Temperaturen der Industriekompostierung.",
+    "exercises": [
+     "Formuliere die Bildung von PLA aus Milchsäure.",
+     "Unterscheide biobasiert und biologisch abbaubar.",
+     "Bewerte PLA-Verpackungen.",
+     "Warum ist Bio-PE nicht abbaubar?",
+     "Wie wird ein Kunststoff durch Hydrolyse abgebaut?"
+    ],
+    "test": [
+     "Woraus wird PLA hergestellt?",
+     "Was bedeutet biologisch abbaubar?",
+     "Wovon hängt die Abbaubarkeit ab?",
+     "Warum zerfällt der PLA-Becher im Gartenkompost kaum?",
+     "Welche Bindungen in PLA können hydrolysiert werden?"
+    ],
+    "steps": [
+     "Bestimme den Rohstoff.",
+     "Bestimme die Bindungen im Polymer.",
+     "Prüfe die Abbaubedingungen.",
+     "Bewerte die Umweltbilanz."
+    ],
+    "answers": [
+     "aus Maisstärke",
+     "Mikroorganismen zersetzen ihn zu CO₂ und Wasser",
+     "von der Struktur",
+     "er braucht höhere Temperaturen",
+     "die Esterbindungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Kunststoffrecycling",
+    "theory": "Werkstoffliches Recycling schmilzt sortenreine Thermoplaste ein; Verunreinigungen und Kettenabbau verschlechtern die Qualität. Beim rohstofflichen Recycling werden Polymere durch Pyrolyse oder Solvolyse in Monomere oder Öle zerlegt; PET kann durch Glykolyse in seine Bausteine gespalten werden. Energetische Verwertung gewinnt Wärme, setzt aber CO₂ frei. Sortierung erfolgt mit Nahinfrarotspektroskopie.",
+    "sample": "Gemischte Kunststoffabfälle laufen über ein Förderband mit NIR-Sensoren.",
+    "worked": "Jeder Kunststoff hat ein typisches Infrarotspektrum. Druckluftdüsen blasen die erkannten Teile in die richtigen Behälter.",
+    "exercises": [
+     "Vergleiche werkstoffliches und rohstoffliches Recycling.",
+     "Formuliere die Glykolyse von PET.",
+     "Wie funktioniert die NIR-Sortierung?",
+     "Warum lassen sich Duroplaste nicht einschmelzen?",
+     "Bewerte die energetische Verwertung."
+    ],
+    "test": [
+     "Was passiert beim werkstofflichen Recycling?",
+     "Was passiert beim rohstofflichen Recycling?",
+     "Womit werden Kunststoffe sortiert?",
+     "Wie kann PET in Bausteine gespalten werden?",
+     "Was ist ein Nachteil der energetischen Verwertung?"
+    ],
+    "steps": [
+     "Bestimme die Kunststoffart.",
+     "Prüfe Sortenreinheit.",
+     "Wähle das Recyclingverfahren.",
+     "Bewerte Qualität und Umwelt."
+    ],
+    "answers": [
+     "sortenreine Thermoplaste werden eingeschmolzen",
+     "Polymere werden in Monomere oder Öle zerlegt",
+     "mit Nahinfrarotspektroskopie",
+     "durch Glykolyse",
+     "sie setzt CO₂ frei"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Chromatografische Verfahren",
+    "theory": "Bei der Chromatografie verteilen sich Stoffe unterschiedlich zwischen einer stationären und einer mobilen Phase und wandern deshalb verschieden schnell. In der Dünnschichtchromatografie bestimmt man den Rf-Wert = Laufstrecke des Stoffes : Laufstrecke des Laufmittels. Die Gaschromatografie trennt flüchtige Stoffe in einer Säule und identifiziert sie über die Retentionszeit.",
+    "sample": "Ein Farbstoff wandert 3,6 cm, das Laufmittel 6,0 cm.",
+    "worked": "Rf = 3,6 : 6,0 = 0,6. Durch Vergleich mit Referenzsubstanzen auf derselben Platte kann man den Stoff identifizieren.",
+    "exercises": [
+     "Berechne Rf-Werte aus einem Chromatogramm.",
+     "Erkläre die Trennung mit Polarität von Phasen und Stoffen.",
+     "Beschreibe den Aufbau eines Gaschromatografen.",
+     "Wie identifiziert man Stoffe im Gaschromatogramm?",
+     "Wo wird Chromatografie in der Dopinganalytik genutzt?"
+    ],
+    "test": [
+     "Worauf beruht die chromatografische Trennung?",
+     "Wie berechnet man den Rf-Wert?",
+     "Welchen Rf-Wert hat der Farbstoff im Beispiel?",
+     "Welche Stoffe trennt die Gaschromatografie?",
+     "Woran erkennt man Stoffe im Gaschromatogramm?"
+    ],
+    "steps": [
+     "Wähle stationäre und mobile Phase.",
+     "Trage die Probe und Referenzen auf.",
+     "Entwickle das Chromatogramm.",
+     "Berechne Rf-Werte und vergleiche."
+    ],
+    "answers": [
+     "auf unterschiedlicher Verteilung zwischen zwei Phasen",
+     "Laufstrecke Stoff : Laufstrecke Laufmittel",
+     "0,6",
+     "flüchtige Stoffe",
+     "an der Retentionszeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Infrarotspektroskopie",
+    "theory": "Infrarotstrahlung regt Schwingungen von Bindungen an. Jede Bindungsart absorbiert bei typischen Wellenzahlen: O–H breit um 3300 cm⁻¹, C–H um 2900 cm⁻¹, C=O stark um 1700 cm⁻¹. Ein IR-Spektrum zeigt daher, welche funktionellen Gruppen ein Molekül enthält. Der Fingerprint-Bereich unter 1500 cm⁻¹ ist für jeden Stoff charakteristisch.",
+    "sample": "Ein Spektrum zeigt eine starke Bande bei 1715 cm⁻¹, aber keine bei 3300 cm⁻¹.",
+    "worked": "Die Probe enthält eine Carbonylgruppe, aber keine OH-Gruppe. Es könnte ein Keton wie Propanon sein, keine Carbonsäure.",
+    "exercises": [
+     "Ordne die Banden im IR-Spektrum von Ethanol zu.",
+     "Unterscheide Propanal und Propan-1-ol mit IR.",
+     "Warum ist die O–H-Bande breit?",
+     "Was ist der Fingerprint-Bereich?",
+     "Woran erkennt man eine Carbonsäure im IR-Spektrum?"
+    ],
+    "test": [
+     "Was regt Infrarotstrahlung an?",
+     "Wo absorbiert eine C=O-Gruppe?",
+     "Wo liegt die O–H-Bande?",
+     "Was zeigt das Spektrum im Beispiel?",
+     "Wozu dient der Fingerprint-Bereich?"
+    ],
+    "steps": [
+     "Suche die stärksten Banden.",
+     "Ordne sie Bindungen zu.",
+     "Schließe auf funktionelle Gruppen.",
+     "Vergleiche mit Referenzspektren."
+    ],
+    "answers": [
+     "Schwingungen von Bindungen",
+     "um 1700 cm⁻¹",
+     "um 3300 cm⁻¹",
+     "eine Carbonylgruppe ohne OH-Gruppe",
+     "zur Identifizierung des Stoffes"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Massenspektrometrie",
+    "theory": "Im Massenspektrometer werden Moleküle ionisiert, oft zerbrechen sie in Fragmente. Die Ionen werden nach ihrem Masse-Ladungs-Verhältnis m/z getrennt. Der Molekülionenpeak liefert die molare Masse, das Fragmentmuster Hinweise auf die Struktur. Isotopenmuster verraten Elemente: Chlor zeigt zwei Peaks im Abstand von 2 im Verhältnis 3 : 1, Brom 1 : 1.",
+    "sample": "Ein Spektrum zeigt Peaks bei m/z = 78 und 80 im Verhältnis 3 : 1.",
+    "worked": "Das deutet auf ein Chloratom hin (³⁵Cl und ³⁷Cl). Mögliche Verbindung: 2-Chlorpropan mit M = 78 g/mol.",
+    "exercises": [
+     "Deute das Massenspektrum von Ethanol.",
+     "Woran erkennt man Brom im Massenspektrum?",
+     "Was ist der Basispeak?",
+     "Wie kombiniert man GC und MS?",
+     "Berechne m/z für das Molekülion von Propanon."
+    ],
+    "test": [
+     "Wonach trennt ein Massenspektrometer Ionen?",
+     "Was liefert der Molekülionenpeak?",
+     "Welches Isotopenmuster zeigt Chlor?",
+     "Welches Element vermutet man im Beispiel?",
+     "Was liefert das Fragmentmuster?"
+    ],
+    "steps": [
+     "Suche den Molekülionenpeak.",
+     "Prüfe Isotopenmuster.",
+     "Deute wichtige Fragmente.",
+     "Schlage eine Struktur vor."
+    ],
+    "answers": [
+     "nach m/z",
+     "die molare Masse",
+     "zwei Peaks im Verhältnis 3 : 1",
+     "Chlor",
+     "Hinweise auf die Struktur"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "NMR-Spektroskopie",
+    "theory": "In der Kernresonanzspektroskopie (¹H-NMR) liefern Wasserstoffkerne in einem starken Magnetfeld Signale. Die chemische Verschiebung δ zeigt die chemische Umgebung: Elektronenziehende Nachbarn verschieben zu höheren Werten. Die Fläche eines Signals ist proportional zur Zahl der H-Atome. Die Aufspaltung nach der (n + 1)-Regel verrät die Zahl benachbarter H-Atome.",
+    "sample": "Ethanol zeigt drei Signale mit dem Flächenverhältnis 3 : 2 : 1.",
+    "worked": "Sie gehören zu CH₃ (Triplett), CH₂ (Quartett) und OH. So lässt sich die Struktur eindeutig bestätigen.",
+    "exercises": [
+     "Sage das ¹H-NMR-Spektrum von Propanon voraus.",
+     "Erkläre die (n + 1)-Regel am Beispiel Ethanol.",
+     "Was bedeutet chemische Verschiebung?",
+     "Unterscheide Propan-1-ol und Propan-2-ol mit NMR.",
+     "Wofür nutzt die Medizin die Kernresonanz?"
+    ],
+    "test": [
+     "Welche Kerne liefern im ¹H-NMR Signale?",
+     "Was zeigt die chemische Verschiebung?",
+     "Was gibt die Signalfläche an?",
+     "Wie spaltet ein Signal mit drei Nachbar-H auf?",
+     "Wie viele Signale zeigt Ethanol?"
+    ],
+    "steps": [
+     "Bestimme die Zahl verschiedener H-Umgebungen.",
+     "Ordne chemische Verschiebungen zu.",
+     "Werte Flächen und Aufspaltung aus.",
+     "Bestätige die Struktur."
+    ],
+    "answers": [
+     "Wasserstoffkerne",
+     "die chemische Umgebung",
+     "die Zahl der H-Atome",
+     "in ein Quartett",
+     "drei"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l25": {
+   "de": {
+    "title": "Strukturaufklärung und Abiturvorbereitung",
+    "theory": "In der Strukturaufklärung kombiniert man Verfahren: Elementaranalyse liefert die Verhältnisformel, Massenspektrometrie die molare Masse und damit die Summenformel, IR-Spektroskopie die funktionellen Gruppen, NMR das Kohlenstoffgerüst; Nachweisreaktionen bestätigen. Für das Abitur übt man, Basiskonzepte (Struktur-Eigenschaft, chemisches Gleichgewicht, Donator-Akzeptor, Energie) auf neue Stoffe zu übertragen.",
+    "sample": "Ein Stoff enthält 54,5 % C, 9,1 % H, 36,4 % O; M = 88 g/mol; IR: Bande bei 1740 cm⁻¹, kein O–H.",
+    "worked": "Verhältnisformel C₂H₄O, Summenformel C₄H₈O₂. Mit der Esterbande folgt zum Beispiel Ethylacetat; die NMR-Daten entscheiden zwischen den Isomeren.",
+    "exercises": [
+     "Bestimme die Summenformel aus Massenanteilen und molarer Masse.",
+     "Kombiniere IR- und NMR-Daten zu einer Struktur.",
+     "Ordne Aufgaben den vier Basiskonzepten zu.",
+     "Erstelle eine Übersicht aller Nachweisreaktionen.",
+     "Bearbeite eine Abituraufgabe unter Zeitvorgabe."
+    ],
+    "test": [
+     "Was liefert die Elementaranalyse?",
+     "Was liefert die Massenspektrometrie?",
+     "Welche Summenformel ergibt sich im Beispiel?",
+     "Welche Information liefert die IR-Bande bei 1740 cm⁻¹?",
+     "Nenne ein Basiskonzept der Chemie."
+    ],
+    "steps": [
+     "Bestimme die Verhältnisformel.",
+     "Bestimme die Summenformel über M.",
+     "Identifiziere funktionelle Gruppen.",
+     "Lege mit NMR die Struktur fest."
+    ],
+    "answers": [
+     "die Verhältnisformel",
+     "die molare Masse",
+     "C₄H₈O₂",
+     "eine Estergruppe",
+     "zum Beispiel chemisches Gleichgewicht"
+    ]
+   }
+  }
+ }
+}

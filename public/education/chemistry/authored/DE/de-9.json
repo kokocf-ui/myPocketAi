@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "9",
+ "version": "857372fcb5fc39ad5403ec31f369644bfd0222fbf59840c2c0c17285db9ddbe7",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_chemie_gymnasium-1.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Chemie Gymnasium Sekundarstufe I, Jahrgangsstufe 9: Atombau und Periodensystem, Elementfamilien, Ionenbindung und Salze, Metallbindung, Elektronenpaarbindung, Molekülgestalt und zwischenmolekulare Kräfte, Stoffmenge; Basiskonzepte Struktur-Eigenschaft und Stoff-Teilchen; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Klasse 9",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Atombau und Periodensystem",
+   "keys": [
+    "eu-year-de-lower-9-l01",
+    "eu-year-de-lower-9-l02",
+    "eu-year-de-lower-9-l03",
+    "eu-year-de-lower-9-l04",
+    "eu-year-de-lower-9-l05"
+   ]
+  },
+  {
+   "title": "Ionen und Salze",
+   "keys": [
+    "eu-year-de-lower-9-l06",
+    "eu-year-de-lower-9-l07",
+    "eu-year-de-lower-9-l08",
+    "eu-year-de-lower-9-l09",
+    "eu-year-de-lower-9-l10"
+   ]
+  },
+  {
+   "title": "Die Elektronenpaarbindung",
+   "keys": [
+    "eu-year-de-lower-9-l11",
+    "eu-year-de-lower-9-l12",
+    "eu-year-de-lower-9-l13",
+    "eu-year-de-lower-9-l14",
+    "eu-year-de-lower-9-l15"
+   ]
+  },
+  {
+   "title": "Formeln und Reaktionsgleichungen",
+   "keys": [
+    "eu-year-de-lower-9-l16",
+    "eu-year-de-lower-9-l17",
+    "eu-year-de-lower-9-l18",
+    "eu-year-de-lower-9-l19",
+    "eu-year-de-lower-9-l20"
+   ]
+  },
+  {
+   "title": "Elektronenübertragung",
+   "keys": [
+    "eu-year-de-lower-9-l21",
+    "eu-year-de-lower-9-l22",
+    "eu-year-de-lower-9-l23",
+    "eu-year-de-lower-9-l24",
+    "eu-year-de-lower-9-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-9-l01": {
+   "de": {
+    "title": "Elementarteilchen und Kern-Hülle-Modell",
+    "theory": "Rutherford schoss Alphateilchen auf eine dünne Goldfolie. Fast alle flogen hindurch, wenige wurden stark abgelenkt. Daraus folgerte er: Atome bestehen aus einem winzigen, positiv geladenen Kern und einer fast leeren Hülle, in der sich Elektronen bewegen. Der Kern enthält Protonen (positiv) und Neutronen (ungeladen). Ein Atom ist nach außen neutral, weil es gleich viele Protonen und Elektronen hat.",
+    "sample": "Ein Kohlenstoffatom hat 6 Protonen, 6 Neutronen und 6 Elektronen.",
+    "worked": "Die Ordnungszahl 6 gibt die Protonenzahl an. Die Massenzahl 12 ist die Summe aus Protonen und Neutronen.",
+    "exercises": [
+     "Beschreibe den Streuversuch von Rutherford und seine Deutung.",
+     "Gib Protonen-, Neutronen- und Elektronenzahl von Natrium-23 an.",
+     "Warum ist ein Atom elektrisch neutral?",
+     "Was sind Isotope? Nenne ein Beispiel.",
+     "Vergleiche die Größe von Atomkern und Atomhülle."
+    ],
+    "test": [
+     "Welche Ladung hat der Atomkern?",
+     "Welche Teilchen befinden sich im Kern?",
+     "Was gibt die Ordnungszahl an?",
+     "Wie berechnet man die Massenzahl?",
+     "Warum flogen die meisten Alphateilchen durch die Goldfolie?"
+    ],
+    "steps": [
+     "Lies die Ordnungszahl ab.",
+     "Setze Protonenzahl gleich Elektronenzahl.",
+     "Berechne die Neutronen aus der Massenzahl.",
+     "Notiere das Ergebnis übersichtlich."
+    ],
+    "answers": [
+     "positiv",
+     "Protonen und Neutronen",
+     "die Zahl der Protonen",
+     "Protonen plus Neutronen",
+     "das Atom ist fast leer"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l02": {
+   "de": {
+    "title": "Das Schalenmodell",
+    "theory": "Die Elektronen der Atomhülle befinden sich auf Energiestufen, die man als Schalen darstellt. Die erste Schale fasst höchstens 2 Elektronen, die zweite 8, die dritte im vereinfachten Modell zunächst 8. Die Elektronen der äußersten Schale heißen Valenzelektronen; sie bestimmen das chemische Verhalten. Im Elektronenschreibweise nach Lewis zeichnet man sie als Punkte um das Elementsymbol.",
+    "sample": "Natrium hat 11 Elektronen.",
+    "worked": "Sie verteilen sich als 2, 8 und 1. Natrium hat also ein Valenzelektron auf der dritten Schale.",
+    "exercises": [
+     "Zeichne das Schalenmodell von Magnesium.",
+     "Wie viele Valenzelektronen hat Chlor?",
+     "Schreibe die Lewis-Formel von Stickstoff.",
+     "Wie viele Schalen hat ein Kaliumatom?",
+     "Ordne Elementen mit 1, 2 und 7 Valenzelektronen Beispiele zu."
+    ],
+    "test": [
+     "Wie viele Elektronen fasst die erste Schale?",
+     "Wie viele Elektronen fasst die zweite Schale?",
+     "Was sind Valenzelektronen?",
+     "Wie verteilen sich die Elektronen von Natrium?",
+     "Wie stellt man Valenzelektronen in der Lewis-Schreibweise dar?"
+    ],
+    "steps": [
+     "Bestimme die Elektronenzahl.",
+     "Fülle die Schalen von innen nach außen.",
+     "Zähle die Valenzelektronen.",
+     "Zeichne die Lewis-Schreibweise."
+    ],
+    "answers": [
+     "2",
+     "8",
+     "die Elektronen der äußersten Schale",
+     "2, 8, 1",
+     "als Punkte um das Symbol"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l03": {
+   "de": {
+    "title": "Das Periodensystem der Elemente",
+    "theory": "Mendelejew und Meyer ordneten die Elemente nach steigender Atommasse und ähnlichen Eigenschaften. Heute ordnet man nach der Ordnungszahl. Die Perioden (Zeilen) entsprechen der Zahl der besetzten Schalen, die Hauptgruppen (Spalten) der Zahl der Valenzelektronen. Elemente einer Hauptgruppe haben ähnliche Eigenschaften. Links stehen Metalle, rechts Nichtmetalle, dazwischen Halbmetalle.",
+    "sample": "Schwefel steht in der 3. Periode und der VI. Hauptgruppe.",
+    "worked": "Ein Schwefelatom hat also drei besetzte Schalen und sechs Valenzelektronen. Es ähnelt Sauerstoff, der darüber steht.",
+    "exercises": [
+     "Bestimme Periode und Hauptgruppe von Calcium.",
+     "Welches Element hat 3 Schalen und 5 Valenzelektronen?",
+     "Warum stehen Lithium und Natrium in derselben Gruppe?",
+     "Wo stehen Metalle und Nichtmetalle im Periodensystem?",
+     "Wie ordnete Mendelejew die Elemente?"
+    ],
+    "test": [
+     "Wonach ordnet man die Elemente heute?",
+     "Was gibt die Periodennummer an?",
+     "Was gibt die Hauptgruppennummer an?",
+     "Wie viele Valenzelektronen hat Schwefel?",
+     "Wo stehen die Nichtmetalle?"
+    ],
+    "steps": [
+     "Suche das Element im Periodensystem.",
+     "Lies Periode und Gruppe ab.",
+     "Leite Schalenzahl und Valenzelektronen ab.",
+     "Folgere ähnliche Elemente."
+    ],
+    "answers": [
+     "nach der Ordnungszahl",
+     "die Zahl der besetzten Schalen",
+     "die Zahl der Valenzelektronen",
+     "sechs",
+     "rechts"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l04": {
+   "de": {
+    "title": "Alkalimetalle",
+    "theory": "Die I. Hauptgruppe bilden die Alkalimetalle Lithium, Natrium, Kalium, Rubidium und Cäsium. Sie sind weich, haben eine geringe Dichte und reagieren heftig mit Wasser zu Wasserstoff und einer Lauge (Alkalimetallhydroxid). Ihre Reaktivität nimmt von oben nach unten zu, weil das eine Valenzelektron immer weiter vom Kern entfernt ist. Man bewahrt sie unter Paraffinöl auf.",
+    "sample": "Ein kleines Stück Natrium wird auf Wasser mit Phenolphthalein gegeben.",
+    "worked": "Es schmilzt zur Kugel, flitzt umher, und das Wasser färbt sich pink. Es entstehen Wasserstoff und Natronlauge.",
+    "exercises": [
+     "Vergleiche die Reaktion von Lithium, Natrium und Kalium mit Wasser.",
+     "Warum bewahrt man Alkalimetalle unter Öl auf?",
+     "Schreibe die Wortgleichung für Natrium und Wasser.",
+     "Welche Flammenfarben zeigen Lithium, Natrium und Kalium?",
+     "Warum nimmt die Reaktivität nach unten zu?"
+    ],
+    "test": [
+     "Wie viele Valenzelektronen haben Alkalimetalle?",
+     "Was entsteht bei der Reaktion mit Wasser?",
+     "Wie ändert sich die Reaktivität in der Gruppe?",
+     "Warum färbt sich Phenolphthalein pink?",
+     "Welches Alkalimetall ist am leichtesten?"
+    ],
+    "steps": [
+     "Bestimme die Stellung im Periodensystem.",
+     "Nenne gemeinsame Eigenschaften.",
+     "Formuliere die Reaktion mit Wasser.",
+     "Vergleiche die Reaktivität."
+    ],
+    "answers": [
+     "eines",
+     "Wasserstoff und eine Lauge",
+     "sie nimmt nach unten zu",
+     "es entsteht eine Lauge",
+     "Lithium"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l05": {
+   "de": {
+    "title": "Halogene und Edelgase",
+    "theory": "Die VII. Hauptgruppe bilden die Halogene Fluor, Chlor, Brom und Iod. Sie haben sieben Valenzelektronen, sind giftig und sehr reaktiv; mit Metallen bilden sie Salze, daher der Name Salzbildner. Ihre Reaktivität nimmt nach unten ab. Die VIII. Hauptgruppe sind die Edelgase Helium, Neon, Argon. Sie haben eine voll besetzte Außenschale (Edelgaskonfiguration) und reagieren fast nicht.",
+    "sample": "Natrium reagiert mit Chlorgas unter grellem Licht.",
+    "worked": "Es entsteht weißes Natriumchlorid, also Kochsalz. Aus zwei giftigen Stoffen wird ein Stoff, den wir essen.",
+    "exercises": [
+     "Vergleiche die Aggregatzustände der Halogene bei Raumtemperatur.",
+     "Warum sind Edelgase reaktionsträge?",
+     "Wofür nutzt man Helium und Argon?",
+     "Weise Chlorid-Ionen mit Silbernitrat nach.",
+     "Warum heißen Halogene Salzbildner?"
+    ],
+    "test": [
+     "Wie viele Valenzelektronen haben Halogene?",
+     "Was entsteht aus Natrium und Chlor?",
+     "Was ist die Edelgaskonfiguration?",
+     "Wie ändert sich die Reaktivität der Halogene nach unten?",
+     "Nenne ein Edelgas."
+    ],
+    "steps": [
+     "Bestimme die Gruppe.",
+     "Zähle die Valenzelektronen.",
+     "Leite die Reaktivität ab.",
+     "Nenne Verbindungen oder Anwendungen."
+    ],
+    "answers": [
+     "sieben",
+     "Natriumchlorid",
+     "eine voll besetzte Außenschale",
+     "sie nimmt ab",
+     "zum Beispiel Neon"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l06": {
+   "de": {
+    "title": "Ionenbildung",
+    "theory": "Atome erreichen eine stabile Edelgaskonfiguration, indem sie Elektronen abgeben oder aufnehmen. Metallatome geben Valenzelektronen ab und werden zu positiv geladenen Kationen, zum Beispiel Na⁺ oder Mg²⁺. Nichtmetallatome nehmen Elektronen auf und werden zu negativ geladenen Anionen, zum Beispiel Cl⁻ oder O²⁻. Die Ladungszahl ergibt sich aus der Zahl abgegebener oder aufgenommener Elektronen.",
+    "sample": "Ein Magnesiumatom gibt seine zwei Valenzelektronen ab.",
+    "worked": "Es entsteht das Magnesium-Ion Mg²⁺ mit der Elektronenanordnung von Neon. Es hat 12 Protonen, aber nur 10 Elektronen.",
+    "exercises": [
+     "Welche Ionen bilden Kalium, Calcium, Schwefel und Fluor?",
+     "Zeichne die Bildung von Na⁺ im Schalenmodell.",
+     "Warum bildet Aluminium Al³⁺-Ionen?",
+     "Welchem Edelgas entspricht das Chlorid-Ion?",
+     "Ordne Kationen und Anionen zu."
+    ],
+    "test": [
+     "Was sind Kationen?",
+     "Was sind Anionen?",
+     "Welches Ion bildet Magnesium?",
+     "Warum geben Metallatome Elektronen ab?",
+     "Wie viele Elektronen hat ein Mg²⁺-Ion?"
+    ],
+    "steps": [
+     "Bestimme die Valenzelektronen.",
+     "Entscheide über Abgabe oder Aufnahme.",
+     "Bestimme die Ladung.",
+     "Schreibe das Ionensymbol."
+    ],
+    "answers": [
+     "positiv geladene Ionen",
+     "negativ geladene Ionen",
+     "Mg²⁺",
+     "um die Edelgaskonfiguration zu erreichen",
+     "10"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l07": {
+   "de": {
+    "title": "Ionenbindung und Ionengitter",
+    "theory": "Kationen und Anionen ziehen sich elektrostatisch an. Diese Ionenbindung wirkt in alle Richtungen, deshalb bilden Salze regelmäßige Ionengitter, zum Beispiel das würfelförmige Natriumchloridgitter. Die Verhältnisformel gibt das Zahlenverhältnis an, sodass die Ladungen ausgeglichen sind: NaCl, MgCl₂, Al₂O₃. Die Bildung eines Salzes aus Metall und Nichtmetall ist eine Elektronenübertragung.",
+    "sample": "Magnesium reagiert mit Chlor.",
+    "worked": "Ein Mg²⁺-Ion braucht zwei Cl⁻-Ionen zum Ladungsausgleich. Die Verhältnisformel lautet MgCl₂.",
+    "exercises": [
+     "Stelle die Verhältnisformeln von Calciumoxid und Aluminiumchlorid auf.",
+     "Baue ein Modell des Natriumchloridgitters.",
+     "Beschreibe die Bildung von Natriumchlorid als Elektronenübertragung.",
+     "Warum gibt es keine NaCl-Moleküle?",
+     "Erkläre die Würfelform von Salzkristallen."
+    ],
+    "test": [
+     "Was hält ein Ionengitter zusammen?",
+     "Was gibt die Verhältnisformel an?",
+     "Wie lautet die Formel von Magnesiumchlorid?",
+     "Welche Form hat das Natriumchloridgitter?",
+     "Was wird bei der Salzbildung übertragen?"
+    ],
+    "steps": [
+     "Bestimme die Ionen und ihre Ladungen.",
+     "Suche das kleinste gemeinsame Vielfache.",
+     "Gleiche die Ladungen aus.",
+     "Schreibe die Verhältnisformel."
+    ],
+    "answers": [
+     "die elektrostatische Anziehung",
+     "das Zahlenverhältnis der Ionen",
+     "MgCl₂",
+     "würfelförmig",
+     "Elektronen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l08": {
+   "de": {
+    "title": "Eigenschaften von Salzen",
+    "theory": "Salze haben wegen der starken Ionenbindung hohe Schmelztemperaturen, Kochsalz etwa 801 °C. Sie sind hart, aber spröde: Verschiebt man eine Gitterschicht, stehen sich gleich geladene Ionen gegenüber und stoßen sich ab. Feste Salze leiten den Strom nicht, Salzschmelzen und Salzlösungen schon, weil die Ionen dann beweglich sind. Viele Salze lösen sich gut in Wasser.",
+    "sample": "Festes Kochsalz, Salzlösung und destilliertes Wasser werden auf Leitfähigkeit geprüft.",
+    "worked": "Nur die Salzlösung leitet. In ihr können sich die Ionen frei bewegen und Ladung transportieren.",
+    "exercises": [
+     "Erkläre die Sprödigkeit von Salzkristallen mit einer Skizze.",
+     "Prüfe die Leitfähigkeit von Zucker- und Salzlösung.",
+     "Warum hat Magnesiumoxid eine höhere Schmelztemperatur als Natriumchlorid?",
+     "Was passiert beim Lösen von Salz in Wasser auf Teilchenebene?",
+     "Nenne drei Salze aus dem Alltag."
+    ],
+    "test": [
+     "Warum haben Salze hohe Schmelztemperaturen?",
+     "Warum sind Salze spröde?",
+     "Leitet festes Kochsalz den Strom?",
+     "Warum leitet eine Salzlösung?",
+     "Wie hoch ist die Schmelztemperatur von Kochsalz?"
+    ],
+    "steps": [
+     "Beschreibe den Aufbau aus Ionen.",
+     "Leite die Eigenschaft daraus ab.",
+     "Prüfe die Beweglichkeit der Ionen.",
+     "Formuliere die Erklärung."
+    ],
+    "answers": [
+     "wegen der starken Ionenbindung",
+     "gleich geladene Ionen stoßen sich nach Verschiebung ab",
+     "nein",
+     "die Ionen sind beweglich",
+     "etwa 801 °C"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l09": {
+   "de": {
+    "title": "Salze im Alltag und Nachweisreaktionen",
+    "theory": "Salze bestehen aus vielen verschiedenen Ionen. Wichtig sind Chloride (Cl⁻), Sulfate (SO₄²⁻), Carbonate (CO₃²⁻) und Nitrate (NO₃⁻). Chlorid weist man mit Silbernitratlösung nach (weißer Niederschlag), Sulfat mit Bariumchloridlösung, Carbonat durch Säurezugabe und Kalkwassertrübung. Metall-Ionen zeigen in der Flammenfärbung typische Farben, zum Beispiel Natrium gelb.",
+    "sample": "Mineralwasser wird mit Silbernitratlösung versetzt.",
+    "worked": "Es entsteht eine weiße Trübung von Silberchlorid. Das Wasser enthält Chlorid-Ionen.",
+    "exercises": [
+     "Prüfe Leitungswasser auf Chlorid-Ionen.",
+     "Ordne Natriumcarbonat, Calciumsulfat und Kaliumnitrat ihren Ionen zu.",
+     "Welche Flammenfarbe zeigt Kupfer?",
+     "Wie weist man Kalk in Eierschalen nach?",
+     "Wofür werden Salze in der Küche und im Winterdienst genutzt?"
+    ],
+    "test": [
+     "Womit weist man Chlorid-Ionen nach?",
+     "Welche Flammenfarbe zeigt Natrium?",
+     "Welche Formel hat das Sulfat-Ion?",
+     "Wie weist man Carbonat nach?",
+     "Was entsteht aus Silbernitrat und Chlorid?"
+    ],
+    "steps": [
+     "Wähle das gesuchte Ion.",
+     "Wähle das Nachweisreagenz.",
+     "Führe den Nachweis durch.",
+     "Deute die Beobachtung."
+    ],
+    "answers": [
+     "mit Silbernitratlösung",
+     "gelb",
+     "SO₄²⁻",
+     "mit Säure und Kalkwasser",
+     "Silberchlorid"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l10": {
+   "de": {
+    "title": "Metalle und Metallbindung",
+    "theory": "Metallatome geben ihre Valenzelektronen in ein gemeinsames Elektronengas ab. Die positiven Atomrümpfe bilden ein Gitter, zwischen dem sich die Elektronen frei bewegen. Diese Metallbindung erklärt die Eigenschaften: Leitfähigkeit für Strom und Wärme, metallischen Glanz und Verformbarkeit, weil sich die Schichten verschieben lassen, ohne dass die Bindung reißt. Legierungen sind Gemische aus Metallen.",
+    "sample": "Ein Kupferdraht lässt sich biegen, ein Kochsalzkristall zerspringt.",
+    "worked": "Im Metall hält das Elektronengas die Schichten auch nach dem Verschieben zusammen. Im Salz stoßen sich dann gleich geladene Ionen ab.",
+    "exercises": [
+     "Zeichne das Elektronengasmodell.",
+     "Erkläre, warum Metalle den Strom leiten.",
+     "Vergleiche Metallbindung und Ionenbindung.",
+     "Nenne drei Legierungen und ihre Bestandteile.",
+     "Warum glänzen Metalle?"
+    ],
+    "test": [
+     "Was bildet das Elektronengas?",
+     "Warum sind Metalle verformbar?",
+     "Warum leiten Metalle den Strom?",
+     "Was ist eine Legierung?",
+     "Woraus besteht das Gitter der Metalle?"
+    ],
+    "steps": [
+     "Beschreibe Atomrümpfe und Elektronengas.",
+     "Wähle die zu erklärende Eigenschaft.",
+     "Verknüpfe sie mit dem Modell.",
+     "Vergleiche mit anderen Bindungen."
+    ],
+    "answers": [
+     "die abgegebenen Valenzelektronen",
+     "die Schichten verschieben sich ohne Bindungsbruch",
+     "die Elektronen sind frei beweglich",
+     "ein Gemisch aus Metallen",
+     "aus positiven Atomrümpfen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l11": {
+   "de": {
+    "title": "Moleküle und Elektronenpaarbindung",
+    "theory": "Nichtmetallatome erreichen die Edelgaskonfiguration, indem sie Elektronenpaare gemeinsam nutzen. Diese Elektronenpaarbindung (Atombindung) verbindet Atome zu Molekülen, etwa H₂, Cl₂, H₂O. Ein bindendes Elektronenpaar zeichnet man als Strich zwischen den Symbolen, nicht bindende Paare als Striche am Atom. Es gibt Einfach-, Doppel- und Dreifachbindungen, etwa in O₂ und N₂.",
+    "sample": "Zwei Wasserstoffatome teilen ihre Elektronen.",
+    "worked": "Jedes Atom hat nun zwei Elektronen wie Helium. Es entsteht das Molekül H–H.",
+    "exercises": [
+     "Zeichne die Lewis-Formeln von Cl₂, H₂O und NH₃.",
+     "Warum hat das Stickstoffmolekül eine Dreifachbindung?",
+     "Wie viele Bindungen bildet Kohlenstoff?",
+     "Zeichne die Lewis-Formel von Kohlenstoffdioxid.",
+     "Vergleiche Ionenbindung und Elektronenpaarbindung."
+    ],
+    "test": [
+     "Was ist eine Elektronenpaarbindung?",
+     "Wie zeichnet man ein bindendes Elektronenpaar?",
+     "Welche Bindung liegt im Sauerstoffmolekül vor?",
+     "Wie viele Elektronen hat jedes Atom im H₂-Molekül?",
+     "Zwischen welchen Atomen bilden sich Elektronenpaarbindungen?"
+    ],
+    "steps": [
+     "Zähle die Valenzelektronen aller Atome.",
+     "Verbinde die Atome mit Bindungsstrichen.",
+     "Verteile die übrigen Elektronenpaare.",
+     "Prüfe die Edelgaskonfiguration."
+    ],
+    "answers": [
+     "gemeinsam genutzte Elektronenpaare",
+     "als Strich",
+     "eine Doppelbindung",
+     "zwei",
+     "zwischen Nichtmetallatomen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l12": {
+   "de": {
+    "title": "Räumlicher Bau von Molekülen",
+    "theory": "Elektronenpaare stoßen sich ab und ordnen sich möglichst weit voneinander an (Elektronenpaarabstoßungsmodell). Vier Elektronenpaare um ein Zentralatom ergeben einen Tetraeder. Methan ist tetraedrisch mit 109,5° Bindungswinkel, Ammoniak pyramidal und Wasser gewinkelt (etwa 105°), weil nicht bindende Paare mehr Platz brauchen. Kohlenstoffdioxid ist linear.",
+    "sample": "Wasser hat am Sauerstoff zwei bindende und zwei nicht bindende Elektronenpaare.",
+    "worked": "Alle vier zeigen in Richtung der Tetraederecken, sichtbar sind aber nur die zwei Wasserstoffatome. Das Molekül ist gewinkelt.",
+    "exercises": [
+     "Baue Modelle von Methan, Ammoniak und Wasser.",
+     "Bestimme die Molekülgestalt von Kohlenstoffdioxid.",
+     "Warum ist der Winkel im Wassermolekül kleiner als im Methan?",
+     "Welche Gestalt hat das Chlorwasserstoffmolekül?",
+     "Erkläre das Elektronenpaarabstoßungsmodell."
+    ],
+    "test": [
+     "Wie ordnen sich Elektronenpaare an?",
+     "Welche Gestalt hat Methan?",
+     "Welche Gestalt hat Wasser?",
+     "Wie groß ist der Tetraederwinkel?",
+     "Welche Gestalt hat Kohlenstoffdioxid?"
+    ],
+    "steps": [
+     "Zeichne die Lewis-Formel.",
+     "Zähle die Elektronenpaare am Zentralatom.",
+     "Ordne sie räumlich an.",
+     "Benenne die Gestalt."
+    ],
+    "answers": [
+     "möglichst weit voneinander entfernt",
+     "tetraedrisch",
+     "gewinkelt",
+     "109,5°",
+     "linear"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l13": {
+   "de": {
+    "title": "Elektronegativität und polare Bindung",
+    "theory": "Die Elektronegativität beschreibt, wie stark ein Atom die Elektronen einer Bindung anzieht. Fluor hat den höchsten Wert, Metalle niedrige. Ist der Unterschied zwischen zwei Atomen groß, wird das Elektronenpaar zum stärkeren Atom verschoben: Es entstehen Teilladungen δ+ und δ−, eine polare Bindung. Fallen die Ladungsschwerpunkte eines Moleküls nicht zusammen, ist es ein Dipol.",
+    "sample": "Im Chlorwasserstoff zieht Chlor die Bindungselektronen stärker an.",
+    "worked": "Chlor erhält eine negative, Wasserstoff eine positive Teilladung. HCl ist ein Dipolmolekül.",
+    "exercises": [
+     "Ordne die Bindungen H–H, H–Cl und Na–Cl nach Polarität.",
+     "Kennzeichne Teilladungen im Wassermolekül.",
+     "Warum ist CO₂ trotz polarer Bindungen kein Dipol?",
+     "Lenke einen Wasserstrahl mit einem geladenen Stab ab und erkläre.",
+     "Wo steht Fluor in der Elektronegativitätsskala?"
+    ],
+    "test": [
+     "Was beschreibt die Elektronegativität?",
+     "Welches Element hat die höchste Elektronegativität?",
+     "Was ist eine polare Bindung?",
+     "Welches Atom erhält in HCl eine negative Teilladung?",
+     "Wann ist ein Molekül ein Dipol?"
+    ],
+    "steps": [
+     "Lies die Elektronegativitätswerte ab.",
+     "Berechne die Differenz.",
+     "Ordne unpolar, polar oder ionisch zu.",
+     "Prüfe die Ladungsschwerpunkte des Moleküls."
+    ],
+    "answers": [
+     "wie stark ein Atom Bindungselektronen anzieht",
+     "Fluor",
+     "eine Bindung mit Teilladungen",
+     "Chlor",
+     "wenn die Ladungsschwerpunkte nicht zusammenfallen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l14": {
+   "de": {
+    "title": "Zwischenmolekulare Kräfte und Wasserstoffbrücken",
+    "theory": "Zwischen Molekülen wirken Anziehungskräfte. Van-der-Waals-Kräfte sind schwach und wachsen mit der Molekülgröße. Dipol-Dipol-Kräfte wirken zwischen polaren Molekülen. Besonders stark sind Wasserstoffbrücken zwischen einem positiv polarisierten H-Atom und einem freien Elektronenpaar von O, N oder F. Sie erklären die hohe Siedetemperatur von Wasser und seine Oberflächenspannung.",
+    "sample": "Methan siedet bei −162 °C, Wasser bei 100 °C, obwohl beide ähnlich groß sind.",
+    "worked": "Zwischen Wassermolekülen bilden sich Wasserstoffbrücken, die viel Energie zum Trennen brauchen. Zwischen Methanmolekülen wirken nur schwache Van-der-Waals-Kräfte.",
+    "exercises": [
+     "Zeichne Wasserstoffbrücken zwischen drei Wassermolekülen.",
+     "Warum steigen die Siedetemperaturen der Alkane mit der Kettenlänge?",
+     "Erkläre, warum ein Wasserläufer auf Wasser laufen kann.",
+     "Ordne Kräfte nach ihrer Stärke.",
+     "Warum hat Eis eine geringere Dichte als Wasser?"
+    ],
+    "test": [
+     "Welche zwischenmolekularen Kräfte sind am schwächsten?",
+     "Zwischen welchen Atomen bilden sich Wasserstoffbrücken?",
+     "Warum siedet Wasser so hoch?",
+     "Wovon hängen Van-der-Waals-Kräfte ab?",
+     "Welche Kräfte wirken zwischen Methanmolekülen?"
+    ],
+    "steps": [
+     "Bestimme, ob das Molekül polar ist.",
+     "Prüfe auf H an O, N oder F.",
+     "Bestimme die stärkste Kraft.",
+     "Erkläre damit Siedetemperatur oder Löslichkeit."
+    ],
+    "answers": [
+     "Van-der-Waals-Kräfte",
+     "zwischen H und O, N oder F",
+     "wegen der Wasserstoffbrücken",
+     "von der Molekülgröße",
+     "Van-der-Waals-Kräfte"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l15": {
+   "de": {
+    "title": "Wasser als Lösungsmittel: Hydratation",
+    "theory": "Wasser ist ein Dipol und kann deshalb Salze lösen. Die Wassermoleküle lagern sich mit ihren negativen Teilladungen an Kationen und mit ihren positiven an Anionen an und lösen sie aus dem Gitter. Die Ionen werden von einer Hydrathülle umgeben. Polare Stoffe lösen sich gut in polaren Lösungsmitteln, unpolare in unpolaren: Ähnliches löst sich in Ähnlichem.",
+    "sample": "Öl und Wasser bilden zwei Schichten.",
+    "worked": "Die unpolaren Ölmoleküle können keine Wasserstoffbrücken mit Wasser bilden. Die Wassermoleküle halten zusammen und verdrängen das Öl.",
+    "exercises": [
+     "Zeichne ein hydratisiertes Natrium-Ion.",
+     "Warum löst sich Zucker in Wasser?",
+     "Prüfe die Löslichkeit von Iod in Wasser und in Benzin.",
+     "Erkläre die Regel Ähnliches löst sich in Ähnlichem.",
+     "Warum entfernt Wasser allein keine Fettflecken?"
+    ],
+    "test": [
+     "Warum kann Wasser Salze lösen?",
+     "Was ist eine Hydrathülle?",
+     "Wie richten sich Wassermoleküle an einem Kation aus?",
+     "Warum mischen sich Öl und Wasser nicht?",
+     "Welche Lösungsmittel lösen unpolare Stoffe?"
+    ],
+    "steps": [
+     "Bestimme die Polarität des Stoffes.",
+     "Bestimme die Polarität des Lösungsmittels.",
+     "Wende die Löslichkeitsregel an.",
+     "Erkläre auf Teilchenebene."
+    ],
+    "answers": [
+     "weil es ein Dipol ist",
+     "eine Hülle aus Wassermolekülen um ein Ion",
+     "mit der negativen Teilladung zum Kation",
+     "Öl ist unpolar",
+     "unpolare Lösungsmittel"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l16": {
+   "de": {
+    "title": "Chemische Formeln lesen und aufstellen",
+    "theory": "Eine Formel zeigt, aus welchen Atomen ein Stoff besteht und in welchem Verhältnis. Die tiefgestellte Zahl (Index) gilt für das Atom davor: H₂O enthält zwei Wasserstoff- und ein Sauerstoffatom. Für Molekülverbindungen gibt die Formel das Molekül an, für Salze das Zahlenverhältnis. Die Wertigkeit oder Ladung hilft beim Aufstellen von Formeln, etwa Al₂O₃.",
+    "sample": "Calcium bildet Ca²⁺, Phosphor in Phosphaten PO₄³⁻.",
+    "worked": "Für den Ladungsausgleich braucht man drei Ca²⁺ und zwei PO₄³⁻. Die Formel lautet Ca₃(PO₄)₂.",
+    "exercises": [
+     "Wie viele Atome enthält ein Molekül C₆H₁₂O₆?",
+     "Stelle die Formeln von Kaliumoxid und Eisen(III)-chlorid auf.",
+     "Was bedeutet die Klammer in Ca(OH)₂?",
+     "Lies die Formel CO₂ in Worten.",
+     "Bestimme die Ladung des Eisen-Ions in FeCl₂."
+    ],
+    "test": [
+     "Was gibt der Index in einer Formel an?",
+     "Wie viele Wasserstoffatome enthält H₂O?",
+     "Welche Formel hat Calciumphosphat?",
+     "Was gibt die Formel bei Salzen an?",
+     "Wie lautet die Formel von Aluminiumoxid?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Elemente oder Ionen.",
+     "Bestimme Wertigkeiten oder Ladungen.",
+     "Danach: Gleiche aus.",
+     "Schreibe die Formel mit Indizes."
+    ],
+    "answers": [
+     "die Anzahl der Atome davor",
+     "zwei",
+     "Ca₃(PO₄)₂",
+     "das Zahlenverhältnis der Ionen",
+     "Al₂O₃"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l17": {
+   "de": {
+    "title": "Reaktionsgleichungen aufstellen",
+    "theory": "Eine Reaktionsgleichung beschreibt eine Reaktion mit Formeln. Auf beiden Seiten müssen gleich viele Atome jeder Sorte stehen, denn Atome gehen nicht verloren. Man gleicht mit Koeffizienten vor den Formeln aus, nie durch Ändern der Indizes. Beispiel: 2 H₂ + O₂ → 2 H₂O. Zustandsangaben (s), (l), (g), (aq) und der Energieumsatz können ergänzt werden.",
+    "sample": "Magnesium verbrennt zu Magnesiumoxid: Mg + O₂ → MgO.",
+    "worked": "Links stehen zwei O-Atome, rechts eines. Mit 2 Mg + O₂ → 2 MgO ist die Gleichung ausgeglichen.",
+    "exercises": [
+     "Gleiche aus: Na + Cl₂ → NaCl.",
+     "Gleiche aus: Al + O₂ → Al₂O₃.",
+     "Stelle die Gleichung für die Verbrennung von Kohlenstoff auf.",
+     "Warum darf man die Indizes nicht ändern?",
+     "Ergänze die Zustandsangaben bei der Wassersynthese."
+    ],
+    "test": [
+     "Warum muss eine Reaktionsgleichung ausgeglichen sein?",
+     "Womit gleicht man aus?",
+     "Wie lautet die ausgeglichene Gleichung der Magnesiumverbrennung?",
+     "Was bedeutet (aq)?",
+     "Was darf man beim Ausgleichen nie ändern?"
+    ],
+    "steps": [
+     "Schreibe die Wortgleichung.",
+     "Setze die richtigen Formeln ein.",
+     "Zähle die Atome jeder Sorte.",
+     "Gleiche mit Koeffizienten aus."
+    ],
+    "answers": [
+     "Atome gehen nicht verloren",
+     "mit Koeffizienten",
+     "2 Mg + O₂ → 2 MgO",
+     "in Wasser gelöst",
+     "die Indizes"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l18": {
+   "de": {
+    "title": "Atommasse und Stoffmenge",
+    "theory": "Atome sind sehr leicht; man gibt ihre Masse in der atomaren Masseneinheit u an. Ein Kohlenstoffatom hat 12 u. Um mit Teilchen im Labor zu rechnen, nutzt man die Stoffmenge n mit der Einheit Mol. Ein Mol enthält 6,022 · 10²³ Teilchen (Avogadro-Konstante). Die molare Masse M in g/mol entspricht dem Zahlenwert der Teilchenmasse in u. Es gilt n = m : M.",
+    "sample": "Wie viel Mol sind 36 g Wasser?",
+    "worked": "Die molare Masse von Wasser ist 2 · 1 + 16 = 18 g/mol. Also n = 36 g : 18 g/mol = 2 mol.",
+    "exercises": [
+     "Berechne die molare Masse von Kohlenstoffdioxid.",
+     "Wie viele Teilchen sind in 0,5 mol Eisen?",
+     "Welche Masse haben 3 mol Natriumchlorid?",
+     "Berechne die Stoffmenge in 10 g Calcium.",
+     "Warum rechnet man in der Chemie mit Mol?"
+    ],
+    "test": [
+     "In welcher Einheit gibt man Atommassen an?",
+     "Wie viele Teilchen enthält ein Mol?",
+     "Wie lautet der Zusammenhang zwischen n, m und M?",
+     "Welche molare Masse hat Wasser?",
+     "Wie viel Mol sind 36 g Wasser?"
+    ],
+    "steps": [
+     "Bestimme die Formel.",
+     "Berechne die molare Masse aus dem Periodensystem.",
+     "Danach: Wende n = m : M an.",
+     "Gib das Ergebnis mit Einheit an."
+    ],
+    "answers": [
+     "in u",
+     "6,022 · 10²³",
+     "n = m : M",
+     "18 g/mol",
+     "2 mol"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l19": {
+   "de": {
+    "title": "Rechnen mit Reaktionsgleichungen",
+    "theory": "Die Koeffizienten einer Reaktionsgleichung geben das Stoffmengenverhältnis an. Aus 2 H₂ + O₂ → 2 H₂O folgt: 2 mol Wasserstoff reagieren mit 1 mol Sauerstoff zu 2 mol Wasser. So kann man berechnen, wie viel Produkt aus einer bestimmten Masse Edukt entsteht. Man rechnet über die Stoffmenge: Masse → Stoffmenge → Verhältnis → Stoffmenge → Masse.",
+    "sample": "Wie viel Magnesiumoxid entsteht aus 48 g Magnesium?",
+    "worked": "n(Mg) = 48 g : 24 g/mol = 2 mol. Nach 2 Mg + O₂ → 2 MgO entstehen 2 mol MgO, also 2 · 40 g = 80 g.",
+    "exercises": [
+     "Wie viel Wasser entsteht aus 4 g Wasserstoff?",
+     "Wie viel Sauerstoff braucht man zum Verbrennen von 12 g Kohlenstoff?",
+     "Berechne die Masse Eisen aus 160 g Eisen(III)-oxid.",
+     "Welche Masse Kupfersulfid entsteht aus 127 g Kupfer?",
+     "Erkläre die vier Rechenschritte."
+    ],
+    "test": [
+     "Was geben die Koeffizienten an?",
+     "Wie viel Mol Sauerstoff reagieren mit 2 mol Wasserstoff?",
+     "Über welche Größe rechnet man zwischen den Stoffen?",
+     "Wie viel Magnesiumoxid entsteht aus 48 g Magnesium?",
+     "Welche molare Masse hat Magnesiumoxid?"
+    ],
+    "steps": [
+     "Stelle die ausgeglichene Gleichung auf.",
+     "Berechne die Stoffmenge des gegebenen Stoffes.",
+     "Nutze das Stoffmengenverhältnis.",
+     "Rechne in die gesuchte Masse um."
+    ],
+    "answers": [
+     "das Stoffmengenverhältnis",
+     "1 mol",
+     "über die Stoffmenge",
+     "80 g",
+     "40 g/mol"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l20": {
+   "de": {
+    "title": "Bindungsarten im Überblick",
+    "theory": "Die Art der chemischen Bindung bestimmt die Eigenschaften eines Stoffes. Metall und Nichtmetall bilden Ionenbindungen und Salze mit hohen Schmelztemperaturen. Metallatome untereinander bilden die Metallbindung, Nichtmetallatome Elektronenpaarbindungen und Moleküle mit oft niedrigen Siedetemperaturen. Diamant ist ein Atomgitter aus Elektronenpaarbindungen und daher extrem hart.",
+    "sample": "Natriumchlorid, Kupfer und Zucker werden verglichen.",
+    "worked": "Kochsalz ist ein Salz (Ionenbindung), Kupfer ein Metall (Metallbindung), Zucker ein Molekülstoff (Elektronenpaarbindung). Daraus folgen Leitfähigkeit und Schmelzverhalten.",
+    "exercises": [
+     "Ordne Magnesiumoxid, Messing, Methan und Diamant einer Bindungsart zu.",
+     "Erstelle eine Tabelle Bindungsart – Eigenschaften.",
+     "Warum leitet Zuckerlösung den Strom nicht?",
+     "Erkläre die Härte von Diamant.",
+     "Wie unterscheidet man experimentell Salz und Zucker?"
+    ],
+    "test": [
+     "Welche Bindung liegt zwischen Metall und Nichtmetall vor?",
+     "Welche Bindung liegt in Kupfer vor?",
+     "Welche Bindung liegt in Zucker vor?",
+     "Warum ist Diamant so hart?",
+     "Welche Stoffe haben meist niedrige Siedetemperaturen?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Elemente.",
+     "Ordne die Bindungsart zu.",
+     "Leite die Teilchenart ab.",
+     "Folgere die Eigenschaften."
+    ],
+    "answers": [
+     "die Ionenbindung",
+     "die Metallbindung",
+     "Elektronenpaarbindungen",
+     "es ist ein Atomgitter",
+     "Molekülstoffe"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l21": {
+   "de": {
+    "title": "Redoxreaktionen als Elektronenübertragung",
+    "theory": "Bei der Bildung von Salzen werden Elektronen übertragen. Die Abgabe von Elektronen heißt Oxidation, die Aufnahme Reduktion. Beide laufen gleichzeitig ab: Redoxreaktion. Der Stoff, der Elektronen abgibt, ist das Reduktionsmittel; der Stoff, der sie aufnimmt, das Oxidationsmittel. Damit erweitert man den Redoxbegriff über die Sauerstoffübertragung hinaus.",
+    "sample": "Natrium reagiert mit Chlor zu Natriumchlorid.",
+    "worked": "Oxidation: Na → Na⁺ + e⁻. Reduktion: Cl₂ + 2 e⁻ → 2 Cl⁻. Natrium ist das Reduktionsmittel, Chlor das Oxidationsmittel.",
+    "exercises": [
+     "Stelle Teilgleichungen für die Reaktion von Magnesium mit Sauerstoff auf.",
+     "Bestimme Oxidations- und Reduktionsmittel bei Zink und Schwefel.",
+     "Erkläre den erweiterten Redoxbegriff.",
+     "Formuliere die Gesamtgleichung aus zwei Teilgleichungen.",
+     "Warum laufen Oxidation und Reduktion immer gemeinsam ab?"
+    ],
+    "test": [
+     "Was ist eine Oxidation im erweiterten Sinn?",
+     "Was ist eine Reduktion im erweiterten Sinn?",
+     "Welcher Stoff ist bei der Natriumchloridbildung das Oxidationsmittel?",
+     "Was gibt das Reduktionsmittel ab?",
+     "Wie heißt die Kombination beider Vorgänge?"
+    ],
+    "steps": [
+     "Bestimme die Ionen im Produkt.",
+     "Formuliere die Oxidation.",
+     "Formuliere die Reduktion.",
+     "Gleiche die Elektronen aus und addiere."
+    ],
+    "answers": [
+     "Abgabe von Elektronen",
+     "Aufnahme von Elektronen",
+     "Chlor",
+     "Elektronen",
+     "Redoxreaktion"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l22": {
+   "de": {
+    "title": "Die Redoxreihe der Metalle",
+    "theory": "Taucht man ein Zinkblech in Kupfersulfatlösung, scheidet sich Kupfer ab, und Zink geht als Zn²⁺ in Lösung. Zink gibt also leichter Elektronen ab als Kupfer: Es ist unedler. Ordnet man Metalle nach dieser Neigung, erhält man die Redoxreihe: K, Na, Mg, Al, Zn, Fe, Pb, Cu, Ag, Au. Ein unedleres Metall reduziert die Ionen eines edleren, aber nicht umgekehrt.",
+    "sample": "Ein Eisennagel wird in Kupfersulfatlösung gestellt.",
+    "worked": "Er überzieht sich rötlich mit Kupfer, die blaue Lösung wird blasser. Eisen ist unedler als Kupfer.",
+    "exercises": [
+     "Reagiert Silber mit Kupfersulfatlösung? Begründe.",
+     "Ordne Magnesium, Silber und Eisen in die Redoxreihe ein.",
+     "Stelle Teilgleichungen für Eisen und Kupfer-Ionen auf.",
+     "Plane Versuche zur Einordnung von Zinn.",
+     "Warum ist Gold in der Natur gediegen zu finden?"
+    ],
+    "test": [
+     "Was scheidet sich auf Zink in Kupfersulfatlösung ab?",
+     "Was bedeutet unedel?",
+     "Kann Kupfer Zink-Ionen reduzieren?",
+     "Welches Metall steht ganz rechts in der Redoxreihe?",
+     "Was beobachtet man am Eisennagel?"
+    ],
+    "steps": [
+     "Nenne Metall und Ionenlösung.",
+     "Vergleiche ihre Stellung in der Redoxreihe.",
+     "Entscheide, ob eine Reaktion abläuft.",
+     "Formuliere die Teilgleichungen."
+    ],
+    "answers": [
+     "Kupfer",
+     "gibt leicht Elektronen ab",
+     "nein",
+     "Gold",
+     "rötliches Kupfer"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l23": {
+   "de": {
+    "title": "Batterien und galvanische Zellen",
+    "theory": "Trennt man Oxidation und Reduktion räumlich und verbindet sie über einen Draht, fließen die Elektronen durch den Draht: Es entsteht eine galvanische Zelle. Im Daniell-Element taucht Zink in Zinksulfat- und Kupfer in Kupfersulfatlösung, verbunden über eine Salzbrücke. Zink ist der Minuspol, Kupfer der Pluspol. Die Spannung ist umso größer, je weiter die Metalle in der Redoxreihe auseinanderstehen.",
+    "sample": "Ein Daniell-Element liefert etwa 1,1 V.",
+    "worked": "Zink gibt Elektronen ab, die durch den Draht zum Kupfer fließen. Dort werden Kupfer-Ionen zu Kupfer reduziert.",
+    "exercises": [
+     "Zeichne ein Daniell-Element und beschrifte Pole und Elektronenfluss.",
+     "Wozu dient die Salzbrücke?",
+     "Baue eine Zitronenbatterie und miss die Spannung.",
+     "Welche Metallkombination liefert eine größere Spannung als Zink/Kupfer?",
+     "Wie funktioniert ein Lithium-Ionen-Akku vereinfacht?"
+    ],
+    "test": [
+     "Was ist eine galvanische Zelle?",
+     "Welches Metall ist im Daniell-Element der Minuspol?",
+     "Welche Spannung liefert das Daniell-Element?",
+     "Wovon hängt die Spannung ab?",
+     "Wohin fließen die Elektronen im Draht?"
+    ],
+    "steps": [
+     "Bestimme das unedlere Metall.",
+     "Lege Minus- und Pluspol fest.",
+     "Formuliere die Vorgänge an beiden Elektroden.",
+     "Schätze die Spannung ab."
+    ],
+    "answers": [
+     "eine Zelle, die aus einer Redoxreaktion Strom liefert",
+     "Zink",
+     "etwa 1,1 V",
+     "vom Abstand der Metalle in der Redoxreihe",
+     "vom Zink zum Kupfer"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l24": {
+   "de": {
+    "title": "Elektrolyse",
+    "theory": "Bei der Elektrolyse erzwingt man eine Redoxreaktion mit elektrischem Strom. An der negativen Elektrode (Kathode) nehmen Kationen Elektronen auf und werden reduziert, an der positiven Elektrode (Anode) geben Anionen Elektronen ab und werden oxidiert. Bei der Elektrolyse von Zinkiodidlösung entstehen Zink und Iod. Technisch gewinnt man so Aluminium, Chlor und reines Kupfer.",
+    "sample": "Durch eine Zinkiodidlösung fließt Gleichstrom.",
+    "worked": "Am Minuspol wächst grauer Zinkbelag, am Pluspol färbt sich die Lösung braun durch Iod. Die Zelle speichert dabei Energie.",
+    "exercises": [
+     "Beschreibe die Elektrolyse von Kupferchloridlösung.",
+     "Stelle die Teilgleichungen der Zinkiodidelektrolyse auf.",
+     "Vergleiche Elektrolyse und galvanische Zelle.",
+     "Wie wird Aluminium gewonnen?",
+     "Was passiert beim Laden eines Akkus?"
+    ],
+    "test": [
+     "Was erzwingt man bei der Elektrolyse?",
+     "Was passiert an der Kathode?",
+     "Was passiert an der Anode?",
+     "Was entsteht bei der Zinkiodidelektrolyse?",
+     "Welches Metall wird technisch durch Elektrolyse gewonnen?"
+    ],
+    "steps": [
+     "Bestimme die Ionen in der Lösung.",
+     "Ordne Kationen der Kathode und Anionen der Anode zu.",
+     "Formuliere Reduktion und Oxidation.",
+     "Benenne die Produkte."
+    ],
+    "answers": [
+     "eine Redoxreaktion",
+     "Kationen werden reduziert",
+     "Anionen werden oxidiert",
+     "Zink und Iod",
+     "Aluminium"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l25": {
+   "de": {
+    "title": "Korrosion und Korrosionsschutz",
+    "theory": "Korrosion ist die Zerstörung von Metallen durch Reaktion mit Stoffen aus der Umgebung. Eisen rostet, wenn Wasser und Sauerstoff gleichzeitig einwirken; Salz beschleunigt den Vorgang. Rost ist locker und schützt nicht. Schutzmaßnahmen sind Lackieren, Verzinken, Ölen und das Verbinden mit einem unedleren Opfermetall wie Magnesium, das statt des Eisens oxidiert wird.",
+    "sample": "Drei Eisennägel liegen in trockener Luft, in abgekochtem Wasser unter Öl und in Salzwasser.",
+    "worked": "Nur im Salzwasser rostet der Nagel stark. Es braucht Wasser und Sauerstoff, Salz beschleunigt das Rosten.",
+    "exercises": [
+     "Plane einen Versuch zu den Rostbedingungen.",
+     "Warum rosten Autos im Winter schneller?",
+     "Wie schützt eine Opferanode Schiffsrümpfe?",
+     "Warum schützt eine Zinkschicht Eisen auch bei Kratzern?",
+     "Nenne vier Maßnahmen zum Korrosionsschutz."
+    ],
+    "test": [
+     "Was ist Korrosion?",
+     "Welche Stoffe braucht Eisen zum Rosten?",
+     "Was beschleunigt das Rosten?",
+     "Wie wirkt ein Opfermetall?",
+     "Warum schützt Rost das Eisen nicht?"
+    ],
+    "steps": [
+     "Nenne das Metall und die Umgebung.",
+     "Prüfe die Rostbedingungen.",
+     "Wähle eine Schutzmaßnahme.",
+     "Begründe mit der Redoxreihe."
+    ],
+    "answers": [
+     "die Zerstörung von Metallen durch Reaktion mit der Umgebung",
+     "Wasser und Sauerstoff",
+     "Salz",
+     "es wird statt des Eisens oxidiert",
+     "er ist locker und porös"
+    ]
+   }
+  }
+ }
+}
