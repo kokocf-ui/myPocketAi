@@ -1,0 +1,910 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "76ab0fb21e4f1c928f9c439b3832cff9f5465e27ff50a452de0b108a24a8317d",
+ "source": "https://www.uni-frankfurt.de/74407607/BA_Geschichte_HF_2018_08_23.pdf",
+ "sourceTitle": "Ordnung des Fachbereichs Philosophie und Geschichtswissenschaften der Goethe-Universität Frankfurt am Main für das Hauptfach Geschichte im Mehr-Fächer-Bachelorstudiengang (B.A., Fassung vom 30.05.2018): Aufbauphase mit den Pflichtmodulen AM1 Alte Geschichte, AM2 Mittelalterliche Geschichte, AM3 Neuere und Neueste Geschichte, AM4 Theorie und Geschichte der Geschichtswissenschaft bzw. Geschichtskultur (je Vorlesung und Übung). Orientierende Synthese für das 2. Studienjahr, jede Universität hat ihren eigenen Studienplan; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Bachelor Geschichte, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Proseminar oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "AM1 Alte Geschichte: Vertiefung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04",
+    "eu-year-de-advanced-uni-ba-2-l05",
+    "eu-year-de-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "AM2 Mittelalterliche Geschichte: Vertiefung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l07",
+    "eu-year-de-advanced-uni-ba-2-l08",
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10",
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "AM3 Neuere und Neueste Geschichte: Vertiefung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15",
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "AM4 Theorie und Geschichte der Geschichtswissenschaft",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20",
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Alexander der Große und der Hellenismus",
+    "theory": "Alexander (336–323 v. Chr.) eroberte das Perserreich bis zum Indus. Nach seinem Tod teilten die Diadochen das Reich in Monarchien (Ptolemäer, Seleukiden, Antigoniden). Johann Gustav Droysen prägte 1836 den Begriff Hellenismus für die Verbindung griechischer und orientalischer Kultur. Alexandria wurde mit Bibliothek und Museion ein Zentrum der Wissenschaft.",
+    "sample": "Arrian schildert die Massenhochzeit von Susa 324 v. Chr., bei der Makedonen Perserinnen heirateten.",
+    "worked": "Die Quelle wird als Verschmelzungspolitik gedeutet. Arrian schrieb aber im 2. Jh. n. Chr.; seine Deutung ist von späteren Idealen geprägt.",
+    "exercises": [
+     "Beschreibe die Etappen von Alexanders Eroberungen.",
+     "Analysiere den Bericht über die Hochzeit von Susa.",
+     "Erkläre Droysens Begriff Hellenismus.",
+     "Vergleiche die Diadochenreiche.",
+     "Beurteile die Bedeutung Alexandrias für die Wissenschaft."
+    ],
+    "test": [
+     "Wann regierte Alexander?",
+     "Wer prägte den Begriff Hellenismus?",
+     "Wie heißen die Nachfolger Alexanders?",
+     "Welche Dynastie herrschte in Ägypten?",
+     "Wann schrieb Arrian?"
+    ],
+    "steps": [
+     "Ordne die Eroberungen.",
+     "Analysiere eine spätere Quelle.",
+     "Erkläre den Epochenbegriff.",
+     "Beurteile kulturelle Folgen."
+    ],
+    "answers": [
+     "336–323 v. Chr.",
+     "Johann Gustav Droysen",
+     "die Diadochen",
+     "die Ptolemäer",
+     "im 2. Jahrhundert n. Chr."
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Sklaverei in der Antike",
+    "theory": "Sklaverei war in Griechenland und Rom allgegenwärtig: in Haushalt, Landwirtschaft (Latifundien), Bergwerken und Verwaltung. Sklaven waren rechtlich Sachen, konnten aber freigelassen werden; Freigelassene bildeten eine eigene Gruppe. Aufstände wie der des Spartacus (73–71 v. Chr.) blieben Ausnahmen. Die Forschung (Moses Finley) fragt, ob Rom eine Sklavengesellschaft war.",
+    "sample": "Varro bezeichnet Sklaven als sprechendes Werkzeug neben Tieren und Geräten.",
+    "worked": "Die Einteilung zeigt die rechtliche Verdinglichung. Inschriften von Freigelassenen zeigen zugleich soziale Aufstiegsmöglichkeiten.",
+    "exercises": [
+     "Beschreibe Einsatzbereiche von Sklaven in Rom.",
+     "Analysiere Varros Einteilung.",
+     "Erkläre die Rolle der Freilassung.",
+     "Erläutere Finleys Begriff Sklavengesellschaft.",
+     "Vergleiche antike und neuzeitliche Sklaverei."
+    ],
+    "test": [
+     "Wann fand der Spartacus-Aufstand statt?",
+     "Wie bezeichnete Varro Sklaven?",
+     "Was waren Latifundien?",
+     "Welcher Historiker prägte den Begriff Sklavengesellschaft?",
+     "Konnten Sklaven freigelassen werden?"
+    ],
+    "steps": [
+     "Beschreibe Formen der Sklaverei.",
+     "Analysiere eine Quelle.",
+     "Erkläre rechtliche Stellung und Freilassung.",
+     "Beurteile Forschungsbegriffe."
+    ],
+    "answers": [
+     "73–71 v. Chr.",
+     "als sprechendes Werkzeug",
+     "Großgüter",
+     "Moses Finley",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Frauen und Familie in der Antike",
+    "theory": "Die römische Familie stand unter der Gewalt des pater familias. Frauen hatten kein politisches Bürgerrecht, konnten aber Vermögen besitzen und in Oberschichten Einfluss ausüben (z. B. Livia). Die Geschlechtergeschichte untersucht Rollen, Normen und Handlungsspielräume jenseits idealisierender Quellen.",
+    "sample": "Die Grabinschrift der Claudia lobt: Sie liebte ihren Mann, gebar zwei Söhne, hielt Haus und spann Wolle.",
+    "worked": "Die Inschrift zeigt das Ideal der matrona. Sie sagt mehr über Normen als über den Alltag aus.",
+    "exercises": [
+     "Erkläre die Stellung des pater familias.",
+     "Analysiere die Grabinschrift der Claudia.",
+     "Beschreibe Handlungsspielräume römischer Frauen.",
+     "Erläutere Fragestellungen der Geschlechtergeschichte.",
+     "Vergleiche die Stellung von Frauen in Athen und Rom."
+    ],
+    "test": [
+     "Wer hatte die Gewalt in der römischen Familie?",
+     "Hatten Frauen politisches Bürgerrecht?",
+     "Was lobt die Inschrift der Claudia?",
+     "Wer war Livia?",
+     "Was untersucht Geschlechtergeschichte?"
+    ],
+    "steps": [
+     "Beschreibe die geltenden Normen.",
+     "Analysiere eine Inschrift.",
+     "Erkläre tatsächliche Spielräume.",
+     "Vergleiche Gesellschaften."
+    ],
+    "answers": [
+     "der pater familias",
+     "Nein",
+     "Haushalt, Kinder und Wollarbeit",
+     "die Frau des Augustus",
+     "Rollen, Normen und Spielräume der Geschlechter"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Herrschaft im Imperium Romanum",
+    "theory": "Das Kaiserreich wurde mit wenigen Beamten regiert: Statthalter, Städte mit Selbstverwaltung und lokale Eliten trugen die Verwaltung. Das Bürgerrecht wurde schrittweise ausgedehnt, 212 n. Chr. durch die Constitutio Antoniniana auf fast alle Freien. Kaiserkult und Münzen vermittelten Loyalität.",
+    "sample": "Eine Münze des Trajan zeigt den Kaiser und auf der Rückseite die besiegte Dakia.",
+    "worked": "Münzen waren Massenmedien der Kaiserzeit. Sie verbreiteten Sieg und Legitimation im ganzen Reich.",
+    "exercises": [
+     "Erkläre die Rolle der Städte in der Reichsverwaltung.",
+     "Analysiere eine Kaisermünze.",
+     "Erläutere die Bedeutung der Constitutio Antoniniana.",
+     "Beschreibe den Kaiserkult als Integrationsmittel.",
+     "Beurteile, warum das Reich mit wenig Personal funktionierte."
+    ],
+    "test": [
+     "Wann wurde das Bürgerrecht auf fast alle Freien ausgedehnt?",
+     "Wer trug die lokale Verwaltung?",
+     "Was zeigte Trajans Münze?",
+     "Wozu diente der Kaiserkult?",
+     "Was waren Statthalter?"
+    ],
+    "steps": [
+     "Beschreibe die Verwaltung.",
+     "Analysiere ein Medium.",
+     "Erkläre Integrationsmittel.",
+     "Beurteile die Stabilität."
+    ],
+    "answers": [
+     "212 n. Chr.",
+     "die städtischen Eliten",
+     "den Sieg über Dakien",
+     "der Loyalität zum Kaiser",
+     "Provinzgouverneure"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Antike Geschichtsschreibung: Livius und Tacitus",
+    "theory": "Livius schrieb unter Augustus eine Geschichte Roms ab urbe condita mit moralischer Absicht: Vorbilder und Warnungen. Tacitus beschrieb die frühe Kaiserzeit kritisch sine ira et studio, aus senatorischer Perspektive. Beide sind literarisch gestaltete Werke, deren Reden und Szenen konstruiert sind.",
+    "sample": "Tacitus verspricht, ohne Zorn und Eifer zu schreiben, weil er keine Gründe dafür habe.",
+    "worked": "Die Formel beansprucht Objektivität. Tatsächlich zeigt Tacitus deutliche Abneigung gegen Tiberius und Domitian.",
+    "exercises": [
+     "Vergleiche die Absichten von Livius und Tacitus.",
+     "Analysiere die Formel sine ira et studio.",
+     "Erkläre die Funktion von Reden in antiker Historiographie.",
+     "Untersuche eine Szene aus Livius auf moralische Absicht.",
+     "Beurteile den Quellenwert antiker Geschichtsschreiber."
+    ],
+    "test": [
+     "Unter welchem Kaiser schrieb Livius?",
+     "Was bedeutet ab urbe condita?",
+     "Aus welcher Perspektive schrieb Tacitus?",
+     "Was bedeutet sine ira et studio?",
+     "Sind die Reden wörtlich überliefert?"
+    ],
+    "steps": [
+     "Nenne Autor und Kontext.",
+     "Erkläre Absicht und Stil.",
+     "Analysiere Selbstaussagen.",
+     "Beurteile den Quellenwert."
+    ],
+    "answers": [
+     "unter Augustus",
+     "seit Gründung der Stadt",
+     "aus senatorischer Sicht",
+     "ohne Zorn und Eifer",
+     "Nein, sie sind gestaltet"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Antike Wirtschaft: Debatte Primitivismus und Modernismus",
+    "theory": "Die Forschung streitet, wie antike Wirtschaft zu verstehen ist. Primitivisten (Bücher, Finley) betonen Subsistenz, Status und geringe Marktintegration; Modernisten (Rostovtzeff) sehen Handel, Gewerbe und Märkte. Neuere Ansätze (Neue Institutionenökonomik) untersuchen Institutionen und messen Wachstum mit archäologischen Daten.",
+    "sample": "Schiffswracks im Mittelmeer häufen sich zwischen 100 v. Chr. und 100 n. Chr.",
+    "worked": "Die Wrackzahlen werden als Indikator für Handelsvolumen gedeutet. Sie stützen eher die These einer wachsenden Marktintegration.",
+    "exercises": [
+     "Stelle die Positionen von Primitivisten und Modernisten dar.",
+     "Analysiere Wrackstatistiken als Quelle.",
+     "Erkläre Ansätze der Neuen Institutionenökonomik.",
+     "Erläutere die Rolle von Status für wirtschaftliches Handeln.",
+     "Beurteile die Debatte mit Hilfe archäologischer Daten."
+    ],
+    "test": [
+     "Wer vertrat eine primitivistische Sicht?",
+     "Wer gilt als Modernist?",
+     "Was zeigen Wrackzahlen?",
+     "Was untersucht die Institutionenökonomik?",
+     "Wann häufen sich die Wracks?"
+    ],
+    "steps": [
+     "Stelle die Positionen dar.",
+     "Nenne die Quellenbasis.",
+     "Prüfe Argumente an Daten.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "Moses Finley",
+     "Michael Rostovtzeff",
+     "das Handelsvolumen",
+     "Regeln und Institutionen der Wirtschaft",
+     "zwischen 100 v. Chr. und 100 n. Chr."
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Lehnswesen: Modell und Kritik",
+    "theory": "François-Louis Ganshof und Heinrich Mitteis beschrieben das Lehnswesen als System von Vasallität und Benefizium. Susan Reynolds kritisierte 1994 dieses Modell als spätere Konstruktion der Juristen des 12. und 13. Jahrhunderts. Die Forschung nutzt den Begriff heute vorsichtig und betont regionale Vielfalt.",
+    "sample": "Das Bild der Lehnspyramide findet sich in Schulbüchern, aber nicht in mittelalterlichen Quellen.",
+    "worked": "Die Pyramide ist ein modernes Ordnungsmodell. Sie verdeckt Mehrfachvasallität und die Vielfalt der Bindungen.",
+    "exercises": [
+     "Erkläre das klassische Lehnsmodell nach Ganshof.",
+     "Stelle die Kritik von Susan Reynolds dar.",
+     "Prüfe die Lehnspyramide an Quellen.",
+     "Erläutere den Begriff Mehrfachvasallität.",
+     "Beurteile den Nutzen historischer Modelle."
+    ],
+    "test": [
+     "Wer beschrieb das klassische Lehnswesen?",
+     "Wer kritisierte das Modell 1994?",
+     "Was ist ein Benefizium?",
+     "Gibt es die Lehnspyramide in Quellen?",
+     "Was ist Mehrfachvasallität?"
+    ],
+    "steps": [
+     "Stelle das Modell dar.",
+     "Erkläre die Kritik am Modell.",
+     "Prüfe das Modell an Quellen.",
+     "Beurteile den Modellbegriff."
+    ],
+    "answers": [
+     "François-Louis Ganshof",
+     "Susan Reynolds",
+     "ein verliehenes Gut",
+     "Nein",
+     "Bindung eines Vasallen an mehrere Herren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Ritual und symbolische Kommunikation",
+    "theory": "Die Mediävistik (Althoff, Stollberg-Rilinger für die Frühe Neuzeit) untersucht Rituale als Mittel der Ordnung: Krönungen, Huldigungen, Unterwerfungen, Mahlgemeinschaften. Philippe Buc warnte vor einer zu wörtlichen Lektüre, da Quellen Rituale gestalten und deuten.",
+    "sample": "Bei der Krönung Ottos I. 936 in Aachen dienten Herzöge beim Mahl als Truchsess, Kämmerer, Mundschenk und Marschall.",
+    "worked": "Der Hofdienst der Herzöge symbolisierte ihre Unterordnung und Einbindung. Widukind von Corvey schildert dies mit eigener Absicht.",
+    "exercises": [
+     "Erkläre den Begriff symbolische Kommunikation.",
+     "Analysiere den Bericht über die Krönung Ottos I.",
+     "Erläutere Bucs Kritik an der Ritualforschung.",
+     "Vergleiche Rituale der Unterwerfung und Krönung.",
+     "Beurteile Chancen und Grenzen der Ritualforschung."
+    ],
+    "test": [
+     "Wann wurde Otto I. in Aachen gekrönt?",
+     "Wer berichtet darüber?",
+     "Welche Ämter übernahmen die Herzöge?",
+     "Wer kritisierte die Ritualforschung?",
+     "Was symbolisierte der Hofdienst?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Analysiere eine Quelle.",
+     "Stelle die Kritik dar.",
+     "Beurteile den Ansatz."
+    ],
+    "answers": [
+     "936",
+     "Widukind von Corvey",
+     "Truchsess, Kämmerer, Mundschenk, Marschall",
+     "Philippe Buc",
+     "Unterordnung und Einbindung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Juden im mittelalterlichen Reich",
+    "theory": "Jüdische Gemeinden entstanden früh in Rheinstädten (SchUM: Speyer, Worms, Mainz). Sie standen unter königlichem Schutz als Kammerknechte und zahlten dafür Abgaben. Verfolgungen 1096, 1298, 1336–38 und 1348/49 erschütterten die Gemeinden. In Frankfurt entstand 1462 die Judengasse als Ghetto.",
+    "sample": "Die SchUM-Stätten wurden 2021 zum UNESCO-Weltkulturerbe erklärt.",
+    "worked": "Die Anerkennung würdigt die Bedeutung dieser Gemeinden für das europäische Judentum. Sie macht die lange Geschichte jüdischen Lebens in Deutschland sichtbar.",
+    "exercises": [
+     "Beschreibe die Entstehung der SchUM-Gemeinden.",
+     "Erkläre den Status der Kammerknechtschaft.",
+     "Ordne die großen Verfolgungswellen zeitlich.",
+     "Erläutere die Geschichte der Frankfurter Judengasse.",
+     "Beurteile Schutz und Gefährdung jüdischen Lebens im Mittelalter."
+    ],
+    "test": [
+     "Wofür steht SchUM?",
+     "Wann wurde die Frankfurter Judengasse eingerichtet?",
+     "Unter wessen Schutz standen Juden?",
+     "Wann wurden die SchUM-Stätten Weltkulturerbe?",
+     "Wann fanden die Pestpogrome statt?"
+    ],
+    "steps": [
+     "Beschreibe Gemeinden und Status.",
+     "Ordne die Verfolgungen zeitlich.",
+     "Analysiere ein lokales Beispiel.",
+     "Beurteile die Lage der Gemeinden."
+    ],
+    "answers": [
+     "Speyer, Worms und Mainz",
+     "1462",
+     "des Königs",
+     "2021",
+     "1348/49"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Spätmittelalterliche Verfassung: Goldene Bulle und Reichsreform",
+    "theory": "Die Goldene Bulle 1356 legte die Königswahl durch sieben Kurfürsten in Frankfurt fest. Im 15. Jahrhundert suchte die Reichsreform (Wormser Reichstag 1495) Frieden und Recht zu sichern: Ewiger Landfriede, Reichskammergericht, Reichssteuer. Peter Moraw beschrieb den Wandel von offener Verfassung zu gestalteter Verdichtung.",
+    "sample": "Der Ewige Landfriede 1495 verbot jede Fehde im Reich.",
+    "worked": "Das Verbot sollte Gewalt durch Recht ersetzen. Es zeigt den Übergang zu staatlichem Gewaltmonopol.",
+    "exercises": [
+     "Erkläre die Regelungen der Goldenen Bulle.",
+     "Beschreibe die Ergebnisse des Wormser Reichstags 1495.",
+     "Erläutere Moraws Begriff gestaltete Verdichtung.",
+     "Analysiere das Fehdeverbot als Quelle.",
+     "Beurteile die Bedeutung der Reichsreform."
+    ],
+    "test": [
+     "Wann wurde die Goldene Bulle erlassen?",
+     "Wann fand der Wormser Reichstag statt?",
+     "Was verbot der Ewige Landfriede?",
+     "Wer prägte den Begriff gestaltete Verdichtung?",
+     "Wo wurde der König gewählt?"
+    ],
+    "steps": [
+     "Nenne die Regelungen.",
+     "Beschreibe Reformen.",
+     "Stelle Forschungskonzepte dar.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "1356",
+     "1495",
+     "die Fehde",
+     "Peter Moraw",
+     "in Frankfurt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Die Hanse und der Fernhandel",
+    "theory": "Die Hanse war ein Verbund von Kaufleuten und Städten (Lübeck als Vorort) mit Kontoren in London, Brügge, Bergen und Nowgorod. Sie handelte mit Getreide, Holz, Fisch, Pelzen und Tuch. Ihre Macht beruhte auf Privilegien und Netzwerken, nicht auf einer festen Verfassung.",
+    "sample": "Der Frieden von Stralsund 1370 nach dem Krieg gegen Dänemark bestätigte die Handelsprivilegien der Hanse.",
+    "worked": "Der Frieden markiert den Höhepunkt hansischer Macht. Er zeigt, dass ein Städtebund militärisch erfolgreich sein konnte.",
+    "exercises": [
+     "Beschreibe Organisation und Kontore der Hanse.",
+     "Analysiere den Frieden von Stralsund.",
+     "Erkläre die Bedeutung von Netzwerken für den Fernhandel.",
+     "Erläutere Ursachen des Niedergangs der Hanse.",
+     "Vergleiche Hanse und oberdeutsche Handelshäuser."
+    ],
+    "test": [
+     "Welche Stadt war Vorort der Hanse?",
+     "Wann wurde der Frieden von Stralsund geschlossen?",
+     "Wo hatte die Hanse Kontore?",
+     "Welche Waren wurden gehandelt?",
+     "Hatte die Hanse eine feste Verfassung?"
+    ],
+    "steps": [
+     "Beschreibe die Organisation.",
+     "Analysiere ein Ereignis.",
+     "Erkläre wirtschaftliche Grundlagen.",
+     "Beurteile den Niedergang."
+    ],
+    "answers": [
+     "Lübeck",
+     "1370",
+     "in London, Brügge, Bergen und Nowgorod",
+     "Getreide, Holz, Fisch, Pelze, Tuch",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Bildung und Universitäten im Mittelalter",
+    "theory": "Seit dem 12. Jahrhundert entstanden Universitäten als Genossenschaften von Lehrenden und Lernenden (Bologna, Paris). Im Reich folgten Prag (1348), Wien (1365) und Heidelberg (1386). Das Studium begann mit den Artes liberales, danach Theologie, Recht oder Medizin. Die Scholastik verband Glauben und Vernunft.",
+    "sample": "Thomas von Aquin ordnete in der Summa theologiae Fragen, Einwände und Antworten systematisch.",
+    "worked": "Die scholastische Methode führt Argumente und Gegenargumente zusammen. Sie prägte das wissenschaftliche Denken.",
+    "exercises": [
+     "Erkläre die Entstehung der Universitäten.",
+     "Beschreibe den Studienaufbau im Mittelalter.",
+     "Analysiere die scholastische Methode.",
+     "Erläutere die Bedeutung der Universitätsgründungen im Reich.",
+     "Vergleiche mittelalterliche und heutige Universitäten."
+    ],
+    "test": [
+     "Welche Universität im Reich wurde 1348 gegründet?",
+     "Was sind die Artes liberales?",
+     "Wer schrieb die Summa theologiae?",
+     "Welche Fakultäten folgten auf die Artes?",
+     "Wann wurde Heidelberg gegründet?"
+    ],
+    "steps": [
+     "Beschreibe die Entstehung.",
+     "Erkläre den Studienaufbau.",
+     "Analysiere eine Methode.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "Prag",
+     "die sieben freien Künste",
+     "Thomas von Aquin",
+     "Theologie, Recht und Medizin",
+     "1386"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Der Dreißigjährige Krieg und der Westfälische Frieden",
+    "theory": "Der Krieg (1618–1648) verband Konfessionskonflikt, Ständekampf und europäische Machtpolitik. Teile des Reiches verloren ein Drittel der Bevölkerung. Der Westfälische Frieden sicherte Konfessionsparität, die Rechte der Reichsstände und wird oft als Ursprung des modernen Staatensystems gedeutet, was die Forschung relativiert.",
+    "sample": "Grimmelshausens Simplicissimus (1668) schildert die Gewalt marodierender Soldaten gegen Bauern.",
+    "worked": "Der Roman ist literarisch gestaltet, verarbeitet aber Erfahrungen des Autors. Er ist eine Quelle für Wahrnehmung des Krieges.",
+    "exercises": [
+     "Beschreibe die Phasen des Dreißigjährigen Krieges.",
+     "Analysiere eine Szene aus dem Simplicissimus als Quelle.",
+     "Erläutere die Bestimmungen des Westfälischen Friedens.",
+     "Diskutiere den Mythos vom westfälischen Staatensystem.",
+     "Beurteile die demographischen Folgen."
+    ],
+    "test": [
+     "Wann dauerte der Dreißigjährige Krieg?",
+     "Wer schrieb den Simplicissimus?",
+     "Wo wurde Frieden geschlossen?",
+     "Was sicherte der Frieden für die Konfessionen?",
+     "Wie viel Bevölkerung verloren manche Regionen?"
+    ],
+    "steps": [
+     "Ordne die Phasen des Krieges.",
+     "Analysiere eine literarische Quelle.",
+     "Erkläre die Friedensregelungen.",
+     "Beurteile Deutungen."
+    ],
+    "answers": [
+     "1618–1648",
+     "Grimmelshausen",
+     "in Münster und Osnabrück",
+     "die Parität",
+     "etwa ein Drittel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Die Französische Revolution in der Forschung",
+    "theory": "Die marxistische Deutung (Lefebvre, Soboul) sah eine bürgerliche Revolution gegen den Feudalismus. Revisionisten (Cobban, Furet) bestritten dies und betonten politische Kultur und Sprache. Neuere Forschung untersucht globale Bezüge, etwa die Haitianische Revolution 1791–1804.",
+    "sample": "François Furet erklärte 1978 die Revolution sei beendet und forderte, sie als politisch-kulturelles Phänomen zu verstehen.",
+    "worked": "Furet wandte sich gegen die marxistische Deutung. Seine Sicht rückte Diskurse und Machtfragen in den Mittelpunkt.",
+    "exercises": [
+     "Stelle die marxistische Deutung dar.",
+     "Erkläre die revisionistische Kritik.",
+     "Analysiere Furets Programm.",
+     "Erläutere die Bedeutung der Haitianischen Revolution.",
+     "Beurteile den Wandel der Revolutionsforschung."
+    ],
+    "test": [
+     "Wer vertrat die marxistische Deutung?",
+     "Wer war ein führender Revisionist?",
+     "Wann fand die Haitianische Revolution statt?",
+     "Was betonte Furet?",
+     "Was sahen Marxisten in der Revolution?"
+    ],
+    "steps": [
+     "Stelle Deutungen gegenüber.",
+     "Analysiere eine Position.",
+     "Ergänze globale Perspektiven.",
+     "Beurteile den Forschungswandel."
+    ],
+    "answers": [
+     "Georges Lefebvre und Albert Soboul",
+     "François Furet",
+     "1791–1804",
+     "politische Kultur und Sprache",
+     "eine bürgerliche Revolution"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Erster Weltkrieg: Gesellschaft und Erfahrung",
+    "theory": "Die neuere Weltkriegsforschung untersucht neben Politik und Militär auch Erfahrungen: Fronterlebnis, Heimatfront, Geschlechterverhältnisse, Gewalt gegen Zivilisten und Kriegsgefangene. Der Begriff totaler Krieg und die Frage nach einer Brutalisierung der Nachkriegsgesellschaften (Mosse) werden diskutiert.",
+    "sample": "George Mosse vertrat die These, der Krieg habe die Gesellschaft brutalisiert und den Faschismus vorbereitet.",
+    "worked": "Die These erklärt politische Gewalt nach 1918. Kritiker betonen, dass viele Veteranen pazifistisch wurden.",
+    "exercises": [
+     "Erkläre den Ansatz der Erfahrungsgeschichte.",
+     "Analysiere Mosses Brutalisierungsthese.",
+     "Beschreibe den Wandel der Geschlechterrollen im Krieg.",
+     "Erläutere den Begriff totaler Krieg.",
+     "Beurteile die Bedeutung des Krieges für das 20. Jahrhundert."
+    ],
+    "test": [
+     "Wer vertrat die Brutalisierungsthese?",
+     "Was untersucht Erfahrungsgeschichte?",
+     "Wurden alle Veteranen gewaltbereit?",
+     "Was ist ein totaler Krieg?",
+     "Welche Gruppen litten neben Soldaten?"
+    ],
+    "steps": [
+     "Nenne neue Fragestellungen.",
+     "Stelle eine These dar.",
+     "Prüfe Gegenargumente.",
+     "Beurteile die Bedeutung."
+    ],
+    "answers": [
+     "George Mosse",
+     "Wahrnehmungen und Erlebnisse von Menschen",
+     "Nein",
+     "ein Krieg, der alle Ressourcen der Gesellschaft mobilisiert",
+     "Zivilisten und Kriegsgefangene"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Holocaustforschung: Ansätze und Debatten",
+    "theory": "Die Holocaustforschung entwickelte sich von der Täterzentrierung (Hilberg) über die Debatte Intentionalismus versus Funktionalismus zur integrierten Geschichte (Saul Friedländer), die Opferperspektive einbezieht. Regionale Studien zeigen die Rolle von Besatzungsverwaltungen und lokaler Kollaboration.",
+    "sample": "Saul Friedländer verbindet Täterdokumente mit Tagebüchern und Briefen der Opfer.",
+    "worked": "Die integrierte Geschichte gibt den Verfolgten eine Stimme. Sie verhindert, dass nur die Sicht der Täter das Geschehen bestimmt.",
+    "exercises": [
+     "Erkläre Hilbergs Beitrag zur Holocaustforschung.",
+     "Stelle Intentionalismus und Funktionalismus gegenüber.",
+     "Analysiere Friedländers Ansatz der integrierten Geschichte.",
+     "Erläutere die Bedeutung regionaler Studien.",
+     "Beurteile die Entwicklung der Forschung."
+    ],
+    "test": [
+     "Wer schrieb Die Vernichtung der europäischen Juden?",
+     "Wer entwickelte die integrierte Geschichte?",
+     "Was betonen Funktionalisten?",
+     "Was betonen Intentionalisten?",
+     "Welche Quellen nutzt Friedländer zusätzlich?"
+    ],
+    "steps": [
+     "Ordne Forschungsphasen.",
+     "Stelle die Forschungsansätze dar.",
+     "Analysiere eine Methode.",
+     "Beurteile den Fortschritt."
+    ],
+    "answers": [
+     "Raul Hilberg",
+     "Saul Friedländer",
+     "Strukturen und kumulative Radikalisierung",
+     "Hitlers Absicht und Planung",
+     "Tagebücher und Briefe der Opfer"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Geschichte der Bundesrepublik: Erfolgsgeschichte?",
+    "theory": "Die Bundesrepublik wird oft als geglückte Demokratie (Edgar Wolfrum) beschrieben. Kritische Ansätze betonen NS-Kontinuitäten in Eliten, Ausgrenzung von Gastarbeitern und Konflikte um 1968. Die Zeitgeschichte untersucht heute auch Strukturbrüche seit den 1970er-Jahren (nach dem Boom, Doering-Manteuffel/Raphael).",
+    "sample": "Doering-Manteuffel und Raphael sprechen von einem Strukturbruch nach dem Boom ab 1973.",
+    "worked": "Die These verbindet Ölkrise, Deindustrialisierung und Wertewandel. Sie erklärt die Gegenwart aus den 1970er-Jahren.",
+    "exercises": [
+     "Stelle die Erzählung der geglückten Demokratie dar.",
+     "Nenne kritische Gegenargumente.",
+     "Erkläre die These nach dem Boom.",
+     "Erläutere NS-Kontinuitäten in Behörden der frühen Bundesrepublik.",
+     "Beurteile die Bundesrepublik als Erfolgsgeschichte."
+    ],
+    "test": [
+     "Wer schrieb über die geglückte Demokratie?",
+     "Ab wann sprechen Historiker vom Strukturbruch?",
+     "Was löste 1973 eine Krise aus?",
+     "Gab es NS-Kontinuitäten in Behörden?",
+     "Wer prägte die These nach dem Boom?"
+    ],
+    "steps": [
+     "Stelle die Leiterzählung dar.",
+     "Nenne Gegenargumente.",
+     "Erkläre eine Strukturthese.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "Edgar Wolfrum",
+     "ab 1973",
+     "die Ölkrise",
+     "Ja",
+     "Doering-Manteuffel und Raphael"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Kolonialgeschichte und Postkolonialismus",
+    "theory": "Die deutsche Kolonialgeschichte wurde lange vernachlässigt. Postkoloniale Ansätze (Said, Spivak) untersuchen Machtverhältnisse, Wissen und Repräsentation. Debatten betreffen den Völkermord an Herero und Nama, Rückgaben von Kulturgütern (Benin-Bronzen) und die Frage nach Kontinuitäten zum Nationalsozialismus.",
+    "sample": "Deutschland gab 2022 Eigentumsrechte an über tausend Benin-Bronzen an Nigeria zurück.",
+    "worked": "Die Rückgabe zeigt den Wandel im Umgang mit kolonialem Erbe. Sie ist Teil einer Debatte über Provenienz und Gerechtigkeit.",
+    "exercises": [
+     "Erkläre Grundideen postkolonialer Theorie.",
+     "Beschreibe die Debatte um die Benin-Bronzen.",
+     "Erläutere die Kontinuitätsthese von Kolonialismus zum Nationalsozialismus.",
+     "Analysiere ein Museumsobjekt nach seiner Provenienz.",
+     "Beurteile den Umgang mit kolonialem Erbe in Deutschland."
+    ],
+    "test": [
+     "Wer schrieb Orientalism?",
+     "Wann gab Deutschland Benin-Bronzen zurück?",
+     "An welches Land wurden sie übertragen?",
+     "Was ist Provenienzforschung?",
+     "Welcher Völkermord wird diskutiert?"
+    ],
+    "steps": [
+     "Erkläre theoretische Ansätze.",
+     "Beschreibe aktuelle Debatten.",
+     "Analysiere ein Objekt.",
+     "Beurteile den Umgang."
+    ],
+    "answers": [
+     "Edward Said",
+     "2022",
+     "an Nigeria",
+     "die Erforschung der Herkunft von Objekten",
+     "an den Herero und Nama"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Historismus: Ranke und die Verwissenschaftlichung",
+    "theory": "Im 19. Jahrhundert wurde Geschichte zur Wissenschaft. Leopold von Ranke forderte zu zeigen, wie es eigentlich gewesen, und begründete das Seminar mit Quellenkritik. Der Historismus betonte Individualität und Entwicklung, konzentrierte sich aber auf Staat, Politik und große Männer.",
+    "sample": "Ranke 1824: Man habe der Historie das Amt beigemessen, die Vergangenheit zu richten; er wolle bloß zeigen, wie es eigentlich gewesen.",
+    "worked": "Ranke grenzt sich von moralisierender Geschichtsschreibung ab. Wie es eigentlich gewesen meint auch das Wesentliche, nicht naive Objektivität.",
+    "exercises": [
+     "Erkläre Rankes Programm.",
+     "Analysiere den berühmten Satz Rankes im Kontext.",
+     "Beschreibe die Merkmale des Historismus.",
+     "Erläutere Kritik am Historismus.",
+     "Beurteile Rankes Bedeutung für die heutige Methodik."
+    ],
+    "test": [
+     "Wer forderte zu zeigen, wie es eigentlich gewesen?",
+     "Wann schrieb Ranke diesen Satz?",
+     "Worauf konzentrierte sich der Historismus?",
+     "Welche Lehrform begründete Ranke?",
+     "Was betonte der Historismus?"
+    ],
+    "steps": [
+     "Nenne Kontext und Programm.",
+     "Analysiere eine Kernaussage.",
+     "Beschreibe Merkmale.",
+     "Beurteile die vorgebrachte Kritik."
+    ],
+    "answers": [
+     "Leopold von Ranke",
+     "1824",
+     "auf Staat, Politik und große Männer",
+     "das Seminar",
+     "Individualität und Entwicklung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Annales und Sozialgeschichte",
+    "theory": "Die französische Annales-Schule (Bloch, Febvre, Braudel) wandte sich gegen Ereignisgeschichte und untersuchte Strukturen, Mentalitäten und lange Dauer (longue durée). In Deutschland entwickelte die Bielefelder Schule (Wehler, Kocka) eine Historische Sozialwissenschaft mit Theorien aus Soziologie und Ökonomie.",
+    "sample": "Braudel unterschied drei Zeitebenen: die fast unbewegliche Geschichte der Umwelt, die langsame der Strukturen und die schnelle der Ereignisse.",
+    "worked": "Das Modell relativiert die Bedeutung einzelner Ereignisse. Es lenkt den Blick auf Geographie, Wirtschaft und Gesellschaft.",
+    "exercises": [
+     "Nenne zentrale Vertreter der Annales.",
+     "Erkläre Braudels drei Zeitebenen.",
+     "Beschreibe das Programm der Bielefelder Schule.",
+     "Vergleiche Annales und Historische Sozialwissenschaft.",
+     "Beurteile Stärken und Schwächen der Strukturgeschichte."
+    ],
+    "test": [
+     "Wer gründete die Annales?",
+     "Was bedeutet longue durée?",
+     "Wer gehörte zur Bielefelder Schule?",
+     "Welche Zeitebenen unterschied Braudel?",
+     "Wogegen wandten sich die Annales?"
+    ],
+    "steps": [
+     "Nenne Vertreter und Ziele.",
+     "Erkläre ein zentrales Modell.",
+     "Vergleiche die beiden Schulen.",
+     "Beurteile den Ansatz."
+    ],
+    "answers": [
+     "Marc Bloch und Lucien Febvre",
+     "die lange Dauer",
+     "Wehler und Kocka",
+     "Umwelt, Strukturen, Ereignisse",
+     "gegen reine Ereignisgeschichte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Kulturgeschichte und linguistic turn",
+    "theory": "Seit den 1980er-Jahren rückten Bedeutungen, Wahrnehmungen und Sprache in den Mittelpunkt. Alltagsgeschichte, Mikrogeschichte (Ginzburg) und Kulturgeschichte fragen nach Sinnwelten. Der linguistic turn (Hayden White) betont, dass Geschichtsschreibung Erzählung ist. Kritiker warnen vor Relativismus.",
+    "sample": "Carlo Ginzburgs Der Käse und die Würmer rekonstruiert das Weltbild eines Müllers aus Inquisitionsakten.",
+    "worked": "Die Mikrogeschichte erschließt aus einem Einzelfall Volkskultur. Sie zeigt, wie Quellen der Mächtigen gegen den Strich gelesen werden.",
+    "exercises": [
+     "Erkläre das Programm der Mikrogeschichte.",
+     "Analysiere Ginzburgs Vorgehen.",
+     "Erläutere Hayden Whites These zur Narrativität.",
+     "Diskutiere den Vorwurf des Relativismus.",
+     "Vergleiche Sozial- und Kulturgeschichte."
+    ],
+    "test": [
+     "Wer schrieb Der Käse und die Würmer?",
+     "Was ist Mikrogeschichte?",
+     "Wer prägte die These der Narrativität?",
+     "Was betont der linguistic turn?",
+     "Aus welchen Akten stammt Ginzburgs Material?"
+    ],
+    "steps": [
+     "Nenne die neuen Ansätze.",
+     "Analysiere ein Beispiel.",
+     "Erkläre theoretische Thesen.",
+     "Beurteile die vorgebrachte Kritik."
+    ],
+    "answers": [
+     "Carlo Ginzburg",
+     "Geschichte im kleinen Ausschnitt",
+     "Hayden White",
+     "Sprache und Erzählung",
+     "aus Inquisitionsakten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Geschichtskultur und Erinnerung: Theorien",
+    "theory": "Maurice Halbwachs prägte den Begriff des kollektiven Gedächtnisses, Jan und Aleida Assmann unterschieden kommunikatives (etwa drei Generationen) und kulturelles Gedächtnis. Pierre Nora untersuchte Erinnerungsorte (lieux de mémoire). Diese Ansätze erklären, wie Gesellschaften Vergangenheit vergegenwärtigen.",
+    "sample": "Die Deutschen Erinnerungsorte (François/Schulze) behandeln etwa Goethe, die Mauer, den Volkswagen und Auschwitz.",
+    "worked": "Die Auswahl zeigt, dass Erinnerungsorte materiell oder symbolisch sein können. Sie spiegelt Identitätsdebatten.",
+    "exercises": [
+     "Erkläre Halbwachs Begriff des kollektiven Gedächtnisses.",
+     "Unterscheide kommunikatives und kulturelles Gedächtnis.",
+     "Erläutere Noras Konzept der Erinnerungsorte.",
+     "Untersuche einen deutschen Erinnerungsort.",
+     "Beurteile Gedächtnistheorien als Werkzeug der Geschichtswissenschaft."
+    ],
+    "test": [
+     "Wer prägte den Begriff kollektives Gedächtnis?",
+     "Wie lange reicht das kommunikative Gedächtnis?",
+     "Wer untersuchte lieux de mémoire?",
+     "Wer gab die Deutschen Erinnerungsorte heraus?",
+     "Was unterscheidet das Ehepaar Assmann?"
+    ],
+    "steps": [
+     "Nenne Theorien und Vertreter.",
+     "Erkläre zentrale Begriffe.",
+     "Wende sie auf ein Beispiel an.",
+     "Beurteile ihren Nutzen."
+    ],
+    "answers": [
+     "Maurice Halbwachs",
+     "etwa drei Generationen",
+     "Pierre Nora",
+     "Étienne François und Hagen Schulze",
+     "kommunikatives und kulturelles Gedächtnis"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Geschichte der Geschichtswissenschaft im Nationalsozialismus",
+    "theory": "Viele Historiker unterstützten den Nationalsozialismus; die Ostforschung lieferte Begründungen für Expansion. Auf dem Frankfurter Historikertag 1998 wurde die NS-Vergangenheit von Lehrern späterer Sozialhistoriker wie Werner Conze und Theodor Schieder kontrovers diskutiert. Das Fach musste seine eigene Geschichte kritisch aufarbeiten.",
+    "sample": "Theodor Schieder verfasste 1939 eine Denkschrift zur Bevölkerungsverschiebung in Polen.",
+    "worked": "Die Denkschrift zeigt die Verstrickung eines später führenden Historikers. Sie wirft Fragen nach Kontinuität und Verantwortung auf.",
+    "exercises": [
+     "Erkläre die Rolle der Ostforschung im Nationalsozialismus.",
+     "Beschreibe die Debatte auf dem Historikertag 1998.",
+     "Analysiere Schieders Denkschrift als Quelle.",
+     "Erläutere Kontinuitäten nach 1945.",
+     "Beurteile die Selbstaufarbeitung des Fachs."
+    ],
+    "test": [
+     "Wo fand der Historikertag 1998 statt?",
+     "Wer verfasste 1939 eine Denkschrift zu Polen?",
+     "Was lieferte die Ostforschung?",
+     "Welche Historiker standen im Zentrum der Debatte?",
+     "Musste das Fach seine Geschichte aufarbeiten?"
+    ],
+    "steps": [
+     "Beschreibe die Verstrickung.",
+     "Analysiere eine Quelle.",
+     "Erkläre Kontinuitäten.",
+     "Beurteile die Aufarbeitung."
+    ],
+    "answers": [
+     "in Frankfurt am Main",
+     "Theodor Schieder",
+     "Begründungen für Expansion",
+     "Werner Conze und Theodor Schieder",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Public History und digitale Geschichtswissenschaft",
+    "theory": "Public History untersucht und gestaltet Geschichte in der Öffentlichkeit: Museen, Medien, Gedenkstätten, Geschichtstourismus. Digital History nutzt digitale Editionen, Datenbanken, Textmining und Netzwerkanalysen. Beide verändern Berufsfelder und Methoden, werfen aber Fragen nach Quellenkritik digitaler Daten auf.",
+    "sample": "Eine Netzwerkanalyse der Korrespondenz Martin Luthers zeigt zentrale Briefpartner und regionale Verteilungen.",
+    "worked": "Die Methode macht große Datenmengen sichtbar. Ihre Ergebnisse müssen hermeneutisch interpretiert werden.",
+    "exercises": [
+     "Definiere Public History.",
+     "Beschreibe Methoden der Digital History.",
+     "Analysiere eine digitale Edition.",
+     "Erläutere Probleme der Quellenkritik digitaler Daten.",
+     "Beurteile Chancen digitaler Methoden für Studierende."
+    ],
+    "test": [
+     "Was ist Public History?",
+     "Was ist Textmining?",
+     "Was zeigt eine Netzwerkanalyse?",
+     "Ersetzen digitale Methoden die Interpretation?",
+     "Wo wirkt Public History?"
+    ],
+    "steps": [
+     "Definiere die Felder.",
+     "Nenne digitale Methoden.",
+     "Analysiere ein digitales Werkzeug.",
+     "Beurteile Chancen und Grenzen."
+    ],
+    "answers": [
+     "Geschichte in der Öffentlichkeit",
+     "automatische Auswertung großer Textmengen",
+     "Beziehungen und Verbindungen",
+     "Nein",
+     "in Museen, Medien und Gedenkstätten"
+    ]
+   }
+  }
+ }
+}

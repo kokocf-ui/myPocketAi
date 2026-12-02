@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "fb340398e20126b8b03a5f7932b5f1e802ea6fe3b0717c9f40f949a6e3edbe55",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Geschichte (ab 2024/25), Einführungsphase E1–E3: Herrschaft und Gesellschaft in Antike und Mittelalter, Frühe Neuzeit, langes 19. Jahrhundert; Kompetenzbereiche Analyse, Urteil und Geschichtskultur; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Einführungsphase (Klasse 11)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Geschichte als Rekonstruktion",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03"
+   ]
+  },
+  {
+   "title": "E1 Herrschaft und Gesellschaft in Antike und Mittelalter",
+   "keys": [
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05",
+    "eu-year-de-medium-11-l06",
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09"
+   ]
+  },
+  {
+   "title": "E2 Frühe Neuzeit: Herrschaft im Wandel",
+   "keys": [
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12",
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14"
+   ]
+  },
+  {
+   "title": "E3 Das lange 19. Jahrhundert",
+   "keys": [
+    "eu-year-de-medium-11-l15",
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20"
+   ]
+  },
+  {
+   "title": "Kompetenzen und Geschichtskultur",
+   "keys": [
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Vergangenheit und Geschichte unterscheiden",
+    "theory": "Die Vergangenheit ist vorbei und nicht direkt zugänglich. Geschichte ist eine Rekonstruktion: Historikerinnen und Historiker stellen Fragen an Quellen und erzählen daraus begründete Zusammenhänge. Geschichte ist daher perspektivisch, standortgebunden und revidierbar, aber nicht beliebig, weil sie an Quellen überprüfbar bleibt.",
+    "sample": "Zwei Darstellungen der Französischen Revolution, eine von 1850 und eine von 1989, bewerten die Jakobiner unterschiedlich.",
+    "worked": "Beide Autoren nutzen ähnliche Quellen, stellen aber andere Fragen aus ihrer Gegenwart. Die Unterschiede zeigen die Standortgebundenheit historischer Urteile.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Vergangenheit und Geschichte.",
+     "Warum ist Geschichte nicht beliebig?",
+     "Nenne Faktoren, die historische Darstellungen prägen.",
+     "Vergleiche zwei Schulbuchdarstellungen zum selben Thema aus verschiedenen Jahrzehnten.",
+     "Erläutere den Begriff Triftigkeit einer historischen Erzählung."
+    ],
+    "test": [
+     "Ist die Vergangenheit direkt zugänglich?",
+     "Was ist Geschichte?",
+     "Warum unterscheiden sich Darstellungen?",
+     "Woran bleibt Geschichte überprüfbar?",
+     "Was bedeutet revidierbar?"
+    ],
+    "steps": [
+     "Trenne Vergangenheit und Geschichte begrifflich.",
+     "Beschreibe die Arbeit mit Fragen und Quellen.",
+     "Erkläre die Standortgebundenheit von Urteilen.",
+     "Begründe die Grenzen der Beliebigkeit."
+    ],
+    "answers": [
+     "Nein",
+     "eine begründete Rekonstruktion der Vergangenheit",
+     "weil Fragen und Standorte verschieden sind",
+     "an Quellen",
+     "durch neue Quellen oder Fragen veränderbar"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Quellenkritik: äußere und innere Kritik",
+    "theory": "Bei der äußeren Kritik prüft man Echtheit, Entstehungszeit, Überlieferung und Quellengattung. Die innere Kritik fragt nach Verfasser, Adressat, Absicht, Standort und Glaubwürdigkeit. Erst danach folgt die Interpretation im historischen Kontext. Die Konstantinische Schenkung zeigt, dass Fälschungen lange wirken können.",
+    "sample": "Lorenzo Valla wies 1440 nach, dass die Konstantinische Schenkung eine Fälschung ist.",
+    "worked": "Valla erkannte am Sprachgebrauch, dass der Text nicht aus dem 4. Jahrhundert stammen konnte. Das ist ein frühes Beispiel für äußere Quellenkritik.",
+    "exercises": [
+     "Unterscheide äußere und innere Quellenkritik.",
+     "Erläutere Vallas Vorgehen bei der Konstantinischen Schenkung.",
+     "Formuliere Leitfragen zur inneren Kritik eines Briefes.",
+     "Warum kann auch eine Fälschung eine wertvolle Quelle sein?",
+     "Wende die Quellenkritik auf eine selbst gewählte Quelle an."
+    ],
+    "test": [
+     "Was prüft die äußere Kritik?",
+     "Was fragt die innere Kritik?",
+     "Wer entlarvte die Konstantinische Schenkung?",
+     "Wann geschah das?",
+     "Woran erkannte er die Fälschung?"
+    ],
+    "steps": [
+     "Prüfe Echtheit und Entstehung.",
+     "Analysiere Verfasser, Adressat und Absicht.",
+     "Bewerte die Glaubwürdigkeit der Aussagen.",
+     "Interpretiere die Quelle im Kontext."
+    ],
+    "answers": [
+     "Echtheit, Zeit, Überlieferung und Gattung",
+     "nach Verfasser, Absicht und Glaubwürdigkeit",
+     "Lorenzo Valla",
+     "1440",
+     "am Sprachgebrauch"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Darstellungen analysieren und Kontroversen erkennen",
+    "theory": "Darstellungen sind nachträgliche Deutungen, etwa Fachtexte, Schulbücher, Filme. Ihre Analyse fragt nach Thema, These, Argumenten, Belegen und Perspektive. Unterschiedliche Deutungen zum selben Gegenstand heißen Kontroversen. Man vergleicht sie kriteriengeleitet und beurteilt ihre Plausibilität.",
+    "sample": "Historiker streiten, ob die Reichsgründung 1871 eher Ergebnis von Bismarcks Politik oder von wirtschaftlichen und nationalen Kräften war.",
+    "worked": "Beide Deutungen gewichten Faktoren unterschiedlich. Ein Vergleich zeigt, welche Belege jede Position anführt und wo sie Lücken hat.",
+    "exercises": [
+     "Unterscheide Quelle und Darstellung an einem Beispiel.",
+     "Arbeite These und Argumente eines Fachtextes heraus.",
+     "Vergleiche zwei Deutungen der Reichsgründung.",
+     "Formuliere Kriterien für die Plausibilität einer Deutung.",
+     "Erkläre, warum Kontroversen für die Geschichtswissenschaft produktiv sind."
+    ],
+    "test": [
+     "Was sind Darstellungen?",
+     "Was ist eine historische Kontroverse?",
+     "Wonach fragt die Analyse einer Darstellung?",
+     "Ist ein Spielfilm eine Quelle oder eine Darstellung?",
+     "Wie vergleicht man Deutungen?"
+    ],
+    "steps": [
+     "Bestimme Thema und These.",
+     "Arbeite Argumente und Belege heraus.",
+     "Vergleiche mit einer anderen Deutung.",
+     "Beurteile die Plausibilität."
+    ],
+    "answers": [
+     "nachträgliche Deutungen der Vergangenheit",
+     "ein Streit um unterschiedliche Deutungen",
+     "nach These, Argumenten und Perspektive",
+     "eine Darstellung (für seine Entstehungszeit eine Quelle)",
+     "kriteriengeleitet"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Athen: Strukturen der direkten Demokratie",
+    "theory": "Im Athen des 5. Jahrhunderts v. Chr. entschied die Volksversammlung (Ekklesia) über Krieg, Frieden und Gesetze. Der Rat der 500 bereitete Beschlüsse vor, Ämter wurden oft durch Los vergeben, Diäten ermöglichten Teilnahme auch Ärmerer. Ausgeschlossen waren Frauen, Metöken und Sklaven.",
+    "sample": "Perikles in der Gefallenenrede (nach Thukydides): Die Verfassung heiße Demokratie, weil sie auf die Mehrheit ausgerichtet sei.",
+    "worked": "Die Rede ist ein idealisierendes Selbstbild, überliefert von Thukydides. Sie muss mit der tatsächlichen Beteiligung kritisch verglichen werden.",
+    "exercises": [
+     "Beschreibe die Institutionen der attischen Demokratie.",
+     "Analysiere die Gefallenenrede des Perikles quellenkritisch.",
+     "Erläutere die Funktion des Losverfahrens.",
+     "Vergleiche die attische mit der heutigen repräsentativen Demokratie.",
+     "Beurteile, ob Athen nach heutigen Maßstäben eine Demokratie war."
+    ],
+    "test": [
+     "Wie hieß die Volksversammlung?",
+     "Wie viele Mitglieder hatte der Rat?",
+     "Wer war von der Teilnahme ausgeschlossen?",
+     "Wozu dienten Diäten?",
+     "Wer überlieferte die Gefallenenrede?"
+    ],
+    "steps": [
+     "Beschreibe die Institutionen.",
+     "Analysiere eine Quelle.",
+     "Erkläre Teilhabe und Ausschluss.",
+     "Beurteile mit heutigen Kriterien."
+    ],
+    "answers": [
+     "Ekklesia",
+     "500",
+     "Frauen, Metöken und Sklaven",
+     "Teilnahme auch Ärmerer zu ermöglichen",
+     "Thukydides"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Rom: Republik und Prinzipat im Vergleich",
+    "theory": "Die römische Republik verteilte Macht auf Magistrate (Konsuln), Senat und Volksversammlungen; die Aristokratie dominierte. Nach Bürgerkriegen errichtete Augustus das Prinzipat: Er wahrte republikanische Formen, bündelte aber faktisch alle Macht. Die Herrschaftslegitimation verschob sich von Gesetzen und Tradition zur Person.",
+    "sample": "Augustus in seinem Tatenbericht: Er habe die Republik wiederhergestellt und an Ansehen alle übertroffen, an Amtsgewalt aber nicht mehr gehabt als seine Kollegen.",
+    "worked": "Augustus verschleiert seine Alleinherrschaft. Der Text zeigt, wie Herrschaft durch Rückgriff auf republikanische Werte legitimiert wurde.",
+    "exercises": [
+     "Beschreibe die Verfassung der römischen Republik.",
+     "Erkläre den Übergang zum Prinzipat.",
+     "Analysiere den Tatenbericht des Augustus.",
+     "Vergleiche die Herrschaftslegitimation in Republik und Prinzipat.",
+     "Erörtere, ob das Prinzipat eine verschleierte Monarchie war."
+    ],
+    "test": [
+     "Wer waren die obersten Beamten der Republik?",
+     "Wer errichtete das Prinzipat?",
+     "Wie heißt der Tatenbericht des Augustus?",
+     "Welche Schicht dominierte die Republik?",
+     "Behielt Augustus republikanische Formen bei?"
+    ],
+    "steps": [
+     "Beschreibe die republikanische Ordnung.",
+     "Erkläre die Krise der Republik.",
+     "Analysiere die Selbstdarstellung des Augustus.",
+     "Vergleiche die Legitimationsformen."
+    ],
+    "answers": [
+     "die Konsuln",
+     "Augustus",
+     "Res Gestae",
+     "die Aristokratie",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Mittelalter: Personenverbandsstaat und Feudalordnung",
+    "theory": "Mittelalterliche Herrschaft beruhte auf persönlichen Bindungen (Personenverbandsstaat): Der König gab Lehen, Vasallen schuldeten Treue, Rat und Hilfe. Herrschaft war Reiseherrschaft und brauchte Rituale. Die Grundherrschaft band Bauern an Herren. Die Kirche legitimierte Herrschaft religiös.",
+    "sample": "Ein Lehnseid aus dem 11. Jahrhundert: Der Vasall gelobt Treue mit gefalteten Händen in den Händen des Herrn.",
+    "worked": "Das Ritual stiftet eine wechselseitige Bindung. Es zeigt, dass Herrschaft weniger auf Institutionen als auf persönlichen Beziehungen beruhte.",
+    "exercises": [
+     "Erkläre den Begriff Personenverbandsstaat.",
+     "Beschreibe das Lehnswesen als Modell und Wirklichkeit.",
+     "Analysiere ein Lehnsritual.",
+     "Vergleiche mittelalterliche und antike Herrschaftsformen.",
+     "Beurteile Grenzen des Lehnspyramiden-Modells."
+    ],
+    "test": [
+     "Worauf beruhte mittelalterliche Herrschaft?",
+     "Was schuldete der Vasall?",
+     "Was ist Reiseherrschaft?",
+     "Wer legitimierte Herrschaft religiös?",
+     "Was band Bauern an Herren?"
+    ],
+    "steps": [
+     "Erläutere die Grundbegriffe.",
+     "Beschreibe die gegenseitigen Pflichten.",
+     "Analysiere Rituale der Bindung.",
+     "Vergleiche mit der Antike."
+    ],
+    "answers": [
+     "auf persönlichen Bindungen",
+     "Treue, Rat und Hilfe",
+     "Herrschaft durch Umherziehen des Königs",
+     "die Kirche",
+     "die Grundherrschaft"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Investiturstreit: geistliche und weltliche Gewalt",
+    "theory": "Im Investiturstreit ging es darum, wer Bischöfe einsetzen darf. Papst Gregor VII. bannte 1076 König Heinrich IV., der 1077 in Canossa Buße tat. Das Wormser Konkordat 1122 trennte geistliche und weltliche Einsetzung. Der Konflikt trug langfristig zur Trennung von Kirche und Staat bei.",
+    "sample": "Der Dictatus Papae (1075) beansprucht, der Papst dürfe Kaiser absetzen.",
+    "worked": "Der Text erhebt einen umfassenden päpstlichen Vorrang. Er stellt die sakrale Stellung des Königs grundsätzlich in Frage.",
+    "exercises": [
+     "Erkläre die Streitfrage des Investiturstreits.",
+     "Analysiere den Dictatus Papae.",
+     "Deute den Gang nach Canossa aus verschiedenen Perspektiven.",
+     "Was regelte das Wormser Konkordat?",
+     "Erörtere die langfristige Bedeutung für Europa."
+    ],
+    "test": [
+     "Worum ging es im Investiturstreit?",
+     "Welcher Papst bannte Heinrich IV.?",
+     "Wann ging Heinrich nach Canossa?",
+     "Wann wurde das Wormser Konkordat geschlossen?",
+     "Was beanspruchte der Dictatus Papae?"
+    ],
+    "steps": [
+     "Nenne die Streitfrage.",
+     "Beschreibe den Verlauf.",
+     "Analysiere Quellen beider Seiten.",
+     "Beurteile die langfristigen Folgen."
+    ],
+    "answers": [
+     "um die Einsetzung von Bischöfen",
+     "Gregor VII.",
+     "1077",
+     "1122",
+     "das Recht, Kaiser abzusetzen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Stadt und Bürgertum im Mittelalter",
+    "theory": "Mit Handel und Handwerk wuchsen ab dem 11. Jahrhundert Städte. Bürger erkämpften Freiheiten und Selbstverwaltung durch Räte. „Stadtluft macht frei“ beschreibt die Möglichkeit, Hörigkeit zu verlassen. Frankfurt wurde Messe- und Wahlstadt. Die Stadt bildete eine eigene Rechts- und Sozialordnung.",
+    "sample": "Das Frankfurter Messeprivileg Kaiser Friedrichs II. von 1240 stellt Messebesucher unter kaiserlichen Schutz.",
+    "worked": "Das Privileg zeigt die Verbindung von Königsherrschaft und Handel. Schutz der Händler förderte den Aufstieg Frankfurts.",
+    "exercises": [
+     "Erkläre die Ursachen des Städtewachstums.",
+     "Erläutere den Satz Stadtluft macht frei.",
+     "Analysiere das Frankfurter Messeprivileg.",
+     "Vergleiche städtische und ländliche Gesellschaft.",
+     "Beurteile die Bedeutung der Städte für die Moderne."
+    ],
+    "test": [
+     "Ab wann wuchsen Städte stark?",
+     "Wer regierte die Stadt?",
+     "Wann erhielt Frankfurt das Messeprivileg?",
+     "Was bedeutet Stadtluft macht frei?",
+     "Welche Rolle hatte Frankfurt im Reich?"
+    ],
+    "steps": [
+     "Nenne Ursachen der Stadtentwicklung.",
+     "Beschreibe die städtische Ordnung.",
+     "Analysiere ein Privileg.",
+     "Bewerte die langfristige Bedeutung."
+    ],
+    "answers": [
+     "ab dem 11. Jahrhundert",
+     "der Rat",
+     "1240",
+     "Man konnte die Hörigkeit verlassen.",
+     "Messe- und Wahlstadt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Begegnung und Konflikt: Kreuzzüge und Mittelmeerwelt",
+    "theory": "Ab 1096 zogen Kreuzfahrer auf Aufruf Papst Urbans II. ins Heilige Land. Die Kreuzzüge brachten Gewalt, auch gegen Juden im Rheinland, aber auch Austausch von Waren und Wissen mit der islamischen Welt. Arabische Gelehrte bewahrten antikes Wissen, das über Spanien und Sizilien nach Europa gelangte.",
+    "sample": "Ein jüdischer Chronist berichtet 1096 von der Ermordung der Juden in Mainz und Worms durch Kreuzfahrer.",
+    "worked": "Die Quelle zeigt die Opferperspektive. Sie widerspricht einer verklärenden Sicht auf die Kreuzzüge und belegt frühe Judenverfolgungen in Deutschland.",
+    "exercises": [
+     "Erkläre die Motive der Kreuzfahrer.",
+     "Analysiere den Bericht über die Pogrome 1096.",
+     "Beschreibe kulturellen Austausch zwischen Orient und Okzident.",
+     "Vergleiche christliche und muslimische Darstellungen der Kreuzzüge.",
+     "Beurteile die Kreuzzüge aus verschiedenen Perspektiven."
+    ],
+    "test": [
+     "Welcher Papst rief zum Kreuzzug auf?",
+     "Wann begann der erste Kreuzzug?",
+     "In welchen Städten wurden 1096 Juden ermordet?",
+     "Über welche Regionen gelangte arabisches Wissen nach Europa?",
+     "Wer bewahrte antikes Wissen?"
+    ],
+    "steps": [
+     "Nenne Anlass und Motive.",
+     "Beschreibe Gewalt und Austausch.",
+     "Analysiere Quellen verschiedener Seiten.",
+     "Formuliere ein mehrperspektivisches Urteil."
+    ],
+    "answers": [
+     "Urban II.",
+     "1096",
+     "in Mainz und Worms",
+     "über Spanien und Sizilien",
+     "arabische Gelehrte"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Reformation und Konfessionalisierung",
+    "theory": "Die Reformation spaltete die abendländische Christenheit. Der Augsburger Religionsfrieden 1555 bestimmte: Der Landesherr legt die Konfession fest (cuius regio, eius religio). Die Konfessionalisierung stärkte die Landesherren, die Kirche, Schule und Moral kontrollierten. Hessen unter Philipp dem Großmütigen wurde früh evangelisch.",
+    "sample": "Philipp von Hessen gründete 1527 in Marburg die erste protestantische Universität.",
+    "worked": "Die Gründung zeigt, wie Landesherren Reformation und Staatsbildung verbanden: Sie bildeten Pfarrer und Beamte für ihr Territorium aus.",
+    "exercises": [
+     "Erkläre den Grundsatz cuius regio, eius religio.",
+     "Erläutere den Begriff Konfessionalisierung.",
+     "Welche Bedeutung hatte die Universität Marburg?",
+     "Beurteile die Folgen des Religionsfriedens für Untertanen.",
+     "Vergleiche Konfessionalisierung in einem katholischen und einem protestantischen Territorium."
+    ],
+    "test": [
+     "Wann wurde der Augsburger Religionsfrieden geschlossen?",
+     "Wer bestimmte die Konfession?",
+     "Wann wurde die Universität Marburg gegründet?",
+     "Wer war Landgraf in Hessen?",
+     "Wen stärkte die Konfessionalisierung?"
+    ],
+    "steps": [
+     "Nenne die Regelung von 1555.",
+     "Erkläre die Konfessionalisierung.",
+     "Zeige ein hessisches Beispiel.",
+     "Beurteile die Folgen für die Herrschaft."
+    ],
+    "answers": [
+     "1555",
+     "der Landesherr",
+     "1527",
+     "Philipp der Großmütige",
+     "die Landesherren"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Absolutismus: Theorie und Praxis",
+    "theory": "Jean Bodin begründete die Souveränität als höchste, unteilbare Gewalt, Thomas Hobbes leitete aus dem Naturzustand die Notwendigkeit eines starken Staates (Leviathan) ab. In der Praxis blieben absolutistische Herrscher auf Adel, Kirche und Stände angewiesen. Die Forschung spricht daher von Grenzen des Absolutismus.",
+    "sample": "Hobbes: Ohne Staat herrsche ein Krieg aller gegen alle; das Leben sei einsam, arm, ekelhaft, tierisch und kurz.",
+    "worked": "Hobbes begründet staatliche Macht vertragstheoretisch, nicht religiös. Damit ist er modern, auch wenn er absolute Herrschaft rechtfertigt.",
+    "exercises": [
+     "Erkläre Bodins Begriff der Souveränität.",
+     "Analysiere Hobbes’ Argumentation zum Naturzustand.",
+     "Vergleiche Gottesgnadentum und Vertragstheorie.",
+     "Erläutere Grenzen absolutistischer Herrschaft an einem Beispiel.",
+     "Beurteile die These vom Mythos Absolutismus."
+    ],
+    "test": [
+     "Wer schrieb den Leviathan?",
+     "Was ist Souveränität nach Bodin?",
+     "Wie beschreibt Hobbes den Naturzustand?",
+     "Auf wen blieben Herrscher angewiesen?",
+     "Wie begründet Hobbes Herrschaft?"
+    ],
+    "steps": [
+     "Stelle die Theorien dar.",
+     "Analysiere eine theoretische Quelle.",
+     "Vergleiche Theorie und Praxis.",
+     "Beurteile die Forschungsthese."
+    ],
+    "answers": [
+     "Thomas Hobbes",
+     "höchste, unteilbare Gewalt",
+     "als Krieg aller gegen alle",
+     "auf Adel, Kirche und Stände",
+     "vertragstheoretisch"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Aufklärung: Vernunft und Menschenrechte",
+    "theory": "Aufklärer wie Locke, Montesquieu, Rousseau und Kant entwickelten Ideen der natürlichen Rechte, Gewaltenteilung, Volkssouveränität und Mündigkeit. Diese Ideen legitimierten Kritik an Absolutismus und Ständeordnung und wurden in Revolutionen und Verfassungen wirksam.",
+    "sample": "Montesquieu: Alles wäre verloren, wenn dieselbe Person die gesetzgebende, ausführende und richterliche Gewalt ausübte.",
+    "worked": "Montesquieu begründet Gewaltenteilung als Schutz der Freiheit. Das Argument findet sich in der amerikanischen Verfassung und im Grundgesetz.",
+    "exercises": [
+     "Ordne zentrale Ideen den Aufklärern zu.",
+     "Analysiere Montesquieus Argument zur Gewaltenteilung.",
+     "Vergleiche Lockes und Rousseaus Staatsverständnis.",
+     "Erläutere Grenzen der Aufklärung, etwa bei Frauen und Kolonien.",
+     "Beurteile die Aktualität der Aufklärung."
+    ],
+    "test": [
+     "Wer forderte die Gewaltenteilung?",
+     "Wer betonte die Volkssouveränität?",
+     "Welche Rechte nannte Locke natürlich?",
+     "Was ist Mündigkeit nach Kant?",
+     "Wo wirkten Aufklärungsideen politisch?"
+    ],
+    "steps": [
+     "Nenne Denker und Ideen.",
+     "Analysiere ein Argument.",
+     "Vergleiche Positionen.",
+     "Prüfe Grenzen und Aktualität."
+    ],
+    "answers": [
+     "Montesquieu",
+     "Rousseau",
+     "Leben, Freiheit, Eigentum",
+     "der Gebrauch des eigenen Verstandes ohne Leitung anderer",
+     "in Revolutionen und Verfassungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Die Französische Revolution als Epochenwende",
+    "theory": "Die Revolution beseitigte die Ständeordnung, erklärte Menschen- und Bürgerrechte und setzte Volkssouveränität an die Stelle des Gottesgnadentums. Zugleich führte sie zu Terror und schließlich zur Herrschaft Napoleons. Sie gilt als Beginn der politischen Moderne.",
+    "sample": "Abbé Sieyès 1789: Was ist der Dritte Stand? Alles. Was ist er bisher gewesen? Nichts. Was verlangt er? Etwas zu sein.",
+    "worked": "Die Flugschrift beansprucht für den Dritten Stand, die Nation zu sein. Sie lieferte die Begründung für die Selbsterklärung zur Nationalversammlung.",
+    "exercises": [
+     "Analysiere die Flugschrift von Sieyès.",
+     "Erläutere den Wandel der Herrschaftslegitimation 1789.",
+     "Erkläre die Radikalisierung der Revolution.",
+     "Vergleiche Ziele und Ergebnisse der Revolution.",
+     "Erörtere die These, 1789 sei der Beginn der Moderne."
+    ],
+    "test": [
+     "Wer schrieb Was ist der Dritte Stand?",
+     "Was ersetzte das Gottesgnadentum?",
+     "Wer beendete die Revolution faktisch?",
+     "Was wurde im August 1789 verkündet?",
+     "Wann begann die Revolution?"
+    ],
+    "steps": [
+     "Analysiere eine zentrale Quelle.",
+     "Beschreibe die Etappen.",
+     "Erkläre Brüche und Kontinuitäten.",
+     "Beurteile die Bedeutung als Epochenwende."
+    ],
+    "answers": [
+     "Abbé Sieyès",
+     "die Volkssouveränität",
+     "Napoleon",
+     "die Erklärung der Menschen- und Bürgerrechte",
+     "1789"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Die Amerikanische Revolution und Verfassung",
+    "theory": "Die amerikanische Unabhängigkeitserklärung 1776 begründete die Trennung von Großbritannien mit natürlichen Rechten. Die Verfassung von 1787 schuf eine föderale Republik mit Checks and Balances; die Bill of Rights (1791) ergänzte Grundrechte. Sklaverei und Ausschluss der Indigenen blieben Widersprüche.",
+    "sample": "Die Federalist Papers verteidigten die Verfassung: Ehrgeiz müsse Ehrgeiz entgegenwirken.",
+    "worked": "Das Argument begründet gegenseitige Kontrolle der Gewalten. Es geht davon aus, dass Machtmissbrauch durch Institutionen begrenzt werden muss.",
+    "exercises": [
+     "Analysiere die Begründung der Unabhängigkeitserklärung.",
+     "Erkläre das Prinzip Checks and Balances.",
+     "Vergleiche amerikanische und französische Revolution.",
+     "Erläutere die Widersprüche der neuen Republik.",
+     "Beurteile die Vorbildwirkung für Europa."
+    ],
+    "test": [
+     "Wann wurde die US-Verfassung verabschiedet?",
+     "Was ergänzte die Bill of Rights?",
+     "Was verteidigten die Federalist Papers?",
+     "Welche Widersprüche blieben?",
+     "Welche Staatsform entstand?"
+    ],
+    "steps": [
+     "Beschreibe die Gründungsdokumente.",
+     "Erkläre die Verfassungsprinzipien.",
+     "Vergleiche mit Frankreich.",
+     "Beurteile Anspruch und Wirklichkeit."
+    ],
+    "answers": [
+     "1787",
+     "Grundrechte",
+     "die Verfassung",
+     "Sklaverei und Ausschluss der Indigenen",
+     "eine föderale Republik"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Industrielle Revolution als Strukturwandel",
+    "theory": "Die Industrialisierung veränderte Wirtschaft und Gesellschaft grundlegend: Fabrik, Dampfkraft, Eisenbahn, Lohnarbeit und Urbanisierung. Historiker diskutieren, ob von einer Revolution oder einem längeren Prozess zu sprechen ist. In Deutschland gelten Eisenbahnbau und Schwerindustrie als Leitsektoren.",
+    "sample": "Das Modell der Leitsektoren erklärt, wie die Nachfrage der Eisenbahn Bergbau und Maschinenbau antrieb.",
+    "worked": "Das Modell zeigt Verflechtungen zwischen Branchen. Es vereinfacht aber und blendet regionale Unterschiede aus.",
+    "exercises": [
+     "Erkläre den Begriff Leitsektor am deutschen Beispiel.",
+     "Diskutiere: Revolution oder Evolution?",
+     "Vergleiche den Industrialisierungsverlauf in England und Deutschland.",
+     "Erläutere die sozialen Folgen der Industrialisierung.",
+     "Beurteile Modelle als Hilfsmittel der Geschichtswissenschaft."
+    ],
+    "test": [
+     "Welche Leitsektoren gab es in Deutschland?",
+     "Wo begann die Industrialisierung?",
+     "Was bedeutet Urbanisierung?",
+     "Ist der Begriff Revolution unumstritten?",
+     "Was trieb den Maschinenbau an?"
+    ],
+    "steps": [
+     "Beschreibe den Strukturwandel.",
+     "Erkläre das Leitsektorenmodell.",
+     "Vergleiche England und Deutschland.",
+     "Beurteile den Revolutionsbegriff."
+    ],
+    "answers": [
+     "Eisenbahn und Schwerindustrie",
+     "in England",
+     "Verstädterung",
+     "Nein",
+     "die Nachfrage der Eisenbahn"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Soziale Frage und Lösungsansätze",
+    "theory": "Massenarmut, lange Arbeitszeiten und Wohnungsnot bildeten die soziale Frage. Lösungsansätze kamen von Unternehmern (Fürsorge), Kirchen (Ketteler, Wichern), Liberalen (Selbsthilfe, Genossenschaften), Sozialisten (Marx) und vom Staat (Sozialversicherung). Sie unterschieden sich in Menschenbild und Ziel.",
+    "sample": "Bischof Ketteler predigte 1869 vor Arbeitern über ihre Rechte und forderte Lohnerhöhungen und Arbeitsschutz.",
+    "worked": "Ketteler verbindet christliche Soziallehre mit konkreten Forderungen. Er zeigt einen Reformweg zwischen Liberalismus und Sozialismus.",
+    "exercises": [
+     "Ordne Lösungsansätze den Akteuren zu.",
+     "Vergleiche Reform und Revolution als Antwort.",
+     "Analysiere eine Quelle von Ketteler oder Marx.",
+     "Erläutere Ziele der bismarckschen Sozialgesetzgebung.",
+     "Beurteile, welcher Ansatz langfristig am wirksamsten war."
+    ],
+    "test": [
+     "Welcher Bischof setzte sich für Arbeiter ein?",
+     "Was setzten Liberale auf?",
+     "Was führte der Staat ein?",
+     "Wer forderte die Revolution?",
+     "Was gehörte zur sozialen Frage?"
+    ],
+    "steps": [
+     "Beschreibe die soziale Frage.",
+     "Nenne die Lösungsansätze.",
+     "Vergleiche Menschenbilder und Ziele.",
+     "Beurteile die Wirksamkeit."
+    ],
+    "answers": [
+     "Wilhelm Emmanuel von Ketteler",
+     "auf Selbsthilfe und Genossenschaften",
+     "die Sozialversicherung",
+     "Karl Marx",
+     "Massenarmut und Wohnungsnot"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Nation und Nationalismus",
+    "theory": "Die Nation wurde im 19. Jahrhundert zur zentralen politischen Ordnungsidee. Benedict Anderson nennt Nationen vorgestellte Gemeinschaften. Nationalismus war zunächst liberal und emanzipatorisch, später zunehmend aggressiv und ausgrenzend. Deutschland wurde 1871 als Nationalstaat von oben gegründet.",
+    "sample": "Ernst Moritz Arndt 1813: Das ganze Deutschland soll es sein, so weit die deutsche Zunge klingt.",
+    "worked": "Arndt definiert die Nation über die Sprache. Das Lied zeigt einen kulturellen Nationsbegriff, der zugleich Feindbilder gegen Frankreich enthielt.",
+    "exercises": [
+     "Erkläre Andersons Begriff der vorgestellten Gemeinschaft.",
+     "Unterscheide Staatsnation und Kulturnation.",
+     "Analysiere Arndts Lied.",
+     "Beschreibe den Wandel vom liberalen zum integralen Nationalismus.",
+     "Beurteile Nationalismus heute."
+    ],
+    "test": [
+     "Wer prägte den Begriff vorgestellte Gemeinschaft?",
+     "Wann wurde das Deutsche Reich gegründet?",
+     "Worüber definierte Arndt die Nation?",
+     "Wie war der frühe Nationalismus ausgerichtet?",
+     "Was ist eine Kulturnation?"
+    ],
+    "steps": [
+     "Definiere Nation und Nationalismus.",
+     "Analysiere eine Quelle.",
+     "Beschreibe den Wandel.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "Benedict Anderson",
+     "1871",
+     "über die Sprache",
+     "liberal und emanzipatorisch",
+     "eine Nation, die sich über Sprache und Kultur definiert"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "1848/49: Revolution für Einheit und Freiheit",
+    "theory": "Die Revolution 1848/49 verfolgte zugleich Einheit, Freiheit und soziale Ziele. Die Paulskirche erarbeitete Grundrechte und eine Verfassung. Sie scheiterte an der Gegenrevolution, an der Doppelaufgabe von Nationalstaats- und Verfassungsbildung und an inneren Gegensätzen. Ihre Grundrechte wirkten bis ins Grundgesetz.",
+    "sample": "Paragraph 137 der Paulskirchenverfassung: Vor dem Gesetz gibt es keinen Unterschied der Stände.",
+    "worked": "Der Paragraph beendet rechtliche Standesprivilegien. Er zeigt den liberalen Kern der Verfassung.",
+    "exercises": [
+     "Erläutere die Ziele der Revolutionäre.",
+     "Analysiere Grundrechte der Paulskirchenverfassung.",
+     "Erkläre die Gründe des Scheiterns.",
+     "Vergleiche die Grundrechte 1849 und 1949.",
+     "Erörtere, ob die Revolution gescheitert ist."
+    ],
+    "test": [
+     "Wo tagte die Nationalversammlung?",
+     "Was erklärte Paragraph 137?",
+     "Welche Doppelaufgabe hatte die Revolution?",
+     "Wohin wirkten die Grundrechte?",
+     "Wann scheiterte die Revolution?"
+    ],
+    "steps": [
+     "Nenne die Ziele der Revolution.",
+     "Analysiere die Verfassung.",
+     "Erkläre das Scheitern.",
+     "Beurteile die Wirkung."
+    ],
+    "answers": [
+     "in der Frankfurter Paulskirche",
+     "keine Standesunterschiede vor dem Gesetz",
+     "Nationalstaat und Verfassung zugleich zu schaffen",
+     "bis ins Grundgesetz",
+     "1849"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Das Kaiserreich: Modernisierung und Obrigkeitsstaat",
+    "theory": "Das Kaiserreich verband dynamische wirtschaftliche Modernisierung mit einer obrigkeitsstaatlichen Verfassung. Die Kontroverse um den deutschen Sonderweg fragt, ob diese Kombination zu 1933 führte. Neuere Forschung betont auch Reformpotenziale wie Reichstag, Presse und Parteien.",
+    "sample": "Hans-Ulrich Wehler deutete das Kaiserreich als Gesellschaft, in der vorindustrielle Eliten ihre Macht bewahrten.",
+    "worked": "Wehlers Deutung stützt die Sonderwegsthese. Kritiker verweisen auf Vergleiche mit Großbritannien und Frankreich, wo ähnliche Probleme bestanden.",
+    "exercises": [
+     "Erkläre die Sonderwegsthese.",
+     "Arbeite Argumente für und gegen die These heraus.",
+     "Erläutere Modernisierungsprozesse im Kaiserreich.",
+     "Vergleiche das Kaiserreich mit Großbritannien um 1900.",
+     "Beurteile die Sonderwegsthese begründet."
+    ],
+    "test": [
+     "Wer vertrat die Sonderwegsthese prominent?",
+     "Was verband das Kaiserreich?",
+     "Welche Reformpotenziale betont die neuere Forschung?",
+     "Wonach fragt die Kontroverse?",
+     "Mit welchen Ländern wird verglichen?"
+    ],
+    "steps": [
+     "Beschreibe Modernität und Obrigkeitsstaat.",
+     "Stelle die Kontroverse dar.",
+     "Prüfe Argumente beider Seiten.",
+     "Formuliere ein eigenes Urteil."
+    ],
+    "answers": [
+     "Hans-Ulrich Wehler",
+     "Modernisierung und Obrigkeitsstaat",
+     "Reichstag, Presse und Parteien",
+     "ob der Weg nach 1933 führte",
+     "mit Großbritannien und Frankreich"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Emanzipationsbewegungen im 19. Jahrhundert",
+    "theory": "Im 19. Jahrhundert kämpften verschiedene Gruppen um Gleichberechtigung: Juden um bürgerliche Gleichstellung (1871 erreicht), Frauen um Bildung und Wahlrecht, Arbeiter um soziale und politische Rechte, Sklaven um Freiheit (Abschaffung in den USA 1865). Emanzipation verlief ungleichzeitig und war von Rückschlägen begleitet.",
+    "sample": "Louise Otto-Peters 1849: Die Teilnahme der Frauen an den Interessen des Staates ist nicht nur ein Recht, sondern eine Pflicht.",
+    "worked": "Otto-Peters begründet politische Teilhabe der Frauen. Die Quelle zeigt, dass Frauen schon 1848 Rechte einforderten.",
+    "exercises": [
+     "Vergleiche Ziele verschiedener Emanzipationsbewegungen.",
+     "Analysiere die Forderung von Louise Otto-Peters.",
+     "Erläutere die rechtliche Gleichstellung der Juden.",
+     "Erkläre, warum Emanzipation ungleichzeitig verlief.",
+     "Beurteile Erfolge und Grenzen bis 1914."
+    ],
+    "test": [
+     "Wann wurden Juden im Reich gleichgestellt?",
+     "Wann wurde die Sklaverei in den USA abgeschafft?",
+     "Wer forderte 1849 politische Teilhabe der Frauen?",
+     "Welche Gruppen kämpften um Rechte?",
+     "Verlief Emanzipation gleichzeitig?"
+    ],
+    "steps": [
+     "Nenne die Bewegungen.",
+     "Beschreibe ihre Forderungen.",
+     "Analysiere eine Quelle.",
+     "Beurteile die Ergebnisse."
+    ],
+    "answers": [
+     "1871",
+     "1865",
+     "Louise Otto-Peters",
+     "Juden, Frauen, Arbeiter und Sklaven",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Geschichtskultur: Denkmäler und Jahrestage",
+    "theory": "Geschichtskultur umfasst den öffentlichen Umgang mit Vergangenheit: Denkmäler, Jahrestage, Museen, Filme. Sie hat politische, ästhetische und kognitive Dimensionen. Denkmäler sagen oft mehr über ihre Entstehungszeit als über das dargestellte Ereignis.",
+    "sample": "Das Hermannsdenkmal (1875) zeigt Arminius als Befreier und richtete sein Schwert gegen Frankreich.",
+    "worked": "Das Denkmal deutet die Varusschlacht national um. Es spiegelt die Stimmung nach der Reichsgründung und den Gegensatz zu Frankreich.",
+    "exercises": [
+     "Erkläre die Dimensionen der Geschichtskultur.",
+     "Analysiere das Hermannsdenkmal.",
+     "Untersuche ein Denkmal in deiner Umgebung.",
+     "Warum sind Jahrestage politisch bedeutsam?",
+     "Diskutiere den Umgang mit umstrittenen Denkmälern."
+    ],
+    "test": [
+     "Was umfasst Geschichtskultur?",
+     "Wann wurde das Hermannsdenkmal errichtet?",
+     "Gegen wen richtet Hermann das Schwert?",
+     "Was sagen Denkmäler oft aus?",
+     "Welche Dimensionen hat Geschichtskultur?"
+    ],
+    "steps": [
+     "Beschreibe das Denkmal.",
+     "Ordne die Entstehungszeit ein.",
+     "Deute die Botschaft.",
+     "Beurteile den heutigen Umgang."
+    ],
+    "answers": [
+     "den öffentlichen Umgang mit Vergangenheit",
+     "1875",
+     "gegen Frankreich",
+     "viel über ihre Entstehungszeit",
+     "politische, ästhetische und kognitive"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Diachron und synchron vergleichen",
+    "theory": "Ein diachroner Vergleich betrachtet ein Phänomen über die Zeit (z. B. Herrschaftslegitimation von Perikles bis Napoleon), ein synchroner Vergleich verschiedene Räume zur selben Zeit (z. B. Industrialisierung in England und Deutschland). Vergleiche brauchen Kriterien, Gemeinsamkeiten, Unterschiede und ein Fazit.",
+    "sample": "Vergleich der Herrschaftslegitimation: Augustus, Karl der Große, Ludwig XIV., Napoleon.",
+    "worked": "Mit den Kriterien Tradition, Religion, Volk und Leistung zeigt sich ein Wandel von religiöser zu volksbezogener Legitimation.",
+    "exercises": [
+     "Unterscheide diachronen und synchronen Vergleich.",
+     "Entwickle Kriterien für den Vergleich von Herrschaftsformen.",
+     "Führe einen diachronen Vergleich zur Herrschaftslegitimation durch.",
+     "Vergleiche synchron zwei Revolutionen des 18. Jahrhunderts.",
+     "Erläutere Grenzen historischer Vergleiche."
+    ],
+    "test": [
+     "Was ist ein diachroner Vergleich?",
+     "Was ist ein synchroner Vergleich?",
+     "Was braucht jeder Vergleich?",
+     "Nenne ein Kriterium für Herrschaftslegitimation.",
+     "Womit endet ein Vergleich?"
+    ],
+    "steps": [
+     "Lege Vergleichsgegenstände fest.",
+     "Entwickle passende Kriterien.",
+     "Arbeite Gemeinsamkeiten und Unterschiede heraus.",
+     "Formuliere ein begründetes Fazit."
+    ],
+    "answers": [
+     "ein Vergleich über die Zeit",
+     "ein Vergleich verschiedener Räume zur selben Zeit",
+     "Kriterien",
+     "Religion",
+     "mit einem Fazit"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Historisches Urteilen: Sach- und Werturteil",
+    "theory": "Ein Sachurteil bewertet Zusammenhänge aus der Perspektive der Zeit (z. B. Erfolg einer Politik nach ihren Zielen). Ein Werturteil bewertet nach heutigen Normen wie Menschenrechten. Beide müssen begründet, kriteriengeleitet und mit Belegen versehen sein; Werturteile machen ihren Maßstab offen.",
+    "sample": "Sachurteil: Bismarcks Sozialgesetze erreichten ihr Ziel, die SPD zu schwächen, nicht. Werturteil: Sie waren ein Fortschritt für soziale Sicherheit.",
+    "worked": "Das Beispiel zeigt, dass dieselbe Politik je nach Maßstab unterschiedlich beurteilt wird. Beide Urteile sind begründbar.",
+    "exercises": [
+     "Unterscheide Sach- und Werturteil an einem Beispiel.",
+     "Formuliere ein Sachurteil zur Revolution 1848.",
+     "Formuliere ein Werturteil zum Kolonialismus.",
+     "Erkläre die Gefahr des Präsentismus.",
+     "Bewerte ein Urteil aus einer Darstellung auf seine Kriterien."
+    ],
+    "test": [
+     "Was ist ein Sachurteil?",
+     "Was ist ein Werturteil?",
+     "Was müssen Urteile enthalten?",
+     "Was ist Präsentismus?",
+     "Muss ein Werturteil seinen Maßstab nennen?"
+    ],
+    "steps": [
+     "Kläre die Urteilsfrage.",
+     "Bestimme Kriterien und Maßstab.",
+     "Sammle Belege für und gegen.",
+     "Formuliere ein begründetes Urteil."
+    ],
+    "answers": [
+     "ein Urteil aus der Perspektive der Zeit",
+     "ein Urteil nach heutigen Normen",
+     "Begründung, Kriterien und Belege",
+     "die unreflektierte Übertragung heutiger Maßstäbe",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Methode: historische Erörterung schreiben",
+    "theory": "Eine Erörterung beantwortet eine Urteilsfrage. Aufbau: Einleitung mit Problemstellung, Argumente pro und contra mit Belegen, Abwägung, begründetes Fazit. Operatoren wie erörtern, beurteilen, bewerten verlangen unterschiedliche Urteilsarten. Fachbegriffe und Quellenbelege erhöhen die Qualität.",
+    "sample": "Fragestellung: War die Französische Revolution ein Fortschritt für alle?",
+    "worked": "Pro: Menschenrechte, Ende der Stände. Contra: Terror, Ausschluss der Frauen. Das Fazit muss die Kriterien gewichten.",
+    "exercises": [
+     "Erstelle eine Gliederung für eine Erörterung zur Reichsgründung.",
+     "Formuliere je zwei Pro- und Contra-Argumente mit Belegen.",
+     "Unterscheide die Operatoren beurteilen und bewerten.",
+     "Schreibe ein begründetes Fazit.",
+     "Überarbeite einen Erörterungsabsatz mit Fachbegriffen."
+    ],
+    "test": [
+     "Was beantwortet eine Erörterung?",
+     "Woraus besteht der Hauptteil?",
+     "Was verlangt der Operator bewerten?",
+     "Womit endet eine Erörterung?",
+     "Was erhöht die Qualität?"
+    ],
+    "steps": [
+     "Formuliere die Problemstellung.",
+     "Sammle und ordne Argumente.",
+     "Wäge die Argumente ab.",
+     "Ziehe ein begründetes Fazit."
+    ],
+    "answers": [
+     "eine Urteilsfrage",
+     "aus Pro- und Contra-Argumenten mit Belegen",
+     "ein Werturteil nach offengelegten Maßstäben",
+     "mit einem begründeten Fazit",
+     "Fachbegriffe und Quellenbelege"
+    ]
+   }
+  }
+ }
+}

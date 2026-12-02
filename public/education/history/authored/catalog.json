@@ -1,7 +1,46 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "fa4765d8022de4fb2ee1c37d0cc7058cb45f309d160526bfc97906b8d77eb9a0",
+ "version": "2d71927124c876acb677b648079a04945fab4250338dc5e9176fa92adb143380",
  "years": [
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-1",
+     "version": "a6c64fa5cb85b49248a56b16491354fc9383e46691f0fabe9766dae17114ab10"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-2",
+     "version": "76ab0fb21e4f1c928f9c439b3832cff9f5465e27ff50a452de0b108a24a8317d"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-3",
+     "version": "734461ba1e1717bc1dd8ba0e67a4b4565322b24e0b77542eda7099ab864478a1"
+    }
+   ]
+  },
   {
    "country": "DE",
    "stage": "lower",
@@ -38,6 +77,71 @@
      "name": "Deutsch",
      "file": "de-8",
      "version": "350bed9b0d13ecad8a5c2955c28380634105fec8020450ac91e412ed3e3c95c1"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "9",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-9",
+     "version": "64c6a1e203ccd50cd2b14a8ab2ea91e309401d68a0f26d7dd4ac5bebfafe8c17"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "10",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-10",
+     "version": "d7c5f57d41134a3ac232e0a238fbb53d10b1088a217fcd6098f204143e3fee8b"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "medium",
+   "grade": "11",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-11",
+     "version": "fb340398e20126b8b03a5f7932b5f1e802ea6fe3b0717c9f40f949a6e3edbe55"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "medium",
+   "grade": "12",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-12",
+     "version": "0731a1e8b20f1deb7dc0517528721169a145648cc57823c0df35acdc77025a39"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "medium",
+   "grade": "13",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-13",
+     "version": "8cbad0c94737e45f4d6fd5044caa3bd69a526c219a9e88ac909ecd7d7561f34b"
     }
    ]
   },

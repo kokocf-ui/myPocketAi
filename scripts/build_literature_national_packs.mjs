@@ -32,7 +32,9 @@ export const SUBJECT=(process.argv.find(a=>a.startsWith('--subject='))||'').slic
 if(!['literature','history','geography','computing','math','physics','chemistry','biology'].includes(SUBJECT))throw Error('unknown subject '+SUBJECT);
 // Years displayed by the History/Geography selector (index.js hgYearGroups):
 // in Romania History starts in grade 4.
-const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Germany (Hessen G9): Geschichte from grade 6 (Sek I 6-10), Oberstufe E/Q1-Q4 = 11-13.
+  'DE':{lower:['6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Computing (Informatics): RO from grade 5 (Informatică și TIC); high school has
  // two national tracks per year: mate-info intensive Informatics (9..12) and

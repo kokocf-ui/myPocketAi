@@ -14802,8 +14802,16 @@ function hgYearGroups(){
   }
   // Romania: University = Bachelor years I–III (ARACIS synthesis), each with
   // its own national pack, like Literature. Elsewhere keep the single entry.
+  // Other countries: Bachelor years only where authored packs exist (DE History).
+  const uniAuthored=(typeof EDU_AUTHORED_UNI_YEARS==='object'&&EDU_AUTHORED_UNI_YEARS?.[hgJourney.subject||'history']?.[country])||[];
   if(band.level==='advanced')years=country==='RO'?
-   [1,2,3].map(n=>({id:'uni-ba-'+n,ro:'Licență · anul '+['I','II','III'][n-1],en:'Bachelor · Year '+n})):years.slice(0,1);
+   [1,2,3].map(n=>({id:'uni-ba-'+n,ro:'Licență · anul '+['I','II','III'][n-1],en:'Bachelor · Year '+n})):
+   uniAuthored.length?uniAuthored.map(id=>{
+    // Keep the country's own wording (e.g. DE "Universität · Bachelor Jahr 1"), only the year changes.
+    const n=Number(id.slice(-1)),base=years[0],num=/1(?!.*\d)/;
+    return base&&num.test(String(base.ro||''))?{id,ro:String(base.ro).replace(num,n),en:String(base.en||base.ro).replace(num,n)}:
+     {id,ro:'Licență · anul '+['I','II','III','IV'][n-1],en:'Bachelor · Year '+n};
+   }):years.slice(0,1);
   years=years.filter(x=>{
    const key=String(x.id);if(seen.has(key))return false;
    seen.add(key);return true;

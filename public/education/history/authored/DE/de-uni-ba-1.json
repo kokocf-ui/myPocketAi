@@ -1,0 +1,910 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "a6c64fa5cb85b49248a56b16491354fc9383e46691f0fabe9766dae17114ab10",
+ "source": "https://www.uni-frankfurt.de/74407607/BA_Geschichte_HF_2018_08_23.pdf",
+ "sourceTitle": "Ordnung des Fachbereichs Philosophie und Geschichtswissenschaften der Goethe-Universität Frankfurt am Main für das Hauptfach Geschichte im Mehr-Fächer-Bachelorstudiengang (B.A., Fassung vom 30.05.2018): Grundphase mit den Pflichtmodulen BM1 Alte Geschichte, BM2 Mittelalterliche Geschichte, BM3 Neuere und Neueste Geschichte (Proseminare: Einführung in Methoden, Hilfswissenschaften und Arbeitstechniken der Epoche). Orientierende Synthese für das 1. Studienjahr, jede Universität hat ihren eigenen Studienplan; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Bachelor Geschichte, 1. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Proseminar oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Einführung in das Studium der Geschichte",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04",
+    "eu-year-de-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "BM1 Alte Geschichte",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07",
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09",
+    "eu-year-de-advanced-uni-ba-1-l10",
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "BM2 Mittelalterliche Geschichte",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l13",
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15",
+    "eu-year-de-advanced-uni-ba-1-l16",
+    "eu-year-de-advanced-uni-ba-1-l17",
+    "eu-year-de-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "BM3 Neuere und Neueste Geschichte",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l19",
+    "eu-year-de-advanced-uni-ba-1-l20",
+    "eu-year-de-advanced-uni-ba-1-l21",
+    "eu-year-de-advanced-uni-ba-1-l22",
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Geschichtswissenschaft: Gegenstand und Epochen",
+    "theory": "Die Geschichtswissenschaft untersucht menschliches Handeln in der Vergangenheit auf der Grundlage von Quellen. Sie gliedert sich zeitlich in Alte Geschichte (Beginn der Schriftlichkeit im Mittelmeerraum bis ins 6. Jh. n. Chr.), Mittelalterliche Geschichte (5.–16. Jh.) sowie Neuere und Neueste Geschichte (ab dem 16. Jh.), die in Frühe Neuzeit und Moderne unterteilt wird. Epochengrenzen sind Konstruktionen mit Überschneidungen.",
+    "sample": "Das Jahr 476 (Absetzung des letzten weströmischen Kaisers) wird oft als Ende der Antike genannt.",
+    "worked": "Für die Zeitgenossen war 476 kaum ein Einschnitt; Kontinuitäten in Verwaltung, Recht und Kirche reichten weit darüber hinaus. Das zeigt den Konstruktcharakter von Epochengrenzen.",
+    "exercises": [
+     "Nenne die drei Großepochen und ihre ungefähren Grenzen.",
+     "Erkläre, warum sich Epochen überschneiden.",
+     "Diskutiere 476, 1453 und 1492 als Epochengrenzen.",
+     "Erläutere den Unterschied zwischen Früher Neuzeit und Moderne.",
+     "Begründe, warum Epocheneinteilungen eurozentrisch sein können."
+    ],
+    "test": [
+     "Wann endet die Alte Geschichte nach Frankfurter Ordnung?",
+     "Welcher Zeitraum gilt als Mittelalter?",
+     "Womit beginnt die Moderne?",
+     "Sind Epochengrenzen objektiv?",
+     "Worauf beruht die Geschichtswissenschaft?"
+    ],
+    "steps": [
+     "Nenne die Epochen und Zeiträume.",
+     "Prüfe vorgeschlagene Epochengrenzen kritisch.",
+     "Zeige Kontinuitäten über Grenzen hinweg.",
+     "Reflektiere den Konstruktcharakter der Einteilung."
+    ],
+    "answers": [
+     "im 6. Jahrhundert n. Chr.",
+     "etwa 5. bis 16. Jahrhundert",
+     "mit der Französischen Revolution",
+     "Nein, sie sind Konstruktionen",
+     "auf Quellen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten: Bibliographieren und Zitieren",
+    "theory": "Wissenschaftliches Arbeiten beginnt mit der Literaturrecherche in Bibliothekskatalogen, Fachdatenbanken (z. B. Historische Bibliographie, Regesta Imperii OPAC) und Handbüchern. Literatur wird nach Monographie, Sammelband, Aufsatz und Lexikonartikel unterschieden und einheitlich zitiert. Fußnoten belegen Aussagen und machen die Argumentation überprüfbar.",
+    "sample": "Beispiel einer Fußnote: Vgl. Thomas Nipperdey, Deutsche Geschichte 1800–1866, München 1983, S. 11.",
+    "worked": "Die Fußnote nennt Autor, Titel, Ort, Jahr und Seite. Das Vgl. zeigt, dass sinngemäß und nicht wörtlich zitiert wird.",
+    "exercises": [
+     "Unterscheide Monographie, Sammelband und Zeitschriftenaufsatz.",
+     "Erstelle eine Literaturliste zu einem Thema mit fünf Titeln.",
+     "Formuliere eine korrekte Fußnote für einen Aufsatz.",
+     "Erkläre, warum Wikipedia nicht als Beleg dient.",
+     "Erläutere den Unterschied zwischen direktem und indirektem Zitat."
+    ],
+    "test": [
+     "Wozu dienen Fußnoten?",
+     "Was ist ein Sammelband?",
+     "Was bedeutet Vgl. in einer Fußnote?",
+     "Wo beginnt man die Recherche sinnvoll?",
+     "Was gehört in eine Literaturangabe?"
+    ],
+    "steps": [
+     "Kläre das Thema und Suchbegriffe.",
+     "Recherchiere in Katalogen und Datenbanken.",
+     "Ordne die Literatur nach Gattungen.",
+     "Zitiere einheitlich mit Fußnoten."
+    ],
+    "answers": [
+     "Sie belegen Aussagen und machen sie überprüfbar.",
+     "ein Buch mit Beiträgen mehrerer Autoren",
+     "vergleiche, sinngemäßes Zitat",
+     "in Handbüchern und Fachbibliographien",
+     "Autor, Titel, Ort, Jahr und Seite"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Quellenarten und Quellenkritik",
+    "theory": "Quellen sind alle Überreste der Vergangenheit. Johann Gustav Droysen unterschied Überreste (unabsichtlich überliefert, z. B. Urkunden, Akten, Bauwerke) und Tradition (absichtlich zur Erinnerung geschaffen, z. B. Chroniken, Memoiren). Die Quellenkritik prüft Echtheit, Entstehung, Überlieferung und Aussagewert, die Interpretation ordnet die Quelle ein.",
+    "sample": "Eine Chronik schildert eine Schlacht, eine Rechnung verzeichnet Ausgaben für Söldner.",
+    "worked": "Die Chronik ist Tradition mit Darstellungsabsicht, die Rechnung ein Überrest. Kombiniert ergeben sie ein genaueres Bild.",
+    "exercises": [
+     "Unterscheide Überrest und Tradition nach Droysen.",
+     "Ordne zehn Quellen den Kategorien zu.",
+     "Wende die Schritte der Quellenkritik auf eine Urkunde an.",
+     "Erkläre, warum keine Quelle neutral ist.",
+     "Diskutiere Grenzen der Unterscheidung zwischen Überrest und Tradition."
+    ],
+    "test": [
+     "Wer unterschied Überrest und Tradition?",
+     "Ist eine Chronik Überrest oder Tradition?",
+     "Was prüft die Quellenkritik?",
+     "Ist eine Rechnung absichtlich überliefert?",
+     "Was folgt auf die Kritik?"
+    ],
+    "steps": [
+     "Bestimme die Quellenart.",
+     "Prüfe Echtheit und Überlieferung.",
+     "Analysiere Absicht und Standort.",
+     "Interpretiere im Kontext."
+    ],
+    "answers": [
+     "Johann Gustav Droysen",
+     "Tradition",
+     "Echtheit, Entstehung, Überlieferung und Aussagewert",
+     "Nein, sie ist ein Überrest",
+     "die Interpretation"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Historische Hilfswissenschaften",
+    "theory": "Hilfswissenschaften erschließen Quellen: Paläographie (alte Schriften), Diplomatik (Urkunden), Chronologie (Zeitrechnung), Sphragistik (Siegel), Numismatik (Münzen), Heraldik (Wappen), Epigraphik (Inschriften), Genealogie. Sie sind besonders für Antike und Mittelalter grundlegend.",
+    "sample": "Eine mittelalterliche Urkunde ist datiert mit dem Fest des heiligen Martin.",
+    "worked": "Die Chronologie hilft, den Festtag (11. November) aufzulösen. Ohne Kenntnis des Heiligenkalenders bliebe das Datum unklar.",
+    "exercises": [
+     "Ordne Hilfswissenschaften ihren Gegenständen zu.",
+     "Löse eine Datierung nach dem Heiligenkalender auf.",
+     "Erkläre den Aufbau einer Urkunde nach der Diplomatik.",
+     "Beschreibe, was eine Münze über Herrschaft verrät.",
+     "Erläutere den Nutzen der Paläographie für die Arbeit im Archiv."
+    ],
+    "test": [
+     "Was untersucht die Paläographie?",
+     "Was untersucht die Diplomatik?",
+     "Was ist Numismatik?",
+     "Welche Disziplin befasst sich mit Siegeln?",
+     "Auf welchen Tag fällt Martini?"
+    ],
+    "steps": [
+     "Bestimme die passende Hilfswissenschaft.",
+     "Erschließe die formalen Merkmale.",
+     "Löse Datierungen und Schriften auf.",
+     "Werte die Ergebnisse für die Frage aus."
+    ],
+    "answers": [
+     "alte Schriften",
+     "Urkunden",
+     "Münzkunde",
+     "die Sphragistik",
+     "auf den 11. November"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Fragestellung, These und Hausarbeit",
+    "theory": "Eine Hausarbeit beginnt mit einer präzisen Fragestellung. Die Einleitung nennt Frage, Forschungsstand, Quellen und Vorgehen; der Hauptteil argumentiert quellen- und literaturgestützt; das Fazit beantwortet die Frage. Eine gute Frage ist eingegrenzt, offen und mit den Quellen beantwortbar.",
+    "sample": "Statt Die Französische Revolution lautet die Frage: Wie begründeten die Girondisten 1792 den Krieg gegen Österreich?",
+    "worked": "Die Frage ist zeitlich und sachlich eingegrenzt und mit Reden und Zeitungen beantwortbar. Sie führt zu einer klaren These.",
+    "exercises": [
+     "Formuliere aus einem Oberthema drei eingegrenzte Fragestellungen.",
+     "Schreibe eine Einleitung mit Frage, Forschungsstand und Vorgehen.",
+     "Unterscheide Thema, Frage und These.",
+     "Erstelle eine Gliederung für eine Hausarbeit.",
+     "Prüfe ein Fazit darauf, ob es die Frage beantwortet."
+    ],
+    "test": [
+     "Was nennt die Einleitung einer Hausarbeit?",
+     "Was macht eine gute Fragestellung aus?",
+     "Was beantwortet das Fazit?",
+     "Womit argumentiert der Hauptteil?",
+     "Ist Die Französische Revolution eine Fragestellung?"
+    ],
+    "steps": [
+     "Grenze das Thema ein.",
+     "Formuliere eine beantwortbare Frage.",
+     "Sichte Quellen und Forschung.",
+     "Gliedere und begründe die Argumentation."
+    ],
+    "answers": [
+     "Frage, Forschungsstand, Quellen und Vorgehen",
+     "eingegrenzt, offen und beantwortbar",
+     "die Fragestellung",
+     "mit Quellen und Literatur",
+     "Nein, nur ein Thema"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Quellen der Alten Geschichte",
+    "theory": "Die Alte Geschichte arbeitet mit literarischen Quellen (Herodot, Thukydides, Livius, Tacitus), Inschriften, Papyri, Münzen und archäologischen Befunden. Die Überlieferung ist lückenhaft und oft nur in mittelalterlichen Abschriften erhalten. Hilfsmittel sind Der Neue Pauly und Quellensammlungen.",
+    "sample": "Thukydides kündigt an, er wolle das Geschehene genau erforschen und keine gefälligen Erzählungen bieten.",
+    "worked": "Thukydides formuliert einen Wahrheitsanspruch. Seine Reden sind dennoch nachgestaltet; die Quelle muss kritisch gelesen werden.",
+    "exercises": [
+     "Nenne vier Gattungen althistorischer Quellen.",
+     "Vergleiche Herodot und Thukydides als Geschichtsschreiber.",
+     "Erkläre den Wert von Inschriften für die Sozialgeschichte.",
+     "Beschreibe die Überlieferungswege antiker Texte.",
+     "Recherchiere einen Artikel im Neuen Pauly und fasse ihn zusammen."
+    ],
+    "test": [
+     "Wer gilt als Vater der Geschichtsschreibung?",
+     "Welches Lexikon ist Standard für die Antike?",
+     "Wie sind antike Texte meist überliefert?",
+     "Was sind Papyri?",
+     "Welcher Historiker beschrieb den Peloponnesischen Krieg?"
+    ],
+    "steps": [
+     "Bestimme die Quellengattung.",
+     "Erkläre den Überlieferungsweg.",
+     "Prüfe Absicht und Methode des Autors.",
+     "Ergänze durch nichtliterarische Quellen."
+    ],
+    "answers": [
+     "Herodot",
+     "Der Neue Pauly",
+     "in mittelalterlichen Abschriften",
+     "beschriftete Blätter aus Papyrus",
+     "Thukydides"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Die griechische Polis",
+    "theory": "Die Polis war eine selbstständige Bürgergemeinde mit Zentralort und Umland. Gemeinsame Kulte, Rat, Volksversammlung und Ämter prägten sie. Kolonisation (8.–6. Jh. v. Chr.) verbreitete Poleis rund ums Mittelmeer. Die Forschung betont die Bedeutung der Hoplitenphalanx für die politische Teilhabe.",
+    "sample": "Aristoteles nennt den Menschen ein zoon politikon, ein auf die Polis hin angelegtes Lebewesen.",
+    "worked": "Aristoteles sieht das gute Leben nur in der politischen Gemeinschaft verwirklicht. Die Aussage zeigt die zentrale Bedeutung der Polis.",
+    "exercises": [
+     "Definiere den Begriff Polis.",
+     "Erkläre Ursachen der griechischen Kolonisation.",
+     "Erläutere den Zusammenhang von Hoplitenkampf und Bürgerrecht.",
+     "Analysiere Aristoteles Aussage über das zoon politikon.",
+     "Vergleiche die Polis mit einem modernen Staat."
+    ],
+    "test": [
+     "Was ist eine Polis?",
+     "Wann fand die große Kolonisation statt?",
+     "Was ist eine Phalanx?",
+     "Wer bezeichnete den Menschen als zoon politikon?",
+     "Hatte jede Polis eigene Gesetze?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Beschreibe Institutionen und Kulte.",
+     "Erkläre Kolonisation und Militär.",
+     "Vergleiche mit modernen Staatsformen."
+    ],
+    "answers": [
+     "eine selbstständige Bürgergemeinde",
+     "im 8. bis 6. Jahrhundert v. Chr.",
+     "die geschlossene Schlachtreihe der Hopliten",
+     "Aristoteles",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Athen: von Solon bis Perikles",
+    "theory": "Solon (594 v. Chr.) hob die Schuldknechtschaft auf und teilte Bürger nach Vermögen ein. Kleisthenes (508/507) ordnete die Bürgerschaft in zehn Phylen neu und schuf den Rat der 500. Unter Ephialtes und Perikles wurde die Demokratie ab 462 radikalisiert: Diäten, Losverfahren, Volksgerichte.",
+    "sample": "Die Ostrakismos-Scherben mit dem Namen des Themistokles sind archäologisch erhalten.",
+    "worked": "Die Scherben belegen das Scherbengericht, mit dem Bürger einen Politiker für zehn Jahre verbannen konnten. Sie zeigen direkte Teilhabe.",
+    "exercises": [
+     "Erläutere die Reformen Solons.",
+     "Erkläre die Phylenreform des Kleisthenes.",
+     "Beschreibe die Funktion des Ostrakismos.",
+     "Analysiere die Rolle des Perikles kritisch.",
+     "Beurteile, ob Athen eine Demokratie im heutigen Sinne war."
+    ],
+    "test": [
+     "Wann reformierte Solon?",
+     "Wie viele Phylen schuf Kleisthenes?",
+     "Was war der Ostrakismos?",
+     "Ab wann wurde die Demokratie radikalisiert?",
+     "Was hob Solon auf?"
+    ],
+    "steps": [
+     "Ordne die Reformen zeitlich.",
+     "Erkläre die Ziele der Reformer.",
+     "Analysiere archäologische Quellen.",
+     "Beurteile die Demokratie."
+    ],
+    "answers": [
+     "594 v. Chr.",
+     "zehn",
+     "das Scherbengericht",
+     "ab 462 v. Chr.",
+     "die Schuldknechtschaft"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Die römische Republik",
+    "theory": "Nach der Vertreibung der Könige (traditionell 509 v. Chr.) entwickelte Rom eine Mischverfassung aus Magistraten, Senat und Volksversammlungen. Die Ständekämpfe zwischen Patriziern und Plebejern führten zur Nobilität. Expansion im Mittelmeer brachte Reichtum, aber auch soziale Krisen.",
+    "sample": "Polybios beschreibt die römische Verfassung als Mischung aus Monarchie (Konsuln), Aristokratie (Senat) und Demokratie (Volk).",
+    "worked": "Polybios erklärt Roms Erfolg mit der Stabilität der Mischverfassung. Seine Sicht ist idealtypisch und griechisch geprägt.",
+    "exercises": [
+     "Beschreibe die Organe der römischen Republik.",
+     "Erkläre den Verlauf der Ständekämpfe.",
+     "Analysiere Polybios Verfassungsdeutung.",
+     "Erläutere den Begriff Nobilität.",
+     "Erörtere die Folgen der Expansion für die Republik."
+    ],
+    "test": [
+     "Wann wurden traditionell die Könige vertrieben?",
+     "Wer beschrieb die Mischverfassung?",
+     "Wer waren die Plebejer?",
+     "Was ist die Nobilität?",
+     "Wer leitete die Republik jährlich?"
+    ],
+    "steps": [
+     "Beschreibe die Verfassung.",
+     "Erkläre die Ständekämpfe.",
+     "Analysiere eine Quelle.",
+     "Beurteile die Expansionsfolgen."
+    ],
+    "answers": [
+     "509 v. Chr.",
+     "Polybios",
+     "das nichtadlige Volk",
+     "die Führungsschicht aus patrizischen und plebejischen Familien",
+     "zwei Konsuln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Krise der Republik und Prinzipat",
+    "theory": "Seit den Gracchen (133 v. Chr.) eskalierten Konflikte zwischen Optimaten und Popularen. Heeresreform, Bürgerkriege und Diktaturen (Sulla, Caesar) zerstörten die Republik. Augustus errichtete ab 27 v. Chr. das Prinzipat, eine Monarchie in republikanischer Form. Christian Meier spricht von einer Krise ohne Alternative.",
+    "sample": "Tacitus: Augustus habe das durch Bürgerzwist erschöpfte Gemeinwesen unter dem Namen Princeps übernommen.",
+    "worked": "Tacitus zeigt kritisch, dass hinter dem Titel eine neue Alleinherrschaft stand. Er schrieb rund hundert Jahre später aus senatorischer Sicht.",
+    "exercises": [
+     "Erkläre die Reformen der Gracchen.",
+     "Beschreibe die Rolle des Heeres in den Bürgerkriegen.",
+     "Analysiere Tacitus Urteil über Augustus.",
+     "Erläutere Christian Meiers These von der Krise ohne Alternative.",
+     "Vergleiche Caesar und Augustus."
+    ],
+    "test": [
+     "Wann begann die Krise mit den Gracchen?",
+     "Ab wann regierte Augustus als Princeps?",
+     "Wer waren die Optimaten?",
+     "Welcher Historiker urteilte kritisch über Augustus?",
+     "Wer sprach von der Krise ohne Alternative?"
+    ],
+    "steps": [
+     "Ordne die Phasen der Krise.",
+     "Erkläre Ursachen und Akteure.",
+     "Analysiere eine Quelle.",
+     "Stelle eine Forschungsthese dar."
+    ],
+    "answers": [
+     "133 v. Chr.",
+     "ab 27 v. Chr.",
+     "die Senatspartei",
+     "Tacitus",
+     "Christian Meier"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Spätantike und Christianisierung",
+    "theory": "Die Spätantike (ca. 284–600) ist geprägt von Reichsreformen Diokletians, dem Aufstieg des Christentums (Konstantin, Mailänder Vereinbarung 313; Theodosius erklärte es 380 zur Staatsreligion), Völkerwanderung und der Teilung des Reiches. Die Forschung betont heute Transformation statt Untergang.",
+    "sample": "Edward Gibbon beschrieb den Decline and Fall of the Roman Empire, Peter Brown die Welt der Spätantike als kreative Epoche.",
+    "worked": "Die gegensätzlichen Deutungen zeigen den Wandel vom Verfallsparadigma zum Transformationsparadigma.",
+    "exercises": [
+     "Beschreibe die Reformen Diokletians.",
+     "Erkläre die Christianisierung des Reiches.",
+     "Vergleiche Gibbons und Browns Deutung.",
+     "Erläutere die Rolle der Völkerwanderung.",
+     "Diskutiere Untergang oder Transformation als Leitbegriff."
+    ],
+    "test": [
+     "Wann wurde die Mailänder Vereinbarung geschlossen?",
+     "Wer erklärte das Christentum zur Staatsreligion?",
+     "Wer schrieb über Decline and Fall?",
+     "Welcher Historiker prägte das Bild der kreativen Spätantike?",
+     "Wann beginnt die Spätantike etwa?"
+    ],
+    "steps": [
+     "Nenne politische Reformen.",
+     "Beschreibe religiösen Wandel.",
+     "Stelle Deutungen gegenüber.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "313",
+     "Theodosius",
+     "Edward Gibbon",
+     "Peter Brown",
+     "um 284"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Rom und Germanien: Provinzen und Limes",
+    "theory": "Nach der Niederlage des Varus 9 n. Chr. gab Rom die Eroberung Germaniens bis zur Elbe auf. Am Rhein entstanden die Provinzen Germania inferior und superior, der obergermanisch-raetische Limes sicherte die Grenze. Im heutigen Frankfurt-Heddernheim lag die Stadt Nida, Hauptort einer Gebietskörperschaft (civitas Taunensium). Die Forschung spricht von Romanisierung als wechselseitigem Austauschprozess.",
+    "sample": "Funde aus Nida zeigen römische Badeanlagen, Tempel und Inschriften einheimischer Familien mit lateinischen Namen.",
+    "worked": "Die Funde belegen, dass Einheimische römische Lebensformen übernahmen. Romanisierung war kein einseitiger Zwang, sondern Aneignung.",
+    "exercises": [
+     "Erkläre die Folgen der Varusschlacht.",
+     "Beschreibe Funktion und Verlauf des Limes.",
+     "Erläutere die Bedeutung von Nida für die Region.",
+     "Diskutiere den Begriff Romanisierung.",
+     "Untersuche archäologische Befunde als Quellen der Provinzialgeschichte."
+    ],
+    "test": [
+     "Wann fand die Varusschlacht statt?",
+     "Wie hieß die römische Stadt in Frankfurt?",
+     "Welche Provinz lag am Oberrhein?",
+     "Was war der Limes?",
+     "Seit wann ist der Limes Weltkulturerbe?"
+    ],
+    "steps": [
+     "Beschreibe die Grenzentwicklung.",
+     "Erkläre die Provinzorganisation.",
+     "Analysiere archäologische Funde.",
+     "Beurteile das Romanisierungskonzept."
+    ],
+    "answers": [
+     "9 n. Chr.",
+     "Nida",
+     "Germania superior",
+     "die befestigte Grenze des Römischen Reiches",
+     "seit 2005"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Quellen und Arbeitsmittel der Mediävistik",
+    "theory": "Mittelalterliche Quellen sind vor allem Urkunden, Chroniken, Annalen, Viten, Briefe, Rechtsbücher und Urbare. Wichtige Editionen sind die Monumenta Germaniae Historica (MGH). Latein ist die Schriftsprache der Gelehrten. Hilfsmittel sind das Lexikon des Mittelalters und die Regesta Imperii.",
+    "sample": "Die MGH edieren seit 1819 Quellen zur mittelalterlichen Geschichte in kritischen Ausgaben.",
+    "worked": "Kritische Editionen vergleichen Handschriften und machen Textvarianten sichtbar. Sie sind die Grundlage wissenschaftlicher Arbeit.",
+    "exercises": [
+     "Nenne fünf Gattungen mittelalterlicher Quellen.",
+     "Erkläre, was eine kritische Edition leistet.",
+     "Recherchiere eine Urkunde in den Regesta Imperii.",
+     "Unterscheide Annalen und Chroniken.",
+     "Erläutere, warum Lateinkenntnisse für die Mediävistik nötig sind."
+    ],
+    "test": [
+     "Wofür steht MGH?",
+     "Seit wann gibt es die MGH?",
+     "Was sind Regesten?",
+     "In welcher Sprache sind die meisten Quellen verfasst?",
+     "Was ist eine Vita?"
+    ],
+    "steps": [
+     "Bestimme die Quellengattung.",
+     "Suche die maßgebliche Edition.",
+     "Nutze Regesten und Lexika.",
+     "Übersetze und interpretiere die Stelle."
+    ],
+    "answers": [
+     "Monumenta Germaniae Historica",
+     "seit 1819",
+     "Kurzfassungen von Urkunden",
+     "Latein",
+     "eine Lebensbeschreibung, oft eines Heiligen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Das Frankenreich und Karl der Große",
+    "theory": "Die Merowinger (Chlodwig, Taufe um 500) und Karolinger begründeten das Frankenreich. Karl der Große wurde 800 in Rom zum Kaiser gekrönt. Er regierte mit Grafen, Königsboten und Kapitularien; die karolingische Renaissance förderte Bildung und Schrift. Der Vertrag von Verdun 843 teilte das Reich.",
+    "sample": "Einhard schreibt, Karl hätte die Kirche nicht betreten, wenn er die Absicht des Papstes gekannt hätte.",
+    "worked": "Einhards Bemerkung ist ein Bescheidenheitstopos oder zeigt Spannungen um die Deutung der Krönung. Sie zeigt die Bedeutung von Inszenierung.",
+    "exercises": [
+     "Beschreibe den Aufstieg der Karolinger.",
+     "Analysiere Einhards Bericht über die Kaiserkrönung.",
+     "Erkläre die Herrschaftsmittel Karls des Großen.",
+     "Erläutere die karolingische Renaissance.",
+     "Beurteile die Bedeutung des Vertrags von Verdun."
+    ],
+    "test": [
+     "Wann wurde Karl zum Kaiser gekrönt?",
+     "Wer schrieb Karls Lebensbeschreibung?",
+     "Was waren Kapitularien?",
+     "Wann wurde das Reich in Verdun geteilt?",
+     "Welcher Merowinger ließ sich taufen?"
+    ],
+    "steps": [
+     "Ordne die Dynastien.",
+     "Analysiere eine Quelle.",
+     "Erkläre Herrschaftspraxis.",
+     "Beurteile langfristige Folgen."
+    ],
+    "answers": [
+     "800",
+     "Einhard",
+     "Verordnungen des Königs",
+     "843",
+     "Chlodwig"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Königsherrschaft im ostfränkisch-deutschen Reich",
+    "theory": "Unter Ottonen und Saliern war Herrschaft Reiseherrschaft auf Pfalzen; der König stützte sich auf Adel und Reichskirche. Gerd Althoff betont die Spielregeln der Politik: Rituale, Beratung, Konsens und Gesten. Der Konflikt mit dem Papsttum im Investiturstreit veränderte die sakrale Grundlage des Königtums.",
+    "sample": "Bei der Unterwerfung (deditio) warf sich ein besiegter Adliger barfuß dem König zu Füßen und wurde danach begnadigt.",
+    "worked": "Die deditio war ein vorher ausgehandeltes Ritual. Sie stellte Ordnung wieder her, ohne dass der Unterlegene vernichtet wurde.",
+    "exercises": [
+     "Erkläre den Begriff Reiseherrschaft.",
+     "Beschreibe das Reichskirchensystem.",
+     "Analysiere ein Unterwerfungsritual.",
+     "Erläutere Althoffs Konzept der Spielregeln.",
+     "Beurteile die Folgen des Investiturstreits für das Königtum."
+    ],
+    "test": [
+     "Was war die deditio?",
+     "Wer prägte den Begriff Spielregeln der Politik?",
+     "Wo hielt sich der König auf?",
+     "Auf wen stützte sich der König?",
+     "Welche Dynastie folgte den Ottonen?"
+    ],
+    "steps": [
+     "Beschreibe Herrschaftspraxis.",
+     "Analysiere Rituale der Konfliktlösung.",
+     "Stelle Forschungskonzepte dar.",
+     "Beurteile den Wandel."
+    ],
+    "answers": [
+     "ein ausgehandeltes Unterwerfungsritual",
+     "Gerd Althoff",
+     "auf Pfalzen",
+     "auf Adel und Reichskirche",
+     "die Salier"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Grundherrschaft und Agrargesellschaft",
+    "theory": "Rund 90 Prozent der Menschen lebten auf dem Land. In der Grundherrschaft bewirtschafteten abhängige Bauern Land eines Herrn gegen Abgaben und Frondienste (Villikation mit Fronhof). Ab dem 11. Jahrhundert brachten Landesausbau, Dreifelderwirtschaft und Bevölkerungswachstum Veränderungen.",
+    "sample": "Das Prümer Urbar (893) verzeichnet Höfe, Abgaben und Dienste der Bauern des Klosters Prüm.",
+    "worked": "Das Urbar ist ein Überrest der Verwaltung. Es erlaubt Einblicke in Wirtschaft und Abhängigkeiten, zeigt aber die Sicht des Grundherrn.",
+    "exercises": [
+     "Erkläre das System der Villikation.",
+     "Analysiere das Prümer Urbar als Quelle.",
+     "Beschreibe die Dreifelderwirtschaft.",
+     "Erläutere Ursachen des hochmittelalterlichen Landesausbaus.",
+     "Vergleiche Grundherrschaft und Lehnswesen."
+    ],
+    "test": [
+     "Wie viele Menschen lebten auf dem Land?",
+     "Was ist ein Urbar?",
+     "Was waren Frondienste?",
+     "Wann entstand das Prümer Urbar?",
+     "Was brachte die Dreifelderwirtschaft?"
+    ],
+    "steps": [
+     "Beschreibe die Organisation.",
+     "Analysiere eine Verwaltungsquelle.",
+     "Erkläre den hochmittelalterlichen Wandel.",
+     "Vergleiche Herrschaftsformen."
+    ],
+    "answers": [
+     "rund 90 Prozent",
+     "ein Verzeichnis von Gütern und Abgaben",
+     "Arbeitsleistungen für den Herrn",
+     "893",
+     "höhere Erträge"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Kirche, Klöster und Papsttum",
+    "theory": "Die Kirche prägte das mittelalterliche Leben. Klöster nach der Benediktsregel (ora et labora) waren Zentren von Bildung und Wirtschaft. Reformbewegungen (Cluny, Zisterzienser, Bettelorden) erneuerten das Mönchtum. Das Papsttum gewann seit der Kirchenreform des 11. Jahrhunderts an Macht, erreichte unter Innozenz III. einen Höhepunkt und geriet im Avignoner Exil und Großen Schisma in die Krise.",
+    "sample": "Die Benediktsregel schreibt feste Zeiten für Gebet, Arbeit und Lesung vor.",
+    "worked": "Die Regel ordnet den Tag vollständig. Sie zeigt das Ideal eines geregelten, Gott gewidmeten Lebens und wurde zum Modell des abendländischen Mönchtums.",
+    "exercises": [
+     "Beschreibe das Leben nach der Benediktsregel.",
+     "Vergleiche Cluniazenser, Zisterzienser und Bettelorden.",
+     "Erkläre den Aufstieg des Papsttums im Hochmittelalter.",
+     "Erläutere Ursachen des Großen Abendländischen Schismas.",
+     "Beurteile die wirtschaftliche Bedeutung der Klöster."
+    ],
+    "test": [
+     "Was bedeutet ora et labora?",
+     "Welches Kloster war Zentrum einer Reformbewegung um 910?",
+     "Welcher Papst gilt als Höhepunkt päpstlicher Macht?",
+     "Wo residierten Päpste im 14. Jahrhundert?",
+     "Welche Orden lebten in Armut in den Städten?"
+    ],
+    "steps": [
+     "Beschreibe die Lebensform.",
+     "Ordne Reformbewegungen.",
+     "Erkläre die Entwicklung des Papsttums.",
+     "Beurteile Rolle und Wirkung."
+    ],
+    "answers": [
+     "bete und arbeite",
+     "Cluny",
+     "Innozenz III.",
+     "in Avignon",
+     "die Bettelorden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Krisen des Spätmittelalters",
+    "theory": "Im 14. Jahrhundert häuften sich Krisen: Hungersnot 1315–1317, die Pest ab 1347/48 tötete ein Drittel der europäischen Bevölkerung. Judenpogrome, Wüstungen, Agrarkrise und Aufstände folgten. Die Forschung diskutiert, ob von einer allgemeinen Krise oder auch von Chancen (höhere Löhne, Mobilität) zu sprechen ist.",
+    "sample": "In Frankfurt wurde die jüdische Gemeinde 1349 während der Pestpogrome vernichtet.",
+    "worked": "Juden wurden beschuldigt, Brunnen vergiftet zu haben. Das Pogrom zeigt, wie Krisen in Gewalt gegen Minderheiten umschlugen.",
+    "exercises": [
+     "Beschreibe Verlauf und Folgen der Pest.",
+     "Erkläre die Pestpogrome.",
+     "Erläutere den Begriff Wüstung.",
+     "Diskutiere das Konzept der Krise des Spätmittelalters.",
+     "Nenne Gewinner der demographischen Krise."
+    ],
+    "test": [
+     "Wann erreichte die Pest Europa?",
+     "Wie viele Menschen starben etwa?",
+     "Wann wurde die Frankfurter jüdische Gemeinde vernichtet?",
+     "Was ist eine Wüstung?",
+     "Wann war die große Hungersnot?"
+    ],
+    "steps": [
+     "Beschreibe die Krisenereignisse.",
+     "Erkläre Reaktionen der Gesellschaft.",
+     "Analysiere ein lokales Beispiel.",
+     "Beurteile das Krisenkonzept."
+    ],
+    "answers": [
+     "1347/48",
+     "ein Drittel der Bevölkerung",
+     "1349",
+     "ein aufgegebenes Dorf",
+     "1315–1317"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Frühe Neuzeit: Strukturen und Begriffe",
+    "theory": "Die Frühe Neuzeit (ca. 1500–1800) umfasst Reformation, Staatsbildung, Expansion Europas, Konfessionalisierung und Aufklärung. Leitbegriffe sind Ständegesellschaft, Territorialisierung, Sozialdisziplinierung (Oestreich) und Konfessionalisierung (Schilling, Reinhard). Das Alte Reich galt lange als schwach, wird heute als funktionierendes Rechtssystem gesehen.",
+    "sample": "Das Reichskammergericht (ab 1495, später Wetzlar) verhandelte Klagen auch von Untertanen gegen Herren.",
+    "worked": "Das Gericht zeigt die Verrechtlichung von Konflikten im Alten Reich. Es spricht gegen das Bild eines bloß zerfallenen Reiches.",
+    "exercises": [
+     "Nenne zentrale Prozesse der Frühen Neuzeit.",
+     "Erkläre das Konzept der Sozialdisziplinierung.",
+     "Erläutere das Konfessionalisierungsparadigma.",
+     "Beschreibe die Funktion des Reichskammergerichts.",
+     "Beurteile die Neubewertung des Alten Reiches."
+    ],
+    "test": [
+     "Wann beginnt die Frühe Neuzeit etwa?",
+     "Wer prägte den Begriff Sozialdisziplinierung?",
+     "Wo saß das Reichskammergericht ab 1689?",
+     "Wer entwickelte das Konfessionalisierungsparadigma?",
+     "Gilt das Alte Reich heute als bloß schwach?"
+    ],
+    "steps": [
+     "Nenne Prozesse und Begriffe.",
+     "Erkläre Forschungskonzepte.",
+     "Analysiere eine Institution.",
+     "Beurteile Deutungswandel."
+    ],
+    "answers": [
+     "um 1500",
+     "Gerhard Oestreich",
+     "in Wetzlar",
+     "Heinz Schilling und Wolfgang Reinhard",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Die Sattelzeit um 1800",
+    "theory": "Reinhart Koselleck nannte die Zeit von etwa 1750 bis 1850 Sattelzeit: Grundbegriffe wie Geschichte, Revolution, Fortschritt oder Gesellschaft erhielten ihre moderne Bedeutung. Französische und Industrielle Revolution beschleunigten den Wandel, Erfahrung und Erwartung traten auseinander.",
+    "sample": "Koselleck: Die Neuzeit sei dadurch gekennzeichnet, dass sich Erwartungen immer mehr von allen bis dahin gemachten Erfahrungen entfernen.",
+    "worked": "Die Formel beschreibt die Beschleunigung der Moderne. Zukunft wird als offen und gestaltbar erlebt.",
+    "exercises": [
+     "Erkläre Kosellecks Begriff Sattelzeit.",
+     "Untersuche den Bedeutungswandel des Begriffs Revolution.",
+     "Erläutere das Begriffspaar Erfahrungsraum und Erwartungshorizont.",
+     "Nenne Merkmale der Doppelrevolution.",
+     "Beurteile die Sattelzeit als Epochenbegriff."
+    ],
+    "test": [
+     "Wer prägte den Begriff Sattelzeit?",
+     "Welchen Zeitraum umfasst sie?",
+     "Was ist die Doppelrevolution?",
+     "Welches Begriffspaar nutzte Koselleck?",
+     "Welches Lexikonprojekt leitete Koselleck mit?"
+    ],
+    "steps": [
+     "Erkläre den Begriff.",
+     "Untersuche Begriffswandel.",
+     "Verbinde mit Revolutionen.",
+     "Beurteile den Epochenbegriff."
+    ],
+    "answers": [
+     "Reinhart Koselleck",
+     "etwa 1750 bis 1850",
+     "Französische und Industrielle Revolution",
+     "Erfahrungsraum und Erwartungshorizont",
+     "Geschichtliche Grundbegriffe"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Moderne: Nationalstaat und Industriegesellschaft",
+    "theory": "Das 19. Jahrhundert war geprägt von Nationsbildung, Industrialisierung, Verstädterung, Bürgertum und Arbeiterbewegung. Jürgen Osterhammel beschreibt es global als Verwandlung der Welt. Die deutsche Debatte stritt über den Sonderweg (Wehler) und betont heute transnationale Perspektiven.",
+    "sample": "Osterhammel betont, dass das 19. Jahrhundert ein Jahrhundert der Netzwerke war: Telegraf, Dampfschiff, Migration.",
+    "worked": "Die globale Perspektive relativiert nationale Erzählungen. Sie zeigt Verflechtungen über Grenzen hinweg.",
+    "exercises": [
+     "Nenne Merkmale der Industriegesellschaft.",
+     "Vergleiche nationale und globale Perspektiven auf das 19. Jahrhundert.",
+     "Erkläre die Sonderwegsthese und ihre Kritik.",
+     "Erläutere Formen globaler Vernetzung um 1900.",
+     "Beurteile den Nutzen transnationaler Geschichte."
+    ],
+    "test": [
+     "Wer schrieb Die Verwandlung der Welt?",
+     "Welche Technik verband Kontinente?",
+     "Wer vertrat die Sonderwegsthese?",
+     "Was ist transnationale Geschichte?",
+     "Welche Schicht prägte das 19. Jahrhundert?"
+    ],
+    "steps": [
+     "Nenne die prägenden Strukturen.",
+     "Vergleiche Perspektiven.",
+     "Stelle Kontroversen dar.",
+     "Beurteile neue Ansätze."
+    ],
+    "answers": [
+     "Jürgen Osterhammel",
+     "der Telegraf",
+     "Hans-Ulrich Wehler",
+     "Geschichte über nationale Grenzen hinweg",
+     "das Bürgertum"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Zeitgeschichte: Methoden und Quellen",
+    "theory": "Zeitgeschichte ist die Epoche der Mitlebenden (Hans Rothfels), meist ab 1917/1945. Neben Akten und Presse nutzt sie Fotos, Filme, Tonaufnahmen und Oral History. Probleme sind Sperrfristen der Archive (meist 30 Jahre), die Fülle der Quellen und die Nähe zu politischen Debatten.",
+    "sample": "Ein Interview mit einer Zeitzeugin über 1989 widerspricht in Details den Akten der Stasi.",
+    "worked": "Oral History zeigt subjektive Erfahrung, Akten institutionelle Sicht. Beide müssen kritisch gegeneinander gelesen werden.",
+    "exercises": [
+     "Definiere Zeitgeschichte nach Rothfels.",
+     "Erkläre Chancen und Grenzen der Oral History.",
+     "Beschreibe Sperrfristen in deutschen Archiven.",
+     "Analysiere ein Foto als zeitgeschichtliche Quelle.",
+     "Erläutere das Spannungsverhältnis von Zeitgeschichte und Politik."
+    ],
+    "test": [
+     "Wer definierte Zeitgeschichte als Epoche der Mitlebenden?",
+     "Wie lang ist die übliche Sperrfrist?",
+     "Was ist Oral History?",
+     "Ab wann beginnt Zeitgeschichte oft?",
+     "Welche neuen Quellen nutzt sie?"
+    ],
+    "steps": [
+     "Definiere die Epoche.",
+     "Nenne zeitgeschichtliche Quellenarten.",
+     "Prüfe Methoden kritisch.",
+     "Reflektiere die Nähe zur Gegenwart."
+    ],
+    "answers": [
+     "Hans Rothfels",
+     "30 Jahre",
+     "Geschichte aus Zeitzeugeninterviews",
+     "1917 oder 1945",
+     "Fotos, Filme, Tonaufnahmen und Interviews"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Reformation und Buchdruck",
+    "theory": "Gutenbergs Buchdruck mit beweglichen Lettern (Mainz, um 1450) schuf die Voraussetzung für die schnelle Verbreitung reformatorischer Schriften. Luthers Thesen (1517) und Flugschriften erreichten durch Druck und Holzschnitte Hunderttausende. Die Forschung spricht von der Reformation als erstem Medienereignis. Frankfurt wurde mit der Buchmesse ein Zentrum des Buchhandels.",
+    "sample": "Zwischen 1518 und 1525 erschienen Tausende Flugschriften, ein großer Teil von Luther.",
+    "worked": "Die Zahlen zeigen die Medienrevolution. Flugschriften mit Bildern erreichten auch Menschen, die nicht lesen konnten, durch Vorlesen.",
+    "exercises": [
+     "Erkläre die Bedeutung des Buchdrucks für die Reformation.",
+     "Analysiere ein reformatorisches Flugblatt.",
+     "Erläutere die These von der Reformation als Medienereignis.",
+     "Beschreibe die Rolle der Frankfurter Buchmesse.",
+     "Vergleiche die Medienrevolution um 1500 mit der digitalen Revolution."
+    ],
+    "test": [
+     "Wo erfand Gutenberg den Buchdruck?",
+     "Wann veröffentlichte Luther seine Thesen?",
+     "Wie erreichten Flugschriften Analphabeten?",
+     "Welche Stadt hatte eine bedeutende Buchmesse?",
+     "Was sind Flugschriften?"
+    ],
+    "steps": [
+     "Beschreibe die technische Neuerung.",
+     "Erkläre die Verbreitung der Reformation.",
+     "Analysiere ein Medium.",
+     "Beurteile die Medienthese."
+    ],
+    "answers": [
+     "in Mainz",
+     "1517",
+     "durch Vorlesen und Bilder",
+     "Frankfurt",
+     "kurze gedruckte Streitschriften"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Europäische Expansion und Kolonialismus",
+    "theory": "Seit 1492 eroberten Europäer Amerika, später Teile Asiens und Afrikas. Folgen waren der Columbian Exchange (Austausch von Pflanzen, Tieren, Krankheiten), demographische Katastrophen der indigenen Bevölkerung und der transatlantische Sklavenhandel mit über zwölf Millionen verschleppten Afrikanern. Die Globalgeschichte untersucht diese Verflechtungen.",
+    "sample": "Bartolomé de Las Casas klagte 1552 die Gewalt der Spanier gegen die Indigenen an.",
+    "worked": "Las Casas war Dominikaner und Augenzeuge. Seine Schrift ist eine Anklage, die auch von Spaniens Rivalen propagandistisch genutzt wurde.",
+    "exercises": [
+     "Erkläre den Begriff Columbian Exchange.",
+     "Analysiere Las Casas Bericht quellenkritisch.",
+     "Beschreibe den transatlantischen Dreieckshandel.",
+     "Erläutere Ansätze der Globalgeschichte.",
+     "Beurteile die Folgen der Expansion für Amerika und Afrika."
+    ],
+    "test": [
+     "Wann erreichte Kolumbus Amerika?",
+     "Wer klagte die Gewalt gegen Indigene an?",
+     "Wie viele Afrikaner wurden etwa verschleppt?",
+     "Was ist der Columbian Exchange?",
+     "Was untersucht die Globalgeschichte?"
+    ],
+    "steps": [
+     "Nenne Etappen der Expansion.",
+     "Beschreibe die Folgen.",
+     "Analysiere eine Quelle.",
+     "Beurteile aus globaler Perspektive."
+    ],
+    "answers": [
+     "1492",
+     "Bartolomé de Las Casas",
+     "über zwölf Millionen",
+     "der Austausch von Pflanzen, Tieren und Krankheiten",
+     "Verflechtungen über Kontinente hinweg"
+    ]
+   }
+  }
+ }
+}
