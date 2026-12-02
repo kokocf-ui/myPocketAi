@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "d14c82163e7e0f0137b1e9e43f440f27bbb4d3b018793cda1c27ef374f4ec514",
+ "source": "https://www.uni-frankfurt.de/142540073/BSC_Biowissenschaften_2023_09_13.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Biowissenschaften (Ordnung 2023), 2. Studienjahr: Biochemie, Genetik und Molekularbiologie, Mikrobiologie, Pflanzenphysiologie, Tier- und Neurophysiologie, Ökologie; eigene Materialien, kein Text aus einem Lehrbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Bachelor Biowissenschaften, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Biochemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04",
+    "eu-year-de-advanced-uni-ba-2-l05"
+   ]
+  },
+  {
+   "title": "Genetik und Molekularbiologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07",
+    "eu-year-de-advanced-uni-ba-2-l08",
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10"
+   ]
+  },
+  {
+   "title": "Mikrobiologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12",
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15"
+   ]
+  },
+  {
+   "title": "Pflanzen- und Tierphysiologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18",
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20"
+   ]
+  },
+  {
+   "title": "Ökologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24",
+    "eu-year-de-advanced-uni-ba-2-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Proteinstruktur und Proteinfaltung",
+    "theory": "Proteine falten sich in eine definierte dreidimensionale Struktur. Die Primärstruktur ist die Aminosäuresequenz, die Sekundärstruktur umfasst α-Helices und β-Faltblätter durch Wasserstoffbrücken im Rückgrat, die Tertiärstruktur entsteht durch Wechselwirkungen der Seitenketten (hydrophober Effekt, Ionen- und Disulfidbrücken), die Quartärstruktur durch Zusammenlagerung von Untereinheiten. Chaperone helfen bei der Faltung; Fehlfaltung kann Krankheiten wie Alzheimer verursachen.",
+    "sample": "Ribonuclease wird mit Harnstoff und Mercaptoethanol denaturiert und danach langsam von beiden befreit (Anfinsen).",
+    "worked": "Das Enzym faltet sich spontan zurück und wird wieder aktiv. Die Primärstruktur enthält also die Information für die native Struktur.",
+    "exercises": [
+     "Beschreibe die vier Strukturebenen von Proteinen.",
+     "Erkläre Anfinsens Experiment.",
+     "Welche Kräfte stabilisieren die Tertiärstruktur?",
+     "Was leisten Chaperone?",
+     "Erkläre, wie Fehlfaltung zu Krankheiten führen kann."
+    ],
+    "test": [
+     "Was ist die Primärstruktur?",
+     "Welche Elemente bilden die Sekundärstruktur?",
+     "Was zeigte Anfinsens Versuch?",
+     "Was ist die Quartärstruktur?",
+     "Welche Krankheit hängt mit Fehlfaltung zusammen?"
+    ],
+    "steps": [
+     "Nenne die Strukturebene.",
+     "Nenne die stabilisierenden Kräfte.",
+     "Beschreibe ein Beispiel.",
+     "Verbinde Struktur und Funktion."
+    ],
+    "answers": [
+     "die Aminosäuresequenz",
+     "α-Helices und β-Faltblätter",
+     "die Sequenz bestimmt die Faltung",
+     "die Zusammenlagerung von Untereinheiten",
+     "Alzheimer"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Enzymkinetik nach Michaelis-Menten",
+    "theory": "Die Michaelis-Menten-Gleichung beschreibt die Reaktionsgeschwindigkeit: v = vmax·[S] / (KM + [S]). KM ist die Substratkonzentration bei halber Maximalgeschwindigkeit, kcat die Wechselzahl, kcat/KM ein Maß für die katalytische Effizienz. Im Lineweaver-Burk-Diagramm (1/v gegen 1/[S]) ergibt sich eine Gerade; daraus lassen sich vmax und KM sowie Hemmtypen ablesen.",
+    "sample": "Ein Enzym hat KM = 2 mM und vmax = 100 µmol/min. Die Substratkonzentration beträgt 6 mM.",
+    "worked": "v = 100 · 6 / (2 + 6) = 75 µmol/min. Bei dreifachem KM sind drei Viertel der Maximalgeschwindigkeit erreicht.",
+    "exercises": [
+     "Berechne v bei [S] = KM und [S] = 9·KM.",
+     "Zeichne ein Lineweaver-Burk-Diagramm und lies KM ab.",
+     "Wie verändern kompetitive und nicht-kompetitive Hemmer das Diagramm?",
+     "Was ist kcat/KM?",
+     "Warum ist die Carboanhydrase ein nahezu perfektes Enzym?"
+    ],
+    "test": [
+     "Wie lautet die Michaelis-Menten-Gleichung?",
+     "Wie groß ist v im Beispiel?",
+     "Was gibt kcat an?",
+     "Was trägt man im Lineweaver-Burk-Diagramm auf?",
+     "Was misst kcat/KM?"
+    ],
+    "steps": [
+     "Notiere KM, vmax und [S].",
+     "Setze in die Gleichung ein.",
+     "Berechne die Geschwindigkeit v.",
+     "Deute den Anteil an vmax."
+    ],
+    "answers": [
+     "v = vmax·[S] / (KM + [S])",
+     "75 µmol/min",
+     "die Wechselzahl",
+     "1/v gegen 1/[S]",
+     "die katalytische Effizienz"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Glykolyse und Gluconeogenese",
+    "theory": "Die Glykolyse baut Glucose in zehn Schritten zu Pyruvat ab. Die irreversiblen Schritte katalysieren Hexokinase, Phosphofructokinase-1 (PFK-1) und Pyruvatkinase; die PFK-1 ist das wichtigste Schrittmacherenzym und wird durch ATP und Citrat gehemmt, durch AMP und Fructose-2,6-bisphosphat aktiviert. Die Gluconeogenese in Leber und Niere baut Glucose aus Lactat, Aminosäuren und Glycerin auf und umgeht die irreversiblen Schritte.",
+    "sample": "Bei hoher ATP-Konzentration in der Muskelzelle verlangsamt sich die Glykolyse.",
+    "worked": "ATP bindet allosterisch an die PFK-1 und senkt ihre Affinität zu Fructose-6-phosphat. So wird nur so viel Glucose abgebaut, wie Energie gebraucht wird.",
+    "exercises": [
+     "Nenne die drei irreversiblen Schritte der Glykolyse.",
+     "Erkläre die Regulation der PFK-1.",
+     "Wie umgeht die Gluconeogenese die irreversiblen Schritte?",
+     "Was ist der Cori-Zyklus?",
+     "Warum laufen Glykolyse und Gluconeogenese nicht gleichzeitig ab?"
+    ],
+    "test": [
+     "Welches Enzym ist der Schrittmacher der Glykolyse?",
+     "Was hemmt die PFK-1?",
+     "Wo findet Gluconeogenese statt?",
+     "Warum verlangsamt viel ATP die Glykolyse?",
+     "Aus welchen Stoffen wird Glucose neu gebildet?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Enzym.",
+     "Nenne Aktivatoren und Hemmstoffe.",
+     "Beschreibe die Wirkung.",
+     "Erkläre den physiologischen Sinn."
+    ],
+    "answers": [
+     "die Phosphofructokinase-1",
+     "ATP und Citrat",
+     "in Leber und Niere",
+     "ATP hemmt die PFK-1 allosterisch",
+     "aus Lactat, Aminosäuren und Glycerin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Oxidative Phosphorylierung",
+    "theory": "In der inneren Mitochondrienmembran übertragen die Komplexe I bis IV Elektronen von NADH und FADH₂ auf Sauerstoff. Komplexe I, III und IV pumpen Protonen in den Intermembranraum. Der entstehende elektrochemische Gradient (protonenmotorische Kraft) treibt die ATP-Synthase an, einen rotierenden molekularen Motor (chemiosmotische Theorie nach Mitchell). Entkoppler wie Thermogenin im braunen Fett lassen Protonen ohne ATP-Bildung zurückfließen und erzeugen Wärme.",
+    "sample": "Das Gift 2,4-Dinitrophenol macht die innere Mitochondrienmembran für Protonen durchlässig.",
+    "worked": "Der Gradient bricht zusammen, die Atmungskette läuft auf Hochtouren, aber kaum ATP wird gebildet. Die Energie wird als Wärme frei; Vergiftete bekommen hohes Fieber.",
+    "exercises": [
+     "Beschreibe die Komplexe der Atmungskette.",
+     "Erkläre die chemiosmotische Theorie.",
+     "Wie funktioniert die ATP-Synthase als Rotationsmotor?",
+     "Was ist ein Entkoppler?",
+     "Wie erzeugt braunes Fettgewebe Wärme?"
+    ],
+    "test": [
+     "Welche Komplexe pumpen Protonen?",
+     "Was treibt die ATP-Synthase an?",
+     "Wer formulierte die chemiosmotische Theorie?",
+     "Warum entsteht bei Dinitrophenol Wärme statt ATP?",
+     "Was ist Thermogenin?"
+    ],
+    "steps": [
+     "Beschreibe den Elektronenfluss.",
+     "Beschreibe den Protonentransport.",
+     "Beschreibe die ATP-Synthese.",
+     "Zum Schluss: Erkläre Störungen."
+    ],
+    "answers": [
+     "die Komplexe I, III und IV",
+     "die protonenmotorische Kraft",
+     "Peter Mitchell",
+     "der Protonengradient wird abgebaut",
+     "ein natürlicher Entkoppler im braunen Fett"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Lipid- und Aminosäurestoffwechsel",
+    "theory": "Fettsäuren werden in den Mitochondrien durch β-Oxidation in Acetyl-CoA zerlegt; pro Zyklus entstehen ein NADH und ein FADH₂. Der Transport in die Mitochondrien erfolgt über das Carnitin-Shuttle. Bei Kohlenhydratmangel bildet die Leber Ketonkörper. Aminosäuren werden durch Transaminierung desaminiert; der Stickstoff wird im Harnstoffzyklus der Leber als Harnstoff ausgeschieden. Ihr Kohlenstoffgerüst dient der Energiegewinnung oder Gluconeogenese.",
+    "sample": "Palmitinsäure (C16) wird vollständig β-oxidiert.",
+    "worked": "In 7 Zyklen entstehen 8 Acetyl-CoA, 7 NADH und 7 FADH₂. Insgesamt ergibt das etwa 106 ATP – deutlich mehr pro Gramm als Glucose.",
+    "exercises": [
+     "Beschreibe einen Zyklus der β-Oxidation.",
+     "Wie viele Zyklen braucht eine C18-Fettsäure?",
+     "Wozu dient das Carnitin-Shuttle?",
+     "Erkläre den Harnstoffzyklus im Überblick.",
+     "Wann bildet die Leber Ketonkörper?"
+    ],
+    "test": [
+     "Wo findet die β-Oxidation statt?",
+     "Was entsteht pro Zyklus?",
+     "Wie viele Acetyl-CoA liefert Palmitinsäure?",
+     "Wie wird Stickstoff aus Aminosäuren ausgeschieden?",
+     "Was sind Ketonkörper?"
+    ],
+    "steps": [
+     "Bestimme die Kettenlänge.",
+     "Berechne die Zahl der Zyklen.",
+     "Danach: Zähle die Produkte.",
+     "Bilanziere die ATP-Ausbeute."
+    ],
+    "answers": [
+     "in den Mitochondrien",
+     "ein NADH und ein FADH₂",
+     "acht",
+     "als Harnstoff",
+     "Energieträger der Leber bei Kohlenhydratmangel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Genomorganisation",
+    "theory": "Das menschliche Genom umfasst etwa 3,1 Milliarden Basenpaare und rund 20000 proteincodierende Gene; nur etwa 1,5 % codieren Proteine. Große Teile bestehen aus repetitiven Sequenzen und transponierbaren Elementen. Die DNA ist um Histone zu Nucleosomen gewickelt und weiter zu Chromatin verdichtet. Euchromatin ist locker und aktiv, Heterochromatin dicht und meist inaktiv. Telomere schützen die Chromosomenenden.",
+    "sample": "Die DNA einer menschlichen Zelle wäre ausgestreckt etwa 2 m lang.",
+    "worked": "Sie passt in einen Zellkern von etwa 6 µm Durchmesser, weil sie über Nucleosomen, Chromatinfasern und Schleifen hochgradig verdichtet ist.",
+    "exercises": [
+     "Beschreibe die Verpackungsebenen der DNA.",
+     "Unterscheide Eu- und Heterochromatin.",
+     "Was sind transponierbare Elemente?",
+     "Welche Funktion haben Telomere und die Telomerase?",
+     "Warum codiert nur ein kleiner Teil des Genoms Proteine?"
+    ],
+    "test": [
+     "Wie groß ist das menschliche Genom?",
+     "Wie viele proteincodierende Gene hat der Mensch?",
+     "Was ist ein Nucleosom?",
+     "Wie passt die DNA in den Zellkern?",
+     "Was schützen Telomere?"
+    ],
+    "steps": [
+     "Beginne bei der Doppelhelix.",
+     "Beschreibe die Nucleosomen.",
+     "Beschreibe höhere Packungsebenen.",
+     "Verbinde mit der Genaktivität."
+    ],
+    "answers": [
+     "etwa 3,1 Milliarden Basenpaare",
+     "etwa 20000",
+     "DNA um Histone gewickelt",
+     "durch hochgradige Verdichtung",
+     "die Chromosomenenden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Transkriptionsregulation bei Eukaryoten",
+    "theory": "Die eukaryotische Transkription durch RNA-Polymerase II erfordert allgemeine Transkriptionsfaktoren, die am Core-Promotor (TATA-Box) binden. Spezifische Transkriptionsfaktoren binden an Enhancer oder Silencer, oft weit entfernt, und wirken über DNA-Schleifen und den Mediator-Komplex. Histonacetylierung öffnet das Chromatin, Deacetylierung und DNA-Methylierung schließen es. Kombinationen von Faktoren bestimmen zelltypspezifische Genexpression.",
+    "sample": "Ein Enhancer liegt 50000 Basenpaare vor einem Gen und wird von einem Transkriptionsfaktor gebunden.",
+    "worked": "Die DNA bildet eine Schleife, sodass der Faktor über den Mediator Kontakt zur Polymerase am Promotor bekommt. Die Transkription wird verstärkt.",
+    "exercises": [
+     "Beschreibe die Bildung des Präinitiationskomplexes.",
+     "Wie wirken Enhancer über große Entfernungen?",
+     "Erkläre die Rolle von Histonacetylierung.",
+     "Was ist der Mediator-Komplex?",
+     "Wie entstehen zelltypspezifische Expressionsmuster?"
+    ],
+    "test": [
+     "Welche Polymerase transkribiert mRNA?",
+     "Wo binden allgemeine Transkriptionsfaktoren?",
+     "Wie wirkt ein entfernter Enhancer?",
+     "Was bewirkt Histonacetylierung?",
+     "Was vermittelt der Mediator?"
+    ],
+    "steps": [
+     "Nenne die DNA-Elemente.",
+     "Nenne die bindenden Proteine.",
+     "Beschreibe den Chromatinzustand.",
+     "Beschreibe die Wirkung auf die Transkription."
+    ],
+    "answers": [
+     "die RNA-Polymerase II",
+     "am Core-Promotor",
+     "über eine DNA-Schleife",
+     "sie öffnet das Chromatin",
+     "den Kontakt zwischen Faktoren und Polymerase"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Molekularbiologische Methoden",
+    "theory": "Zentrale Methoden sind PCR (Vervielfältigung), quantitative PCR (Messung von Genexpression), Klonierung in Vektoren, Sanger-Sequenzierung und Hochdurchsatz-Sequenzierung (NGS). Mit Western Blots weist man Proteine mit Antikörpern nach, mit Northern Blots oder RNA-Seq RNA. Reportergene wie GFP machen Genaktivität sichtbar. Knockouts und RNA-Interferenz klären die Funktion von Genen.",
+    "sample": "In einer qPCR erreicht die Probe mit Behandlung den Schwellenwert 3 Zyklen früher als die Kontrolle.",
+    "worked": "Da sich die DNA pro Zyklus verdoppelt, war die Ausgangsmenge etwa 2³ = 8-mal höher. Das Gen ist nach Behandlung stärker exprimiert.",
+    "exercises": [
+     "Erkläre das Prinzip der qPCR.",
+     "Berechne die Expressionsänderung bei einem Ct-Unterschied von 5.",
+     "Beschreibe die Sanger-Sequenzierung.",
+     "Wozu dient ein Western Blot?",
+     "Wie nutzt man GFP als Reporter?"
+    ],
+    "test": [
+     "Was misst die qPCR?",
+     "Wie viel höher ist die Ausgangsmenge im Beispiel?",
+     "Womit weist man Proteine im Western Blot nach?",
+     "Was macht ein Reportergen sichtbar?",
+     "Was ist ein Knockout?"
+    ],
+    "steps": [
+     "Bestimme die Ct-Werte.",
+     "Berechne die Differenz.",
+     "Rechne mit Verdopplung pro Zyklus.",
+     "Deute die Expressionsänderung."
+    ],
+    "answers": [
+     "die Menge an DNA bzw. cDNA in Echtzeit",
+     "etwa achtmal",
+     "mit Antikörpern",
+     "die Genaktivität",
+     "das gezielte Ausschalten eines Gens"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Genetik von Modellorganismen",
+    "theory": "Modellorganismen erlauben grundlegende Einsichten: E. coli für Molekulargenetik, die Hefe Saccharomyces cerevisiae für Zellzyklus und Eukaryotengenetik, Drosophila melanogaster für Entwicklung und Vererbung, der Fadenwurm C. elegans für Zelltod und Neurobiologie, Arabidopsis thaliana für Pflanzen, die Maus für Säugetierkrankheiten. Sie haben kurze Generationszeiten, sind leicht zu halten und genetisch gut zugänglich.",
+    "sample": "Thomas Hunt Morgan fand bei Drosophila eine weißäugige Mutante, die fast nur bei Männchen auftrat.",
+    "worked": "Das Gen liegt auf dem X-Chromosom: Männchen haben nur ein X und zeigen das rezessive Merkmal sofort. So wurde die Chromosomentheorie der Vererbung bestätigt.",
+    "exercises": [
+     "Nenne sechs Modellorganismen und ihre Forschungsgebiete.",
+     "Erkläre Morgans Versuch zur X-chromosomalen Vererbung.",
+     "Was macht einen guten Modellorganismus aus?",
+     "Erstelle ein Kreuzungsschema für weißäugige Drosophila.",
+     "Wofür wurde C. elegans bekannt?"
+    ],
+    "test": [
+     "Welcher Organismus ist Modell für Pflanzen?",
+     "Was zeigte Morgans weißäugige Fliege?",
+     "Warum zeigen Männchen X-chromosomale Merkmale häufiger?",
+     "Welche Eigenschaften haben Modellorganismen?",
+     "Wofür nutzt man Hefe?"
+    ],
+    "steps": [
+     "Nenne die Fragestellung.",
+     "Wähle den Modellorganismus.",
+     "Danach: Begründe die Wahl.",
+     "Beschreibe das Experiment."
+    ],
+    "answers": [
+     "Arabidopsis thaliana",
+     "die X-chromosomale Vererbung",
+     "sie haben nur ein X-Chromosom",
+     "kurze Generationszeit und leichte Haltung",
+     "für Zellzyklus und Eukaryotengenetik"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Kopplung und Genkartierung",
+    "theory": "Gene auf demselben Chromosom werden gekoppelt vererbt. Durch Crossing-over in der Meiose entstehen rekombinante Gameten; die Rekombinationshäufigkeit steigt mit dem Abstand der Gene. 1 % Rekombination entspricht 1 Centimorgan (cM). Aus Dreipunktkreuzungen lassen sich Reihenfolge und Abstände von Genen ermitteln. Beim Menschen nutzt man Kopplungsanalysen und genomweite Assoziationsstudien (GWAS).",
+    "sample": "Bei einer Testkreuzung sind 17 von 100 Nachkommen rekombinant.",
+    "worked": "Die Rekombinationshäufigkeit beträgt 17 %, die Gene liegen etwa 17 cM auseinander.",
+    "exercises": [
+     "Berechne den Genabstand bei 8 rekombinanten unter 200 Nachkommen.",
+     "Erkläre, warum die Rekombination höchstens 50 % erreicht.",
+     "Bestimme die Genreihenfolge aus einer Dreipunktkreuzung.",
+     "Was ist ein Centimorgan?",
+     "Wie funktionieren GWAS?"
+    ],
+    "test": [
+     "Wann werden Gene gekoppelt vererbt?",
+     "Was erzeugt rekombinante Gameten?",
+     "Wie weit liegen die Gene im Beispiel auseinander?",
+     "Was entspricht 1 cM?",
+     "Welche Methode nutzt man beim Menschen?"
+    ],
+    "steps": [
+     "Zähle die rekombinanten Nachkommen.",
+     "Teile durch die Gesamtzahl.",
+     "Rechne in Prozent um.",
+     "Gib den Abstand in cM an."
+    ],
+    "answers": [
+     "wenn sie auf demselben Chromosom liegen",
+     "das Crossing-over",
+     "etwa 17 cM",
+     "1 % Rekombination",
+     "Kopplungsanalysen und GWAS"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Bau und Vielfalt der Bakterien",
+    "theory": "Bakterien sind Prokaryoten mit Zellwand aus Murein (Peptidoglykan). Die Gramfärbung unterscheidet grampositive Bakterien mit dicker Mureinschicht von gramnegativen mit dünner Schicht und äußerer Membran. Weitere Strukturen sind Geißeln, Pili, Kapseln und Endosporen. Archaeen ähneln Bakterien äußerlich, unterscheiden sich aber in Membranlipiden, Zellwand und Transkriptionsapparat und bilden eine eigene Domäne.",
+    "sample": "Ein Ausstrich wird gramgefärbt; die Zellen erscheinen violett.",
+    "worked": "Sie sind grampositiv: Die dicke Mureinschicht hält den Kristallviolett-Iod-Komplex beim Entfärben zurück. Gramnegative erscheinen nach Gegenfärbung rot.",
+    "exercises": [
+     "Beschreibe die Schritte der Gramfärbung.",
+     "Vergleiche grampositive und gramnegative Zellwände.",
+     "Was sind Endosporen?",
+     "Unterscheide Bakterien und Archaeen.",
+     "Warum wirkt Penicillin vor allem auf grampositive Bakterien?"
+    ],
+    "test": [
+     "Woraus besteht die bakterielle Zellwand?",
+     "Welche Farbe zeigen grampositive Bakterien?",
+     "Was haben gramnegative Bakterien zusätzlich?",
+     "Was sind die drei Domänen des Lebens?",
+     "Was hält den Farbstoff zurück?"
+    ],
+    "steps": [
+     "Färbe mit Kristallviolett.",
+     "Danach: Fixiere mit Iod.",
+     "Entfärbe mit Alkohol.",
+     "Färbe gegen und beurteile."
+    ],
+    "answers": [
+     "aus Murein",
+     "violett",
+     "eine äußere Membran",
+     "Bakterien, Archaeen und Eukaryoten",
+     "die dicke Mureinschicht"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Bakterienwachstum und Kultivierung",
+    "theory": "Bakterien vermehren sich durch Zweiteilung. In einer geschlossenen Kultur durchläuft das Wachstum Lag-, exponentielle, stationäre und Absterbephase. Die Generationszeit kann bei E. coli unter optimalen Bedingungen 20 Minuten betragen. Zur Zählung nutzt man Plattierung von Verdünnungsreihen (koloniebildende Einheiten) oder die optische Dichte. Nährmedien sind komplex oder definiert, selektiv oder differenzierend.",
+    "sample": "Eine Verdünnung von 10⁻⁶ wird mit 0,1 ml ausplattiert; es wachsen 85 Kolonien.",
+    "worked": "Die Ausgangskultur enthält 85 / (0,1 · 10⁻⁶) = 8,5 · 10⁸ koloniebildende Einheiten pro ml.",
+    "exercises": [
+     "Zeichne eine Wachstumskurve mit allen Phasen.",
+     "Berechne die Zellzahl nach 3 Stunden bei 20 Minuten Generationszeit und 100 Startzellen.",
+     "Berechne die KBE/ml bei 120 Kolonien aus 0,1 ml einer 10⁻⁵-Verdünnung.",
+     "Unterscheide Selektiv- und Differentialmedien.",
+     "Warum geht die Kultur in die stationäre Phase?"
+    ],
+    "test": [
+     "Wie vermehren sich Bakterien?",
+     "Welche Phasen hat die Wachstumskurve?",
+     "Wie viele KBE/ml enthält die Kultur im Beispiel?",
+     "Wie kurz kann die Generationszeit von E. coli sein?",
+     "Was misst die optische Dichte?"
+    ],
+    "steps": [
+     "Zuerst: Zähle die Kolonien.",
+     "Teile durch das Volumen.",
+     "Teile durch die Verdünnung.",
+     "Zum Schluss: Gib KBE/ml an."
+    ],
+    "answers": [
+     "durch Zweiteilung",
+     "Lag-, exponentielle, stationäre und Absterbephase",
+     "8,5 · 10⁸",
+     "etwa 20 Minuten",
+     "die Trübung der Kultur"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Stoffwechselvielfalt der Mikroorganismen",
+    "theory": "Mikroorganismen zeigen eine enorme Stoffwechselvielfalt. Nach Energiequelle unterscheidet man phototrophe und chemotrophe, nach Elektronendonor organotrophe und lithotrophe, nach Kohlenstoffquelle autotrophe und heterotrophe Organismen. Neben aerober Atmung gibt es anaerobe Atmung mit Nitrat, Sulfat oder CO₂ als Elektronenakzeptor sowie Gärungen. Methanogene Archaeen bilden Methan, nitrifizierende Bakterien oxidieren Ammonium.",
+    "sample": "Nitrosomonas gewinnt Energie aus der Oxidation von Ammonium und fixiert CO₂.",
+    "worked": "Es ist chemolithoautotroph: Energie aus chemischer Reaktion, Elektronen aus einem anorganischen Stoff, Kohlenstoff aus CO₂.",
+    "exercises": [
+     "Ordne fünf Mikroorganismen ihrem Ernährungstyp zu.",
+     "Unterscheide aerobe Atmung, anaerobe Atmung und Gärung.",
+     "Welche Rolle spielen Methanogene im Kohlenstoffkreislauf?",
+     "Was ist Chemolithotrophie?",
+     "Wie gewinnen Cyanobakterien Energie?"
+    ],
+    "test": [
+     "Was sind lithotrophe Organismen?",
+     "Welchen Ernährungstyp hat Nitrosomonas?",
+     "Was nutzt anaerobe Atmung als Elektronenakzeptor?",
+     "Was bilden methanogene Archaeen?",
+     "Was sind autotrophe Organismen?"
+    ],
+    "steps": [
+     "Bestimme die Energiequelle.",
+     "Bestimme den Elektronendonor.",
+     "Bestimme die Kohlenstoffquelle.",
+     "Benenne den Ernährungstyp."
+    ],
+    "answers": [
+     "Organismen mit anorganischem Elektronendonor",
+     "chemolithoautotroph",
+     "zum Beispiel Nitrat oder Sulfat",
+     "Methan",
+     "Organismen, die CO₂ als Kohlenstoffquelle nutzen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Viren und Phagen",
+    "theory": "Viren bestehen aus Nucleinsäure (DNA oder RNA) und einer Proteinhülle (Kapsid), manche zusätzlich aus einer Lipidhülle. Sie vermehren sich nur in Wirtszellen. Bakteriophagen zeigen einen lytischen Zyklus, in dem die Zelle platzt, oder einen lysogenen Zyklus, in dem das Phagengenom als Prophage ins Wirtsgenom integriert wird. Retroviren wie HIV schreiben ihre RNA mit der reversen Transkriptase in DNA um.",
+    "sample": "Eine Bakterienkultur auf einer Platte zeigt nach Phagenzugabe runde, klare Löcher.",
+    "worked": "Das sind Plaques: Dort haben Phagen die Bakterien lytisch zerstört. Aus der Plaquezahl bestimmt man den Phagentiter.",
+    "exercises": [
+     "Vergleiche lytischen und lysogenen Zyklus.",
+     "Beschreibe die Vermehrung von HIV.",
+     "Was ist die reverse Transkriptase?",
+     "Wie bestimmt man einen Phagentiter?",
+     "Wie nutzt man Phagentherapie gegen resistente Bakterien?"
+    ],
+    "test": [
+     "Woraus bestehen Viren?",
+     "Was ist ein Prophage?",
+     "Was macht die reverse Transkriptase?",
+     "Was sind Plaques?",
+     "Können sich Viren selbstständig vermehren?"
+    ],
+    "steps": [
+     "Beschreibe die Anheftung.",
+     "Beschreibe das Einschleusen der Nucleinsäure.",
+     "Beschreibe die Vermehrung.",
+     "Beschreibe die Freisetzung."
+    ],
+    "answers": [
+     "aus Nucleinsäure und Kapsid",
+     "ein ins Wirtsgenom integriertes Phagengenom",
+     "sie schreibt RNA in DNA um",
+     "klare Löcher durch lytische Phagen",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Angewandte Mikrobiologie und Antibiotika",
+    "theory": "Mikroorganismen werden biotechnologisch genutzt: zur Herstellung von Lebensmitteln (Joghurt, Käse, Brot), Medikamenten (Antibiotika, Insulin), Enzymen und Biokraftstoffen sowie in Kläranlagen. Antibiotika hemmen bakterienspezifische Strukturen: Zellwandsynthese (Penicillin), 70S-Ribosomen (Tetracyclin), DNA-Gyrase (Ciprofloxacin). Resistenzen entstehen durch Mutation und horizontalen Gentransfer (Konjugation, Transformation, Transduktion).",
+    "sample": "Ein Plasmid mit Resistenzgen wird durch Konjugation von einem Bakterium auf ein anderes übertragen.",
+    "worked": "Das Empfängerbakterium wird resistent, obwohl es nie mit dem Antibiotikum in Kontakt kam. So verbreiten sich Resistenzen schnell, auch zwischen Arten.",
+    "exercises": [
+     "Ordne fünf Antibiotika ihren Angriffspunkten zu.",
+     "Erkläre die drei Wege des horizontalen Gentransfers.",
+     "Wie arbeitet eine Kläranlage biologisch?",
+     "Was ist ein Antibiogramm?",
+     "Welche Maßnahmen bremsen Resistenzen?"
+    ],
+    "test": [
+     "Wo greift Penicillin an?",
+     "Was hemmt Tetracyclin?",
+     "Was ist Konjugation?",
+     "Warum wird das Empfängerbakterium resistent?",
+     "Wofür nutzt man Mikroorganismen in Lebensmitteln?"
+    ],
+    "steps": [
+     "Nenne das Antibiotikum.",
+     "Nenne den Angriffspunkt.",
+     "Erkläre die Selektivität.",
+     "Nenne Resistenzmechanismen."
+    ],
+    "answers": [
+     "an der Zellwandsynthese",
+     "die 70S-Ribosomen",
+     "Übertragung von DNA durch Zellkontakt",
+     "es hat ein Resistenzplasmid erhalten",
+     "Joghurt, Käse und Brot"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Phytohormone",
+    "theory": "Pflanzen steuern Wachstum und Entwicklung durch Phytohormone. Auxin fördert Streckungswachstum und vermittelt Phototropismus, Cytokinine fördern Zellteilung, Gibberelline Sprossstreckung und Keimung, Abscisinsäure Stomataschluss und Samenruhe, Ethylen Fruchtreife und Seneszenz. Hormone wirken oft im Zusammenspiel; das Verhältnis von Auxin zu Cytokinin bestimmt in Gewebekulturen, ob Wurzeln oder Sprosse entstehen.",
+    "sample": "Ein Haferkeimling wird einseitig belichtet und krümmt sich zum Licht.",
+    "worked": "Auxin wird auf die Schattenseite verlagert und fördert dort das Streckungswachstum. Die Schattenseite wächst schneller, der Spross krümmt sich zum Licht.",
+    "exercises": [
+     "Ordne fünf Phytohormone ihren Wirkungen zu.",
+     "Erkläre den Phototropismus.",
+     "Warum reifen Äpfel neben Bananen schneller?",
+     "Wie wirkt Abscisinsäure bei Trockenheit?",
+     "Erkläre die Bedeutung des Auxin-Cytokinin-Verhältnisses."
+    ],
+    "test": [
+     "Was bewirkt Auxin?",
+     "Welches Hormon fördert die Fruchtreife?",
+     "Was bewirkt Abscisinsäure?",
+     "Warum krümmt sich der Keimling zum Licht?",
+     "Welches Hormon fördert die Zellteilung?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Reiz.",
+     "Nenne das beteiligte Hormon.",
+     "Beschreibe seine Verteilung.",
+     "Erkläre die Wachstumsreaktion."
+    ],
+    "answers": [
+     "Streckungswachstum",
+     "Ethylen",
+     "Stomataschluss und Samenruhe",
+     "Auxin fördert das Wachstum der Schattenseite",
+     "Cytokinin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Photosynthese-Typen: C3, C4 und CAM",
+    "theory": "Rubisco bindet neben CO₂ auch O₂; diese Photorespiration verringert die Effizienz bei Hitze und Trockenheit. C4-Pflanzen wie Mais fixieren CO₂ zunächst mit der PEP-Carboxylase in Mesophyllzellen und geben es in den Bündelscheidenzellen an Rubisco ab (räumliche Trennung). CAM-Pflanzen wie Kakteen öffnen ihre Spaltöffnungen nachts, speichern CO₂ als Malat und nutzen es tagsüber (zeitliche Trennung).",
+    "sample": "Mais wächst bei 35 °C und starker Sonne schneller als Weizen.",
+    "worked": "Als C4-Pflanze konzentriert Mais CO₂ an der Rubisco und vermeidet Photorespiration. Weizen als C3-Pflanze verliert bei Hitze viel Kohlenstoff.",
+    "exercises": [
+     "Erkläre die Photorespiration.",
+     "Vergleiche C3-, C4- und CAM-Pflanzen.",
+     "Was ist die Kranz-Anatomie?",
+     "Warum öffnen CAM-Pflanzen ihre Stomata nachts?",
+     "In welchen Klimazonen sind C4-Pflanzen im Vorteil?"
+    ],
+    "test": [
+     "Was ist Photorespiration?",
+     "Welches Enzym fixiert CO₂ bei C4-Pflanzen zuerst?",
+     "Wie trennen CAM-Pflanzen die Schritte?",
+     "Warum wächst Mais bei Hitze besser?",
+     "In welcher Form speichern CAM-Pflanzen CO₂?"
+    ],
+    "steps": [
+     "Nenne den Pflanzentyp.",
+     "Beschreibe die CO₂-Vorfixierung.",
+     "Beschreibe die Trennung.",
+     "Nenne den ökologischen Vorteil."
+    ],
+    "answers": [
+     "die Bindung von O₂ durch Rubisco",
+     "die PEP-Carboxylase",
+     "zeitlich",
+     "als C4-Pflanze vermeidet er Photorespiration",
+     "als Malat"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Niere und Osmoregulation",
+    "theory": "Die Niere reguliert Wasser- und Salzhaushalt und scheidet Stoffwechselendprodukte aus. In den Glomeruli wird Primärharn abgefiltert (etwa 180 Liter pro Tag). Im Tubulussystem werden Glucose, Ionen und Wasser rückresorbiert; das Gegenstromprinzip in der Henle-Schleife erzeugt ein Konzentrationsgefälle im Nierenmark. Das Hormon ADH fördert die Wasserrückresorption im Sammelrohr über Aquaporine.",
+    "sample": "Nach starkem Schwitzen ist der Urin dunkel und konzentriert.",
+    "worked": "Der Wasserverlust erhöht die Osmolarität des Blutes, die Hypophyse schüttet ADH aus. Im Sammelrohr werden Aquaporine eingebaut, mehr Wasser wird rückresorbiert.",
+    "exercises": [
+     "Beschreibe den Bau eines Nephrons.",
+     "Erkläre das Gegenstromprinzip der Henle-Schleife.",
+     "Wie wirkt ADH?",
+     "Warum enthält gesunder Urin keine Glucose?",
+     "Erkläre die Wirkung von Alkohol auf die Harnmenge."
+    ],
+    "test": [
+     "Wie viel Primärharn entsteht täglich?",
+     "Wo wird der Primärharn gebildet?",
+     "Was bewirkt ADH?",
+     "Warum ist der Urin nach Schwitzen konzentriert?",
+     "Was erzeugt das Gegenstromprinzip?"
+    ],
+    "steps": [
+     "Beschreibe die Filtration.",
+     "Beschreibe die Rückresorption.",
+     "Beschreibe die Konzentrierung.",
+     "Erkläre die hormonelle Regulation."
+    ],
+    "answers": [
+     "etwa 180 Liter",
+     "in den Glomeruli",
+     "mehr Wasserrückresorption im Sammelrohr",
+     "ADH fördert die Wasserrückresorption",
+     "ein Konzentrationsgefälle im Nierenmark"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Muskelphysiologie",
+    "theory": "Skelettmuskelfasern enthalten Myofibrillen aus Sarkomeren mit Aktin- und Myosinfilamenten. Nach der Gleitfilamenttheorie ziehen Myosinköpfe unter ATP-Verbrauch die Aktinfilamente zur Sarkomermitte. Ein Aktionspotential setzt Ca²⁺ aus dem sarkoplasmatischen Retikulum frei; Ca²⁺ bindet an Troponin, Tropomyosin gibt die Bindungsstellen am Aktin frei. Ohne ATP lösen sich die Myosinköpfe nicht (Totenstarre).",
+    "sample": "Nach dem Tod werden die Muskeln steif.",
+    "worked": "Ohne ATP bleiben die Myosinköpfe am Aktin gebunden. Erst wenn die Proteine abgebaut werden, löst sich die Totenstarre.",
+    "exercises": [
+     "Zeichne ein Sarkomer in Ruhe und kontrahiert.",
+     "Beschreibe den Querbrückenzyklus.",
+     "Erkläre die Rolle von Calcium bei der Kontraktion.",
+     "Warum entsteht die Totenstarre?",
+     "Vergleiche Skelett-, Herz- und glatte Muskulatur."
+    ],
+    "test": [
+     "Was ist ein Sarkomer?",
+     "Was zieht die Aktinfilamente?",
+     "Woher stammt das Ca²⁺?",
+     "Warum werden Muskeln nach dem Tod steif?",
+     "Woran bindet Ca²⁺?"
+    ],
+    "steps": [
+     "Beschreibe die Erregung.",
+     "Beschreibe die Ca²⁺-Freisetzung.",
+     "Beschreibe den Querbrückenzyklus.",
+     "Beschreibe die Erschlaffung."
+    ],
+    "answers": [
+     "die kleinste kontraktile Einheit",
+     "die Myosinköpfe",
+     "aus dem sarkoplasmatischen Retikulum",
+     "ohne ATP lösen sich die Myosinköpfe nicht",
+     "an Troponin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Immunsystem",
+    "theory": "Das angeborene Immunsystem reagiert schnell und unspezifisch: Fresszellen, Komplementsystem, Entzündung und natürliche Killerzellen. Das adaptive Immunsystem reagiert spezifisch: B-Zellen bilden Antikörper, zytotoxische T-Zellen töten infizierte Zellen, T-Helferzellen koordinieren. Antigene werden über MHC-Moleküle präsentiert. Die klonale Selektion vermehrt passende Lymphozyten; Gedächtniszellen ermöglichen eine schnellere Sekundärantwort.",
+    "sample": "Bei einer zweiten Infektion mit demselben Erreger ist die Antikörperantwort schneller und stärker.",
+    "worked": "Gedächtnis-B-Zellen aus der ersten Infektion werden sofort aktiviert. Dieses Prinzip nutzen Impfungen.",
+    "exercises": [
+     "Vergleiche angeborene und adaptive Immunität.",
+     "Erkläre die klonale Selektion.",
+     "Wie präsentieren MHC-Moleküle Antigene?",
+     "Beschreibe den Aufbau eines Antikörpers.",
+     "Warum ist die Sekundärantwort stärker?"
+    ],
+    "test": [
+     "Was bilden B-Zellen?",
+     "Was tun zytotoxische T-Zellen?",
+     "Worüber werden Antigene präsentiert?",
+     "Warum ist die zweite Antwort im Beispiel schneller?",
+     "Was koordinieren T-Helferzellen?"
+    ],
+    "steps": [
+     "Erkenne das Antigen.",
+     "Aktiviere passende Lymphozyten.",
+     "Beschreibe die Effektorfunktion.",
+     "Beschreibe die Gedächtnisbildung."
+    ],
+    "answers": [
+     "Antikörper",
+     "sie töten infizierte Zellen",
+     "über MHC-Moleküle",
+     "Gedächtniszellen werden aktiviert",
+     "die Immunantwort"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Populationsdynamik und Modelle",
+    "theory": "Populationsdynamik wird mit Modellen beschrieben. Das logistische Modell dN/dt = rN(1 − N/K) berücksichtigt die Kapazitätsgrenze. Lotka-Volterra-Gleichungen beschreiben Räuber-Beute- und Konkurrenzbeziehungen. Lebenstafeln erfassen Überlebens- und Fortpflanzungsraten nach Altersklassen; daraus berechnet man die Nettoreproduktionsrate R₀. Metapopulationen bestehen aus Teilpopulationen, die durch Migration verbunden sind.",
+    "sample": "Eine Lebenstafel ergibt eine Nettoreproduktionsrate von R₀ = 1,2.",
+    "worked": "Jedes Weibchen ersetzt sich im Mittel durch 1,2 Töchter. Die Population wächst um 20 % pro Generation.",
+    "exercises": [
+     "Berechne R₀ aus einer einfachen Lebenstafel.",
+     "Erkläre das logistische Modell und seine Annahmen.",
+     "Beschreibe ein Beispiel für eine Metapopulation in einer Teichlandschaft.",
+     "Zeichne die drei Typen von Überlebenskurven.",
+     "Wie verhält sich eine Population bei R₀ < 1?"
+    ],
+    "test": [
+     "Was beschreibt R₀?",
+     "Wie wächst die Population im Beispiel?",
+     "Was erfassen Lebenstafeln?",
+     "Was ist eine Metapopulation?",
+     "Was berücksichtigt das logistische Modell?"
+    ],
+    "steps": [
+     "Erstelle die Lebenstafel.",
+     "Multipliziere Überleben und Fruchtbarkeit.",
+     "Danach: Summiere zu R₀.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "die mittlere Zahl weiblicher Nachkommen pro Weibchen",
+     "um 20 % pro Generation",
+     "Überlebens- und Fortpflanzungsraten",
+     "durch Migration verbundene Teilpopulationen",
+     "die Kapazitätsgrenze"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Lebensgemeinschaften und Diversität",
+    "theory": "Lebensgemeinschaften werden durch Artenzahl und Häufigkeitsverteilung beschrieben. Der Shannon-Index H = −Σ pᵢ ln pᵢ berücksichtigt beides; die Evenness gibt die Gleichverteilung an. Schlüsselarten haben einen überproportionalen Einfluss, etwa Seeotter, die Seeigel fressen und Kelpwälder erhalten. Die Insel-Biogeografie erklärt Artenzahlen aus Einwanderung und Aussterben in Abhängigkeit von Inselgröße und Entfernung.",
+    "sample": "Zwei Wiesen haben je 4 Arten; auf Wiese A sind sie gleich häufig, auf Wiese B dominiert eine Art mit 85 %.",
+    "worked": "Wiese A hat den maximalen Shannon-Index ln 4 ≈ 1,39, Wiese B einen viel kleineren. Gleiche Artenzahl bedeutet nicht gleiche Diversität.",
+    "exercises": [
+     "Berechne den Shannon-Index für drei gleich häufige Arten.",
+     "Erkläre den Begriff Schlüsselart.",
+     "Beschreibe die Theorie der Insel-Biogeografie.",
+     "Was ist Evenness?",
+     "Vergleiche Alpha-, Beta- und Gamma-Diversität."
+    ],
+    "test": [
+     "Was berücksichtigt der Shannon-Index?",
+     "Welche Wiese im Beispiel ist diverser?",
+     "Was ist eine Schlüsselart?",
+     "Wovon hängt die Artenzahl auf Inseln ab?",
+     "Was gibt die Evenness an?"
+    ],
+    "steps": [
+     "Bestimme die relativen Häufigkeiten.",
+     "Danach: Berechne pᵢ ln pᵢ.",
+     "Summiere und kehre das Vorzeichen um.",
+     "Vergleiche die Gemeinschaften."
+    ],
+    "answers": [
+     "Artenzahl und Häufigkeitsverteilung",
+     "Wiese A",
+     "eine Art mit überproportionalem Einfluss",
+     "von Inselgröße und Entfernung",
+     "die Gleichverteilung der Arten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Energiefluss und Produktivität",
+    "theory": "Die Bruttoprimärproduktion ist die gesamte Fotosyntheseleistung, die Nettoprimärproduktion (NPP) das, was nach Abzug der Pflanzenatmung als Biomasse bleibt. Die NPP ist in tropischen Regenwäldern und Korallenriffen hoch, in Wüsten und offenen Ozeanen niedrig. Die ökologische Effizienz zwischen Trophiestufen beträgt etwa 10 %. Ökosysteme werden auch nach ihren Kohlenstoffflüssen bilanziert.",
+    "sample": "Ein Wald hat eine Bruttoprimärproduktion von 2000 g C/(m²·a) und eine Pflanzenatmung von 1100 g C/(m²·a).",
+    "worked": "Die Nettoprimärproduktion beträgt 900 g C/(m²·a). Bei 10 % Effizienz stehen Pflanzenfressern etwa 90 g C/(m²·a) zur Verfügung.",
+    "exercises": [
+     "Berechne die NPP aus Brutto-Produktion und Atmung.",
+     "Vergleiche die NPP verschiedener Ökosysteme.",
+     "Was ist ökologische Effizienz?",
+     "Warum ist der offene Ozean trotz großer Fläche wenig produktiv?",
+     "Erkläre Biomasse- und Energiepyramiden."
+    ],
+    "test": [
+     "Was ist die Nettoprimärproduktion?",
+     "Wie groß ist die NPP im Beispiel?",
+     "Wo ist die NPP besonders hoch?",
+     "Wie groß ist die ökologische Effizienz etwa?",
+     "Warum ist der offene Ozean wenig produktiv?"
+    ],
+    "steps": [
+     "Notiere Brutto-Produktion und Atmung.",
+     "Berechne die Differenz.",
+     "Wende die Effizienz an.",
+     "Deute für die Nahrungskette."
+    ],
+    "answers": [
+     "Biomassezuwachs nach Abzug der Pflanzenatmung",
+     "900 g C/(m²·a)",
+     "in tropischen Regenwäldern und Korallenriffen",
+     "etwa 10 %",
+     "wegen Nährstoffmangels"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Ökologische Freilandmethoden",
+    "theory": "In der Feldökologie werden Daten im Freiland erhoben. Vegetationsaufnahmen nach Braun-Blanquet schätzen Deckungsgrade, Transekte erfassen Gradienten, Barberfallen fangen Bodentiere, Kamerafallen und Telemetrie verfolgen Wirbeltiere. Umwelt-DNA (eDNA) aus Wasserproben weist Arten nach, ohne sie zu fangen. Gutes Studiendesign mit Replikaten und Zufallsauswahl verhindert verzerrte Ergebnisse.",
+    "sample": "Aus einer Wasserprobe eines Teichs wird DNA von Kammmolchen nachgewiesen.",
+    "worked": "Der Kammmolch lebt mit hoher Wahrscheinlichkeit im Teich, obwohl kein Tier gesehen wurde. eDNA ist eine schonende Nachweismethode für seltene Arten.",
+    "exercises": [
+     "Führe eine Vegetationsaufnahme nach Braun-Blanquet durch.",
+     "Plane ein Transekt vom Waldrand ins Grünland.",
+     "Wie funktionieren Barberfallen?",
+     "Was ist Umwelt-DNA?",
+     "Warum braucht man Replikate?"
+    ],
+    "test": [
+     "Was schätzt die Braun-Blanquet-Methode?",
+     "Wozu dienen Transekte?",
+     "Was weist eDNA nach?",
+     "Was zeigt der eDNA-Fund im Beispiel?",
+     "Warum wählt man Probeflächen zufällig?"
+    ],
+    "steps": [
+     "Formuliere die Frage.",
+     "Danach: Wähle die Methode.",
+     "Danach: Plane Replikate.",
+     "Erhebe und werte aus."
+    ],
+    "answers": [
+     "Deckungsgrade der Arten",
+     "zur Erfassung von Gradienten",
+     "Arten über ihre DNA in Umweltproben",
+     "der Kammmolch lebt im Teich",
+     "um Verzerrungen zu vermeiden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Naturschutzbiologie",
+    "theory": "Die Naturschutzbiologie untersucht, wie Biodiversität erhalten werden kann. Kleine Populationen sind durch Inzucht, genetische Drift und Zufallsereignisse gefährdet; die minimale überlebensfähige Population wird mit Gefährdungsanalysen geschätzt. Habitatfragmentierung isoliert Populationen; Korridore verbinden sie. Instrumente sind Rote Listen, Schutzgebiete, Artenhilfsprogramme und die Fauna-Flora-Habitat-Richtlinie der EU.",
+    "sample": "Eine Wildkatzenpopulation ist durch eine Autobahn in zwei Teile getrennt.",
+    "worked": "Eine Grünbrücke ermöglicht wieder Austausch. Der Genfluss verringert Inzucht und erhöht die Überlebenschancen beider Teilpopulationen.",
+    "exercises": [
+     "Erkläre die Gefahren kleiner Populationen.",
+     "Was ist eine Gefährdungsanalyse?",
+     "Wie wirken Grünbrücken und Korridore?",
+     "Was regelt die FFH-Richtlinie?",
+     "Erstelle ein Schutzkonzept für eine gefährdete Art in Hessen."
+    ],
+    "test": [
+     "Wodurch sind kleine Populationen gefährdet?",
+     "Was ist Habitatfragmentierung?",
+     "Was bewirkt die Grünbrücke im Beispiel?",
+     "Was ist die FFH-Richtlinie?",
+     "Was verbinden Korridore?"
+    ],
+    "steps": [
+     "Analysiere die Gefährdung.",
+     "Bestimme die Ursachen.",
+     "Danach: Wähle Maßnahmen.",
+     "Plane eine Erfolgskontrolle."
+    ],
+    "answers": [
+     "durch Inzucht, Drift und Zufallsereignisse",
+     "die Zerschneidung von Lebensräumen",
+     "sie ermöglicht Genfluss",
+     "eine EU-Richtlinie zum Schutz von Lebensräumen und Arten",
+     "getrennte Teilpopulationen"
+    ]
+   }
+  }
+ }
+}

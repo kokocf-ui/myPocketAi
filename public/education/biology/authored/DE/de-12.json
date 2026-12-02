@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "b84713a4a299669eaf2f026a52d9503b3f1c8c87b6711bf7a91c48863c545326",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-biologie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Biologie (ab 2024/25), Qualifikationsphase Q1/Q2: Molekulargenetik, Genregulation, Gentechnik, Neurobiologie (Erregungsbildung, Erregungsleitung, Synapse, Informationsverarbeitung); Basiskonzepte Information und Kommunikation, Steuerung und Regelung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Qualifikationsphase Q1/Q2 (Klasse 12)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Molekulargenetik",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05"
+   ]
+  },
+  {
+   "title": "Genregulation und Epigenetik",
+   "keys": [
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10"
+   ]
+  },
+  {
+   "title": "Gentechnik",
+   "keys": [
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15"
+   ]
+  },
+  {
+   "title": "Neurophysiologie",
+   "keys": [
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Sinnesphysiologie und Neuropharmakologie",
+   "keys": [
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24",
+    "eu-year-de-medium-12-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Bau der DNA",
+    "theory": "Die DNA ist ein Doppelstrang aus Nucleotiden. Jedes Nucleotid besteht aus dem Zucker Desoxyribose, einem Phosphatrest und einer der Basen Adenin, Thymin, Guanin oder Cytosin. Die beiden Stränge sind antiparallel und über Wasserstoffbrücken zwischen komplementären Basen verbunden: A mit T (zwei Brücken), G mit C (drei Brücken). Watson und Crick beschrieben 1953 die Doppelhelix.",
+    "sample": "Eine DNA-Probe enthält 30 % Adenin.",
+    "worked": "Dann enthält sie auch 30 % Thymin. Für G und C bleiben 40 %, also je 20 % (Chargaff-Regel).",
+    "exercises": [
+     "Zeichne einen DNA-Ausschnitt mit vier Basenpaaren.",
+     "Berechne den Cytosinanteil bei 18 % Thymin.",
+     "Was bedeutet antiparallel?",
+     "Warum ist GC-reiche DNA hitzestabiler?",
+     "Welche Rolle spielte Rosalind Franklin?"
+    ],
+    "test": [
+     "Woraus besteht ein Nucleotid?",
+     "Welche Base paart mit Guanin?",
+     "Wie viele Wasserstoffbrücken hat ein A-T-Paar?",
+     "Wie viel Guanin enthält die Probe im Beispiel?",
+     "Wer beschrieb 1953 die Doppelhelix?"
+    ],
+    "steps": [
+     "Nenne den Anteil der bekannten Base.",
+     "Setze die Partnerbase gleich.",
+     "Danach: Berechne den Rest.",
+     "Teile auf das zweite Basenpaar auf."
+    ],
+    "answers": [
+     "Zucker, Phosphat und Base",
+     "Cytosin",
+     "zwei",
+     "20 %",
+     "Watson und Crick"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "DNA-Replikation",
+    "theory": "Vor jeder Zellteilung wird die DNA verdoppelt. Die Helicase trennt die Stränge, und an jedem Einzelstrang synthetisiert die DNA-Polymerase einen komplementären neuen Strang, immer in 5′→3′-Richtung. Der Leitstrang wird kontinuierlich, der Folgestrang in Okazaki-Fragmenten gebildet, die die Ligase verbindet. Die Replikation ist semikonservativ: Jede neue DNA enthält einen alten und einen neuen Strang.",
+    "sample": "Bakterien wachsen erst in ¹⁵N-Medium, dann eine Generation in ¹⁴N-Medium (Meselson-Stahl).",
+    "worked": "Die DNA hat danach eine mittlere Dichte: Jede Doppelhelix besteht aus einem schweren und einem leichten Strang. Das belegt die semikonservative Replikation.",
+    "exercises": [
+     "Beschreibe die Aufgaben von Helicase, Polymerase und Ligase.",
+     "Erkläre den Meselson-Stahl-Versuch.",
+     "Warum entsteht am Folgestrang ein Stückwerk?",
+     "Was bedeutet semikonservativ?",
+     "Was ergibt die zweite Generation im ¹⁴N-Medium?"
+    ],
+    "test": [
+     "Was trennt die DNA-Stränge?",
+     "In welcher Richtung arbeitet die Polymerase?",
+     "Was sind Okazaki-Fragmente?",
+     "Was zeigt die mittlere Dichte im Versuch?",
+     "Was verbindet die Ligase?"
+    ],
+    "steps": [
+     "Beschreibe die Trennung der Stränge.",
+     "Beschreibe die Synthese am Leitstrang.",
+     "Beschreibe den Folgestrang.",
+     "Fasse das Ergebnis zusammen."
+    ],
+    "answers": [
+     "die Helicase",
+     "5′→3′",
+     "Teilstücke des Folgestrangs",
+     "die Replikation ist semikonservativ",
+     "die Okazaki-Fragmente"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Transkription",
+    "theory": "Bei der Transkription wird die Information eines Gens in mRNA umgeschrieben. Die RNA-Polymerase bindet am Promotor, trennt die DNA-Stränge und baut am codogenen Strang komplementäre RNA-Nucleotide an; statt Thymin wird Uracil eingebaut. Am Terminator endet die Transkription. Bei Eukaryoten wird die prä-mRNA im Kern prozessiert: Cap und Poly-A-Schwanz werden angehängt, Introns herausgeschnitten (Spleißen).",
+    "sample": "Ein codogener DNA-Abschnitt lautet 3′-TAC GGA-5′.",
+    "worked": "Die mRNA lautet 5′-AUG CCU-3′. Sie ist komplementär zum codogenen Strang, mit U statt T.",
+    "exercises": [
+     "Transkribiere 3′-TAC AAA CCG-5′.",
+     "Was ist der Promotor?",
+     "Erkläre das Spleißen.",
+     "Vergleiche DNA und RNA.",
+     "Was ist alternatives Spleißen?"
+    ],
+    "test": [
+     "Welches Enzym führt die Transkription durch?",
+     "Welche Base ersetzt Thymin in der RNA?",
+     "Wie lautet die mRNA im Beispiel?",
+     "Was wird beim Spleißen entfernt?",
+     "Wo beginnt die Transkription?"
+    ],
+    "steps": [
+     "Lies den codogenen Strang.",
+     "Bilde die komplementären Basen.",
+     "Danach: Ersetze T durch U.",
+     "Achte auf die Richtung."
+    ],
+    "answers": [
+     "die RNA-Polymerase",
+     "Uracil",
+     "5′-AUG CCU-3′",
+     "die Introns",
+     "am Promotor"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Translation und genetischer Code",
+    "theory": "Bei der Translation wird die mRNA an den Ribosomen in eine Aminosäuresequenz übersetzt. Je drei Basen (Codon) codieren eine Aminosäure. tRNA-Moleküle tragen Aminosäuren und erkennen das Codon mit ihrem Anticodon. Der Startcodon AUG codiert Methionin, UAA, UAG und UGA sind Stoppcodons. Der Code ist universell, eindeutig und degeneriert (redundant): Mehrere Codons können dieselbe Aminosäure codieren.",
+    "sample": "Die mRNA 5′-AUG UUU GGC UAA-3′ wird übersetzt.",
+    "worked": "Mit der Codesonne ergibt sich Met – Phe – Gly, dann Stopp. Das Peptid hat drei Aminosäuren.",
+    "exercises": [
+     "Übersetze 5′-AUG GCA UGG UAG-3′ mit der Codesonne.",
+     "Was bedeutet degenerierter Code?",
+     "Beschreibe die Rolle der tRNA.",
+     "Warum ist der Code universell bedeutsam für die Gentechnik?",
+     "Beschreibe die drei Phasen der Translation."
+    ],
+    "test": [
+     "Was ist ein Codon?",
+     "Welches Codon startet die Translation?",
+     "Wie viele Aminosäuren hat das Peptid im Beispiel?",
+     "Was erkennt das Anticodon?",
+     "Was bedeutet universell?"
+    ],
+    "steps": [
+     "Suche das Startcodon.",
+     "Gliedere in Tripletts.",
+     "Übersetze mit der Codesonne.",
+     "Stoppe am Stoppcodon."
+    ],
+    "answers": [
+     "drei Basen, die eine Aminosäure codieren",
+     "AUG",
+     "drei",
+     "das Codon der mRNA",
+     "er gilt für fast alle Lebewesen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Genmutationen und ihre Folgen",
+    "theory": "Genmutationen verändern die Basensequenz. Bei einer Punktmutation wird eine Base ersetzt: Sie kann stumm sein (gleiche Aminosäure), eine andere Aminosäure ergeben (Missense) oder ein Stoppcodon erzeugen (Nonsense). Insertionen oder Deletionen einzelner Basen verschieben das Leseraster und verändern alle folgenden Aminosäuren. Die Sichelzellanämie beruht auf einer Missense-Mutation im Hämoglobin-Gen.",
+    "sample": "Im Hämoglobin-Gen wird GAG zu GUG verändert.",
+    "worked": "Statt Glutaminsäure wird Valin eingebaut. Das Hämoglobin verklumpt bei Sauerstoffmangel, die roten Blutzellen werden sichelförmig.",
+    "exercises": [
+     "Unterscheide stumme, Missense- und Nonsense-Mutation.",
+     "Warum sind Rasterschubmutationen meist schwerwiegend?",
+     "Erkläre die Sichelzellanämie molekular.",
+     "Warum sind Sichelzellträger in Malariagebieten im Vorteil?",
+     "Nenne mutagene Faktoren."
+    ],
+    "test": [
+     "Was ist eine stumme Mutation?",
+     "Was bewirkt eine Insertion einer Base?",
+     "Welche Aminosäure wird bei der Sichelzellmutation eingebaut?",
+     "Was passiert mit den Blutzellen?",
+     "Was ist eine Nonsense-Mutation?"
+    ],
+    "steps": [
+     "Vergleiche die Sequenzen.",
+     "Bestimme die Art der Mutation.",
+     "Übersetze beide Varianten.",
+     "Beschreibe die Folge für das Protein."
+    ],
+    "answers": [
+     "eine Mutation ohne Änderung der Aminosäure",
+     "eine Verschiebung des Leserasters",
+     "Valin",
+     "sie werden sichelförmig",
+     "eine Mutation, die ein Stoppcodon erzeugt"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Genregulation bei Prokaryoten: das Operon-Modell",
+    "theory": "Bakterien schalten Gene je nach Bedarf an und ab. Beim lac-Operon von E. coli liegen die Gene für den Lactoseabbau hinter einem Promotor und einem Operator. Ohne Lactose bindet ein Repressor am Operator und blockiert die RNA-Polymerase. Ist Lactose vorhanden, bindet sie an den Repressor, der sich ablöst; die Gene werden transkribiert (Substratinduktion).",
+    "sample": "E. coli wird von einem Glucose-Medium in ein Lactose-Medium überführt.",
+    "worked": "Nach kurzer Zeit bildet das Bakterium die Enzyme für den Lactoseabbau. Die Lactose hat den Repressor inaktiviert.",
+    "exercises": [
+     "Zeichne das lac-Operon mit und ohne Lactose.",
+     "Erkläre die Substratinduktion.",
+     "Vergleiche Substratinduktion und Endproduktrepression.",
+     "Was passiert bei einer Mutation im Repressor-Gen?",
+     "Warum ist Genregulation für Bakterien vorteilhaft?"
+    ],
+    "test": [
+     "Woraus besteht ein Operon?",
+     "Was blockiert der Repressor?",
+     "Was bewirkt Lactose?",
+     "Was bildet E. coli im Lactose-Medium?",
+     "Was ist Substratinduktion?"
+    ],
+    "steps": [
+     "Prüfe, ob das Substrat vorhanden ist.",
+     "Bestimme den Zustand des Repressors.",
+     "Entscheide über die Transkription.",
+     "Zum Schluss: Nenne die Folge."
+    ],
+    "answers": [
+     "aus Promotor, Operator und Strukturgenen",
+     "die RNA-Polymerase",
+     "sie inaktiviert den Repressor",
+     "Enzyme für den Lactoseabbau",
+     "das Anschalten von Genen durch das Substrat"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Genregulation bei Eukaryoten",
+    "theory": "Bei Eukaryoten wird die Genexpression auf vielen Ebenen reguliert: durch die Packung der DNA im Chromatin, durch Transkriptionsfaktoren, die an Promotoren und Enhancer binden, durch alternatives Spleißen, durch Abbau der mRNA (etwa durch microRNAs) und nach der Translation. So können Zellen mit gleicher DNA ganz unterschiedliche Proteine bilden: Leberzellen und Nervenzellen unterscheiden sich in ihrer Genaktivität.",
+    "sample": "Hormone wie Östrogen gelangen in die Zelle und binden an einen Rezeptor.",
+    "worked": "Der Hormon-Rezeptor-Komplex wirkt als Transkriptionsfaktor und schaltet bestimmte Gene an. So steuern Steroidhormone die Genexpression.",
+    "exercises": [
+     "Nenne fünf Ebenen der eukaryotischen Genregulation.",
+     "Was sind Transkriptionsfaktoren?",
+     "Wie wirken Steroidhormone?",
+     "Warum unterscheiden sich Leber- und Nervenzellen?",
+     "Was sind microRNAs?"
+    ],
+    "test": [
+     "Was sind Enhancer?",
+     "Warum haben verschiedene Zelltypen verschiedene Proteine?",
+     "Wie wirkt Östrogen auf Gene?",
+     "Was bewirken microRNAs?",
+     "Auf welcher Ebene wirkt alternatives Spleißen?"
+    ],
+    "steps": [
+     "Nenne die Regulationsebene.",
+     "Beschreibe den Mechanismus.",
+     "Danach: Nenne ein Beispiel.",
+     "Erkläre die Wirkung."
+    ],
+    "answers": [
+     "DNA-Abschnitte, die die Transkription verstärken",
+     "sie aktivieren unterschiedliche Gene",
+     "als Transkriptionsfaktor im Komplex",
+     "sie fördern den Abbau von mRNA",
+     "auf der Ebene der mRNA-Prozessierung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Epigenetik",
+    "theory": "Epigenetik untersucht vererbbare Veränderungen der Genaktivität ohne Änderung der Basensequenz. DNA-Methylierung schaltet Gene meist ab; Histonmodifikationen lockern oder verdichten das Chromatin. Solche Muster werden bei Zellteilungen weitergegeben und können durch Ernährung, Stress oder Umweltgifte beeinflusst werden. Eineiige Zwillinge haben gleiche DNA, aber mit dem Alter zunehmend unterschiedliche epigenetische Muster.",
+    "sample": "Bei weiblichen Säugetieren ist in jeder Zelle ein X-Chromosom stark methyliert und inaktiv.",
+    "worked": "Welches X inaktiviert wird, ist zufällig. Bei Katzen entsteht so das gefleckte Fell der Glückskatzen.",
+    "exercises": [
+     "Erkläre DNA-Methylierung und ihre Wirkung.",
+     "Was sind Histonmodifikationen?",
+     "Warum unterscheiden sich eineiige Zwillinge im Alter?",
+     "Erkläre die Fellfarbe der Glückskatze.",
+     "Nenne Umweltfaktoren, die epigenetisch wirken."
+    ],
+    "test": [
+     "Was untersucht die Epigenetik?",
+     "Was bewirkt DNA-Methylierung meist?",
+     "Ändert sich bei Epigenetik die Basensequenz?",
+     "Wie entsteht das Fell der Glückskatze?",
+     "Was kann epigenetische Muster beeinflussen?"
+    ],
+    "steps": [
+     "Nenne die Modifikation.",
+     "Beschreibe ihre Wirkung auf das Chromatin.",
+     "Beschreibe die Wirkung auf die Genaktivität.",
+     "Nenne Umwelteinflüsse."
+    ],
+    "answers": [
+     "vererbbare Veränderungen der Genaktivität",
+     "sie schaltet Gene ab",
+     "nein",
+     "durch zufällige X-Inaktivierung",
+     "Ernährung, Stress und Umweltgifte"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Krebs als genetische Erkrankung",
+    "theory": "Krebs entsteht, wenn Zellen sich unkontrolliert teilen. Ursache sind Mutationen in Genen, die den Zellzyklus steuern: Protoonkogene fördern die Teilung, mutiert werden sie zu Onkogenen; Tumorsuppressorgene wie p53 bremsen sie und lösen bei Schäden Apoptose aus. Meist müssen mehrere Mutationen zusammenkommen. Risikofaktoren sind Rauchen, UV-Strahlung und bestimmte Viren.",
+    "sample": "In vielen Tumoren ist das Gen p53 auf beiden Chromosomen defekt.",
+    "worked": "Die Zellen können DNA-Schäden nicht mehr erkennen und gehen nicht in den programmierten Zelltod. Weitere Mutationen sammeln sich an.",
+    "exercises": [
+     "Vergleiche Protoonkogene und Tumorsuppressorgene.",
+     "Welche Rolle spielt p53?",
+     "Warum braucht es meist mehrere Mutationen?",
+     "Nenne Risikofaktoren für Krebs.",
+     "Wie hilft die HPV-Impfung gegen Krebs?"
+    ],
+    "test": [
+     "Was ist Krebs?",
+     "Was sind Onkogene?",
+     "Was bewirkt p53?",
+     "Warum sind Zellen ohne p53 gefährlich?",
+     "Nenne einen Risikofaktor."
+    ],
+    "steps": [
+     "Nenne das betroffene Gen.",
+     "Bestimme seinen Typ.",
+     "Beschreibe die Folge der Mutation.",
+     "Erkläre den Beitrag zur Krebsentstehung."
+    ],
+    "answers": [
+     "unkontrollierte Zellteilung",
+     "mutierte teilungsfördernde Gene",
+     "es bremst die Teilung und löst Apoptose aus",
+     "sie teilen sich trotz DNA-Schäden",
+     "Rauchen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Stammzellen und Differenzierung",
+    "theory": "Stammzellen können sich teilen und zu spezialisierten Zellen differenzieren. Embryonale Stammzellen sind pluripotent und können alle Gewebe bilden; adulte Stammzellen im Knochenmark oder in der Haut sind multipotent. Induzierte pluripotente Stammzellen (iPS) werden aus Körperzellen durch Einschleusen weniger Transkriptionsfaktoren zurückprogrammiert. Die Forschung an embryonalen Stammzellen ist in Deutschland streng geregelt.",
+    "sample": "Einem Leukämiepatienten werden Blutstammzellen eines Spenders übertragen.",
+    "worked": "Sie siedeln sich im Knochenmark an und bilden dauerhaft neue Blutzellen. Das ist eine etablierte Stammzelltherapie.",
+    "exercises": [
+     "Unterscheide totipotent, pluripotent und multipotent.",
+     "Wie entstehen iPS-Zellen?",
+     "Nenne medizinische Anwendungen von Stammzellen.",
+     "Diskutiere ethische Fragen der Embryonenforschung.",
+     "Was ist Differenzierung?"
+    ],
+    "test": [
+     "Was können Stammzellen?",
+     "Was sind embryonale Stammzellen?",
+     "Wie stellt man iPS-Zellen her?",
+     "Was bewirken die Spenderstammzellen im Beispiel?",
+     "Wo gibt es adulte Stammzellen?"
+    ],
+    "steps": [
+     "Nenne den Stammzelltyp.",
+     "Bestimme sein Potenzial.",
+     "Danach: Nenne Anwendungen.",
+     "Bewerte ethische Aspekte."
+    ],
+    "answers": [
+     "sich teilen und differenzieren",
+     "pluripotente Zellen aus dem frühen Embryo",
+     "durch Transkriptionsfaktoren aus Körperzellen",
+     "sie bilden neue Blutzellen",
+     "im Knochenmark und in der Haut"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Werkzeuge der Gentechnik",
+    "theory": "Restriktionsenzyme schneiden DNA an bestimmten Erkennungssequenzen und erzeugen oft klebrige Enden. Ligase verknüpft DNA-Stücke. Plasmide dienen als Vektoren, um Gene in Bakterien zu übertragen. Mit der Polymerase-Kettenreaktion (PCR) wird ein DNA-Abschnitt millionenfach vervielfältigt. Die Gelelektrophorese trennt DNA-Fragmente nach ihrer Länge.",
+    "sample": "Das Restriktionsenzym EcoRI erkennt GAATTC und schneidet zwischen G und A.",
+    "worked": "Es entstehen überhängende Enden AATT. Fremd-DNA mit gleichen Enden kann so passgenau eingefügt werden.",
+    "exercises": [
+     "Erkläre die Wirkung von Restriktionsenzymen.",
+     "Beschreibe die drei Schritte eines PCR-Zyklus.",
+     "Wie viele Kopien entstehen nach 20 PCR-Zyklen aus einem DNA-Molekül?",
+     "Erkläre die Gelelektrophorese.",
+     "Wozu dienen Plasmide?"
+    ],
+    "test": [
+     "Was machen Restriktionsenzyme?",
+     "Was verknüpft die Ligase?",
+     "Was leistet die PCR?",
+     "Wonach trennt die Gelelektrophorese?",
+     "Welche Sequenz erkennt EcoRI?"
+    ],
+    "steps": [
+     "Zuerst: Wähle das Werkzeug.",
+     "Beschreibe seine Wirkung.",
+     "Danach: Nenne das Ergebnis.",
+     "Ordne es in den Arbeitsablauf ein."
+    ],
+    "answers": [
+     "sie schneiden DNA an Erkennungssequenzen",
+     "DNA-Stücke",
+     "die Vervielfältigung von DNA",
+     "nach der Länge",
+     "GAATTC"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Herstellung gentechnisch veränderter Bakterien",
+    "theory": "Um menschliches Insulin herzustellen, wird das Insulin-Gen (als cDNA ohne Introns) in ein Plasmid eingebaut. Das rekombinante Plasmid wird in Bakterien übertragen (Transformation). Mithilfe von Markergenen, etwa Antibiotikaresistenzen, selektiert man die Bakterien, die das Plasmid aufgenommen haben. Diese vermehren sich in großen Fermentern und produzieren Insulin.",
+    "sample": "Bakterien werden nach der Transformation auf ein ampicillinhaltiges Medium ausplattiert.",
+    "worked": "Nur Bakterien mit Plasmid, das ein Ampicillinresistenz-Gen trägt, wachsen. So werden die transformierten Bakterien ausgelesen.",
+    "exercises": [
+     "Beschreibe die Herstellung von Humaninsulin in Schritten.",
+     "Warum verwendet man cDNA?",
+     "Erkläre die Selektion mit Markergenen.",
+     "Welche Vorteile hat gentechnisches Insulin?",
+     "Warum muss das Plasmid einen Promotor für Bakterien enthalten?"
+    ],
+    "test": [
+     "Warum nutzt man cDNA für Bakterien?",
+     "Was ist Transformation?",
+     "Wozu dienen Markergene?",
+     "Welche Bakterien wachsen auf dem Ampicillin-Medium?",
+     "Wo produzieren die Bakterien Insulin?"
+    ],
+    "steps": [
+     "Zuerst: Isoliere das Gen.",
+     "Baue es in den Vektor ein.",
+     "Transformiere die Bakterien.",
+     "Selektiere und vermehre sie."
+    ],
+    "answers": [
+     "Bakterien können keine Introns entfernen",
+     "die Aufnahme von DNA in Bakterien",
+     "zur Selektion transformierter Zellen",
+     "die mit Resistenzplasmid",
+     "in Fermentern"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "CRISPR/Cas9",
+    "theory": "CRISPR/Cas9 ist ein Werkzeug zur gezielten Veränderung des Genoms. Eine Leit-RNA führt das Enzym Cas9 zu einer bestimmten DNA-Sequenz, wo es beide Stränge schneidet. Bei der Reparatur können Gene ausgeschaltet oder neue Sequenzen eingefügt werden. Das System stammt aus der Immunabwehr von Bakterien gegen Viren. Emmanuelle Charpentier und Jennifer Doudna erhielten dafür 2020 den Nobelpreis.",
+    "sample": "Bei Patienten mit Sichelzellanämie werden Blutstammzellen mit CRISPR verändert.",
+    "worked": "Ein Gen wird ausgeschaltet, das die Bildung von fetalem Hämoglobin unterdrückt. Die Zellen bilden wieder funktionsfähiges Hämoglobin.",
+    "exercises": [
+     "Beschreibe die Funktionsweise von CRISPR/Cas9.",
+     "Woher stammt das CRISPR-System?",
+     "Nenne Anwendungen in Medizin und Landwirtschaft.",
+     "Diskutiere Eingriffe in die menschliche Keimbahn.",
+     "Vergleiche CRISPR mit klassischer Gentechnik."
+    ],
+    "test": [
+     "Was führt Cas9 zum Ziel?",
+     "Was macht Cas9 an der DNA?",
+     "Woher stammt das System?",
+     "Wer erhielt 2020 den Nobelpreis dafür?",
+     "Was wird bei der Sichelzelltherapie verändert?"
+    ],
+    "steps": [
+     "Wähle die Zielsequenz.",
+     "Entwerfe die Leit-RNA.",
+     "Lasse Cas9 schneiden.",
+     "Nutze die Reparatur für die Veränderung."
+    ],
+    "answers": [
+     "eine Leit-RNA",
+     "es schneidet beide Stränge",
+     "aus der Virenabwehr von Bakterien",
+     "Charpentier und Doudna",
+     "die Blutstammzellen des Patienten"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Genetischer Fingerabdruck",
+    "theory": "Jeder Mensch (außer eineiigen Zwillingen) hat ein einzigartiges Muster kurzer, sich wiederholender DNA-Sequenzen (STRs). Mit PCR und Gelelektrophorese oder Kapillarelektrophorese wird die Länge dieser Abschnitte an mehreren Orten bestimmt. Das ergibt den genetischen Fingerabdruck, der in der Kriminalistik und bei Vaterschaftstests verwendet wird. Ein Kind erbt an jedem Ort ein Allel von Mutter und Vater.",
+    "sample": "Am Tatort wird eine Blutspur gefunden; drei Verdächtige werden getestet.",
+    "worked": "Nur das Bandenmuster von Verdächtigem 2 stimmt an allen untersuchten Orten mit der Spur überein. Er war mit großer Wahrscheinlichkeit am Tatort.",
+    "exercises": [
+     "Erkläre, was STRs sind.",
+     "Werte ein Gel zur Täterermittlung aus.",
+     "Wie prüft man eine Vaterschaft?",
+     "Warum untersucht man mehrere DNA-Orte?",
+     "Diskutiere Datenschutz bei DNA-Datenbanken."
+    ],
+    "test": [
+     "Was sind STRs?",
+     "Welche Methoden nutzt man für den Fingerabdruck?",
+     "Welcher Verdächtige passt im Beispiel?",
+     "Woher stammen die Allele eines Kindes?",
+     "Wer hat gleiche Fingerabdrücke?"
+    ],
+    "steps": [
+     "Vervielfältige die DNA-Orte.",
+     "Trenne die Fragmente.",
+     "Vergleiche die Bandenmuster.",
+     "Ziehe eine Schlussfolgerung."
+    ],
+    "answers": [
+     "kurze, wiederholte DNA-Sequenzen",
+     "PCR und Elektrophorese",
+     "Verdächtiger 2",
+     "je eines von Mutter und Vater",
+     "eineiige Zwillinge"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Gentechnik bewerten",
+    "theory": "Gentechnik bietet Chancen: Medikamente wie Insulin, Gentherapien, Diagnostik und Pflanzen mit höherem Ertrag oder Schädlingsresistenz. Ihr stehen Risiken und ethische Fragen gegenüber: Auskreuzung in Wildpflanzen, Abhängigkeit von Saatgutkonzernen, Eingriffe in die Keimbahn, gentechnische Optimierung des Menschen. In der EU sind gentechnisch veränderte Lebensmittel kennzeichnungspflichtig. Eine Bewertung wägt Werte und Folgen ab.",
+    "sample": "Ein Konzern bietet eine gentechnisch veränderte Maissorte an, die ein Insektengift bildet.",
+    "worked": "Chance: weniger Spritzmittel. Risiko: Resistenz der Schädlinge und Wirkung auf Nichtzielinsekten. Eine Entscheidung braucht Daten und eine Abwägung von Werten.",
+    "exercises": [
+     "Erstelle eine Tabelle mit Chancen und Risiken der Gentechnik.",
+     "Diskutiere den Anbau von Bt-Mais.",
+     "Was regelt die Kennzeichnungspflicht in der EU?",
+     "Bewerte Gentherapien an Körperzellen und Keimbahn.",
+     "Formuliere eine begründete Stellungnahme."
+    ],
+    "test": [
+     "Nenne eine Chance der Gentechnik.",
+     "Nenne ein Risiko grüner Gentechnik.",
+     "Was bildet der Bt-Mais?",
+     "Was gilt in der EU für gentechnisch veränderte Lebensmittel?",
+     "Was gehört zu einer ethischen Bewertung?"
+    ],
+    "steps": [
+     "Beschreibe den Sachverhalt.",
+     "Nenne Chancen und Risiken.",
+     "Nenne betroffene Werte.",
+     "Wäge ab und urteile."
+    ],
+    "answers": [
+     "zum Beispiel Medikamente wie Insulin",
+     "Auskreuzung in Wildpflanzen",
+     "ein Insektengift",
+     "sie sind kennzeichnungspflichtig",
+     "Abwägung von Werten und Folgen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Das Ruhepotential",
+    "theory": "An der Membran einer ruhenden Nervenzelle liegt eine Spannung von etwa −70 mV an, innen negativ. Sie entsteht, weil innen viel K⁺ und negativ geladene Proteine, außen viel Na⁺ und Cl⁻ vorliegen und die Membran in Ruhe vor allem für K⁺ durchlässig ist. K⁺ diffundiert hinaus, bis elektrische Anziehung und Konzentrationsgefälle sich die Waage halten. Die Natrium-Kalium-Pumpe erhält die Gradienten.",
+    "sample": "Eine Mikroelektrode wird in ein Riesenaxon des Tintenfischs eingestochen.",
+    "worked": "Das Messgerät zeigt sofort etwa −70 mV an. Die Innenseite ist gegenüber der Außenseite negativ geladen.",
+    "exercises": [
+     "Erkläre die Entstehung des Ruhepotentials.",
+     "Welche Rolle spielen Kaliumkanäle?",
+     "Warum braucht die Zelle die Natrium-Kalium-Pumpe?",
+     "Was passiert bei erhöhter K⁺-Konzentration außen?",
+     "Zeichne die Ionenverteilung an der Membran."
+    ],
+    "test": [
+     "Wie groß ist das Ruhepotential?",
+     "Welche Ionen sind innen stark konzentriert?",
+     "Für welches Ion ist die Membran in Ruhe durchlässig?",
+     "Was zeigt das Messgerät im Beispiel?",
+     "Was erhält die Ionengradienten?"
+    ],
+    "steps": [
+     "Nenne die Ionenverteilung.",
+     "Beschreibe die Durchlässigkeit.",
+     "Beschreibe die Diffusion.",
+     "Erkläre das Gleichgewicht."
+    ],
+    "answers": [
+     "etwa −70 mV",
+     "K⁺",
+     "für K⁺",
+     "etwa −70 mV",
+     "die Natrium-Kalium-Pumpe"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Das Aktionspotential",
+    "theory": "Wird die Membran über den Schwellenwert von etwa −50 mV depolarisiert, öffnen sich spannungsgesteuerte Na⁺-Kanäle; Na⁺ strömt ein, die Spannung steigt auf etwa +30 mV (Depolarisation). Dann schließen die Na⁺-Kanäle, K⁺-Kanäle öffnen sich, K⁺ strömt aus (Repolarisation) und die Spannung sinkt kurz unter das Ruhepotential (Hyperpolarisation). Das Aktionspotential folgt dem Alles-oder-Nichts-Gesetz; in der Refraktärzeit ist keine neue Erregung möglich.",
+    "sample": "Ein Reiz depolarisiert die Membran nur bis −60 mV.",
+    "worked": "Der Schwellenwert wird nicht erreicht, es entsteht kein Aktionspotential. Ein stärkerer Reiz erzeugt kein größeres, sondern häufigere Aktionspotentiale.",
+    "exercises": [
+     "Zeichne den Verlauf eines Aktionspotentials und beschrifte die Phasen.",
+     "Erkläre das Alles-oder-Nichts-Gesetz.",
+     "Wozu dient die Refraktärzeit?",
+     "Wie unterscheiden sich schwacher und starker Reiz am Axon?",
+     "Wie wirkt das Gift Tetrodotoxin?"
+    ],
+    "test": [
+     "Wo liegt der Schwellenwert?",
+     "Welche Ionen strömen bei der Depolarisation ein?",
+     "Was passiert bei der Repolarisation?",
+     "Entsteht im Beispiel ein Aktionspotential?",
+     "Wie wird Reizstärke codiert?"
+    ],
+    "steps": [
+     "Prüfe den Schwellenwert.",
+     "Beschreibe den Na⁺-Einstrom.",
+     "Beschreibe den K⁺-Ausstrom.",
+     "Beschreibe die Rückkehr zum Ruhepotential."
+    ],
+    "answers": [
+     "bei etwa −50 mV",
+     "Na⁺",
+     "K⁺ strömt aus",
+     "nein",
+     "über die Frequenz der Aktionspotentiale"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Erregungsleitung",
+    "theory": "Aktionspotentiale breiten sich entlang des Axons aus, weil Ausgleichsströme benachbarte Membranbereiche über den Schwellenwert depolarisieren. Die Refraktärzeit verhindert ein Zurücklaufen. In marklosen Axonen läuft die Erregung kontinuierlich und langsam. In myelinisierten Axonen springt sie von Schnürring zu Schnürring (saltatorische Erregungsleitung) und erreicht bis zu 120 m/s. Bei Multipler Sklerose wird das Myelin zerstört.",
+    "sample": "Ein markloses Axon leitet mit 1 m/s, ein myelinisiertes gleichen Durchmessers mit 100 m/s.",
+    "worked": "Für 1 m braucht das marklose Axon 1 s, das myelinisierte 10 ms. Myelin macht schnelle Reaktionen bei großen Tieren möglich.",
+    "exercises": [
+     "Vergleiche kontinuierliche und saltatorische Erregungsleitung.",
+     "Warum läuft die Erregung nur in eine Richtung?",
+     "Berechne die Zeit für 0,8 m bei 80 m/s.",
+     "Erkläre die Folgen von Multipler Sklerose.",
+     "Wie erreichen Tintenfische ohne Myelin schnelle Leitung?"
+    ],
+    "test": [
+     "Was breitet sich entlang des Axons aus?",
+     "Warum läuft die Erregung nicht zurück?",
+     "Was ist saltatorische Erregungsleitung?",
+     "Wie lange braucht das myelinisierte Axon für 1 m?",
+     "Was wird bei Multipler Sklerose zerstört?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgleichsströme.",
+     "Beschreibe die Depolarisation der Nachbarregion.",
+     "Unterscheide mit und ohne Myelin.",
+     "Berechne die Leitungszeit."
+    ],
+    "answers": [
+     "das Aktionspotential",
+     "wegen der Refraktärzeit",
+     "springende Leitung von Schnürring zu Schnürring",
+     "10 ms",
+     "das Myelin"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Die chemische Synapse",
+    "theory": "An einer chemischen Synapse wird die Erregung auf die nächste Zelle übertragen. Ein Aktionspotential öffnet am Endknöpfchen Ca²⁺-Kanäle; Ca²⁺ löst die Ausschüttung des Transmitters (etwa Acetylcholin) aus Vesikeln in den synaptischen Spalt aus. Der Transmitter bindet an Rezeptoren der postsynaptischen Membran und öffnet Ionenkanäle; es entsteht ein postsynaptisches Potential. Enzyme wie die Acetylcholinesterase bauen den Transmitter ab.",
+    "sample": "Das Nervengift E 605 hemmt die Acetylcholinesterase.",
+    "worked": "Acetylcholin bleibt im Spalt und erregt den Muskel dauerhaft. Es kommt zu Krämpfen und schließlich Atemlähmung.",
+    "exercises": [
+     "Beschreibe die Vorgänge an einer Synapse in fünf Schritten.",
+     "Welche Rolle spielt Calcium?",
+     "Erkläre die Wirkung von E 605.",
+     "Wie wirkt das Pfeilgift Curare?",
+     "Warum leiten Synapsen nur in eine Richtung?"
+    ],
+    "test": [
+     "Was löst die Transmitterausschüttung aus?",
+     "Wo bindet der Transmitter?",
+     "Was baut die Acetylcholinesterase ab?",
+     "Warum führt E 605 zu Krämpfen?",
+     "In welche Richtung leiten Synapsen?"
+    ],
+    "steps": [
+     "Beschreibe die Ankunft des Aktionspotentials.",
+     "Beschreibe die Ausschüttung.",
+     "Beschreibe die Bindung am Rezeptor.",
+     "Beschreibe den Abbau."
+    ],
+    "answers": [
+     "der Ca²⁺-Einstrom",
+     "an Rezeptoren der postsynaptischen Membran",
+     "Acetylcholin",
+     "Acetylcholin wird nicht abgebaut",
+     "nur von prä- nach postsynaptisch"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Verrechnung an Synapsen und Neuroplastizität",
+    "theory": "Eine Nervenzelle erhält Signale von Tausenden Synapsen. Erregende Synapsen erzeugen EPSPs, hemmende IPSPs. Am Axonhügel werden sie zeitlich und räumlich summiert; nur wenn der Schwellenwert erreicht wird, entsteht ein Aktionspotential. Lernen beruht auf Neuroplastizität: Häufig genutzte Synapsen werden verstärkt (Langzeitpotenzierung), selten genutzte abgebaut. Im Hippocampus werden neue Gedächtnisinhalte verarbeitet.",
+    "sample": "Drei erregende Synapsen erzeugen je +8 mV, eine hemmende −6 mV; Ruhe −70 mV, Schwelle −50 mV.",
+    "worked": "Summe: −70 + 24 − 6 = −52 mV. Die Schwelle wird knapp nicht erreicht, es entsteht kein Aktionspotential.",
+    "exercises": [
+     "Erkläre zeitliche und räumliche Summation.",
+     "Berechne das Membranpotential bei vier EPSPs zu je +6 mV.",
+     "Was ist Langzeitpotenzierung?",
+     "Welche Rolle spielt der Hippocampus?",
+     "Warum hilft Wiederholen beim Lernen?"
+    ],
+    "test": [
+     "Was ist ein IPSP?",
+     "Wo werden Signale summiert?",
+     "Welches Membranpotential ergibt sich im Beispiel?",
+     "Was passiert mit häufig genutzten Synapsen?",
+     "Wo werden neue Gedächtnisinhalte verarbeitet?"
+    ],
+    "steps": [
+     "Notiere das Ruhepotential.",
+     "Danach: Addiere alle EPSPs.",
+     "Danach: Ziehe die IPSPs ab.",
+     "Vergleiche mit dem Schwellenwert."
+    ],
+    "answers": [
+     "ein hemmendes postsynaptisches Potential",
+     "am Axonhügel",
+     "−52 mV, unter der Schwelle",
+     "sie werden verstärkt",
+     "im Hippocampus"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Lichtsinneszellen und Fototransduktion",
+    "theory": "In den Stäbchen der Netzhaut liegt das Sehpigment Rhodopsin aus Opsin und Retinal. Licht verändert die Form des Retinals; über ein G-Protein wird eine Enzymkaskade aktiviert, die cGMP abbaut. Dadurch schließen sich Na⁺-Kanäle, die Zelle hyperpolarisiert und schüttet weniger Transmitter aus. Diese Signalkaskade verstärkt den Reiz enorm: Ein einziges Photon kann ein Signal auslösen.",
+    "sample": "Stäbchen sind im Dunkeln depolarisiert und schütten ständig Transmitter aus.",
+    "worked": "Bei Licht hyperpolarisieren sie und hemmen die Ausschüttung. Das ist anders als bei den meisten Sinneszellen, die durch Reize depolarisieren.",
+    "exercises": [
+     "Beschreibe die Fototransduktion in Stäbchen.",
+     "Warum ist die Enzymkaskade wichtig?",
+     "Vergleiche die Reaktion von Stäbchen und Haarsinneszellen.",
+     "Welche Rolle spielt Vitamin A beim Sehen?",
+     "Wie entsteht Farbsehen mit drei Zapfentypen?"
+    ],
+    "test": [
+     "Woraus besteht Rhodopsin?",
+     "Was passiert bei Licht mit den Na⁺-Kanälen?",
+     "Was baut die Kaskade ab?",
+     "Wie verhalten sich Stäbchen im Dunkeln?",
+     "Wie viele Photonen können ein Signal auslösen?"
+    ],
+    "steps": [
+     "Beschreibe die Lichtabsorption.",
+     "Beschreibe die Kaskade.",
+     "Beschreibe die Wirkung auf die Kanäle.",
+     "Beschreibe die Signalweitergabe."
+    ],
+    "answers": [
+     "aus Opsin und Retinal",
+     "sie schließen sich",
+     "cGMP",
+     "sie sind depolarisiert",
+     "eines"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Codierung von Reizen",
+    "theory": "Sinneszellen wandeln Reize in Rezeptorpotentiale um, deren Größe mit der Reizstärke wächst (amplitudencodiert). Am Axon werden sie in Aktionspotentiale übersetzt, deren Frequenz die Reizstärke angibt (frequenzcodiert). Viele Sinneszellen adaptieren: Bei gleichbleibendem Reiz sinkt die Frequenz. Welche Qualität wahrgenommen wird, hängt davon ab, in welchem Hirnareal das Signal ankommt.",
+    "sample": "Man legt eine Uhr an das Handgelenk und spürt sie nach kurzer Zeit nicht mehr.",
+    "worked": "Die Druckrezeptoren adaptieren; ihre Aktionspotentialfrequenz sinkt. So bleibt die Aufmerksamkeit frei für neue Reize.",
+    "exercises": [
+     "Unterscheide Amplituden- und Frequenzcodierung.",
+     "Warum riecht man das eigene Parfüm bald nicht mehr?",
+     "Zeichne Rezeptorpotential und Aktionspotentiale bei starkem und schwachem Reiz.",
+     "Woher weiß das Gehirn, ob ein Signal Licht oder Schall bedeutet?",
+     "Nenne ein Beispiel für Adaptation im Alltag."
+    ],
+    "test": [
+     "Wie ist das Rezeptorpotential codiert?",
+     "Wie wird Reizstärke am Axon codiert?",
+     "Was ist Adaptation?",
+     "Warum spürt man die Uhr nicht mehr?",
+     "Was bestimmt die Qualität der Wahrnehmung?"
+    ],
+    "steps": [
+     "Beschreibe den Reiz.",
+     "Beschreibe das Rezeptorpotential.",
+     "Beschreibe die Aktionspotentialfrequenz.",
+     "Zum Schluss: Erkläre Adaptation."
+    ],
+    "answers": [
+     "amplitudencodiert",
+     "über die Frequenz",
+     "sinkende Antwort bei gleichem Reiz",
+     "die Druckrezeptoren adaptieren",
+     "das Hirnareal, in dem das Signal ankommt"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Neuropharmaka und Drogen",
+    "theory": "Viele Stoffe wirken an Synapsen. Agonisten ahmen einen Transmitter nach, Antagonisten blockieren Rezeptoren. Wiederaufnahmehemmer verlängern die Wirkung eines Transmitters im Spalt, etwa Antidepressiva bei Serotonin oder Kokain bei Dopamin. Nikotin wirkt als Agonist an Acetylcholinrezeptoren. Bei Dauerkonsum passt sich das Gehirn an (Toleranz), beim Absetzen treten Entzugserscheinungen auf.",
+    "sample": "Kokain blockiert die Dopamin-Transporter in der präsynaptischen Membran.",
+    "worked": "Dopamin bleibt länger im Spalt und erregt das Belohnungssystem stark. Langfristig werden Rezeptoren abgebaut; ohne Kokain fühlt sich der Konsument niedergeschlagen.",
+    "exercises": [
+     "Unterscheide Agonist und Antagonist.",
+     "Erkläre die Wirkung von Wiederaufnahmehemmern.",
+     "Erkläre Toleranz und Entzug neurobiologisch.",
+     "Wie wirkt Nikotin an Synapsen?",
+     "Warum ist das jugendliche Gehirn besonders gefährdet?"
+    ],
+    "test": [
+     "Was macht ein Antagonist?",
+     "Was blockiert Kokain?",
+     "Wie wirkt Nikotin?",
+     "Warum wird der Kokainkonsument ohne Droge niedergeschlagen?",
+     "Was ist Toleranz?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Stoff.",
+     "Bestimme den Wirkort.",
+     "Bestimme den Wirkmechanismus.",
+     "Beschreibe die Folgen."
+    ],
+    "answers": [
+     "er blockiert Rezeptoren",
+     "die Dopamin-Transporter",
+     "als Agonist an Acetylcholinrezeptoren",
+     "Rezeptoren wurden abgebaut",
+     "Gewöhnung mit nachlassender Wirkung"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Hormon- und Nervensystem im Vergleich",
+    "theory": "Nervensystem und Hormonsystem steuern den Körper gemeinsam. Nervensignale sind schnell, kurz und gezielt; Hormone wirken langsamer, länger und an allen Zellen mit passendem Rezeptor. Der Hypothalamus verbindet beide Systeme: Er empfängt Nervensignale und steuert über die Hypophyse viele Hormondrüsen. Hormone wirken entweder über Rezeptoren auf der Membran mit second messenger (cAMP) oder als Steroide direkt im Zellkern.",
+    "sample": "Adrenalin bindet an einen Membranrezeptor einer Leberzelle.",
+    "worked": "Im Inneren entsteht cAMP als second messenger. Eine Enzymkaskade setzt Glucose aus Glykogen frei. Ein Hormonmolekül bewirkt so die Freisetzung von Millionen Glucosemolekülen.",
+    "exercises": [
+     "Vergleiche Nerven- und Hormonsystem tabellarisch.",
+     "Erkläre die Signalübertragung mit second messenger.",
+     "Welche Rolle spielt der Hypothalamus?",
+     "Warum können Steroidhormone die Membran durchqueren?",
+     "Warum verstärkt eine Kaskade das Signal?"
+    ],
+    "test": [
+     "Welches System wirkt schneller?",
+     "Was verbindet beide Systeme?",
+     "Was ist cAMP?",
+     "Was bewirkt Adrenalin in der Leberzelle?",
+     "Wo wirken Steroidhormone?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Signal.",
+     "Danach: Nenne den Rezeptor.",
+     "Beschreibe die Weiterleitung in der Zelle.",
+     "Zum Schluss: Nenne die Wirkung."
+    ],
+    "answers": [
+     "das Nervensystem",
+     "der Hypothalamus",
+     "ein second messenger",
+     "die Freisetzung von Glucose",
+     "im Zellkern"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l25": {
+   "de": {
+    "title": "Bildgebende Verfahren und Hirnforschung",
+    "theory": "Die Hirnforschung nutzt verschiedene Methoden. Das EEG misst elektrische Aktivität an der Kopfhaut mit hoher zeitlicher Auflösung. Die funktionelle Magnetresonanztomografie (fMRT) zeigt aktive Hirnareale über den Sauerstoffverbrauch mit guter räumlicher Auflösung. Läsionsstudien bei Patienten zeigen, welche Funktion ein Areal hat. Alle Methoden haben Grenzen; aktive Areale bedeuten nicht automatisch Ursache.",
+    "sample": "Probanden lösen im fMRT Rechenaufgaben.",
+    "worked": "Bereiche im Scheitellappen werden stärker durchblutet. Das zeigt eine Beteiligung am Rechnen, beweist aber nicht, dass sie allein dafür verantwortlich sind.",
+    "exercises": [
+     "Vergleiche EEG und fMRT.",
+     "Was lernte man aus dem Fall des Patienten H. M.?",
+     "Warum bedeutet Aktivität nicht Ursache?",
+     "Wofür nutzt man das EEG in der Medizin?",
+     "Plane ein einfaches Experiment zur Reaktionszeit."
+    ],
+    "test": [
+     "Was misst das EEG?",
+     "Was zeigt die fMRT?",
+     "Welche Methode hat die bessere zeitliche Auflösung?",
+     "Was zeigt die Durchblutung im Beispiel?",
+     "Was zeigen Läsionsstudien?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Danach: Wähle die Methode.",
+     "Werte die Daten aus.",
+     "Beachte die Grenzen."
+    ],
+    "answers": [
+     "elektrische Hirnaktivität",
+     "aktive Hirnareale über den Sauerstoffverbrauch",
+     "das EEG",
+     "eine Beteiligung am Rechnen",
+     "die Funktion geschädigter Areale"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "6",
+ "version": "07208986a9dda1aa639f1f14ded351df60c2d569b1a33cdc4717709a7526ec6a",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_biologie_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Biologie Gymnasium Sekundarstufe I, Jahrgangsstufe 6: Der Mensch – Ernährung und Verdauung, Bewegung, Atmung und Blutkreislauf, Pubertät und Fortpflanzung, Gesundheit; Basiskonzepte System, Struktur und Funktion, Entwicklung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Klasse 6",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Ernährung und Verdauung",
+   "keys": [
+    "eu-year-de-lower-6-l01",
+    "eu-year-de-lower-6-l02",
+    "eu-year-de-lower-6-l03",
+    "eu-year-de-lower-6-l04",
+    "eu-year-de-lower-6-l05"
+   ]
+  },
+  {
+   "title": "Bewegung",
+   "keys": [
+    "eu-year-de-lower-6-l06",
+    "eu-year-de-lower-6-l07",
+    "eu-year-de-lower-6-l08",
+    "eu-year-de-lower-6-l09",
+    "eu-year-de-lower-6-l10"
+   ]
+  },
+  {
+   "title": "Atmung und Blutkreislauf",
+   "keys": [
+    "eu-year-de-lower-6-l11",
+    "eu-year-de-lower-6-l12",
+    "eu-year-de-lower-6-l13",
+    "eu-year-de-lower-6-l14",
+    "eu-year-de-lower-6-l15"
+   ]
+  },
+  {
+   "title": "Pubertät und Fortpflanzung",
+   "keys": [
+    "eu-year-de-lower-6-l16",
+    "eu-year-de-lower-6-l17",
+    "eu-year-de-lower-6-l18",
+    "eu-year-de-lower-6-l19",
+    "eu-year-de-lower-6-l20"
+   ]
+  },
+  {
+   "title": "Gesund bleiben",
+   "keys": [
+    "eu-year-de-lower-6-l21",
+    "eu-year-de-lower-6-l22",
+    "eu-year-de-lower-6-l23",
+    "eu-year-de-lower-6-l24",
+    "eu-year-de-lower-6-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-6-l01": {
+   "de": {
+    "title": "Nährstoffe in unserer Nahrung",
+    "theory": "Unsere Nahrung enthält Nährstoffe: Kohlenhydrate (Zucker, Stärke) und Fette liefern Energie, Eiweiße (Proteine) sind Baustoffe für Muskeln und Organe. Dazu kommen Vitamine, Mineralstoffe, Ballaststoffe und Wasser, die keine Energie liefern, aber lebenswichtig sind. Mit Nachweisreaktionen kann man Nährstoffe erkennen: Iod-Kaliumiodid-Lösung färbt Stärke blauschwarz, Fett hinterlässt einen Fettfleck auf Papier.",
+    "sample": "Auf eine Kartoffelscheibe wird Iod-Kaliumiodid-Lösung getropft.",
+    "worked": "Die Stelle färbt sich blauschwarz. Die Kartoffel enthält also viel Stärke, ein Kohlenhydrat.",
+    "exercises": [
+     "Weise Stärke in Brot, Kartoffel und Apfel nach.",
+     "Mache die Fettfleckprobe mit Nüssen und Gurke.",
+     "Ordne Lebensmittel nach ihrem Hauptnährstoff.",
+     "Wozu braucht der Körper Eiweiße?",
+     "Warum sind Ballaststoffe wichtig?"
+    ],
+    "test": [
+     "Welche Nährstoffe liefern Energie?",
+     "Wozu dienen Eiweiße?",
+     "Wie weist man Stärke nach?",
+     "Was zeigt die blauschwarze Färbung der Kartoffel?",
+     "Wie weist man Fett nach?"
+    ],
+    "steps": [
+     "Wähle das Lebensmittel.",
+     "Führe den Nachweis durch.",
+     "Beobachte die Farbe oder den Fleck.",
+     "Ziehe eine Schlussfolgerung."
+    ],
+    "answers": [
+     "Kohlenhydrate und Fette",
+     "als Baustoffe",
+     "mit Iod-Kaliumiodid-Lösung",
+     "sie enthält Stärke",
+     "mit der Fettfleckprobe"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l02": {
+   "de": {
+    "title": "Gesunde Ernährung",
+    "theory": "Eine ausgewogene Ernährung liefert alle Nährstoffe in der richtigen Menge. Die Ernährungspyramide zeigt: viel trinken, reichlich Gemüse, Obst und Vollkornprodukte, mäßig Milchprodukte, Fleisch und Fisch, wenig Süßes und Fettes. Der Energiebedarf hängt von Alter, Größe und Bewegung ab und wird in Kilojoule angegeben. Wer dauerhaft mehr Energie aufnimmt als verbraucht, nimmt zu.",
+    "sample": "Ein Schüler isst zum Frühstück nur einen Schokoriegel.",
+    "worked": "Er bekommt schnell Zucker, ist aber bald wieder hungrig und unkonzentriert. Ein Vollkornbrot mit Käse und Obst hält länger satt.",
+    "exercises": [
+     "Stelle dein Tagesmenü nach der Ernährungspyramide zusammen.",
+     "Lies die Nährwerttabelle einer Verpackung.",
+     "Warum ist Trinken so wichtig?",
+     "Vergleiche den Energiebedarf eines Sportlers mit dem eines Büroangestellten.",
+     "Bewerte ein Pausenbrot."
+    ],
+    "test": [
+     "Was zeigt die Ernährungspyramide?",
+     "Wovon hängt der Energiebedarf ab?",
+     "In welcher Einheit gibt man Energie an?",
+     "Warum ist der Schokoriegel kein gutes Frühstück?",
+     "Was passiert bei dauerhaftem Energieüberschuss?"
+    ],
+    "steps": [
+     "Liste deine Mahlzeiten auf.",
+     "Ordne sie den Stufen der Pyramide zu.",
+     "Vergleiche mit der Empfehlung.",
+     "Schlage Verbesserungen vor."
+    ],
+    "answers": [
+     "die empfohlenen Mengen der Lebensmittelgruppen",
+     "von Alter, Größe und Bewegung",
+     "in Kilojoule",
+     "er macht nur kurz satt",
+     "man nimmt zu"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l03": {
+   "de": {
+    "title": "Der Weg der Nahrung: Verdauungsorgane",
+    "theory": "Verdauung bedeutet, die Nahrung in kleinste Bausteine zu zerlegen, die ins Blut gelangen können. Im Mund wird die Nahrung zerkaut und eingespeichelt. Die Speiseröhre transportiert sie in den Magen, wo Magensaft Eiweiße zerlegt und Keime abtötet. Im Dünndarm wirken Verdauungssäfte von Bauchspeicheldrüse und Galle; die Bausteine werden über die Darmzotten ins Blut aufgenommen. Im Dickdarm wird Wasser entzogen.",
+    "sample": "Ein Stück Brot wird lange gekaut.",
+    "worked": "Es schmeckt nach einer Weile süß. Der Speichel zerlegt Stärke in Zucker – die Verdauung beginnt schon im Mund.",
+    "exercises": [
+     "Zeichne den Verdauungskanal und beschrifte die Organe.",
+     "Kaue Brot lange und beschreibe den Geschmack.",
+     "Welche Aufgabe hat die Magensäure?",
+     "Wozu dienen die Darmzotten?",
+     "Was geschieht im Dickdarm?"
+    ],
+    "test": [
+     "Wo beginnt die Verdauung?",
+     "Was zerlegt der Magensaft?",
+     "Wo gelangen die Nährstoffe ins Blut?",
+     "Warum schmeckt lange gekautes Brot süß?",
+     "Was wird im Dickdarm entzogen?"
+    ],
+    "steps": [
+     "Zuerst: Beginne beim Mund.",
+     "Verfolge den Weg Organ für Organ.",
+     "Nenne, was jeweils passiert.",
+     "Beschreibe die Aufnahme ins Blut."
+    ],
+    "answers": [
+     "im Mund",
+     "Eiweiße",
+     "im Dünndarm",
+     "Speichel zerlegt Stärke in Zucker",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l04": {
+   "de": {
+    "title": "Zähne und Zahnpflege",
+    "theory": "Der Mensch hat ein Allesfressergebiss: Schneidezähne beißen ab, Eckzähne halten fest, Backenzähne zermahlen. Ein Zahn besteht aus Zahnkrone, Zahnhals und Zahnwurzel. Außen schützt der harte Zahnschmelz, darunter liegen Zahnbein und die Zahnhöhle mit Nerven und Blutgefäßen. Bakterien im Zahnbelag bilden aus Zucker Säuren, die den Schmelz angreifen: Karies entsteht. Zähneputzen und wenig Zucker schützen.",
+    "sample": "Ein Kind trinkt den ganzen Tag süße Limonade aus einer Flasche.",
+    "worked": "Die Zähne sind ständig von Zucker umspült, Bakterien bilden ständig Säure. Das Kariesrisiko steigt stark.",
+    "exercises": [
+     "Zeichne einen Zahn im Längsschnitt und beschrifte ihn.",
+     "Ordne die Zahntypen ihren Aufgaben zu.",
+     "Erkläre, wie Karies entsteht.",
+     "Stelle Regeln für die Zahnpflege auf.",
+     "Wie viele Zähne hat das Milchgebiss?"
+    ],
+    "test": [
+     "Welche Aufgabe haben die Schneidezähne?",
+     "Was ist der härteste Teil des Zahns?",
+     "Wie entsteht Karies?",
+     "Warum ist ständiges Limonadetrinken schädlich?",
+     "Was liegt in der Zahnhöhle?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ursache.",
+     "Beschreibe den Vorgang.",
+     "Danach: Nenne die Folgen.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "abbeißen",
+     "der Zahnschmelz",
+     "Bakterien bilden aus Zucker Säuren",
+     "die Zähne sind ständig von Zucker umspült",
+     "Nerven und Blutgefäße"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l05": {
+   "de": {
+    "title": "Enzyme: Helfer der Verdauung",
+    "theory": "Die Verdauungssäfte enthalten Enzyme. Ein Enzym zerlegt nur einen bestimmten Stoff, so wie ein Schlüssel nur in ein Schloss passt (Schlüssel-Schloss-Prinzip). Amylase im Speichel zerlegt Stärke, Pepsin im Magen Eiweiß, Lipase im Dünndarm Fett. Enzyme arbeiten am besten bei Körpertemperatur; bei großer Hitze werden sie zerstört.",
+    "sample": "Stärkelösung wird mit Speichel gemischt und bei 37 °C stehen gelassen.",
+    "worked": "Nach einigen Minuten färbt Iod-Lösung die Probe nicht mehr blau. Die Amylase hat die Stärke abgebaut.",
+    "exercises": [
+     "Erkläre das Schlüssel-Schloss-Prinzip.",
+     "Ordne Amylase, Pepsin und Lipase ihren Nährstoffen zu.",
+     "Plane einen Versuch zur Temperaturabhängigkeit der Amylase.",
+     "Warum arbeiten Enzyme bei 80 °C nicht mehr?",
+     "Welches Enzym arbeitet im Magen?"
+    ],
+    "test": [
+     "Was zerlegt die Amylase?",
+     "Was bedeutet Schlüssel-Schloss-Prinzip?",
+     "Welches Enzym zerlegt Fett?",
+     "Was zeigt der Iodtest nach Zugabe von Speichel?",
+     "Bei welcher Temperatur arbeiten Enzyme gut?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Enzym.",
+     "Danach: Nenne seinen Stoff.",
+     "Nenne die Bausteine.",
+     "Beschreibe die Bedingungen."
+    ],
+    "answers": [
+     "Stärke",
+     "jedes Enzym passt nur zu einem Stoff",
+     "die Lipase",
+     "die Stärke wurde abgebaut",
+     "bei Körpertemperatur"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l06": {
+   "de": {
+    "title": "Das Skelett",
+    "theory": "Das Skelett stützt den Körper, schützt die Organe und ermöglicht zusammen mit den Muskeln Bewegung. Es besteht aus über 200 Knochen. Der Schädel schützt das Gehirn, der Brustkorb Herz und Lunge, die Wirbelsäule trägt den Rumpf und schützt das Rückenmark. Knochen sind fest durch Kalk und elastisch durch Knochenleim. Im Knochenmark werden Blutzellen gebildet.",
+    "sample": "Ein Knochen wird einige Tage in Essig gelegt.",
+    "worked": "Der Essig löst den Kalk heraus; der Knochen wird biegsam wie Gummi. Ohne Kalk fehlt ihm die Festigkeit.",
+    "exercises": [
+     "Beschrifte ein Skelett mit zehn Knochen.",
+     "Welche Organe schützt der Brustkorb?",
+     "Erkläre den Essigversuch.",
+     "Warum ist die Wirbelsäule doppelt S-förmig?",
+     "Taste deine Wirbelsäule ab und zähle die Halswirbel."
+    ],
+    "test": [
+     "Welche Aufgaben hat das Skelett?",
+     "Was schützt der Schädel?",
+     "Was macht Knochen fest?",
+     "Was passiert mit einem Knochen in Essig?",
+     "Was wird im Knochenmark gebildet?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Knochen.",
+     "Bestimme seine Lage.",
+     "Nenne seine Aufgabe.",
+     "Ordne ihn einem Skelettteil zu."
+    ],
+    "answers": [
+     "Stützen, Schützen, Bewegen",
+     "das Gehirn",
+     "Kalk",
+     "er wird biegsam",
+     "Blutzellen"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l07": {
+   "de": {
+    "title": "Gelenke",
+    "theory": "Gelenke verbinden Knochen beweglich. Ein Gelenk besteht aus Gelenkkopf und Gelenkpfanne, die mit Knorpel überzogen sind, und der Gelenkkapsel mit Gelenkschmiere. Je nach Form unterscheidet man Kugelgelenk (Schulter, Hüfte, in alle Richtungen), Scharniergelenk (Knie, Ellenbogen, eine Richtung), Sattelgelenk (Daumen) und Drehgelenk (zwischen den ersten Halswirbeln).",
+    "sample": "Man bewegt den Arm im Schultergelenk und im Ellenbogengelenk.",
+    "worked": "Die Schulter erlaubt kreisende Bewegungen in alle Richtungen, der Ellenbogen nur Beugen und Strecken. Es sind ein Kugel- und ein Scharniergelenk.",
+    "exercises": [
+     "Zeichne ein Gelenk und beschrifte es.",
+     "Ordne fünf Gelenke ihren Typen zu.",
+     "Baue ein Modell eines Scharniergelenks.",
+     "Wozu dient die Gelenkschmiere?",
+     "Was ist eine Verstauchung?"
+    ],
+    "test": [
+     "Woraus besteht ein Gelenk?",
+     "Welches Gelenk hat die Schulter?",
+     "In wie viele Richtungen bewegt sich ein Scharniergelenk?",
+     "Was erlaubt das Schultergelenk?",
+     "Welche Funktion hat der Knorpel?"
+    ],
+    "steps": [
+     "Zuerst: Bewege das Gelenk.",
+     "Prüfe die Bewegungsrichtungen.",
+     "Bestimme den Gelenktyp.",
+     "Vergleiche mit einem Alltagsgegenstand."
+    ],
+    "answers": [
+     "aus Gelenkkopf, Gelenkpfanne und Gelenkkapsel",
+     "ein Kugelgelenk",
+     "in eine Richtung",
+     "Bewegung in alle Richtungen",
+     "er macht die Bewegung glatt"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l08": {
+   "de": {
+    "title": "Muskeln und das Gegenspielerprinzip",
+    "theory": "Muskeln bewegen die Knochen. Sie können sich nur zusammenziehen und aktiv verkürzen, nicht aktiv strecken. Deshalb arbeiten sie paarweise als Gegenspieler. Beim Beugen des Arms zieht sich der Bizeps zusammen, der Trizeps wird gedehnt; beim Strecken ist es umgekehrt. Sehnen verbinden Muskeln mit den Knochen. Training stärkt die Muskeln.",
+    "sample": "Man legt die Hand auf den Oberarm und beugt den Arm.",
+    "worked": "Der Bizeps wird dick und hart. Beim Strecken spürt man auf der Rückseite den Trizeps arbeiten.",
+    "exercises": [
+     "Erkläre das Gegenspielerprinzip am Arm.",
+     "Baue ein Armmodell aus Pappe und Gummibändern.",
+     "Wozu dienen Sehnen?",
+     "Nenne ein weiteres Gegenspielerpaar.",
+     "Warum muss man sich vor dem Sport aufwärmen?"
+    ],
+    "test": [
+     "Was können Muskeln aktiv?",
+     "Welcher Muskel beugt den Arm?",
+     "Wie heißt sein Gegenspieler?",
+     "Was verbindet Muskeln mit Knochen?",
+     "Was spürt man beim Beugen am Oberarm?"
+    ],
+    "steps": [
+     "Beschreibe die Bewegung.",
+     "Danach: Nenne den Beuger.",
+     "Danach: Nenne den Strecker.",
+     "Erkläre ihr Zusammenspiel."
+    ],
+    "answers": [
+     "sich zusammenziehen",
+     "der Bizeps",
+     "der Trizeps",
+     "die Sehnen",
+     "der Bizeps wird dick und hart"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l09": {
+   "de": {
+    "title": "Haltung und Bewegung gesund halten",
+    "theory": "Viele Jugendliche sitzen lange und haben Haltungsschäden oder Rückenschmerzen. Die Bandscheiben zwischen den Wirbeln dämpfen Stöße; falsches Heben belastet sie stark. Regelmäßige Bewegung stärkt Muskeln, Knochen, Herz und Kreislauf. Beim Heben geht man in die Knie und hält den Rücken gerade. Ein Schulranzen sollte nicht mehr als etwa ein Zehntel des Körpergewichts wiegen.",
+    "sample": "Ein Schüler wiegt 40 kg, sein Ranzen 7 kg.",
+    "worked": "Ein Zehntel von 40 kg sind 4 kg. Der Ranzen ist fast doppelt so schwer wie empfohlen und belastet den Rücken.",
+    "exercises": [
+     "Wiege deinen Schulranzen und vergleiche mit deinem Körpergewicht.",
+     "Zeige richtiges und falsches Heben.",
+     "Was passiert bei einem Bandscheibenvorfall?",
+     "Stelle ein Bewegungsprogramm für Pausen auf.",
+     "Welche Folgen hat Bewegungsmangel?"
+    ],
+    "test": [
+     "Wozu dienen Bandscheiben?",
+     "Wie hebt man richtig?",
+     "Wie schwer darf ein Ranzen etwa sein?",
+     "Ist der 7-kg-Ranzen im Beispiel zu schwer?",
+     "Was stärkt regelmäßige Bewegung?"
+    ],
+    "steps": [
+     "Zuerst: Miss die Werte.",
+     "Berechne die Empfehlung.",
+     "Vergleiche den Wert mit der Empfehlung.",
+     "Zum Schluss: Leite Maßnahmen ab."
+    ],
+    "answers": [
+     "sie dämpfen Stöße",
+     "in die Knie gehen, Rücken gerade",
+     "etwa ein Zehntel des Körpergewichts",
+     "ja",
+     "Muskeln, Knochen und Kreislauf"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l10": {
+   "de": {
+    "title": "Verletzungen des Bewegungsapparats",
+    "theory": "Beim Sport kann es zu Verletzungen kommen. Bei einer Verstauchung werden Bänder überdehnt, bei einem Bänderriss reißen sie. Bei einer Verrenkung springt der Gelenkkopf aus der Pfanne. Ein Knochenbruch heilt, wenn die Bruchstücke ruhig gestellt werden. Erste Hilfe nach der PECH-Regel: Pause, Eis, Compression (Druckverband), Hochlagern.",
+    "sample": "Beim Fußball knickt eine Spielerin um, der Knöchel schwillt an.",
+    "worked": "Sie hört auf zu spielen, kühlt den Knöchel, legt einen Druckverband an und lagert das Bein hoch. Dann sollte ein Arzt nachsehen.",
+    "exercises": [
+     "Erkläre die PECH-Regel.",
+     "Unterscheide Verstauchung und Verrenkung.",
+     "Wie heilt ein Knochenbruch?",
+     "Wie kann man Sportverletzungen vorbeugen?",
+     "Spiele eine Erste-Hilfe-Situation nach."
+    ],
+    "test": [
+     "Wofür steht PECH?",
+     "Was passiert bei einer Verstauchung?",
+     "Was ist eine Verrenkung?",
+     "Was tut die Spielerin im Beispiel?",
+     "Warum stellt man einen Bruch ruhig?"
+    ],
+    "steps": [
+     "Erkenne die Verletzung.",
+     "Wende die PECH-Regel an.",
+     "Hole Hilfe bei einer erwachsenen Person.",
+     "Beobachte die Heilung."
+    ],
+    "answers": [
+     "Pause, Eis, Compression, Hochlagern",
+     "Bänder werden überdehnt",
+     "der Gelenkkopf springt aus der Pfanne",
+     "sie wendet die PECH-Regel an",
+     "damit er richtig heilt"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l11": {
+   "de": {
+    "title": "Atmungsorgane",
+    "theory": "Die Luft gelangt durch Nase oder Mund, Rachen und Kehlkopf in die Luftröhre. Diese teilt sich in zwei Bronchien, die sich in der Lunge immer feiner verzweigen und in Millionen Lungenbläschen enden. In der Nase wird die Luft erwärmt, befeuchtet und gereinigt. Flimmerhärchen und Schleim in den Atemwegen transportieren Staub nach außen.",
+    "sample": "Man atmet bei Kälte einmal durch den Mund, einmal durch die Nase.",
+    "worked": "Durch die Nase fühlt sich die Luft wärmer an. Die Nase erwärmt und befeuchtet die Atemluft.",
+    "exercises": [
+     "Zeichne den Weg der Atemluft und beschrifte die Organe.",
+     "Warum sollte man durch die Nase atmen?",
+     "Wozu dienen die Flimmerhärchen?",
+     "Wie viele Lungenflügel hat der Mensch?",
+     "Wie schadet Rauchen den Atemwegen?"
+    ],
+    "test": [
+     "Wohin führt die Luftröhre?",
+     "Worin enden die Bronchien?",
+     "Was macht die Nase mit der Luft?",
+     "Was transportiert Staub nach außen?",
+     "Warum fühlt sich Nasenatmung wärmer an?"
+    ],
+    "steps": [
+     "Beginne bei der Nase.",
+     "Verfolge den Weg der Luft.",
+     "Nenne die Aufgaben der Organe.",
+     "Ende in den Lungenbläschen."
+    ],
+    "answers": [
+     "in die Bronchien",
+     "in Lungenbläschen",
+     "erwärmen, befeuchten, reinigen",
+     "Flimmerhärchen und Schleim",
+     "die Nase erwärmt die Luft"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l12": {
+   "de": {
+    "title": "Gasaustausch und Atembewegungen",
+    "theory": "In den Lungenbläschen findet der Gasaustausch statt: Sauerstoff gelangt aus der Luft ins Blut, Kohlenstoffdioxid aus dem Blut in die Luft. Die riesige Oberfläche der Lungenbläschen macht das schnell möglich. Beim Einatmen zieht sich das Zwerchfell zusammen und senkt sich (Bauchatmung), die Zwischenrippenmuskeln heben die Rippen (Brustatmung); der Brustraum wird größer, Luft strömt ein.",
+    "sample": "Ausgeatmete Luft wird durch Kalkwasser geblasen.",
+    "worked": "Das Kalkwasser wird trüb. Ausgeatmete Luft enthält deutlich mehr Kohlenstoffdioxid als eingeatmete.",
+    "exercises": [
+     "Erkläre den Gasaustausch in den Lungenbläschen.",
+     "Baue ein Modell zur Bauchatmung mit Flasche und Luftballon.",
+     "Vergleiche Brust- und Bauchatmung.",
+     "Miss deine Atemfrequenz in Ruhe und nach Sport.",
+     "Warum ist die große Oberfläche der Lunge wichtig?"
+    ],
+    "test": [
+     "Was gelangt in der Lunge ins Blut?",
+     "Was wird abgegeben?",
+     "Was tut das Zwerchfell beim Einatmen?",
+     "Warum wird Kalkwasser trüb?",
+     "Was bewirkt die große Oberfläche?"
+    ],
+    "steps": [
+     "Beschreibe das Einatmen.",
+     "Beschreibe den Gasaustausch.",
+     "Beschreibe das Ausatmen.",
+     "Nenne den Nachweis von Kohlenstoffdioxid."
+    ],
+    "answers": [
+     "Sauerstoff",
+     "Kohlenstoffdioxid",
+     "es senkt sich",
+     "die Atemluft enthält Kohlenstoffdioxid",
+     "schnellen Gasaustausch"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l13": {
+   "de": {
+    "title": "Das Herz",
+    "theory": "Das Herz ist ein kräftiger Hohlmuskel, etwa so groß wie eine Faust. Eine Scheidewand teilt es in eine rechte und eine linke Hälfte, jede mit Vorhof und Kammer. Herzklappen wirken wie Ventile und lassen das Blut nur in eine Richtung fließen. Das Herz schlägt in Ruhe etwa 70-mal pro Minute; den Puls kann man am Handgelenk fühlen.",
+    "sample": "Ein Schüler zählt in Ruhe 18 Pulsschläge in 15 Sekunden.",
+    "worked": "Pro Minute sind das 18 · 4 = 72 Schläge. Nach einem Lauf steigt der Puls deutlich an.",
+    "exercises": [
+     "Miss deinen Puls in Ruhe und nach 20 Kniebeugen.",
+     "Zeichne das Herz und beschrifte die Kammern.",
+     "Wozu dienen die Herzklappen?",
+     "Warum steigt der Puls bei Anstrengung?",
+     "Wie groß ist dein Herz ungefähr?"
+    ],
+    "test": [
+     "Woraus besteht das Herz?",
+     "Wie viele Kammern hat das Herz?",
+     "Was verhindern die Herzklappen?",
+     "Wie hoch ist der Puls im Beispiel?",
+     "Wo kann man den Puls fühlen?"
+    ],
+    "steps": [
+     "Zähle die Schläge in 15 Sekunden.",
+     "Multipliziere mit 4.",
+     "Wiederhole nach Belastung.",
+     "Vergleiche die Werte."
+    ],
+    "answers": [
+     "aus Muskel",
+     "zwei Kammern und zwei Vorhöfe",
+     "dass Blut zurückfließt",
+     "72 Schläge pro Minute",
+     "am Handgelenk"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l14": {
+   "de": {
+    "title": "Blutkreislauf und Blut",
+    "theory": "Das Blut fließt in einem doppelten Kreislauf. Im Lungenkreislauf pumpt die rechte Herzhälfte sauerstoffarmes Blut zur Lunge und zurück. Im Körperkreislauf pumpt die linke Hälfte sauerstoffreiches Blut durch Arterien in den Körper; Venen führen es zurück. In den feinen Kapillaren gibt es Stoffe ab. Blut besteht aus Plasma, roten Blutzellen (Sauerstofftransport), weißen Blutzellen (Abwehr) und Blutplättchen (Gerinnung).",
+    "sample": "Man schneidet sich in den Finger.",
+    "worked": "Blutplättchen sammeln sich, es bildet sich ein Pfropf und später Schorf. Weiße Blutzellen bekämpfen eingedrungene Keime.",
+    "exercises": [
+     "Zeichne den doppelten Blutkreislauf.",
+     "Unterscheide Arterien und Venen.",
+     "Ordne den Blutbestandteilen ihre Aufgaben zu.",
+     "Warum ist das Blut in der Lungenvene sauerstoffreich?",
+     "Was passiert bei einer Wunde?"
+    ],
+    "test": [
+     "Wohin pumpt die rechte Herzhälfte das Blut?",
+     "Was transportieren rote Blutzellen?",
+     "Was sind Kapillaren?",
+     "Was tun Blutplättchen bei einer Wunde?",
+     "Welche Blutgefäße führen zum Herzen?"
+    ],
+    "steps": [
+     "Beginne in der linken Kammer.",
+     "Verfolge den Körperkreislauf.",
+     "Verfolge den Lungenkreislauf.",
+     "Nenne, wo sich der Sauerstoffgehalt ändert."
+    ],
+    "answers": [
+     "zur Lunge",
+     "Sauerstoff",
+     "feinste Blutgefäße",
+     "sie verschließen die Wunde",
+     "die Venen"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l15": {
+   "de": {
+    "title": "Gesundheit von Herz und Lunge",
+    "theory": "Rauchen schädigt Lunge und Herz: Teer verklebt die Flimmerhärchen, Nikotin macht abhängig und verengt die Blutgefäße, Kohlenstoffmonoxid behindert den Sauerstofftransport. Auch Passivrauchen schadet. Ausdauersport kräftigt das Herz, sodass es pro Schlag mehr Blut pumpt und der Ruhepuls sinkt. Bewegung, gesunde Ernährung und Nichtrauchen schützen vor Herz-Kreislauf-Erkrankungen.",
+    "sample": "Ein Ausdauersportler hat einen Ruhepuls von 50, ein untrainierter Mensch von 80.",
+    "worked": "Das trainierte Herz pumpt pro Schlag mehr Blut. Es muss deshalb seltener schlagen, um den Körper zu versorgen.",
+    "exercises": [
+     "Nenne drei Schadstoffe im Zigarettenrauch und ihre Wirkung.",
+     "Gestalte ein Plakat gegen das Rauchen.",
+     "Warum sinkt der Ruhepuls durch Training?",
+     "Was ist Passivrauchen?",
+     "Wie kann man einem Herzinfarkt vorbeugen?"
+    ],
+    "test": [
+     "Was bewirkt Teer in der Lunge?",
+     "Warum ist Nikotin gefährlich?",
+     "Was behindert Kohlenstoffmonoxid?",
+     "Warum hat der Sportler einen niedrigen Ruhepuls?",
+     "Schadet Passivrauchen?"
+    ],
+    "steps": [
+     "Nenne den Risikofaktor.",
+     "Beschreibe seine Wirkung.",
+     "Danach: Nenne die Folgen.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "er verklebt die Flimmerhärchen",
+     "es macht abhängig",
+     "den Sauerstofftransport",
+     "sein Herz pumpt pro Schlag mehr Blut",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l16": {
+   "de": {
+    "title": "Pubertät: Veränderungen im Körper",
+    "theory": "In der Pubertät wird der Körper geschlechtsreif. Sie beginnt bei Mädchen meist zwischen 9 und 13, bei Jungen etwas später. Hormone aus der Hirnanhangsdrüse und den Geschlechtsorganen steuern die Veränderungen: Wachstumsschub, Achsel- und Schambehaarung, bei Mädchen Brustwachstum und erste Regelblutung, bei Jungen Stimmbruch, Bartwuchs und erster Samenerguss. Auch Gefühle und Stimmungen ändern sich.",
+    "sample": "Ein Junge bemerkt, dass seine Stimme plötzlich kippt.",
+    "worked": "Der Kehlkopf wächst, die Stimmbänder werden länger. Das ist der Stimmbruch, eine normale Veränderung der Pubertät.",
+    "exercises": [
+     "Erstelle eine Tabelle der Veränderungen bei Mädchen und Jungen.",
+     "Was steuert die Pubertät?",
+     "Warum beginnt die Pubertät bei allen unterschiedlich?",
+     "Wie verändert sich das Verhalten in der Pubertät?",
+     "Was ist Körperhygiene in der Pubertät?"
+    ],
+    "test": [
+     "Was passiert in der Pubertät?",
+     "Was steuert die Veränderungen?",
+     "Was ist der Stimmbruch?",
+     "Wann beginnt die Pubertät bei Mädchen meist?",
+     "Ändern sich in der Pubertät auch Gefühle?"
+    ],
+    "steps": [
+     "Nenne die Veränderung.",
+     "Ordne sie Mädchen, Jungen oder beiden zu.",
+     "Danach: Nenne die Ursache.",
+     "Bewerte sie als normal."
+    ],
+    "answers": [
+     "der Körper wird geschlechtsreif",
+     "Hormone",
+     "das Wachsen des Kehlkopfs mit tieferer Stimme",
+     "zwischen 9 und 13 Jahren",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l17": {
+   "de": {
+    "title": "Geschlechtsorgane von Frau und Mann",
+    "theory": "Die weiblichen Geschlechtsorgane sind Eierstöcke, Eileiter, Gebärmutter und Scheide. In den Eierstöcken reifen Eizellen. Die männlichen Geschlechtsorgane sind Hoden, Nebenhoden, Spermienleiter, Vorsteherdrüse und Penis. In den Hoden entstehen ständig Spermien. Die Geschlechtsorgane bilden auch Hormone: Östrogen bei der Frau, Testosteron beim Mann.",
+    "sample": "Ein Modell der weiblichen Geschlechtsorgane wird betrachtet.",
+    "worked": "Vom Eierstock gelangt die Eizelle in den Eileiter und von dort zur Gebärmutter. Dort kann sich ein Embryo einnisten.",
+    "exercises": [
+     "Beschrifte die weiblichen Geschlechtsorgane.",
+     "Beschrifte die männlichen Geschlechtsorgane.",
+     "Wo reifen Eizellen?",
+     "Wo entstehen Spermien?",
+     "Welche Hormone bilden die Geschlechtsorgane?"
+    ],
+    "test": [
+     "Wo reifen die Eizellen?",
+     "Wo entstehen die Spermien?",
+     "Wohin gelangt die Eizelle vom Eierstock?",
+     "Welches Hormon bildet der Hoden?",
+     "Wo nistet sich ein Embryo ein?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Organ.",
+     "Beschreibe seine Lage.",
+     "Nenne seine Aufgabe.",
+     "Zum Schluss: Ordne es zu."
+    ],
+    "answers": [
+     "in den Eierstöcken",
+     "in den Hoden",
+     "in den Eileiter",
+     "Testosteron",
+     "in der Gebärmutter"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l18": {
+   "de": {
+    "title": "Der Menstruationszyklus",
+    "theory": "Etwa alle vier Wochen reift in einem Eierstock eine Eizelle heran und springt beim Eisprung in den Eileiter. Gleichzeitig baut sich die Gebärmutterschleimhaut auf. Wird die Eizelle nicht befruchtet, stirbt sie ab, und die Schleimhaut wird mit etwas Blut abgestoßen: die Menstruation (Regelblutung). Ein Menstruationskalender hilft, den Zyklus zu beobachten.",
+    "sample": "Eine Regelblutung beginnt am 3. März; der Zyklus dauert 28 Tage.",
+    "worked": "Die nächste Blutung ist um den 31. März zu erwarten. Der Eisprung liegt etwa 14 Tage vor der nächsten Blutung, also um den 17. März.",
+    "exercises": [
+     "Zeichne den Zyklus als Kreisdiagramm.",
+     "Wann findet ungefähr der Eisprung statt?",
+     "Warum wird die Schleimhaut abgestoßen?",
+     "Führe einen Menstruationskalender als Beispiel.",
+     "Welche Hygieneartikel gibt es?"
+    ],
+    "test": [
+     "Wie lange dauert ein Zyklus etwa?",
+     "Was passiert beim Eisprung?",
+     "Was baut sich in der Gebärmutter auf?",
+     "Wann ist im Beispiel die nächste Blutung zu erwarten?",
+     "Was ist die Menstruation?"
+    ],
+    "steps": [
+     "Notiere den ersten Tag der Blutung.",
+     "Addiere die Zykluslänge.",
+     "Bestimme den Eisprung etwa 14 Tage vorher.",
+     "Zum Schluss: Prüfe im Kalender."
+    ],
+    "answers": [
+     "etwa vier Wochen",
+     "die Eizelle gelangt in den Eileiter",
+     "die Gebärmutterschleimhaut",
+     "um den 31. März",
+     "das Abstoßen der Schleimhaut mit Blut"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l19": {
+   "de": {
+    "title": "Befruchtung, Schwangerschaft und Geburt",
+    "theory": "Bei der Befruchtung verschmilzt im Eileiter eine Spermienzelle mit der Eizelle. Die befruchtete Eizelle teilt sich und nistet sich in der Gebärmutterschleimhaut ein. Über die Plazenta und die Nabelschnur wird der Embryo mit Nährstoffen und Sauerstoff versorgt. Nach etwa drei Monaten heißt er Fetus. Nach rund 40 Wochen wird das Kind geboren. Alkohol und Rauchen schaden dem Ungeborenen.",
+    "sample": "Eine Schwangere raucht.",
+    "worked": "Schadstoffe gelangen über die Plazenta ins Blut des Kindes. Es wird schlechter mit Sauerstoff versorgt und kann zu klein geboren werden.",
+    "exercises": [
+     "Beschreibe die Entwicklung vom Embryo zum Fetus.",
+     "Wozu dient die Plazenta?",
+     "Warum sollen Schwangere keinen Alkohol trinken?",
+     "Wie lange dauert eine Schwangerschaft?",
+     "Beschreibe die Geburt in drei Phasen."
+    ],
+    "test": [
+     "Wo findet die Befruchtung statt?",
+     "Wo nistet sich die befruchtete Eizelle ein?",
+     "Wie wird der Embryo versorgt?",
+     "Warum schadet Rauchen dem Ungeborenen?",
+     "Wie lange dauert eine Schwangerschaft etwa?"
+    ],
+    "steps": [
+     "Beschreibe die Befruchtung.",
+     "Beschreibe die Einnistung.",
+     "Beschreibe die Entwicklung.",
+     "Beschreibe die Geburt."
+    ],
+    "answers": [
+     "im Eileiter",
+     "in der Gebärmutterschleimhaut",
+     "über Plazenta und Nabelschnur",
+     "Schadstoffe gelangen über die Plazenta zum Kind",
+     "etwa 40 Wochen"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l20": {
+   "de": {
+    "title": "Mein Körper gehört mir: Grenzen und Schutz",
+    "theory": "Jeder Mensch bestimmt selbst über seinen Körper. Niemand darf einen anderen gegen seinen Willen berühren. Ein Nein muss respektiert werden. Gute Gefühle und schlechte Gefühle helfen zu erkennen, ob eine Situation in Ordnung ist. Bei Belästigung oder Übergriffen hilft es, sich einer Vertrauensperson anzuvertrauen; auch Beratungsstellen und Hilfetelefone sind da. Auch im Internet gelten diese Grenzen.",
+    "sample": "Ein Mitschüler fordert in einem Chat ein Foto in Unterwäsche.",
+    "worked": "Das ist eine Grenzüberschreitung. Man sagt Nein, blockiert, macht einen Screenshot und erzählt es einer Vertrauensperson.",
+    "exercises": [
+     "Nenne Beispiele für gute und schlechte Geheimnisse.",
+     "Wie sagt man deutlich Nein?",
+     "An wen kann man sich bei Problemen wenden?",
+     "Wie schützt man sich im Internet?",
+     "Warum ist Respekt in der Pubertät besonders wichtig?"
+    ],
+    "test": [
+     "Wer bestimmt über deinen Körper?",
+     "Was tust du, wenn jemand dein Nein nicht akzeptiert?",
+     "Was ist die richtige Reaktion im Chat-Beispiel?",
+     "Wer kann helfen?",
+     "Gelten die Grenzen auch im Internet?"
+    ],
+    "steps": [
+     "Achte auf dein Gefühl.",
+     "Danach: Sage deutlich Nein.",
+     "Verlasse die Situation.",
+     "Hole Hilfe bei einer Vertrauensperson."
+    ],
+    "answers": [
+     "ich selbst",
+     "Hilfe bei einer Vertrauensperson holen",
+     "Nein sagen, blockieren und es erzählen",
+     "Vertrauenspersonen und Beratungsstellen",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l21": {
+   "de": {
+    "title": "Die Haut",
+    "theory": "Die Haut ist das größte Organ des Menschen. Sie besteht aus Oberhaut, Lederhaut und Unterhaut. Sie schützt vor Keimen, Austrocknung und UV-Strahlung, regelt mit Schweiß die Körpertemperatur und enthält Sinneszellen für Druck, Wärme, Kälte und Schmerz. Das Pigment Melanin schützt vor Sonnenstrahlung. Zu viel Sonne führt zu Sonnenbrand und erhöht das Hautkrebsrisiko.",
+    "sample": "Ein Kind sitzt ohne Sonnencreme zwei Stunden im Freibad.",
+    "worked": "Abends ist die Haut rot und schmerzt: Sonnenbrand. Die UV-Strahlung hat Hautzellen geschädigt.",
+    "exercises": [
+     "Zeichne die Schichten der Haut.",
+     "Wie kühlt Schweiß den Körper?",
+     "Teste die Tastempfindlichkeit an Fingerspitze und Unterarm.",
+     "Wie schützt man sich vor Sonnenbrand?",
+     "Welche Sinneszellen hat die Haut?"
+    ],
+    "test": [
+     "Welches ist das größte Organ?",
+     "Woraus besteht die Haut?",
+     "Wie regelt die Haut die Temperatur?",
+     "Was schützt vor UV-Strahlung?",
+     "Was verursachte den Sonnenbrand im Beispiel?"
+    ],
+    "steps": [
+     "Nenne die Hautschicht.",
+     "Beschreibe ihren Bau.",
+     "Danach: Nenne ihre Aufgabe.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "die Haut",
+     "aus Oberhaut, Lederhaut und Unterhaut",
+     "durch Schweiß",
+     "das Pigment Melanin",
+     "UV-Strahlung"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l22": {
+   "de": {
+    "title": "Krankheitserreger: Bakterien und Viren",
+    "theory": "Bakterien sind winzige Einzeller ohne Zellkern. Die meisten sind nützlich, etwa im Darm oder beim Joghurt, manche verursachen Krankheiten wie Mandelentzündung. Viren sind noch viel kleiner und keine Lebewesen im eigentlichen Sinn; sie vermehren sich nur in fremden Zellen. Sie verursachen Schnupfen, Grippe oder Masern. Erreger werden durch Tröpfchen, Schmierinfektion oder Lebensmittel übertragen.",
+    "sample": "Ein erkälteter Schüler niest in die Hand und greift danach die Türklinke.",
+    "worked": "Viren gelangen an die Klinke und von dort an die Hände anderer: eine Schmierinfektion. Niesen in die Armbeuge und Händewaschen helfen.",
+    "exercises": [
+     "Vergleiche Bakterien und Viren in einer Tabelle.",
+     "Nenne drei Übertragungswege für Krankheitserreger.",
+     "Wie wäscht man sich richtig die Hände?",
+     "Nenne nützliche Bakterien.",
+     "Warum helfen Antibiotika nicht gegen Viren?"
+    ],
+    "test": [
+     "Haben Bakterien einen Zellkern?",
+     "Wo vermehren sich Viren?",
+     "Was ist eine Schmierinfektion?",
+     "Wie hätte der Schüler richtig niesen sollen?",
+     "Gegen welche Erreger helfen Antibiotika?"
+    ],
+    "steps": [
+     "Nenne die Krankheit.",
+     "Bestimme den Erreger.",
+     "Beschreibe den Übertragungsweg.",
+     "Leite Hygieneregeln ab."
+    ],
+    "answers": [
+     "nein",
+     "nur in fremden Zellen",
+     "Übertragung über Hände und Gegenstände",
+     "in die Armbeuge",
+     "gegen Bakterien"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l23": {
+   "de": {
+    "title": "Das Immunsystem und Impfungen",
+    "theory": "Der Körper wehrt Erreger ab. Haut, Schleimhäute und Magensäure bilden die erste Barriere. Gelangen Erreger trotzdem in den Körper, bekämpfen weiße Blutzellen sie. Manche bilden Antikörper, die genau zu einem Erreger passen, und Gedächtniszellen merken sich ihn. Bei einer Impfung werden abgeschwächte Erreger oder Teile davon gegeben; der Körper bildet Gedächtniszellen, ohne krank zu werden.",
+    "sample": "Ein Kind hatte Windpocken und steckt sich später nicht wieder an.",
+    "worked": "Gedächtniszellen erkennen das Virus sofort und lassen schnell Antikörper bilden. Das Kind ist immun.",
+    "exercises": [
+     "Beschreibe die erste Abwehrbarriere des Körpers.",
+     "Erkläre, wie eine Impfung wirkt.",
+     "Was sind Antikörper?",
+     "Warum hat man manche Krankheiten nur einmal?",
+     "Schau im Impfpass nach, gegen welche Krankheiten du geimpft bist."
+    ],
+    "test": [
+     "Was bildet die erste Barriere gegen Erreger?",
+     "Welche Zellen bekämpfen Erreger im Körper?",
+     "Was bewirkt eine Impfung?",
+     "Warum steckt sich das Kind nicht wieder an?",
+     "Wozu dienen Gedächtniszellen?"
+    ],
+    "steps": [
+     "Beschreibe das Eindringen des Erregers.",
+     "Beschreibe die Abwehr.",
+     "Beschreibe die Gedächtnisbildung.",
+     "Erkläre die Wirkung der Impfung."
+    ],
+    "answers": [
+     "Haut und Schleimhäute",
+     "weiße Blutzellen",
+     "es entstehen Gedächtniszellen",
+     "es ist immun",
+     "sie erkennen den Erreger wieder"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l24": {
+   "de": {
+    "title": "Schlaf und Erholung",
+    "theory": "Im Schlaf erholt sich der Körper, das Gehirn verarbeitet Gelerntes und das Wachstum wird gefördert. Jugendliche brauchen etwa 8 bis 10 Stunden Schlaf. Licht von Bildschirmen am Abend hemmt das Schlafhormon Melatonin, man schläft später ein. Schlafmangel führt zu Müdigkeit, schlechter Laune und schlechteren Leistungen. Feste Schlafzeiten und ein dunkles Zimmer helfen.",
+    "sample": "Eine Schülerin spielt bis Mitternacht am Handy und muss um 6:30 Uhr aufstehen.",
+    "worked": "Sie schläft nur etwa sechseinhalb Stunden. Am nächsten Tag ist sie unkonzentriert und müde.",
+    "exercises": [
+     "Führe eine Woche lang ein Schlafprotokoll.",
+     "Warum stört Bildschirmlicht den Schlaf?",
+     "Stelle Regeln für einen guten Schlaf auf.",
+     "Vergleiche den Schlafbedarf eines Babys mit dem eines Erwachsenen.",
+     "Was passiert im Gehirn beim Schlafen?"
+    ],
+    "test": [
+     "Wie viel Schlaf brauchen Jugendliche?",
+     "Welches Hormon fördert den Schlaf?",
+     "Wie wirkt Bildschirmlicht am Abend?",
+     "Wie lange schläft die Schülerin im Beispiel?",
+     "Was sind Folgen von Schlafmangel?"
+    ],
+    "steps": [
+     "Notiere Einschlaf- und Aufwachzeit.",
+     "Berechne die Schlafdauer.",
+     "Vergleiche mit der Empfehlung.",
+     "Leite Änderungen ab."
+    ],
+    "answers": [
+     "etwa 8 bis 10 Stunden",
+     "Melatonin",
+     "es hemmt das Schlafhormon",
+     "etwa sechseinhalb Stunden",
+     "Müdigkeit und schlechtere Leistungen"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l25": {
+   "de": {
+    "title": "Sucht und Abhängigkeit",
+    "theory": "Eine Sucht ist ein starkes, nicht mehr kontrollierbares Verlangen nach einem Stoff oder Verhalten. Stoffgebundene Süchte entstehen durch Nikotin, Alkohol oder andere Drogen; nicht stoffgebundene Süchte etwa durch Computerspiele oder soziale Medien. Anzeichen sind Kontrollverlust, Vernachlässigung von Freunden und Pflichten und Unruhe bei Verzicht. Selbstbewusstsein und echte Hobbys schützen.",
+    "sample": "Ein Junge spielt jeden Tag sechs Stunden, vernachlässigt Hausaufgaben und wird wütend, wenn er aufhören soll.",
+    "worked": "Das sind Warnzeichen einer Abhängigkeit. Er sollte mit Eltern oder einer Beratungsstelle sprechen und feste Spielzeiten vereinbaren.",
+    "exercises": [
+     "Unterscheide stoffgebundene und nicht stoffgebundene Süchte.",
+     "Nenne Warnzeichen einer Sucht.",
+     "Wie kann man Nein zu einer Zigarette sagen?",
+     "Erstelle einen Plan für deine Bildschirmzeit.",
+     "Wo bekommt man Hilfe bei Sucht?"
+    ],
+    "test": [
+     "Was ist eine Sucht?",
+     "Nenne eine nicht stoffgebundene Sucht.",
+     "Welche Warnzeichen zeigt der Junge?",
+     "Was schützt vor Sucht?",
+     "Welcher Stoff in Zigaretten macht abhängig?"
+    ],
+    "steps": [
+     "Beschreibe das Verhalten.",
+     "Prüfe die Warnzeichen.",
+     "Danach: Bewerte die Gefahr.",
+     "Suche Hilfe und Alternativen."
+    ],
+    "answers": [
+     "ein nicht kontrollierbares Verlangen",
+     "zum Beispiel Computerspielsucht",
+     "Kontrollverlust und Vernachlässigung von Pflichten",
+     "Selbstbewusstsein und Hobbys",
+     "Nikotin"
+    ]
+   }
+  }
+ }
+}

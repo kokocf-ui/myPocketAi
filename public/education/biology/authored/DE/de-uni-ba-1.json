@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "9aa50f8f79e9f9d3eaae7583c88942356b72e9b772ef3c3cb55f476f85b6cef8",
+ "source": "https://www.uni-frankfurt.de/142540073/BSC_Biowissenschaften_2023_09_13.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Biowissenschaften (Ordnung 2023), 1. Studienjahr: Biow-1a Zellbiologie und Botanik, Biow-1b Zoologie und Evolution, Biow-2a Allgemeine und Anorganische Chemie, Organische Chemie, Biow-4a Physik, Mathematik und Statistik, Biow-5a Digitale Kompetenzen; eigene Materialien, kein Text aus einem Lehrbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Bachelor Biowissenschaften, 1. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zellbiologie und Botanik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04",
+    "eu-year-de-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "Zoologie und Evolution",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07",
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09",
+    "eu-year-de-advanced-uni-ba-1-l10"
+   ]
+  },
+  {
+   "title": "Chemie für Biowissenschaften",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12",
+    "eu-year-de-advanced-uni-ba-1-l13",
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15"
+   ]
+  },
+  {
+   "title": "Physik, Mathematik und Statistik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l16",
+    "eu-year-de-advanced-uni-ba-1-l17",
+    "eu-year-de-advanced-uni-ba-1-l18",
+    "eu-year-de-advanced-uni-ba-1-l19",
+    "eu-year-de-advanced-uni-ba-1-l20"
+   ]
+  },
+  {
+   "title": "Digitale Kompetenzen und wissenschaftliches Arbeiten",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l21",
+    "eu-year-de-advanced-uni-ba-1-l22",
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24",
+    "eu-year-de-advanced-uni-ba-1-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Membranen und Kompartimente der eukaryotischen Zelle",
+    "theory": "Eukaryotische Zellen sind durch Membranen in Kompartimente gegliedert: Zellkern, endoplasmatisches Retikulum, Golgi-Apparat, Endosomen, Lysosomen, Peroxisomen, Mitochondrien und Plastiden. Proteine tragen Signalsequenzen, die ihren Bestimmungsort festlegen; der sekretorische Weg führt vom rauen ER über den Golgi zur Plasmamembran. Vesikeltransport wird durch Hüllproteine (COPI, COPII, Clathrin) und SNARE-Proteine gesteuert.",
+    "sample": "Ein Protein mit N-terminaler hydrophober Signalsequenz wird im Cytosol translatiert.",
+    "worked": "Das Signalerkennungspartikel bindet die Sequenz und lenkt das Ribosom zum ER. Das Protein gelangt cotranslational in das ER-Lumen und in den sekretorischen Weg.",
+    "exercises": [
+     "Beschreibe den sekretorischen Weg eines Proteins.",
+     "Welche Rolle spielt das Signalerkennungspartikel?",
+     "Unterscheide COPI-, COPII- und Clathrin-Vesikel.",
+     "Wie gelangen Proteine in Mitochondrien?",
+     "Was ist die Funktion von SNARE-Proteinen?"
+    ],
+    "test": [
+     "Was legt den Bestimmungsort eines Proteins fest?",
+     "Wohin lenkt das Signalerkennungspartikel?",
+     "Welche Vesikel transportieren vom ER zum Golgi?",
+     "Was vermitteln SNARE-Proteine?",
+     "Was ist cotranslationaler Import?"
+    ],
+    "steps": [
+     "Bestimme die Signalsequenz.",
+     "Ordne den Zielort zu.",
+     "Beschreibe den Transportweg.",
+     "Nenne die beteiligten Proteine."
+    ],
+    "answers": [
+     "Signalsequenzen",
+     "zum endoplasmatischen Retikulum",
+     "COPII-Vesikel",
+     "die Fusion von Vesikeln mit Zielmembranen",
+     "Import während der Translation"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Cytoskelett und Zellbewegung",
+    "theory": "Das Cytoskelett besteht aus Aktinfilamenten, Mikrotubuli und Intermediärfilamenten. Aktinfilamente bilden mit Myosin kontraktile Strukturen und treiben Zellmigration an. Mikrotubuli aus Tubulin bilden die Mitosespindel und Schienen für Motorproteine (Kinesin, Dynein); sie zeigen dynamische Instabilität. Intermediärfilamente verleihen mechanische Festigkeit. Cilien und Geißeln haben ein 9×2+2-Muster von Mikrotubuli.",
+    "sample": "Colchicin verhindert die Polymerisation von Tubulin.",
+    "worked": "Die Mitosespindel kann nicht gebildet werden, die Zellen bleiben in der Metaphase stehen. Daher wird Colchicin zur Herstellung von Karyogrammen genutzt.",
+    "exercises": [
+     "Vergleiche die drei Filamentsysteme.",
+     "Erkläre die dynamische Instabilität von Mikrotubuli.",
+     "Wie transportieren Kinesin und Dynein Vesikel?",
+     "Beschreibe den Bau einer Cilie.",
+     "Erkläre die Wirkung von Colchicin."
+    ],
+    "test": [
+     "Woraus bestehen Mikrotubuli?",
+     "Welche Motorproteine laufen auf Mikrotubuli?",
+     "Was verleiht Intermediärfilamenten ihre Funktion?",
+     "Warum stoppt Colchicin die Mitose?",
+     "Welches Muster haben Cilien?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Filament.",
+     "Beschreibe den Baustein.",
+     "Nenne die Motorproteine.",
+     "Zum Schluss: Nenne die Funktion."
+    ],
+    "answers": [
+     "aus Tubulin",
+     "Kinesin und Dynein",
+     "mechanische Festigkeit",
+     "die Spindel kann nicht gebildet werden",
+     "9×2+2"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Pflanzliche Gewebe und Organe",
+    "theory": "Pflanzen bestehen aus Bildungsgeweben (Meristemen) und Dauergeweben. Zu den Dauergeweben zählen Abschlussgewebe (Epidermis, Kork), Grundgewebe (Parenchym), Festigungsgewebe (Kollenchym, Sklerenchym) und Leitgewebe (Xylem, Phloem). Apikale Meristeme in Spross- und Wurzelspitze sorgen für Längenwachstum, das Kambium für sekundäres Dickenwachstum. Monokotyle und dikotyle Pflanzen unterscheiden sich in der Anordnung der Leitbündel.",
+    "sample": "Im Querschnitt eines Sprosses liegen die Leitbündel ringförmig angeordnet.",
+    "worked": "Das ist typisch für Dikotyle. Bei Monokotylen wie Mais sind die Leitbündel über den Querschnitt verstreut, und es gibt kein Kambium.",
+    "exercises": [
+     "Ordne die pflanzlichen Gewebe ihren Funktionen zu.",
+     "Vergleiche Spross- und Wurzelquerschnitt.",
+     "Unterscheide Mono- und Dikotyle anatomisch.",
+     "Erkläre das sekundäre Dickenwachstum.",
+     "Vergleiche Xylem und Phloem."
+    ],
+    "test": [
+     "Was sind Meristeme?",
+     "Welches Gewebe leitet Assimilate?",
+     "Was bewirkt das Kambium?",
+     "Woran erkennt man im Beispiel eine Dikotyle?",
+     "Welche Gewebe festigen die Pflanze?"
+    ],
+    "steps": [
+     "Betrachte den Querschnitt.",
+     "Bestimme die Gewebe.",
+     "Prüfe die Leitbündelanordnung.",
+     "Ordne die Pflanzengruppe zu."
+    ],
+    "answers": [
+     "Bildungsgewebe",
+     "das Phloem",
+     "sekundäres Dickenwachstum",
+     "an den ringförmigen Leitbündeln",
+     "Kollenchym und Sklerenchym"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Fortpflanzung und Generationswechsel der Pflanzen",
+    "theory": "Pflanzen zeigen einen Generationswechsel zwischen haploidem Gametophyten und diploidem Sporophyten. Bei Moosen dominiert der Gametophyt, bei Farnen der Sporophyt, bei Samenpflanzen ist der Gametophyt stark reduziert: Pollenkorn (männlich) und Embryosack (weiblich). Angiospermen zeigen eine doppelte Befruchtung: Eine Spermazelle befruchtet die Eizelle, die andere den Zentralkern, aus dem das triploide Endosperm entsteht.",
+    "sample": "Das Endosperm eines Maiskorns hat einen dreifachen Chromosomensatz.",
+    "worked": "Es entsteht aus der Verschmelzung einer Spermazelle mit dem diploiden Zentralkern. Es dient dem Embryo als Nährgewebe.",
+    "exercises": [
+     "Vergleiche den Generationswechsel bei Moos, Farn und Angiosperme.",
+     "Erkläre die doppelte Befruchtung.",
+     "Was ist der Embryosack?",
+     "Warum ist das Endosperm triploid?",
+     "Welche Vorteile bietet der Samen?"
+    ],
+    "test": [
+     "Was ist der Gametophyt?",
+     "Welche Generation dominiert bei Farnen?",
+     "Was entsteht aus dem Zentralkern?",
+     "Welchen Chromosomensatz hat das Endosperm?",
+     "Was befruchtet die zweite Spermazelle?"
+    ],
+    "steps": [
+     "Nenne die Pflanzengruppe.",
+     "Bestimme die dominante Generation.",
+     "Beschreibe die Gametenbildung.",
+     "Beschreibe die Befruchtung."
+    ],
+    "answers": [
+     "die haploide, gametenbildende Generation",
+     "der Sporophyt",
+     "das Endosperm",
+     "triploid",
+     "den Zentralkern"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Systematik der Pflanzen",
+    "theory": "Die Pflanzen im weiteren Sinn umfassen Grünalgen, Moose, Farnpflanzen und Samenpflanzen. Samenpflanzen gliedern sich in Nacktsamer (Gymnospermen) und Bedecktsamer (Angiospermen). Die moderne Systematik ordnet nach Abstammung (phylogenetisch) und nutzt molekulare Daten (APG-System). Zur Bestimmung im Gelände dienen dichotome Bestimmungsschlüssel und Familienmerkmale, etwa bei Kreuzblütlern, Lippenblütlern oder Doldenblütlern.",
+    "sample": "Eine Pflanze hat einen vierkantigen Stängel, gegenständige Blätter und zweilippige Blüten.",
+    "worked": "Diese Merkmale sind typisch für Lippenblütler (Lamiaceae), etwa Taubnessel oder Salbei.",
+    "exercises": [
+     "Bestimme drei Pflanzen mit einem dichotomen Schlüssel.",
+     "Nenne Merkmale der Kreuzblütler, Lippenblütler und Doldenblütler.",
+     "Unterscheide Gymnospermen und Angiospermen.",
+     "Was ist das APG-System?",
+     "Warum sind Algen keine einheitliche Verwandtschaftsgruppe?"
+    ],
+    "test": [
+     "Welche Gruppen umfassen die Pflanzen?",
+     "Was unterscheidet Gymnospermen von Angiospermen?",
+     "Wie ordnet die moderne Systematik?",
+     "Zu welcher Familie gehört die Pflanze im Beispiel?",
+     "Was ist ein dichotomer Schlüssel?"
+    ],
+    "steps": [
+     "Beobachte Stängel, Blätter und Blüte.",
+     "Folge dem Schlüssel Schritt für Schritt.",
+     "Bestimme die Familie.",
+     "Zum Schluss: Bestimme die Art."
+    ],
+    "answers": [
+     "Grünalgen, Moose, Farnpflanzen, Samenpflanzen",
+     "offen liegende Samenanlagen",
+     "nach Abstammung",
+     "zu den Lippenblütlern",
+     "ein Schlüssel mit jeweils zwei Alternativen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Baupläne der Tiere",
+    "theory": "Tiere werden nach Bauplänen geordnet. Wichtige Merkmale sind Symmetrie (radiär oder bilateral), Zahl der Keimblätter (diplo- oder triploblastisch), Leibeshöhle und Entwicklung des Mundes: Bei Protostomiern wird der Urmund zum Mund (Ringelwürmer, Weichtiere, Gliederfüßer), bei Deuterostomiern zum After (Stachelhäuter, Chordatiere). Die molekulare Phylogenie gliedert Protostomier in Lophotrochozoa und Ecdysozoa.",
+    "sample": "Ein Seestern ist als erwachsenes Tier fünfstrahlig radiärsymmetrisch.",
+    "worked": "Seine Larve ist aber bilateralsymmetrisch, und er ist ein Deuterostomier. Er ist daher näher mit Wirbeltieren verwandt als mit Quallen.",
+    "exercises": [
+     "Vergleiche Protostomier und Deuterostomier.",
+     "Ordne zehn Tiergruppen einem Bauplan zu.",
+     "Was sind Ecdysozoa?",
+     "Erkläre die Bedeutung des dritten Keimblatts.",
+     "Warum ist der Seestern mit Wirbeltieren verwandt?"
+    ],
+    "test": [
+     "Was wird bei Protostomiern aus dem Urmund?",
+     "Welche Gruppen gehören zu den Deuterostomiern?",
+     "Was kennzeichnet Ecdysozoa?",
+     "Welche Symmetrie hat die Seesternlarve?",
+     "Was ist triploblastisch?"
+    ],
+    "steps": [
+     "Prüfe die Symmetrie.",
+     "Prüfe die Keimblätter.",
+     "Prüfe die Mundentwicklung.",
+     "Ordne die Gruppe ein."
+    ],
+    "answers": [
+     "der Mund",
+     "Stachelhäuter und Chordatiere",
+     "Häutung",
+     "bilateral",
+     "mit drei Keimblättern"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Arthropoden",
+    "theory": "Gliederfüßer (Arthropoda) sind die artenreichste Tiergruppe. Kennzeichen sind ein Außenskelett aus Chitin, gegliederte Extremitäten, Segmentierung und Häutung. Zu ihnen zählen Spinnentiere, Krebstiere, Tausendfüßer und Insekten. Insekten haben drei Tagmata, sechs Beine, Tracheenatmung und meist Flügel; ihr Erfolg beruht auf Flugfähigkeit, Metamorphose und Anpassungsfähigkeit der Mundwerkzeuge.",
+    "sample": "Ein Krebs häutet sich und ist danach einige Tage weich.",
+    "worked": "Das starre Außenskelett erlaubt Wachstum nur durch Häutung. Bis der neue Panzer aushärtet, ist das Tier verletzlich.",
+    "exercises": [
+     "Nenne die Kennzeichen der Arthropoden.",
+     "Vergleiche Spinnentiere, Krebstiere und Insekten.",
+     "Erkläre die Häutung und ihre Steuerung durch Ecdyson.",
+     "Ordne Mundwerkzeugtypen Insektenordnungen zu.",
+     "Warum sind Insekten so erfolgreich?"
+    ],
+    "test": [
+     "Woraus besteht das Arthropodenskelett?",
+     "Warum müssen sich Arthropoden häuten?",
+     "Wie viele Beine haben Insekten?",
+     "Wie atmen Insekten?",
+     "Warum ist der Krebs nach der Häutung verletzlich?"
+    ],
+    "steps": [
+     "Zähle die Tagmata und Beine.",
+     "Prüfe die Atmungsorgane.",
+     "Danach: Prüfe die Fühler.",
+     "Ordne die Gruppe zu."
+    ],
+    "answers": [
+     "aus Chitin",
+     "um wachsen zu können",
+     "sechs",
+     "über Tracheen",
+     "der neue Panzer ist noch weich"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Wirbeltiere: Bau und Vielfalt",
+    "theory": "Chordatiere besitzen eine Chorda dorsalis, ein dorsales Neuralrohr, Kiemenspalten und einen Schwanz hinter dem After, zumindest im Embryo. Wirbeltiere ersetzen die Chorda durch eine Wirbelsäule und haben einen Schädel. Wichtige Schritte ihrer Evolution waren Kiefer, paarige Extremitäten, der Landgang der Tetrapoden und das Amnion-Ei der Amnioten (Reptilien, Vögel, Säugetiere), das die Fortpflanzung an Land ermöglichte.",
+    "sample": "Ein menschlicher Embryo zeigt in der vierten Woche Kiemenbögen.",
+    "worked": "Daraus entstehen unter anderem Kiefer, Ohrknöchelchen und Kehlkopfknorpel. Die Anlage zeigt die gemeinsame Abstammung mit Fischen.",
+    "exercises": [
+     "Nenne die vier Merkmale der Chordatiere.",
+     "Beschreibe die Bedeutung des Amnion-Eies.",
+     "Erstelle einen Stammbaum der Wirbeltiere.",
+     "Was wird aus den Kiemenbögen beim Menschen?",
+     "Warum war die Entstehung des Kiefers ein Schlüsselereignis?"
+    ],
+    "test": [
+     "Welche Merkmale haben alle Chordatiere?",
+     "Was ersetzt bei Wirbeltieren die Chorda?",
+     "Welche Gruppen sind Amnioten?",
+     "Was entsteht aus den Kiemenbögen?",
+     "Was ermöglichte das Amnion-Ei?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Merkmal.",
+     "Ordne es einer Gruppe zu.",
+     "Beschreibe seine Entstehung.",
+     "Ordne es in den Stammbaum ein."
+    ],
+    "answers": [
+     "Chorda, Neuralrohr, Kiemenspalten, Schwanz",
+     "die Wirbelsäule",
+     "Reptilien, Vögel und Säugetiere",
+     "Kiefer, Ohrknöchelchen und Kehlkopfknorpel",
+     "die Fortpflanzung an Land"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Mechanismen der Evolution",
+    "theory": "Evolution verändert die genetische Zusammensetzung von Populationen. Mutation und Rekombination erzeugen Variation, natürliche Selektion, Gendrift und Genfluss verändern Allelhäufigkeiten. Fitness ist der relative Fortpflanzungserfolg eines Genotyps. Adaptationen sind Merkmale, die durch Selektion entstanden sind und die Fitness erhöhen. Neutrale Mutationen werden vor allem durch Drift fixiert (neutrale Theorie nach Kimura).",
+    "sample": "Genotyp A hat im Mittel 3 überlebende Nachkommen, Genotyp B 2.",
+    "worked": "Die relative Fitness von A ist 1, die von B 2/3 ≈ 0,67. Der Selektionskoeffizient gegen B beträgt s = 0,33.",
+    "exercises": [
+     "Berechne relative Fitness und Selektionskoeffizient.",
+     "Unterscheide Adaptation und Exaptation.",
+     "Erkläre die neutrale Theorie der molekularen Evolution.",
+     "Wie wirkt Genfluss auf die Unterschiede zwischen Populationen?",
+     "Was ist Koevolution?"
+    ],
+    "test": [
+     "Was ist Fitness?",
+     "Wie groß ist die relative Fitness von B?",
+     "Was ist eine Adaptation?",
+     "Wodurch werden neutrale Mutationen fixiert?",
+     "Was bewirkt Genfluss?"
+    ],
+    "steps": [
+     "Bestimme den mittleren Fortpflanzungserfolg.",
+     "Setze den besten Genotyp auf 1.",
+     "Berechne die relative Fitness.",
+     "Zum Schluss: Berechne s."
+    ],
+    "answers": [
+     "der relative Fortpflanzungserfolg",
+     "etwa 0,67",
+     "ein durch Selektion entstandenes vorteilhaftes Merkmal",
+     "durch Gendrift",
+     "er gleicht Populationen an"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Phylogenetische Systematik",
+    "theory": "Die phylogenetische Systematik ordnet Organismen nach Abstammung. Monophyletische Gruppen umfassen einen Vorfahren und alle Nachkommen; nur sie sind natürliche Taxa. Paraphyletische Gruppen wie die klassischen Reptilien schließen Nachkommen aus (die Vögel). Stammbäume werden mit gemeinsamen abgeleiteten Merkmalen (Synapomorphien) oder molekularen Daten rekonstruiert, meist nach dem Prinzip der Sparsamkeit oder mit Wahrscheinlichkeitsmodellen.",
+    "sample": "Krokodile sind mit Vögeln näher verwandt als mit Eidechsen.",
+    "worked": "Eine Gruppe \"Reptilien\" ohne Vögel ist daher paraphyletisch. Monophyletisch ist die Gruppe Archosauria aus Krokodilen, Dinosauriern und Vögeln.",
+    "exercises": [
+     "Unterscheide mono-, para- und polyphyletische Gruppen.",
+     "Nenne eine Synapomorphie der Säugetiere.",
+     "Warum sind die klassischen Reptilien paraphyletisch?",
+     "Rekonstruiere einen Stammbaum aus einer Merkmalsmatrix nach Sparsamkeit.",
+     "Was ist eine Außengruppe?"
+    ],
+    "test": [
+     "Was ist eine monophyletische Gruppe?",
+     "Welche Gruppe ist im Beispiel paraphyletisch?",
+     "Was sind Synapomorphien?",
+     "Mit wem sind Krokodile am nächsten verwandt?",
+     "Welches Prinzip nutzt man bei der Rekonstruktion oft?"
+    ],
+    "steps": [
+     "Erstelle die Merkmalsmatrix.",
+     "Bestimme die Außengruppe.",
+     "Suche Synapomorphien.",
+     "Zeichne den sparsamsten Baum."
+    ],
+    "answers": [
+     "ein Vorfahr und alle Nachkommen",
+     "die Reptilien ohne Vögel",
+     "gemeinsame abgeleitete Merkmale",
+     "mit den Vögeln",
+     "das Prinzip der Sparsamkeit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Atombau und chemische Bindung",
+    "theory": "Atome bestehen aus Kern (Protonen, Neutronen) und Elektronenhülle. Das Periodensystem ordnet Elemente nach Ordnungszahl; die Valenzelektronen bestimmen das chemische Verhalten. Ionenbindungen entstehen durch Elektronenübertragung, kovalente Bindungen durch gemeinsame Elektronenpaare. Die Elektronegativitätsdifferenz bestimmt die Polarität. Wasserstoffbrücken und Van-der-Waals-Kräfte sind schwächere, für Biomoleküle aber entscheidende Wechselwirkungen.",
+    "sample": "Wasser hat trotz kleiner Molmasse einen Siedepunkt von 100 °C.",
+    "worked": "Die polaren O–H-Bindungen und die gewinkelte Form führen zu Dipolen; Wassermoleküle bilden Wasserstoffbrücken. Diese müssen beim Sieden überwunden werden.",
+    "exercises": [
+     "Bestimme die Bindungsart in NaCl, H₂O und CH₄.",
+     "Erkläre die Anomalie des Wassers.",
+     "Ordne Bindungen nach ihrer Stärke.",
+     "Welche Wechselwirkungen stabilisieren die DNA-Doppelhelix?",
+     "Erkläre den hydrophoben Effekt."
+    ],
+    "test": [
+     "Was bestimmt das chemische Verhalten eines Atoms?",
+     "Wie entsteht eine kovalente Bindung?",
+     "Was bestimmt die Polarität einer Bindung?",
+     "Warum siedet Wasser erst bei 100 °C?",
+     "Welche Kräfte sind schwächer als kovalente Bindungen?"
+    ],
+    "steps": [
+     "Bestimme die Elektronegativitäten.",
+     "Berechne die Differenz.",
+     "Ordne die Bindungsart zu.",
+     "Leite Eigenschaften ab."
+    ],
+    "answers": [
+     "die Valenzelektronen",
+     "durch gemeinsame Elektronenpaare",
+     "die Elektronegativitätsdifferenz",
+     "wegen der Wasserstoffbrücken",
+     "Wasserstoffbrücken und Van-der-Waals-Kräfte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Säuren, Basen und Puffer",
+    "theory": "Säuren geben Protonen ab, Basen nehmen sie auf (Brønsted). Der pH-Wert ist der negative dekadische Logarithmus der Hydroniumionenkonzentration. Die Stärke einer Säure gibt der pKs-Wert an. Puffer aus einer schwachen Säure und ihrer konjugierten Base halten den pH-Wert stabil; die Henderson-Hasselbalch-Gleichung lautet pH = pKs + log([A⁻]/[HA]). Das Blut wird durch den Kohlensäure-Hydrogencarbonat-Puffer bei pH 7,4 gehalten.",
+    "sample": "Ein Phosphatpuffer (pKs = 7,2) enthält gleich viel H₂PO₄⁻ und HPO₄²⁻.",
+    "worked": "Dann ist log(1) = 0 und pH = pKs = 7,2. Bei einem Verhältnis Base:Säure von 10:1 wäre pH = 8,2.",
+    "exercises": [
+     "Berechne den pH-Wert einer 0,01-molaren Salzsäure.",
+     "Berechne den pH-Wert eines Acetatpuffers (pKs 4,76) mit Verhältnis 1:1.",
+     "Erkläre die Wirkungsweise eines Puffers.",
+     "Wie puffert das Blut?",
+     "Warum sind Puffer für Enzymexperimente wichtig?"
+    ],
+    "test": [
+     "Was sind Brønsted-Säuren?",
+     "Wie ist der pH-Wert definiert?",
+     "Wie lautet die Henderson-Hasselbalch-Gleichung?",
+     "Welchen pH hat der Puffer im Beispiel?",
+     "Bei welchem pH wird das Blut gehalten?"
+    ],
+    "steps": [
+     "Notiere den pKs-Wert.",
+     "Bestimme das Verhältnis Base zu Säure.",
+     "Setze in die Gleichung ein.",
+     "Zum Schluss: Berechne den pH."
+    ],
+    "answers": [
+     "Protonendonatoren",
+     "negativer Logarithmus der H₃O⁺-Konzentration",
+     "pH = pKs + log([A⁻]/[HA])",
+     "7,2",
+     "bei pH 7,4"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Thermodynamik und chemisches Gleichgewicht",
+    "theory": "Ob eine Reaktion freiwillig abläuft, bestimmt die freie Enthalpie: ΔG = ΔH − T·ΔS. Ist ΔG negativ, verläuft sie exergonisch. Im Gleichgewicht ist ΔG = 0; das Massenwirkungsgesetz beschreibt die Konzentrationen über die Gleichgewichtskonstante K. Es gilt ΔG° = −RT ln K. Zellen koppeln endergonische Reaktionen an exergonische, etwa an die ATP-Hydrolyse mit ΔG°′ ≈ −30,5 kJ/mol.",
+    "sample": "Die Bildung von Glucose-6-phosphat aus Glucose und Phosphat hat ΔG°′ = +13,8 kJ/mol.",
+    "worked": "Gekoppelt mit der ATP-Hydrolyse ergibt sich +13,8 − 30,5 = −16,7 kJ/mol. Die gekoppelte Reaktion läuft freiwillig ab.",
+    "exercises": [
+     "Berechne ΔG für eine Reaktion mit ΔH = −50 kJ/mol und ΔS = −0,1 kJ/(mol·K) bei 298 K.",
+     "Was bedeutet exergonisch?",
+     "Formuliere das Massenwirkungsgesetz für A + B ⇌ C.",
+     "Wie koppelt die Zelle Reaktionen energetisch?",
+     "Berechne K aus ΔG° = −5,7 kJ/mol bei 298 K."
+    ],
+    "test": [
+     "Wie lautet die Gibbs-Helmholtz-Gleichung?",
+     "Was gilt im Gleichgewicht für ΔG?",
+     "Wie groß ist ΔG°′ der ATP-Hydrolyse?",
+     "Läuft die gekoppelte Reaktion im Beispiel ab?",
+     "Was beschreibt K?"
+    ],
+    "steps": [
+     "Notiere die ΔG-Werte.",
+     "Addiere die Teilreaktionen.",
+     "Prüfe das Vorzeichen.",
+     "Entscheide über die Freiwilligkeit."
+    ],
+    "answers": [
+     "ΔG = ΔH − T·ΔS",
+     "ΔG = 0",
+     "etwa −30,5 kJ/mol",
+     "ja",
+     "das Verhältnis der Gleichgewichtskonzentrationen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Organische Chemie: funktionelle Gruppen",
+    "theory": "Organische Moleküle bestehen aus Kohlenstoffgerüsten mit funktionellen Gruppen, die ihre Reaktivität bestimmen. Wichtig für die Biologie sind Hydroxy- (Alkohole), Carbonyl- (Aldehyde, Ketone), Carboxy- (Carbonsäuren), Amino- (Amine), Phosphat- und Thiolgruppen. Ester, Amide und Glykoside verknüpfen Biomoleküle. Stereoisomere, insbesondere Enantiomere, unterscheiden sich in ihrer biologischen Wirkung; Proteine bestehen aus L-Aminosäuren.",
+    "sample": "Glucose enthält eine Aldehydgruppe und fünf Hydroxygruppen.",
+    "worked": "In wässriger Lösung reagiert die Aldehydgruppe mit einer Hydroxygruppe zu einem Ringhalbacetal. Daher liegt Glucose überwiegend als Ring vor.",
+    "exercises": [
+     "Benenne die funktionellen Gruppen in Glucose, Alanin und ATP.",
+     "Erkläre die Bildung einer Peptidbindung.",
+     "Was sind Enantiomere?",
+     "Erkläre die Ringbildung der Glucose.",
+     "Welche Bindung verknüpft Glucosebausteine in Stärke?"
+    ],
+    "test": [
+     "Welche Gruppe kennzeichnet Carbonsäuren?",
+     "Welche Gruppe enthält ein Amin?",
+     "Warum liegt Glucose als Ring vor?",
+     "Welche Aminosäuren kommen in Proteinen vor?",
+     "Welche Bindung verknüpft Aminosäuren?"
+    ],
+    "steps": [
+     "Suche die Heteroatome.",
+     "Bestimme die funktionellen Gruppen.",
+     "Leite Eigenschaften ab.",
+     "Benenne die Verbindungsklasse."
+    ],
+    "answers": [
+     "die Carboxygruppe",
+     "die Aminogruppe",
+     "sie bildet ein Ringhalbacetal",
+     "L-Aminosäuren",
+     "die Peptidbindung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Redoxreaktionen und Elektrochemie",
+    "theory": "Bei Redoxreaktionen werden Elektronen übertragen: Oxidation ist Elektronenabgabe, Reduktion Elektronenaufnahme. Das Redoxpotential E gibt an, wie stark ein Stoff Elektronen anzieht. Elektronen fließen vom negativeren zum positiveren Potential. Es gilt ΔG = −n·F·ΔE. In der Atmungskette fließen Elektronen von NADH (E°′ = −0,32 V) zu Sauerstoff (E°′ = +0,82 V).",
+    "sample": "Für die Übertragung von zwei Elektronen von NADH auf Sauerstoff ist ΔE°′ = 1,14 V.",
+    "worked": "ΔG°′ = −2 · 96485 · 1,14 J/mol ≈ −220 kJ/mol. Diese Energie wird schrittweise zur ATP-Bildung genutzt.",
+    "exercises": [
+     "Bestimme Oxidations- und Reduktionsmittel in einer Reaktion.",
+     "Berechne ΔG°′ für ΔE°′ = 0,3 V und n = 2.",
+     "Erkläre, warum Elektronen in der Atmungskette zu Sauerstoff fließen.",
+     "Was sind Oxidationszahlen?",
+     "Ordne NADH, FADH₂ und O₂ nach dem Redoxpotential."
+    ],
+    "test": [
+     "Was ist Oxidation?",
+     "Was gibt das Redoxpotential an?",
+     "Wie hängen ΔG und ΔE zusammen?",
+     "Wie groß ist ΔG°′ im Beispiel?",
+     "Welches Redoxpotential hat Sauerstoff?"
+    ],
+    "steps": [
+     "Notiere die Redoxpotentiale.",
+     "Danach: Berechne ΔE.",
+     "Setze in ΔG = −nFΔE ein.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "Elektronenabgabe",
+     "die Tendenz, Elektronen aufzunehmen",
+     "ΔG = −n·F·ΔE",
+     "etwa −220 kJ/mol",
+     "+0,82 V"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Physik für Biologen: Mechanik und Fluide",
+    "theory": "Viele biologische Prozesse folgen physikalischen Gesetzen. Kraft, Druck und Arbeit beschreiben Bewegungen und Muskeln. In Flüssigkeiten wirkt Auftrieb; der Blutfluss folgt dem Gesetz von Hagen-Poiseuille, nach dem der Volumenstrom mit der vierten Potenz des Gefäßradius wächst. Oberflächenspannung erlaubt Wasserläufern das Laufen. Diffusion folgt dem Fickschen Gesetz.",
+    "sample": "Eine Arteriole verengt sich auf 80 % ihres Radius.",
+    "worked": "Der Volumenstrom sinkt auf 0,8⁴ ≈ 0,41, also auf etwa 41 %. Kleine Gefäßverengungen haben große Wirkung.",
+    "exercises": [
+     "Berechne die Änderung des Blutflusses bei Halbierung des Radius.",
+     "Erkläre die Oberflächenspannung und den Wasserläufer.",
+     "Formuliere das Ficksche Diffusionsgesetz.",
+     "Warum schwimmen Fische mit Schwimmblase?",
+     "Berechne den Druck einer 10 m hohen Wassersäule."
+    ],
+    "test": [
+     "Wie hängt der Volumenstrom vom Radius ab?",
+     "Wie stark sinkt der Fluss im Beispiel?",
+     "Was erlaubt Wasserläufern das Laufen?",
+     "Welches Gesetz beschreibt Diffusion?",
+     "Was bewirkt Auftrieb?"
+    ],
+    "steps": [
+     "Zuerst: Notiere die Größen.",
+     "Wähle das passende Gesetz.",
+     "Setze die Werte mit Einheiten ein.",
+     "Zum Schluss: Deute biologisch."
+    ],
+    "answers": [
+     "mit der vierten Potenz",
+     "auf etwa 41 %",
+     "die Oberflächenspannung",
+     "das Ficksche Gesetz",
+     "eine nach oben gerichtete Kraft in Fluiden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Optik und Mikroskopie",
+    "theory": "Linsen brechen Licht und erzeugen Bilder. Die Auflösung eines Mikroskops ist nach Abbe d = λ / (2·NA), wobei NA die numerische Apertur ist. Mit Öl-Immersion steigt NA auf etwa 1,4. Fluoreszenzmikroskopie nutzt Farbstoffe, die nach Anregung Licht größerer Wellenlänge abgeben. Konfokale Mikroskopie erzeugt scharfe optische Schnitte; superauflösende Verfahren überwinden die Abbe-Grenze.",
+    "sample": "Grünes Licht mit 550 nm und ein Objektiv mit NA = 1,4.",
+    "worked": "d = 550 / 2,8 ≈ 196 nm. Strukturen, die enger als etwa 200 nm beieinanderliegen, erscheinen als ein Punkt.",
+    "exercises": [
+     "Berechne die Auflösung für blaues Licht (450 nm) bei NA 1,3.",
+     "Erkläre das Prinzip der Fluoreszenzmikroskopie.",
+     "Was leistet ein konfokales Mikroskop?",
+     "Warum erhöht Immersionsöl die Auflösung?",
+     "Nenne ein superauflösendes Verfahren."
+    ],
+    "test": [
+     "Wie lautet die Abbe-Formel?",
+     "Wie groß ist d im Beispiel?",
+     "Was gibt ein Fluorophor ab?",
+     "Was erzeugt die konfokale Mikroskopie?",
+     "Wodurch steigt die numerische Apertur?"
+    ],
+    "steps": [
+     "Notiere Wellenlänge und Apertur.",
+     "Setze in die Formel ein.",
+     "Berechne die Auflösungsgrenze d.",
+     "Vergleiche mit der Objektgröße."
+    ],
+    "answers": [
+     "d = λ / (2·NA)",
+     "etwa 196 nm",
+     "Licht größerer Wellenlänge",
+     "scharfe optische Schnitte",
+     "durch Öl-Immersion"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Mathematische Modelle in der Biologie",
+    "theory": "Biologische Prozesse lassen sich mit Funktionen und Differentialgleichungen beschreiben. Exponentielles Wachstum folgt N(t) = N₀·e^(rt), logistisches Wachstum dN/dt = rN(1 − N/K). Radioaktiver Zerfall und Medikamentenabbau folgen einer Exponentialfunktion mit Halbwertszeit t½ = ln 2 / k. Logarithmische Skalen machen große Wertebereiche darstellbar, etwa bei Bakterienzahlen.",
+    "sample": "Ein Medikament wird mit k = 0,1 pro Stunde abgebaut.",
+    "worked": "Die Halbwertszeit beträgt ln 2 / 0,1 ≈ 6,9 Stunden. Nach etwa 14 Stunden ist noch ein Viertel vorhanden.",
+    "exercises": [
+     "Berechne die Populationsgröße nach 5 h bei N₀ = 100 und r = 0,5 pro Stunde.",
+     "Berechne die Halbwertszeit für k = 0,05 pro Stunde.",
+     "Erkläre das logistische Modell.",
+     "Warum stellt man Wachstumskurven halblogarithmisch dar?",
+     "Bestimme r aus zwei Messwerten."
+    ],
+    "test": [
+     "Wie lautet die Formel für exponentielles Wachstum?",
+     "Wie lange ist die Halbwertszeit im Beispiel?",
+     "Was beschreibt K im logistischen Modell?",
+     "Wie berechnet man die Halbwertszeit aus k?",
+     "Warum nutzt man logarithmische Skalen?"
+    ],
+    "steps": [
+     "Zuerst: Wähle das Modell.",
+     "Bestimme die Parameter.",
+     "Berechne die gesuchte Größe.",
+     "Prüfe die Plausibilität."
+    ],
+    "answers": [
+     "N(t) = N₀·e^(rt)",
+     "etwa 6,9 Stunden",
+     "die Kapazitätsgrenze",
+     "t½ = ln 2 / k",
+     "um große Wertebereiche darzustellen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Beschreibende Statistik",
+    "theory": "Biologische Daten streuen. Lagemaße sind Mittelwert und Median, Streuungsmaße Varianz, Standardabweichung und Interquartilsabstand. Der Standardfehler des Mittelwerts SE = s/√n gibt an, wie genau der Mittelwert geschätzt ist. Boxplots, Histogramme und Streudiagramme stellen Daten dar. Bei schiefen Verteilungen oder Ausreißern ist der Median aussagekräftiger als der Mittelwert.",
+    "sample": "Fünf Blattlängen: 4, 5, 5, 6, 10 cm.",
+    "worked": "Mittelwert 6 cm, Median 5 cm. Der Ausreißer 10 cm zieht den Mittelwert hoch; der Median beschreibt die typische Länge besser.",
+    "exercises": [
+     "Berechne Mittelwert, Median und Standardabweichung von 3, 4, 4, 5, 9.",
+     "Zeichne einen Boxplot.",
+     "Unterscheide Standardabweichung und Standardfehler.",
+     "Wann ist der Median vorzuziehen?",
+     "Berechne den Standardfehler bei s = 2 und n = 16."
+    ],
+    "test": [
+     "Was ist der Median?",
+     "Wie groß ist der Mittelwert im Beispiel?",
+     "Was gibt der Standardfehler an?",
+     "Wann ist der Median aussagekräftiger?",
+     "Wie berechnet man den Standardfehler?"
+    ],
+    "steps": [
+     "Zuerst: Ordne die Werte.",
+     "Danach: Berechne Lagemaße.",
+     "Berechne Streuungsmaße.",
+     "Stelle grafisch dar."
+    ],
+    "answers": [
+     "der mittlere Wert der geordneten Daten",
+     "6 cm",
+     "die Genauigkeit des Mittelwerts",
+     "bei Ausreißern und schiefen Verteilungen",
+     "s/√n"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Statistische Tests",
+    "theory": "Mit statistischen Tests prüft man Hypothesen. Die Nullhypothese H₀ besagt, dass kein Effekt besteht. Der p-Wert gibt die Wahrscheinlichkeit an, unter H₀ ein mindestens so extremes Ergebnis zu erhalten; ist p kleiner als das Signifikanzniveau α (meist 0,05), verwirft man H₀. Der t-Test vergleicht Mittelwerte, der χ²-Test Häufigkeiten. Statistische Signifikanz bedeutet nicht automatisch biologische Relevanz.",
+    "sample": "Eine Kreuzung ergibt 290 rote und 110 weiße Pflanzen; erwartet sind 3:1, also 300:100.",
+    "worked": "χ² = (290−300)²/300 + (110−100)²/100 ≈ 0,33 + 1,0 = 1,33. Bei einem Freiheitsgrad liegt der kritische Wert bei 3,84; H₀ (3:1) wird nicht verworfen.",
+    "exercises": [
+     "Berechne χ² für 70 und 30 bei erwartetem Verhältnis 1:1.",
+     "Formuliere Null- und Alternativhypothese für einen Düngerversuch.",
+     "Was ist ein Fehler 1. Art?",
+     "Wann verwendet man einen t-Test?",
+     "Erkläre den Unterschied zwischen Signifikanz und Relevanz."
+    ],
+    "test": [
+     "Was besagt die Nullhypothese?",
+     "Wann verwirft man H₀?",
+     "Welcher Test vergleicht Häufigkeiten?",
+     "Wird H₀ im Beispiel verworfen?",
+     "Was vergleicht der t-Test?"
+    ],
+    "steps": [
+     "Zuerst: Formuliere H₀.",
+     "Berechne die Teststatistik.",
+     "Vergleiche mit dem kritischen Wert.",
+     "Entscheide und formuliere das Ergebnis."
+    ],
+    "answers": [
+     "dass kein Effekt besteht",
+     "wenn p kleiner als α ist",
+     "der χ²-Test",
+     "nein",
+     "Mittelwerte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Gute wissenschaftliche Praxis",
+    "theory": "Wissenschaftliches Arbeiten folgt Regeln der guten wissenschaftlichen Praxis (DFG-Kodex): Ehrlichkeit, Nachvollziehbarkeit, vollständige Dokumentation, korrektes Zitieren und Aufbewahrung der Primärdaten. Datenmanipulation, Erfindung von Daten und Plagiate sind Fehlverhalten. Ein Laborjournal dokumentiert alle Versuche mit Datum, Materialien, Durchführung und Ergebnissen, auch fehlgeschlagene.",
+    "sample": "Eine Studentin lässt einen Messwert weg, weil er nicht zur Hypothese passt.",
+    "worked": "Das ist eine unzulässige Datenselektion. Ausreißer dürfen nur mit begründeten, vorher festgelegten Kriterien ausgeschlossen und müssen dokumentiert werden.",
+    "exercises": [
+     "Nenne fünf Regeln guter wissenschaftlicher Praxis.",
+     "Was gehört in ein Laborjournal?",
+     "Unterscheide Plagiat und korrektes Zitat.",
+     "Wann darf man Ausreißer ausschließen?",
+     "Wie lange müssen Primärdaten aufbewahrt werden?"
+    ],
+    "test": [
+     "Welcher Kodex regelt gute wissenschaftliche Praxis in Deutschland?",
+     "Was ist wissenschaftliches Fehlverhalten?",
+     "Was dokumentiert ein Laborjournal?",
+     "Was war am Vorgehen der Studentin falsch?",
+     "Müssen fehlgeschlagene Versuche dokumentiert werden?"
+    ],
+    "steps": [
+     "Zuerst: Plane den Versuch.",
+     "Dokumentiere vollständig.",
+     "Werte nach festgelegten Kriterien aus.",
+     "Zum Schluss: Berichte ehrlich."
+    ],
+    "answers": [
+     "der DFG-Kodex",
+     "Manipulation, Erfindung von Daten und Plagiat",
+     "alle Versuche mit Datum, Material, Durchführung und Ergebnis",
+     "sie hat Daten selektiert",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Literaturrecherche und wissenschaftliche Texte",
+    "theory": "Wissenschaftliche Ergebnisse werden in begutachteten Fachzeitschriften veröffentlicht (Peer Review). Datenbanken wie PubMed oder Web of Science helfen bei der Suche. Ein Fachartikel gliedert sich in Abstract, Einleitung, Material und Methoden, Ergebnisse und Diskussion (IMRaD). Primärliteratur berichtet eigene Ergebnisse, Reviews fassen den Forschungsstand zusammen. Literaturverwaltungsprogramme erleichtern das Zitieren.",
+    "sample": "Eine Suche in PubMed nach \"CRISPR\" ergibt Zehntausende Treffer.",
+    "worked": "Mit zusätzlichen Begriffen, Filtern für Reviews und Zeiträume und booleschen Operatoren (AND, OR, NOT) wird die Suche eingegrenzt.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Fachartikels.",
+     "Unterscheide Primärliteratur und Review.",
+     "Formuliere eine PubMed-Suche mit booleschen Operatoren.",
+     "Beschreibe den Ablauf einer Begutachtung bis zur Veröffentlichung.",
+     "Zitiere einen Artikel in einem gängigen Zitierstil."
+    ],
+    "test": [
+     "Was ist Peer Review?",
+     "Welche Datenbank nutzt man für biomedizinische Literatur?",
+     "Wofür steht IMRaD?",
+     "Was ist ein Review?",
+     "Wie grenzt man die Suche im Beispiel ein?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Danach: Wähle Suchbegriffe.",
+     "Kombiniere sie mit Operatoren.",
+     "Bewerte die Treffer."
+    ],
+    "answers": [
+     "Begutachtung durch Fachkollegen",
+     "PubMed",
+     "Introduction, Methods, Results and Discussion",
+     "eine Übersicht über den Forschungsstand",
+     "mit Filtern und booleschen Operatoren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Datenanalyse mit R",
+    "theory": "Die Programmiersprache R ist in der Biologie weit verbreitet. Daten werden als Dataframes eingelesen, mit Funktionen zusammengefasst und mit Paketen wie ggplot2 grafisch dargestellt. Skripte machen Analysen reproduzierbar. Grundbefehle sind read.csv() zum Einlesen, mean() und sd() für Kennwerte, t.test() für Tests. Kommentare und sinnvolle Variablennamen machen Code verständlich.",
+    "sample": "Eine Datei mit Wachstumsdaten zweier Pflanzengruppen wird in R eingelesen.",
+    "worked": "Mit t.test(hoehe ~ gruppe, data = d) wird geprüft, ob sich die mittleren Höhen unterscheiden. Ein Boxplot zeigt die Verteilung.",
+    "exercises": [
+     "Schreibe einen R-Befehl zum Einlesen einer CSV-Datei.",
+     "Berechne Mittelwert und Standardabweichung einer Spalte.",
+     "Erstelle einen Boxplot mit ggplot2.",
+     "Warum sind Skripte reproduzierbarer als Tabellenkalkulation?",
+     "Führe einen t-Test in R durch."
+    ],
+    "test": [
+     "Wozu dient read.csv()?",
+     "Welche Funktion berechnet den Mittelwert?",
+     "Welches Paket erstellt Grafiken?",
+     "Welcher Befehl prüft im Beispiel den Unterschied?",
+     "Warum kommentiert man Code?"
+    ],
+    "steps": [
+     "Zuerst: Lies die Daten ein.",
+     "Danach: Prüfe die Struktur.",
+     "Danach: Berechne Kennwerte.",
+     "Stelle dar und teste."
+    ],
+    "answers": [
+     "zum Einlesen von CSV-Dateien",
+     "mean()",
+     "ggplot2",
+     "t.test()",
+     "damit er verständlich bleibt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Biologische Datenbanken",
+    "theory": "Biologische Daten werden in öffentlichen Datenbanken gesammelt: GenBank für DNA-Sequenzen, UniProt für Proteine, PDB für dreidimensionale Proteinstrukturen. Mit BLAST sucht man ähnliche Sequenzen. Datenbanken folgen den FAIR-Prinzipien (findable, accessible, interoperable, reusable). AlphaFold sagt Proteinstrukturen aus der Sequenz voraus und hat die Strukturbiologie stark verändert.",
+    "sample": "Eine unbekannte DNA-Sequenz aus einer Bodenprobe wird mit BLAST abgeglichen.",
+    "worked": "Der beste Treffer zeigt 99 % Übereinstimmung mit einer Bakterienart der Gattung Bacillus. Die Probe enthält vermutlich diese Art.",
+    "exercises": [
+     "Nenne drei biologische Datenbanken und ihren Inhalt.",
+     "Was macht BLAST?",
+     "Erkläre die FAIR-Prinzipien.",
+     "Was leistet AlphaFold?",
+     "Interpretiere einen BLAST-Treffer mit E-Wert."
+    ],
+    "test": [
+     "Was enthält GenBank?",
+     "Wozu dient BLAST?",
+     "Was enthält die PDB?",
+     "Was zeigt der BLAST-Treffer im Beispiel?",
+     "Was sagt AlphaFold voraus?"
+    ],
+    "steps": [
+     "Wähle die Datenbank.",
+     "Gib die Sequenz ein.",
+     "Bewerte Übereinstimmung und E-Wert.",
+     "Ziehe eine Schlussfolgerung."
+    ],
+    "answers": [
+     "DNA-Sequenzen",
+     "zur Suche ähnlicher Sequenzen",
+     "dreidimensionale Proteinstrukturen",
+     "die Probe enthält wohl Bacillus",
+     "Proteinstrukturen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l25": {
+   "de": {
+    "title": "Sicherheit im biologischen Labor",
+    "theory": "Im Labor gelten Sicherheitsregeln. Biologische Arbeitsstoffe werden in Risikogruppen 1 bis 4 eingeteilt; gentechnische Arbeiten sind nach Gentechnikgesetz in Sicherheitsstufen S1 bis S4 geregelt. Schutzkleidung, Handschuhe und Schutzbrille sind Pflicht, Essen und Trinken verboten. Steriles Arbeiten an der Sterilbank verhindert Kontamination. Abfälle werden autoklaviert, Chemikalien nach GHS-Kennzeichnung behandelt.",
+    "sample": "Eine Studentin arbeitet mit E. coli K12 in einem S1-Labor.",
+    "worked": "Der Stamm ist nicht krankheitserregend. Trotzdem trägt sie Kittel und Handschuhe, arbeitet steril und autoklaviert alle Kulturen vor der Entsorgung.",
+    "exercises": [
+     "Nenne zehn Regeln für das biologische Labor.",
+     "Unterscheide die Sicherheitsstufen S1 bis S4.",
+     "Wie arbeitet man steril?",
+     "Was bedeuten GHS-Piktogramme?",
+     "Wie entsorgt man Bakterienkulturen?"
+    ],
+    "test": [
+     "Wie viele Risikogruppen gibt es?",
+     "Welches Gesetz regelt gentechnische Arbeiten?",
+     "Was macht man mit Kulturen vor der Entsorgung?",
+     "Warum arbeitet die Studentin trotz harmlosen Stamms vorsichtig?",
+     "Was ist im Labor verboten?"
+    ],
+    "steps": [
+     "Bestimme die Risikogruppe.",
+     "Wähle die Sicherheitsstufe.",
+     "Lege Schutzmaßnahmen fest.",
+     "Plane die Entsorgung."
+    ],
+    "answers": [
+     "vier",
+     "das Gentechnikgesetz",
+     "man autoklaviert sie",
+     "wegen Kontamination und guter Laborpraxis",
+     "Essen und Trinken"
+    ]
+   }
+  }
+ }
+}
