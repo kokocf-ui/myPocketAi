@@ -1,0 +1,890 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CE1",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 2 (arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024, annexe 4, en vigueur depuis la rentrée 2025) : nombres jusqu’à 1 000, calcul posé, sens de la multiplication, premières fractions, grandeurs et mesures, géométrie, données",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · CE1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Les nombres jusqu’à 1 000",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l01",
+    "eu-year-fr-beginner-ce1-l02",
+    "eu-year-fr-beginner-ce1-l03",
+    "eu-year-fr-beginner-ce1-l04",
+    "eu-year-fr-beginner-ce1-l05",
+    "eu-year-fr-beginner-ce1-l06"
+   ]
+  },
+  {
+   "title": "Calcul",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l07",
+    "eu-year-fr-beginner-ce1-l08",
+    "eu-year-fr-beginner-ce1-l09",
+    "eu-year-fr-beginner-ce1-l10",
+    "eu-year-fr-beginner-ce1-l11",
+    "eu-year-fr-beginner-ce1-l12"
+   ]
+  },
+  {
+   "title": "Résolution de problèmes",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l13",
+    "eu-year-fr-beginner-ce1-l14",
+    "eu-year-fr-beginner-ce1-l15",
+    "eu-year-fr-beginner-ce1-l16",
+    "eu-year-fr-beginner-ce1-l17",
+    "eu-year-fr-beginner-ce1-l18"
+   ]
+  },
+  {
+   "title": "Grandeurs, mesures et géométrie",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l19",
+    "eu-year-fr-beginner-ce1-l20",
+    "eu-year-fr-beginner-ce1-l21",
+    "eu-year-fr-beginner-ce1-l22",
+    "eu-year-fr-beginner-ce1-l23",
+    "eu-year-fr-beginner-ce1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-ce1-l01": {
+   "fr": {
+    "title": "Centaines, dizaines, unités",
+    "theory": "Un nombre à trois chiffres s’écrit avec des centaines, des dizaines et des unités. 1 centaine = 10 dizaines = 100 unités. Dans 352, le 3 est le chiffre des centaines, le 5 celui des dizaines, le 2 celui des unités.",
+    "sample": "Le nombre 352 s’écrit 300 + 50 + 2.",
+    "worked": "On décompose 352 : 3 centaines (300), 5 dizaines (50) et 2 unités. La somme 300 + 50 + 2 redonne 352.",
+    "exercises": [
+     "Décompose 476.",
+     "Écris le nombre : 6 centaines, 0 dizaine, 8 unités.",
+     "Quel est le chiffre des dizaines de 519 ?",
+     "Combien de dizaines dans 300 ?",
+     "Écris 200 + 70 + 4."
+    ],
+    "test": [
+     "Chiffre des centaines de 708 ?",
+     "Écris 400 + 30 + 9.",
+     "Combien d’unités dans une centaine ?",
+     "Chiffre des unités de 615 ?",
+     "Écris 9 centaines et 5 unités."
+    ],
+    "steps": [
+     "Repère chaque chiffre.",
+     "Donne sa valeur selon sa place.",
+     "Additionne les valeurs pour vérifier."
+    ],
+    "answers": [
+     "7",
+     "439",
+     "100",
+     "5",
+     "905"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l02": {
+   "fr": {
+    "title": "Lire et écrire les nombres",
+    "theory": "Pour écrire un nombre en lettres, on lit les centaines, puis le reste. « Cent » prend un s s’il est multiplié et termine le nombre (deux cents) ; « vingt » aussi dans « quatre-vingts ». On met des traits d’union entre tous les mots.",
+    "sample": "274 s’écrit deux-cent-soixante-quatorze.",
+    "worked": "On lit 200 (deux-cents devient deux-cent car suivi d’un nombre), puis 74 (soixante-quatorze). On relie par des traits d’union.",
+    "exercises": [
+     "Écris en lettres : 315.",
+     "Écris en chiffres : six-cent-quatre-vingt-dix.",
+     "Écris en lettres : 500.",
+     "Écris en chiffres : neuf-cent-un.",
+     "Écris en lettres : 180."
+    ],
+    "test": [
+     "Écris en chiffres : trois-cent-vingt.",
+     "Écris en chiffres : sept-cent-soixante-dix.",
+     "Écris en chiffres : quatre-cents.",
+     "Écris en chiffres : huit-cent-quatre-vingt-cinq.",
+     "Écris en chiffres : cent-douze."
+    ],
+    "steps": [
+     "D’abord : Lis les centaines.",
+     "Lis le reste comme un nombre à deux chiffres.",
+     "Mets les traits d’union."
+    ],
+    "answers": [
+     "320",
+     "770",
+     "400",
+     "885",
+     "112"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l03": {
+   "fr": {
+    "title": "Comparer et ranger jusqu’à 1 000",
+    "theory": "Pour comparer deux nombres de trois chiffres, on compare d’abord les centaines ; si elles sont égales, on compare les dizaines, puis les unités. Un nombre de trois chiffres est toujours plus grand qu’un nombre de deux chiffres.",
+    "sample": "462 > 438 car les centaines sont égales et 6 dizaines > 3 dizaines.",
+    "worked": "Les centaines sont égales (4). On compare les dizaines : 6 est plus grand que 3, donc 462 > 438.",
+    "exercises": [
+     "Compare 381 et 318.",
+     "Compare 99 et 101.",
+     "Range dans l’ordre croissant : 506, 560, 56.",
+     "Range dans l’ordre décroissant : 742, 724, 747.",
+     "Écris un nombre compris entre 450 et 460."
+    ],
+    "test": [
+     "Complète : 627 … 672.",
+     "Complète : 900 … 899.",
+     "Plus grand : 515 ou 551 ?",
+     "Plus petit : 309 ou 390 ?",
+     "Complète : 444 … 444."
+    ],
+    "steps": [
+     "Compare les centaines.",
+     "Si égales, compare les dizaines.",
+     "Si égales, compare les unités."
+    ],
+    "answers": [
+     "<",
+     ">",
+     "551",
+     "309",
+     "="
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l04": {
+   "fr": {
+    "title": "Encadrer et placer sur une droite graduée",
+    "theory": "Encadrer un nombre, c’est trouver le nombre juste avant et juste après, par exemple à la dizaine : 340 < 347 < 350. Sur une droite graduée, chaque graduation a la même valeur.",
+    "sample": "347 est entre 340 et 350, plus près de 350.",
+    "worked": "Les dizaines qui entourent 347 sont 340 et 350. Comme 7 unités, c’est plus de 5, 347 est plus près de 350.",
+    "exercises": [
+     "Encadre 586 à la dizaine.",
+     "Encadre 586 à la centaine.",
+     "Place 250 sur une droite graduée de 100 en 100.",
+     "Quel nombre est au milieu de 300 et 400 ?",
+     "Arrondis 238 à la dizaine."
+    ],
+    "test": [
+     "Encadre 712 à la dizaine.",
+     "Encadre 712 à la centaine.",
+     "Milieu entre 600 et 700 ?",
+     "Arrondis 455 à la centaine.",
+     "Quelle dizaine après 990 ?"
+    ],
+    "steps": [
+     "Trouve la dizaine (ou centaine) avant.",
+     "Trouve celle d’après.",
+     "Regarde de laquelle le nombre est le plus près."
+    ],
+    "answers": [
+     "710 < 712 < 720",
+     "700 < 712 < 800",
+     "650",
+     "500",
+     "1 000"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l05": {
+   "fr": {
+    "title": "Les nombres pairs et impairs",
+    "theory": "Un nombre pair se partage en deux parts égales ; il se termine par 0, 2, 4, 6 ou 8. Un nombre impair se termine par 1, 3, 5, 7 ou 9. On compte de 2 en 2 pour trouver les nombres pairs.",
+    "sample": "46 est pair (il finit par 6) ; 53 est impair (il finit par 3).",
+    "worked": "On regarde seulement le chiffre des unités : 6 est pair, donc 46 est pair ; 3 est impair, donc 53 est impair.",
+    "exercises": [
+     "Écris cinq nombres pairs.",
+     "Écris cinq nombres impairs.",
+     "Compte de 2 en 2 de 30 à 50.",
+     "138 est-il pair ?",
+     "Quel nombre pair suit 99 ?"
+    ],
+    "test": [
+     "74 est-il pair ou impair ?",
+     "265 est-il pair ou impair ?",
+     "Quel est le chiffre final d’un nombre pair ?",
+     "Quel nombre impair suit 40 ?",
+     "500 est-il pair ?"
+    ],
+    "steps": [
+     "Regarde le chiffre des unités.",
+     "S’il est 0, 2, 4, 6 ou 8, le nombre est pair.",
+     "Sinon il est impair."
+    ],
+    "answers": [
+     "pair",
+     "impair",
+     "0, 2, 4, 6 ou 8",
+     "41",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l06": {
+   "fr": {
+    "title": "Les premières fractions",
+    "theory": "Une fraction partage une unité en parts égales. Un demi (1/2) : l’unité coupée en 2 parts égales, on en prend 1. Un quart (1/4) : coupée en 4, on en prend 1. Deux quarts font un demi.",
+    "sample": "Une pizza coupée en 4 parts égales : une part est un quart de la pizza.",
+    "worked": "Les 4 parts sont égales ; chacune représente 1/4. Deux parts, c’est 2/4, soit la moitié de la pizza.",
+    "exercises": [
+     "Colorie un demi d’un rectangle.",
+     "Colorie un quart d’un carré.",
+     "Combien de quarts dans une unité ?",
+     "Que vaut 2/4 ?",
+     "Dessine un tiers d’une bande."
+    ],
+    "test": [
+     "Combien de demis dans une unité ?",
+     "Combien de quarts dans un demi ?",
+     "Une tarte en 3 parts égales : chaque part est un … ?",
+     "Les parts doivent-elles être égales ?",
+     "Combien de quarts dans 1 unité ?"
+    ],
+    "steps": [
+     "Coupe l’unité en parts égales.",
+     "Compte le nombre de parts.",
+     "Colorie celles qu’on prend."
+    ],
+    "answers": [
+     "2",
+     "2",
+     "tiers",
+     "oui",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l07": {
+   "fr": {
+    "title": "L’addition posée",
+    "theory": "Pour poser une addition, on aligne les unités sous les unités, les dizaines sous les dizaines. On calcule de droite à gauche. Quand on dépasse 9, on écrit les unités et on met une retenue dans la colonne suivante.",
+    "sample": "On pose l’addition 247 + 135 = 382.",
+    "worked": "Unités : 7 + 5 = 12, on écrit 2, on retient 1. Dizaines : 1 + 4 + 3 = 8. Centaines : 2 + 1 = 3. Résultat : 382.",
+    "exercises": [
+     "Pose et calcule 326 + 251.",
+     "Pose et calcule 158 + 237.",
+     "Pose et calcule 409 + 86.",
+     "Pose et calcule 275 + 275.",
+     "Vérifie 382 en calculant 135 + 247."
+    ],
+    "test": [
+     "Calcule 214 + 123.",
+     "Calcule 368 + 24.",
+     "Calcule 199 + 1.",
+     "Calcule 450 + 450.",
+     "Calcule 127 + 316."
+    ],
+    "steps": [
+     "Aligne bien les chiffres.",
+     "Commence par les unités.",
+     "N’oublie pas la retenue."
+    ],
+    "answers": [
+     "337",
+     "392",
+     "200",
+     "900",
+     "443"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l08": {
+   "fr": {
+    "title": "La soustraction posée",
+    "theory": "Pour poser une soustraction, on aligne les chiffres et on calcule de droite à gauche. Si le chiffre du haut est plus petit, on casse une dizaine en 10 unités (ou une centaine en 10 dizaines).",
+    "sample": "On pose la soustraction 352 − 127 = 225.",
+    "worked": "Unités : 2 − 7 impossible, on casse une dizaine : 12 − 7 = 5. Dizaines : 4 − 2 = 2. Centaines : 3 − 1 = 2. Résultat : 225.",
+    "exercises": [
+     "Pose et calcule 478 − 235.",
+     "Pose et calcule 563 − 248.",
+     "Pose et calcule 700 − 350.",
+     "Pose et calcule 91 − 47.",
+     "Vérifie 225 + 127."
+    ],
+    "test": [
+     "Calcule 589 − 264.",
+     "Calcule 432 − 118.",
+     "Calcule 600 − 200.",
+     "Calcule 85 − 39.",
+     "Calcule 1 000 − 1."
+    ],
+    "steps": [
+     "Aligne bien les chiffres.",
+     "Commence par les unités.",
+     "Casse une dizaine si besoin.",
+     "Vérifie par une addition."
+    ],
+    "answers": [
+     "325",
+     "314",
+     "400",
+     "46",
+     "999"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l09": {
+   "fr": {
+    "title": "Le calcul mental",
+    "theory": "Pour calculer de tête, on utilise des astuces : ajouter 9, c’est ajouter 10 puis retirer 1 ; on décompose les nombres (36 + 25 = 36 + 20 + 5). On connaît les doubles et les moitiés jusqu’à 100.",
+    "sample": "47 + 9 = 47 + 10 − 1 = 56.",
+    "worked": "Ajouter 10 est facile : 57. Comme on a ajouté 1 de trop, on retire 1 : 56.",
+    "exercises": [
+     "Calcule 38 + 9.",
+     "Calcule 65 − 9.",
+     "Calcule 44 + 25.",
+     "Calcule le double de 35.",
+     "Calcule la moitié de 80."
+    ],
+    "test": [
+     "Calcule 56 + 9.",
+     "Calcule 72 − 10.",
+     "Calcule 25 + 25.",
+     "Calcule la moitié de 50.",
+     "Calcule 30 + 47."
+    ],
+    "steps": [
+     "D’abord : Choisis une astuce.",
+     "Ensuite : Calcule par étapes.",
+     "Vérifie l’ordre de grandeur."
+    ],
+    "answers": [
+     "65",
+     "62",
+     "50",
+     "25",
+     "77"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l10": {
+   "fr": {
+    "title": "Le sens de la multiplication",
+    "theory": "Multiplier, c’est additionner plusieurs fois le même nombre. 4 × 3 se lit « 4 fois 3 » et vaut 3 + 3 + 3 + 3 = 12. On peut représenter une multiplication par un quadrillage de lignes et de colonnes.",
+    "sample": "3 boîtes de 5 crayons : 3 × 5 = 15 crayons.",
+    "worked": "On a 3 fois 5 crayons : 5 + 5 + 5 = 15. On écrit 3 × 5 = 15.",
+    "exercises": [
+     "Écris 6 + 6 + 6 avec le signe ×.",
+     "Calcule 4 × 2.",
+     "Dessine 3 × 4 en quadrillage.",
+     "Combien de pattes pour 5 chiens ?",
+     "Écris une addition pour 2 × 7."
+    ],
+    "test": [
+     "Calcule 2 × 5.",
+     "Calcule 3 × 3.",
+     "Écris 4 + 4 + 4 en multiplication.",
+     "Combien de roues pour 4 voitures ?",
+     "Calcule 5 × 1."
+    ],
+    "steps": [
+     "Repère combien de fois.",
+     "Repère le nombre répété.",
+     "Additionne ou utilise la table."
+    ],
+    "answers": [
+     "10",
+     "9",
+     "3 × 4",
+     "16",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l11": {
+   "fr": {
+    "title": "Les tables de 2, 5 et 10",
+    "theory": "Les tables de 2, 5 et 10 sont les premières à apprendre. La table de 2 donne les doubles. Dans la table de 5, les résultats se terminent par 0 ou 5. Dans la table de 10, on ajoute un zéro : 7 × 10 = 70.",
+    "sample": "6 × 5 = 30 ; 8 × 10 = 80 ; 9 × 2 = 18.",
+    "worked": "6 × 5 : on compte de 5 en 5 six fois : 30. 8 × 10 : on ajoute un zéro à 8. 9 × 2 : le double de 9.",
+    "exercises": [
+     "Récite la table de 2.",
+     "Récite la table de 5.",
+     "Calcule 7 × 5.",
+     "Calcule 4 × 10.",
+     "Calcule 8 × 2."
+    ],
+    "test": [
+     "Calcule 3 × 5.",
+     "Calcule 6 × 10.",
+     "Calcule 7 × 2.",
+     "Calcule 10 × 5.",
+     "Calcule 9 × 10."
+    ],
+    "steps": [
+     "D’abord : Repère la table.",
+     "Utilise le comptage de 2 en 2, 5 en 5 ou 10 en 10.",
+     "Vérifie avec une astuce."
+    ],
+    "answers": [
+     "15",
+     "60",
+     "14",
+     "50",
+     "90"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l12": {
+   "fr": {
+    "title": "Partager et grouper",
+    "theory": "Partager équitablement, c’est donner la même quantité à chacun. On peut le faire par distribution ou en utilisant les tables : 20 billes pour 4 enfants, c’est 5 chacun car 4 × 5 = 20. Parfois il y a un reste.",
+    "sample": "17 cartes pour 3 enfants : 5 chacun, il en reste 2.",
+    "worked": "On cherche dans la table de 3 : 3 × 5 = 15, et 3 × 6 = 18 dépasse. Chacun reçoit 5 cartes et il reste 17 − 15 = 2.",
+    "exercises": [
+     "Partage 12 bonbons entre 4 enfants.",
+     "Partage 20 crayons entre 5 enfants.",
+     "Combien de paquets de 10 avec 70 images ?",
+     "Partage 13 billes entre 2 enfants.",
+     "Combien de groupes de 5 dans 35 ?"
+    ],
+    "test": [
+     "18 gâteaux pour 2 : combien chacun ?",
+     "25 images pour 5 : combien chacun ?",
+     "Combien de paquets de 2 dans 14 ?",
+     "11 billes pour 2 : quel reste ?",
+     "Combien de dizaines dans 60 ?"
+    ],
+    "steps": [
+     "Cherche dans la bonne table.",
+     "Trouve le nombre de parts.",
+     "Pour finir : Calcule le reste."
+    ],
+    "answers": [
+     "9",
+     "5",
+     "7",
+     "1",
+     "6"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l13": {
+   "fr": {
+    "title": "Problèmes additifs",
+    "theory": "Pour résoudre un problème, on lit l’énoncé, on repère la question, on fait un schéma en barres, on choisit l’opération et on rédige une phrase réponse. Le schéma montre le tout et les parties.",
+    "sample": "Un livre a 125 pages. Emma en a lu 48. Combien de pages lui reste-t-il ?",
+    "worked": "Le tout est 125, une partie est 48. On cherche l’autre partie : 125 − 48 = 77. Il lui reste 77 pages.",
+    "exercises": [
+     "Il y a 236 filles et 218 garçons. Combien d’élèves ?",
+     "Un vélo coûte 340 €. Paul a 215 €. Combien lui manque-t-il ?",
+     "Il y avait 450 places, 380 sont prises. Combien de libres ?",
+     "Dessine un schéma en barres pour 120 + 60.",
+     "Invente un problème additif."
+    ],
+    "test": [
+     "Tout 100, partie 40 : autre partie ?",
+     "Parties 150 et 50 : tout ?",
+     "Que représente le schéma ?",
+     "Que fait-on à la fin ?",
+     "Tout 300, partie 120 : autre partie ?"
+    ],
+    "steps": [
+     "D’abord : Lis la question.",
+     "Dessine le tout et les parties.",
+     "Choisis l’opération.",
+     "Écris la phrase réponse."
+    ],
+    "answers": [
+     "60",
+     "200",
+     "le tout et les parties",
+     "une phrase réponse",
+     "180"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l14": {
+   "fr": {
+    "title": "Problèmes multiplicatifs",
+    "theory": "Quand on a plusieurs fois la même quantité, on utilise la multiplication. Quand on partage une quantité en parts égales, on cherche combien de fois une quantité est contenue dans une autre.",
+    "sample": "Une boîte contient 6 œufs. Combien d’œufs dans 5 boîtes ?",
+    "worked": "On a 5 boîtes de 6 œufs, donc 5 fois 6 œufs : 5 × 6 = 30. Il y a 30 œufs en tout.",
+    "exercises": [
+     "Un paquet a 10 biscuits. Combien dans 7 paquets ?",
+     "Une table a 4 pieds. Combien de pieds pour 6 tables ?",
+     "24 élèves en équipes de 4 : combien d’équipes ?",
+     "Un cahier coûte 2 €. Combien pour 9 cahiers ?",
+     "Invente un problème avec « fois »."
+    ],
+    "test": [
+     "3 sacs de 5 pommes : combien ?",
+     "8 bancs de 2 enfants : combien ?",
+     "30 € pour 3 livres identiques : prix d’un livre ?",
+     "Combien de groupes de 10 dans 50 ?",
+     "Quelle opération pour « plusieurs fois la même quantité » ?"
+    ],
+    "steps": [
+     "Repère la quantité répétée.",
+     "Repère le nombre de fois.",
+     "Multiplie ou partage.",
+     "Écris la phrase réponse."
+    ],
+    "answers": [
+     "15",
+     "16",
+     "10 €",
+     "5",
+     "la multiplication"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l15": {
+   "fr": {
+    "title": "Problèmes à étapes",
+    "theory": "Un problème à étapes demande plusieurs calculs. On peut écrire une question intermédiaire. On vérifie à la fin que la réponse est cohérente avec l’histoire.",
+    "sample": "Lucas achète 3 cahiers à 2 € et un stylo à 4 €. Combien paie-t-il ?",
+    "worked": "Question intermédiaire : combien coûtent les cahiers ? 3 × 2 = 6 €. Puis on ajoute le stylo : 6 + 4 = 10 €. Lucas paie 10 €.",
+    "exercises": [
+     "Achète 4 crayons à 2 € et une gomme à 1 €. Total ?",
+     "Il y a 3 rangs de 8 chaises, 5 sont prises. Combien de libres ?",
+     "Marie a 50 €, achète 2 livres à 12 €. Combien lui reste-t-il ?",
+     "Écris la question intermédiaire.",
+     "Vérifie la cohérence d’une réponse."
+    ],
+    "test": [
+     "2 paquets de 5 billes plus 3 billes : total ?",
+     "Combien font 4 × 5 − 2 ?",
+     "Combien d’étapes dans l’exemple ?",
+     "Que trouve la question intermédiaire de l’exemple ?",
+     "Combien font 10 + 3 × 2 si on fait d’abord la multiplication ?"
+    ],
+    "steps": [
+     "D’abord : Lis tout l’énoncé.",
+     "Écris une question intermédiaire.",
+     "Calcule étape par étape.",
+     "Vérifie la cohérence."
+    ],
+    "answers": [
+     "13",
+     "18",
+     "2",
+     "le prix des cahiers",
+     "16"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l16": {
+   "fr": {
+    "title": "Problèmes de comparaison",
+    "theory": "Comparer deux quantités, c’est chercher combien l’une a de plus ou de moins que l’autre. On utilise la soustraction. Le schéma en barres montre deux barres de longueurs différentes et l’écart.",
+    "sample": "Ali a 85 billes, Jade en a 62. Combien Ali en a-t-il de plus ?",
+    "worked": "L’écart entre les deux barres est 85 − 62 = 23. Ali a 23 billes de plus que Jade.",
+    "exercises": [
+     "Tour A : 140 cm, tour B : 95 cm. Écart ?",
+     "Léo a 32 ans, son fils 7. Différence d’âge ?",
+     "Un pull 25 €, un pantalon 40 €. Combien de plus ?",
+     "Dessine deux barres pour 70 et 45.",
+     "Invente un problème « combien de plus »."
+    ],
+    "test": [
+     "Écart entre 90 et 60 ?",
+     "Écart entre 200 et 150 ?",
+     "Quelle opération pour comparer ?",
+     "Si A a 10 de plus que B qui a 30, combien a A ?",
+     "Écart entre 75 et 75 ?"
+    ],
+    "steps": [
+     "Dessine deux barres.",
+     "Ensuite : Repère l’écart.",
+     "Calcule avec une soustraction."
+    ],
+    "answers": [
+     "30",
+     "50",
+     "la soustraction",
+     "40",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l17": {
+   "fr": {
+    "title": "Problèmes avec la monnaie",
+    "theory": "Avec l’euro, on additionne des prix, on calcule ce qu’il faut rendre et on fait des sommes avec des billets et des pièces. Un euro vaut 100 centimes. Pour rendre la monnaie, on peut compter à partir du prix jusqu’à la somme donnée.",
+    "sample": "Un jouet coûte 13 €. Nina paie avec un billet de 20 €. On lui rend 7 €.",
+    "worked": "On compte du prix à la somme donnée : de 13 à 20, il y a 7. On peut aussi calculer 20 − 13 = 7 €.",
+    "exercises": [
+     "Un livre coûte 8 €. Tu paies avec 10 €. Combien te rend-on ?",
+     "Fais 35 € avec le moins de billets possible.",
+     "Un goûter coûte 3 € et une boisson 2 €. Total ?",
+     "Combien de centimes dans 2 € ?",
+     "Invente un problème de rendu de monnaie."
+    ],
+    "test": [
+     "Prix 6 €, payé 10 € : monnaie rendue ?",
+     "Combien de centimes dans 1 € ?",
+     "Prix 15 €, payé 20 € : monnaie rendue ?",
+     "Total de 4 € + 7 € ?",
+     "Combien de billets de 10 € dans 50 € ?"
+    ],
+    "steps": [
+     "D’abord : Repère le prix et la somme donnée.",
+     "Ensuite : Compte du prix jusqu’à la somme.",
+     "Pour finir : Vérifie par une soustraction."
+    ],
+    "answers": [
+     "4 €",
+     "100",
+     "5 €",
+     "11 €",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l18": {
+   "fr": {
+    "title": "Problèmes de partage avec reste",
+    "theory": "Quand on partage une quantité en parts égales, il peut rester des objets qu’on ne peut pas distribuer. On cherche dans la table le plus grand produit qui ne dépasse pas la quantité. Le reste est toujours plus petit que le nombre de parts.",
+    "sample": "23 bonbons pour 5 enfants : 4 chacun et il en reste 3.",
+    "worked": "Dans la table de 5 : 5 × 4 = 20 et 5 × 5 = 25 dépasse. Chacun a 4 bonbons et il reste 23 − 20 = 3.",
+    "exercises": [
+     "Partage 19 cartes entre 3 enfants.",
+     "Partage 26 billes entre 4 enfants.",
+     "Combien de boîtes de 6 avec 40 œufs ?",
+     "Le reste peut-il être 5 si on partage entre 5 ?",
+     "Invente un partage avec reste."
+    ],
+    "test": [
+     "17 pour 2 : combien chacun ?",
+     "17 pour 2 : quel reste ?",
+     "22 pour 5 : combien chacun ?",
+     "22 pour 5 : quel reste ?",
+     "30 pour 10 : quel reste ?"
+    ],
+    "steps": [
+     "D’abord : Cherche dans la bonne table.",
+     "Ensuite : Prends le produit qui ne dépasse pas.",
+     "Pour finir : Calcule le reste avec une soustraction."
+    ],
+    "answers": [
+     "8",
+     "1",
+     "4",
+     "2",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l19": {
+   "fr": {
+    "title": "Les longueurs : m, cm et km",
+    "theory": "On mesure les longueurs en centimètres (cm), en mètres (m) et en kilomètres (km). 1 m = 100 cm ; 1 km = 1 000 m. On choisit l’unité adaptée : une gomme en cm, une classe en m, une route en km.",
+    "sample": "La porte mesure 2 m, soit 200 cm.",
+    "worked": "Comme 1 m = 100 cm, 2 m = 200 cm. On utilise le mètre pour une porte car c’est une grande longueur.",
+    "exercises": [
+     "Convertis 3 m en cm.",
+     "Convertis 400 cm en m.",
+     "Quelle unité pour mesurer un stylo ?",
+     "Quelle unité pour la distance entre deux villes ?",
+     "Mesure la longueur de ta table."
+    ],
+    "test": [
+     "Combien de cm dans 1 m ?",
+     "Combien de m dans 1 km ?",
+     "Convertis 5 m en cm.",
+     "Unité pour un terrain de sport ?",
+     "Convertis 100 cm en m."
+    ],
+    "steps": [
+     "Rappelle l’égalité entre unités.",
+     "Multiplie ou divise par 100 ou 1 000.",
+     "Pour finir : Vérifie l’unité."
+    ],
+    "answers": [
+     "100",
+     "1 000",
+     "500 cm",
+     "le mètre",
+     "1 m"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l20": {
+   "fr": {
+    "title": "Masses et contenances",
+    "theory": "On mesure une masse en grammes (g) et en kilogrammes (kg) : 1 kg = 1 000 g. On mesure une contenance en litres (L). On utilise une balance pour peser.",
+    "sample": "Un paquet de sucre pèse 1 kg, soit 1 000 g.",
+    "worked": "Le kilogramme vaut 1 000 grammes. Un objet léger comme une pomme se pèse en grammes.",
+    "exercises": [
+     "Convertis 2 kg en g.",
+     "Quelle unité pour peser une plume ?",
+     "Quelle unité pour la contenance d’une bouteille ?",
+     "Range : 500 g, 2 kg, 50 g.",
+     "Combien de bouteilles de 1 L pour un seau de 10 L ?"
+    ],
+    "test": [
+     "Combien de g dans 1 kg ?",
+     "Unité pour peser une valise ?",
+     "Unité pour une bouteille d’eau ?",
+     "Convertis 3 kg en g.",
+     "Plus lourd : 900 g ou 1 kg ?"
+    ],
+    "steps": [
+     "D’abord : Repère la grandeur.",
+     "Ensuite : Choisis l’unité.",
+     "Convertis si nécessaire."
+    ],
+    "answers": [
+     "1 000",
+     "le kilogramme",
+     "le litre",
+     "3 000 g",
+     "1 kg"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l21": {
+   "fr": {
+    "title": "L’heure et les durées",
+    "theory": "On lit l’heure en heures et minutes : 1 heure = 60 minutes. La grande aiguille indique les minutes. Une durée se calcule entre une heure de début et une heure de fin.",
+    "sample": "Le film commence à 14 h et finit à 15 h 30. Il dure 1 h 30 min.",
+    "worked": "De 14 h à 15 h : 1 heure. De 15 h à 15 h 30 : 30 minutes. Durée totale : 1 h 30 min.",
+    "exercises": [
+     "Combien de minutes dans 2 heures ?",
+     "Lis l’heure : grande aiguille sur 6, petite entre 3 et 4.",
+     "Durée de 9 h à 11 h ?",
+     "Durée de 10 h 15 à 10 h 45 ?",
+     "Que fais-tu à 8 h le matin ?"
+    ],
+    "test": [
+     "Combien de minutes dans 1 heure ?",
+     "Combien de minutes dans une demi-heure ?",
+     "Durée de 13 h à 16 h ?",
+     "Durée de 8 h à 8 h 30 ?",
+     "Quelle aiguille montre les minutes ?"
+    ],
+    "steps": [
+     "Repère l’heure de début.",
+     "Avance jusqu’à l’heure pleine.",
+     "Ajoute le reste des minutes."
+    ],
+    "answers": [
+     "60",
+     "30",
+     "3 h",
+     "30 min",
+     "la grande aiguille"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l22": {
+   "fr": {
+    "title": "Carré, rectangle, triangle",
+    "theory": "Le carré a 4 côtés de même longueur et 4 angles droits. Le rectangle a 4 angles droits et ses côtés opposés de même longueur. On vérifie les angles droits avec une équerre.",
+    "sample": "Une feuille de cahier est un rectangle : ses 4 angles sont droits.",
+    "worked": "On place l’équerre dans chaque coin : les 4 angles sont droits. Les côtés opposés ont la même longueur, mais pas tous : c’est un rectangle.",
+    "exercises": [
+     "Trace un carré de 4 cm de côté.",
+     "Trace un rectangle de 6 cm sur 3 cm.",
+     "Vérifie un angle droit avec l’équerre.",
+     "Trace un triangle.",
+     "Trouve un objet carré dans la classe."
+    ],
+    "test": [
+     "Combien d’angles droits dans un rectangle ?",
+     "Un carré a-t-il 4 côtés égaux ?",
+     "Quel outil vérifie un angle droit ?",
+     "Combien de côtés a un triangle ?",
+     "Un rectangle a-t-il tous ses côtés égaux ?"
+    ],
+    "steps": [
+     "D’abord : Compte les côtés.",
+     "Vérifie les angles avec l’équerre.",
+     "Pour finir : Mesure les côtés."
+    ],
+    "answers": [
+     "4",
+     "oui",
+     "l’équerre",
+     "3",
+     "non, seulement les côtés opposés"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l23": {
+   "fr": {
+    "title": "La symétrie",
+    "theory": "Une figure est symétrique si on peut la plier en deux parties qui se superposent exactement. La ligne de pliage est l’axe de symétrie. On peut compléter une figure par symétrie sur un quadrillage.",
+    "sample": "Un papillon est symétrique : l’axe passe au milieu de son corps.",
+    "worked": "Si on plie l’image du papillon en son milieu, les deux ailes se superposent : la ligne de pli est l’axe de symétrie.",
+    "exercises": [
+     "Trace l’axe de symétrie d’un cœur.",
+     "Complète une figure par symétrie sur quadrillage.",
+     "Trouve une lettre symétrique.",
+     "Un carré a combien d’axes de symétrie ?",
+     "Découpe une figure symétrique dans une feuille pliée."
+    ],
+    "test": [
+     "Qu’est-ce qu’un axe de symétrie ?",
+     "Le visage est-il à peu près symétrique ?",
+     "La lettre A est-elle symétrique ?",
+     "Combien d’axes a un rectangle (non carré) ?",
+     "La lettre F est-elle symétrique ?"
+    ],
+    "steps": [
+     "D’abord : Imagine le pliage.",
+     "Vérifie que les deux parties se superposent.",
+     "Pour finir : Trace l’axe."
+    ],
+    "answers": [
+     "la ligne de pliage",
+     "oui",
+     "oui",
+     "2",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l24": {
+   "fr": {
+    "title": "Lire et construire des graphiques",
+    "theory": "Un tableau ou un graphique en barres présente des données. Pour le lire, on regarde le titre, les axes et la graduation. Pour le construire, on choisit une échelle et on trace une barre par catégorie.",
+    "sample": "Graphique des fruits préférés : pommes 8, bananes 5, fraises 11.",
+    "worked": "La barre la plus haute est celle des fraises (11) : c’est le fruit préféré. Les bananes ont la barre la plus basse.",
+    "exercises": [
+     "Construis un graphique des sports préférés de ta classe.",
+     "Quel fruit est le moins choisi ?",
+     "Combien d’élèves ont répondu en tout ?",
+     "Combien de fraises de plus que de pommes ?",
+     "Lis le titre d’un graphique."
+    ],
+    "test": [
+     "Fruit préféré ?",
+     "Combien ont choisi les pommes ?",
+     "Total des réponses ?",
+     "Écart entre fraises et bananes ?",
+     "Que regarde-t-on d’abord dans un graphique ?"
+    ],
+    "steps": [
+     "D’abord : Lis le titre.",
+     "Ensuite : Lis les axes.",
+     "Pour finir : Compare les barres."
+    ],
+    "answers": [
+     "les fraises",
+     "8",
+     "24",
+     "6",
+     "le titre"
+    ]
+   }
+  }
+ }
+}

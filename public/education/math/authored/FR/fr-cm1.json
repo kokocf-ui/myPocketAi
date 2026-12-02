@@ -1,0 +1,887 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM1",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 3 (arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, en vigueur en CM1 depuis la rentrée 2025) : nombres, calculs et résolution de problèmes ; grandeurs et mesures ; espace et géométrie ; organisation et gestion de données ; proportionnalité ; initiation à la pensée informatique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · CM1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Nombres entiers, fractions et décimaux",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l01",
+    "eu-year-fr-beginner-cm1-l02",
+    "eu-year-fr-beginner-cm1-l03",
+    "eu-year-fr-beginner-cm1-l04",
+    "eu-year-fr-beginner-cm1-l05",
+    "eu-year-fr-beginner-cm1-l06"
+   ]
+  },
+  {
+   "title": "Calculer",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l07",
+    "eu-year-fr-beginner-cm1-l08",
+    "eu-year-fr-beginner-cm1-l09",
+    "eu-year-fr-beginner-cm1-l10",
+    "eu-year-fr-beginner-cm1-l11",
+    "eu-year-fr-beginner-cm1-l12"
+   ]
+  },
+  {
+   "title": "Problèmes et proportionnalité",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l13",
+    "eu-year-fr-beginner-cm1-l14",
+    "eu-year-fr-beginner-cm1-l15",
+    "eu-year-fr-beginner-cm1-l16",
+    "eu-year-fr-beginner-cm1-l17",
+    "eu-year-fr-beginner-cm1-l18"
+   ]
+  },
+  {
+   "title": "Grandeurs, géométrie et pensée informatique",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l19",
+    "eu-year-fr-beginner-cm1-l20",
+    "eu-year-fr-beginner-cm1-l21",
+    "eu-year-fr-beginner-cm1-l22",
+    "eu-year-fr-beginner-cm1-l23",
+    "eu-year-fr-beginner-cm1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm1-l01": {
+   "fr": {
+    "title": "Les grands nombres",
+    "theory": "Les nombres entiers s’écrivent par classes de trois chiffres : classe des unités simples, classe des mille, classe des millions. Dans 245 830, il y a 245 milliers et 830 unités. On sépare les classes par un espace.",
+    "sample": "Le nombre 245 830 se lit deux-cent-quarante-cinq-mille-huit-cent-trente.",
+    "worked": "On lit la classe des mille (245, suivi de « mille »), puis la classe des unités (830). Le mot « mille » est invariable.",
+    "exercises": [
+     "Écris en chiffres : six-cent-mille-quatre-cents.",
+     "Décompose 507 309.",
+     "Quel est le chiffre des dizaines de mille de 482 615 ?",
+     "Range : 99 999, 100 001, 90 909.",
+     "Écris le nombre qui suit 399 999."
+    ],
+    "test": [
+     "Combien de milliers dans 25 000 ?",
+     "Écris en chiffres : un-million.",
+     "Chiffre des centaines de mille de 734 210 ?",
+     "Nombre avant 200 000 ?",
+     "Écris 300 000 + 4 000 + 20."
+    ],
+    "steps": [
+     "Sépare les classes de trois chiffres.",
+     "Lis chaque classe avec son nom.",
+     "Vérifie la place des zéros."
+    ],
+    "answers": [
+     "25",
+     "1 000 000",
+     "7",
+     "199 999",
+     "304 020"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l02": {
+   "fr": {
+    "title": "Fractions simples et fractions supérieures à 1",
+    "theory": "Une fraction a/b partage l’unité en b parts égales et en prend a. Si a est plus grand que b, la fraction dépasse 1 : 7/4 = 1 + 3/4. On peut placer les fractions sur une droite graduée.",
+    "sample": "La fraction 7/4 = 4/4 + 3/4 = 1 + 3/4.",
+    "worked": "Avec des quarts, 4 quarts font une unité. Il reste 3 quarts. Donc 7/4 se situe entre 1 et 2 sur la droite graduée.",
+    "exercises": [
+     "Écris 9/4 sous la forme d’un entier plus une fraction.",
+     "Place 5/3 sur une droite graduée.",
+     "Encadre 11/5 entre deux entiers.",
+     "Compare 3/4 et 5/4.",
+     "Écris 2 + 1/2 sous forme d’une fraction."
+    ],
+    "test": [
+     "7/4 est-il plus grand que 1 ?",
+     "Combien vaut 6/3 ?",
+     "Écris 1 + 2/5 en cinquièmes.",
+     "Entre quels entiers est 9/2 ?",
+     "Plus grand : 2/3 ou 4/3 ?"
+    ],
+    "steps": [
+     "Compte combien de fois l’unité est contenue.",
+     "Écris le reste en fraction.",
+     "Place sur la droite."
+    ],
+    "answers": [
+     "oui",
+     "2",
+     "7/5",
+     "4 et 5",
+     "4/3"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l03": {
+   "fr": {
+    "title": "Fractions décimales",
+    "theory": "Une fraction décimale a pour dénominateur 10, 100 ou 1 000. 1/10 se lit un dixième ; 1/100 un centième. 10 centièmes font 1 dixième : 10/100 = 1/10.",
+    "sample": "La fraction 35/100 = 3/10 + 5/100.",
+    "worked": "35 centièmes, ce sont 30 centièmes (3 dixièmes) et 5 centièmes. On décompose selon les dixièmes et les centièmes.",
+    "exercises": [
+     "Décompose 47/100.",
+     "Écris 6/10 en centièmes.",
+     "Écris 123/100 comme entier plus fraction.",
+     "Range : 3/10, 25/100, 4/10.",
+     "Lis 7/1 000."
+    ],
+    "test": [
+     "Combien de centièmes dans 1 dixième ?",
+     "Écris 5/10 en centièmes.",
+     "Combien de dixièmes dans 1 unité ?",
+     "Écris 100/100 comme entier.",
+     "Plus grand : 2/10 ou 15/100 ?"
+    ],
+    "steps": [
+     "Repère le dénominateur.",
+     "Décompose en dixièmes et centièmes.",
+     "Compare avec les mêmes unités."
+    ],
+    "answers": [
+     "10",
+     "50/100",
+     "10",
+     "1",
+     "2/10"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l04": {
+   "fr": {
+    "title": "Les nombres décimaux",
+    "theory": "Un nombre décimal s’écrit avec une virgule : 3,47 = 3 + 4/10 + 7/100. Le chiffre après la virgule est celui des dixièmes, puis viennent les centièmes. Ajouter des zéros à droite ne change pas la valeur : 3,5 = 3,50.",
+    "sample": "Le nombre 12,07 = 12 + 7/100.",
+    "worked": "Le 0 est le chiffre des dixièmes, le 7 celui des centièmes. Donc 12,07 vaut 12 unités et 7 centièmes.",
+    "exercises": [
+     "Écris 5 + 3/10 + 2/100 avec une virgule.",
+     "Décompose 8,64.",
+     "Chiffre des centièmes de 15,38 ?",
+     "Écris 4,5 avec deux chiffres après la virgule.",
+     "Écris en chiffres : six unités et neuf centièmes."
+    ],
+    "test": [
+     "Chiffre des dixièmes de 7,25 ?",
+     "Écris 2 + 5/10.",
+     "3,50 et 3,5 sont-ils égaux ?",
+     "Écris 9/100 avec une virgule.",
+     "Partie entière de 18,6 ?"
+    ],
+    "steps": [
+     "D’abord : Repère la virgule.",
+     "Lis la partie entière.",
+     "Lis dixièmes puis centièmes."
+    ],
+    "answers": [
+     "2",
+     "2,5",
+     "oui",
+     "0,09",
+     "18"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l05": {
+   "fr": {
+    "title": "Comparer et ranger des décimaux",
+    "theory": "Pour comparer deux décimaux, on compare d’abord les parties entières ; si elles sont égales, on compare les dixièmes, puis les centièmes. Attention : 2,8 > 2,75 car 8 dixièmes > 7 dixièmes.",
+    "sample": "Le nombre 2,8 est plus grand que 2,75.",
+    "worked": "Parties entières égales (2). Dixièmes : 8 contre 7, donc 2,8 > 2,75, même si 2,75 a plus de chiffres.",
+    "exercises": [
+     "Compare 4,6 et 4,58.",
+     "Range : 1,2 ; 1,15 ; 1,09.",
+     "Encadre 7,36 entre deux entiers.",
+     "Intercale un nombre entre 3,4 et 3,5.",
+     "Place 0,5 sur une droite de 0 à 1."
+    ],
+    "test": [
+     "Complète : 5,3 … 5,29.",
+     "Complète : 0,8 … 0,80.",
+     "Plus petit : 6,1 ou 6,09 ?",
+     "Entre quels entiers est 12,7 ?",
+     "Plus grand : 0,4 ou 0,35 ?"
+    ],
+    "steps": [
+     "Compare les parties entières.",
+     "Compare les dixièmes.",
+     "Compare les centièmes si besoin."
+    ],
+    "answers": [
+     ">",
+     "=",
+     "6,09",
+     "12 et 13",
+     "0,4"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l06": {
+   "fr": {
+    "title": "Multiples et diviseurs",
+    "theory": "Un nombre est multiple de 2 s’il se termine par 0, 2, 4, 6 ou 8 ; de 5 s’il se termine par 0 ou 5 ; de 10 s’il se termine par 0. Si 24 = 6 × 4, alors 24 est un multiple de 6 et 6 est un diviseur de 24.",
+    "sample": "Le nombre 45 est multiple de 5 mais pas de 2.",
+    "worked": "45 se termine par 5 : il est dans la table de 5 (9 × 5). Il est impair, donc pas multiple de 2.",
+    "exercises": [
+     "Écris cinq multiples de 6.",
+     "Trouve tous les diviseurs de 12.",
+     "130 est-il multiple de 10 ?",
+     "Trouve un multiple commun de 3 et 4.",
+     "Entoure les multiples de 5 : 25, 32, 40, 51."
+    ],
+    "test": [
+     "48 est-il multiple de 2 ?",
+     "35 est-il multiple de 10 ?",
+     "Cite un diviseur de 15.",
+     "Multiple de 7 compris entre 20 et 30 ?",
+     "90 est-il multiple de 5 ?"
+    ],
+    "steps": [
+     "Regarde le chiffre des unités.",
+     "Cherche dans les tables.",
+     "Écris le produit qui le prouve."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "3",
+     "21 ou 28",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l07": {
+   "fr": {
+    "title": "Addition et soustraction de décimaux",
+    "theory": "Pour poser une addition ou une soustraction de nombres décimaux, on aligne les virgules les unes sous les autres. On peut compléter par des zéros. On calcule comme avec les entiers.",
+    "sample": "On pose 12,5 + 3,75 = 16,25.",
+    "worked": "On écrit 12,50 sous 3,75 en alignant les virgules. Centièmes 0 + 5 = 5, dixièmes 5 + 7 = 12 (retenue 1), unités 2 + 3 + 1 = 6, dizaines 1. Résultat 16,25.",
+    "exercises": [
+     "Pose 7,8 + 4,35.",
+     "Pose 15 − 6,4.",
+     "Pose 9,05 + 0,96.",
+     "Pose 20,5 − 8,75.",
+     "Calcule mentalement 3,5 + 1,5."
+    ],
+    "test": [
+     "Calcule 2,5 + 2,5.",
+     "Calcule 10 − 0,5.",
+     "Calcule 4,2 + 0,8.",
+     "Calcule 6,75 − 0,75.",
+     "Calcule 1,1 + 2,2."
+    ],
+    "steps": [
+     "Aligne les virgules.",
+     "Complète par des zéros.",
+     "Calcule comme avec les entiers."
+    ],
+    "answers": [
+     "5",
+     "9,5",
+     "5",
+     "6",
+     "3,3"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l08": {
+   "fr": {
+    "title": "La multiplication posée",
+    "theory": "Pour multiplier par un nombre à deux chiffres, on multiplie d’abord par les unités, puis par les dizaines (en décalant d’un rang, ce qui revient à multiplier par 10), et on additionne les produits partiels.",
+    "sample": "On pose 47 × 23 = 1 081.",
+    "worked": "Produit par les unités : 47 × 3 = 141. Produit par les dizaines : 47 × 20 = 940. Somme des produits partiels : 141 + 940 = 1 081.",
+    "exercises": [
+     "Pose 36 × 14.",
+     "Pose 125 × 32.",
+     "Pose 208 × 45.",
+     "Calcule 50 × 30 mentalement.",
+     "Vérifie 47 × 23 par une estimation."
+    ],
+    "test": [
+     "Calcule 25 × 12.",
+     "Calcule 40 × 20.",
+     "Calcule 15 × 15.",
+     "Calcule 100 × 25.",
+     "Calcule 11 × 13."
+    ],
+    "steps": [
+     "Multiplie par les unités.",
+     "Multiplie par les dizaines en décalant.",
+     "Additionne les produits partiels."
+    ],
+    "answers": [
+     "300",
+     "800",
+     "225",
+     "2 500",
+     "143"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l09": {
+   "fr": {
+    "title": "La division posée",
+    "theory": "Diviser 157 par 4, c’est chercher combien de fois 4 est contenu dans 157. On pose la division : on obtient un quotient et un reste plus petit que le diviseur. On vérifie : 157 = 4 × 39 + 1.",
+    "sample": "La division 157 ÷ 4 donne quotient 39, reste 1.",
+    "worked": "15 dizaines ÷ 4 = 3 dizaines, reste 3 dizaines. 37 unités ÷ 4 = 9, reste 1. Quotient 39, reste 1. Vérification : 4 × 39 + 1 = 157.",
+    "exercises": [
+     "Pose 96 ÷ 4.",
+     "Pose 245 ÷ 5.",
+     "Pose 317 ÷ 6.",
+     "Vérifie ta division de 317 ÷ 6.",
+     "Partage 128 cartes entre 8 joueurs."
+    ],
+    "test": [
+     "Calcule 84 ÷ 4.",
+     "Calcule 100 ÷ 5.",
+     "Quotient de 50 ÷ 7 ?",
+     "Reste de 50 ÷ 7 ?",
+     "Calcule 72 ÷ 8."
+    ],
+    "steps": [
+     "Estime le nombre de chiffres du quotient.",
+     "Divise rang par rang.",
+     "Vérifie par la multiplication."
+    ],
+    "answers": [
+     "21",
+     "20",
+     "7",
+     "1",
+     "9"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l10": {
+   "fr": {
+    "title": "Multiplier et diviser par 10, 100, 1 000",
+    "theory": "Multiplier par 10, 100 ou 1 000 rend un nombre 10, 100 ou 1 000 fois plus grand : chaque chiffre prend une valeur 10, 100 ou 1 000 fois plus grande. Diviser un entier par 10 le rend 10 fois plus petit.",
+    "sample": "Les calculs 3,4 × 10 = 34 et 560 ÷ 10 = 56.",
+    "worked": "Dans 3,4, le 3 (unités) devient dizaines et le 4 (dixièmes) devient unités : 34. Dans 560, chaque chiffre perd un rang : 56.",
+    "exercises": [
+     "Calcule 2,5 × 10.",
+     "Calcule 0,75 × 100.",
+     "Calcule 4 300 ÷ 100.",
+     "Calcule 8 × 1 000.",
+     "Calcule 45 ÷ 10."
+    ],
+    "test": [
+     "Calcule 1,2 × 10.",
+     "Calcule 3,05 × 100.",
+     "Calcule 900 ÷ 10.",
+     "Calcule 7 × 1 000.",
+     "Calcule 6 ÷ 10."
+    ],
+    "steps": [
+     "Repère la valeur de chaque chiffre.",
+     "Change chaque valeur selon le facteur.",
+     "Écris le nouveau nombre."
+    ],
+    "answers": [
+     "12",
+     "305",
+     "90",
+     "7 000",
+     "0,6"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l11": {
+   "fr": {
+    "title": "Calcul mental et calcul en ligne",
+    "theory": "Le calcul mental utilise les propriétés des opérations : décomposer (25 × 12 = 25 × 4 × 3 = 300), changer l’ordre, compenser (99 + 46 = 100 + 45). Le calcul en ligne écrit les étapes sans poser l’opération.",
+    "sample": "Le produit 25 × 12 = 25 × 4 × 3 = 100 × 3 = 300.",
+    "worked": "On décompose 12 en 4 × 3. Comme 25 × 4 = 100, il reste à multiplier 100 par 3 : 300.",
+    "exercises": [
+     "Calcule 25 × 8.",
+     "Calcule 99 + 57.",
+     "Calcule 4 × 17 × 25.",
+     "Calcule 198 − 99.",
+     "Calcule 15 × 6."
+    ],
+    "test": [
+     "Calcule 50 × 14.",
+     "Calcule 101 + 36.",
+     "Calcule 5 × 13 × 2.",
+     "Calcule 1 000 − 999.",
+     "Calcule 12 × 5."
+    ],
+    "steps": [
+     "D’abord : Cherche une astuce.",
+     "Écris les étapes en ligne.",
+     "Vérifie par une estimation."
+    ],
+    "answers": [
+     "700",
+     "137",
+     "130",
+     "1",
+     "60"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l12": {
+   "fr": {
+    "title": "Ordre de grandeur et calculatrice",
+    "theory": "Avant de calculer, on estime un ordre de grandeur en arrondissant les nombres. Avec une calculatrice, on vérifie que le résultat affiché est proche de l’estimation, pour repérer une erreur de frappe.",
+    "sample": "Pour 412 × 19, on estime 400 × 20 = 8 000 ; la calculatrice affiche 7 828.",
+    "worked": "7 828 est proche de 8 000 : le résultat est plausible. Si l’écran affichait 78 280, l’estimation montrerait une erreur.",
+    "exercises": [
+     "Estime 298 × 31.",
+     "Estime 4 012 ÷ 8.",
+     "Calcule 298 × 31 à la calculatrice et compare.",
+     "Repère l’erreur : 51 × 49 = 24 990.",
+     "Estime 7,9 + 12,2."
+    ],
+    "test": [
+     "Ordre de grandeur de 49 × 21 ?",
+     "Ordre de grandeur de 603 − 198 ?",
+     "Ordre de grandeur de 3 980 ÷ 4 ?",
+     "Ordre de grandeur de 9,8 × 5 ?",
+     "Ordre de grandeur de 1 001 + 2 998 ?"
+    ],
+    "steps": [
+     "Arrondis les nombres.",
+     "Calcule l’estimation.",
+     "Compare avec le résultat exact."
+    ],
+    "answers": [
+     "1 000",
+     "400",
+     "1 000",
+     "50",
+     "4 000"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l13": {
+   "fr": {
+    "title": "Résoudre des problèmes en plusieurs étapes",
+    "theory": "Pour résoudre un problème complexe, on identifie les données utiles, on représente la situation (schéma en barres), on planifie les étapes, on calcule et on contrôle la cohérence de la réponse.",
+    "sample": "Un club achète 12 ballons à 15 € et 3 filets à 48 €. Dépense totale ?",
+    "worked": "Ballons : 12 × 15 = 180 €. Filets : 3 × 48 = 144 €. Total : 180 + 144 = 324 €.",
+    "exercises": [
+     "Une école de 240 élèves, 3/4 vont à la cantine. Combien ?",
+     "Un train de 8 wagons de 64 places ; 397 passagers. Places libres ?",
+     "Avec 50 €, j’achète 3 livres à 12,50 €. Combien me reste-t-il ?",
+     "Repère les données inutiles d’un énoncé.",
+     "Invente un problème à trois étapes."
+    ],
+    "test": [
+     "Prix de 4 objets à 25 € ?",
+     "Total de 100 € + 3 × 20 € ?",
+     "Reste de 50 € − 2 × 15 € ?",
+     "Que fait-on à la fin ?",
+     "Combien de places dans 5 rangées de 12 ?"
+    ],
+    "steps": [
+     "Repère les données utiles.",
+     "Ensuite : Fais un schéma.",
+     "Calcule étape par étape.",
+     "Contrôle la réponse."
+    ],
+    "answers": [
+     "100 €",
+     "160 €",
+     "20 €",
+     "on contrôle la cohérence",
+     "60"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l14": {
+   "fr": {
+    "title": "La proportionnalité",
+    "theory": "Deux grandeurs sont proportionnelles si, quand l’une est multipliée par un nombre, l’autre est multipliée par le même nombre. Par exemple, le prix est proportionnel au nombre d’objets identiques.",
+    "sample": "Si 3 croissants coûtent 3,60 €, alors 6 croissants coûtent 7,20 €.",
+    "worked": "Le nombre de croissants est multiplié par 2 (3 → 6), donc le prix aussi : 3,60 × 2 = 7,20 €.",
+    "exercises": [
+     "4 cahiers coûtent 6 €. Prix de 12 cahiers ?",
+     "5 kg de pommes coûtent 10 €. Prix de 1 kg ?",
+     "Une recette pour 4 personnes demande 200 g de farine. Pour 8 ?",
+     "L’âge et la taille sont-ils proportionnels ?",
+     "Complète un tableau de proportionnalité."
+    ],
+    "test": [
+     "2 places = 18 €. 4 places = ?",
+     "10 L = 15 €. 5 L = ?",
+     "1 paquet = 3 €. 7 paquets = ?",
+     "3 heures = 12 km. 6 heures = ?",
+     "Le prix du pain est-il proportionnel au nombre de baguettes identiques ?"
+    ],
+    "steps": [
+     "Repère les deux grandeurs.",
+     "Trouve par quoi multiplier.",
+     "Applique le même calcul à l’autre grandeur."
+    ],
+    "answers": [
+     "36 €",
+     "7,50 €",
+     "21 €",
+     "24 km",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l15": {
+   "fr": {
+    "title": "Le passage par l’unité",
+    "theory": "Pour résoudre un problème de proportionnalité, on peut calculer la valeur pour une unité, puis multiplier. Si 5 stylos coûtent 4 €, un stylo coûte 0,80 € et 7 stylos coûtent 5,60 €.",
+    "sample": "5 stylos coûtent 4 €. Combien coûtent 7 stylos ?",
+    "worked": "Prix d’un stylo : 4 ÷ 5 = 0,80 €. Prix de sept stylos : 0,80 × 7 = 5,60 €. On vérifie : 7 stylos coûtent un peu plus que 5.",
+    "exercises": [
+     "6 billets coûtent 48 €. Prix de 9 billets ?",
+     "4 m de tissu coûtent 18 €. Prix de 6 m ?",
+     "Une voiture consomme 6 L pour 100 km. Pour 250 km ?",
+     "3 kg de riz coûtent 4,50 €. Prix de 5 kg ?",
+     "Invente un problème par l’unité."
+    ],
+    "test": [
+     "4 objets = 20 €. 1 objet = ?",
+     "10 L = 20 €. 1 L = ?",
+     "1 kg = 3 €. 5 kg = ?",
+     "8 places = 40 €. 3 places = ?",
+     "2 h = 100 km. 1 h = ?"
+    ],
+    "steps": [
+     "Calcule la valeur pour une unité.",
+     "Multiplie par le nombre voulu.",
+     "Vérifie la cohérence."
+    ],
+    "answers": [
+     "5 €",
+     "2 €",
+     "15 €",
+     "15 €",
+     "50 km"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l16": {
+   "fr": {
+    "title": "Fractions d’une quantité",
+    "theory": "Prendre une fraction d’une quantité, c’est la partager puis prendre des parts. Les 3/4 de 20, c’est 20 ÷ 4 = 5, puis 5 × 3 = 15. On peut aussi utiliser une fraction comme opérateur.",
+    "sample": "Les 3/4 de 20 billes, c’est 15 billes.",
+    "worked": "Un quart de 20 : 20 ÷ 4 = 5. Trois quarts : 3 × 5 = 15 billes.",
+    "exercises": [
+     "Calcule 1/2 de 36.",
+     "Calcule 2/3 de 30.",
+     "Calcule 3/5 de 100.",
+     "Une classe de 28 élèves : 1/4 porte des lunettes. Combien ?",
+     "Calcule les 3/10 de 50 €."
+    ],
+    "test": [
+     "1/4 de 40 ?",
+     "3/4 de 40 ?",
+     "1/3 de 21 ?",
+     "2/5 de 25 ?",
+     "1/10 de 90 ?"
+    ],
+    "steps": [
+     "Divise par le dénominateur.",
+     "Multiplie par le numérateur.",
+     "Vérifie avec un dessin."
+    ],
+    "answers": [
+     "10",
+     "30",
+     "7",
+     "10",
+     "9"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l17": {
+   "fr": {
+    "title": "Pourcentages simples",
+    "theory": "Un pourcentage est une fraction de dénominateur 100 : 50 % = 50/100 = la moitié ; 25 % = un quart ; 10 % = un dixième. Ils servent pour les réductions et les proportions.",
+    "sample": "Une réduction de 10 % sur 40 € fait 4 € de réduction.",
+    "worked": "10 % signifie 10 sur 100, soit un dixième. Un dixième de 40 € est 40 ÷ 10 = 4 €.",
+    "exercises": [
+     "Calcule 50 % de 80.",
+     "Calcule 25 % de 200.",
+     "Calcule 10 % de 350.",
+     "Un jeu à 60 € soldé à 50 % : nouveau prix ?",
+     "Écris 75 % sous forme de fraction simple."
+    ],
+    "test": [
+     "50 % de 30 ?",
+     "10 % de 70 ?",
+     "25 % de 40 ?",
+     "100 % de 18 ?",
+     "50 % est-il la moitié ?"
+    ],
+    "steps": [
+     "Écris le pourcentage en fraction.",
+     "Calcule cette fraction de la quantité.",
+     "Vérifie la cohérence."
+    ],
+    "answers": [
+     "15",
+     "7",
+     "10",
+     "18",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l18": {
+   "fr": {
+    "title": "Organiser des données",
+    "theory": "Les données se lisent et se construisent dans des tableaux à double entrée, des diagrammes en barres et des graphiques. On sait trouver une valeur, comparer, calculer un total ou une différence.",
+    "sample": "Tableau : élèves de CM1 et CM2, filles et garçons. CM1 : 12 filles, 14 garçons.",
+    "worked": "On lit à l’intersection de la ligne CM1 et de la colonne filles : 12. Total CM1 : 12 + 14 = 26.",
+    "exercises": [
+     "Construis un tableau à double entrée.",
+     "Trace un diagramme en barres de tes données.",
+     "Calcule un total par ligne.",
+     "Compare deux colonnes.",
+     "Rédige trois phrases d’analyse."
+    ],
+    "test": [
+     "Nombre de filles en CM1 ?",
+     "Nombre de garçons en CM1 ?",
+     "Total CM1 ?",
+     "Écart garçons-filles en CM1 ?",
+     "Que lit-on à une intersection ?"
+    ],
+    "steps": [
+     "D’abord : Repère la ligne.",
+     "Ensuite : Repère la colonne.",
+     "Lis à l’intersection."
+    ],
+    "answers": [
+     "12",
+     "14",
+     "26",
+     "2",
+     "une valeur"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l19": {
+   "fr": {
+    "title": "Le périmètre",
+    "theory": "Le périmètre d’une figure est la longueur de son contour. Pour un polygone, on additionne les longueurs des côtés. Pour un rectangle : 2 × (longueur + largeur) ; pour un carré : 4 × côté.",
+    "sample": "Un rectangle de 8 cm sur 5 cm a un périmètre de 26 cm.",
+    "worked": "On additionne les quatre côtés : 8 + 5 + 8 + 5 = 26 cm, ou on utilise la formule 2 × (8 + 5) = 26 cm.",
+    "exercises": [
+     "Périmètre d’un carré de 7 cm de côté ?",
+     "Périmètre d’un rectangle de 12 m sur 4 m ?",
+     "Périmètre d’un triangle de côtés 3, 4, 5 cm ?",
+     "Mesure le périmètre de ton cahier.",
+     "Un carré a un périmètre de 20 cm. Son côté ?"
+    ],
+    "test": [
+     "Périmètre d’un carré de 5 cm ?",
+     "Périmètre d’un rectangle 10 × 2 cm ?",
+     "Formule du périmètre du carré ?",
+     "Unité d’un périmètre ?",
+     "Côté d’un carré de périmètre 36 cm ?"
+    ],
+    "steps": [
+     "Repère tous les côtés.",
+     "Ensuite : Mesure chaque côté.",
+     "Pour finir : Additionne."
+    ],
+    "answers": [
+     "20 cm",
+     "24 cm",
+     "4 × côté",
+     "une unité de longueur",
+     "9 cm"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l20": {
+   "fr": {
+    "title": "Comparer et mesurer des aires",
+    "theory": "L’aire d’une surface mesure son étendue. On peut comparer des aires par superposition ou en comptant des carreaux unité. Deux figures peuvent avoir la même aire et des périmètres différents.",
+    "sample": "Une figure de 12 carreaux et un rectangle de 3 × 4 carreaux ont la même aire.",
+    "worked": "On compte les carreaux : 12 dans chaque figure. Leurs aires sont égales, même si leurs formes et leurs périmètres diffèrent.",
+    "exercises": [
+     "Compte l’aire d’une figure sur quadrillage.",
+     "Dessine deux figures de même aire.",
+     "Dessine deux figures de même périmètre et d’aires différentes.",
+     "Compare l’aire de deux feuilles.",
+     "Aire d’un rectangle de 5 × 3 carreaux ?"
+    ],
+    "test": [
+     "Que mesure l’aire ?",
+     "Aire d’un carré de 4 carreaux de côté ?",
+     "Même aire implique-t-elle même périmètre ?",
+     "Aire d’un rectangle 6 × 2 carreaux ?",
+     "Avec quoi compare-t-on des aires ?"
+    ],
+    "steps": [
+     "Choisis une unité d’aire.",
+     "Ensuite : Compte les unités.",
+     "Pour finir : Compare."
+    ],
+    "answers": [
+     "l’étendue d’une surface",
+     "16 carreaux",
+     "non",
+     "12 carreaux",
+     "par superposition ou par comptage"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l21": {
+   "fr": {
+    "title": "Les durées",
+    "theory": "On calcule des durées en heures, minutes et secondes, avec 1 h = 60 min et 1 min = 60 s. On convertit aussi en jours, semaines, mois, années et siècles (1 siècle = 100 ans).",
+    "sample": "Un spectacle commence à 19 h 45 et dure 2 h 30. Il finit à 22 h 15.",
+    "worked": "On ajoute d’abord les heures : 19 h 45 + 2 h = 21 h 45. Puis les minutes : 21 h 45 + 30 min = 22 h 15.",
+    "exercises": [
+     "Convertis 3 h 20 min en minutes.",
+     "Convertis 150 s en minutes et secondes.",
+     "Durée de 8 h 35 à 12 h 10 ?",
+     "En quel siècle est l’an 1515 ?",
+     "Combien d’années dans 3 siècles ?"
+    ],
+    "test": [
+     "Combien de min dans 2 h ?",
+     "Combien de s dans 1 min ?",
+     "Durée de 10 h 30 à 11 h ?",
+     "Combien d’années dans un siècle ?",
+     "Fin d’un film de 1 h 30 commencé à 20 h ?"
+    ],
+    "steps": [
+     "D’abord : Repère les unités.",
+     "Convertis si nécessaire.",
+     "Pour finir : Calcule par étapes."
+    ],
+    "answers": [
+     "120",
+     "60",
+     "30 min",
+     "100",
+     "21 h 30"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l22": {
+   "fr": {
+    "title": "Droites parallèles et perpendiculaires",
+    "theory": "Deux droites perpendiculaires se coupent en formant un angle droit. Deux droites parallèles ne se coupent jamais : elles gardent le même écart. On utilise l’équerre et la règle pour les tracer et les vérifier.",
+    "sample": "Les bords opposés d’une feuille sont parallèles ; deux bords voisins sont perpendiculaires.",
+    "worked": "Deux bords voisins forment un angle droit, vérifié à l’équerre. Les bords opposés gardent le même écart : ils sont parallèles.",
+    "exercises": [
+     "Trace deux droites perpendiculaires.",
+     "Trace une droite parallèle à une droite donnée.",
+     "Repère des parallèles dans la classe.",
+     "Vérifie à l’équerre un angle droit.",
+     "Trace un rectangle avec ces outils."
+    ],
+    "test": [
+     "Que forment deux perpendiculaires ?",
+     "Deux parallèles se coupent-elles ?",
+     "Quel outil vérifie un angle droit ?",
+     "Les côtés opposés d’un rectangle sont-ils parallèles ?",
+     "Symbole de « perpendiculaire » ?"
+    ],
+    "steps": [
+     "D’abord : Place la règle.",
+     "Utilise l’équerre pour l’angle droit.",
+     "Vérifie l’écart pour les parallèles."
+    ],
+    "answers": [
+     "un angle droit",
+     "non",
+     "l’équerre",
+     "oui",
+     "⊥"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l23": {
+   "fr": {
+    "title": "Le cercle et les triangles",
+    "theory": "Le cercle est l’ensemble des points à la même distance du centre : c’est le rayon. Le diamètre vaut deux rayons. Un triangle peut être rectangle (un angle droit), isocèle (deux côtés égaux) ou équilatéral (trois côtés égaux).",
+    "sample": "Un cercle de rayon 3 cm a un diamètre de 6 cm.",
+    "worked": "Le diamètre traverse le cercle en passant par le centre : il vaut deux rayons, 3 + 3 = 6 cm.",
+    "exercises": [
+     "Trace un cercle de diamètre 8 cm.",
+     "Trace un triangle isocèle.",
+     "Trace un triangle équilatéral de 5 cm de côté au compas.",
+     "Trace un triangle rectangle.",
+     "Nomme les éléments d’un cercle."
+    ],
+    "test": [
+     "Diamètre d’un cercle de rayon 5 cm ?",
+     "Rayon d’un cercle de diamètre 10 cm ?",
+     "Combien de côtés égaux dans un triangle équilatéral ?",
+     "Un triangle rectangle a combien d’angles droits ?",
+     "Qu’est-ce qu’un triangle isocèle ?"
+    ],
+    "steps": [
+     "D’abord : Repère le centre.",
+     "Ensuite : Mesure le rayon.",
+     "Utilise le compas pour reporter les longueurs."
+    ],
+    "answers": [
+     "10 cm",
+     "5 cm",
+     "3",
+     "1",
+     "un triangle avec deux côtés égaux"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l24": {
+   "fr": {
+    "title": "Programmer des déplacements",
+    "theory": "La pensée informatique consiste à décrire une suite d’instructions précises : un algorithme. On programme les déplacements d’un personnage sur un quadrillage avec des instructions comme « avancer », « tourner à droite », « répéter ».",
+    "sample": "Programme : répéter 4 fois (avancer de 3, tourner à droite). Le personnage trace un carré.",
+    "worked": "À chaque répétition, il trace un côté de 3 cases et tourne d’un quart de tour. Après 4 côtés, il revient au départ : c’est un carré.",
+    "exercises": [
+     "Écris un programme pour tracer un rectangle.",
+     "Trouve l’erreur dans un programme.",
+     "Programme un trajet de A1 à C4.",
+     "Utilise une boucle « répéter ».",
+     "Prédis la figure tracée par un programme."
+    ],
+    "test": [
+     "Qu’est-ce qu’un algorithme ?",
+     "Quelle figure trace « répéter 4 fois (avancer 3, tourner à droite) » ?",
+     "À quoi sert « répéter » ?",
+     "Combien de quarts de tour pour faire un tour complet ?",
+     "Un programme doit-il être précis ?"
+    ],
+    "steps": [
+     "Décris chaque instruction.",
+     "Teste le programme pas à pas.",
+     "Corrige les erreurs."
+    ],
+    "answers": [
+     "une suite d’instructions précises",
+     "un carré",
+     "à refaire plusieurs fois des instructions",
+     "4",
+     "oui"
+    ]
+   }
+  }
+ }
+}
