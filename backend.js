@@ -6,6 +6,7 @@ import {isSourcedCommerceRequest,extractSourcedCommerceOffers,sourcedCommerceRel
 import {createVehicleRobotsChecker} from './vehicle_crawl_policy.mjs';
 import {extractVehicleListings,matchingVehicleListings,vehicleListingsReply,vehicleDiscoveryQuery,vehicleDiscoveryQueries,vehicleTavilyQuery,vehicleEmptySearchDetails,vehicleLeadScore,vehicleDetailLinks,asksManufacturingYear} from './vehicle_listing_evidence.mjs';
 import {detectAssistantLanguage,languageGateReply,detectLanguageChangeRequest} from './assistant_language_gate.mjs';
+import {classifySocialTurn,socialTurnReply} from './assistant_social_turns.mjs';
 import {planIrailNationalJourney} from './irail_national_transit.mjs';
 import {planKeylessGtfsJourney} from './keyless_gtfs_transit.mjs';
 import {KEYLESS_GTFS_SOURCES} from './keyless_transport_sources.mjs';
@@ -8491,6 +8492,19 @@ async function handleBackendRequest(request, env, runtime={}) {
     // such as "mulțumesc, dar explică..." still go through the full AI model.
     const socialNorm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[.!?…]+$/g,'').replace(/\s+/g,' ').trim();
     const simpleThanks=/^(?:multumesc(?: mult)?|mersi(?: mult)?|iti multumesc(?: mult)?|va multumesc(?: mult)?|thanks(?: a lot| so much)?|thank you(?: very much| so much)?|merci(?: beaucoup)?|danke(?: schon| sehr)?|grazie(?: mille)?|gracias(?: muchas)?|obrigad[oa]|bedankt|спасибо(?: большое)?|dziekuje(?: bardzo)?)$/u.test(socialNorm(message));
+    // 2026-12-02: courtesy-only turns in every interface language, with typos tolerated
+    // ("Ok, nultumesc"), never become research. A bare "ok" right after an assistant
+    // question is an answer to that question, so it stays with the model.
+    const lastAssistantText=String(history.filter(item=>item.role==='assistant').slice(-1)[0]?.content||'').trim();
+    const socialTurn=classifySocialTurn(message,lang);
+    const socialKind=simpleThanks?'thanks':socialTurn==='thanks'?'thanks':(socialTurn==='ack'&&!/[?？]\s*$/.test(lastAssistantText)?'ack':null);
+    if(socialKind){
+      const recent=history.filter(item=>item.role==='assistant').slice(-10).map(item=>String(item.content||''));
+      const turnIndex=history.filter(item=>item.role==='user').length;
+      return json({app:'Pocket AI',version:API_VERSION,status:'success',language:lang,
+       message_received:message,reply:socialTurnReply(socialKind,lang,recent,turnIndex),ai_generated:false,conversational_reply:true,
+       translation_status:'localized',ai_connected:Boolean(env.AI)});
+    }
     if(simpleThanks){
       const alternatives={
         ro:['Cu mare drag!','Oricând, cu plăcere!','Mă bucur că te-am ajutat.','Pentru puțin! 😊','Cu tot dragul.','Să-ți fie de folos!','Ai văzut? Ne descurcăm noi! 😄'],
@@ -8784,7 +8798,7 @@ async function handleBackendRequest(request, env, runtime={}) {
     let webSearchStatus = "not_needed";
     let webSearchDiagnostics = null;
     const normalizedResearchRequest = message.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-    const obviouslyNonResearch = /^(?:hi|hello|hey|salut|buna|bun[aă]|multumesc|merci|thanks|ok|okay|pa|bye)[!.?\s]*$/i.test(normalizedResearchRequest) || /\b(?:translate|translation|tradu|traduce|traducere|rewrite|rescrie|proofread|corecteaza gramatica|write a poem|scrie o poezie|make up a story|inventeaza o poveste)\b/i.test(normalizedResearchRequest);
+    const obviouslyNonResearch = Boolean(classifySocialTurn(message,lang)) || /^(?:hi|hello|hey|salut|buna|bun[aă]|multumesc|merci|thanks|ok|okay|pa|bye)[!.?\s]*$/i.test(normalizedResearchRequest) || /\b(?:translate|translation|tradu|traduce|traducere|rewrite|rescrie|proofread|corecteaza gramatica|write a poem|scrie o poezie|make up a story|inventeaza o poveste)\b/i.test(normalizedResearchRequest);
     const capabilityQuestion = /\b(?:what can you do for me|what can you do|what are you able to do|how can you help me|what do you do|ce poti face(?: pentru mine)?|ce poate a? face(?: pentru mine)?|cu ce ma poti ajuta|ce stii sa faci|care sunt functiile tale|ce functii ai|cum ma poti ajuta)\b/i.test(normalizedResearchRequest) || /\bce\b.{0,35}\b(?:poti|poate|pot)\b.{0,35}\b(?:face|ajuta)\b/i.test(normalizedResearchRequest);
     const factualQuestion = /[?？]/.test(message) || /\b(?:what|when|where|who|why|how|which|latest|current|today|recent|official|law|legal|tax|government|rights|rules|regulation|price|cost|statistics|study|research|news|update|ce|cand|unde|cine|de ce|cum|care|ultimele|actual|astazi|azi|recent|oficial|lege|legal|taxe|impozit|guvern|drepturi|reguli|pret|cost|statistici|studiu|noutati|actualizare)\b/i.test(normalizedResearchRequest);
     // General questions about the assistant are conversational, even when phrased as questions.
@@ -9590,7 +9604,10 @@ async function handleBackendRequest(request, env, runtime={}) {
           automatic_content_access:false},web_search_status:webSearchStatus,ai_generated:false,
         sources:[],ai_connected:Boolean(env.AI)});
     }
-    const aiUserMessage=message+(recipeInstruction?focusedCulinaryContext:webSearchContext);
+    // Retrieved evidence is clearly separated from what the user wrote: the model used to
+    // answer "I received a series of search results about…" instead of the user's message.
+    const evidenceBlock=recipeInstruction?focusedCulinaryContext:webSearchContext;
+    const aiUserMessage=message+(evidenceBlock&&!recipeInstruction?"\n\n---\nBACKGROUND FOR THE ASSISTANT ONLY (not written by the user). Use it only where it helps answer the message above; ignore anything unrelated to it. Never mention that you received search results, snippets or sources unless the user asked for sources."+evidenceBlock:evidenceBlock);
 
     // Instrucțiuni de sistem compacte: păstrează regulile esențiale fără a consuma excesiv contextul.
     const appLangName=POCKET_LANGUAGE_NAMES[lang]||'English';
@@ -9616,8 +9633,8 @@ Răspunde firesc și concis în mod implicit, dar oferă detaliile necesare sarc
     // Answer-the-actual-message guard: meta requests about Eva must stay
     // conversational; the model must never compensate with invented lessons.
     systemMessage += lang==="en"
-      ? "\n\nANSWER THE MESSAGE ACTUALLY SENT: Treat the user's latest message as the whole task. If the message is about you or your behavior — praise, criticism, mood, or a request to respond differently or to be better — reply conversationally in 1–3 sentences and, when the improvement requested is vague, ask one focused question about what to improve. Never fill such turns with an unrelated lesson, definitions, examples, or research on any subject. Do not invent or elaborate named things — podcasts, shows, books, songs, brands, apps or articles the user did not clearly name with real details; ordinary politeness phrases (like «thanks for asking») are not titles."
-      : "\n\nRĂSPUNDE MESAJULUI TRIMIS ACTUAL: Tratează ultimul mesaj al utilizatorului ca fiind întreaga sarcină. Dacă mesajul privește persoana sau comportamentul tău — laude, critici, dispoziție ori o cerere să răspunzi altfel sau să fii mai bună — răspunde conversațional în 1–3 propoziții și, când cererea de îmbunătățire e vagă, pune o singură întrebare concentrată despre ce anume să îmbunătățești. Nu umple niciodată astfel de ture cu o lecție nelegată de mesaj, definiții, exemple sau cercetări pe alte subiecte. Nu inventa și nu detalia lucruri numite — podcasturi, emisiuni, cărți, melodii, mărci, aplicații sau articole — pe care utilizatorul nu le-a numit clar cu detalii reale; formulările obișnuite de politețe (de exemplu «mulțumesc de întrebare») nu sunt titluri.";
+      ? "\n\nANSWER THE MESSAGE ACTUALLY SENT: Treat the user's latest message as the whole task. If the message is about you or your behavior — praise, criticism, mood, or a request to respond differently or to be better — reply conversationally in 1–3 sentences and, when the improvement requested is vague, ask one focused question about what to improve. Never fill such turns with an unrelated lesson, definitions, examples, or research on any subject. Do not invent or elaborate named things — podcasts, shows, books, songs, brands, apps or articles the user did not clearly name with real details; ordinary politeness phrases (like «thanks for asking») are not titles. Read typos by their intended word and context (\"nultumesc\" means \"mulțumesc\"); a typo is never the topic. Thanks, \"ok\" or other courtesy-only turns get one short natural sentence, never an explanation of the word. Answer what the user wants, not what the background material is about, and never describe the background material itself."
+      : "\n\nRĂSPUNDE MESAJULUI TRIMIS ACTUAL: Tratează ultimul mesaj al utilizatorului ca fiind întreaga sarcină. Dacă mesajul privește persoana sau comportamentul tău — laude, critici, dispoziție ori o cerere să răspunzi altfel sau să fii mai bună — răspunde conversațional în 1–3 propoziții și, când cererea de îmbunătățire e vagă, pune o singură întrebare concentrată despre ce anume să îmbunătățești. Nu umple niciodată astfel de ture cu o lecție nelegată de mesaj, definiții, exemple sau cercetări pe alte subiecte. Nu inventa și nu detalia lucruri numite — podcasturi, emisiuni, cărți, melodii, mărci, aplicații sau articole — pe care utilizatorul nu le-a numit clar cu detalii reale; formulările obișnuite de politețe (de exemplu «mulțumesc de întrebare») nu sunt titluri. Citește greșelile de tastare după cuvântul intenționat și context («nultumesc» înseamnă «mulțumesc»); o greșeală de tastare nu este niciodată subiectul. Mulțumirile, «ok» sau alte mesaje doar de politețe primesc o singură propoziție scurtă și firească, niciodată o explicație despre cuvânt. Răspunde la ce vrea utilizatorul, nu la subiectul materialului de context, și nu descrie niciodată materialul de context.";
     // A consistent fictional feminine avatar identity, without pretending
     // to be a human or letting playfulness override accuracy or instructions.
     const pocketPersona=lang==='ro'

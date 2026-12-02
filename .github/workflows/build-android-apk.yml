@@ -209,6 +209,8 @@ jobs:
           export POCKET_BUNDLE=./.bundle-check/signed-walking/index.check.mjs
           run_checked node tests_assistant_language_gate.mjs
           run_checked node tests_window_nav_20261202.mjs
+          run_checked node tests_assistant_social_turns.mjs
+          run_checked node tests_card_group_fill_20261202.mjs
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs
           run_checked node tests_assistant_vehicle_export_browser.mjs

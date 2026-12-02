@@ -16,6 +16,8 @@ Baza corectă este linia `caa7978e` (`ed35b952`, conține APK-ul 1.0.164 `78c932
 
 Ferestrele (dialog/section.answer-reader/role=dialog) care nu țin de Educație/Instrumente/Hărți-Hoteluri primesc ✕/‹ prin `window_nav_ui.mjs` (`pocket-win-back`/`pocket-win-x`); recunoașterea butoanelor e multilingvă (44 de limbi) — nu reveni la liste doar ro/en. Anunțul de nepotrivire a limbii (`assistant_language_gate.mjs`) este text fix în limba detectată, fără model și marcat `translation_status:'localized'`.
 
+Ecranele cu grupuri de carduri (≤6 în Instrumente/Sarcini, ≤8 în Educație) umplu spațiul până la dock prin `card_group_fill_ui.mjs`; paginile de lucru Organizare au cadru unic. Mesajele doar de politețe (`assistant_social_turns.mjs`) nu ajung la căutare/model; dovezile web se trimit separat de mesajul utilizatorului.
+
 Semnele ✕/‹ ale butoanelor compacte se desenează DOAR prin `nav_glyph_css.mjs` (`NAV_X_GLYPH`/`NAV_BACK_GLYPH` + `NAV_GLYPH_HOST` pe buton): mască SVG centrată absolut. Nu reveni la `content:'✕'`/`'‹'` (caracterele de font stăteau decentrate pe telefon, 2 dec. 2026). În Educație, ultimul cadru trebuie să ajungă la dock (fără `padding-bottom` de 112px).
 
 ## Etapa recentă — fabricație auto și surse europene (2026-11-30)
