@@ -1,0 +1,997 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "beginner",
+ "grade": "4",
+ "version": "0ec0cf3cb8acd9dc09d98179f2b165160d9fb7e8ec71ba688d2165d78a1997df",
+ "source": "https://deutsches-schulportal.de/content/uploads/2022/06/WeBis_D_M_P-SI_Beschluss_378KMK_23062022.pdf",
+ "sourceTitle": "KMK: Bildungsstandards im Fach Deutsch für den Primarbereich (i. d. F. vom 23.06.2022; Standards am Ende der Jahrgangsstufe 4) und Kerncurriculum Hessen Primarstufe Deutsch. Klasse 4 nach der Abfolge gängiger zugelassener Sprach- und Lesebücher: Wortarten und Zeitformen (Plusquamperfekt), Satzglieder und Satzgefüge, wörtliche Rede, Rechtschreibstrategien und Kommas, Sagen und Jugendbuch, Gedichte, Sachtexte, Berichten, Argumentieren, Präsentieren; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 4",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Lehrplan, kein offizieller Test und kein Text aus einem Schulbuch. Lies sie, wenn nötig, mit einem Erwachsenen.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Sprechen, zuhören, präsentieren",
+   "keys": [
+    "eu-year-de-beginner-4-l01",
+    "eu-year-de-beginner-4-l02"
+   ]
+  },
+  {
+   "title": "Wortarten und Zeitformen",
+   "keys": [
+    "eu-year-de-beginner-4-l03",
+    "eu-year-de-beginner-4-l04",
+    "eu-year-de-beginner-4-l05",
+    "eu-year-de-beginner-4-l06",
+    "eu-year-de-beginner-4-l07"
+   ]
+  },
+  {
+   "title": "Sätze bauen",
+   "keys": [
+    "eu-year-de-beginner-4-l08",
+    "eu-year-de-beginner-4-l09",
+    "eu-year-de-beginner-4-l10",
+    "eu-year-de-beginner-4-l11"
+   ]
+  },
+  {
+   "title": "Richtig schreiben",
+   "keys": [
+    "eu-year-de-beginner-4-l12",
+    "eu-year-de-beginner-4-l13",
+    "eu-year-de-beginner-4-l14",
+    "eu-year-de-beginner-4-l15"
+   ]
+  },
+  {
+   "title": "Lesen: Sagen, Jugendbuch, Gedichte, Sachtexte",
+   "keys": [
+    "eu-year-de-beginner-4-l16",
+    "eu-year-de-beginner-4-l17",
+    "eu-year-de-beginner-4-l18",
+    "eu-year-de-beginner-4-l19",
+    "eu-year-de-beginner-4-l20",
+    "eu-year-de-beginner-4-l21"
+   ]
+  },
+  {
+   "title": "Schreiben",
+   "keys": [
+    "eu-year-de-beginner-4-l22",
+    "eu-year-de-beginner-4-l23",
+    "eu-year-de-beginner-4-l24",
+    "eu-year-de-beginner-4-l25"
+   ]
+  },
+  {
+   "title": "Zum Schluss: Bereit für die weiterführende Schule",
+   "keys": [
+    "eu-year-de-beginner-4-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-beginner-4-l01": {
+   "de": {
+    "title": "Diskutieren und die eigene Meinung begründen",
+    "theory": "In einer Diskussion sagen wir unsere Meinung und begründen sie: „Ich finde …, weil …“. Ein Beispiel macht das Argument stärker. Wir hören die Meinung der anderen an und gehen darauf ein: „Ich verstehe dich, aber …“.",
+    "sample": "Frage: Sollen wir einen Klassenausflug in den Zoo machen? Sara: „Ich bin dafür, weil wir dort viel über Tiere lernen, zum Beispiel über Elefanten.“",
+    "worked": "Sara nennt ihre Meinung (dafür), eine Begründung (lernen über Tiere) und ein Beispiel (Elefanten). So können andere ihre Meinung nachvollziehen.",
+    "exercises": [
+     "Begründe: Sollte es mehr Sportstunden geben?",
+     "Finde ein Gegenargument zu Saras Meinung.",
+     "Beginne einen Satz mit „Ich verstehe dich, aber …“.",
+     "Sammle drei Argumente für Hausaufgaben am Wochenende und drei dagegen.",
+     "Führe mit einem Partner eine Mini-Diskussion."
+    ],
+    "test": [
+     "Wie beginnt eine begründete Meinung?",
+     "Was macht ein Argument stärker?",
+     "Was ist Saras Begründung?",
+     "Wie gehst du auf andere ein?",
+     "Was ist ein Gegenargument?"
+    ],
+    "steps": [
+     "Sage deine Meinung klar: Ich bin dafür/dagegen.",
+     "Nenne eine Begründung mit „weil“.",
+     "Ergänze ein Beispiel und höre den anderen zu.",
+     "Achtung: Eine Meinung ohne Begründung überzeugt niemanden."
+    ],
+    "answers": [
+     "Ich finde …, weil …",
+     "Ein Beispiel.",
+     "Man lernt viel über Tiere.",
+     "Ich verstehe dich, aber …",
+     "Ein Argument für die andere Seite."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l02": {
+   "de": {
+    "title": "Ein Referat halten",
+    "theory": "Ein Referat informiert die Klasse über ein Thema. Wir sammeln Informationen aus Büchern und kindgerechten Internetseiten, ordnen sie in Einleitung, Hauptteil und Schluss und gestalten ein Plakat oder Folien. Wir sprechen frei mit Karteikarten und nennen unsere Quellen.",
+    "sample": "Thema: Die Honigbiene. Gliederung: 1. Wie sieht sie aus? 2. Wie lebt ein Bienenvolk? 3. Warum sind Bienen wichtig? Quelle: Kinderlexikon.",
+    "worked": "Die Gliederung gibt dem Referat eine Reihenfolge. Ein Bild der Biene hilft beim Erklären. Am Schluss steht, warum Bienen wichtig sind (Bestäubung).",
+    "exercises": [
+     "Wähle ein Thema und schreibe drei Gliederungspunkte.",
+     "Notiere zwei Quellen.",
+     "Gestalte ein Plakat mit großer Überschrift.",
+     "Übe dein Referat mit Karteikarten.",
+     "Bereite zwei Quizfragen für die Zuhörer vor."
+    ],
+    "test": [
+     "Wozu dient ein Referat?",
+     "Welche drei Teile hat es?",
+     "Was schreibst du auf Karteikarten?",
+     "Warum nennst du Quellen?",
+     "Was hilft beim Erklären?"
+    ],
+    "steps": [
+     "Sammle Informationen aus verschiedenen Quellen.",
+     "Ordne sie in eine Gliederung.",
+     "Übe frei mit Stichwörtern und Bildern.",
+     "Achtung: Schreibe nicht ganze Seiten aus dem Internet ab – erkläre mit eigenen Worten."
+    ],
+    "answers": [
+     "Es informiert die Klasse.",
+     "Einleitung, Hauptteil, Schluss.",
+     "Stichwörter.",
+     "Damit man weiß, woher die Infos stammen.",
+     "Bilder, Plakate, Folien."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l03": {
+   "de": {
+    "title": "Wortarten im Überblick",
+    "theory": "Die wichtigsten Wortarten: Nomen (Kind), Artikel (das), Verben (laufen), Adjektive (schnell), Pronomen (er, mein), Präpositionen (auf, unter, nach), Konjunktionen (und, weil). Präpositionen zeigen Ort, Zeit oder Richtung.",
+    "sample": "Nach der Schule läuft das kleine Mädchen schnell zu seinem Freund, weil es regnet.",
+    "worked": "Nach (Präposition), Schule (Nomen), läuft (Verb), das (Artikel), klein (Adjektiv), seinem (Pronomen), weil (Konjunktion).",
+    "exercises": [
+     "Bestimme die Wortarten: Der Hund schläft unter dem Tisch.",
+     "Finde fünf Präpositionen.",
+     "Schreibe einen Satz mit einer Konjunktion.",
+     "Ordne: unter, rennen, Haus, rot, und.",
+     "Erstelle ein Wortarten-Plakat."
+    ],
+    "test": [
+     "Welche Wortart ist „unter“?",
+     "Welche Wortart ist „weil“?",
+     "Was zeigen Präpositionen?",
+     "Nenne ein Pronomen.",
+     "Bestimme: schnell."
+    ],
+    "steps": [
+     "Frage: Kann ich einen Artikel davorsetzen? → Nomen.",
+     "Frage: Was tut jemand? → Verb. Wie ist etwas? → Adjektiv.",
+     "Kleine Wörter für Ort/Zeit → Präposition; Verbinder → Konjunktion.",
+     "Achtung: Dasselbe Wort kann je nach Satz eine andere Wortart sein (das Laufen – laufen)."
+    ],
+    "answers": [
+     "Präposition.",
+     "Konjunktion.",
+     "Ort, Zeit oder Richtung.",
+     "Zum Beispiel er.",
+     "Adjektiv."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l04": {
+   "de": {
+    "title": "Alle Zeitformen: vom Präsens zum Plusquamperfekt",
+    "theory": "Es gibt sechs Zeitformen. Präsens (ich lese), Präteritum (ich las), Perfekt (ich habe gelesen), Plusquamperfekt (ich hatte gelesen), Futur I (ich werde lesen). Das Plusquamperfekt zeigt, was vor einem anderen Ereignis in der Vergangenheit geschah.",
+    "sample": "Nachdem ich die Hausaufgaben gemacht hatte, ging ich zum Training.",
+    "worked": "Erst die Hausaufgaben (Plusquamperfekt: gemacht hatte), dann das Training (Präteritum: ging). So wird die Reihenfolge klar.",
+    "exercises": [
+     "Bilde alle Zeitformen von „spielen“ mit ich.",
+     "Bilde das Plusquamperfekt: wir essen.",
+     "Verbinde: Ich putzte die Zähne. Dann ging ich ins Bett. (nachdem)",
+     "Bestimme die Zeitform: Sie wird kommen.",
+     "Erzähle drei Sätze im Präteritum."
+    ],
+    "test": [
+     "Was zeigt das Plusquamperfekt?",
+     "Bilde das Futur von „ich lese“.",
+     "Welche Zeitform: ich hatte gelesen?",
+     "Welche Zeitform: ich las?",
+     "Mit welchen Hilfsverben bildet man das Plusquamperfekt?"
+    ],
+    "steps": [
+     "Überlege die Reihenfolge der Ereignisse.",
+     "Das frühere Ereignis: Plusquamperfekt (hatte/war + Partizip).",
+     "Das spätere: Präteritum.",
+     "Achtung: Nach „nachdem“ steht oft das Plusquamperfekt."
+    ],
+    "answers": [
+     "Was vor einem anderen vergangenen Ereignis geschah.",
+     "Ich werde lesen.",
+     "Plusquamperfekt.",
+     "Präteritum.",
+     "hatte oder war."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l05": {
+   "de": {
+    "title": "Starke und schwache Verben",
+    "theory": "Schwache Verben bilden das Präteritum mit -te: spielen – spielte – gespielt. Starke Verben ändern ihren Selbstlaut: singen – sang – gesungen, fliegen – flog – geflogen. Die Stammformen starker Verben lernen wir in einer Liste.",
+    "sample": "Gestern schwamm ich im See. Mein Bruder spielte am Ufer.",
+    "worked": "schwimmen – schwamm – geschwommen (stark, i → a → o). spielen – spielte – gespielt (schwach, -te).",
+    "exercises": [
+     "Bilde die Stammformen: trinken.",
+     "Bilde die Stammformen: lachen.",
+     "Stark oder schwach: rufen?",
+     "Setze ins Präteritum: Wir bleiben zu Hause.",
+     "Lege eine Liste mit zehn starken Verben an."
+    ],
+    "test": [
+     "Woran erkennst du ein schwaches Verb?",
+     "Stammformen von „singen“?",
+     "Ist „fliegen“ stark oder schwach?",
+     "Präteritum von „lachen“?",
+     "Was sind Stammformen?"
+    ],
+    "steps": [
+     "Bilde das Präteritum.",
+     "Hörst du -te, ist das Verb schwach.",
+     "Ändert sich der Selbstlaut, ist es stark.",
+     "Achtung: „bringen – brachte“ ist ein Mischverb, das musst du dir merken."
+    ],
+    "answers": [
+     "Am -te im Präteritum.",
+     "singen, sang, gesungen.",
+     "Stark.",
+     "lachte.",
+     "Grundform, Präteritum, Partizip."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l06": {
+   "de": {
+    "title": "Wortbildung: Zusammensetzung und Ableitung",
+    "theory": "Neue Wörter entstehen durch Zusammensetzung (Haus + Tür = Haustür; schnell + Zug = Schnellzug) oder durch Ableitung mit Vor- und Nachsilben (un-freundlich, Freund-schaft). Das Grundwort steht hinten und bestimmt Wortart und Artikel, das Bestimmungswort davor genauer.",
+    "sample": "Der Schnellzug fährt durch die Landschaft. Die Freundschaft der Kinder ist unzerbrechlich.",
+    "worked": "Schnellzug: Bestimmungswort schnell + Grundwort Zug (der). Landschaft: Land + -schaft. unzerbrechlich: un- + zer- + brech + -lich.",
+    "exercises": [
+     "Zerlege: Fußballschuh.",
+     "Bilde Nomen mit -schaft: Mann.",
+     "Bilde Gegenteile mit un-: ehrlich.",
+     "Finde das Grundwort: Regenschirm.",
+     "Bilde drei Zusammensetzungen mit „Schul-“."
+    ],
+    "test": [
+     "Was ist eine Zusammensetzung?",
+     "Was ist eine Ableitung?",
+     "Welches Wort bestimmt den Artikel?",
+     "Grundwort von „Schnellzug“?",
+     "Bilde das Gegenteil: freundlich."
+    ],
+    "steps": [
+     "Zerlege das Wort in seine Teile.",
+     "Finde das Grundwort am Ende.",
+     "Bestimme davon Wortart und Artikel.",
+     "Achtung: Zusammengesetzte Nomen schreibt man zusammen, nicht getrennt."
+    ],
+    "answers": [
+     "Zwei Wörter werden zu einem.",
+     "Ein Wort mit Vor- oder Nachsilbe.",
+     "Das Grundwort.",
+     "Zug.",
+     "unfreundlich."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l07": {
+   "de": {
+    "title": "Präpositionen und Fälle",
+    "theory": "Nach Präpositionen steht ein bestimmter Fall. Mit dem Dativ: aus, bei, mit, nach, seit, von, zu. Mit dem Akkusativ: durch, für, gegen, ohne, um. Bei in, an, auf, unter: Wo? → Dativ, Wohin? → Akkusativ.",
+    "sample": "Ich gehe mit dem Hund in den Park. Im Park sitze ich auf der Bank.",
+    "worked": "mit → Dativ (dem Hund). Wohin gehe ich? in den Park (Akkusativ). Wo sitze ich? auf der Bank (Dativ).",
+    "exercises": [
+     "Setze ein: Ich fahre mit ___ Bus.",
+     "Setze ein: Das Geschenk ist für ___ Lehrerin.",
+     "Wo oder wohin? Ich lege das Buch auf ___ Tisch.",
+     "Wo oder wohin? Das Buch liegt auf ___ Tisch.",
+     "Schreibe drei Sätze mit „ohne“."
+    ],
+    "test": [
+     "Welcher Fall folgt nach „mit“?",
+     "Welcher Fall folgt nach „für“?",
+     "Wohin? → welcher Fall?",
+     "Wo? → welcher Fall?",
+     "Setze ein: Er kommt aus ___ Schule."
+    ],
+    "steps": [
+     "Suche die Präposition.",
+     "Prüfe, welchen Fall sie verlangt (Liste).",
+     "Bei in/an/auf: frage Wo? oder Wohin?",
+     "Achtung: Wohin? = Bewegung → Akkusativ; Wo? = Ort → Dativ."
+    ],
+    "answers": [
+     "Dativ.",
+     "Akkusativ.",
+     "Akkusativ.",
+     "Dativ.",
+     "der."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l08": {
+   "de": {
+    "title": "Satzglieder bestimmen",
+    "theory": "Satzglieder sind Teile eines Satzes, die man umstellen kann. Wir bestimmen: Prädikat (Was tut?), Subjekt (Wer?), Akkusativobjekt (Wen oder was?), Dativobjekt (Wem?) und adverbiale Bestimmungen der Zeit (Wann?), des Ortes (Wo?), der Art (Wie?) und des Grundes (Warum?).",
+    "sample": "Am Abend erzählt der Opa den Kindern im Wohnzimmer spannend eine Geschichte.",
+    "worked": "Prädikat: erzählt. Subjekt: der Opa. Dativobjekt: den Kindern. Akkusativobjekt: eine Geschichte. Zeit: am Abend. Ort: im Wohnzimmer. Art: spannend.",
+    "exercises": [
+     "Bestimme alle Satzglieder: Morgen bringt die Postbotin uns ein Paket.",
+     "Finde die Ortsangabe: Wir spielen im Garten.",
+     "Frage nach „wegen des Regens“.",
+     "Erweitere: Lena malt (wen? wann? wo?).",
+     "Stelle den Beispielsatz zweimal um."
+    ],
+    "test": [
+     "Wie erkennst du ein Satzglied?",
+     "Mit welcher Frage findest du die Zeitangabe?",
+     "Bestimme: den Kindern.",
+     "Bestimme: spannend.",
+     "Bestimme: am Abend."
+    ],
+    "steps": [
+     "Stelle den Satz um: Was zusammen bleibt, ist ein Satzglied.",
+     "Finde zuerst Prädikat und Subjekt.",
+     "Frage weiter nach Objekten und Angaben.",
+     "Achtung: Das Prädikat kann zweiteilig sein (hat … erzählt)."
+    ],
+    "answers": [
+     "Es lässt sich umstellen.",
+     "Wann?",
+     "Dativobjekt.",
+     "Adverbiale Bestimmung der Art.",
+     "Adverbiale Bestimmung der Zeit."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l09": {
+   "de": {
+    "title": "Hauptsatz und Nebensatz",
+    "theory": "Ein Hauptsatz kann allein stehen, das Verb steht an zweiter Stelle. Ein Nebensatz kann nicht allein stehen; er beginnt oft mit weil, dass, wenn, als, ob, obwohl, und das Verb steht am Ende. Hauptsatz und Nebensatz werden durch ein Komma getrennt.",
+    "sample": "Wenn die Sonne scheint, gehen wir schwimmen. Ich weiß nicht, ob Tim kommt.",
+    "worked": "Wenn die Sonne scheint (Nebensatz, Verb am Ende), gehen wir schwimmen (Hauptsatz). Dazwischen steht ein Komma.",
+    "exercises": [
+     "Unterstreiche den Nebensatz: Ich freue mich, dass du da bist.",
+     "Setze das Komma: Obwohl es kalt ist trage ich kurze Hosen.",
+     "Bilde einen Satz mit „als“.",
+     "Bilde einen Satz mit „ob“.",
+     "Stelle um: Wir gehen schwimmen, wenn die Sonne scheint."
+    ],
+    "test": [
+     "Wo steht das Verb im Nebensatz?",
+     "Kann ein Nebensatz allein stehen?",
+     "Was trennt Haupt- und Nebensatz?",
+     "Nenne drei Konjunktionen für Nebensätze.",
+     "Finde den Hauptsatz: Als es dunkel wurde, gingen wir heim."
+    ],
+    "steps": [
+     "Suche die Konjunktion (weil, dass, wenn …).",
+     "Von dort bis zum Verb am Ende geht der Nebensatz.",
+     "Setze ein Komma zwischen Haupt- und Nebensatz.",
+     "Achtung: Auch wenn der Nebensatz vorne steht, braucht es ein Komma."
+    ],
+    "answers": [
+     "Am Ende.",
+     "Nein.",
+     "Ein Komma.",
+     "weil, dass, wenn.",
+     "gingen wir heim."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l10": {
+   "de": {
+    "title": "Kommas bei Aufzählungen und Anreden",
+    "theory": "Bei Aufzählungen trennen wir die Teile durch Kommas. Vor dem letzten „und“ oder „oder“ steht kein Komma. Auch Anreden und Ausrufe werden mit Komma abgetrennt: „Tom, komm her!“",
+    "sample": "Im Korb liegen Äpfel, Birnen, Bananen und Trauben. Mama, darf ich mitkommen?",
+    "worked": "Zwischen Äpfel, Birnen, Bananen stehen Kommas, vor „und Trauben“ nicht. „Mama“ ist eine Anrede und wird durch ein Komma abgetrennt.",
+    "exercises": [
+     "Setze die Kommas: Ich mag Eis Kuchen und Kekse.",
+     "Setze das Komma: Oma kommst du mit?",
+     "Schreibe eine Aufzählung deiner Lieblingsfarben.",
+     "Setze die Kommas: Wir spielen singen tanzen oder lesen.",
+     "Schreibe einen Satz mit einer Anrede."
+    ],
+    "test": [
+     "Wann setzt du bei Aufzählungen ein Komma?",
+     "Steht vor „und“ ein Komma?",
+     "Wie trennst du eine Anrede ab?",
+     "Setze ein: Tom_ komm her!",
+     "Wie viele Kommas: Hund Katze und Maus?"
+    ],
+    "steps": [
+     "Suche die aufgezählten Teile.",
+     "Setze zwischen ihnen ein Komma.",
+     "Vor „und“ oder „oder“ lässt du es weg.",
+     "Achtung: Auch eine Anrede am Satzende wird abgetrennt: „Komm her, Tom!“"
+    ],
+    "answers": [
+     "Zwischen den Teilen.",
+     "Nein.",
+     "Mit einem Komma.",
+     ",",
+     "Eins."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l11": {
+   "de": {
+    "title": "Wörtliche Rede mit vorangestelltem und nachgestelltem Begleitsatz",
+    "theory": "Der Begleitsatz kann vor oder nach der wörtlichen Rede stehen. Vorne: Lea sagt: „Ich komme.“ Hinten: „Ich komme“, sagt Lea. Bei Fragen und Ausrufen bleibt das Zeichen in der Rede: „Kommst du?“, fragt Lea.",
+    "sample": "Der Lehrer sagt: „Packt eure Hefte aus.“ / „Wir sind fertig“, ruft Ben. / „Dürfen wir raus?“, fragt Mia.",
+    "worked": "Begleitsatz vorne: Doppelpunkt vor der Rede. Begleitsatz hinten: Komma nach dem schließenden Anführungszeichen; der Punkt der Rede fällt weg, Frage- und Ausrufezeichen bleiben.",
+    "exercises": [
+     "Stelle um: Oma sagt: „Das Essen ist fertig.“",
+     "Setze die Zeichen: Hilfe ruft der Junge",
+     "Setze die Zeichen: Wann fährt der Bus fragt Lisa",
+     "Schreibe drei Sätze mit nachgestelltem Begleitsatz.",
+     "Ersetze „sagt“ durch genauere Verben."
+    ],
+    "test": [
+     "Was steht nach einem vorangestellten Begleitsatz?",
+     "Was steht vor einem nachgestellten Begleitsatz?",
+     "Fällt das Fragezeichen weg?",
+     "Fällt der Punkt der Rede weg, wenn der Begleitsatz folgt?",
+     "Setze ein: „Ich bin müde“_ sagt Ben."
+    ],
+    "steps": [
+     "Finde den Begleitsatz.",
+     "Vorne: Doppelpunkt. Hinten: Komma nach dem Anführungszeichen.",
+     "Frage- und Ausrufezeichen bleiben in der Rede.",
+     "Achtung: Kein Punkt vor dem schließenden Anführungszeichen, wenn der Begleitsatz folgt."
+    ],
+    "answers": [
+     "Ein Doppelpunkt.",
+     "Ein Komma.",
+     "Nein.",
+     "Ja.",
+     ","
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l12": {
+   "de": {
+    "title": "Rechtschreibstrategien anwenden",
+    "theory": "Vier Strategien helfen: Mitsprechen (in Silben sprechen), Verlängern (Hund – Hunde), Ableiten (Bäume – Baum) und Merken (Wörter mit V, Dehnungs-h, ß). Bei jedem Fehler fragst du: Welche Strategie hilft hier?",
+    "sample": "Der Wald ist grün. Die Räder quietschen. Der Vogel singt.",
+    "worked": "Wald → Wälder (verlängern: d). Räder → Rad (ableiten: ä). Vogel mit V (merken).",
+    "exercises": [
+     "Welche Strategie hilft bei „Berg“?",
+     "Welche Strategie hilft bei „Gläser“?",
+     "Finde drei Merkwörter mit V.",
+     "Sprich in Silben: Schokolade.",
+     "Sortiere Fehlerwörter nach Strategien."
+    ],
+    "test": [
+     "Nenne die vier Strategien.",
+     "Welche Strategie bei „Hund“?",
+     "Welche Strategie bei „Bäume“?",
+     "Ist „Vogel“ ein Merkwort?",
+     "Was machst du beim Mitsprechen?"
+    ],
+    "steps": [
+     "Sprich das Wort deutlich in Silben.",
+     "Prüfe die schwierige Stelle mit Verlängern oder Ableiten.",
+     "Hilft nichts, ist es ein Merkwort: nachschlagen und üben.",
+     "Achtung: Prüfe Wortenden immer durch Verlängern."
+    ],
+    "answers": [
+     "Mitsprechen, Verlängern, Ableiten, Merken.",
+     "Verlängern.",
+     "Ableiten.",
+     "Ja.",
+     "In Silben sprechen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l13": {
+   "de": {
+    "title": "Nominalisierung: aus Verben und Adjektiven werden Nomen",
+    "theory": "Verben und Adjektive werden zu Nomen, wenn ein Signalwort davorsteht: ein Artikel (das Lesen), eine Präposition mit Artikel (beim Spielen, zum Schwimmen) oder Wörter wie etwas, viel, nichts, alles (etwas Schönes). Dann schreiben wir sie groß.",
+    "sample": "Beim Basteln wünsche ich mir etwas Buntes. Das Lachen der Kinder ist laut.",
+    "worked": "beim → Basteln groß. etwas → Buntes groß. das → Lachen groß. Ohne Signalwort bleiben sie klein: Wir basteln. Das Bild ist bunt.",
+    "exercises": [
+     "Groß oder klein: Das (S/s)chwimmen macht Spaß.",
+     "Groß oder klein: Wir (S/s)chwimmen heute.",
+     "Finde das Signalwort: Ich wünsche dir alles Gute.",
+     "Schreibe drei Sätze mit „beim“.",
+     "Verbessere: Zum lesen brauche ich Ruhe."
+    ],
+    "test": [
+     "Was ist ein Signalwort?",
+     "Nenne drei Signalwörter.",
+     "Groß oder klein: etwas (n/N)eues?",
+     "Schreibt man „lesen“ in „zum Lesen“ groß?",
+     "Warum ist „basteln“ in „Wir basteln“ klein?"
+    ],
+    "steps": [
+     "Suche vor dem Wort ein Signalwort (das, beim, zum, etwas, viel).",
+     "Findest du eins, wird das Wort zum Nomen.",
+     "Schreibe es dann groß.",
+     "Achtung: Manchmal steht ein Adjektiv zwischen Signalwort und Nomen: das laute Lachen."
+    ],
+    "answers": [
+     "Ein Wort, das ein Nomen ankündigt.",
+     "das, beim, etwas.",
+     "Groß: etwas Neues.",
+     "Ja.",
+     "Es ist ein Verb ohne Signalwort."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l14": {
+   "de": {
+    "title": "das oder dass",
+    "theory": "„das“ ist ein Artikel (das Buch) oder ein Pronomen (Das ist schön; das Buch, das ich lese). „dass“ ist eine Konjunktion und leitet einen Nebensatz ein: Ich hoffe, dass du kommst. Probe: Kann man „dieses“, „jenes“ oder „welches“ einsetzen, schreibt man „das“.",
+    "sample": "Das Buch, das ich lese, ist spannend. Ich hoffe, dass es ein gutes Ende hat.",
+    "worked": "Das Buch → dieses Buch (Artikel). das ich lese → welches ich lese (Pronomen). dass es ein gutes Ende hat: hier passt weder dieses noch welches → dass.",
+    "exercises": [
+     "das oder dass: Ich glaube, ___ es regnet.",
+     "das oder dass: ___ Fahrrad ist neu.",
+     "das oder dass: Das ist das Haus, ___ ich meine.",
+     "Mache die Ersatzprobe für drei Sätze.",
+     "Schreibe zwei Sätze mit „dass“."
+    ],
+    "test": [
+     "Was ist „dass“ für eine Wortart?",
+     "Welche Probe hilft?",
+     "Ergänze: Ich weiß, ___ du recht hast.",
+     "Ergänze: ___ Spiel beginnt.",
+     "Steht vor „dass“ ein Komma?"
+    ],
+    "steps": [
+     "Setze „dieses“, „jenes“ oder „welches“ ein.",
+     "Passt es, schreibe „das“.",
+     "Passt es nicht, schreibe „dass“.",
+     "Achtung: Nach Verben wie hoffen, glauben, wissen folgt oft „dass“."
+    ],
+    "answers": [
+     "Eine Konjunktion.",
+     "Die Ersatzprobe mit dieses/welches.",
+     "dass.",
+     "Das.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l15": {
+   "de": {
+    "title": "Fremdwörter und schwierige Wörter",
+    "theory": "Fremdwörter kommen aus anderen Sprachen und werden oft anders geschrieben, als man sie spricht: Computer, Pizza, Theater, Rhythmus. Sie sind Merkwörter. Das Wörterbuch hilft, die Schreibung und Bedeutung zu finden.",
+    "sample": "Im Theater sahen wir ein Stück über einen Detektiv. Danach aßen wir Pizza.",
+    "worked": "Theater (th), Detektiv (v klingt wie f), Pizza (zz klingt wie ts): Diese Schreibungen kommen aus anderen Sprachen und müssen gemerkt werden.",
+    "exercises": [
+     "Schlage nach: Wie schreibt man „Kompjuter“ richtig?",
+     "Finde drei Fremdwörter aus dem Essen.",
+     "Woher kommt das Wort „Pizza“?",
+     "Schreibe fünf Fremdwörter auf Karteikarten.",
+     "Erkläre die Bedeutung von „Detektiv“."
+    ],
+    "test": [
+     "Was sind Fremdwörter?",
+     "Wie lernst du sie?",
+     "Schreibe „Computer“ richtig.",
+     "Was hilft bei der Schreibung?",
+     "Nenne ein Fremdwort mit th."
+    ],
+    "steps": [
+     "Sprich das Wort und überlege, ob es fremd klingt.",
+     "Schlage es im Wörterbuch nach.",
+     "Übe es mit einer Karteikarte.",
+     "Achtung: Fremdwörter schreibt man nicht, wie man sie hört."
+    ],
+    "answers": [
+     "Wörter aus anderen Sprachen.",
+     "Als Merkwörter mit Karteikarten.",
+     "Computer.",
+     "Das Wörterbuch.",
+     "Theater."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l16": {
+   "de": {
+    "title": "Sagen: Wahrheit und Erfindung",
+    "theory": "Sagen wurden früher mündlich erzählt. Anders als Märchen spielen sie an echten Orten (ein Berg, eine Stadt) und oft mit echten Personen. Dazu kommen erfundene, übernatürliche Teile: Riesen, Drachen, Zwerge. Sagen wollen oft etwas erklären.",
+    "sample": "Eine Sage erzählt, dass ein Riese den großen Felsen am Fluss geworfen hat, weil er sich über die Menschen im Dorf ärgerte.",
+    "worked": "Echter Ort: der Felsen am Fluss. Übernatürlich: der Riese. Die Sage erklärt, warum dort ein großer Felsen liegt.",
+    "exercises": [
+     "Nenne eine Sage aus deiner Gegend.",
+     "Was ist wahr, was erfunden im Beispiel?",
+     "Vergleiche Sage und Märchen.",
+     "Was soll die Sage erklären?",
+     "Erfinde eine kurze Sage über einen Ort in deiner Nähe."
+    ],
+    "test": [
+     "Wie wurden Sagen früher weitergegeben?",
+     "Wo spielen Sagen?",
+     "Was ist übernatürlich im Beispiel?",
+     "Was erklärt die Sage?",
+     "Wodurch unterscheiden sich Sagen von Märchen?"
+    ],
+    "steps": [
+     "Suche den echten Ort oder die echte Person.",
+     "Suche das Übernatürliche.",
+     "Überlege, was die Sage erklärt.",
+     "Achtung: Märchen beginnen oft mit „Es war einmal“ und spielen nirgendwo Bestimmtem – Sagen schon."
+    ],
+    "answers": [
+     "Mündlich.",
+     "An echten Orten.",
+     "Der Riese.",
+     "Warum der Felsen dort liegt.",
+     "Sagen haben echte Orte und Personen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l17": {
+   "de": {
+    "title": "Ein Kinder- und Jugendbuch lesen",
+    "theory": "Bei einem längeren Buch lesen wir Kapitel für Kapitel. Ein Lesetagebuch hilft: Wir notieren, was passiert, wie sich die Hauptfigur fühlt und was wir vermuten. Am Ende beurteilen wir das Buch mit Begründung.",
+    "sample": "Lesetagebuch, Kapitel 3: Finn findet eine geheime Karte im Dachboden. Er ist aufgeregt, aber auch ängstlich. Ich vermute, dass die Karte zu einem Schatz führt.",
+    "worked": "Der Eintrag enthält die Handlung (Karte gefunden), die Gefühle der Figur (aufgeregt, ängstlich) und eine Vermutung. So behalten wir den Überblick über das ganze Buch.",
+    "exercises": [
+     "Schreibe einen Lesetagebuch-Eintrag zu einem Kapitel.",
+     "Beschreibe die Gefühle der Hauptfigur.",
+     "Notiere eine Vermutung, wie es weitergeht.",
+     "Gestalte ein neues Titelbild.",
+     "Schreibe einen Brief an die Hauptfigur."
+    ],
+    "test": [
+     "Was ist ein Lesetagebuch?",
+     "Was notierst du darin?",
+     "Was findet Finn?",
+     "Wie fühlt sich Finn?",
+     "Was gehört zu einer Buchbewertung?"
+    ],
+    "steps": [
+     "Lies ein Kapitel aufmerksam.",
+     "Notiere Handlung, Gefühle und eine Vermutung.",
+     "Vergleiche am Ende deine Vermutungen mit dem Buch.",
+     "Achtung: Schreibe in eigenen Worten, nicht Sätze aus dem Buch ab."
+    ],
+    "answers": [
+     "Ein Heft mit Notizen zu einem Buch.",
+     "Handlung, Gefühle, Vermutungen.",
+     "Eine geheime Karte.",
+     "Aufgeregt und ängstlich.",
+     "Die eigene Meinung mit Begründung."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l18": {
+   "de": {
+    "title": "Gedichte untersuchen: Sprachbilder",
+    "theory": "Dichter benutzen Sprachbilder. Beim Vergleich steht „wie“: Der Schnee ist weiß wie Watte. Bei der Personifikation handeln Dinge wie Menschen: Der Wind singt. Sprachbilder machen Gedichte anschaulich.",
+    "sample": "Der Mond schaut müde durch das Fenster, / die Sterne funkeln wie Diamanten.",
+    "worked": "„Der Mond schaut müde“: Der Mond handelt wie ein Mensch (Personifikation). „funkeln wie Diamanten“: ein Vergleich mit „wie“.",
+    "exercises": [
+     "Finde einen Vergleich in einem Gedicht.",
+     "Erfinde eine Personifikation für den Regen.",
+     "Vervollständige: Die Wolken sind weich wie …",
+     "Male ein Sprachbild.",
+     "Schreibe ein Gedicht mit zwei Sprachbildern."
+    ],
+    "test": [
+     "Was ist ein Vergleich?",
+     "Was ist eine Personifikation?",
+     "Welches Sprachbild: Der Wind singt?",
+     "Welches Wort zeigt einen Vergleich?",
+     "Wozu dienen Sprachbilder?"
+    ],
+    "steps": [
+     "Suche Wörter wie „wie“ oder „als ob“ → Vergleich.",
+     "Suche Dinge, die wie Menschen handeln → Personifikation.",
+     "Überlege, welches Bild im Kopf entsteht.",
+     "Achtung: Sprachbilder sind nicht wörtlich gemeint."
+    ],
+    "answers": [
+     "Ein Bild mit „wie“.",
+     "Dinge handeln wie Menschen.",
+     "Personifikation.",
+     "wie.",
+     "Sie machen Gedichte anschaulich."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l19": {
+   "de": {
+    "title": "Szenisches Spiel: eine Geschichte als Theater",
+    "theory": "Eine Geschichte kann man als kleines Theaterstück spielen. Dafür schreiben wir eine Szene: Rollen (Figuren), Regieanweisungen in Klammern (wie jemand spricht oder sich bewegt) und die Sätze der Figuren ohne Anführungszeichen. Beim Spielen zeigen Stimme, Mimik und Gestik die Gefühle.",
+    "sample": "Fuchs (schmeichelnd): Liebe Krähe, du singst sicher wunderschön! / Krähe (stolz, öffnet den Schnabel): Krah! / (Der Käse fällt herunter.)",
+    "worked": "Die Namen vor dem Doppelpunkt zeigen, wer spricht. In Klammern steht, wie gesprochen und gespielt wird. So wird aus der Fabel eine spielbare Szene.",
+    "exercises": [
+     "Schreibe eine Szene zu einer Fabel.",
+     "Füge drei Regieanweisungen ein.",
+     "Sprich einen Satz fröhlich, traurig und wütend.",
+     "Spiele die Szene mit einem Partner.",
+     "Gib der Gruppe ein Feedback zur Stimme."
+    ],
+    "test": [
+     "Was steht in Klammern?",
+     "Wie zeigst du, wer spricht?",
+     "Brauchen die Sätze Anführungszeichen?",
+     "Womit zeigt man Gefühle beim Spielen?",
+     "Welche Figur ist schmeichelnd?"
+    ],
+    "steps": [
+     "Wähle eine kurze Geschichte und ihre Figuren.",
+     "Schreibe vor jede Rede den Namen und einen Doppelpunkt.",
+     "Ergänze Regieanweisungen in Klammern und probe.",
+     "Achtung: Sprich laut und zum Publikum, nicht zur Wand."
+    ],
+    "answers": [
+     "Regieanweisungen.",
+     "Mit dem Namen und einem Doppelpunkt.",
+     "Nein.",
+     "Mit Stimme, Mimik und Gestik.",
+     "Der Fuchs."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l20": {
+   "de": {
+    "title": "Eigene Gedichte schreiben: Elfchen und Rondell",
+    "theory": "Gedichte kann man nach festen Bauplänen schreiben. Ein Elfchen hat elf Wörter in fünf Zeilen (1, 2, 3, 4, 1 Wort). Ein Rondell hat acht Zeilen; die erste Zeile kehrt in Zeile 4 und 7 wieder, Zeile 2 in Zeile 8.",
+    "sample": "Herbst / bunte Blätter / sie tanzen leise / ich sammle sie alle / Zauber",
+    "worked": "Zeile 1: ein Wort (Herbst). Zeile 2: zwei Wörter. Zeile 3: drei. Zeile 4: vier. Zeile 5: ein Schlusswort (Zauber). Zusammen elf Wörter.",
+    "exercises": [
+     "Schreibe ein Elfchen über den Sommer.",
+     "Zähle die Wörter in deinem Elfchen.",
+     "Schreibe ein Rondell über deine Schule.",
+     "Trage dein Gedicht vor.",
+     "Gestalte ein Gedicht-Plakat."
+    ],
+    "test": [
+     "Wie viele Wörter hat ein Elfchen?",
+     "Wie viele Zeilen hat ein Elfchen?",
+     "Wie viele Wörter hat Zeile 4?",
+     "Wie viele Zeilen hat ein Rondell?",
+     "Welche Zeile wiederholt sich im Rondell?"
+    ],
+    "steps": [
+     "Wähle ein Thema, das dir gefällt.",
+     "Halte dich genau an den Bauplan.",
+     "Zähle nach und lies laut vor.",
+     "Achtung: Ein Elfchen muss sich nicht reimen."
+    ],
+    "answers": [
+     "Elf.",
+     "Fünf.",
+     "Vier.",
+     "Acht.",
+     "Die erste Zeile (in Zeile 4 und 7)."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l21": {
+   "de": {
+    "title": "Sachtexte, Tabellen und Diagramme",
+    "theory": "Informationen stehen nicht nur im Fließtext, sondern auch in Tabellen und Diagrammen. Eine Tabelle hat Zeilen und Spalten. Ein Säulendiagramm zeigt Mengen als Säulen. Wir lesen die Überschrift und die Beschriftungen genau.",
+    "sample": "Tabelle „Lieblingstiere der Klasse 4b“: Hund 9, Katze 7, Pferd 4, Hamster 3.",
+    "worked": "Die meisten mögen Hunde (9). Hamster sind am wenigsten beliebt (3). Insgesamt wurden 23 Kinder befragt.",
+    "exercises": [
+     "Welches Tier ist am zweitbeliebtesten?",
+     "Wie viele Kinder mehr mögen Hunde als Pferde?",
+     "Zeichne ein Säulendiagramm zur Tabelle.",
+     "Führe eine eigene Umfrage durch.",
+     "Schreibe zwei Sätze zum Ergebnis."
+    ],
+    "test": [
+     "Was zeigt die Tabelle?",
+     "Wie viele Kinder mögen Katzen?",
+     "Wie viele Kinder wurden befragt?",
+     "Was hat eine Tabelle?",
+     "Was zeigt ein Säulendiagramm?"
+    ],
+    "steps": [
+     "Lies Überschrift und Beschriftungen.",
+     "Suche die gesuchte Zeile oder Säule.",
+     "Vergleiche und rechne, wenn nötig.",
+     "Achtung: Lies die Achsen – sonst liest du die Werte falsch ab."
+    ],
+    "answers": [
+     "Die Lieblingstiere der Klasse 4b.",
+     "Sieben.",
+     "23.",
+     "Zeilen und Spalten.",
+     "Mengen als Säulen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l22": {
+   "de": {
+    "title": "Einen Bericht schreiben",
+    "theory": "Ein Bericht informiert sachlich und genau über ein Ereignis, zum Beispiel einen Unfall. Er beantwortet die W-Fragen in der richtigen Reihenfolge, steht im Präteritum und enthält keine Gefühle, keine wörtliche Rede und keine Spannung.",
+    "sample": "Am Dienstag, dem 3. Mai, stürzte gegen 10 Uhr auf dem Schulhof der Grundschule Lindenweg ein Schüler der Klasse 4a vom Klettergerüst. Er verletzte sich am Arm. Eine Lehrerin leistete Erste Hilfe und rief die Eltern an.",
+    "worked": "Wann? Dienstag, 3. Mai, 10 Uhr. Wo? Schulhof. Wer? Ein Schüler der 4a. Was? Sturz vom Klettergerüst. Folgen: Armverletzung, Erste Hilfe. Sachlich, Präteritum, ohne Gefühle.",
+    "exercises": [
+     "Schreibe einen Bericht über ein Fußballspiel.",
+     "Streiche Gefühle aus: Zum Glück und vor Schreck fiel er hin.",
+     "Ordne die W-Fragen.",
+     "Vergleiche Bericht und Erzählung.",
+     "Schreibe einen Bericht für die Schülerzeitung."
+    ],
+    "test": [
+     "Wozu dient ein Bericht?",
+     "In welcher Zeitform steht er?",
+     "Gehören Gefühle hinein?",
+     "Welche Fragen beantwortet er?",
+     "Was sind die Folgen im Beispiel?"
+    ],
+    "steps": [
+     "Sammle alle W-Fragen.",
+     "Ordne sie in der zeitlichen Reihenfolge.",
+     "Schreibe sachlich im Präteritum.",
+     "Achtung: Keine Spannung, keine wörtliche Rede, keine Meinung."
+    ],
+    "answers": [
+     "Er informiert sachlich.",
+     "Im Präteritum.",
+     "Nein.",
+     "Wer, was, wann, wo, wie, warum, welche Folgen.",
+     "Armverletzung, Erste Hilfe."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l23": {
+   "de": {
+    "title": "Einen Vorgang beschreiben: eine Anleitung",
+    "theory": "In einer Vorgangsbeschreibung (Anleitung) erklären wir Schritt für Schritt, wie man etwas macht. Zuerst nennen wir die Materialien. Dann beschreiben wir die Schritte in der richtigen Reihenfolge, im Präsens, mit Wörtern wie zuerst, danach, anschließend, zum Schluss.",
+    "sample": "Ein Papierflieger: Material: ein Blatt Papier. Zuerst faltest du das Blatt in der Mitte. Danach knickst du die oberen Ecken zur Mitte. Anschließend faltest du die Flügel. Zum Schluss wirfst du den Flieger.",
+    "worked": "Material zuerst, dann die Schritte in Reihenfolge, verbunden durch zuerst, danach, anschließend, zum Schluss. So kann jeder den Flieger nachbauen.",
+    "exercises": [
+     "Schreibe eine Anleitung für ein Pausenbrot.",
+     "Ordne die Schritte einer Anleitung.",
+     "Finde fünf Verbindungswörter.",
+     "Lass einen Partner deine Anleitung ausprobieren.",
+     "Schreibe eine Spielanleitung."
+    ],
+    "test": [
+     "Was steht am Anfang einer Anleitung?",
+     "In welcher Zeitform schreibst du?",
+     "Warum ist die Reihenfolge wichtig?",
+     "Nenne zwei Verbindungswörter.",
+     "Was ist das Material im Beispiel?"
+    ],
+    "steps": [
+     "Liste die Materialien auf.",
+     "Schreibe jeden Schritt in der richtigen Reihenfolge.",
+     "Verbinde mit zuerst, danach, zum Schluss.",
+     "Achtung: Kein Schritt darf fehlen, sonst klappt es nicht."
+    ],
+    "answers": [
+     "Das Material.",
+     "Im Präsens.",
+     "Sonst kann man es nicht nachmachen.",
+     "zuerst, danach.",
+     "Ein Blatt Papier."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l24": {
+   "de": {
+    "title": "Einen Brief oder eine E-Mail schreiben und überzeugen",
+    "theory": "In einem Brief oder einer E-Mail an Erwachsene schreiben wir höflich (Sie, Ihnen). Wenn wir um etwas bitten, begründen wir unseren Wunsch mit Argumenten. Ein E-Mail hat einen Betreff, eine Anrede, den Text, einen Gruß und den Namen.",
+    "sample": "Betreff: Neue Bänke für den Schulhof / Sehr geehrter Herr Bürgermeister, wir wünschen uns neue Bänke, weil die alten kaputt sind und wir in der Pause nicht sitzen können. … Mit freundlichen Grüßen, Klasse 4b",
+    "worked": "Betreff nennt das Thema. Höfliche Anrede. Wunsch mit Begründung (alte Bänke kaputt). Höflicher Schluss.",
+    "exercises": [
+     "Schreibe eine E-Mail an den Hausmeister.",
+     "Formuliere einen Betreff.",
+     "Finde zwei Begründungen für einen Wunsch.",
+     "Verwandle in höfliche Form: Gib uns mehr Zeit!",
+     "Prüfe deine E-Mail auf Höflichkeit."
+    ],
+    "test": [
+     "Wie redest du Erwachsene höflich an?",
+     "Was steht im Betreff?",
+     "Was braucht ein Wunsch?",
+     "Wie endet ein höflicher Brief?",
+     "An wen schreibt die Klasse?"
+    ],
+    "steps": [
+     "Schreibe einen klaren Betreff.",
+     "Nutze eine höfliche Anrede und „Sie“.",
+     "Nenne deinen Wunsch und begründe ihn.",
+     "Achtung: Großschreibung von Sie, Ihnen, Ihr nicht vergessen."
+    ],
+    "answers": [
+     "Mit „Sie“.",
+     "Das Thema.",
+     "Eine Begründung.",
+     "Mit freundlichen Grüßen.",
+     "An den Bürgermeister."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l25": {
+   "de": {
+    "title": "Texte planen, schreiben, überarbeiten",
+    "theory": "Gute Texte entstehen in Schritten: planen (Ideen sammeln, Cluster, Gliederung), schreiben (Entwurf), überarbeiten (Inhalt, Aufbau, Wortwahl, Rechtschreibung) und veröffentlichen. Eine Checkliste hilft beim Überarbeiten.",
+    "sample": "Cluster zum Thema „Mein schönster Tag“: Freizeitpark – Achterbahn – Angst – Spaß – Familie – Eis.",
+    "worked": "Aus dem Cluster entsteht eine Gliederung: Anfahrt, Achterbahn (Höhepunkt), Eis zum Schluss. Danach schreiben und überarbeiten wir mit der Checkliste.",
+    "exercises": [
+     "Erstelle ein Cluster zu „Freundschaft“.",
+     "Mache aus dem Cluster eine Gliederung.",
+     "Schreibe einen Entwurf.",
+     "Überarbeite mit einer Checkliste.",
+     "Gestalte die Endfassung schön."
+    ],
+    "test": [
+     "Nenne die Schritte des Schreibens.",
+     "Was ist ein Cluster?",
+     "Was prüfst du beim Überarbeiten?",
+     "Wozu dient eine Gliederung?",
+     "Was ist der Höhepunkt im Beispiel?"
+    ],
+    "steps": [
+     "Sammle Ideen in einem Cluster.",
+     "Ordne sie in einer Gliederung.",
+     "Schreibe, überarbeite mit Checkliste und veröffentliche.",
+     "Achtung: Ein erster Entwurf muss nicht perfekt sein – dafür gibt es das Überarbeiten."
+    ],
+    "answers": [
+     "Planen, schreiben, überarbeiten, veröffentlichen.",
+     "Eine Ideensammlung um ein Thema.",
+     "Inhalt, Aufbau, Wortwahl, Rechtschreibung.",
+     "Sie ordnet die Ideen.",
+     "Die Achterbahn."
+    ]
+   }
+  },
+  "eu-year-de-beginner-4-l26": {
+   "de": {
+    "title": "Rückblick auf die Grundschule",
+    "theory": "Am Ende von Klasse 4 kannst du: Gespräche führen und präsentieren, verschiedene Texte lesen und verstehen, erzählen, berichten und beschreiben, Wortarten und Satzglieder bestimmen und mit Rechtschreibstrategien richtig schreiben. Das sind die Ziele der Bildungsstandards.",
+    "sample": "Nachdem wir die Prüfung geschrieben hatten, freuten wir uns auf das Schwimmen.",
+    "worked": "Nebensatz mit nachdem (Plusquamperfekt: geschrieben hatten), Komma, Hauptsatz im Präteritum (freuten). „das Schwimmen“: nominalisiertes Verb, groß.",
+    "exercises": [
+     "Bestimme die Zeitformen im Beispiel.",
+     "Erkläre das Komma.",
+     "Warum ist „Schwimmen“ groß?",
+     "Schreibe einen eigenen Satz mit „nachdem“.",
+     "Erstelle eine Liste: Was kann ich schon gut?"
+    ],
+    "test": [
+     "Welche Zeitform: geschrieben hatten?",
+     "Welche Zeitform: freuten?",
+     "Was ist ein Signalwort?",
+     "Was trennt Haupt- und Nebensatz?",
+     "Nenne eine Rechtschreibstrategie."
+    ],
+    "steps": [
+     "Lies den Satz und finde die Verben.",
+     "Bestimme Zeitformen und Satzbau.",
+     "Prüfe Großschreibung und Kommas.",
+     "Achtung: Wiederhole besonders die Themen, die dir schwerfallen."
+    ],
+    "answers": [
+     "Plusquamperfekt.",
+     "Präteritum.",
+     "Ein Wort, das ein Nomen ankündigt.",
+     "Ein Komma.",
+     "Verlängern."
+    ]
+   }
+  }
+ }
+}
