@@ -2,6 +2,17 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-02 — Asistent: mulțumiri/confirmări cu greșeli de tastare + ecrane unitare (carduri până la dock, cadre Organizare) + UI 1.0.171
+
+- **Cerere (capturi 12:05):** 1.0.170 confirmat pe telefon („funcționează”). „Ok, nultumesc” a primit un text enciclopedic despre cuvântul „mulțumesc” („Am primit o serie de rezultate de căutare…”) — Asistentul trebuie să răspundă la subiect. Răspuns la întrebarea deschisă: „Da, vreau să extinzi, toate ecranele să arate unitar”.
+- **Ramură/bază:** `arena/436a0587-mypocketai`, de la `fe72117` (= `main` + jurnal; APK 1.0.170).
+- **Cauze Asistent:** (1) orice mesaj de ≥2 cuvinte era „cerere substanțială” → căutare web; „Ok, nultumesc” nu se potrivea cu mulțumirile exacte (prefix „Ok,” + greșeală); (2) dovezile web erau lipite direct după mesajul utilizatorului, fără separare, iar modelul le descria („am primit rezultate de căutare”).
+- **Remediu Asistent:** `assistant_social_turns.mjs` nou — mesajele formate doar din politețe (mulțumiri/„ok”/„am înțeles”, 44 de limbi, greșeli de o literă tolerate, „tak” pl=da / da=mulțumesc) primesc o replică scurtă în limba conversației, variată, fără model, fără căutare; „ok” imediat după o întrebare a asistentului rămâne răspuns la întrebare. `backend.js`: dovezile web sunt separate („BACKGROUND FOR THE ASSISTANT ONLY… never mention search results”); promptul (ro/en) cere citirea greșelilor de tastare după context și răspuns la intenția utilizatorului, nu la materialul de context.
+- **Remediu ecrane:** `card_group_fill_ui.mjs` nou — grupurile de carduri ocupă tot spațiul până la dock, cu rânduri egale: Mai multe instrumente, Documente și fișiere, Creare pagini și imagini, Idei și proiecte, Divertisment (1–3 carduri pe o coloană, 4 = 2×2, 5–6 = 2×3), Organizare → Sarcini și obiective (2×2), Învățare și educație (8 discipline, 2×4). Paginile de lucru din Organizare (Agenda, Mementouri, Notițe, Planificare, Buget, Cumpărături, Documente) au acum același cadru unic ca Instrumente/Educație, cu derulare în cadru. Hoteluri/Hărți (15 carduri) rămân cu derulare.
+- **Verificare (headless 360×800):** capturi pentru toate ecranele de mai sus — ultimul rând de carduri la 4–10 px de dock; Organizare 8/8 pagini cu cadru 203→710 (dock 720). Backend simulat: „Ok, nultumesc” → „Cu mare drag!”, pl/hu/tr în limba lor, 0 apeluri model.
+- **Teste:** noi `tests_assistant_social_turns.mjs`, `tests_card_group_fill_20261202.mjs` (poarta APK + deploy). Poarta APK 106/106, deploy 81/81 + 47/47, testele browser pe bundle-ul compilat 16/16, wrangler dry-run OK, HTML 7,73 MB.
+- **Limite:** replicile scurte sunt fixe (variate, nu generate); întrebările reale de după politețe merg în continuare la model. „Idei și proiecte” are un singur card, care acum ocupă tot ecranul.
+
 ## 2026-12-02 — anunțul de limbă în limba detectată + butoane unificate în toate ferestrele + UI 1.0.170
 
 - **Cerere (captură 11:16, UI în poloneză):** (1) mesajul asistentului când limba scrisă diferă de limba conversației trebuie să fie în limba identificată și să trimită la Setări pentru schimbare (modelul inventase „Nie mogę zmienić języka… skontaktuj się z zespołem wsparcia”); (2) butonul de sus „Powrót” din „Răspuns complet” era roșu — aceeași culoare vișinie și aceleași reguli ✕/‹ în toate ferestrele aplicației.
@@ -12,6 +23,7 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - **Verificare (headless 360×800, pl și ro):** Răspuns complet → ‹ vișiniu stânga 50×50 în ambele limbi; Limbă conversație → ‹; Cont → neschimbat; harta (sintetic) ‹ stânga + ✕ dreapta. Gate local: model apelat 0 ori pentru anunț.
 - **Teste:** `tests_assistant_language_gate.mjs` extins (44 de limbi, cereri de schimbare, texte scurte, locuri); nou `tests_window_nav_20261202.mjs` (poarta APK + deploy). Poarta APK 104/104, deploy 81/81 + 45/45, wrangler dry-run OK.
 - **Merge/deploy:** PR #564 → deploy `46873861421` SUCCESS. Primul APK (run `46873870499`) oprit înainte de semnare: stratul nou schimba `aria-label` („← Revenire” → „Revenire”) și testul `tests_education_input_browser` nu mai găsea butonul → numele accesibil rămâne acum neatins (test adăugat).
+- PR #565 → deploy `46875210398` SUCCESS. **APK:** run `46875221749` SUCCESS (`d331bf2`, = `main`; prima încercare Gradle a eșuat fără eroare Java, reluarea a reușit), versionCode **501950**, UI **1.0.170**, aceeași cheie: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-46875221749/myPocketAI-signed-education-test.apk
 - **Limite:** detecția pentru propoziții de 1–2 cuvinte rămâne prudentă (fără verdict → fără anunț); ferestrele cu butoane fără antet (ex. confirmarea de ieșire) nu sunt atinse intenționat.
 
 ## 2026-12-02 — motorul de traducere pentru întreaga aplicație (toată Europa) + merge în main + APK 1.0.169

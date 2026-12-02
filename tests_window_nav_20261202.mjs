@@ -6,7 +6,7 @@ import {NAV_RETURN_ACCENT_SCRIPT} from './navigation_return_accent.mjs';
 
 const index=fs.readFileSync(new URL('./index.js',import.meta.url),'utf8');
 assert.ok(index.includes("import {WINDOW_NAV_STYLE,WINDOW_NAV_SCRIPT} from './window_nav_ui.mjs';"));
-assert.ok(/\$\{WINDOW_NAV_STYLE\}\n<\/style>/.test(index),'window style loaded last');
+assert.ok(/\$\{WINDOW_NAV_STYLE\}\n(?:\$\{CARD_GROUP_FILL_STYLE\}\n)?<\/style>/.test(index),'window style loaded after the other navigation layers');
 assert.ok(index.includes('<script>${WINDOW_NAV_SCRIPT}</script>'),'window script loaded');
 
 // Burgundy compact glyph buttons, original height kept, ‹ left / ✕ right.
