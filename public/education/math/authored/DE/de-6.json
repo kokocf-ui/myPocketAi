@@ -1,0 +1,966 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "6",
+ "version": "a2feaf302fd6e4288d217721f97bb992fc8f53b80d7b3d8760fba4bb27db17ac",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_mathematik_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Mathematik Sekundarstufe I – Gymnasium (Bildungsstandards und Inhaltsfelder, Doppeljahrgangsstufe 5/6): Zahl und Operation (Teilbarkeit, Brüche, Dezimalbrüche, einfache Prozentangaben, erste Vorstellung negativer Zahlen), Raum und Form (Winkel, Kreis), Funktionaler Zusammenhang (Zuordnungen), Daten und Zufall (relative Häufigkeit, Median); KMK-Bildungsstandards Mathematik ESA/MSA (2022). Klasse 6 (G9) in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 6",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle in der Klasse.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Teilbarkeit",
+   "keys": [
+    "eu-year-de-lower-6-l01",
+    "eu-year-de-lower-6-l02",
+    "eu-year-de-lower-6-l03"
+   ]
+  },
+  {
+   "title": "Brüche",
+   "keys": [
+    "eu-year-de-lower-6-l04",
+    "eu-year-de-lower-6-l05",
+    "eu-year-de-lower-6-l06",
+    "eu-year-de-lower-6-l07"
+   ]
+  },
+  {
+   "title": "Dezimalbrüche und Prozent",
+   "keys": [
+    "eu-year-de-lower-6-l08",
+    "eu-year-de-lower-6-l09",
+    "eu-year-de-lower-6-l10",
+    "eu-year-de-lower-6-l11"
+   ]
+  },
+  {
+   "title": "Rechnen mit Brüchen",
+   "keys": [
+    "eu-year-de-lower-6-l12",
+    "eu-year-de-lower-6-l13",
+    "eu-year-de-lower-6-l14",
+    "eu-year-de-lower-6-l15"
+   ]
+  },
+  {
+   "title": "Rechnen mit Dezimalbrüchen",
+   "keys": [
+    "eu-year-de-lower-6-l16",
+    "eu-year-de-lower-6-l17",
+    "eu-year-de-lower-6-l18"
+   ]
+  },
+  {
+   "title": "Negative Zahlen",
+   "keys": [
+    "eu-year-de-lower-6-l19"
+   ]
+  },
+  {
+   "title": "Winkel und Kreis",
+   "keys": [
+    "eu-year-de-lower-6-l20",
+    "eu-year-de-lower-6-l21",
+    "eu-year-de-lower-6-l22",
+    "eu-year-de-lower-6-l23"
+   ]
+  },
+  {
+   "title": "Zuordnungen und Daten",
+   "keys": [
+    "eu-year-de-lower-6-l24",
+    "eu-year-de-lower-6-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-6-l01": {
+   "de": {
+    "title": "Teiler, Vielfache und Teilbarkeitsregeln",
+    "theory": "a ist ein Teiler von b, wenn b : a ohne Rest aufgeht. Teilbarkeitsregeln: durch 2 (letzte Ziffer gerade), durch 5 (letzte Ziffer 0 oder 5), durch 10 (letzte Ziffer 0), durch 4 (letzte zwei Ziffern bilden eine durch 4 teilbare Zahl), durch 3 bzw. 9 (Quersumme durch 3 bzw. 9 teilbar).",
+    "sample": "Ist 2 736 durch 3, 4 und 9 teilbar?",
+    "worked": "Quersumme 2 + 7 + 3 + 6 = 18: durch 3 und durch 9 teilbar. Die letzten zwei Ziffern 36 sind durch 4 teilbar, also ist 2 736 auch durch 4 teilbar.",
+    "exercises": [
+     "Bestimme die Teilermenge von 36.",
+     "Prüfe 4 518 auf Teilbarkeit durch 2, 3, 4, 5, 9.",
+     "Nenne die ersten fünf Vielfachen von 12.",
+     "Ergänze die fehlende Ziffer, sodass 52☐ durch 9 teilbar ist.",
+     "Warum ist jede durch 9 teilbare Zahl auch durch 3 teilbar?"
+    ],
+    "test": [
+     "Wie groß ist die Quersumme von 4 095?",
+     "Ist 7 312 durch 4 teilbar?",
+     "Ist 1 234 durch 3 teilbar?",
+     "Wie viele Teiler hat die Zahl 16?",
+     "Welches ist das kleinste gemeinsame Vielfache von 4 und 6?"
+    ],
+    "steps": [
+     "Bilde die Quersumme für die Regeln zu 3 und 9.",
+     "Schau auf die letzte Ziffer für 2, 5 und 10.",
+     "Schau auf die letzten zwei Ziffern für 4.",
+     "Bestätige im Zweifel durch Division."
+    ],
+    "answers": [
+     "18",
+     "Ja",
+     "Nein",
+     "5",
+     "12"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l02": {
+   "de": {
+    "title": "Primzahlen und Primfaktorzerlegung",
+    "theory": "Eine Primzahl hat genau zwei Teiler: 1 und sich selbst (2, 3, 5, 7, 11, 13, ...). 1 ist keine Primzahl. Jede natürliche Zahl größer als 1 lässt sich eindeutig als Produkt von Primzahlen schreiben (Primfaktorzerlegung): 60 = 2 · 2 · 3 · 5 = 2² · 3 · 5.",
+    "sample": "Primfaktorzerlegung von 84: 84 = 2 · 42 = 2 · 2 · 21 = 2 · 2 · 3 · 7.",
+    "worked": "Wir teilen immer durch die kleinste mögliche Primzahl, bis nur noch Primzahlen übrig sind: 84 = 2² · 3 · 7.",
+    "exercises": [
+     "Nenne alle Primzahlen bis 50.",
+     "Zerlege 90 in Primfaktoren.",
+     "Zerlege 144 in Primfaktoren.",
+     "Ist 91 eine Primzahl? Begründe.",
+     "Welche Zahl hat die Primfaktorzerlegung 2³ · 5?"
+    ],
+    "test": [
+     "Ist 1 eine Primzahl?",
+     "Welche ist die einzige gerade Primzahl?",
+     "Wie lautet die Primfaktorzerlegung von 30?",
+     "Ist 51 eine Primzahl?",
+     "Welche Zahl ist 2² · 3²?"
+    ],
+    "steps": [
+     "Teile durch die kleinste Primzahl, die aufgeht.",
+     "Schreibe den Faktor auf und teile weiter.",
+     "Wiederhole, bis 1 übrig bleibt.",
+     "Fasse gleiche Faktoren als Potenz zusammen."
+    ],
+    "answers": [
+     "Nein",
+     "2",
+     "2 · 3 · 5",
+     "Nein, 51 = 3 · 17",
+     "36"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l03": {
+   "de": {
+    "title": "ggT und kgV",
+    "theory": "Der größte gemeinsame Teiler (ggT) zweier Zahlen ist die größte Zahl, die beide teilt. Das kleinste gemeinsame Vielfache (kgV) ist die kleinste Zahl, die Vielfaches von beiden ist. Mit der Primfaktorzerlegung: ggT = gemeinsame Faktoren, kgV = alle Faktoren mit der höchsten Potenz.",
+    "sample": "ggT(24, 36) und kgV(24, 36): 24 = 2³ · 3, 36 = 2² · 3².",
+    "worked": "ggT: gemeinsame Faktoren mit kleinstem Exponenten 2² · 3 = 12. kgV: alle Faktoren mit größtem Exponenten 2³ · 3² = 72.",
+    "exercises": [
+     "Bestimme ggT(18, 30).",
+     "Bestimme kgV(8, 12).",
+     "Zwei Busse fahren alle 12 bzw. 18 Minuten. Wann fahren sie wieder gleichzeitig ab?",
+     "48 Äpfel und 36 Birnen sollen gleichmäßig auf möglichst viele Körbe verteilt werden. Wie viele Körbe?",
+     "Bestimme ggT und kgV von 15 und 28."
+    ],
+    "test": [
+     "Was ist ggT(12, 16)?",
+     "Was ist kgV(6, 9)?",
+     "Was ist ggT(7, 13)?",
+     "Was ist kgV(4, 10)?",
+     "Was ist ggT(45, 60)?"
+    ],
+    "steps": [
+     "Zerlege beide Zahlen in Primfaktoren.",
+     "Für den ggT nimm die gemeinsamen Faktoren mit dem kleineren Exponenten.",
+     "Für das kgV nimm alle Faktoren mit dem größeren Exponenten.",
+     "Prüfe: ggT · kgV = Produkt der beiden Zahlen."
+    ],
+    "answers": [
+     "4",
+     "18",
+     "1",
+     "20",
+     "15"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l04": {
+   "de": {
+    "title": "Brüche als Anteile",
+    "theory": "Ein Bruch beschreibt einen Anteil: Im Bruch 3/4 ist 4 der Nenner (in wie viele gleiche Teile das Ganze geteilt wird) und 3 der Zähler (wie viele Teile genommen werden). Brüche können auch Anteile von Größen sein: 3/4 von 20 € sind 15 €.",
+    "sample": "Von einer Pizza mit 8 gleichen Stücken isst Tim 3 Stücke: Er isst 3/8 der Pizza.",
+    "worked": "Die Pizza ist in 8 gleiche Teile geteilt (Nenner 8). Tim nimmt 3 davon (Zähler 3). Es bleiben 5/8 übrig.",
+    "exercises": [
+     "Berechne 2/5 von 30 €.",
+     "Berechne 3/4 von 1 h in Minuten.",
+     "Färbe 5/6 eines Rechtecks.",
+     "Welcher Anteil der Wochentage ist Wochenende?",
+     "Ein Kuchen ist in 12 Stücke geteilt, 7 sind gegessen. Welcher Anteil ist übrig?"
+    ],
+    "test": [
+     "Wie heißt die Zahl unter dem Bruchstrich?",
+     "Was sind 3/5 von 25?",
+     "Was sind 2/3 von 60 min?",
+     "Welcher Anteil der Monate eines Jahres hat 31 Tage?",
+     "Was sind 7/10 von 1 kg in g?"
+    ],
+    "steps": [
+     "Teile das Ganze durch den Nenner.",
+     "Multipliziere das Ergebnis mit dem Zähler.",
+     "Achte auf die Einheit.",
+     "Prüfe: Bei einem echten Bruch ist der Anteil kleiner als das Ganze."
+    ],
+    "answers": [
+     "Nenner",
+     "15",
+     "40 min",
+     "7/12",
+     "700 g"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l05": {
+   "de": {
+    "title": "Erweitern und Kürzen",
+    "theory": "Erweitern: Zähler und Nenner mit derselben Zahl multiplizieren. Kürzen: Zähler und Nenner durch dieselbe Zahl dividieren. Der Wert des Bruchs bleibt gleich: 2/3 = 4/6 = 8/12. Vollständig gekürzt ist ein Bruch, wenn Zähler und Nenner nur den gemeinsamen Teiler 1 haben (Kürzen mit dem ggT).",
+    "sample": "18/24 vollständig kürzen: ggT(18, 24) = 6, also 18/24 = 3/4.",
+    "worked": "Zähler und Nenner werden durch 6 geteilt: 18 : 6 = 3, 24 : 6 = 4. Der Anteil ist derselbe, nur mit größeren Stücken beschrieben.",
+    "exercises": [
+     "Erweitere 3/5 auf den Nenner 20.",
+     "Kürze 36/48 vollständig.",
+     "Welche Brüche sind gleich: 2/6, 3/9, 4/10?",
+     "Erweitere 7/8 mit 125.",
+     "Kürze 45/60 schrittweise."
+    ],
+    "test": [
+     "Wie lautet 5/7 erweitert mit 3?",
+     "Wie lautet 12/16 vollständig gekürzt?",
+     "Mit welcher Zahl wurde 2/5 zu 8/20 erweitert?",
+     "Wie lautet 25/100 vollständig gekürzt?",
+     "Ist 9/14 vollständig gekürzt?"
+    ],
+    "steps": [
+     "Suche einen gemeinsamen Teiler von Zähler und Nenner.",
+     "Teile beide durch diesen Teiler (Kürzen) oder multipliziere beide (Erweitern).",
+     "Nutze den ggT, um in einem Schritt vollständig zu kürzen.",
+     "Prüfe am Bild, dass der Anteil gleich bleibt."
+    ],
+    "answers": [
+     "15/21",
+     "3/4",
+     "4",
+     "1/4",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l06": {
+   "de": {
+    "title": "Brüche vergleichen und ordnen",
+    "theory": "Bei gleichem Nenner ist der Bruch mit dem größeren Zähler größer. Bei gleichem Zähler ist der Bruch mit dem kleineren Nenner größer (größere Stücke). Sonst bringt man die Brüche auf einen gemeinsamen Nenner (Hauptnenner = kgV der Nenner).",
+    "sample": "Was ist größer: 3/4 oder 5/7?",
+    "worked": "Hauptnenner kgV(4, 7) = 28: 3/4 = 21/28 und 5/7 = 20/28. Also ist 3/4 > 5/7.",
+    "exercises": [
+     "Vergleiche 5/8 und 3/5.",
+     "Ordne der Größe nach: 1/2, 2/3, 3/5, 7/12.",
+     "Finde einen Bruch zwischen 1/3 und 1/2.",
+     "Vergleiche 4/9 und 4/11 ohne zu rechnen.",
+     "Markiere 1/4, 1/2 und 5/6 auf einem Zahlenstrahl."
+    ],
+    "test": [
+     "Welcher Bruch ist größer: 5/9 oder 7/9?",
+     "Welcher Bruch ist größer: 3/7 oder 3/8?",
+     "Welches Zeichen gehört zwischen 2/3 und 3/4?",
+     "Welcher Hauptnenner passt zu 1/6 und 3/8?",
+     "Welcher Bruch ist größer: 4/5 oder 7/10?"
+    ],
+    "steps": [
+     "Prüfe, ob Nenner oder Zähler gleich sind.",
+     "Sonst bestimme den Hauptnenner (kgV der Nenner).",
+     "Erweitere beide Brüche auf den Hauptnenner.",
+     "Vergleiche die Zähler."
+    ],
+    "answers": [
+     "7/9",
+     "3/7",
+     "<",
+     "24",
+     "4/5"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l07": {
+   "de": {
+    "title": "Gemischte Zahlen und unechte Brüche",
+    "theory": "Ein unechter Bruch hat einen Zähler, der größer als der Nenner ist (z. B. 7/4). Er ist größer als 1 und lässt sich als gemischte Zahl schreiben: 7/4 = 1 3/4 (eins und drei Viertel). Umgekehrt: 2 2/5 = 12/5.",
+    "sample": "11/3 als gemischte Zahl: 11 : 3 = 3 Rest 2, also 11/3 = 3 2/3.",
+    "worked": "Die Anzahl der Ganzen ist das Divisionsergebnis 3, der Rest 2 bildet den neuen Zähler über dem Nenner 3.",
+    "exercises": [
+     "Schreibe 17/5 als gemischte Zahl.",
+     "Schreibe 4 3/8 als unechten Bruch.",
+     "Ordne: 9/4, 2 1/3, 2,2.",
+     "Wie viele Viertel sind 3 Ganze?",
+     "Markiere 1 1/2 und 7/3 auf dem Zahlenstrahl."
+    ],
+    "test": [
+     "Wie schreibt man 9/2 als gemischte Zahl?",
+     "Wie schreibt man 1 5/6 als unechten Bruch?",
+     "Wie viele Drittel sind 4 Ganze?",
+     "Ist 8/8 ein unechter Bruch oder gleich 1?",
+     "Wie schreibt man 23/7 als gemischte Zahl?"
+    ],
+    "steps": [
+     "Teile den Zähler durch den Nenner.",
+     "Das Ergebnis ist die Zahl der Ganzen.",
+     "Der Rest wird der Zähler, der Nenner bleibt.",
+     "Rückwärts: Ganze · Nenner + Zähler."
+    ],
+    "answers": [
+     "4 1/2",
+     "11/6",
+     "12",
+     "gleich 1",
+     "3 2/7"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l08": {
+   "de": {
+    "title": "Dezimalbrüche verstehen",
+    "theory": "Dezimalbrüche (Dezimalzahlen) setzen das Stellenwertsystem nach rechts fort: Zehntel, Hundertstel, Tausendstel. 0,7 = 7/10; 0,25 = 25/100 = 1/4; 3,045 = 3 + 4/100 + 5/1000. Endnullen ändern den Wert nicht: 0,5 = 0,50.",
+    "sample": "2,375 m: 2 m, 3 dm, 7 cm, 5 mm.",
+    "worked": "Die erste Stelle nach dem Komma sind Zehntel (dm), die zweite Hundertstel (cm), die dritte Tausendstel (mm) eines Meters.",
+    "exercises": [
+     "Schreibe als Dezimalbruch: 3/10, 47/100, 9/1000.",
+     "Schreibe als gekürzten Bruch: 0,4; 0,75; 0,125.",
+     "Trage 5,408 in eine Stellenwerttafel ein.",
+     "Welche Zahl ist größer: 0,3 oder 0,29?",
+     "Ordne: 1,05; 1,5; 1,005; 1,055."
+    ],
+    "test": [
+     "Wie schreibt man 7/100 als Dezimalbruch?",
+     "Wie schreibt man 0,6 als gekürzten Bruch?",
+     "Welche Ziffer steht in 4,382 an der Hundertstelstelle?",
+     "Welche Zahl ist größer: 0,8 oder 0,79?",
+     "Wie schreibt man 3/4 als Dezimalbruch?"
+    ],
+    "steps": [
+     "Schreibe die Stellenwerte nach dem Komma auf: z, h, t.",
+     "Lies jede Ziffer mit ihrem Stellenwert.",
+     "Beim Vergleichen ergänze Endnullen auf gleich viele Stellen.",
+     "Vergleiche dann Stelle für Stelle."
+    ],
+    "answers": [
+     "0,07",
+     "3/5",
+     "8",
+     "0,8",
+     "0,75"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l09": {
+   "de": {
+    "title": "Brüche in Dezimalbrüche umwandeln, periodische Dezimalbrüche",
+    "theory": "Jeden Bruch kann man durch Division (Zähler : Nenner) in einen Dezimalbruch umwandeln. Hat der Nenner (vollständig gekürzt) nur die Primfaktoren 2 und 5, entsteht ein abbrechender Dezimalbruch. Sonst entsteht ein periodischer Dezimalbruch: 1/3 = 0,333... = 0,3̅.",
+    "sample": "5/8 = 0,625 und 2/11 = 0,181818... = 0,1̅8̅.",
+    "worked": "8 = 2³ hat nur den Primfaktor 2, deshalb bricht 5 : 8 = 0,625 ab. 11 ist ein anderer Primfaktor, deshalb wiederholen sich bei 2 : 11 die Ziffern 18 immer wieder.",
+    "exercises": [
+     "Wandle 3/8 in einen Dezimalbruch um.",
+     "Wandle 5/6 in einen Dezimalbruch um.",
+     "Entscheide ohne Rechnen: Bricht 7/20 ab?",
+     "Schreibe 2/3 mit Periodenstrich.",
+     "Wandle 4/9 und 7/9 um. Was fällt auf?"
+    ],
+    "test": [
+     "Was ist 1/8 als Dezimalbruch?",
+     "Was ist 1/3 als Dezimalbruch?",
+     "Bricht 3/40 als Dezimalbruch ab?",
+     "Was ist 7/25 als Dezimalbruch?",
+     "Bricht 1/7 als Dezimalbruch ab?"
+    ],
+    "steps": [
+     "Kürze den Bruch vollständig.",
+     "Zerlege den Nenner in Primfaktoren.",
+     "Nur 2 und 5: abbrechend; sonst periodisch.",
+     "Dividiere schriftlich Zähler durch Nenner."
+    ],
+    "answers": [
+     "0,125",
+     "0,3̅",
+     "Ja",
+     "0,28",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l10": {
+   "de": {
+    "title": "Prozent als Anteil",
+    "theory": "Prozent bedeutet „von Hundert“: 1 % = 1/100 = 0,01. Prozentangaben machen Anteile vergleichbar: 50 % = 1/2, 25 % = 1/4, 10 % = 1/10, 20 % = 1/5, 75 % = 3/4.",
+    "sample": "In der 6a haben 12 von 25 Kindern ein Haustier, in der 6b 13 von 20.",
+    "worked": "12/25 = 48/100 = 48 %; 13/20 = 65/100 = 65 %. In der 6b ist der Anteil größer, obwohl es fast gleich viele Kinder sind.",
+    "exercises": [
+     "Schreibe als Prozent: 3/4, 2/5, 7/20.",
+     "Schreibe als gekürzten Bruch: 30 %, 15 %, 80 %.",
+     "Berechne 25 % von 60 €.",
+     "Berechne 10 % von 340 km.",
+     "Wer hat den größeren Anteil: 9 von 15 oder 14 von 25?"
+    ],
+    "test": [
+     "Wie viel Prozent sind 1/4?",
+     "Wie viel Prozent sind 3/5?",
+     "Was sind 20 % von 45?",
+     "Wie lautet 40 % als gekürzter Bruch?",
+     "Wie viel Prozent sind 0,07?"
+    ],
+    "steps": [
+     "Schreibe den Anteil als Bruch.",
+     "Erweitere oder kürze auf den Nenner 100.",
+     "Der Zähler ist dann die Prozentzahl.",
+     "Für Prozent von einer Größe: Bruch mal Größe."
+    ],
+    "answers": [
+     "25 %",
+     "60 %",
+     "9",
+     "2/5",
+     "7 %"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l11": {
+   "de": {
+    "title": "Verhältnisse",
+    "theory": "Ein Verhältnis vergleicht zwei Größen miteinander: „3 zu 2“, geschrieben 3 : 2. Verhältnisse kann man wie Brüche erweitern und kürzen: 6 : 4 = 3 : 2. Aus einem Verhältnis lassen sich Anteile bestimmen: Bei 3 : 2 gehören 3 von 5 Teilen zur ersten Größe, also 3/5.",
+    "sample": "Für Saftschorle mischt man Saft und Wasser im Verhältnis 1 : 3.",
+    "worked": "Es gibt 1 + 3 = 4 Teile. Für 1 Liter Schorle braucht man 1/4 l = 250 ml Saft und 3/4 l = 750 ml Wasser.",
+    "exercises": [
+     "Kürze das Verhältnis 12 : 18.",
+     "In einer Klasse sind 14 Mädchen und 12 Jungen. Gib das Verhältnis gekürzt an.",
+     "Teile 60 € im Verhältnis 2 : 3 auf.",
+     "Welcher Anteil der Mischung ist Saft beim Verhältnis 2 : 5?",
+     "Beton wird aus Zement und Kies im Verhältnis 1 : 4 gemischt. Wie viel Kies braucht man für 15 kg Zement?"
+    ],
+    "test": [
+     "Wie lautet 10 : 15 gekürzt?",
+     "Wie viele Teile gibt es beim Verhältnis 3 : 4 insgesamt?",
+     "Welcher Anteil gehört bei 1 : 4 zur ersten Größe?",
+     "Wie viel Wasser braucht man bei Saft zu Wasser 1 : 3 für 2 l Saft?",
+     "Ist 4 : 6 dasselbe Verhältnis wie 2 : 3?"
+    ],
+    "steps": [
+     "Schreibe die beiden Größen als Verhältnis a : b.",
+     "Kürze mit dem ggT wie bei Brüchen.",
+     "Addiere die Teile, um die Gesamtzahl der Teile zu erhalten.",
+     "Berechne einen Teil und multipliziere dann."
+    ],
+    "answers": [
+     "2 : 3",
+     "7",
+     "1/5",
+     "6 l",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l12": {
+   "de": {
+    "title": "Brüche addieren und subtrahieren",
+    "theory": "Gleichnamige Brüche werden addiert bzw. subtrahiert, indem man die Zähler addiert bzw. subtrahiert und den Nenner beibehält: 2/7 + 3/7 = 5/7. Ungleichnamige Brüche bringt man zuerst auf den Hauptnenner. Am Ende wird gekürzt.",
+    "sample": "3/4 + 5/6 = 9/12 + 10/12 = 19/12 = 1 7/12.",
+    "worked": "Der Hauptnenner von 4 und 6 ist 12. Nach dem Erweitern werden die Zähler addiert. Das Ergebnis ist ein unechter Bruch, den wir als gemischte Zahl schreiben.",
+    "exercises": [
+     "Berechne 2/9 + 5/9.",
+     "Berechne 5/6 − 1/4.",
+     "Berechne 2 1/3 + 1 3/4.",
+     "Berechne 1 − 3/8.",
+     "Ein Glas ist zu 2/5 voll, man gießt 1/3 dazu. Wie voll ist es?"
+    ],
+    "test": [
+     "Was ist 3/8 + 1/8?",
+     "Was ist 1/2 + 1/3?",
+     "Was ist 7/10 − 2/5?",
+     "Was ist 3/4 − 2/3?",
+     "Was ist 1 1/2 + 2/3?"
+    ],
+    "steps": [
+     "Prüfe, ob die Nenner gleich sind.",
+     "Sonst erweitere auf den Hauptnenner.",
+     "Addiere oder subtrahiere nur die Zähler.",
+     "Kürze das Ergebnis und schreibe unechte Brüche als gemischte Zahl."
+    ],
+    "answers": [
+     "1/2",
+     "5/6",
+     "3/10",
+     "1/12",
+     "2 1/6"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l13": {
+   "de": {
+    "title": "Brüche multiplizieren",
+    "theory": "Brüche werden multipliziert, indem man Zähler mal Zähler und Nenner mal Nenner rechnet: 2/3 · 4/5 = 8/15. Vor dem Ausmultiplizieren darf man über Kreuz kürzen. „Von“ bedeutet „mal“: 3/4 von 2/5 = 3/4 · 2/5.",
+    "sample": "3/4 · 8/9 = (3 · 8)/(4 · 9) = 24/36 = 2/3.",
+    "worked": "Schneller mit Kürzen vorher: 3 und 9 durch 3, 8 und 4 durch 4. Es bleibt (1 · 2)/(1 · 3) = 2/3.",
+    "exercises": [
+     "Berechne 2/5 · 3/7.",
+     "Berechne 5/6 · 9/10.",
+     "Berechne 4 · 3/8.",
+     "Berechne 2 1/2 · 4/5.",
+     "Wie viel sind 2/3 von 3/4 Liter?"
+    ],
+    "test": [
+     "Was ist 1/2 · 1/3?",
+     "Was ist 3/5 · 10?",
+     "Was ist 4/9 · 3/8?",
+     "Was ist 3/4 von 1/2?",
+     "Was ist 1 1/3 · 3/4?"
+    ],
+    "steps": [
+     "Schreibe gemischte Zahlen als unechte Brüche.",
+     "Kürze über Kreuz, wenn möglich.",
+     "Multipliziere Zähler mit Zähler und Nenner mit Nenner.",
+     "Kürze das Ergebnis vollständig."
+    ],
+    "answers": [
+     "1/6",
+     "6",
+     "1/6",
+     "3/8",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l14": {
+   "de": {
+    "title": "Brüche dividieren",
+    "theory": "Durch einen Bruch wird dividiert, indem man mit seinem Kehrwert multipliziert. Der Kehrwert von 3/4 ist 4/3. Also: 2/5 : 3/4 = 2/5 · 4/3 = 8/15. Dividiert man durch einen Bruch kleiner als 1, wird das Ergebnis größer.",
+    "sample": "Wie viele 1/4-l-Gläser kann man aus 3 l Saft füllen? 3 : 1/4 = 3 · 4 = 12.",
+    "worked": "Der Kehrwert von 1/4 ist 4. In jeden Liter passen 4 Gläser, in 3 Liter also 12 Gläser.",
+    "exercises": [
+     "Berechne 3/4 : 2/3.",
+     "Berechne 5 : 1/3.",
+     "Berechne 7/8 : 7.",
+     "Berechne 2 1/4 : 3/4.",
+     "Wie viele 3/8-Stücke passen in 3 Ganze?"
+    ],
+    "test": [
+     "Was ist der Kehrwert von 5/7?",
+     "Was ist 1/2 : 1/4?",
+     "Was ist 4/5 : 2?",
+     "Was ist 6 : 3/4?",
+     "Was ist 2/3 : 4/9?"
+    ],
+    "steps": [
+     "Bilde den Kehrwert des Divisors (Zähler und Nenner tauschen).",
+     "Ersetze das Geteiltzeichen durch ein Malzeichen.",
+     "Multipliziere wie gewohnt und kürze.",
+     "Prüfe mit einer Überschlagsüberlegung."
+    ],
+    "answers": [
+     "7/5",
+     "2",
+     "2/5",
+     "8",
+     "3/2"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l15": {
+   "de": {
+    "title": "Rechengesetze und Rechenreihenfolge mit Brüchen",
+    "theory": "Auch für Brüche gelten Kommutativgesetz, Assoziativgesetz und Distributivgesetz. Die Reihenfolge bleibt: Klammern zuerst, dann Punkt- vor Strichrechnung, sonst von links nach rechts. Geschicktes Zusammenfassen spart Rechenarbeit.",
+    "sample": "3/4 · 5/7 + 3/4 · 2/7 = 3/4 · (5/7 + 2/7) = 3/4 · 1 = 3/4.",
+    "worked": "Mit dem Distributivgesetz wird der gemeinsame Faktor 3/4 ausgeklammert. In der Klammer ergibt sich 7/7 = 1, sodass kaum noch etwas zu rechnen ist.",
+    "exercises": [
+     "Berechne geschickt: 2/5 + 7/9 + 3/5.",
+     "Berechne: 1/2 + 1/2 · 1/3.",
+     "Berechne: (1/2 + 1/3) · 6.",
+     "Berechne geschickt: 5/8 · 4/9 · 8/5.",
+     "Berechne: 2 − 3/4 : 1/2."
+    ],
+    "test": [
+     "Was ist 1/4 + 1/4 · 2?",
+     "Was ist (1/4 + 1/4) · 2?",
+     "Was ist 2/3 · 7/11 · 3/2?",
+     "Was ist 5/6 · 3/5 + 5/6 · 2/5?",
+     "Was ist 1 − 1/2 · 1/2?"
+    ],
+    "steps": [
+     "Rechne zuerst die Klammern aus.",
+     "Dann Punktrechnung vor Strichrechnung.",
+     "Suche Paare, die sich leicht zusammenfassen lassen.",
+     "Nutze das Distributivgesetz zum Ausklammern."
+    ],
+    "answers": [
+     "3/4",
+     "1",
+     "7/11",
+     "5/6",
+     "3/4"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l16": {
+   "de": {
+    "title": "Dezimalbrüche addieren und subtrahieren",
+    "theory": "Beim schriftlichen Addieren und Subtrahieren von Dezimalbrüchen steht Komma unter Komma. Fehlende Stellen füllt man mit Nullen auf. Dann rechnet man wie bei natürlichen Zahlen und setzt das Komma im Ergebnis an dieselbe Stelle.",
+    "sample": "12,4 + 3,75 + 0,8 = 16,95.",
+    "worked": "Komma unter Komma: 12,40 + 3,75 + 0,80. Die Hundertstel 0 + 5 + 0 = 5, die Zehntel 4 + 7 + 8 = 19 (9, Übertrag 1), die Einer 2 + 3 + 0 + 1 = 6, Zehner 1. Ergebnis 16,95.",
+    "exercises": [
+     "Berechne 4,56 + 12,8.",
+     "Berechne 10 − 3,47.",
+     "Berechne 0,75 + 1,6 + 2,05.",
+     "Berechne 25,3 − 7,856.",
+     "Lena kauft für 3,49 €, 1,25 € und 6,80 €. Sie zahlt mit 20 €. Rückgeld?"
+    ],
+    "test": [
+     "Was ist 2,5 + 1,75?",
+     "Was ist 6 − 0,4?",
+     "Was ist 3,08 + 0,92?",
+     "Was ist 10,1 − 9,99?",
+     "Was ist 0,3 + 0,03?"
+    ],
+    "steps": [
+     "Schreibe Komma unter Komma.",
+     "Fülle fehlende Stellen mit Nullen auf.",
+     "Rechne wie bei natürlichen Zahlen.",
+     "Setze das Komma im Ergebnis genau darunter."
+    ],
+    "answers": [
+     "4,25",
+     "5,6",
+     "4",
+     "0,11",
+     "0,33"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l17": {
+   "de": {
+    "title": "Dezimalbrüche multiplizieren und dividieren",
+    "theory": "Multiplizieren: Rechne ohne Komma und setze im Ergebnis so viele Nachkommastellen, wie beide Faktoren zusammen haben: 2,4 · 0,15 = 0,360. Dividieren: Verschiebe bei beiden Zahlen das Komma gleich weit, bis der Divisor eine natürliche Zahl ist: 7,2 : 0,3 = 72 : 3 = 24. Mit 10, 100, 1000 multiplizieren verschiebt das Komma nach rechts.",
+    "sample": "1,2 kg Käse kosten 18,60 €. Was kostet 1 kg?",
+    "worked": "18,60 : 1,2 = 186 : 12 = 15,5. Ein Kilogramm kostet 15,50 €.",
+    "exercises": [
+     "Berechne 3,5 · 1,2.",
+     "Berechne 0,04 · 0,3.",
+     "Berechne 9,6 : 0,4.",
+     "Berechne 4,5 · 1000 und 4,5 : 100.",
+     "Ein Liter Benzin kostet 1,79 €. Was kosten 42,5 l?"
+    ],
+    "test": [
+     "Was ist 0,5 · 0,5?",
+     "Was ist 2,4 · 10?",
+     "Was ist 3 : 0,5?",
+     "Was ist 1,44 : 1,2?",
+     "Was ist 0,7 · 0,02?"
+    ],
+    "steps": [
+     "Beim Multiplizieren: zuerst ohne Komma rechnen.",
+     "Zähle die Nachkommastellen beider Faktoren zusammen.",
+     "Beim Dividieren: Kommas verschieben, bis der Divisor ganzzahlig ist.",
+     "Prüfe mit einem Überschlag."
+    ],
+    "answers": [
+     "0,25",
+     "24",
+     "6",
+     "1,2",
+     "0,014"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l18": {
+   "de": {
+    "title": "Dezimalbrüche runden und Sachaufgaben",
+    "theory": "Gerundet wird nach der Ziffer rechts von der Rundungsstelle: 0 bis 4 abrunden, 5 bis 9 aufrunden. Geldbeträge rundet man meist auf Hundertstel (Cent). In Sachaufgaben gehören zur Lösung ein Überschlag, eine Rechnung und ein Antwortsatz mit Einheit.",
+    "sample": "3 Hefte kosten zusammen 4,99 €. Was kostet ein Heft ungefähr?",
+    "worked": "4,99 : 3 = 1,6633... Auf Cent gerundet: 1,66 €. Überschlag: 5 € : 3 ≈ 1,70 €, das passt.",
+    "exercises": [
+     "Runde 7,4562 auf Zehntel und auf Hundertstel.",
+     "Runde 12,995 auf Hundertstel.",
+     "Ein 5er-Pack Joghurt kostet 2,39 €. Was kostet ein Becher gerundet?",
+     "Ein Schritt ist 0,65 m lang. Wie viele Schritte sind etwa 1 km?",
+     "Ein Auto verbraucht 6,4 l auf 100 km. Wie viel für 275 km?"
+    ],
+    "test": [
+     "Wie lautet 3,148 auf Zehntel gerundet?",
+     "Wie lautet 0,995 auf Hundertstel gerundet?",
+     "Wie lautet 15,451 auf Ganze gerundet?",
+     "Wie viel kostet 1 von 4 Stück, wenn alle 4 zusammen 3 € kosten?",
+     "Wie lautet 2,6666 auf Hundertstel gerundet?"
+    ],
+    "steps": [
+     "Markiere die Rundungsstelle.",
+     "Schau auf die Ziffer rechts daneben.",
+     "Runde ab bei 0 bis 4, auf bei 5 bis 9.",
+     "Prüfe das Ergebnis mit einem Überschlag."
+    ],
+    "answers": [
+     "3,1",
+     "1,00",
+     "15",
+     "0,75 €",
+     "2,67"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l19": {
+   "de": {
+    "title": "Negative Zahlen kennenlernen",
+    "theory": "Zahlen kleiner als 0 heißen negative Zahlen; man schreibt sie mit Minuszeichen: −3. Sie kommen bei Temperaturen, Kontoständen oder Höhen unter dem Meeresspiegel vor. Auf dem Zahlenstrahl liegen sie links von 0. Je weiter links eine Zahl liegt, desto kleiner ist sie: −7 < −2.",
+    "sample": "Morgens zeigt das Thermometer −4 °C, mittags 3 °C. Die Temperatur ist um 7 Grad gestiegen.",
+    "worked": "Von −4 bis 0 sind es 4 Grad, von 0 bis 3 noch 3 Grad. Zusammen 4 + 3 = 7 Grad.",
+    "exercises": [
+     "Ordne: 3, −5, 0, −1, 2.",
+     "Wie viel Grad Unterschied liegen zwischen −8 °C und 5 °C?",
+     "Das Tote Meer liegt etwa 430 m unter dem Meeresspiegel. Schreibe als Zahl.",
+     "Ein Konto hat 50 € und man hebt 80 € ab. Wie ist der Kontostand?",
+     "Zeichne eine Zahlengerade von −10 bis 10."
+    ],
+    "test": [
+     "Welche Zahl ist kleiner: −3 oder −6?",
+     "Welche Temperatur ist es, wenn es von 2 °C um 5 Grad kälter wird?",
+     "Wie groß ist der Unterschied zwischen −4 und 4?",
+     "Welche Zahl liegt auf der Zahlengeraden genau zwischen −6 und 0?",
+     "Welche Zahl ist größer: 0 oder −1?"
+    ],
+    "steps": [
+     "Zeichne eine Zahlengerade mit 0 in der Mitte.",
+     "Negative Zahlen liegen links, positive rechts.",
+     "Weiter links bedeutet kleiner.",
+     "Für Unterschiede zähle die Schritte über die 0."
+    ],
+    "answers": [
+     "−6",
+     "−3 °C",
+     "8",
+     "−3",
+     "0"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l20": {
+   "de": {
+    "title": "Koordinatensystem mit negativen Zahlen",
+    "theory": "Mit negativen Zahlen wird das Koordinatensystem in alle Richtungen erweitert. Die Achsen teilen die Ebene in vier Quadranten. Ein Punkt P(x | y) hat zuerst die x-Koordinate (rechts/links), dann die y-Koordinate (oben/unten). Der Ursprung ist O(0 | 0).",
+    "sample": "Der Punkt A(−3 | 2) liegt 3 Einheiten links vom Ursprung und 2 Einheiten nach oben.",
+    "worked": "Negative x-Werte liegen links, negative y-Werte unten. A liegt also im zweiten Quadranten (oben links).",
+    "exercises": [
+     "Zeichne A(2 | 3), B(−4 | 1), C(−2 | −3), D(3 | −2).",
+     "Verbinde die Punkte zu einem Viereck. Welche Form entsteht?",
+     "Spiegle P(4 | 1) an der y-Achse.",
+     "In welchem Quadranten liegen alle Punkte mit x < 0 und y < 0?",
+     "Gib drei Punkte auf der x-Achse an."
+    ],
+    "test": [
+     "In welchem Quadranten liegt Q(5 | −2)?",
+     "Welche Koordinaten hat der Ursprung?",
+     "Welche y-Koordinate haben alle Punkte auf der x-Achse?",
+     "Welche Koordinaten hat P(3 | 4) nach Spiegelung an der x-Achse?",
+     "In welchem Quadranten liegt R(−1 | −6)?"
+    ],
+    "steps": [
+     "Starte im Ursprung O(0 | 0).",
+     "Gehe um den x-Wert nach rechts (positiv) oder links (negativ).",
+     "Gehe um den y-Wert nach oben (positiv) oder unten (negativ).",
+     "Markiere den Punkt und beschrifte ihn."
+    ],
+    "answers": [
+     "im vierten Quadranten",
+     "O(0 | 0)",
+     "0",
+     "(3 | −4)",
+     "im dritten Quadranten"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l21": {
+   "de": {
+    "title": "Winkel messen und zeichnen",
+    "theory": "Ein Winkel wird von zwei Schenkeln mit gemeinsamem Scheitelpunkt gebildet und in Grad (°) gemessen. Winkelarten: spitz (< 90°), recht (90°), stumpf (zwischen 90° und 180°), gestreckt (180°), überstumpf (> 180°), Vollwinkel (360°). Gemessen wird mit dem Geodreieck.",
+    "sample": "Die Zeiger einer Uhr bilden um 3 Uhr einen rechten Winkel (90°), um 4 Uhr einen Winkel von 120°.",
+    "worked": "Zwischen zwei Zahlen auf dem Zifferblatt liegen 360° : 12 = 30°. Um 4 Uhr sind es 4 Abstände: 4 · 30° = 120°.",
+    "exercises": [
+     "Zeichne Winkel von 35°, 90° und 145°.",
+     "Miss die Winkel in einem gezeichneten Dreieck.",
+     "Zeichne einen Winkel von 250°.",
+     "Welchen Winkel bilden die Uhrzeiger um 2 Uhr?",
+     "Bestimme die Winkelart: 179°, 181°, 89°."
+    ],
+    "test": [
+     "Wie heißt ein Winkel von 90°?",
+     "Wie heißt ein Winkel zwischen 90° und 180°?",
+     "Wie viel Grad hat ein Vollwinkel?",
+     "Welchen Winkel bilden die Uhrzeiger um 6 Uhr?",
+     "Wie heißt ein Winkel kleiner als 90°?"
+    ],
+    "steps": [
+     "Lege die Mittelmarkierung des Geodreiecks auf den Scheitelpunkt.",
+     "Lege die Grundlinie auf einen Schenkel.",
+     "Lies am anderen Schenkel auf der passenden Skala ab.",
+     "Prüfe mit der Winkelart, ob das Ergebnis passt."
+    ],
+    "answers": [
+     "rechter Winkel",
+     "stumpfer Winkel",
+     "360°",
+     "180°",
+     "spitzer Winkel"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l22": {
+   "de": {
+    "title": "Kreis und Kreisdiagramm",
+    "theory": "Ein Kreis besteht aus allen Punkten mit gleichem Abstand r (Radius) vom Mittelpunkt M; der Durchmesser ist d = 2r. Im Kreisdiagramm entspricht der ganze Kreis 100 % bzw. 360°; ein Anteil von 25 % ist also ein Winkel von 90°, 1 % entspricht 3,6°.",
+    "sample": "In einer Umfrage nutzen 50 % das Rad, 30 % den Bus und 20 % gehen zu Fuß.",
+    "worked": "Winkel: 50 % → 180°, 30 % → 108°, 20 % → 72°. Zusammen 360°, also ist das Kreisdiagramm vollständig.",
+    "exercises": [
+     "Zeichne einen Kreis mit r = 3,5 cm.",
+     "Zeichne ein Kreisdiagramm: 40 % Fußball, 35 % Basketball, 25 % Schwimmen.",
+     "Wie viel Grad entsprechen 1/8 des Kreises?",
+     "Zeichne ein Muster aus Kreisen mit dem Zirkel.",
+     "Welche Anteile zeigen die Winkel 90°, 120° und 150°?"
+    ],
+    "test": [
+     "Wie lang ist der Durchmesser bei r = 6 cm?",
+     "Wie viel Grad entsprechen 50 % im Kreisdiagramm?",
+     "Wie viel Grad entsprechen 10 %?",
+     "Wie viel Prozent zeigt ein Winkel von 90°?",
+     "Wie viel Grad entsprechen 1/3 des Kreises?"
+    ],
+    "steps": [
+     "Rechne jeden Anteil in Prozent um.",
+     "Multipliziere die Prozentzahl mit 3,6°.",
+     "Zeichne die Winkel nacheinander vom Mittelpunkt aus.",
+     "Prüfe, ob alle Winkel zusammen 360° ergeben."
+    ],
+    "answers": [
+     "12 cm",
+     "180°",
+     "36°",
+     "25 %",
+     "120°"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l23": {
+   "de": {
+    "title": "Punktsymmetrie und Drehsymmetrie",
+    "theory": "Eine Figur ist punktsymmetrisch, wenn sie bei einer Drehung um 180° um ein Zentrum Z auf sich selbst fällt. Zueinander gehörende Punkte liegen gleich weit von Z entfernt auf einer Geraden durch Z. Eine Figur ist drehsymmetrisch, wenn sie schon bei einer kleineren Drehung (z. B. 90° oder 120°) auf sich fällt.",
+    "sample": "Ein Quadrat ist drehsymmetrisch mit 90°, 180° und 270°; ein Parallelogramm ist punktsymmetrisch.",
+    "worked": "Dreht man das Quadrat um seinen Mittelpunkt um 90°, liegt es wieder genau an derselben Stelle. Beim Parallelogramm klappt das erst nach 180°, deshalb ist es punktsymmetrisch, aber nicht mit 90° drehsymmetrisch.",
+    "exercises": [
+     "Welche Großbuchstaben sind punktsymmetrisch: N, S, Z, H, A?",
+     "Ergänze eine Figur punktsymmetrisch zu Z.",
+     "Spiegle das Dreieck A(1 | 1), B(3 | 1), C(2 | 3) am Punkt Z(0 | 0).",
+     "Bei welchem Drehwinkel fällt ein gleichseitiges Dreieck auf sich?",
+     "Entwirf ein drehsymmetrisches Muster."
+    ],
+    "test": [
+     "Um wie viel Grad dreht man bei Punktsymmetrie?",
+     "Ist ein Rechteck punktsymmetrisch?",
+     "Ist der Buchstabe A punktsymmetrisch?",
+     "Welcher kleinste Drehwinkel gilt beim regelmäßigen Sechseck?",
+     "Wohin fällt P(2 | 5) bei Punktspiegelung am Ursprung?"
+    ],
+    "steps": [
+     "Wähle das Symmetriezentrum Z.",
+     "Verbinde einen Punkt mit Z und verlängere über Z hinaus.",
+     "Trage dieselbe Länge auf der anderen Seite ab.",
+     "Wiederhole für alle Eckpunkte und verbinde sie."
+    ],
+    "answers": [
+     "180°",
+     "Ja",
+     "Nein",
+     "60°",
+     "(−2 | −5)"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l24": {
+   "de": {
+    "title": "Zuordnungen in Tabellen und Schaubildern",
+    "theory": "Eine Zuordnung ordnet einer Größe eine andere zu, z. B. jeder Uhrzeit eine Temperatur. Zuordnungen kann man in Worten, Tabellen und Schaubildern (Graphen) darstellen. Am Graphen liest man ab, wann ein Wert steigt, fällt oder gleich bleibt.",
+    "sample": "Ein Wanderer: 9 Uhr 0 km, 10 Uhr 4 km, 11 Uhr 8 km, 12 Uhr 8 km (Pause), 13 Uhr 12 km.",
+    "worked": "Im Schaubild steigt der Graph bis 11 Uhr gleichmäßig, bleibt dann eine Stunde waagerecht (Pause) und steigt danach wieder. Waagerecht bedeutet: Die Strecke ändert sich nicht.",
+    "exercises": [
+     "Zeichne das Schaubild zur Wanderung.",
+     "Lies ab: Wie weit war der Wanderer um 10:30 Uhr?",
+     "Erfinde eine Geschichte zu einem gegebenen Graphen.",
+     "Lege eine Tabelle zu deiner Körpergröße in den letzten Jahren an.",
+     "Welche Achse ist bei Zeitverläufen meist die waagerechte?"
+    ],
+    "test": [
+     "Was bedeutet ein waagerechter Graph bei der Wanderung?",
+     "Wie viele km schafft der Wanderer im Beispiel pro Stunde beim Gehen?",
+     "Wie weit ist er im Beispiel um 13 Uhr?",
+     "Auf welcher Achse trägt man im Beispiel die Uhrzeit ab?",
+     "Wie lange macht er im Beispiel Pause?"
+    ],
+    "steps": [
+     "Lies, welche Größen einander zugeordnet sind.",
+     "Trage die Werte in eine Tabelle ein.",
+     "Wähle sinnvolle Einteilungen der Achsen.",
+     "Zeichne die Punkte und beschreibe den Verlauf."
+    ],
+    "answers": [
+     "Er macht Pause, die Strecke ändert sich nicht.",
+     "4 km",
+     "12 km",
+     "auf der waagerechten Achse",
+     "1 Stunde"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l25": {
+   "de": {
+    "title": "Relative Häufigkeit und Median",
+    "theory": "Die relative Häufigkeit ist der Anteil eines Ergebnisses an allen: absolute Häufigkeit : Gesamtzahl. Sie wird als Bruch, Dezimalbruch oder in Prozent angegeben. Der Median (Zentralwert) ist der mittlere Wert der geordneten Liste; bei gerader Anzahl der Mittelwert der beiden mittleren Werte.",
+    "sample": "Von 40 Würfen landet eine Münze 18-mal auf Kopf. Relative Häufigkeit: 18/40 = 0,45 = 45 %.",
+    "worked": "Wir teilen die absolute Häufigkeit 18 durch die Gesamtzahl 40. Je öfter man wirft, desto näher liegt der Wert meist bei 50 %.",
+    "exercises": [
+     "Würfle 50-mal und berechne die relative Häufigkeit der Sechs.",
+     "Bestimme den Median: 4, 9, 2, 7, 5.",
+     "Bestimme den Median: 12, 3, 8, 10.",
+     "In 25 Spielen gewinnt Team A 15-mal. Gib die relative Häufigkeit in Prozent an.",
+     "Wann ist der Median aussagekräftiger als der Mittelwert?"
+    ],
+    "test": [
+     "Was ist der Median von 3, 8, 5?",
+     "Was ist der Median von 2, 4, 6, 10?",
+     "Wie groß ist die relative Häufigkeit, wenn 6 von 30 Schülern Brillen tragen?",
+     "Wie viel Prozent sind 9 von 20?",
+     "Was ist der Median von 1, 1, 2, 9, 100?"
+    ],
+    "steps": [
+     "Für die relative Häufigkeit: absolute Häufigkeit durch Gesamtzahl teilen.",
+     "Gib das Ergebnis als Bruch, Dezimalzahl oder Prozent an.",
+     "Für den Median: Ordne die Werte der Größe nach.",
+     "Bestimme den mittleren Wert bzw. den Mittelwert der beiden mittleren."
+    ],
+    "answers": [
+     "5",
+     "5",
+     "1/5 = 20 %",
+     "45 %",
+     "2"
+    ]
+   }
+  }
+ }
+}
