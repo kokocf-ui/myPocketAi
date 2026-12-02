@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "c3ec3513fb4932ca3ef1d36b36abfaf9227de63935184ef5fa8b933baea45857",
+ "version": "13d9fc2911d0935243eaaae006d5c94916c5564befbcf3a92af02fd92d38f6d2",
  "years": [
   {
    "country": "AD",
@@ -455,6 +455,71 @@
      "name": "Svenska",
      "file": "sv-1",
      "version": "95ad42763e319c3e254a41123b8de021b950e6efa695ecf3f2fce94c92652270"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CP",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cp",
+     "version": "b5657a6a2b21c3e6c3a97edf95aa60e757a69c115b684483064af0d063641d1c"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CE1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-ce1",
+     "version": "44d93df8f95a9b2ee06bbb2267c673b71394bec6d66b7f8824aa9392a5eb57fe"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CE2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-ce2",
+     "version": "7b182d3602cab3705316d88c9693e4ef8bc759eb28a5aec9aa97bf2b2aaf46ec"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm1",
+     "version": "8b131442dc071ba50d9857563175f0855bb14681ad2c25859125afa9ae74cc40"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm2",
+     "version": "208d201229b4b12dd246b149b255f8bf8e12bf697d3b5d4f9c18f0316d426837"
     }
    ]
   },

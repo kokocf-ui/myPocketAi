@@ -1,0 +1,895 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CE1",
+ "version": "44d93df8f95a9b2ee06bbb2267c673b71394bec6d66b7f8824aa9392a5eb57fe",
+ "source": "https://www.education.gouv.fr/sites/default/files/document/Annexe%203%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20du%20cycle%202-403818.pdf",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 2 (BO n° 41 du 31 octobre 2024, en vigueur depuis la rentrée 2025), attendus de fin de CE1 : lecture fluide, compréhension, écriture de textes courts, orthographe, vocabulaire, grammaire et conjugaison",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · CE1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Lire avec fluidité",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l01",
+    "eu-year-fr-beginner-ce1-l02",
+    "eu-year-fr-beginner-ce1-l03",
+    "eu-year-fr-beginner-ce1-l04",
+    "eu-year-fr-beginner-ce1-l05",
+    "eu-year-fr-beginner-ce1-l06"
+   ]
+  },
+  {
+   "title": "Écrire des textes courts",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l07",
+    "eu-year-fr-beginner-ce1-l08",
+    "eu-year-fr-beginner-ce1-l09",
+    "eu-year-fr-beginner-ce1-l10",
+    "eu-year-fr-beginner-ce1-l11",
+    "eu-year-fr-beginner-ce1-l12"
+   ]
+  },
+  {
+   "title": "Grammaire et conjugaison",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l13",
+    "eu-year-fr-beginner-ce1-l14",
+    "eu-year-fr-beginner-ce1-l15",
+    "eu-year-fr-beginner-ce1-l16",
+    "eu-year-fr-beginner-ce1-l17",
+    "eu-year-fr-beginner-ce1-l18"
+   ]
+  },
+  {
+   "title": "Vocabulaire et orthographe",
+   "keys": [
+    "eu-year-fr-beginner-ce1-l19",
+    "eu-year-fr-beginner-ce1-l20",
+    "eu-year-fr-beginner-ce1-l21",
+    "eu-year-fr-beginner-ce1-l22",
+    "eu-year-fr-beginner-ce1-l23",
+    "eu-year-fr-beginner-ce1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-ce1-l01": {
+   "fr": {
+    "title": "Les sons complexes : ain, ein, eau, au",
+    "theory": "Certains sons s’écrivent de plusieurs façons. Le son [in] peut s’écrire in, ain, ein ou im. Le son [o] peut s’écrire o, au ou eau. Il faut les reconnaître pour lire sans hésiter.",
+    "sample": "« un bateau », « du pain », « la peinture ».",
+    "worked": "Dans « bateau », eau fait [o]. Dans « pain », ain fait [in]. Dans « peinture », ein fait [in]. On lit chaque groupe comme un seul son.",
+    "exercises": [
+     "Lis : main, train, bain.",
+     "Lis : chapeau, gâteau, oiseau.",
+     "Entoure le son [o] dans « automne ».",
+     "Lis « plein » et « frein ».",
+     "Classe : jaune, peinture, seau, nain."
+    ],
+    "test": [
+     "Comment peut s’écrire le son [o] ?",
+     "Quel son fait « ain » ?",
+     "Lis « château ».",
+     "Quel son entends-tu dans « ceinture » ?",
+     "Lis « faute »."
+    ],
+    "steps": [
+     "Repère le groupe de lettres.",
+     "Dis le son qu’il fait.",
+     "Pour finir : Lis le mot entier."
+    ],
+    "answers": [
+     "o, au ou eau",
+     "[in]",
+     "château",
+     "[in]",
+     "faute"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l02": {
+   "fr": {
+    "title": "Les lettres qui changent de son : c et g",
+    "theory": "La lettre c fait [k] devant a, o, u (« cave ») et [s] devant e, i, y (« cerise »). La lettre g fait [g] devant a, o, u (« gare ») et [j] devant e, i, y (« girafe »). Avec ç et ge, on garde le son doux : « garçon », « nageoire ».",
+    "sample": "« cinéma » et « carotte ».",
+    "worked": "Dans « cinéma », c est devant i : il fait [s]. Dans « carotte », c est devant a : il fait [k].",
+    "exercises": [
+     "Lis : ceci, cola, cube.",
+     "Lis : gilet, gomme, gare.",
+     "Lis « leçon ».",
+     "Classe : glace, cygne, ciel, coq.",
+     "Lis « pigeon »."
+    ],
+    "test": [
+     "Quel son fait c devant e ?",
+     "Quel son fait g devant a ?",
+     "Pourquoi met-on une cédille dans « garçon » ?",
+     "Lis « génie ».",
+     "Quel son fait c dans « cube » ?"
+    ],
+    "steps": [
+     "Regarde la lettre après c ou g.",
+     "Choisis le son dur ou doux.",
+     "Pour finir : Lis le mot."
+    ],
+    "answers": [
+     "[s]",
+     "[g]",
+     "pour que c fasse [s] devant o",
+     "génie",
+     "[k]"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l03": {
+   "fr": {
+    "title": "Lire de manière fluide",
+    "theory": "Lire de manière fluide, c’est lire assez vite, sans se tromper et avec le ton, en regroupant les mots qui vont ensemble. On s’entraîne en relisant plusieurs fois le même texte et en mesurant ses progrès.",
+    "sample": "« Le petit chat gris / dort sur le canapé. »",
+    "worked": "On lit d’un seul souffle « Le petit chat gris », puis « dort sur le canapé ». Les groupes de mots rendent la lecture plus fluide.",
+    "exercises": [
+     "Lis un texte court trois fois et compare.",
+     "Découpe en groupes : « Ma grande sœur lit un livre. »",
+     "Lis une phrase avec une question.",
+     "Lis un dialogue avec un camarade.",
+     "Compte les mots lus en une minute."
+    ],
+    "test": [
+     "Que veut dire lire de façon fluide ?",
+     "Pourquoi relire plusieurs fois ?",
+     "Faut-il lire mot par mot ?",
+     "Que regroupe-t-on en lisant ?",
+     "Comment mesurer ses progrès ?"
+    ],
+    "steps": [
+     "Lis le texte une première fois.",
+     "Repère les groupes de mots.",
+     "Ensuite : Relis avec le ton.",
+     "Compare avec la lecture d’avant."
+    ],
+    "answers": [
+     "lire assez vite, sans erreur et avec le ton",
+     "pour progresser",
+     "non, par groupes",
+     "les mots qui vont ensemble",
+     "en comptant les mots lus en une minute"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l04": {
+   "fr": {
+    "title": "Comprendre les personnages",
+    "theory": "Dans une histoire, les personnages ont des pensées, des émotions et des raisons d’agir. Pour comprendre, on se demande : que veut le personnage ? que ressent-il ? pourquoi fait-il cela ?",
+    "sample": "Zoé cache le vase cassé derrière le rideau.",
+    "worked": "Zoé a peur d’être grondée. Le texte ne le dit pas, mais on le comprend à son action : elle cache le vase.",
+    "exercises": [
+     "Que ressent Zoé ?",
+     "Pourquoi cache-t-elle le vase ?",
+     "Que pourrait-elle faire d’autre ?",
+     "Trouve dans un album un personnage triste.",
+     "Explique ce que veut le loup dans un conte."
+    ],
+    "test": [
+     "Quelles questions se pose-t-on sur un personnage ?",
+     "Le texte dit-il toujours ce que ressent le personnage ?",
+     "Que cache Zoé ?",
+     "Comment devine-t-on son émotion ?",
+     "Pourquoi comprendre les personnages ?"
+    ],
+    "steps": [
+     "D’abord : Lis le passage.",
+     "Cherche ce que fait le personnage.",
+     "Devine ce qu’il ressent.",
+     "Pour finir : Explique pourquoi."
+    ],
+    "answers": [
+     "que veut-il, que ressent-il, pourquoi agit-il",
+     "non",
+     "le vase cassé",
+     "à son action",
+     "pour mieux comprendre l’histoire"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l05": {
+   "fr": {
+    "title": "Lire un texte documentaire",
+    "theory": "Un texte documentaire donne des informations vraies sur le monde : les animaux, les métiers, les pays. Il contient souvent un titre, des sous-titres, des photos et des légendes.",
+    "sample": "Titre : « Le hérisson ». Sous-titre : « Ce qu’il mange ».",
+    "worked": "Le titre dit de quoi parle le texte. Le sous-titre aide à trouver vite l’information : ici, la nourriture du hérisson.",
+    "exercises": [
+     "Trouve le titre d’un documentaire.",
+     "Lis une légende de photo.",
+     "Où chercher ce que mange le hérisson ?",
+     "Compare un conte et un documentaire.",
+     "Écris une question sur un animal."
+    ],
+    "test": [
+     "Que donne un texte documentaire ?",
+     "À quoi sert un sous-titre ?",
+     "Qu’est-ce qu’une légende ?",
+     "Un documentaire raconte-t-il une histoire inventée ?",
+     "Quel sous-titre parle de la nourriture du hérisson ?"
+    ],
+    "steps": [
+     "D’abord : Lis le titre.",
+     "Regarde les sous-titres.",
+     "Trouve la partie utile.",
+     "Lis-la attentivement."
+    ],
+    "answers": [
+     "des informations vraies",
+     "à trouver vite une information",
+     "un petit texte qui explique une image",
+     "non",
+     "« Ce qu’il mange »"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l06": {
+   "fr": {
+    "title": "Les fables et les poèmes",
+    "theory": "Une fable est une courte histoire, souvent avec des animaux, qui donne une leçon appelée morale. Un poème est un texte écrit en vers, souvent avec des rimes : des mots qui finissent par le même son.",
+    "sample": "« Le Corbeau et le Renard » de Jean de La Fontaine.",
+    "worked": "Le renard flatte le corbeau pour lui prendre son fromage. La morale : il ne faut pas écouter les flatteurs.",
+    "exercises": [
+     "Raconte la fable du corbeau et du renard.",
+     "Trouve deux mots qui riment avec « chat ».",
+     "Récite un court poème.",
+     "Quelle est la morale de la fable ?",
+     "Écris deux vers qui riment."
+    ],
+    "test": [
+     "Qu’est-ce qu’une morale ?",
+     "Qui a écrit « Le Corbeau et le Renard » ?",
+     "Qu’est-ce qu’une rime ?",
+     "Que veut le renard ?",
+     "Comment s’appelle une ligne de poème ?"
+    ],
+    "steps": [
+     "D’abord : Lis le texte.",
+     "Repère les personnages ou les rimes.",
+     "Ensuite : Cherche la leçon.",
+     "Pour finir : Récite ou explique."
+    ],
+    "answers": [
+     "la leçon de la fable",
+     "Jean de La Fontaine",
+     "des mots qui finissent par le même son",
+     "le fromage du corbeau",
+     "un vers"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l07": {
+   "fr": {
+    "title": "Écrire une phrase complète",
+    "theory": "Une phrase complète dit de qui on parle et ce qu’on en dit. On peut l’allonger avec des précisions : où ? quand ? comment ? Elle commence par une majuscule et finit par un point.",
+    "sample": "« Le chien court. » → « Ce matin, le chien court vite dans le parc. »",
+    "worked": "On a ajouté quand (ce matin), comment (vite) et où (dans le parc). La phrase est plus précise.",
+    "exercises": [
+     "Allonge : « Le bébé dort. »",
+     "Ajoute où : « Les enfants jouent… »",
+     "Ajoute quand : « … nous allons à la piscine. »",
+     "Écris une phrase avec où et quand.",
+     "Corrige : « hier je suis allé au parc »"
+    ],
+    "test": [
+     "Que dit une phrase complète ?",
+     "Quelles questions permettent d’allonger une phrase ?",
+     "Dans l’exemple, où court le chien ?",
+     "Corrige « le chat miaule ».",
+     "Que met-on à la fin ?"
+    ],
+    "steps": [
+     "Écris la phrase simple.",
+     "Ensuite : Ajoute où ou quand.",
+     "Vérifie majuscule et point."
+    ],
+    "answers": [
+     "de qui on parle et ce qu’on en dit",
+     "où, quand, comment",
+     "dans le parc",
+     "Le chat miaule.",
+     "un point"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l08": {
+   "fr": {
+    "title": "Écrire une suite d’histoire",
+    "theory": "Pour écrire la suite d’une histoire, on relit le début, on garde les mêmes personnages et on imagine ce qui va se passer. On utilise des mots qui relient : puis, ensuite, alors, enfin.",
+    "sample": "Début : « Un petit lapin trouve une clé dorée. » Suite : « Alors, il cherche la porte. Enfin, il ouvre un coffre plein de carottes. »",
+    "worked": "On garde le lapin et la clé. Les mots « alors » et « enfin » relient les actions dans l’ordre.",
+    "exercises": [
+     "Écris deux phrases de suite pour le lapin.",
+     "Utilise « puis » dans une phrase.",
+     "Imagine une fin différente.",
+     "Relis et vérifie l’ordre des actions.",
+     "Donne un titre à ton histoire."
+    ],
+    "test": [
+     "Que garde-t-on dans une suite ?",
+     "Cite trois mots qui relient.",
+     "Que trouve le lapin ?",
+     "Que contient le coffre ?",
+     "Pourquoi relire ?"
+    ],
+    "steps": [
+     "D’abord : Relis le début.",
+     "Ensuite : Imagine la suite.",
+     "Écris avec des mots qui relient.",
+     "Relis toute ton histoire du début à la fin."
+    ],
+    "answers": [
+     "les mêmes personnages",
+     "puis, ensuite, enfin",
+     "une clé dorée",
+     "des carottes",
+     "pour vérifier l’ordre et les erreurs"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l09": {
+   "fr": {
+    "title": "Décrire un objet ou un animal",
+    "theory": "Décrire, c’est dire comment est quelque chose : sa taille, sa forme, sa couleur, sa matière. On utilise des adjectifs comme « grand », « rond », « doux ». On peut organiser la description du général au détail.",
+    "sample": "« Mon chat est petit et gris. Il a de longues moustaches blanches. »",
+    "worked": "On dit d’abord la taille et la couleur, puis un détail (les moustaches). Les adjectifs « petit », « gris », « longues », « blanches » précisent.",
+    "exercises": [
+     "Décris ta trousse en deux phrases.",
+     "Trouve trois adjectifs pour une pomme.",
+     "Décris un animal sans dire son nom.",
+     "Ajoute un adjectif : un ___ ballon.",
+     "Fais deviner un objet à un camarade."
+    ],
+    "test": [
+     "Que fait-on quand on décrit ?",
+     "Cite deux adjectifs de l’exemple.",
+     "Par quoi commence-t-on souvent ?",
+     "Quel détail décrit le chat ?",
+     "Un adjectif dit-il comment est le nom ?"
+    ],
+    "steps": [
+     "D’abord : Observe bien.",
+     "Dis la taille et la couleur.",
+     "Ensuite : Ajoute un détail.",
+     "Relis ta description."
+    ],
+    "answers": [
+     "on dit comment est quelque chose",
+     "petit et gris",
+     "par le général",
+     "les moustaches",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l10": {
+   "fr": {
+    "title": "Écrire une liste et une invitation",
+    "theory": "Certains textes servent à agir. Une liste range des mots les uns sous les autres, par exemple pour faire les courses. Une invitation dit qui invite, pour quoi, où, quand.",
+    "sample": "« Léa t’invite à son anniversaire samedi 14 juin, à 15 h, chez elle. »",
+    "worked": "L’invitation donne qui (Léa), quoi (anniversaire), quand (samedi 14 juin à 15 h) et où (chez elle).",
+    "exercises": [
+     "Écris la liste du matériel de ta trousse.",
+     "Écris une liste de courses de cinq mots.",
+     "Écris une invitation à un goûter.",
+     "Vérifie que ton invitation dit où et quand.",
+     "Range ta liste par ordre alphabétique."
+    ],
+    "test": [
+     "À quoi sert une liste ?",
+     "Que doit dire une invitation ?",
+     "Qui invite dans l’exemple ?",
+     "À quelle heure est la fête ?",
+     "Comment écrit-on une liste ?"
+    ],
+    "steps": [
+     "Choisis le type de texte.",
+     "Écris les informations utiles.",
+     "Vérifie qu’il ne manque rien."
+    ],
+    "answers": [
+     "à ranger des mots pour agir",
+     "qui, quoi, où, quand",
+     "Léa",
+     "à 15 h",
+     "les mots les uns sous les autres"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l11": {
+   "fr": {
+    "title": "Les majuscules et la ponctuation",
+    "theory": "On met une majuscule au début d’une phrase et aux noms propres (prénoms, villes, pays). Le point termine une phrase, le point d’interrogation une question, le point d’exclamation une émotion.",
+    "sample": "« Est-ce que Hugo habite à Lyon ? »",
+    "worked": "Majuscule au début (Est-ce), à Hugo et à Lyon (noms propres). Le point d’interrogation montre que c’est une question.",
+    "exercises": [
+     "Corrige : « mon amie sara habite à paris »",
+     "Mets la ponctuation : « Tu viens »",
+     "Mets la ponctuation : « Quelle belle surprise »",
+     "Entoure les noms propres : Tom va à Nice.",
+     "Écris une question à ton maître."
+    ],
+    "test": [
+     "Où met-on une majuscule ?",
+     "Quel signe pour une question ?",
+     "Quel signe pour une émotion ?",
+     "Pourquoi « Lyon » prend-il une majuscule ?",
+     "Corrige : « léo est content »"
+    ],
+    "steps": [
+     "Repère le début de la phrase.",
+     "Repère les noms propres.",
+     "Choisis le bon signe de fin."
+    ],
+    "answers": [
+     "au début de la phrase et aux noms propres",
+     "le point d’interrogation",
+     "le point d’exclamation",
+     "c’est un nom propre",
+     "Léo est content."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l12": {
+   "fr": {
+    "title": "Améliorer son texte",
+    "theory": "Après avoir écrit, on améliore son texte : on évite les répétitions en utilisant il, elle, ils ou un autre mot, on ajoute des précisions et on corrige l’orthographe avec un outil (affichage, dictionnaire).",
+    "sample": "« Le chien joue. Le chien court. » → « Le chien joue. Il court. »",
+    "worked": "On remplace le second « Le chien » par « Il » : le texte est moins répétitif et on comprend toujours.",
+    "exercises": [
+     "Supprime la répétition : « Marie chante. Marie danse. »",
+     "Ajoute un adjectif à ta phrase.",
+     "Vérifie un mot dans le dictionnaire.",
+     "Relis ton texte à voix haute.",
+     "Échange ton texte et donne un conseil."
+    ],
+    "test": [
+     "Comment éviter une répétition ?",
+     "Par quoi remplace-t-on « le chien » ?",
+     "Quel outil aide pour l’orthographe ?",
+     "Pourquoi relire à voix haute ?",
+     "Remplace « Paul » par un pronom."
+    ],
+    "steps": [
+     "D’abord : Relis ton texte.",
+     "Cherche les répétitions.",
+     "Remplace ou précise.",
+     "Pour finir : Corrige les mots."
+    ],
+    "answers": [
+     "en utilisant il, elle ou un autre mot",
+     "par « il »",
+     "le dictionnaire",
+     "pour entendre ce qui ne va pas",
+     "il"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l13": {
+   "fr": {
+    "title": "Le nom, le déterminant et l’adjectif",
+    "theory": "Le groupe nominal contient au moins un déterminant et un nom : « le vélo ». On peut ajouter un adjectif qui précise le nom : « le vélo rouge », « une petite fille ». L’adjectif change avec le nom.",
+    "sample": "« une grande maison blanche »",
+    "worked": "« une » est le déterminant, « maison » le nom, « grande » et « blanche » sont des adjectifs qui précisent le nom.",
+    "exercises": [
+     "Souligne le nom : un joli papillon.",
+     "Entoure l’adjectif : la mer bleue.",
+     "Ajoute un adjectif : un ___ chien.",
+     "Trouve le déterminant : des pommes vertes.",
+     "Écris un groupe nominal avec deux adjectifs."
+    ],
+    "test": [
+     "Que contient un groupe nominal ?",
+     "Que fait l’adjectif ?",
+     "Dans « la mer bleue », quel est l’adjectif ?",
+     "Quel est le nom dans « une petite fille » ?",
+     "Cite deux déterminants."
+    ],
+    "steps": [
+     "D’abord : Trouve le nom.",
+     "Trouve le petit mot devant.",
+     "Cherche le mot qui précise le nom."
+    ],
+    "answers": [
+     "un déterminant et un nom",
+     "il précise le nom",
+     "bleue",
+     "fille",
+     "le, une"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l14": {
+   "fr": {
+    "title": "Singulier et pluriel",
+    "theory": "Un nom est au singulier quand il y en a un, au pluriel quand il y en a plusieurs. Au pluriel, on ajoute souvent un s : « un chat », « des chats ». Les noms en -eau prennent un x : « des bateaux ».",
+    "sample": "« le livre » → « les livres ».",
+    "worked": "Le déterminant devient « les » et le nom prend un s. On n’entend pas le s, mais on l’écrit.",
+    "exercises": [
+     "Mets au pluriel : une fleur.",
+     "Mets au pluriel : un gâteau.",
+     "Mets au singulier : des tables.",
+     "Entoure les noms au pluriel : un chat, des amis, le sac.",
+     "Écris « deux » devant un nom et accorde."
+    ],
+    "test": [
+     "Qu’est-ce que le pluriel ?",
+     "Que met-on souvent à la fin d’un nom pluriel ?",
+     "Pluriel de « bateau » ?",
+     "Entend-on le s du pluriel ?",
+     "Singulier de « des jeux » ?"
+    ],
+    "steps": [
+     "Regarde le déterminant.",
+     "Décide singulier ou pluriel.",
+     "Ajoute s ou x si besoin."
+    ],
+    "answers": [
+     "quand il y en a plusieurs",
+     "un s",
+     "bateaux",
+     "non",
+     "un jeu"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l15": {
+   "fr": {
+    "title": "Masculin et féminin",
+    "theory": "Un nom peut être masculin (« le », « un ») ou féminin (« la », « une »). Certains noms changent au féminin : « un ami / une amie », « un chat / une chatte ». L’adjectif s’accorde aussi : « un petit chien », « une petite chienne ».",
+    "sample": "« un grand cousin » → « une grande cousine ».",
+    "worked": "Le déterminant devient « une », le nom et l’adjectif prennent un e au féminin.",
+    "exercises": [
+     "Mets au féminin : un voisin.",
+     "Mets au féminin : un lapin blanc.",
+     "Trouve le masculin de « une marchande ».",
+     "Classe : la lune, le soleil, une table, un livre.",
+     "Accorde : une robe (vert)."
+    ],
+    "test": [
+     "Quels déterminants pour le féminin ?",
+     "Féminin de « ami » ?",
+     "Féminin de « grand » ?",
+     "« soleil » est-il masculin ou féminin ?",
+     "Accorde : une maison (petit)."
+    ],
+    "steps": [
+     "Regarde le déterminant.",
+     "Ensuite : Trouve le genre.",
+     "Accorde nom et adjectif."
+    ],
+    "answers": [
+     "la, une",
+     "amie",
+     "grande",
+     "masculin",
+     "petite"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l16": {
+   "fr": {
+    "title": "Le verbe et son sujet",
+    "theory": "Le verbe dit ce que fait ou ce qu’est le sujet. Le sujet répond à la question « qui est-ce qui ? ». Le verbe s’accorde avec son sujet : « il chante », « ils chantent ».",
+    "sample": "« Les oiseaux chantent. »",
+    "worked": "Qui est-ce qui chante ? Les oiseaux : c’est le sujet. Le sujet est au pluriel, donc le verbe se termine par -nt.",
+    "exercises": [
+     "Souligne le verbe : Mon frère dessine.",
+     "Trouve le sujet : Le soleil brille.",
+     "Accorde : Les enfants (jouer).",
+     "Trouve le sujet de « Nous lisons ».",
+     "Écris une phrase et entoure le sujet."
+    ],
+    "test": [
+     "À quelle question répond le sujet ?",
+     "Quel est le sujet dans « Les oiseaux chantent » ?",
+     "Pourquoi « chantent » finit-il par -nt ?",
+     "Quel est le verbe dans « Le soleil brille » ?",
+     "Accorde : Ils (danser)."
+    ],
+    "steps": [
+     "D’abord : Trouve le verbe.",
+     "Pose « qui est-ce qui ? ».",
+     "Accorde le verbe avec le sujet."
+    ],
+    "answers": [
+     "« qui est-ce qui ? »",
+     "les oiseaux",
+     "le sujet est au pluriel",
+     "brille",
+     "dansent"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l17": {
+   "fr": {
+    "title": "Le présent des verbes en -er",
+    "theory": "Le présent dit ce qui se passe maintenant. Les verbes en -er comme « chanter » se conjuguent avec les terminaisons : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent.",
+    "sample": "« Nous jouons au ballon. »",
+    "worked": "Avec « nous », la terminaison est -ons. Le verbe « jouer » se conjugue comme « chanter ».",
+    "exercises": [
+     "Conjugue « danser » au présent.",
+     "Complète : Tu (parler).",
+     "Complète : Vous (marcher).",
+     "Complète : Elles (regarder).",
+     "Écris une phrase au présent avec « nous »."
+    ],
+    "test": [
+     "Que dit le présent ?",
+     "Terminaison avec « nous » ?",
+     "Terminaison avec « tu » ?",
+     "Conjugue « jouer » avec « ils ».",
+     "Conjugue « aimer » avec « je »."
+    ],
+    "steps": [
+     "D’abord : Trouve le sujet.",
+     "Choisis la terminaison.",
+     "Pour finir : Écris le verbe."
+    ],
+    "answers": [
+     "ce qui se passe maintenant",
+     "-ons",
+     "-es",
+     "ils jouent",
+     "j’aime"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l18": {
+   "fr": {
+    "title": "Être et avoir au présent, et le futur",
+    "theory": "Les verbes être et avoir sont très utilisés. Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir : j’ai, tu as, il a, nous avons, vous avez, ils ont. Le futur dit ce qui se passera : je chanterai, nous chanterons.",
+    "sample": "« Demain, nous irons au zoo. Nous serons contents. »",
+    "worked": "« Demain » montre le futur. « serons » est le futur du verbe être avec « nous ».",
+    "exercises": [
+     "Conjugue « être » au présent.",
+     "Conjugue « avoir » au présent.",
+     "Complète : Ils ___ (avoir) un chat.",
+     "Mets au futur : Je joue.",
+     "Complète : Vous ___ (être) en retard."
+    ],
+    "test": [
+     "« nous » + être au présent ?",
+     "« ils » + avoir au présent ?",
+     "Quel mot montre le futur dans l’exemple ?",
+     "Futur de « chanter » avec « je » ?",
+     "« tu » + être au présent ?"
+    ],
+    "steps": [
+     "D’abord : Trouve le sujet.",
+     "Ensuite : Choisis le temps.",
+     "Écris la bonne forme."
+    ],
+    "answers": [
+     "nous sommes",
+     "ils ont",
+     "demain",
+     "je chanterai",
+     "tu es"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l19": {
+   "fr": {
+    "title": "Utiliser le dictionnaire",
+    "theory": "Dans le dictionnaire, les mots sont rangés dans l’ordre alphabétique. On cherche d’abord la première lettre, puis la deuxième. Le dictionnaire donne le sens du mot et son orthographe.",
+    "sample": "Chercher « girafe » : g, puis i.",
+    "worked": "On ouvre au g, on cherche les mots qui commencent par « gi », puis on trouve « girafe » et sa définition.",
+    "exercises": [
+     "Range : pomme, arbre, lune.",
+     "Range : balle, bateau, bébé.",
+     "Cherche « hibou » dans le dictionnaire.",
+     "Lis la définition de « nid ».",
+     "Trouve un mot qui vient avant « chat »."
+    ],
+    "test": [
+     "Comment sont rangés les mots ?",
+     "Que cherche-t-on en premier ?",
+     "Que donne le dictionnaire ?",
+     "Range : zèbre, ane, lion.",
+     "Quelle lettre vient après m ?"
+    ],
+    "steps": [
+     "Regarde la première lettre.",
+     "Ouvre à la bonne page.",
+     "Regarde la deuxième lettre.",
+     "Pour finir : Lis la définition."
+    ],
+    "answers": [
+     "dans l’ordre alphabétique",
+     "la première lettre",
+     "le sens et l’orthographe",
+     "ane, lion, zèbre",
+     "n"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l20": {
+   "fr": {
+    "title": "Les synonymes",
+    "theory": "Deux synonymes ont presque le même sens : « content » et « joyeux », « maison » et « logement ». Les synonymes aident à éviter les répétitions et à trouver le mot juste.",
+    "sample": "« Le gâteau est très bon. » → « Le gâteau est délicieux. »",
+    "worked": "« délicieux » remplace « très bon » et rend la phrase plus précise et plus jolie.",
+    "exercises": [
+     "Trouve un synonyme de « beau ».",
+     "Trouve un synonyme de « vite ».",
+     "Remplace « dire » par un synonyme : Il dit bonjour.",
+     "Relie : peur / frayeur, maison / logement.",
+     "Écris une phrase avec un synonyme de « grand »."
+    ],
+    "test": [
+     "Que sont des synonymes ?",
+     "Synonyme de « content » ?",
+     "Pourquoi utiliser des synonymes ?",
+     "Synonyme de « commencer » ?",
+     "Quel mot remplace « très bon » ?"
+    ],
+    "steps": [
+     "D’abord : Lis le mot.",
+     "Pense à un mot de même sens.",
+     "Vérifie dans la phrase."
+    ],
+    "answers": [
+     "des mots de sens presque identique",
+     "joyeux",
+     "pour éviter les répétitions",
+     "débuter",
+     "délicieux"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l21": {
+   "fr": {
+    "title": "Les préfixes et les suffixes",
+    "theory": "On peut fabriquer des mots en ajoutant un morceau au début (préfixe) ou à la fin (suffixe). « re- » veut dire « encore » : refaire. « dé- » veut souvent dire le contraire : défaire. Le suffixe « -ette » rend petit : maisonnette.",
+    "sample": "« coller » → « décoller », « recoller ».",
+    "worked": "On garde « coller » et on ajoute « dé- » (le contraire) ou « re- » (encore).",
+    "exercises": [
+     "Ajoute re- : lire.",
+     "Ajoute dé- : boutonner.",
+     "Ajoute -ette : fille.",
+     "Trouve le préfixe de « revenir ».",
+     "Fabrique deux mots avec « faire »."
+    ],
+    "test": [
+     "Qu’est-ce qu’un préfixe ?",
+     "Que veut dire « re- » ?",
+     "Que rend le suffixe « -ette » ?",
+     "Quel est le mot de base de « décoller » ?",
+     "Fabrique le contraire de « ranger »."
+    ],
+    "steps": [
+     "Trouve le mot de base.",
+     "Ajoute le préfixe ou le suffixe.",
+     "Vérifie que le mot existe."
+    ],
+    "answers": [
+     "un morceau ajouté au début",
+     "encore",
+     "petit",
+     "coller",
+     "déranger"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l22": {
+   "fr": {
+    "title": "Les homophones : a / à, et / est",
+    "theory": "Des homophones se prononcent pareil mais s’écrivent différemment. « a » est le verbe avoir (on peut dire « avait »), « à » est un petit mot. « est » est le verbe être (on peut dire « était »), « et » relie (on peut dire « et puis »).",
+    "sample": "« Léo a un vélo et il est content. »",
+    "worked": "« Léo avait un vélo » : donc « a ». « il était content » : donc « est ». « et puis il… » : donc « et ».",
+    "exercises": [
+     "Complète : Elle ___ une poupée.",
+     "Complète : Je vais ___ l’école.",
+     "Complète : Le ciel ___ bleu.",
+     "Complète : un chat ___ un chien.",
+     "Écris une phrase avec « a » et « à »."
+    ],
+    "test": [
+     "Par quoi remplacer « a » pour vérifier ?",
+     "Par quoi remplacer « est » ?",
+     "Complète : Il ___ malade.",
+     "Complète : du pain ___ du beurre.",
+     "Complète : Elle va ___ Paris."
+    ],
+    "steps": [
+     "D’abord : Repère le mot.",
+     "Essaie de le remplacer.",
+     "Choisis la bonne écriture."
+    ],
+    "answers": [
+     "par « avait »",
+     "par « était »",
+     "est",
+     "et",
+     "à"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l23": {
+   "fr": {
+    "title": "Les accords dans le groupe nominal",
+    "theory": "Dans le groupe nominal, le déterminant, le nom et l’adjectif s’accordent : ils sont tous au masculin ou au féminin, au singulier ou au pluriel. On regarde le nom pour savoir comment accorder.",
+    "sample": "« des petites voitures rouges ».",
+    "worked": "« voitures » est féminin pluriel. Donc « des », « petites » et « rouges » sont aussi au féminin pluriel.",
+    "exercises": [
+     "Accorde : des (joli) fleurs.",
+     "Accorde : les (grand) arbres.",
+     "Accorde : une (petit) souris.",
+     "Corrige : des chat noir.",
+     "Écris un groupe nominal au féminin pluriel."
+    ],
+    "test": [
+     "Quels mots s’accordent dans le groupe nominal ?",
+     "Quel mot commande l’accord ?",
+     "Accorde : des (vert) pommes.",
+     "Corrige : les ballon rond.",
+     "Genre et nombre de « voitures » ?"
+    ],
+    "steps": [
+     "D’abord : Trouve le nom.",
+     "Cherche son genre et son nombre.",
+     "Accorde le déterminant et l’adjectif."
+    ],
+    "answers": [
+     "le déterminant, le nom et l’adjectif",
+     "le nom",
+     "vertes",
+     "les ballons ronds",
+     "féminin pluriel"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce1-l24": {
+   "fr": {
+    "title": "Apprendre à écrire des mots invariables",
+    "theory": "Certains mots ne changent jamais : on les appelle mots invariables, par exemple « aujourd’hui », « toujours », « beaucoup », « avec », « maintenant ». On les apprend par cœur en les écrivant souvent.",
+    "sample": "« Aujourd’hui, je joue toujours avec mon frère. »",
+    "worked": "« Aujourd’hui », « toujours » et « avec » s’écrivent toujours de la même façon, quel que soit le sujet.",
+    "exercises": [
+     "Écris trois mots invariables.",
+     "Complète : J’ai ___ de jouets.",
+     "Copie « maintenant » trois fois.",
+     "Écris une phrase avec « toujours ».",
+     "Dicte trois mots invariables à un camarade."
+    ],
+    "test": [
+     "Que veut dire invariable ?",
+     "Cite deux mots invariables.",
+     "Comment les apprendre ?",
+     "« avec » change-t-il au pluriel ?",
+     "Complète : ___, il fait beau."
+    ],
+    "steps": [
+     "D’abord : Regarde le mot.",
+     "Ensuite : Épelle-le.",
+     "Écris-le de mémoire.",
+     "Pour finir : Vérifie."
+    ],
+    "answers": [
+     "qui ne change jamais",
+     "toujours et avec",
+     "en les écrivant souvent",
+     "non",
+     "Aujourd’hui"
+    ]
+   }
+  }
+ }
+}

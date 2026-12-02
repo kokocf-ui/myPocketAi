@@ -1,0 +1,895 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CE2",
+ "version": "7b182d3602cab3705316d88c9693e4ef8bc759eb28a5aec9aa97bf2b2aaf46ec",
+ "source": "https://www.education.gouv.fr/sites/default/files/document/Annexe%203%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20du%20cycle%202-403818.pdf",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 2 (BO n° 41 du 31 octobre 2024, en vigueur depuis la rentrée 2025), attendus de fin de CE2 : lecture de textes plus longs, compréhension fine, rédaction de récits, étude de la langue (phrase, classes de mots, temps simples et passé composé), vocabulaire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · CE2",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Lire et comprendre des textes plus longs",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l01",
+    "eu-year-fr-beginner-ce2-l02",
+    "eu-year-fr-beginner-ce2-l03",
+    "eu-year-fr-beginner-ce2-l04",
+    "eu-year-fr-beginner-ce2-l05",
+    "eu-year-fr-beginner-ce2-l06"
+   ]
+  },
+  {
+   "title": "Écrire des récits",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l07",
+    "eu-year-fr-beginner-ce2-l08",
+    "eu-year-fr-beginner-ce2-l09",
+    "eu-year-fr-beginner-ce2-l10",
+    "eu-year-fr-beginner-ce2-l11",
+    "eu-year-fr-beginner-ce2-l12"
+   ]
+  },
+  {
+   "title": "La phrase et les classes de mots",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l13",
+    "eu-year-fr-beginner-ce2-l14",
+    "eu-year-fr-beginner-ce2-l15",
+    "eu-year-fr-beginner-ce2-l16",
+    "eu-year-fr-beginner-ce2-l17",
+    "eu-year-fr-beginner-ce2-l18"
+   ]
+  },
+  {
+   "title": "Vocabulaire et orthographe",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l19",
+    "eu-year-fr-beginner-ce2-l20",
+    "eu-year-fr-beginner-ce2-l21",
+    "eu-year-fr-beginner-ce2-l22",
+    "eu-year-fr-beginner-ce2-l23",
+    "eu-year-fr-beginner-ce2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-ce2-l01": {
+   "fr": {
+    "title": "Lire un roman court par chapitres",
+    "theory": "Un roman court est découpé en chapitres. Après chaque chapitre, on résume ce qu’on a lu en quelques phrases et on fait des hypothèses sur la suite. On garde le fil grâce à un carnet de lecture.",
+    "sample": "Chapitre 1 : Tom découvre une carte au trésor dans le grenier de sa grand-mère.",
+    "worked": "Résumé : Tom trouve une carte. Hypothèse : il va partir chercher le trésor, peut-être avec un ami. On vérifiera au chapitre suivant.",
+    "exercises": [
+     "Résume un chapitre en trois phrases.",
+     "Fais une hypothèse sur la suite.",
+     "Note les personnages dans ton carnet.",
+     "Vérifie ton hypothèse après lecture.",
+     "Dessine le lieu principal du roman."
+    ],
+    "test": [
+     "Comment est découpé un roman ?",
+     "Que fait-on après un chapitre ?",
+     "Qu’est-ce qu’une hypothèse ?",
+     "Que trouve Tom ?",
+     "À quoi sert le carnet de lecture ?"
+    ],
+    "steps": [
+     "D’abord : Lis le chapitre.",
+     "Dis l’essentiel en peu de phrases.",
+     "Ensuite : Imagine la suite.",
+     "Pour finir : Vérifie ensuite."
+    ],
+    "answers": [
+     "en chapitres",
+     "on le résume",
+     "une idée sur ce qui va se passer",
+     "une carte au trésor",
+     "à garder le fil de l’histoire"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l02": {
+   "fr": {
+    "title": "Trouver les informations implicites",
+    "theory": "Un texte ne dit pas tout. Certaines informations sont implicites : on doit les déduire grâce aux indices. Par exemple, si un personnage met son manteau et son bonnet, on comprend qu’il fait froid.",
+    "sample": "« Sarah ferme son parapluie en entrant dans la classe. »",
+    "worked": "Le texte ne dit pas qu’il pleut, mais le parapluie est un indice : il pleuvait dehors.",
+    "exercises": [
+     "Que comprends-tu : « Il bâille et se frotte les yeux » ?",
+     "Quel temps fait-il : « Les enfants font un bonhomme de neige » ?",
+     "Trouve l’indice qui montre la joie : « Elle saute et applaudit. »",
+     "Écris une phrase avec une information implicite.",
+     "Explique à un camarade comment tu as deviné."
+    ],
+    "test": [
+     "Qu’est-ce qu’une information implicite ?",
+     "Que nous apprend le parapluie de Sarah ?",
+     "Comment trouve-t-on l’implicite ?",
+     "Que montre « il bâille » ?",
+     "Le texte dit-il tout ?"
+    ],
+    "steps": [
+     "D’abord : Lis la phrase.",
+     "Ensuite : Repère les indices.",
+     "Déduis ce qui n’est pas écrit.",
+     "Justifie avec l’indice."
+    ],
+    "answers": [
+     "une information non écrite qu’on déduit",
+     "qu’il pleuvait",
+     "grâce aux indices",
+     "qu’il est fatigué",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l03": {
+   "fr": {
+    "title": "Qui parle ? Les dialogues",
+    "theory": "Dans un récit, un dialogue rapporte les paroles des personnages. Il est signalé par des guillemets ou des tirets. Des verbes comme « dit », « demande », « répond », « crie » indiquent qui parle et comment.",
+    "sample": "— Tu viens jouer ? demande Max.\n— Oui, j’arrive ! répond Inès.",
+    "worked": "Les tirets montrent un changement de personnage. « demande » montre une question de Max, « répond » montre la réponse d’Inès.",
+    "exercises": [
+     "Qui pose la question ?",
+     "Qui répond ?",
+     "Trouve deux verbes de parole.",
+     "Lis le dialogue à deux voix.",
+     "Écris un dialogue de deux répliques."
+    ],
+    "test": [
+     "À quoi sert un tiret dans un dialogue ?",
+     "Cite trois verbes de parole.",
+     "Que fait Inès ?",
+     "Que montrent les guillemets ?",
+     "Que veut Max ?"
+    ],
+    "steps": [
+     "D’abord : Repère les tirets.",
+     "Trouve le verbe de parole.",
+     "Pour finir : Cherche qui parle."
+    ],
+    "answers": [
+     "à montrer qu’un autre personnage parle",
+     "dit, demande, répond",
+     "elle répond",
+     "des paroles rapportées",
+     "jouer avec Inès"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l04": {
+   "fr": {
+    "title": "Comparer deux versions d’un conte",
+    "theory": "Un même conte existe en plusieurs versions. Par exemple, le Petit Chaperon rouge est mangé chez Perrault, mais sauvé par un chasseur chez les frères Grimm. Comparer, c’est chercher les ressemblances et les différences.",
+    "sample": "Chez Perrault, l’histoire finit mal ; chez Grimm, elle finit bien.",
+    "worked": "Les personnages et le début sont semblables, mais la fin change. On peut présenter cela dans un tableau.",
+    "exercises": [
+     "Compare la fin chez Perrault et chez Grimm.",
+     "Trouve deux ressemblances.",
+     "Fais un tableau de comparaison.",
+     "Quelle version préfères-tu ? Pourquoi ?",
+     "Imagine une troisième version."
+    ],
+    "test": [
+     "Qui sauve le Petit Chaperon rouge chez Grimm ?",
+     "Comment finit la version de Perrault ?",
+     "Que veut dire comparer ?",
+     "Les deux versions ont-elles les mêmes personnages ?",
+     "Quel outil aide à comparer ?"
+    ],
+    "steps": [
+     "Lis les deux versions.",
+     "Note les ressemblances.",
+     "Note les différences.",
+     "Pour finir : Donne ton avis."
+    ],
+    "answers": [
+     "un chasseur",
+     "mal",
+     "chercher ressemblances et différences",
+     "presque",
+     "un tableau"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l05": {
+   "fr": {
+    "title": "Lire et dire un poème",
+    "theory": "Un poème joue avec les sons, les rimes et les images. Il est découpé en vers et en strophes. Pour bien le dire, on respecte les pauses, on articule et on met le ton qui correspond à l’émotion.",
+    "sample": "« Il pleut, il pleut, bergère… »",
+    "worked": "La répétition de « il pleut » imite le bruit de la pluie. On la dit avec rythme pour faire entendre la musique du poème.",
+    "exercises": [
+     "Compte les strophes d’un poème.",
+     "Trouve des rimes dans un poème.",
+     "Repère une répétition.",
+     "Récite un poème avec le ton.",
+     "Illustre une image du poème."
+    ],
+    "test": [
+     "Qu’est-ce qu’une strophe ?",
+     "Comment s’appelle une ligne de poème ?",
+     "Que fait la répétition de « il pleut » ?",
+     "Comment bien dire un poème ?",
+     "Qu’est-ce qu’une rime ?"
+    ],
+    "steps": [
+     "Lis le poème plusieurs fois.",
+     "Repère rimes et répétitions.",
+     "Apprends strophe par strophe.",
+     "Pour finir : Récite avec le ton."
+    ],
+    "answers": [
+     "un groupe de vers",
+     "un vers",
+     "elle imite la pluie",
+     "avec pauses, articulation et ton",
+     "la reprise d’un même son en fin de vers"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l06": {
+   "fr": {
+    "title": "Lire pour s’informer : schémas et tableaux",
+    "theory": "Pour s’informer, on lit aussi des schémas, des tableaux, des cartes et des frises. Il faut lire le titre, les légendes et les flèches. Ces documents donnent beaucoup d’informations en peu de place.",
+    "sample": "Un schéma montre le cycle de vie de la grenouille : œuf, têtard, grenouille.",
+    "worked": "Les flèches indiquent l’ordre. On lit : l’œuf devient têtard, puis le têtard devient grenouille.",
+    "exercises": [
+     "Lis le titre d’un schéma.",
+     "Explique le rôle des flèches.",
+     "Lis une ligne d’un tableau.",
+     "Trouve une information dans une légende.",
+     "Dessine le cycle de vie d’un papillon."
+    ],
+    "test": [
+     "Que faut-il lire d’abord ?",
+     "À quoi servent les flèches ?",
+     "Quelles sont les étapes de la vie de la grenouille ?",
+     "Qu’est-ce qu’une légende ?",
+     "Pourquoi utiliser un schéma ?"
+    ],
+    "steps": [
+     "D’abord : Lis le titre.",
+     "Ensuite : Lis les légendes.",
+     "Ensuite : Suis les flèches.",
+     "Explique avec tes mots."
+    ],
+    "answers": [
+     "le titre",
+     "à indiquer l’ordre ou le sens",
+     "œuf, têtard, grenouille",
+     "un texte qui explique une image",
+     "pour donner beaucoup d’informations en peu de place"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l07": {
+   "fr": {
+    "title": "Les étapes d’un récit",
+    "theory": "Un récit a souvent cinq étapes : la situation de départ, un problème (élément perturbateur), des actions, la solution et la situation finale. Connaître ces étapes aide à comprendre et à écrire des histoires.",
+    "sample": "Un chaton vit tranquille. Un jour, il se perd. Il cherche sa maison. Un oiseau l’aide. Il retrouve sa famille.",
+    "worked": "Départ : chaton tranquille. Problème : il se perd. Actions : il cherche. Solution : l’oiseau l’aide. Fin : il retrouve sa famille.",
+    "exercises": [
+     "Retrouve les étapes d’un conte connu.",
+     "Écris un problème pour un personnage.",
+     "Imagine la solution.",
+     "Écris une situation finale.",
+     "Remets en ordre cinq phrases d’un récit."
+    ],
+    "test": [
+     "Combien d’étapes a souvent un récit ?",
+     "Comment appelle-t-on le problème ?",
+     "Qui aide le chaton ?",
+     "Quelle est la situation finale ?",
+     "Pourquoi connaître ces étapes ?"
+    ],
+    "steps": [
+     "Présente le personnage.",
+     "Donne-lui un problème.",
+     "Raconte ses actions.",
+     "Trouve la solution et la fin."
+    ],
+    "answers": [
+     "cinq",
+     "l’élément perturbateur",
+     "un oiseau",
+     "il retrouve sa famille",
+     "pour comprendre et écrire des histoires"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l08": {
+   "fr": {
+    "title": "Écrire au passé",
+    "theory": "On raconte souvent une histoire au passé. On utilise l’imparfait pour décrire (il faisait beau, le château était grand) et le passé composé pour les actions (il est entré, il a vu un dragon).",
+    "sample": "« Il faisait nuit. Soudain, Léo a entendu un bruit. »",
+    "worked": "« faisait » décrit le décor (imparfait). « a entendu » raconte une action soudaine (passé composé).",
+    "exercises": [
+     "Mets au passé : « Il fait froid. »",
+     "Écris une action au passé composé.",
+     "Décris un lieu à l’imparfait.",
+     "Raconte une sortie au passé en trois phrases.",
+     "Souligne les verbes au passé dans un texte."
+    ],
+    "test": [
+     "Quel temps pour décrire au passé ?",
+     "Quel temps pour les actions ?",
+     "Quel est le verbe de décor dans l’exemple ?",
+     "« a entendu » est à quel temps ?",
+     "Mets « Il voit » au passé composé."
+    ],
+    "steps": [
+     "Choisis ce que tu décris.",
+     "Mets-le à l’imparfait.",
+     "Raconte les actions au passé composé."
+    ],
+    "answers": [
+     "l’imparfait",
+     "le passé composé",
+     "faisait",
+     "au passé composé",
+     "il a vu"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l09": {
+   "fr": {
+    "title": "Les connecteurs de temps",
+    "theory": "Les connecteurs de temps relient les phrases et montrent l’ordre des actions : d’abord, puis, ensuite, après, soudain, enfin, le lendemain. Ils rendent le récit clair.",
+    "sample": "« D’abord, il a pris son sac. Ensuite, il a marché. Enfin, il est arrivé. »",
+    "worked": "« D’abord », « ensuite » et « enfin » montrent l’ordre : le début, le milieu, la fin.",
+    "exercises": [
+     "Ajoute des connecteurs à trois phrases.",
+     "Utilise « soudain » dans une phrase.",
+     "Raconte ta matinée avec quatre connecteurs.",
+     "Trouve les connecteurs dans un texte.",
+     "Remplace « et puis » par un autre connecteur."
+    ],
+    "test": [
+     "À quoi servent les connecteurs de temps ?",
+     "Cite trois connecteurs.",
+     "Quel connecteur montre la fin ?",
+     "Quel connecteur annonce une surprise ?",
+     "Quel connecteur commence le récit ?"
+    ],
+    "steps": [
+     "Écris les actions dans l’ordre.",
+     "Choisis un connecteur pour chacune.",
+     "Relis pour vérifier."
+    ],
+    "answers": [
+     "à montrer l’ordre des actions",
+     "d’abord, puis, enfin",
+     "enfin",
+     "soudain",
+     "d’abord"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l10": {
+   "fr": {
+    "title": "Écrire le portrait d’un personnage",
+    "theory": "Faire le portrait d’un personnage, c’est décrire son physique (taille, cheveux, vêtements) et son caractère (gentil, courageux, curieux). On peut ajouter une action qui montre son caractère.",
+    "sample": "« Nina est petite, avec des tresses rousses. Elle est curieuse : elle ouvre toutes les boîtes ! »",
+    "worked": "Le physique : petite, tresses rousses. Le caractère : curieuse, montré par une action.",
+    "exercises": [
+     "Fais le portrait d’un héros inventé.",
+     "Trouve trois adjectifs de caractère.",
+     "Montre un caractère par une action.",
+     "Décris les vêtements d’un personnage.",
+     "Fais deviner un personnage de conte par son portrait."
+    ],
+    "test": [
+     "Que décrit-on dans un portrait ?",
+     "Quel est le caractère de Nina ?",
+     "Quel détail physique a Nina ?",
+     "Comment montrer un caractère ?",
+     "Cite un adjectif de physique."
+    ],
+    "steps": [
+     "D’abord : Décris le physique.",
+     "Décris le caractère.",
+     "Ajoute une action qui le montre."
+    ],
+    "answers": [
+     "le physique et le caractère",
+     "curieuse",
+     "des tresses rousses",
+     "par une action",
+     "grand"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l11": {
+   "fr": {
+    "title": "Écrire une lettre",
+    "theory": "Une lettre commence par le lieu et la date, une formule d’appel (« Cher Paul, »), puis le message, une formule de politesse (« Je t’embrasse ») et la signature.",
+    "sample": "« Lyon, le 3 mai. Chère Mamie, j’ai gagné le match de foot ! Gros bisous, Lucas. »",
+    "worked": "On trouve le lieu et la date, l’appel « Chère Mamie », le message, la formule « Gros bisous » et la signature « Lucas ».",
+    "exercises": [
+     "Écris une lettre à un ami.",
+     "Trouve la formule d’appel dans un exemple.",
+     "Écris une formule de politesse.",
+     "Indique le lieu et la date.",
+     "Relis et signe ta lettre."
+    ],
+    "test": [
+     "Par quoi commence une lettre ?",
+     "Quelle est la formule d’appel de l’exemple ?",
+     "Qui signe la lettre ?",
+     "Que raconte Lucas ?",
+     "Que met-on à la fin ?"
+    ],
+    "steps": [
+     "Écris le lieu et la date.",
+     "Ensuite : Écris l’appel.",
+     "Ensuite : Écris ton message.",
+     "Termine par une formule et signe."
+    ],
+    "answers": [
+     "par le lieu et la date",
+     "Chère Mamie",
+     "Lucas",
+     "qu’il a gagné le match",
+     "une formule de politesse et la signature"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l12": {
+   "fr": {
+    "title": "Réviser son texte avec une grille",
+    "theory": "Une grille de relecture aide à améliorer son texte : ai-je respecté la consigne ? mes phrases ont-elles une majuscule et un point ? les verbes sont-ils accordés ? ai-je évité les répétitions ?",
+    "sample": "Grille : consigne ✓, majuscules ✓, accords ✗, répétitions ✓.",
+    "worked": "L’élève voit qu’il doit vérifier les accords. Il relit chaque verbe et corrige « ils joue » en « ils jouent ».",
+    "exercises": [
+     "Relis ton texte avec la grille.",
+     "Corrige un accord de verbe.",
+     "Remplace une répétition.",
+     "Vérifie la ponctuation.",
+     "Explique une correction à un camarade."
+    ],
+    "test": [
+     "À quoi sert une grille de relecture ?",
+     "Que vérifie-t-on pour les verbes ?",
+     "Corrige : « ils joue ».",
+     "Que fait-on des répétitions ?",
+     "Faut-il vérifier la consigne ?"
+    ],
+    "steps": [
+     "D’abord : Lis la grille.",
+     "Relis ton texte pour chaque point.",
+     "Corrige ce qui manque."
+    ],
+    "answers": [
+     "à améliorer son texte",
+     "l’accord avec le sujet",
+     "ils jouent",
+     "on les remplace",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l13": {
+   "fr": {
+    "title": "Les types de phrases",
+    "theory": "Il existe trois types de phrases : déclarative (elle donne une information et finit par un point), interrogative (elle pose une question et finit par « ? ») et impérative (elle donne un ordre ou un conseil).",
+    "sample": "« Ferme la porte. » « Tu as faim ? » « Il pleut. »",
+    "worked": "« Ferme la porte » donne un ordre : impérative. « Tu as faim ? » pose une question : interrogative. « Il pleut » informe : déclarative.",
+    "exercises": [
+     "Écris une phrase interrogative.",
+     "Transforme en ordre : « Tu ranges ta chambre. »",
+     "Donne le type : « Viens ici. »",
+     "Donne le type : « Le chat dort. »",
+     "Pose une question à ton voisin."
+    ],
+    "test": [
+     "Quels sont les trois types de phrases ?",
+     "Comment finit une phrase interrogative ?",
+     "Type de « Ferme la porte » ?",
+     "Type de « Il pleut » ?",
+     "Que donne une phrase impérative ?"
+    ],
+    "steps": [
+     "D’abord : Lis la phrase.",
+     "Regarde la ponctuation.",
+     "Demande-toi si elle informe, interroge ou ordonne."
+    ],
+    "answers": [
+     "déclarative, interrogative, impérative",
+     "par un point d’interrogation",
+     "impérative",
+     "déclarative",
+     "un ordre ou un conseil"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l14": {
+   "fr": {
+    "title": "La phrase négative",
+    "theory": "Une phrase négative dit le contraire d’une phrase affirmative. On encadre le verbe avec « ne… pas », « ne… jamais », « ne… plus » ou « ne… rien ». Devant une voyelle, « ne » devient « n’ ».",
+    "sample": "« Je mange. » → « Je ne mange pas. »",
+    "worked": "On encadre « mange » avec « ne » et « pas ». Avec « aimer » : « Je n’aime pas » (n’ devant une voyelle).",
+    "exercises": [
+     "Mets à la forme négative : Il chante.",
+     "Utilise « ne… jamais » : Elle ment.",
+     "Mets à la forme négative : J’ai faim.",
+     "Utilise « ne… plus » : Nous jouons.",
+     "Mets à l’affirmative : Tu ne cours pas."
+    ],
+    "test": [
+     "Que dit une phrase négative ?",
+     "Quels mots encadrent le verbe ?",
+     "Que devient « ne » devant une voyelle ?",
+     "Négative de « Il dort » ?",
+     "Cite deux négations."
+    ],
+    "steps": [
+     "D’abord : Trouve le verbe.",
+     "Ensuite : Place « ne » avant.",
+     "Place « pas » après."
+    ],
+    "answers": [
+     "le contraire de l’affirmative",
+     "ne… pas",
+     "n’",
+     "Il ne dort pas.",
+     "ne… pas, ne… jamais"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l15": {
+   "fr": {
+    "title": "Sujet, verbe et compléments",
+    "theory": "Une phrase contient un sujet et un verbe. Elle peut avoir des compléments. Certains compléments ne peuvent pas être déplacés ni supprimés (complément du verbe), d’autres peuvent l’être (complément de phrase : où, quand).",
+    "sample": "« Le matin, Lisa promène son chien. »",
+    "worked": "Sujet : Lisa. Verbe : promène. « son chien » complète le verbe. « Le matin » est un complément de phrase qu’on peut déplacer.",
+    "exercises": [
+     "Trouve le sujet et le verbe : Mon père répare le vélo.",
+     "Déplace le complément de phrase : Le soir, je lis.",
+     "Supprime ce qui peut l’être : Hier, Tom a mangé une glace.",
+     "Ajoute un complément de lieu.",
+     "Trouve le complément du verbe : Elle boit du lait."
+    ],
+    "test": [
+     "Que contient une phrase au minimum ?",
+     "Peut-on déplacer un complément de phrase ?",
+     "Sujet de « Lisa promène son chien » ?",
+     "Que complète « son chien » ?",
+     "Quel complément dit quand ?"
+    ],
+    "steps": [
+     "D’abord : Trouve le verbe.",
+     "Ensuite : Trouve le sujet.",
+     "Essaie de déplacer ou supprimer les autres groupes."
+    ],
+    "answers": [
+     "un sujet et un verbe",
+     "oui",
+     "Lisa",
+     "le verbe promène",
+     "« Le matin »"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l16": {
+   "fr": {
+    "title": "Les pronoms personnels",
+    "theory": "Les pronoms personnels remplacent un nom ou un groupe nominal : je, tu, il, elle, nous, vous, ils, elles. Ils évitent les répétitions. « il » remplace un nom masculin singulier, « elles » un nom féminin pluriel.",
+    "sample": "« Les filles dansent. Elles sont heureuses. »",
+    "worked": "« Elles » remplace « Les filles », un groupe nominal féminin pluriel.",
+    "exercises": [
+     "Remplace par un pronom : Le chat dort.",
+     "Remplace par un pronom : Tom et moi jouons.",
+     "Remplace : Les voitures roulent.",
+     "Que remplace « il » : « Le bus arrive. Il est rouge. » ?",
+     "Écris deux phrases avec un pronom."
+    ],
+    "test": [
+     "À quoi servent les pronoms ?",
+     "Pronom pour « Les filles » ?",
+     "Pronom pour « Tom et moi » ?",
+     "Pronom pour « Le bus » ?",
+     "Cite les pronoms au pluriel."
+    ],
+    "steps": [
+     "Trouve le groupe nominal.",
+     "Regarde son genre et son nombre.",
+     "Pour finir : Choisis le pronom."
+    ],
+    "answers": [
+     "à remplacer un nom et éviter les répétitions",
+     "elles",
+     "nous",
+     "il",
+     "nous, vous, ils, elles"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l17": {
+   "fr": {
+    "title": "L’imparfait",
+    "theory": "L’imparfait est un temps du passé qui décrit ou raconte des habitudes. Ses terminaisons sont les mêmes pour tous les verbes : -ais, -ais, -ait, -ions, -iez, -aient.",
+    "sample": "« Quand j’étais petit, je jouais au parc. »",
+    "worked": "« étais » et « jouais » sont à l’imparfait avec « je » : terminaison -ais. Ils décrivent une habitude du passé.",
+    "exercises": [
+     "Conjugue « chanter » à l’imparfait.",
+     "Conjugue « finir » à l’imparfait.",
+     "Complète : Nous (aller) à la plage.",
+     "Complète : Ils (avoir) un chien.",
+     "Écris une habitude passée à l’imparfait."
+    ],
+    "test": [
+     "À quoi sert l’imparfait ?",
+     "Terminaison avec « nous » ?",
+     "Terminaison avec « ils » ?",
+     "« être » à l’imparfait avec « je » ?",
+     "Complète : Tu (parler)."
+    ],
+    "steps": [
+     "D’abord : Trouve le sujet.",
+     "Prends le radical du verbe.",
+     "Ajoute la terminaison de l’imparfait."
+    ],
+    "answers": [
+     "à décrire et raconter des habitudes passées",
+     "-ions",
+     "-aient",
+     "j’étais",
+     "tu parlais"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l18": {
+   "fr": {
+    "title": "Le passé composé",
+    "theory": "Le passé composé dit une action terminée. Il se forme avec l’auxiliaire avoir ou être au présent et le participe passé du verbe : j’ai mangé, elle est partie. Avec être, le participe s’accorde avec le sujet.",
+    "sample": "« Hier, nous avons visité un musée. Lina est venue avec nous. »",
+    "worked": "« avons visité » : avoir + participe. « est venue » : être + participe accordé au féminin avec Lina.",
+    "exercises": [
+     "Conjugue « jouer » au passé composé.",
+     "Conjugue « partir » au passé composé.",
+     "Complète : Elles (arriver) tôt.",
+     "Complète : J’(finir) mon dessin.",
+     "Écris ce que tu as fait hier."
+    ],
+    "test": [
+     "Avec quels auxiliaires forme-t-on le passé composé ?",
+     "Participe passé de « manger » ?",
+     "Pourquoi « venue » prend-il un e ?",
+     "Passé composé de « Il voit » ?",
+     "Le passé composé dit-il une action terminée ?"
+    ],
+    "steps": [
+     "Choisis l’auxiliaire.",
+     "Conjugue-le au présent.",
+     "Ajoute le participe passé.",
+     "Accorde si l’auxiliaire est être."
+    ],
+    "answers": [
+     "avoir ou être",
+     "mangé",
+     "le sujet Lina est féminin",
+     "il a vu",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l19": {
+   "fr": {
+    "title": "Sens propre et sens figuré",
+    "theory": "Un mot a un sens propre (son premier sens) et parfois un sens figuré (une image). « Une tempête » au sens propre est un orage violent ; « une tempête d’applaudissements » est un sens figuré.",
+    "sample": "« Il a un cœur de pierre. »",
+    "worked": "Son cœur n’est pas en pierre : au sens figuré, cela veut dire qu’il n’a pas de pitié.",
+    "exercises": [
+     "Explique « avoir la tête dans les nuages ».",
+     "Sens propre ou figuré : « Le lion rugit. »",
+     "Sens propre ou figuré : « Elle a une langue de vipère. »",
+     "Trouve un autre sens figuré de « clé ».",
+     "Illustre un sens propre et un sens figuré."
+    ],
+    "test": [
+     "Qu’est-ce que le sens propre ?",
+     "Qu’est-ce que le sens figuré ?",
+     "Que veut dire « un cœur de pierre » ?",
+     "« une tempête d’applaudissements » : quel sens ?",
+     "Comment reconnaître le sens figuré ?"
+    ],
+    "steps": [
+     "D’abord : Lis la phrase.",
+     "Imagine le sens premier.",
+     "Vérifie s’il est possible.",
+     "Sinon, cherche l’image."
+    ],
+    "answers": [
+     "le premier sens du mot",
+     "un sens imagé",
+     "ne pas avoir de pitié",
+     "figuré",
+     "le sens premier est impossible dans la phrase"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l20": {
+   "fr": {
+    "title": "Les mots qui ont plusieurs sens",
+    "theory": "Un même mot peut avoir plusieurs sens. C’est le contexte, c’est-à-dire la phrase, qui permet de savoir lequel. « Une souris » peut être un animal ou un objet pour l’ordinateur.",
+    "sample": "« Je clique avec la souris. »",
+    "worked": "Le verbe « clique » montre qu’il s’agit de l’objet de l’ordinateur, pas de l’animal.",
+    "exercises": [
+     "Trouve deux sens de « feuille ».",
+     "Trouve deux sens de « glace ».",
+     "Écris deux phrases avec « livre » dans deux sens.",
+     "Quel sens de « carte » dans « Je regarde la carte de France » ?",
+     "Cherche un mot à plusieurs sens dans le dictionnaire."
+    ],
+    "test": [
+     "Qui permet de choisir le sens ?",
+     "Deux sens de « souris » ?",
+     "Quel mot de l’exemple aide à comprendre ?",
+     "Deux sens de « feuille » ?",
+     "Comment le dictionnaire présente-t-il les sens ?"
+    ],
+    "steps": [
+     "Lis toute la phrase.",
+     "Cherche les indices.",
+     "Choisis le sens qui convient."
+    ],
+    "answers": [
+     "le contexte",
+     "un animal et un objet",
+     "clique",
+     "une feuille d’arbre et une feuille de papier",
+     "numérotés"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l21": {
+   "fr": {
+    "title": "Les familles de mots",
+    "theory": "Une famille de mots regroupe des mots formés à partir d’un même radical : « terre », « terrain », « enterrer », « atterrir ». Connaître la famille aide à comprendre le sens et à écrire les mots.",
+    "sample": "« chant », « chanter », « chanteur », « chanson ».",
+    "worked": "Le radical « chant » se retrouve dans tous les mots. Cela aide aussi à écrire le t final muet de « chant ».",
+    "exercises": [
+     "Trouve trois mots de la famille de « dent ».",
+     "Entoure le radical dans « gourmandise ».",
+     "Trouve l’intrus : lait, laitier, laid.",
+     "Utilise la famille pour écrire « un retar(?) ».",
+     "Classe des mots en deux familles."
+    ],
+    "test": [
+     "Qu’est-ce qu’une famille de mots ?",
+     "Quel est le radical de « chanteur » ?",
+     "Quel mot aide à écrire le d de « grand » ?",
+     "« laid » est-il de la famille de « lait » ?",
+     "Pourquoi connaître les familles ?"
+    ],
+    "steps": [
+     "D’abord : Cherche le radical.",
+     "Trouve des mots qui le contiennent.",
+     "Pour finir : Vérifie le sens."
+    ],
+    "answers": [
+     "des mots formés sur un même radical",
+     "chant",
+     "grande",
+     "non",
+     "pour comprendre et écrire les mots"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l22": {
+   "fr": {
+    "title": "Écrire les sons [s] et [z]",
+    "theory": "Le son [s] peut s’écrire s, ss, c, ç ou t. Entre deux voyelles, un seul s fait [z] (« rose ») et deux s font [s] (« tasse »). On écrit ç devant a, o, u pour garder le son [s] (« garçon »).",
+    "sample": "« poisson » et « poison ».",
+    "worked": "« poisson » a deux s : on entend [s]. « poison » a un seul s entre deux voyelles : on entend [z].",
+    "exercises": [
+     "Complète : une cai(s/ss)e.",
+     "Complète : une chemi(s/ss)e.",
+     "Complète : un gar_on (c/ç).",
+     "Lis : désert, dessert.",
+     "Trouve deux mots avec ss."
+    ],
+    "test": [
+     "Que fait un s seul entre deux voyelles ?",
+     "Comment écrire [s] entre deux voyelles ?",
+     "Pourquoi une cédille dans « leçon » ?",
+     "Lis « poison ».",
+     "Comment s’écrit [s] dans « cinéma » ?"
+    ],
+    "steps": [
+     "D’abord : Écoute le son.",
+     "Regarde les lettres autour.",
+     "Choisis la bonne écriture."
+    ],
+    "answers": [
+     "[z]",
+     "avec ss",
+     "pour garder [s] devant o",
+     "poi-zon",
+     "c"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l23": {
+   "fr": {
+    "title": "L’accord du verbe avec le sujet",
+    "theory": "Le verbe s’accorde toujours avec son sujet. Même si le sujet est loin du verbe ou placé après, il faut le retrouver. Avec un sujet pluriel, les verbes au présent finissent souvent par -nt.",
+    "sample": "« Les enfants de ma classe jouent. »",
+    "worked": "Qui est-ce qui joue ? Les enfants (pas « ma classe »). Le sujet est pluriel, donc « jouent ».",
+    "exercises": [
+     "Accorde : Les oiseaux du jardin (chanter).",
+     "Accorde : Mon frère et moi (partir).",
+     "Trouve le sujet : Dans la forêt vivent des loups.",
+     "Corrige : Les fleurs pousse.",
+     "Écris une phrase où le sujet est loin du verbe."
+    ],
+    "test": [
+     "Avec quoi s’accorde le verbe ?",
+     "Quel est le sujet de « jouent » ?",
+     "Corrige : Les chats dort.",
+     "Le sujet est-il toujours avant le verbe ?",
+     "Accorde : Tu (finir)."
+    ],
+    "steps": [
+     "D’abord : Trouve le verbe.",
+     "Pose « qui est-ce qui ? ».",
+     "Accorde avec le vrai sujet."
+    ],
+    "answers": [
+     "avec son sujet",
+     "les enfants",
+     "Les chats dorment.",
+     "non",
+     "tu finis"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l24": {
+   "fr": {
+    "title": "Les homophones : son / sont, on / ont",
+    "theory": "« son » est un déterminant (son livre = le sien) ; « sont » est le verbe être (on peut dire « étaient »). « on » est un pronom (on peut dire « il ») ; « ont » est le verbe avoir (on peut dire « avaient »).",
+    "sample": "« Ils ont pris leur vélo ; on les voit partir. »",
+    "worked": "« ils avaient pris » : donc « ont ». « il les voit partir » : donc « on ».",
+    "exercises": [
+     "Complète : Elles ___ parties.",
+     "Complète : Il range ___ cartable.",
+     "Complète : ___ va au cinéma.",
+     "Complète : Ils ___ faim.",
+     "Écris une phrase avec « son » et « sont »."
+    ],
+    "test": [
+     "Par quoi remplacer « sont » ?",
+     "Par quoi remplacer « ont » ?",
+     "Complète : ___ frère est grand.",
+     "Complète : ___ joue dehors.",
+     "Complète : Les pommes ___ mûres."
+    ],
+    "steps": [
+     "D’abord : Repère le mot.",
+     "Essaie un remplacement.",
+     "Choisis la bonne écriture."
+    ],
+    "answers": [
+     "par « étaient »",
+     "par « avaient »",
+     "Son",
+     "On",
+     "sont"
+    ]
+   }
+  }
+ }
+}
