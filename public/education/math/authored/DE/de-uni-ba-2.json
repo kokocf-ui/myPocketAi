@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "7452e5664efba519b1facf402bc50bb949ec852aae5ee122e2276a3a738d36e9",
+ "source": "https://www.uni-frankfurt.de/157165177/Bachelor_Mathematik_2024_08_28.pdf",
+ "sourceTitle": "Ordnung des Fachbereichs Informatik und Mathematik der Goethe-Universität Frankfurt am Main für den Bachelorstudiengang Mathematik (B.Sc., 180 CP, Fassung vom 28.08.2024): Pflichtmodule des 2. Studienjahres BaM-ES Elementare Stochastik, BaM-AN3 Analysis 3 (Maß- und Integrationstheorie), BaM-NM Numerische Mathematik, BaM-DM Diskrete Mathematik. Orientierende Synthese, jede Universität hat ihr eigenes Modulhandbuch; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Bachelor Mathematik, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Modulhandbuch; sie ersetzen nicht Vorlesung, Übungsblätter oder Klausur.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Elementare Stochastik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04",
+    "eu-year-de-advanced-uni-ba-2-l05",
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07"
+   ]
+  },
+  {
+   "title": "Analysis 3: Maß und Integral",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l08",
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10",
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "Numerische Mathematik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15",
+    "eu-year-de-advanced-uni-ba-2-l16",
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Diskrete Mathematik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20",
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24",
+    "eu-year-de-advanced-uni-ba-2-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Wahrscheinlichkeitsräume und Kolmogorov-Axiome",
+    "theory": "Ein Wahrscheinlichkeitsraum (Ω, 𝒜, P) besteht aus Ergebnismenge, σ-Algebra der Ereignisse und Wahrscheinlichkeitsmaß P mit P(Ω) = 1 und σ-Additivität für disjunkte Ereignisse. Folgerungen: P(Aᶜ) = 1 − P(A), Monotonie, Siebformel P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+    "sample": "Wie groß ist die Wahrscheinlichkeit, dass unter 23 Personen zwei am selben Tag Geburtstag haben?",
+    "worked": "Gegenereignis: alle verschieden. P = 365 · 364 · ... · 343 / 365²³ ≈ 0,493. Also ≈ 0,507 für mindestens ein gemeinsames Datum (Laplace-Modell, 365 gleich wahrscheinliche Tage).",
+    "exercises": [
+     "Zeige aus den Axiomen: P(∅) = 0.",
+     "Beweise die Siebformel für drei Ereignisse.",
+     "Wie viele Personen braucht man für P(gemeinsamer Geburtstag) ≥ 0,9?",
+     "Beim Wichteln mit n Personen: Wahrscheinlichkeit, dass niemand sich selbst zieht (n → ∞)?",
+     "Zeige die σ-Subadditivität P(⋃Aₙ) ≤ Σ P(Aₙ)."
+    ],
+    "test": [
+     "Was fordert die σ-Additivität?",
+     "Wie groß ist P(Aᶜ)?",
+     "Was ist ein Laplace-Raum?",
+     "Wie lautet die Siebformel für zwei Ereignisse?",
+     "Gegen welchen Wert strebt die Fixpunktfreiheit beim Wichteln?"
+    ],
+    "steps": [
+     "Lege Ω und das Wahrscheinlichkeitsmaß fest.",
+     "Prüfe, ob ein Laplace-Modell passt.",
+     "Nutze Gegenereignis oder Siebformel.",
+     "Zähle bzw. berechne und runde sinnvoll."
+    ],
+    "answers": [
+     "P(⋃Aₙ) = Σ P(Aₙ) für paarweise disjunkte Aₙ",
+     "1 − P(A)",
+     "ein endlicher Raum mit gleich wahrscheinlichen Ergebnissen",
+     "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+     "1/e"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Bedingte Wahrscheinlichkeit und Unabhängigkeit",
+    "theory": "P(A | B) = P(A ∩ B)/P(B) für P(B) > 0. Formel der totalen Wahrscheinlichkeit: P(A) = Σ P(A | Bᵢ)P(Bᵢ) für eine Zerlegung (Bᵢ). Satz von Bayes kehrt Bedingungen um. Ereignisse A₁, ..., Aₙ sind unabhängig, wenn die Produktformel für jede Teilfamilie gilt; paarweise Unabhängigkeit reicht nicht.",
+    "sample": "Zwei faire Münzen: A = „erste Kopf“, B = „zweite Kopf“, C = „beide gleich“. Sind sie unabhängig?",
+    "worked": "P(A) = P(B) = P(C) = 1/2, paarweise P(A ∩ B) = P(A ∩ C) = P(B ∩ C) = 1/4: paarweise unabhängig. Aber P(A ∩ B ∩ C) = 1/4 ≠ 1/8: nicht gemeinsam unabhängig.",
+    "exercises": [
+     "Ziegenproblem: Begründe mit Bayes, warum Wechseln die Chance auf 2/3 erhöht.",
+     "Zeige: Sind A und B unabhängig, dann auch A und Bᶜ.",
+     "Ein Test hat Sensitivität 99 % und Spezifität 98 %, Prävalenz 0,5 %. Bestimme den positiven Vorhersagewert.",
+     "Gib drei Ereignisse an, für die P(A ∩ B ∩ C) = P(A)P(B)P(C) gilt, die aber nicht paarweise unabhängig sind.",
+     "Formuliere die Formel der totalen Wahrscheinlichkeit für eine Zerlegung in drei Teile."
+    ],
+    "test": [
+     "Wie ist P(A | B) definiert?",
+     "Reicht paarweise Unabhängigkeit für gemeinsame Unabhängigkeit?",
+     "Wie groß ist die Gewinnchance beim Wechseln im Ziegenproblem?",
+     "Wann sind A und B unabhängig?",
+     "Wozu dient der Satz von Bayes?"
+    ],
+    "steps": [
+     "Lege eine Zerlegung des Grundraums fest.",
+     "Notiere die bekannten bedingten Wahrscheinlichkeiten.",
+     "Berechne P(A) mit der totalen Wahrscheinlichkeit.",
+     "Wende Bayes an und deute das Ergebnis."
+    ],
+    "answers": [
+     "P(A ∩ B)/P(B)",
+     "Nein",
+     "2/3",
+     "wenn P(A ∩ B) = P(A)P(B)",
+     "zum Umkehren bedingter Wahrscheinlichkeiten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Diskrete Verteilungen",
+    "theory": "Wichtige diskrete Verteilungen: Bernoulli(p), Binomial(n, p), geometrisch (Wartezeit bis zum ersten Erfolg), hypergeometrisch (Ziehen ohne Zurücklegen) und Poisson(λ) mit P(X = k) = e^{−λ}λᵏ/k!. Poisson-Grenzwertsatz: Bin(n, pₙ) → Poi(λ), wenn n pₙ → λ.",
+    "sample": "Ein Callcenter erhält im Mittel 3 Anrufe pro Minute. Wie wahrscheinlich sind in einer Minute höchstens 1 Anruf?",
+    "worked": "Modell X ~ Poi(3): P(X ≤ 1) = e^{−3}(1 + 3) = 4e^{−3} ≈ 0,199.",
+    "exercises": [
+     "Zeige, dass die Poisson-Wahrscheinlichkeiten sich zu 1 summieren.",
+     "Bestimme E(X) der geometrischen Verteilung.",
+     "Vergleiche Bin(100; 0,02) und Poi(2) für k = 0, 1, 2.",
+     "Beweise die Gedächtnislosigkeit der geometrischen Verteilung.",
+     "Bestimme P(2 Asse) beim Ziehen von 5 Karten aus 32 (Skat)."
+    ],
+    "test": [
+     "Wie lautet P(X = k) bei Poi(λ)?",
+     "Welche Verteilung beschreibt Ziehen ohne Zurücklegen?",
+     "Welche Verteilung ist gedächtnislos (diskret)?",
+     "Wie groß ist E(X) bei Poi(λ)?",
+     "Wann nähert Poisson die Binomialverteilung gut an?"
+    ],
+    "steps": [
+     "Erkenne die Struktur (Wiederholungen, Wartezeit, seltene Ereignisse).",
+     "Wähle die passende Verteilung mit Parametern.",
+     "Berechne die gesuchten Wahrscheinlichkeiten.",
+     "Prüfe die Modellannahmen kritisch."
+    ],
+    "answers": [
+     "e^{−λ}λᵏ/k!",
+     "die hypergeometrische",
+     "die geometrische",
+     "λ",
+     "bei großem n und kleinem p"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Erwartungswert, Varianz und Kovarianz",
+    "theory": "E(X) = Σ x P(X = x) ist linear: E(aX + bY) = aE(X) + bE(Y), auch ohne Unabhängigkeit. Var(X) = E(X²) − E(X)². Kovarianz Cov(X, Y) = E(XY) − E(X)E(Y); für unabhängige X, Y ist sie 0 und Var(X + Y) = Var X + Var Y. Indikatorvariablen vereinfachen Erwartungswerte.",
+    "sample": "Wie viele Fixpunkte hat eine zufällige Permutation von n Elementen im Mittel?",
+    "worked": "X = Σ Iᵢ mit Iᵢ = 1, falls i Fixpunkt. P(Iᵢ = 1) = 1/n. Linearität: E(X) = n · 1/n = 1, unabhängig von n.",
+    "exercises": [
+     "Berechne Var(X) für X ~ Bin(n, p) mit Indikatoren.",
+     "Zeige: Var(aX + b) = a² Var(X).",
+     "Gib zwei unkorrelierte, aber abhängige Zufallsgrößen an.",
+     "Wie viele Würfe braucht man im Mittel, um alle 6 Augenzahlen zu sehen (Sammelbilderproblem)?",
+     "Berechne Cov(X, X + Y) für unabhängige X, Y."
+    ],
+    "test": [
+     "Ist der Erwartungswert linear?",
+     "Wie lautet die Verschiebungsformel der Varianz?",
+     "Folgt aus Cov = 0 Unabhängigkeit?",
+     "Wie viele Fixpunkte hat eine zufällige Permutation im Mittel?",
+     "Was ist Var(X + Y) bei unabhängigen X, Y?"
+    ],
+    "steps": [
+     "Zerlege X in eine Summe einfacher Indikatoren.",
+     "Berechne den Erwartungswert jedes Summanden.",
+     "Nutze die Linearität.",
+     "Für Varianzen: Kovarianzen der Summanden berücksichtigen."
+    ],
+    "answers": [
+     "Ja",
+     "Var X = E(X²) − (E X)²",
+     "Nein",
+     "1",
+     "Var X + Var Y"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Stetige Verteilungen und Dichten",
+    "theory": "Eine stetige Zufallsgröße hat eine Dichte f ≥ 0 mit ∫ f = 1 und P(a ≤ X ≤ b) = ∫ₐᵇ f. Wichtige Beispiele: Gleichverteilung U(a, b), Exponentialverteilung Exp(λ) mit f(x) = λe^{−λx}, Normalverteilung N(μ, σ²). E(X) = ∫ x f(x) dx.",
+    "sample": "Die Lebensdauer einer Lampe ist Exp(λ) mit Mittelwert 1000 h. Wie wahrscheinlich hält sie länger als 1500 h?",
+    "worked": "E(X) = 1/λ = 1000 ⇒ λ = 0,001. P(X > 1500) = e^{−1,5} ≈ 0,223.",
+    "exercises": [
+     "Berechne E(X) und Var(X) von U(0, 1).",
+     "Zeige die Gedächtnislosigkeit der Exponentialverteilung.",
+     "Bestimme c so, dass f(x) = c x² auf [0, 2] eine Dichte ist.",
+     "Standardisiere X ~ N(100, 15²) und bestimme P(X > 130).",
+     "Bestimme die Verteilungsfunktion von Exp(λ)."
+    ],
+    "test": [
+     "Was muss ∫ f ergeben?",
+     "Wie groß ist P(X = a) bei stetigem X?",
+     "Was ist E(X) bei Exp(λ)?",
+     "Wie standardisiert man X ~ N(μ, σ²)?",
+     "Welche stetige Verteilung ist gedächtnislos?"
+    ],
+    "steps": [
+     "Prüfe, ob f eine Dichte ist (nichtnegativ, Integral 1).",
+     "Schreibe die gesuchte Wahrscheinlichkeit als Integral.",
+     "Berechne das Integral bzw. nutze die Verteilungsfunktion.",
+     "Deute das Ergebnis im Kontext."
+    ],
+    "answers": [
+     "1",
+     "0",
+     "1/λ",
+     "Z = (X − μ)/σ",
+     "die Exponentialverteilung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Gesetz der großen Zahlen und Tschebyscheff",
+    "theory": "Tschebyscheff-Ungleichung: P(|X − E X| ≥ ε) ≤ Var X/ε². Schwaches Gesetz der großen Zahlen: Für unabhängige, identisch verteilte Xᵢ mit endlicher Varianz gilt P(|X̄ₙ − μ| ≥ ε) → 0. Damit wird die Häufigkeitsinterpretation der Wahrscheinlichkeit gerechtfertigt.",
+    "sample": "Wie oft muss man eine Münze werfen, damit die relative Kopfhäufigkeit mit mindestens 95 % Wahrscheinlichkeit um weniger als 0,05 von 1/2 abweicht (nach Tschebyscheff)?",
+    "worked": "Var(X̄ₙ) = 1/(4n). Tschebyscheff: P(|X̄ₙ − 1/2| ≥ 0,05) ≤ 1/(4n · 0,0025) = 100/n ≤ 0,05 ⇒ n ≥ 2000. (Die Normalapproximation liefert schärfer etwa 385.)",
+    "exercises": [
+     "Beweise die Tschebyscheff-Ungleichung aus der Markov-Ungleichung.",
+     "Beweise das schwache Gesetz der großen Zahlen mit Tschebyscheff.",
+     "Schätze P(|X − 50| ≥ 10) für X ~ Bin(100; 0,5) ab.",
+     "Erkläre den Unterschied zwischen schwachem und starkem Gesetz der großen Zahlen.",
+     "Warum ist die Tschebyscheff-Schranke oft grob?"
+    ],
+    "test": [
+     "Wie lautet die Tschebyscheff-Ungleichung?",
+     "Was besagt das schwache Gesetz der großen Zahlen?",
+     "Welche Voraussetzung über die Varianz braucht der einfache Beweis?",
+     "Wie groß ist Var(X̄ₙ) bei Var Xᵢ = σ²?",
+     "Ist die Tschebyscheff-Schranke scharf?"
+    ],
+    "steps": [
+     "Berechne Erwartungswert und Varianz der Zufallsgröße.",
+     "Setze in die Tschebyscheff-Ungleichung ein.",
+     "Löse nach n bzw. ε auf.",
+     "Vergleiche mit genaueren Methoden."
+    ],
+    "answers": [
+     "P(|X − E X| ≥ ε) ≤ Var X/ε²",
+     "Der Mittelwert konvergiert stochastisch gegen μ.",
+     "endliche Varianz",
+     "σ²/n",
+     "meist nicht, sie ist grob"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Zentraler Grenzwertsatz",
+    "theory": "Sind X₁, X₂, ... unabhängig, identisch verteilt mit μ und σ² ∈ (0, ∞), so gilt für Sₙ = X₁ + ... + Xₙ: P((Sₙ − nμ)/(σ√n) ≤ x) → Φ(x). Spezialfall de Moivre–Laplace für Bin(n, p). Anwendung: Näherungen, Konfidenzintervalle.",
+    "sample": "Ein Würfel wird 600-mal geworfen. Näherungsweise P(Augensumme ≥ 2200)?",
+    "worked": "μ = 3,5, σ² = 35/12. E(S) = 2100, σ_S = √(600 · 35/12) ≈ 41,8. P(S ≥ 2200) ≈ 1 − Φ(100/41,8) ≈ 1 − Φ(2,39) ≈ 0,008.",
+    "exercises": [
+     "Bestimme mit de Moivre–Laplace P(X ≥ 60) für X ~ Bin(100; 0,5) mit Stetigkeitskorrektur.",
+     "Konstruiere ein 95-%-Konfidenzintervall für p aus 520 Erfolgen in 1000 Versuchen.",
+     "Erkläre, warum der Grenzwertsatz für Cauchy-verteilte Größen nicht gilt.",
+     "Wie groß muss n sein, damit das Konfidenzintervall für p höchstens 0,04 breit ist?",
+     "Vergleiche die Näherung mit dem exakten Binomialwert für n = 20."
+    ],
+    "test": [
+     "Wie lautet die Standardisierung von Sₙ?",
+     "Welche Grenzverteilung tritt auf?",
+     "Welche Voraussetzung über σ² wird gebraucht?",
+     "Wie heißt der Spezialfall für die Binomialverteilung?",
+     "Wozu dient die Stetigkeitskorrektur?"
+    ],
+    "steps": [
+     "Bestimme μ und σ der Summanden.",
+     "Berechne Erwartungswert und Streuung der Summe.",
+     "Standardisiere die Grenze.",
+     "Lies den Wert in der Φ-Tabelle ab."
+    ],
+    "answers": [
+     "(Sₙ − nμ)/(σ√n)",
+     "die Standardnormalverteilung",
+     "0 < σ² < ∞",
+     "Satz von de Moivre–Laplace",
+     "zur besseren Näherung diskreter durch stetige Verteilungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "σ-Algebren und Maße",
+    "theory": "Eine σ-Algebra auf Ω enthält Ω und ist abgeschlossen unter Komplement und abzählbarer Vereinigung. Ein Maß μ ist σ-additiv mit μ(∅) = 0. Das Lebesgue-Maß λ auf der Borel-σ-Algebra des ℝⁿ ordnet Quadern ihr Volumen zu und ist translationsinvariant. Abzählbare Mengen sind Nullmengen.",
+    "sample": "Zeige: Die rationalen Zahlen haben Lebesgue-Maß λ(ℚ) = 0.",
+    "worked": "ℚ = {q₁, q₂, ...} abzählbar, λ({qₖ}) = 0. Mit σ-Additivität λ(ℚ) = Σ 0 = 0. Konkret: Überdecke qₖ durch ein Intervall der Länge ε/2ᵏ, Gesamtlänge ≤ ε.",
+    "exercises": [
+     "Zeige: Der Schnitt zweier σ-Algebren ist eine σ-Algebra.",
+     "Zeige: Die Cantor-Menge hat Lebesgue-Maß 0.",
+     "Beweise die Stetigkeit von unten: Aₙ ↑ A ⇒ μ(Aₙ) → μ(A).",
+     "Ist das Zählmaß auf ℕ ein Maß?",
+     "Zeige: Jede Gerade im ℝ² ist eine λ²-Nullmenge."
+    ],
+    "test": [
+     "Was ist eine σ-Algebra?",
+     "Was ist λ([a, b])?",
+     "Ist jede abzählbare Menge eine Nullmenge (Lebesgue)?",
+     "Ist die Cantor-Menge abzählbar?",
+     "Was ist μ(∅)?"
+    ],
+    "steps": [
+     "Prüfe die Axiome der σ-Algebra bzw. des Maßes.",
+     "Zerlege die Menge in abzählbar viele einfache Teile.",
+     "Nutze σ-Additivität oder Überdeckungen.",
+     "Schätze ab und lasse ε → 0 gehen."
+    ],
+    "answers": [
+     "ein Mengensystem mit Ω, abgeschlossen unter Komplement und abzählbarer Vereinigung",
+     "b − a",
+     "Ja",
+     "Nein",
+     "0"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Messbare Funktionen und das Lebesgue-Integral",
+    "theory": "f ist messbar, wenn Urbilder messbarer Mengen messbar sind. Für einfache Funktionen Σ aᵢ 1_{Aᵢ} ist ∫ = Σ aᵢ μ(Aᵢ); für f ≥ 0 nimmt man das Supremum über einfache Funktionen unterhalb von f. f heißt integrierbar, wenn ∫|f| < ∞. Riemann-integrierbare Funktionen auf [a, b] sind Lebesgue-integrierbar mit gleichem Wert.",
+    "sample": "Berechne das Lebesgue-Integral der Dirichlet-Funktion auf [0, 1].",
+    "worked": "f = 1_{ℚ ∩ [0,1]} ist einfach, ∫ f dλ = 1 · λ(ℚ ∩ [0, 1]) = 0. Riemann-integrierbar ist sie nicht, Lebesgue-integrierbar schon.",
+    "exercises": [
+     "Zeige: Stetige Funktionen ℝ → ℝ sind Borel-messbar.",
+     "Berechne ∫ f dμ für das Zählmaß auf ℕ und f(n) = 2⁻ⁿ.",
+     "Zeige: Ist ∫|f| = 0, so ist f = 0 fast überall.",
+     "Ist 1/x auf (0, 1] Lebesgue-integrierbar?",
+     "Erkläre „fast überall“ an einem Beispiel."
+    ],
+    "test": [
+     "Was bedeutet „fast überall“?",
+     "Wie ist ∫ einer einfachen Funktion definiert?",
+     "Ist die Dirichlet-Funktion Lebesgue-integrierbar?",
+     "Wann heißt f integrierbar?",
+     "Stimmen Riemann- und Lebesgue-Integral auf [a, b] überein?"
+    ],
+    "steps": [
+     "Prüfe die Messbarkeit von f.",
+     "Approximiere f von unten durch einfache Funktionen.",
+     "Berechne deren Integrale.",
+     "Bilde das Supremum bzw. den Grenzwert."
+    ],
+    "answers": [
+     "außerhalb einer Nullmenge",
+     "als Σ aᵢ μ(Aᵢ)",
+     "Ja",
+     "wenn ∫|f| endlich ist",
+     "Ja, für Riemann-integrierbare Funktionen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Konvergenzsätze: monotone und majorisierte Konvergenz",
+    "theory": "Satz von der monotonen Konvergenz: 0 ≤ fₙ ↑ f ⇒ ∫ fₙ → ∫ f. Lemma von Fatou: ∫ liminf fₙ ≤ liminf ∫ fₙ. Satz von der majorisierten Konvergenz (Lebesgue): fₙ → f f. ü. und |fₙ| ≤ g integrierbar ⇒ ∫ fₙ → ∫ f. Diese Sätze erlauben das Vertauschen von Limes und Integral.",
+    "sample": "Bestimme lim ∫₀¹ n x/(1 + n²x²) dx.",
+    "worked": "fₙ(x) → 0 für jedes x. Mit t = nx: ∫₀¹ fₙ = (1/n)·(1/2)ln(1 + n²) → 0. Alternativ majorisiert: fₙ ≤ 1/2 auf [0, 1] (wegen 2nx ≤ 1 + n²x²), also Grenzwert 0.",
+    "exercises": [
+     "Zeige mit fₙ = n · 1_{(0, 1/n)}, dass man Limes und Integral nicht immer vertauschen darf.",
+     "Berechne lim ∫₀¹ xⁿ dx mit dem Satz von der majorisierten Konvergenz.",
+     "Beweise Σ ∫ fₙ = ∫ Σ fₙ für fₙ ≥ 0.",
+     "Leite unter dem Integral ab: d/dt ∫₀¹ e^{tx} dx, begründe mit Majorante.",
+     "Formuliere das Lemma von Fatou und gib ein Beispiel mit echter Ungleichung."
+    ],
+    "test": [
+     "Was verlangt der Satz von der majorisierten Konvergenz?",
+     "Was besagt monotone Konvergenz?",
+     "Darf man bei fₙ = n · 1_{(0,1/n)} Limes und Integral vertauschen?",
+     "Was ist lim ∫₀¹ xⁿ dx?",
+     "Welche Ungleichung liefert Fatou?"
+    ],
+    "steps": [
+     "Bestimme den punktweisen Grenzwert f.",
+     "Suche eine integrierbare Majorante g oder Monotonie.",
+     "Wende den passenden Konvergenzsatz an.",
+     "Berechne zum Schluss das Integral ∫ f."
+    ],
+    "answers": [
+     "punktweise Konvergenz f. ü. und eine integrierbare Majorante",
+     "Bei 0 ≤ fₙ ↑ f konvergieren die Integrale.",
+     "Nein",
+     "0",
+     "∫ liminf fₙ ≤ liminf ∫ fₙ"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Satz von Fubini und Transformationsformel",
+    "theory": "Fubini–Tonelli: Für integrierbares f auf ℝ² (oder f ≥ 0) gilt ∫ f d(x, y) = ∫(∫ f dy) dx = ∫(∫ f dx) dy. Transformationsformel: Für einen Diffeomorphismus Φ gilt ∫_{Φ(U)} f = ∫_U f(Φ(u)) |det DΦ(u)| du; z. B. Polarkoordinaten mit dem Faktor r.",
+    "sample": "Berechne ∫_ℝ e^{−x²} dx.",
+    "worked": "I² = ∫∫ e^{−(x²+y²)} d(x, y). Polarkoordinaten: ∫₀^{2π} ∫₀^∞ e^{−r²} r dr dφ = 2π · 1/2 = π. Also I = √π.",
+    "exercises": [
+     "Berechne ∫∫_{[0,1]²} x y² d(x, y).",
+     "Berechne die Fläche des Einheitskreises mit Polarkoordinaten.",
+     "Berechne das Volumen der Einheitskugel mit Kugelkoordinaten.",
+     "Vertausche die Integrationsreihenfolge in ∫₀¹ ∫ₓ¹ e^{y²} dy dx und berechne.",
+     "Zeige an f(x, y) = (x² − y²)/(x² + y²)², dass Fubini ohne Integrierbarkeit scheitern kann."
+    ],
+    "test": [
+     "Was erlaubt der Satz von Fubini?",
+     "Welcher Faktor tritt bei Polarkoordinaten auf?",
+     "Wie groß ist ∫ e^{−x²} dx über ℝ?",
+     "Was ist der Faktor bei der Transformationsformel?",
+     "Welches Volumen hat die Einheitskugel im ℝ³?"
+    ],
+    "steps": [
+     "Skizziere den Integrationsbereich.",
+     "Wähle passende Reihenfolge oder Koordinaten.",
+     "Setze den Jacobi-Faktor ein.",
+     "Berechne die inneren und äußeren Integrale."
+    ],
+    "answers": [
+     "das iterierte Integrieren in beliebiger Reihenfolge",
+     "r",
+     "√π",
+     "|det DΦ|",
+     "4π/3"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Kurvenintegrale und der Satz von Gauß",
+    "theory": "Das Kurvenintegral eines Vektorfelds F längs γ ist ∫ F(γ(t)) · γ′(t) dt. Gradientenfelder (F = ∇φ) sind wegunabhängig: ∫ = φ(Ende) − φ(Anfang). Satz von Gauß: ∫_V div F dV = ∫_{∂V} F · n dS; in der Ebene Satz von Green.",
+    "sample": "Berechne ∫_γ F für F(x, y) = (2xy, x²) längs eines Weges von (0, 0) nach (1, 2).",
+    "worked": "F = ∇φ mit φ = x²y (φ_x = 2xy, φ_y = x²). Wegunabhängig: ∫ = φ(1, 2) − φ(0, 0) = 2.",
+    "exercises": [
+     "Berechne ∫_γ (−y, x) längs des Einheitskreises.",
+     "Prüfe, ob F(x, y) = (y, −x) ein Gradientenfeld ist.",
+     "Bestätige den Satz von Gauß für F(x, y, z) = (x, y, z) auf der Einheitskugel.",
+     "Berechne mit Green die Fläche einer Ellipse.",
+     "Zeige: Auf einfach zusammenhängenden Gebieten folgt aus rot F = 0, dass F ein Gradient ist."
+    ],
+    "test": [
+     "Wann ist ein Kurvenintegral wegunabhängig?",
+     "Was ist div (x, y, z)?",
+     "Was besagt der Satz von Gauß?",
+     "Wie groß ist ∫_γ (−y, x) längs des Einheitskreises?",
+     "Welche Bedingung ist für Gradientenfelder im ℝ² notwendig?"
+    ],
+    "steps": [
+     "Prüfe, ob F ein Potential besitzt.",
+     "Falls ja: Potential bestimmen und Endpunkte einsetzen.",
+     "Falls nein: Parametrisiere den Weg und integriere.",
+     "Bei geschlossenen Flächen: Gauß als Alternative nutzen."
+    ],
+    "answers": [
+     "wenn F ein Gradientenfeld ist",
+     "3",
+     "Volumenintegral der Divergenz = Fluss durch den Rand",
+     "2π",
+     "∂F₁/∂y = ∂F₂/∂x"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Gleitkommazahlen, Rundungsfehler und Kondition",
+    "theory": "Rechner nutzen Gleitkommazahlen mit Maschinengenauigkeit eps (doppelt genau ≈ 1,1 · 10⁻¹⁶). Die Kondition eines Problems misst, wie stark relative Eingabefehler verstärkt werden: κ = |x f′(x)/f(x)|. Auslöschung entsteht beim Subtrahieren fast gleicher Zahlen. Stabile Algorithmen vermeiden unnötige Fehlerverstärkung.",
+    "sample": "Berechne 1 − cos x für x = 10⁻⁸ stabil.",
+    "worked": "Direkt: cos x rundet auf 1, Ergebnis 0 (Auslöschung). Stabil: 1 − cos x = 2 sin²(x/2) ≈ 2 · (5 · 10⁻⁹)² = 5 · 10⁻¹⁷.",
+    "exercises": [
+     "Bestimme die Kondition von f(x) = √x.",
+     "Formuliere die Lösungsformel für x² − 10⁸x + 1 = 0 auslöschungsfrei.",
+     "Erkläre, warum die Subtraktion schlecht konditioniert sein kann.",
+     "Berechne die Konditionszahl einer 2×2-Matrix deiner Wahl.",
+     "Warum ist Σ 1/k vorwärts summiert ungenauer als rückwärts?"
+    ],
+    "test": [
+     "Was misst die Kondition?",
+     "Was ist Auslöschung?",
+     "Wie groß ist eps bei doppelter Genauigkeit etwa?",
+     "Ist die Multiplikation gut konditioniert?",
+     "Was ist ein stabiler Algorithmus?"
+    ],
+    "steps": [
+     "Erkenne kritische Subtraktionen fast gleicher Zahlen.",
+     "Forme algebraisch um (Erweitern, Additionstheoreme).",
+     "Vergleiche beide Rechenwege numerisch.",
+     "Beurteile Kondition und Stabilität getrennt."
+    ],
+    "answers": [
+     "die Verstärkung relativer Eingabefehler",
+     "Verlust gültiger Stellen beim Subtrahieren fast gleicher Zahlen",
+     "10⁻¹⁶",
+     "Ja",
+     "einer, der Fehler nicht unnötig verstärkt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "LR-Zerlegung und Pivotisierung",
+    "theory": "Gauß-Elimination liefert A = LR mit unterer Dreiecksmatrix L (Einsen auf der Diagonale) und oberer R. Dann löst man Ax = b durch Vorwärts- (Ly = b) und Rückwärtseinsetzen (Rx = y). Spaltenpivotisierung (PA = LR) verbessert die Stabilität. Aufwand ≈ 2n³/3 Operationen.",
+    "sample": "Zerlege A = ((2, 1), (4, 5)).",
+    "worked": "l₂₁ = 4/2 = 2. Zeile 2 − 2·Zeile 1: (0, 3). L = ((1, 0), (2, 1)), R = ((2, 1), (0, 3)). Probe: LR = A.",
+    "exercises": [
+     "Bestimme die LR-Zerlegung einer 3×3-Matrix deiner Wahl.",
+     "Löse Ax = (3, 9) mit der Zerlegung aus dem Beispiel.",
+     "Zeige an ((10⁻²⁰, 1), (1, 1)), warum Pivotisierung nötig ist.",
+     "Wie viele Operationen spart man, wenn man für viele rechte Seiten dieselbe Zerlegung nutzt?",
+     "Was ist die Cholesky-Zerlegung und wann existiert sie?"
+    ],
+    "test": [
+     "Wofür stehen L und R?",
+     "Wie löst man Ly = b?",
+     "Warum pivotisiert man?",
+     "Wie wächst der Aufwand der LR-Zerlegung?",
+     "Für welche Matrizen gibt es die Cholesky-Zerlegung?"
+    ],
+    "steps": [
+     "Eliminiere spaltenweise unter der Diagonale.",
+     "Speichere die Faktoren in L.",
+     "Löse Ly = b vorwärts.",
+     "Löse Rx = y rückwärts."
+    ],
+    "answers": [
+     "untere bzw. obere Dreiecksmatrix",
+     "durch Vorwärtseinsetzen",
+     "für numerische Stabilität",
+     "wie n³",
+     "für symmetrisch positiv definite"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Nichtlineare Gleichungen: Bisektion und Newton-Verfahren",
+    "theory": "Bisektion halbiert ein Intervall mit Vorzeichenwechsel und konvergiert linear (sicher). Das Newton-Verfahren xₖ₊₁ = xₖ − f(xₖ)/f′(xₖ) konvergiert lokal quadratisch bei einfachen Nullstellen, kann aber bei schlechtem Startwert versagen. Der Banach’sche Fixpunktsatz garantiert Konvergenz kontrahierender Iterationen.",
+    "sample": "Berechne √2 mit Newton für f(x) = x² − 2, x₀ = 1.",
+    "worked": "xₖ₊₁ = (xₖ + 2/xₖ)/2. x₁ = 1,5; x₂ = 1,41667; x₃ = 1,4142157. Die Anzahl korrekter Stellen verdoppelt sich ungefähr pro Schritt.",
+    "exercises": [
+     "Führe drei Bisektionsschritte für x³ − x − 1 auf [1, 2] durch.",
+     "Leite das Newton-Verfahren geometrisch über die Tangente her.",
+     "Finde einen Startwert, bei dem Newton für arctan x divergiert.",
+     "Zeige: g(x) = cos x ist auf [0, 1] eine Kontraktion.",
+     "Wie viele Bisektionsschritte braucht man für Genauigkeit 10⁻⁶ auf [0, 1]?"
+    ],
+    "test": [
+     "Welche Konvergenzordnung hat Newton bei einfachen Nullstellen?",
+     "Welche Bedingung braucht die Bisektion?",
+     "Wie lautet die Newton-Iteration?",
+     "Was garantiert der Banach’sche Fixpunktsatz?",
+     "Konvergiert Newton immer?"
+    ],
+    "steps": [
+     "Prüfe die Voraussetzungen (Vorzeichenwechsel, Differenzierbarkeit).",
+     "Wähle einen geeigneten Startwert.",
+     "Iteriere und beobachte die Änderungen.",
+     "Brich bei ausreichender Genauigkeit ab."
+    ],
+    "answers": [
+     "quadratisch",
+     "einen Vorzeichenwechsel",
+     "xₖ₊₁ = xₖ − f(xₖ)/f′(xₖ)",
+     "Konvergenz kontrahierender Iterationen gegen einen eindeutigen Fixpunkt",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Polynominterpolation",
+    "theory": "Zu n + 1 Stützstellen gibt es genau ein Interpolationspolynom vom Grad ≤ n. Darstellungen: Lagrange-Form und Newton-Form mit dividierten Differenzen. Fehler: f(x) − p(x) = f⁽ⁿ⁺¹⁾(ξ)/(n + 1)! Π(x − xᵢ). Bei äquidistanten Stützstellen kann der Fehler wachsen (Runge-Phänomen); Splines oder Tschebyscheff-Knoten helfen.",
+    "sample": "Interpoliere (0, 1), (1, 3), (2, 7).",
+    "worked": "Dividierte Differenzen: [1, 3] = 2, [3, 7] = 4, zweite: (4 − 2)/2 = 1. p(x) = 1 + 2x + x(x − 1) = x² + x + 1.",
+    "exercises": [
+     "Bestimme das Lagrange-Polynom zu (−1, 2), (0, 1), (1, 2).",
+     "Schätze den Interpolationsfehler für sin x auf [0, π/2] mit 3 Knoten ab.",
+     "Beschreibe das Runge-Phänomen für 1/(1 + 25x²).",
+     "Was ist ein kubischer Spline?",
+     "Füge zur Newton-Form im Beispiel den Punkt (3, 13) hinzu."
+    ],
+    "test": [
+     "Wie viele Stützstellen bestimmen ein Polynom vom Grad n eindeutig?",
+     "Was ist das Runge-Phänomen?",
+     "Welcher Vorteil hat die Newton-Form?",
+     "Was hilft gegen das Runge-Phänomen?",
+     "Wie lautet das Polynom im Beispiel?"
+    ],
+    "steps": [
+     "Lege die Stützstellen tabellarisch an.",
+     "Berechne die dividierten Differenzen.",
+     "Schreibe das Polynom in Newton-Form.",
+     "Prüfe an den Stützstellen."
+    ],
+    "answers": [
+     "n + 1",
+     "große Oszillationen bei äquidistanten Knoten hohen Grades",
+     "Neue Punkte lassen sich leicht ergänzen.",
+     "Splines oder Tschebyscheff-Knoten",
+     "x² + x + 1"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Numerische Integration",
+    "theory": "Quadraturformeln ersetzen ∫ f durch gewichtete Funktionswerte. Trapezregel: (b − a)(f(a) + f(b))/2, Fehler O(h²) zusammengesetzt. Simpson-Regel: (b − a)/6 (f(a) + 4f(m) + f(b)), exakt bis Grad 3, Fehler O(h⁴). Gauß-Quadratur mit n Knoten ist exakt bis Grad 2n − 1.",
+    "sample": "Approximiere ∫₀¹ eˣ dx mit Trapez- und Simpson-Regel.",
+    "worked": "Trapez: (1 + e)/2 ≈ 1,8591. Simpson: (1 + 4e^{0,5} + e)/6 ≈ 1,7189. Exakt: e − 1 ≈ 1,71828. Simpson ist deutlich genauer.",
+    "exercises": [
+     "Berechne ∫₀² x³ dx mit Simpson und prüfe die Exaktheit.",
+     "Verwende die zusammengesetzte Trapezregel mit 4 Teilintervallen für ∫₀¹ 1/(1 + x²) dx.",
+     "Wie verringert sich der Fehler der Trapezregel bei Halbierung von h?",
+     "Bestimme die 2-Punkt-Gauß-Knoten auf [−1, 1].",
+     "Erkläre die Idee der Romberg-Extrapolation."
+    ],
+    "test": [
+     "Bis zu welchem Grad ist Simpson exakt?",
+     "Welche Ordnung hat die zusammengesetzte Trapezregel?",
+     "Wie lautet die Simpson-Regel?",
+     "Bis zu welchem Grad ist Gauß mit n Knoten exakt?",
+     "Welche Näherung war im Beispiel genauer?"
+    ],
+    "steps": [
+     "Wähle die Quadraturformel und Schrittweite.",
+     "Werte f an den Knoten aus.",
+     "Bilde die gewichtete Summe.",
+     "Schätze den Fehler oder vergleiche mit feinerer Schrittweite."
+    ],
+    "answers": [
+     "bis Grad 3",
+     "zweiter Ordnung, O(h²)",
+     "(b − a)/6 · (f(a) + 4f(m) + f(b))",
+     "2n − 1",
+     "Simpson"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Gewöhnliche Differentialgleichungen numerisch",
+    "theory": "Das Anfangswertproblem y′ = f(t, y), y(t₀) = y₀ wird schrittweise gelöst. Explizites Euler-Verfahren: yₖ₊₁ = yₖ + h f(tₖ, yₖ), Ordnung 1. Verbessertes Euler (Heun) hat Ordnung 2, das klassische Runge-Kutta-Verfahren Ordnung 4. Bei steifen Problemen braucht man implizite Verfahren.",
+    "sample": "Löse y′ = y, y(0) = 1 mit Euler, h = 0,5, bis t = 1.",
+    "worked": "y₁ = 1 + 0,5 · 1 = 1,5; y₂ = 1,5 + 0,5 · 1,5 = 2,25. Exakt e ≈ 2,718. Der globale Fehler halbiert sich etwa bei Halbierung von h.",
+    "exercises": [
+     "Wiederhole das Beispiel mit h = 0,25 und vergleiche.",
+     "Führe einen Heun-Schritt für y′ = y, h = 0,5 durch.",
+     "Zeige: Euler für y′ = −50y mit h = 0,1 ist instabil.",
+     "Leite das implizite Euler-Verfahren für y′ = λy her.",
+     "Erkläre die Bedeutung der Konsistenzordnung."
+    ],
+    "test": [
+     "Welche Ordnung hat das explizite Euler-Verfahren?",
+     "Wie lautet der Euler-Schritt?",
+     "Welche Ordnung hat das klassische Runge-Kutta-Verfahren?",
+     "Wofür braucht man implizite Verfahren?",
+     "Welchen Wert liefert Euler im Beispiel bei t = 1?"
+    ],
+    "steps": [
+     "Lege Schrittweite und Anzahl der Schritte fest.",
+     "Berechne die Steigung im aktuellen Punkt.",
+     "Gehe einen Schritt weiter.",
+     "Vergleiche mit der exakten Lösung oder kleinerem h."
+    ],
+    "answers": [
+     "Ordnung 1",
+     "yₖ₊₁ = yₖ + h f(tₖ, yₖ)",
+     "Ordnung 4",
+     "für steife Probleme",
+     "2,25"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Abzählen: Binomialkoeffizienten und Schubfachprinzip",
+    "theory": "Grundprinzipien: Summen- und Produktregel, Binomialkoeffizienten mit Pascal-Rekursion (n über k) = (n − 1 über k − 1) + (n − 1 über k), binomischer Lehrsatz und Schubfachprinzip: Verteilt man n + 1 Objekte auf n Fächer, enthält ein Fach mindestens zwei.",
+    "sample": "Zeige: Unter 13 Personen haben zwei im selben Monat Geburtstag.",
+    "worked": "Fächer sind die 12 Monate, Objekte die 13 Personen. Nach dem Schubfachprinzip enthält ein Monat mindestens zwei Personen.",
+    "exercises": [
+     "Beweise Σₖ (n über k) = 2ⁿ kombinatorisch.",
+     "Wie viele Gitterwege führen von (0, 0) nach (4, 3) mit Schritten nach rechts und oben?",
+     "Zeige: Unter 5 Punkten im Einheitsquadrat haben zwei Abstand ≤ √2/2.",
+     "Wie viele Lösungen hat x₁ + x₂ + x₃ = 10 in ℕ₀?",
+     "Beweise die Vandermonde-Identität."
+    ],
+    "test": [
+     "Wie lautet die Pascal-Rekursion?",
+     "Was besagt das Schubfachprinzip?",
+     "Wie viele Teilmengen hat eine n-Menge?",
+     "Wie viele Gitterwege führen nach (4, 3)?",
+     "Wie viele Lösungen hat x₁ + x₂ = 5 in ℕ₀?"
+    ],
+    "steps": [
+     "Formuliere, was gezählt wird.",
+     "Wähle Produkt-, Summenregel oder Binomialkoeffizienten.",
+     "Suche bei Existenzaussagen geeignete Schubfächer.",
+     "Prüfe kleine Fälle zur Kontrolle."
+    ],
+    "answers": [
+     "(n über k) = (n − 1 über k − 1) + (n − 1 über k)",
+     "Bei n + 1 Objekten in n Fächern liegen zwei in einem Fach.",
+     "2ⁿ",
+     "35",
+     "6"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Inklusion–Exklusion und Rekursionen",
+    "theory": "Inklusion–Exklusion: |A₁ ∪ ... ∪ Aₙ| = Σ|Aᵢ| − Σ|Aᵢ ∩ Aⱼ| + ... Lineare Rekursionen wie aₙ = aₙ₋₁ + aₙ₋₂ löst man mit dem charakteristischen Polynom: Ansatz aₙ = λⁿ. Fibonacci: Fₙ = (φⁿ − ψⁿ)/√5 mit φ = (1 + √5)/2.",
+    "sample": "Wie viele Zahlen von 1 bis 100 sind durch 2, 3 oder 5 teilbar?",
+    "worked": "50 + 33 + 20 − 16 − 10 − 6 + 3 = 74. Die übrigen 26 Zahlen sind durch keine der drei Primzahlen teilbar.",
+    "exercises": [
+     "Zähle die fixpunktfreien Permutationen von 4 Elementen mit Inklusion–Exklusion.",
+     "Löse aₙ = 5aₙ₋₁ − 6aₙ₋₂, a₀ = 0, a₁ = 1.",
+     "Beweise die Binet-Formel für Fibonacci-Zahlen.",
+     "Auf wie viele Arten kann man ein 2×n-Rechteck mit Dominosteinen pflastern?",
+     "Bestimme die Anzahl surjektiver Abbildungen von einer 4- auf eine 3-Menge."
+    ],
+    "test": [
+     "Wie lautet Inklusion–Exklusion für zwei Mengen?",
+     "Welcher Ansatz löst lineare Rekursionen?",
+     "Wie viele Zahlen bis 100 sind durch 2, 3 oder 5 teilbar?",
+     "Was ist der goldene Schnitt φ?",
+     "Wie viele fixpunktfreie Permutationen von 3 Elementen gibt es?"
+    ],
+    "steps": [
+     "Definiere die Mengen mit den unerwünschten Eigenschaften.",
+     "Berechne Größen von Schnitten.",
+     "Setze in die alternierende Summe ein.",
+     "Bei Rekursionen: charakteristisches Polynom lösen und Anfangswerte einsetzen."
+    ],
+    "answers": [
+     "|A ∪ B| = |A| + |B| − |A ∩ B|",
+     "aₙ = λⁿ",
+     "74",
+     "(1 + √5)/2",
+     "2"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Graphen: Grundbegriffe, Bäume, Euler-Touren",
+    "theory": "Ein Graph G = (V, E) besteht aus Ecken und Kanten. Handschlaglemma: Σ deg(v) = 2|E|. Ein Baum ist zusammenhängend und kreisfrei und hat |V| − 1 Kanten. Ein zusammenhängender Graph hat eine Euler-Tour genau dann, wenn alle Grade gerade sind.",
+    "sample": "Kann man die sieben Brücken von Königsberg in einem Rundgang je einmal überqueren?",
+    "worked": "Als Graph: 4 Landstücke mit Graden 5, 3, 3, 3. Alle Grade ungerade ⇒ keine Euler-Tour (auch kein offener Euler-Weg, dafür dürften höchstens zwei ungerade sein).",
+    "exercises": [
+     "Zeige: In jedem Graphen ist die Anzahl der Ecken ungeraden Grades gerade.",
+     "Beweise: Jeder Baum mit n Ecken hat n − 1 Kanten.",
+     "Zeichne alle nicht isomorphen Bäume mit 5 Ecken.",
+     "Hat der vollständige Graph K₅ eine Euler-Tour?",
+     "Bestimme die Anzahl der Kanten von Kₙ."
+    ],
+    "test": [
+     "Was besagt das Handschlaglemma?",
+     "Wie viele Kanten hat ein Baum mit 10 Ecken?",
+     "Wann existiert eine Euler-Tour?",
+     "Wie viele Kanten hat K₅?",
+     "Hat Königsberg eine Euler-Tour?"
+    ],
+    "steps": [
+     "Modelliere die Situation als Graph.",
+     "Bestimme die Grade aller Ecken.",
+     "Prüfe Zusammenhang und Gradbedingung.",
+     "Formuliere die Antwort mit Begründung."
+    ],
+    "answers": [
+     "Die Summe der Grade ist das Doppelte der Kantenzahl.",
+     "9",
+     "wenn der Graph zusammenhängend ist und alle Grade gerade sind",
+     "10",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Kürzeste Wege und minimale Spannbäume",
+    "theory": "Dijkstra berechnet kürzeste Wege von einer Startecke bei nichtnegativen Gewichten, indem jeweils die nächstgelegene unbesuchte Ecke fixiert wird. Kruskal baut einen minimalen Spannbaum, indem Kanten aufsteigend nach Gewicht hinzugefügt werden, solange kein Kreis entsteht (Greedy).",
+    "sample": "Graph: A–B 4, A–C 1, C–B 2, B–D 5, C–D 8. Kürzester Weg von A nach D?",
+    "worked": "Dijkstra: A 0; C 1; B über C: 3 (statt 4); D über B: 8 (statt über C 9). Kürzester Weg A–C–B–D mit Länge 8.",
+    "exercises": [
+     "Bestimme mit Kruskal einen minimalen Spannbaum im Beispielgraphen.",
+     "Warum versagt Dijkstra bei negativen Kantengewichten?",
+     "Wende Prim auf den Beispielgraphen an.",
+     "Zeige die Schnitteigenschaft minimaler Spannbäume.",
+     "Schätze die Laufzeit von Dijkstra mit Prioritätswarteschlange ab."
+    ],
+    "test": [
+     "Was berechnet Dijkstra?",
+     "Welche Gewichte setzt Dijkstra voraus?",
+     "Wie wählt Kruskal die Kanten?",
+     "Wie viele Kanten hat ein Spannbaum mit n Ecken?",
+     "Wie lang ist der kürzeste Weg im Beispiel?"
+    ],
+    "steps": [
+     "Initialisiere die Abstände (Start 0, sonst ∞).",
+     "Wähle die unbesuchte Ecke mit kleinstem Abstand.",
+     "Aktualisiere die Abstände ihrer Nachbarn.",
+     "Wiederhole, bis das Ziel fixiert ist."
+    ],
+    "answers": [
+     "kürzeste Wege von einem Startpunkt",
+     "nichtnegative",
+     "aufsteigend nach Gewicht, ohne Kreise",
+     "n − 1",
+     "8"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Elementare Zahlentheorie und Kongruenzen",
+    "theory": "a ≡ b (mod m) heißt m | a − b. Der euklidische Algorithmus bestimmt ggT(a, b) und liefert mit Rückwärtseinsetzen x, y mit ax + by = ggT(a, b) (Lemma von Bézout). Kleiner Satz von Fermat: aᵖ⁻¹ ≡ 1 (mod p) für Primzahl p ∤ a. Chinesischer Restsatz löst simultane Kongruenzen.",
+    "sample": "Bestimme ggT(252, 198) und Bézout-Koeffizienten.",
+    "worked": "252 = 1·198 + 54; 198 = 3·54 + 36; 54 = 1·36 + 18; 36 = 2·18. ggT = 18. Rückwärts: 18 = 54 − 36 = 54 − (198 − 3·54) = 4·54 − 198 = 4·252 − 5·198.",
+    "exercises": [
+     "Löse 7x ≡ 3 (mod 26).",
+     "Berechne 3¹⁰⁰ mod 7 mit Fermat.",
+     "Löse x ≡ 2 (mod 3), x ≡ 3 (mod 5), x ≡ 2 (mod 7).",
+     "Zeige: Es gibt unendlich viele Primzahlen.",
+     "Erkläre kurz das RSA-Prinzip mit Euler-φ."
+    ],
+    "test": [
+     "Was bedeutet a ≡ b (mod m)?",
+     "Was liefert der erweiterte euklidische Algorithmus?",
+     "Was ist ggT(252, 198)?",
+     "Was besagt der kleine Satz von Fermat?",
+     "Wann ist ax ≡ b (mod m) eindeutig lösbar?"
+    ],
+    "steps": [
+     "Führe den euklidischen Algorithmus mit Divisionen mit Rest durch.",
+     "Notiere jede Zeile als Gleichung.",
+     "Setze rückwärts ein, um Bézout-Koeffizienten zu finden.",
+     "Nutze sie, um Inverse modulo m zu bestimmen."
+    ],
+    "answers": [
+     "m teilt a − b.",
+     "ggT und Koeffizienten x, y mit ax + by = ggT",
+     "18",
+     "aᵖ⁻¹ ≡ 1 (mod p) für p ∤ a",
+     "wenn ggT(a, m) = 1"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Planare Graphen und Färbungen",
+    "theory": "Ein Graph ist planar, wenn er sich kreuzungsfrei in die Ebene zeichnen lässt. Eulersche Polyederformel für zusammenhängende planare Graphen: |V| − |E| + |F| = 2. Folgerung: |E| ≤ 3|V| − 6, daher sind K₅ und K₃,₃ nicht planar. Die chromatische Zahl χ(G) ist die kleinste Farbanzahl ohne gleichfarbige Nachbarn; planare Graphen sind 4-färbbar.",
+    "sample": "Zeige mit der Euler-Formel, dass K₅ nicht planar ist.",
+    "worked": "K₅ hat |V| = 5 und |E| = 10. Wäre er planar, gälte |E| ≤ 3 · 5 − 6 = 9. Wegen 10 > 9 ist K₅ nicht planar.",
+    "exercises": [
+     "Prüfe die Euler-Formel am Würfelgraphen.",
+     "Zeige: K₃,₃ ist nicht planar (nutze |E| ≤ 2|V| − 4 für dreiecksfreie Graphen).",
+     "Bestimme die chromatische Zahl eines Kreises mit 5 Ecken.",
+     "Zeige: Jeder planare Graph hat eine Ecke vom Grad ≤ 5.",
+     "Beweise, dass jeder Baum mit mindestens 2 Ecken 2-färbbar ist."
+    ],
+    "test": [
+     "Wie lautet die Eulersche Polyederformel?",
+     "Ist K₅ planar?",
+     "Wie viele Farben reichen für planare Graphen?",
+     "Was ist die chromatische Zahl eines Baums mit mindestens zwei Ecken?",
+     "Welche obere Schranke gilt für |E| bei planaren Graphen?"
+    ],
+    "steps": [
+     "Zähle Ecken, Kanten und gegebenenfalls Flächen.",
+     "Wende die Euler-Formel oder die Kantenschranke an.",
+     "Führe einen Widerspruch herbei, falls die Schranke verletzt ist.",
+     "Für Färbungen: Gib eine Färbung an und zeige, dass weniger Farben nicht reichen."
+    ],
+    "answers": [
+     "|V| − |E| + |F| = 2",
+     "Nein",
+     "vier",
+     "2",
+     "|E| ≤ 3|V| − 6"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l25": {
+   "de": {
+    "title": "Matchings und der Heiratssatz",
+    "theory": "Ein Matching ist eine Kantenmenge ohne gemeinsame Ecken. Heiratssatz von Hall: Ein bipartiter Graph mit Seiten A und B hat ein Matching, das A vollständig überdeckt, genau dann, wenn |N(S)| ≥ |S| für alle S ⊆ A gilt (N(S) Nachbarmenge). Maximale Matchings findet man mit augmentierenden Wegen.",
+    "sample": "Drei Bewerber: X kann Job 1, 2; Y kann Job 1; Z kann Job 1. Gibt es eine Zuordnung aller Bewerber?",
+    "worked": "Für S = {Y, Z} ist N(S) = {Job 1}, also |N(S)| = 1 < 2. Die Hall-Bedingung ist verletzt, daher gibt es kein Matching, das alle drei überdeckt.",
+    "exercises": [
+     "Prüfe die Hall-Bedingung für einen bipartiten Graphen deiner Wahl.",
+     "Finde mit augmentierenden Wegen ein maximales Matching in einem Beispielgraphen.",
+     "Zeige: Jeder k-reguläre bipartite Graph (k ≥ 1) hat ein perfektes Matching.",
+     "Erkläre den Satz von König über Matchings und Knotenüberdeckungen.",
+     "Modelliere eine Stundenplanzuordnung als Matching-Problem."
+    ],
+    "test": [
+     "Was ist ein Matching?",
+     "Wie lautet die Hall-Bedingung?",
+     "Gibt es im Beispiel eine vollständige Zuordnung?",
+     "Womit vergrößert man ein Matching schrittweise?",
+     "Für welche Graphen gilt der Heiratssatz?"
+    ],
+    "steps": [
+     "Modelliere die Situation als bipartiten Graphen.",
+     "Prüfe die Hall-Bedingung für kritische Teilmengen.",
+     "Bei erfüllter Bedingung: Suche augmentierende Wege.",
+     "Gib das Matching an oder eine verletzende Menge S."
+    ],
+    "answers": [
+     "eine Kantenmenge ohne gemeinsame Ecken",
+     "|N(S)| ≥ |S| für alle S ⊆ A",
+     "Nein",
+     "mit augmentierenden Wegen",
+     "für bipartite Graphen"
+    ]
+   }
+  }
+ }
+}

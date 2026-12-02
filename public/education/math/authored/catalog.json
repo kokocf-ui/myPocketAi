@@ -1,7 +1,46 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "0fea61101f6d0bd73e25b1459983c4357c79988f672a1cd2ce7dd1d5f874802d",
+ "version": "3a9d964c24b487824c9671f73c8d01f659eb674a4fe980140de6465ae67206b1",
  "years": [
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-1",
+     "version": "c5e468b457d299a207f4f5e762c27e476f2cdb5a642f4eae01e411e3db10c003"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-2",
+     "version": "7452e5664efba519b1facf402bc50bb949ec852aae5ee122e2276a3a738d36e9"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-3",
+     "version": "d63ba2cd9e1f1f8230a004c5dc2da63ac437bb311bfe2a3983b7532b07986b6a"
+    }
+   ]
+  },
   {
    "country": "DE",
    "stage": "beginner",

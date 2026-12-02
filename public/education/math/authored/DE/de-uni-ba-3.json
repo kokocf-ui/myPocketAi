@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "d63ba2cd9e1f1f8230a004c5dc2da63ac437bb311bfe2a3983b7532b07986b6a",
+ "source": "https://www.uni-frankfurt.de/157165177/Bachelor_Mathematik_2024_08_28.pdf",
+ "sourceTitle": "Ordnung des Fachbereichs Informatik und Mathematik der Goethe-Universität Frankfurt am Main für den Bachelorstudiengang Mathematik (B.Sc., 180 CP, Fassung vom 28.08.2024): Vertiefungsbereich (Semester 4–6, Wahlpflichtmodule aus den Vertiefungsgebieten Algebra und Zahlentheorie, Topologie, Funktionalanalysis, Differentialgleichungen und Dynamische Systeme, Stochastik) vor dem Abschlussmodul. Orientierende Auswahl typischer Grundvorlesungen, jede Universität hat ihr eigenes Modulhandbuch; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Bachelor Mathematik, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Modulhandbuch; sie ersetzen nicht Vorlesung, Übungsblätter oder Klausur.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Algebra: Gruppen, Ringe, Körper",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05",
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08"
+   ]
+  },
+  {
+   "title": "Funktionentheorie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l09",
+    "eu-year-de-advanced-uni-ba-3-l10",
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13"
+   ]
+  },
+  {
+   "title": "Gewöhnliche Differentialgleichungen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l14",
+    "eu-year-de-advanced-uni-ba-3-l15",
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Topologie und Funktionalanalysis",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20",
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22"
+   ]
+  },
+  {
+   "title": "Mathematische Statistik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24",
+    "eu-year-de-advanced-uni-ba-3-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Gruppen, Untergruppen und der Satz von Lagrange",
+    "theory": "Eine Gruppe ist eine Menge mit assoziativer Verknüpfung, neutralem Element und Inversen. Untergruppen H ≤ G sind abgeschlossen unter Verknüpfung und Inversenbildung. Satz von Lagrange: In endlichen Gruppen teilt |H| die Gruppenordnung |G|; insbesondere teilt die Ordnung jedes Elements |G|.",
+    "sample": "Bestimme alle Untergruppen von ℤ/6ℤ.",
+    "worked": "Mögliche Ordnungen nach Lagrange: 1, 2, 3, 6. Die Gruppe ist zyklisch, zu jedem Teiler gibt es genau eine Untergruppe: {0}, {0, 3}, {0, 2, 4}, ℤ/6ℤ.",
+    "exercises": [
+     "Zeige: Jede Gruppe von Primzahlordnung ist zyklisch.",
+     "Bestimme die Ordnungen aller Elemente von S₃.",
+     "Ist (ℤ, −) eine Gruppe?",
+     "Zeige: Der Schnitt zweier Untergruppen ist eine Untergruppe.",
+     "Gibt es in einer Gruppe der Ordnung 15 ein Element der Ordnung 4?"
+    ],
+    "test": [
+     "Welche Axiome hat eine Gruppe?",
+     "Was besagt der Satz von Lagrange?",
+     "Wie viele Elemente hat S₃?",
+     "Ist jede Gruppe kommutativ?",
+     "Wie viele Untergruppen hat ℤ/6ℤ?"
+    ],
+    "steps": [
+     "Prüfe die Gruppenaxiome bzw. Untergruppenkriterien.",
+     "Bestimme mögliche Ordnungen mit Lagrange.",
+     "Suche Erzeuger zu jeder möglichen Ordnung.",
+     "Liste alle Untergruppen vollständig auf."
+    ],
+    "answers": [
+     "Assoziativität, neutrales Element, Inverse",
+     "|H| teilt |G| bei endlichen Gruppen",
+     "6",
+     "Nein",
+     "vier"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Homomorphismen, Normalteiler und Faktorgruppen",
+    "theory": "Ein Gruppenhomomorphismus φ erfüllt φ(ab) = φ(a)φ(b). Sein Kern ist ein Normalteiler N (gN = Ng für alle g). Zu Normalteilern bildet man die Faktorgruppe G/N. Homomorphiesatz: G/Kern φ ≅ Bild φ.",
+    "sample": "Zeige mit dem Homomorphiesatz: ℤ/nℤ ist das Bild von ℤ.",
+    "worked": "φ: ℤ → ℤ/nℤ, k ↦ k mod n ist ein surjektiver Homomorphismus mit Kern nℤ. Homomorphiesatz: ℤ/nℤ ≅ Bild φ = ℤ/nℤ, also die Restklassengruppe als Faktorgruppe.",
+    "exercises": [
+     "Zeige: det: GL₂(ℝ) → ℝ* ist ein Homomorphismus und bestimme den Kern.",
+     "Ist {id, (1 2)} ein Normalteiler von S₃?",
+     "Zeige: Jede Untergruppe vom Index 2 ist normal.",
+     "Bestimme alle Homomorphismen ℤ/4ℤ → ℤ/6ℤ.",
+     "Zeige: Das Signum sgn: Sₙ → {±1} hat den Kern Aₙ."
+    ],
+    "test": [
+     "Was ist der Kern eines Homomorphismus?",
+     "Was besagt der Homomorphiesatz?",
+     "Ist der Kern immer ein Normalteiler?",
+     "Was ist der Kern von det auf GL₂(ℝ)?",
+     "Ist A₃ normal in S₃?"
+    ],
+    "steps": [
+     "Prüfe die Homomorphie-Eigenschaft.",
+     "Bestimme Kern und Bild.",
+     "Wende den Homomorphiesatz an.",
+     "Deute die entstehende Isomorphie."
+    ],
+    "answers": [
+     "die Elemente, die auf das neutrale Element abgebildet werden",
+     "G/Kern φ ≅ Bild φ",
+     "Ja",
+     "SL₂(ℝ)",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Gruppenwirkungen und Sylow-Sätze",
+    "theory": "Eine Gruppe G wirkt auf einer Menge X, wenn g·(h·x) = (gh)·x und e·x = x. Bahnformel: |G·x| = |G|/|Stab(x)|. Sylow-Sätze: Für |G| = pᵃm mit p ∤ m existieren p-Sylowgruppen der Ordnung pᵃ, sie sind konjugiert, und ihre Anzahl nₚ teilt m und erfüllt nₚ ≡ 1 (mod p).",
+    "sample": "Zeige: Jede Gruppe der Ordnung 15 ist zyklisch.",
+    "worked": "n₃ | 5 und n₃ ≡ 1 (mod 3) ⇒ n₃ = 1; n₅ | 3 und n₅ ≡ 1 (mod 5) ⇒ n₅ = 1. Beide Sylowgruppen sind normal, G ≅ ℤ/3 × ℤ/5 ≅ ℤ/15.",
+    "exercises": [
+     "Bestimme mit der Bahnformel die Anzahl der Drehsymmetrien des Würfels.",
+     "Zeige: Eine Gruppe der Ordnung 21 hat einen Normalteiler der Ordnung 7.",
+     "Zähle mit dem Lemma von Burnside Halsketten aus 4 Perlen in 2 Farben.",
+     "Zeige: Gruppen der Ordnung p² sind abelsch.",
+     "Bestimme die möglichen n₂ für eine Gruppe der Ordnung 12."
+    ],
+    "test": [
+     "Wie lautet die Bahnformel?",
+     "Was teilt nₚ?",
+     "Welche Kongruenz erfüllt nₚ?",
+     "Ist jede Gruppe der Ordnung 15 zyklisch?",
+     "Wie viele Drehsymmetrien hat ein Würfel?"
+    ],
+    "steps": [
+     "Zerlege die Gruppenordnung in Primfaktoren.",
+     "Bestimme mögliche nₚ mit den Teilbarkeits- und Kongruenzbedingungen.",
+     "Folgere Normalität, wenn nₚ = 1.",
+     "Setze die Struktur der Gruppe zusammen."
+    ],
+    "answers": [
+     "|G·x| = |G|/|Stab(x)|",
+     "den Index m",
+     "nₚ ≡ 1 (mod p)",
+     "Ja",
+     "24"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Ringe, Ideale und Hauptidealringe",
+    "theory": "Ein Ring hat Addition und Multiplikation mit Distributivgesetzen. Ideale I sind additive Untergruppen mit rI ⊆ I. Faktorringe R/I; R/I ist Körper ⇔ I maximal. In euklidischen Ringen (ℤ, K[x]) ist jedes Ideal ein Hauptideal (a), und es gilt eindeutige Primfaktorzerlegung.",
+    "sample": "Ist ℤ/6ℤ ein Körper? Und ℤ/7ℤ?",
+    "worked": "In ℤ/6ℤ gilt 2 · 3 = 0: Nullteiler, kein Körper (6ℤ nicht maximal). 7 ist prim, 7ℤ maximal ⇒ ℤ/7ℤ ist ein Körper mit 7 Elementen.",
+    "exercises": [
+     "Bestimme die Einheiten von ℤ/12ℤ.",
+     "Zeige: Das Ideal (2, x) in ℤ[x] ist kein Hauptideal.",
+     "Bestimme den ggT von x³ − 1 und x² − 1 in ℚ[x].",
+     "Zeige: ℤ[i] ist euklidisch mit der Normfunktion.",
+     "Ist (x² + 1) maximal in ℝ[x]?"
+    ],
+    "test": [
+     "Was ist ein Ideal?",
+     "Wann ist R/I ein Körper?",
+     "Ist ℤ/7ℤ ein Körper?",
+     "Ist ℤ ein Hauptidealring?",
+     "Was ist ein Nullteiler?"
+    ],
+    "steps": [
+     "Prüfe die Idealeigenschaften.",
+     "Bestimme, ob das Ideal prim oder maximal ist.",
+     "Folgere die Eigenschaften des Faktorrings.",
+     "Kontrolliere mit Nullteilern oder Einheiten."
+    ],
+    "answers": [
+     "eine additive Untergruppe mit rI ⊆ I",
+     "wenn I maximal ist",
+     "Ja",
+     "Ja",
+     "ein a ≠ 0 mit ab = 0 für ein b ≠ 0"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Polynomringe und Irreduzibilität",
+    "theory": "In K[x] gibt es Division mit Rest. Ein Polynom ist irreduzibel, wenn es nicht Produkt zweier nicht konstanter Polynome ist. Kriterien: Grad 2 und 3 ohne Nullstelle; Eisenstein-Kriterium über ℚ; Reduktion modulo p. K[x]/(f) ist genau dann ein Körper, wenn f irreduzibel ist.",
+    "sample": "Ist x⁴ + 10x + 5 über ℚ irreduzibel?",
+    "worked": "Eisenstein mit p = 5: 5 teilt 10 und 5, 5 teilt nicht den Leitkoeffizienten 1, 25 teilt nicht 5. Also irreduzibel über ℚ.",
+    "exercises": [
+     "Ist x³ + x + 1 über 𝔽₂ irreduzibel?",
+     "Zerlege x⁴ − 1 über ℚ, ℝ und ℂ.",
+     "Zeige: xᵖ⁻¹ + ... + x + 1 ist für Primzahlen p irreduzibel (Substitution x + 1).",
+     "Konstruiere einen Körper mit 4 Elementen.",
+     "Führe Polynomdivision von x⁴ + 1 durch x² + x + 1 aus."
+    ],
+    "test": [
+     "Wann ist ein Polynom vom Grad 3 irreduzibel?",
+     "Was verlangt das Eisenstein-Kriterium?",
+     "Ist x² + 1 über ℝ irreduzibel?",
+     "Wann ist K[x]/(f) ein Körper?",
+     "Ist x² + 1 über ℂ irreduzibel?"
+    ],
+    "steps": [
+     "Prüfe zuerst auf Nullstellen.",
+     "Versuche Eisenstein, gegebenenfalls nach Substitution.",
+     "Reduziere modulo einer Primzahl als Alternative.",
+     "Folgere Irreduzibilität oder gib eine Zerlegung an."
+    ],
+    "answers": [
+     "wenn es keine Nullstelle im Körper hat",
+     "p teilt alle Koeffizienten außer dem führenden, p² nicht den konstanten",
+     "Ja",
+     "wenn f irreduzibel ist",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Körpererweiterungen und Grad",
+    "theory": "Ist L ⊇ K eine Körpererweiterung, so ist L ein K-Vektorraum mit Dimension [L : K]. Gradsatz: [M : K] = [M : L][L : K]. Für algebraisches α ist [K(α) : K] der Grad des Minimalpolynoms. Anwendung: Unmöglichkeit der Würfelverdoppelung mit Zirkel und Lineal.",
+    "sample": "Bestimme [ℚ(√2, √3) : ℚ].",
+    "worked": "[ℚ(√2) : ℚ] = 2. √3 ∉ ℚ(√2) (sonst wäre √3 = a + b√2, Widerspruch), also [ℚ(√2, √3) : ℚ(√2)] = 2. Gradsatz: 4, Basis 1, √2, √3, √6.",
+    "exercises": [
+     "Bestimme das Minimalpolynom von ∛2 über ℚ.",
+     "Zeige: ℚ(√2, √3) = ℚ(√2 + √3).",
+     "Begründe, warum die Würfelverdoppelung mit Zirkel und Lineal unmöglich ist.",
+     "Bestimme [ℚ(e^{2πi/5}) : ℚ].",
+     "Ist π algebraisch über ℚ?"
+    ],
+    "test": [
+     "Was besagt der Gradsatz?",
+     "Wie groß ist [ℚ(√2) : ℚ]?",
+     "Welchen Grad hat ℚ(√2, √3) über ℚ?",
+     "Welchen Grad hat ℚ(∛2) über ℚ?",
+     "Ist ℂ eine endliche Erweiterung von ℝ?"
+    ],
+    "steps": [
+     "Bestimme das Minimalpolynom der adjungierten Elemente.",
+     "Berechne die Grade der Einzelschritte.",
+     "Multipliziere mit dem Gradsatz.",
+     "Gib eine Basis der Erweiterung an."
+    ],
+    "answers": [
+     "[M : K] = [M : L][L : K]",
+     "2",
+     "4",
+     "3",
+     "Ja, vom Grad 2"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Endliche Körper",
+    "theory": "Jeder endliche Körper hat pⁿ Elemente (p Primzahl) und ist bis auf Isomorphie eindeutig: 𝔽_{pⁿ}. Man konstruiert ihn als 𝔽_p[x]/(f) mit irreduziblem f vom Grad n. Die multiplikative Gruppe 𝔽*_{pⁿ} ist zyklisch. Anwendungen: Kodierungstheorie und Kryptographie.",
+    "sample": "Konstruiere 𝔽₄ und gib die Multiplikation an.",
+    "worked": "𝔽₄ = 𝔽₂[x]/(x² + x + 1) mit Elementen 0, 1, α, α + 1 und α² = α + 1. Dann α³ = α² + α = 1: α erzeugt die zyklische Gruppe 𝔽₄* der Ordnung 3.",
+    "exercises": [
+     "Konstruiere 𝔽₈ mit x³ + x + 1.",
+     "Bestimme einen Erzeuger von 𝔽₇*.",
+     "Zeige: In 𝔽_p gilt (a + b)ᵖ = aᵖ + bᵖ.",
+     "Begründe, warum kein Körper mit genau 6 Elementen existiert.",
+     "Bestimme die Anzahl irreduzibler Polynome vom Grad 2 über 𝔽₂."
+    ],
+    "test": [
+     "Welche Anzahl von Elementen hat ein endlicher Körper?",
+     "Ist 𝔽*_{pⁿ} zyklisch?",
+     "Gibt es einen Körper mit 6 Elementen?",
+     "Was ist α² in 𝔽₄ im Beispiel?",
+     "Wie konstruiert man 𝔽_{pⁿ}?"
+    ],
+    "steps": [
+     "Wähle ein irreduzibles Polynom vom Grad n über 𝔽_p.",
+     "Rechne modulo dieses Polynoms.",
+     "Stelle Additions- und Multiplikationstabellen auf.",
+     "Suche einen Erzeuger der multiplikativen Gruppe."
+    ],
+    "answers": [
+     "eine Primzahlpotenz pⁿ",
+     "Ja",
+     "Nein",
+     "α + 1",
+     "als 𝔽_p[x]/(f) mit irreduziblem f vom Grad n"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Galois-Theorie: Grundidee",
+    "theory": "Zu einer endlichen Galois-Erweiterung L/K (normal und separabel) gehört die Galoisgruppe Gal(L/K) der K-Automorphismen von L mit |Gal(L/K)| = [L : K]. Der Hauptsatz liefert eine Bijektion zwischen Zwischenkörpern und Untergruppen. Ein Polynom ist genau dann durch Radikale lösbar, wenn seine Galoisgruppe auflösbar ist.",
+    "sample": "Bestimme die Galoisgruppe von ℚ(√2, √3)/ℚ.",
+    "worked": "Ein Automorphismus bildet √2 auf ±√2 und √3 auf ±√3 ab. Das sind 4 Möglichkeiten, passend zu [L : ℚ] = 4. Jedes Element hat Ordnung ≤ 2, also Gal ≅ ℤ/2 × ℤ/2 mit drei Zwischenkörpern ℚ(√2), ℚ(√3), ℚ(√6).",
+    "exercises": [
+     "Bestimme die Galoisgruppe des Zerfällungskörpers von x³ − 2 über ℚ.",
+     "Ordne im Beispiel jeder Untergruppe ihren Fixkörper zu.",
+     "Erkläre, warum die allgemeine Gleichung 5. Grades nicht durch Radikale lösbar ist.",
+     "Bestimme Gal(𝔽₈/𝔽₂) und ihren Erzeuger.",
+     "Ist ℚ(∛2)/ℚ eine Galois-Erweiterung?"
+    ],
+    "test": [
+     "Was ist die Galoisgruppe?",
+     "Wie groß ist |Gal(L/K)| bei Galois-Erweiterungen?",
+     "Welche Gruppe ergibt sich im Beispiel?",
+     "Wann ist ein Polynom durch Radikale lösbar?",
+     "Wie viele echte Zwischenkörper hat ℚ(√2, √3)/ℚ?"
+    ],
+    "steps": [
+     "Bestimme die Nullstellen bzw. Erzeuger der Erweiterung.",
+     "Liste die möglichen Bilder der Erzeuger unter Automorphismen.",
+     "Bestimme die Gruppenstruktur.",
+     "Ordne mit dem Hauptsatz Untergruppen und Zwischenkörper zu."
+    ],
+    "answers": [
+     "die Gruppe der K-Automorphismen von L",
+     "[L : K]",
+     "ℤ/2 × ℤ/2",
+     "wenn seine Galoisgruppe auflösbar ist",
+     "drei"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Komplexe Differenzierbarkeit und Cauchy-Riemann",
+    "theory": "f = u + iv ist komplex differenzierbar in z₀, wenn lim (f(z) − f(z₀))/(z − z₀) existiert. Äquivalent (bei reeller Differenzierbarkeit) sind die Cauchy-Riemann-Gleichungen u_x = v_y, u_y = −v_x. Holomorphe Funktionen sind auf offenen Mengen komplex differenzierbar; Real- und Imaginärteil sind harmonisch.",
+    "sample": "Ist f(z) = z̄ holomorph?",
+    "worked": "u = x, v = −y: u_x = 1, v_y = −1. Die Gleichung u_x = v_y ist verletzt, also ist z̄ nirgends komplex differenzierbar.",
+    "exercises": [
+     "Prüfe die Cauchy-Riemann-Gleichungen für f(z) = z².",
+     "Zeige: u(x, y) = x² − y² ist harmonisch und bestimme eine harmonisch Konjugierte.",
+     "Ist f(z) = |z|² irgendwo komplex differenzierbar?",
+     "Zeige: eᶻ ist holomorph mit (eᶻ)′ = eᶻ.",
+     "Bestimme alle holomorphen f mit Re f = x."
+    ],
+    "test": [
+     "Wie lauten die Cauchy-Riemann-Gleichungen?",
+     "Ist z̄ holomorph?",
+     "Was gilt für Real- und Imaginärteil holomorpher Funktionen?",
+     "Ist z² holomorph?",
+     "Wo ist |z|² komplex differenzierbar?"
+    ],
+    "steps": [
+     "Zerlege f in Real- und Imaginärteil u und v.",
+     "Berechne die partiellen Ableitungen.",
+     "Prüfe die Cauchy-Riemann-Gleichungen.",
+     "Folgere über die Holomorphie."
+    ],
+    "answers": [
+     "u_x = v_y und u_y = −v_x",
+     "Nein",
+     "Sie sind harmonisch.",
+     "Ja",
+     "nur im Punkt 0"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Komplexe Kurvenintegrale und Cauchy-Integralsatz",
+    "theory": "Für eine Kurve γ ist ∫_γ f dz = ∫ f(γ(t))γ′(t) dt. Cauchy-Integralsatz: Ist f holomorph auf einem einfach zusammenhängenden Gebiet, so ist ∫_γ f dz = 0 für jede geschlossene Kurve. Wichtig: ∫_{|z|=1} dz/z = 2πi, obwohl 1/z auf ℂ \\ {0} holomorph ist (Gebiet nicht einfach zusammenhängend).",
+    "sample": "Berechne ∫ zⁿ dz über den Einheitskreis für n ∈ ℤ.",
+    "worked": "γ(t) = e^{it}: ∫₀^{2π} e^{int} i e^{it} dt = i ∫ e^{i(n+1)t} dt. Für n ≠ −1 ist das 0, für n = −1 ergibt sich 2πi.",
+    "exercises": [
+     "Berechne ∫_γ z̄ dz über den Einheitskreis.",
+     "Berechne ∫ z² dz längs der Strecke von 0 nach 1 + i.",
+     "Erkläre, warum ∫ dz/z über |z| = 1 nicht 0 ist.",
+     "Zeige: Holomorphe Funktionen auf Sterngebieten besitzen Stammfunktionen.",
+     "Berechne ∫ eᶻ dz über einen geschlossenen Weg."
+    ],
+    "test": [
+     "Was besagt der Cauchy-Integralsatz?",
+     "Wie groß ist ∫ dz/z über den Einheitskreis?",
+     "Ist ∫ z² dz über einen geschlossenen Weg 0?",
+     "Wie parametrisiert man den Einheitskreis?",
+     "Welche Voraussetzung an das Gebiet braucht der Integralsatz?"
+    ],
+    "steps": [
+     "Parametrisiere die Kurve.",
+     "Setze in f(γ(t))γ′(t) ein.",
+     "Integriere über das Parameterintervall.",
+     "Prüfe, ob der Cauchy-Integralsatz das Ergebnis sofort liefert."
+    ],
+    "answers": [
+     "∫ f dz = 0 für geschlossene Kurven bei holomorphem f auf einfach zusammenhängenden Gebieten",
+     "2πi",
+     "Ja",
+     "γ(t) = e^{it}, t ∈ [0, 2π]",
+     "einfach zusammenhängend"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Cauchy-Integralformel und Potenzreihen",
+    "theory": "Cauchy-Integralformel: f(z₀) = (1/2πi) ∫ f(z)/(z − z₀) dz über einen Kreis um z₀. Folgerungen: Holomorphe Funktionen sind beliebig oft differenzierbar und lokal in Potenzreihen entwickelbar; Satz von Liouville (beschränkte ganze Funktionen sind konstant) und der Fundamentalsatz der Algebra.",
+    "sample": "Berechne ∫_{|z|=2} eᶻ/(z − 1) dz.",
+    "worked": "z₀ = 1 liegt im Kreis, eᶻ ist holomorph. Integralformel: ∫ = 2πi · e¹ = 2πie.",
+    "exercises": [
+     "Berechne ∫_{|z|=1} cos z / z³ dz mit der verallgemeinerten Integralformel.",
+     "Beweise den Satz von Liouville mit der Cauchy-Abschätzung.",
+     "Leite aus Liouville den Fundamentalsatz der Algebra her.",
+     "Bestimme den Konvergenzradius der Taylorreihe von 1/(1 + z²) um 0.",
+     "Zeige das Maximumprinzip für holomorphe Funktionen."
+    ],
+    "test": [
+     "Wie lautet die Cauchy-Integralformel?",
+     "Was besagt der Satz von Liouville?",
+     "Wie groß ist das Integral im Beispiel?",
+     "Sind holomorphe Funktionen beliebig oft differenzierbar?",
+     "Welchen Konvergenzradius hat die Reihe von 1/(1 + z²) um 0?"
+    ],
+    "steps": [
+     "Prüfe, ob der Punkt z₀ im Inneren des Weges liegt.",
+     "Identifiziere die holomorphe Funktion im Zähler.",
+     "Wende die (verallgemeinerte) Integralformel an.",
+     "Berechne den Wert mit 2πi."
+    ],
+    "answers": [
+     "f(z₀) = (1/2πi) ∫ f(z)/(z − z₀) dz",
+     "Beschränkte ganze Funktionen sind konstant.",
+     "2πie",
+     "Ja",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Isolierte Singularitäten und Laurent-Reihen",
+    "theory": "Eine isolierte Singularität z₀ ist hebbar, ein Pol der Ordnung m oder wesentlich. Die Laurent-Reihe Σ aₙ(z − z₀)ⁿ (n ∈ ℤ) entscheidet: keine negativen Potenzen (hebbar), endlich viele (Pol), unendlich viele (wesentlich). Der Koeffizient a₋₁ heißt Residuum.",
+    "sample": "Klassifiziere die Singularität von e^{1/z} in 0.",
+    "worked": "e^{1/z} = Σ 1/(n! zⁿ) hat unendlich viele negative Potenzen ⇒ wesentliche Singularität. Residuum a₋₁ = 1.",
+    "exercises": [
+     "Klassifiziere die Singularität von sin z / z in 0.",
+     "Bestimme die Laurent-Reihe von 1/(z(z − 1)) in 0 < |z| < 1.",
+     "Bestimme die Polordnung von 1/sin²z in 0.",
+     "Formuliere den Satz von Casorati–Weierstraß.",
+     "Bestimme das Residuum von 1/(z² + 1) in i."
+    ],
+    "test": [
+     "Welche drei Arten isolierter Singularitäten gibt es?",
+     "Was ist das Residuum?",
+     "Welche Art hat sin z/z in 0?",
+     "Welche Art hat e^{1/z} in 0?",
+     "Was ist das Residuum von 1/z in 0?"
+    ],
+    "steps": [
+     "Entwickle f in eine Laurent-Reihe um z₀.",
+     "Betrachte die negativen Potenzen.",
+     "Klassifiziere die Singularität.",
+     "Lies das Residuum als Koeffizient a₋₁ ab."
+    ],
+    "answers": [
+     "hebbar, Pol, wesentlich",
+     "der Koeffizient a₋₁ der Laurent-Reihe",
+     "hebbar",
+     "wesentlich",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Residuensatz und reelle Integrale",
+    "theory": "Residuensatz: ∫_γ f dz = 2πi Σ Res(f, zₖ) über die Singularitäten im Inneren. Residuum an einem einfachen Pol: lim (z − z₀)f(z). Anwendung: reelle Integrale ∫_{−∞}^{∞} p/q dx über Halbkreise und trigonometrische Integrale über den Einheitskreis.",
+    "sample": "Berechne ∫_{−∞}^{∞} dx/(1 + x²) mit dem Residuensatz.",
+    "worked": "Obere Halbkreiskontur, Pol bei i: Res = 1/(2i). Das Integral über den Bogen verschwindet für R → ∞. Ergebnis 2πi · 1/(2i) = π.",
+    "exercises": [
+     "Berechne ∫_{−∞}^{∞} dx/(1 + x⁴).",
+     "Berechne ∫₀^{2π} dθ/(2 + cos θ) über den Einheitskreis.",
+     "Berechne ∫_{|z|=3} z/(z² − 1) dz.",
+     "Zeige mit dem Lemma von Jordan: ∫_{−∞}^{∞} cos x/(1 + x²) dx = π/e.",
+     "Begründe, warum das Bogenintegral im Beispiel gegen 0 geht."
+    ],
+    "test": [
+     "Wie lautet der Residuensatz?",
+     "Wie berechnet man das Residuum an einem einfachen Pol?",
+     "Wie groß ist ∫ dx/(1 + x²) über ℝ?",
+     "Welche Kontur nimmt man für rationale Funktionen?",
+     "Welches Residuum hat 1/(1 + z²) in i?"
+    ],
+    "steps": [
+     "Wähle eine geschlossene Kontur (z. B. Halbkreis).",
+     "Bestimme die Singularitäten im Inneren und ihre Residuen.",
+     "Wende den Residuensatz an.",
+     "Zeige, dass Zusatzstücke der Kontur verschwinden."
+    ],
+    "answers": [
+     "∫_γ f dz = 2πi Σ Res",
+     "lim (z − z₀)f(z)",
+     "π",
+     "den oberen Halbkreis",
+     "1/(2i)"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Existenz und Eindeutigkeit: Picard–Lindelöf",
+    "theory": "Ist f stetig und lokal Lipschitz-stetig in y, so hat das Anfangswertproblem y′ = f(t, y), y(t₀) = y₀ lokal genau eine Lösung (Picard–Lindelöf). Beweis über den Banach’schen Fixpunktsatz für den Integraloperator. Ohne Lipschitz-Bedingung (Peano) gibt es Existenz, aber eventuell keine Eindeutigkeit.",
+    "sample": "Ist y′ = √|y|, y(0) = 0 eindeutig lösbar?",
+    "worked": "y ≡ 0 ist Lösung, ebenso y = t²/4 für t ≥ 0 (und 0 für t < 0). √|y| ist in 0 nicht Lipschitz-stetig, daher keine Eindeutigkeit.",
+    "exercises": [
+     "Führe drei Picard-Iterationen für y′ = y, y(0) = 1 durch.",
+     "Zeige: f(t, y) = t sin y ist global Lipschitz in y.",
+     "Löse y′ = y², y(0) = 1 und bestimme das maximale Existenzintervall.",
+     "Formuliere den Satz von Peano.",
+     "Zeige mit Gronwall die stetige Abhängigkeit von Anfangswerten."
+    ],
+    "test": [
+     "Welche Bedingung garantiert Eindeutigkeit?",
+     "Ist y′ = √|y|, y(0) = 0 eindeutig lösbar?",
+     "Welcher Fixpunktsatz steckt im Beweis?",
+     "Existiert die Lösung von y′ = y², y(0) = 1 für alle t?",
+     "Was liefert der Satz von Peano?"
+    ],
+    "steps": [
+     "Prüfe Stetigkeit und Lipschitz-Bedingung von f.",
+     "Formuliere die äquivalente Integralgleichung.",
+     "Iteriere nach Picard oder wende den Satz an.",
+     "Bestimme gegebenenfalls das Existenzintervall."
+    ],
+    "answers": [
+     "lokale Lipschitz-Stetigkeit in y",
+     "Nein",
+     "der Banach’sche Fixpunktsatz",
+     "Nein, nur für t < 1",
+     "Existenz, aber nicht unbedingt Eindeutigkeit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Elementare Lösungsmethoden",
+    "theory": "Trennung der Variablen: y′ = g(t)h(y) ⇒ ∫ dy/h(y) = ∫ g(t) dt. Lineare Gleichung y′ = a(t)y + b(t): Variation der Konstanten mit y = C(t)e^{A(t)}. Exakte Gleichungen und integrierende Faktoren behandeln weitere Typen.",
+    "sample": "Löse y′ = 2ty, y(0) = 3.",
+    "worked": "Trennung: dy/y = 2t dt ⇒ ln|y| = t² + c ⇒ y = Ce^{t²}. Mit y(0) = 3: y = 3e^{t²}.",
+    "exercises": [
+     "Löse y′ = y + t mit Variation der Konstanten.",
+     "Löse die logistische Gleichung y′ = y(1 − y).",
+     "Prüfe, ob (2xy) dx + (x² + 1) dy = 0 exakt ist, und löse.",
+     "Löse y′ = −y/t für t > 0.",
+     "Löse y′ = (1 + y²) mit y(0) = 0."
+    ],
+    "test": [
+     "Wie löst man y′ = g(t)h(y)?",
+     "Wie lautet die Lösung im Beispiel?",
+     "Wie heißt die Methode für inhomogene lineare Gleichungen?",
+     "Was ist die Lösung von y′ = 1 + y², y(0) = 0?",
+     "Welche Gleichgewichte hat y′ = y(1 − y)?"
+    ],
+    "steps": [
+     "Bestimme den Typ der Differentialgleichung.",
+     "Wähle die passende Methode.",
+     "Integriere und löse nach y auf.",
+     "Setze den Anfangswert ein und prüfe durch Einsetzen."
+    ],
+    "answers": [
+     "durch Trennung der Variablen",
+     "y = 3e^{t²}",
+     "Variation der Konstanten",
+     "y = tan t",
+     "0 und 1"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Lineare Systeme mit konstanten Koeffizienten",
+    "theory": "Das System y′ = Ay hat die Lösung y(t) = e^{tA}y₀. Ist A diagonalisierbar mit Eigenwerten λᵢ und Eigenvektoren vᵢ, so ist y = Σ cᵢ e^{λᵢt} vᵢ. Bei komplexen Eigenwerten entstehen Schwingungen, bei Jordan-Blöcken Terme t e^{λt}.",
+    "sample": "Löse y′ = ((0, 1), (−1, 0)) y.",
+    "worked": "Eigenwerte ±i. Reelle Lösungen: y(t) = c₁(cos t, −sin t) + c₂(sin t, cos t). Die Bahnen sind Kreise um 0 (Zentrum).",
+    "exercises": [
+     "Löse y′ = ((1, 2), (2, 1)) y.",
+     "Berechne e^{tA} für A = ((λ, 1), (0, λ)).",
+     "Schreibe y″ + 3y′ + 2y = 0 als System und löse.",
+     "Bestimme die allgemeine Lösung von y″ + 4y = 0.",
+     "Löse y″ − 2y′ + y = 0."
+    ],
+    "test": [
+     "Wie lautet die Lösung von y′ = Ay?",
+     "Welche Bahnen hat das Beispiel?",
+     "Welche Lösungen entstehen bei komplexen Eigenwerten?",
+     "Wann treten Terme t e^{λt} auf?",
+     "Welche charakteristische Gleichung hat y″ + 4y = 0?"
+    ],
+    "steps": [
+     "Bestimme Eigenwerte und Eigenvektoren von A.",
+     "Bilde die Fundamentallösungen e^{λt}v.",
+     "Bei komplexen Eigenwerten: Real- und Imaginärteil nehmen.",
+     "Passe die Konstanten an den Anfangswert an."
+    ],
+    "answers": [
+     "y(t) = e^{tA}y₀",
+     "Kreise",
+     "Schwingungen mit sin und cos",
+     "bei nicht diagonalisierbaren Jordan-Blöcken",
+     "λ² + 4 = 0"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Stabilität und Phasenporträts",
+    "theory": "Ein Gleichgewicht y* von y′ = f(y) ist asymptotisch stabil, wenn alle Eigenwerte der Jacobi-Matrix Df(y*) negativen Realteil haben (Linearisierung), instabil bei einem Eigenwert mit positivem Realteil. Phasenporträts zeigen Knoten, Sattel, Strudel und Zentren. Lyapunov-Funktionen beweisen Stabilität ohne Linearisierung.",
+    "sample": "Untersuche das Gleichgewicht (0, 0) von x′ = −x + y, y′ = −2y.",
+    "worked": "Jacobi = ((−1, 1), (0, −2)), Eigenwerte −1 und −2 < 0. Asymptotisch stabiler Knoten.",
+    "exercises": [
+     "Untersuche die Gleichgewichte des gedämpften Pendels x″ + x′ + sin x = 0.",
+     "Klassifiziere (0, 0) für x′ = y, y′ = x.",
+     "Bestimme die Gleichgewichte des Räuber-Beute-Modells von Lotka–Volterra.",
+     "Zeige mit V = x² + y², dass (0, 0) für x′ = −x³, y′ = −y stabil ist.",
+     "Zeichne das Phasenporträt von x′ = y, y′ = −x − y."
+    ],
+    "test": [
+     "Wann ist ein Gleichgewicht asymptotisch stabil (linearisiert)?",
+     "Was für ein Gleichgewicht liegt im Beispiel vor?",
+     "Welcher Typ hat Eigenwerte mit verschiedenen Vorzeichen?",
+     "Wozu dienen Lyapunov-Funktionen?",
+     "Welcher Typ hat rein imaginäre Eigenwerte im linearen Fall?"
+    ],
+    "steps": [
+     "Bestimme die Gleichgewichte aus f(y*) = 0.",
+     "Berechne die Jacobi-Matrix in jedem Gleichgewicht.",
+     "Bestimme die Eigenwerte und klassifiziere.",
+     "Skizziere das Phasenporträt."
+    ],
+    "answers": [
+     "wenn alle Eigenwerte negativen Realteil haben",
+     "ein stabiler Knoten",
+     "ein Sattel",
+     "zum Stabilitätsnachweis ohne Linearisierung",
+     "ein Zentrum"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Randwertprobleme und Eigenwertaufgaben",
+    "theory": "Bei Randwertproblemen sind Bedingungen an zwei Stellen gegeben, z. B. y″ + λy = 0, y(0) = y(π) = 0. Lösungen ≠ 0 existieren nur für bestimmte λ (Eigenwerte): λₙ = n² mit yₙ = sin(nx). Solche Sturm-Liouville-Probleme führen auf Fourier-Reihen.",
+    "sample": "Bestimme Eigenwerte und Eigenfunktionen von y″ + λy = 0, y(0) = 0, y(π) = 0.",
+    "worked": "Für λ ≤ 0 nur y = 0. Für λ = μ² > 0: y = A cos μx + B sin μx; y(0) = 0 ⇒ A = 0; sin μπ = 0 ⇒ μ = n. Eigenwerte n², Eigenfunktionen sin(nx).",
+    "exercises": [
+     "Löse y″ + λy = 0 mit y′(0) = y′(π) = 0.",
+     "Zeige: Die Eigenfunktionen sin(nx) sind bezüglich ∫₀^π f g dx orthogonal.",
+     "Entwickle f(x) = x auf (0, π) in eine Sinusreihe.",
+     "Hat y″ + y = 0, y(0) = 0, y(π) = 1 eine Lösung?",
+     "Erkläre, wie die Wärmeleitungsgleichung auf dieses Eigenwertproblem führt."
+    ],
+    "test": [
+     "Welche Eigenwerte hat das Beispiel?",
+     "Wie lauten die Eigenfunktionen im Beispiel?",
+     "Gibt es für λ < 0 nichttriviale Lösungen im Beispiel?",
+     "Sind sin(x) und sin(2x) auf [0, π] orthogonal?",
+     "Worauf führen Sturm-Liouville-Probleme?"
+    ],
+    "steps": [
+     "Unterscheide die Fälle λ < 0, λ = 0, λ > 0.",
+     "Löse die Gleichung allgemein in jedem Fall.",
+     "Setze die Randbedingungen ein.",
+     "Bestimme die erlaubten λ und Eigenfunktionen."
+    ],
+    "answers": [
+     "λₙ = n², n ≥ 1",
+     "sin(nx)",
+     "Nein",
+     "Ja",
+     "auf Fourier-Reihen bzw. Eigenfunktionsentwicklungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Metrische und topologische Räume",
+    "theory": "Ein metrischer Raum (X, d) hat eine Abstandsfunktion mit Positivität, Symmetrie und Dreiecksungleichung. Offene Mengen bilden eine Topologie. Stetigkeit bedeutet: Urbilder offener Mengen sind offen. Ein Raum ist vollständig, wenn jede Cauchy-Folge konvergiert; kompakt, wenn jede offene Überdeckung eine endliche Teilüberdeckung hat.",
+    "sample": "Ist (0, 1) mit d(x, y) = |x − y| vollständig?",
+    "worked": "Die Folge 1/n ist eine Cauchy-Folge in (0, 1), ihr Grenzwert 0 liegt aber nicht in (0, 1). Also nicht vollständig.",
+    "exercises": [
+     "Zeige: Die diskrete Metrik ist eine Metrik.",
+     "Ist C[0, 1] mit der Supremumsnorm vollständig?",
+     "Zeige: Stetige Bilder kompakter Mengen sind kompakt.",
+     "Gib eine offene Überdeckung von (0, 1) ohne endliche Teilüberdeckung an.",
+     "Zeige: In metrischen Räumen sind kompakte Mengen abgeschlossen und beschränkt."
+    ],
+    "test": [
+     "Welche Axiome hat eine Metrik?",
+     "Ist (0, 1) vollständig?",
+     "Wie ist Stetigkeit topologisch definiert?",
+     "Ist [0, 1] kompakt?",
+     "Ist ℝ kompakt?"
+    ],
+    "steps": [
+     "Prüfe die Metrik-Axiome.",
+     "Suche eine kritische Cauchy-Folge.",
+     "Prüfe, ob der Grenzwert im Raum liegt.",
+     "Entscheide über Vollständigkeit bzw. Kompaktheit."
+    ],
+    "answers": [
+     "Positivität, Symmetrie, Dreiecksungleichung",
+     "Nein",
+     "Urbilder offener Mengen sind offen.",
+     "Ja",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Zusammenhang und Quotientenräume",
+    "theory": "Ein Raum ist zusammenhängend, wenn er sich nicht in zwei disjunkte, nichtleere offene Mengen zerlegen lässt; wegzusammenhängende Räume sind zusammenhängend. Stetige Bilder zusammenhängender Räume sind zusammenhängend (verallgemeinerter Zwischenwertsatz). Durch Verkleben (Quotiententopologie) entstehen Kreis, Torus und Möbiusband.",
+    "sample": "Zeige: ℝ und ℝ² sind nicht homöomorph.",
+    "worked": "Entfernt man aus ℝ einen Punkt, zerfällt es in zwei Komponenten; ℝ² ohne einen Punkt bleibt wegzusammenhängend. Ein Homöomorphismus würde Zusammenhang erhalten, Widerspruch.",
+    "exercises": [
+     "Zeige: [0, 1] ist zusammenhängend.",
+     "Zeige: ℚ ist total unzusammenhängend.",
+     "Beschreibe den Torus als Quotient des Quadrats.",
+     "Zeige: Der Kreis S¹ ist homöomorph zu [0, 1] mit identifizierten Endpunkten.",
+     "Gib einen zusammenhängenden, aber nicht wegzusammenhängenden Raum an."
+    ],
+    "test": [
+     "Was bedeutet zusammenhängend?",
+     "Ist ℚ zusammenhängend?",
+     "Sind ℝ und ℝ² homöomorph?",
+     "Ist jeder wegzusammenhängende Raum zusammenhängend?",
+     "Wie entsteht ein Torus aus einem Quadrat?"
+    ],
+    "steps": [
+     "Formuliere die zu prüfende Eigenschaft.",
+     "Suche eine trennende Zerlegung oder verbindende Wege.",
+     "Nutze Invarianz unter Homöomorphismen.",
+     "Folgere die gewünschte Aussage."
+    ],
+    "answers": [
+     "nicht in zwei disjunkte nichtleere offene Mengen zerlegbar",
+     "Nein",
+     "Nein",
+     "Ja",
+     "durch Identifizieren gegenüberliegender Seiten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Banachräume und beschränkte Operatoren",
+    "theory": "Ein Banachraum ist ein vollständiger normierter Raum, z. B. ℓᵖ, C[a, b] mit Supremumsnorm, Lᵖ. Ein linearer Operator T ist stetig genau dann, wenn er beschränkt ist: ‖Tx‖ ≤ C‖x‖. Die Operatornorm ist das kleinste solche C. In unendlicher Dimension sind nicht alle linearen Abbildungen stetig.",
+    "sample": "Ist T: C[0, 1] → C[0, 1], (Tf)(x) = ∫₀ˣ f(t) dt beschränkt?",
+    "worked": "|Tf(x)| ≤ ∫₀ˣ |f| ≤ x‖f‖∞ ≤ ‖f‖∞. Also ‖T‖ ≤ 1; für f ≡ 1 gilt Gleichheit, ‖T‖ = 1.",
+    "exercises": [
+     "Zeige: ℓ² ist vollständig.",
+     "Ist die Ableitung d/dx auf C¹[0, 1] ⊂ C[0, 1] mit Supremumsnorm beschränkt?",
+     "Bestimme die Operatornorm einer Diagonalmatrix auf ℝⁿ mit euklidischer Norm.",
+     "Zeige: Auf endlichdimensionalen Räumen ist jede lineare Abbildung stetig.",
+     "Formuliere den Satz von der gleichmäßigen Beschränktheit."
+    ],
+    "test": [
+     "Was ist ein Banachraum?",
+     "Wann ist ein linearer Operator stetig?",
+     "Wie groß ist ‖T‖ im Beispiel?",
+     "Ist die Ableitung bezüglich der Supremumsnorm beschränkt?",
+     "Ist jede lineare Abbildung im ℝⁿ stetig?"
+    ],
+    "steps": [
+     "Schätze ‖Tx‖ durch ein Vielfaches von ‖x‖ ab.",
+     "Bestimme die kleinste Konstante.",
+     "Suche ein Element, an dem die Schranke angenommen wird.",
+     "Folgere Stetigkeit und Operatornorm."
+    ],
+    "answers": [
+     "ein vollständiger normierter Raum",
+     "wenn er beschränkt ist",
+     "1",
+     "Nein",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Hilberträume und Orthogonalprojektion",
+    "theory": "Ein Hilbertraum ist ein vollständiger Raum mit Skalarprodukt, z. B. ℓ² und L². Projektionssatz: Zu jedem abgeschlossenen Unterraum U gibt es eine eindeutige Bestapproximation, die Orthogonalprojektion; H = U ⊕ U^⊥. Rieszscher Darstellungssatz: Jedes stetige lineare Funktional ist ⟨·, y⟩. Orthonormalbasen liefern Fourier-Entwicklungen und die Parseval-Gleichung.",
+    "sample": "Bestimme die beste Approximation von f(x) = x durch Konstanten in L²[0, 1].",
+    "worked": "Projektion auf span{1}: c = ⟨f, 1⟩/⟨1, 1⟩ = ∫₀¹ x dx = 1/2. Fehler f − 1/2 ist orthogonal zu allen Konstanten.",
+    "exercises": [
+     "Bestimme die beste Approximation von x² durch lineare Funktionen in L²[0, 1].",
+     "Zeige: Die Funktionen e^{inx}/√(2π) sind orthonormal in L²[−π, π].",
+     "Leite mit Parseval Σ 1/n² = π²/6 aus der Fourier-Reihe von x her.",
+     "Zeige die Parallelogrammgleichung in Hilberträumen.",
+     "Gib den Riesz-Vertreter des Funktionals f ↦ ∫₀¹ f(x) x dx an."
+    ],
+    "test": [
+     "Was ist ein Hilbertraum?",
+     "Was besagt der Projektionssatz?",
+     "Welche Konstante approximiert x in L²[0, 1] am besten?",
+     "Was besagt der Darstellungssatz von Riesz?",
+     "Welche Gleichung charakterisiert Normen aus Skalarprodukten?"
+    ],
+    "steps": [
+     "Bestimme eine Orthonormalbasis des Unterraums.",
+     "Berechne die Skalarprodukte mit der Funktion.",
+     "Bilde die Projektion als Linearkombination.",
+     "Prüfe die Orthogonalität des Fehlers."
+    ],
+    "answers": [
+     "ein vollständiger Raum mit Skalarprodukt",
+     "Zu abgeschlossenen Unterräumen gibt es eine eindeutige Bestapproximation.",
+     "1/2",
+     "Jedes stetige lineare Funktional ist von der Form ⟨·, y⟩.",
+     "die Parallelogrammgleichung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Schätzer: Erwartungstreue und Maximum-Likelihood",
+    "theory": "Ein Schätzer T für einen Parameter θ ist erwartungstreu, wenn E_θ(T) = θ. Der mittlere quadratische Fehler zerlegt sich in Varianz plus Bias². Maximum-Likelihood-Schätzer maximieren L(θ) = Π f_θ(xᵢ); oft rechnet man mit log L. Die Stichprobenvarianz mit Faktor 1/(n − 1) ist erwartungstreu.",
+    "sample": "Bestimme den ML-Schätzer für p bei n unabhängigen Bernoulli-Versuchen mit k Erfolgen.",
+    "worked": "log L = k log p + (n − k) log(1 − p). Ableitung k/p − (n − k)/(1 − p) = 0 ⇒ p̂ = k/n, die relative Häufigkeit.",
+    "exercises": [
+     "Bestimme den ML-Schätzer für λ einer Poisson-Stichprobe.",
+     "Zeige: (1/(n − 1)) Σ (xᵢ − x̄)² ist erwartungstreu für σ².",
+     "Bestimme den ML-Schätzer für θ bei U(0, θ) und prüfe Erwartungstreue.",
+     "Berechne den MSE von x̄ für μ.",
+     "Erkläre den Unterschied zwischen Konsistenz und Erwartungstreue."
+    ],
+    "test": [
+     "Wann heißt ein Schätzer erwartungstreu?",
+     "Was maximiert der ML-Schätzer?",
+     "Wie lautet der ML-Schätzer für p?",
+     "Wie zerlegt sich der MSE?",
+     "Warum teilt man bei der Stichprobenvarianz durch n − 1?"
+    ],
+    "steps": [
+     "Stelle die Likelihood-Funktion auf.",
+     "Logarithmiere und leite nach θ ab.",
+     "Setze null und löse nach θ.",
+     "Prüfe Maximum und Eigenschaften des Schätzers."
+    ],
+    "answers": [
+     "wenn E(T) = θ",
+     "die Likelihood-Funktion",
+     "p̂ = k/n",
+     "Varianz plus Bias²",
+     "damit sie erwartungstreu ist"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Konfidenzintervalle und t-Test",
+    "theory": "Ein Konfidenzintervall zum Niveau 1 − α überdeckt den wahren Parameter mit Wahrscheinlichkeit 1 − α. Für den Mittelwert normalverteilter Daten mit unbekannter Varianz: x̄ ± t_{n−1; 1−α/2} · s/√n. Der t-Test prüft H₀: μ = μ₀ mit T = (x̄ − μ₀)/(s/√n).",
+    "sample": "Messwerte: n = 16, x̄ = 52, s = 4. Bestimme ein 95-%-Konfidenzintervall für μ.",
+    "worked": "t₁₅; 0,975 ≈ 2,131. Halbe Breite 2,131 · 4/4 = 2,131. Intervall [49,87; 54,13].",
+    "exercises": [
+     "Teste im Beispiel H₀: μ = 50 zum Niveau 5 %.",
+     "Wie ändert sich die Breite des Intervalls bei vierfachem n?",
+     "Erkläre die richtige Deutung eines 95-%-Konfidenzintervalls.",
+     "Wann nimmt man statt t-Quantilen Normalquantile?",
+     "Führe einen zweiseitigen Gauß-Test für bekannte Varianz durch."
+    ],
+    "test": [
+     "Wie lautet das t-Intervall für μ?",
+     "Wie viele Freiheitsgrade hat die t-Verteilung bei n Werten?",
+     "Liegt 50 im Intervall des Beispiels?",
+     "Was halbiert die Breite des Intervalls?",
+     "Wie lautet die Teststatistik des t-Tests?"
+    ],
+    "steps": [
+     "Berechne x̄ und s aus den Daten.",
+     "Bestimme das passende t-Quantil.",
+     "Berechne die halbe Intervallbreite.",
+     "Gib das Intervall an und deute es."
+    ],
+    "answers": [
+     "x̄ ± t · s/√n",
+     "n − 1",
+     "Nein",
+     "vierfacher Stichprobenumfang",
+     "T = (x̄ − μ₀)/(s/√n)"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l25": {
+   "de": {
+    "title": "Lineare Regression und Methode der kleinsten Quadrate",
+    "theory": "Bei der linearen Regression y ≈ a + bx minimiert man Σ (yᵢ − a − bxᵢ)². Lösung: b = s_xy/s_x², a = ȳ − b x̄. Allgemein löst man die Normalgleichungen XᵀXβ = Xᵀy. Das Bestimmtheitsmaß R² misst den Anteil der erklärten Streuung.",
+    "sample": "Punkte (1, 2), (2, 3), (3, 5). Bestimme die Regressionsgerade.",
+    "worked": "x̄ = 2, ȳ = 10/3. s_xy ∝ (−1)(−4/3) + 0 + 1 · 5/3 = 3, s_x² ∝ 2. b = 3/2, a = 10/3 − 3 = 1/3. Gerade y = 1/3 + 1,5x.",
+    "exercises": [
+     "Bestimme die Regressionsgerade für (0, 1), (1, 1), (2, 3), (3, 3).",
+     "Leite die Normalgleichungen durch Ableiten her.",
+     "Deute R² = 0,9 im Sachzusammenhang.",
+     "Zeige: Die Regressionsgerade geht durch (x̄, ȳ).",
+     "Warum beweist eine starke Korrelation keine Kausalität?"
+    ],
+    "test": [
+     "Was minimiert die Methode der kleinsten Quadrate?",
+     "Wie lauten die Normalgleichungen?",
+     "Durch welchen Punkt geht die Regressionsgerade immer?",
+     "Welche Steigung hat die Gerade im Beispiel?",
+     "Was misst R²?"
+    ],
+    "steps": [
+     "Berechne die Mittelwerte von x und y.",
+     "Berechne Kovarianz und Varianz von x.",
+     "Bestimme Steigung b und Achsenabschnitt a.",
+     "Prüfe die Anpassung mit Residuen oder R²."
+    ],
+    "answers": [
+     "die Summe der quadrierten Residuen",
+     "XᵀXβ = Xᵀy",
+     "durch (x̄, ȳ)",
+     "1,5",
+     "den Anteil der erklärten Streuung"
+    ]
+   }
+  }
+ }
+}
