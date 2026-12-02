@@ -1,0 +1,925 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "6",
+ "version": "57267c6daabf366a37541a77453a4a645fe650267ac640e1a712b637da72dabd",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_deutsch_gymnasium.pdf",
+ "sourceTitle": "Kerncurriculum Hessen Sekundarstufe I – Gymnasium, Deutsch (Jahrgangsstufen 5/6) und KMK-Bildungsstandards Deutsch ESA/MSA (i. d. F. vom 23.06.2022). Klasse 6 nach der Abfolge gängiger zugelassener Deutschbücher für das Gymnasium: Berichten, Vorgänge beschreiben, Meinungen begründen, Fabeln, Sagen, Jugendbuch, Gedichte, Medien, Attribute, Aktiv/Passiv, Adverbialsätze, Relativsätze, Rechtschreibung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 6",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Berichten und Vorgänge beschreiben",
+   "keys": [
+    "eu-year-de-lower-6-l01",
+    "eu-year-de-lower-6-l02"
+   ]
+  },
+  {
+   "title": "Erzählen und Nacherzählen",
+   "keys": [
+    "eu-year-de-lower-6-l03",
+    "eu-year-de-lower-6-l04"
+   ]
+  },
+  {
+   "title": "Meinungen begründen",
+   "keys": [
+    "eu-year-de-lower-6-l05",
+    "eu-year-de-lower-6-l06",
+    "eu-year-de-lower-6-l07"
+   ]
+  },
+  {
+   "title": "Fabeln und Sagen",
+   "keys": [
+    "eu-year-de-lower-6-l08",
+    "eu-year-de-lower-6-l09"
+   ]
+  },
+  {
+   "title": "Gedichte, Jugendbuch und Medien",
+   "keys": [
+    "eu-year-de-lower-6-l10",
+    "eu-year-de-lower-6-l11",
+    "eu-year-de-lower-6-l12",
+    "eu-year-de-lower-6-l13",
+    "eu-year-de-lower-6-l14"
+   ]
+  },
+  {
+   "title": "Grammatik",
+   "keys": [
+    "eu-year-de-lower-6-l15",
+    "eu-year-de-lower-6-l16",
+    "eu-year-de-lower-6-l17",
+    "eu-year-de-lower-6-l18",
+    "eu-year-de-lower-6-l19"
+   ]
+  },
+  {
+   "title": "Rechtschreibung",
+   "keys": [
+    "eu-year-de-lower-6-l20",
+    "eu-year-de-lower-6-l21",
+    "eu-year-de-lower-6-l22",
+    "eu-year-de-lower-6-l23",
+    "eu-year-de-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-6-l01": {
+   "de": {
+    "title": "Einen Bericht schreiben: die W-Fragen",
+    "theory": "Ein Bericht informiert sachlich und knapp über ein Ereignis. Er beantwortet die W-Fragen: Wer? Was? Wann? Wo? Wie? Warum? Welche Folgen? Er steht im Präteritum, folgt der zeitlichen Reihenfolge und enthält keine Gefühle, keine wörtliche Rede und keine Spannung.",
+    "sample": "Am Dienstag, dem 12. März, stürzte gegen 10 Uhr der Schüler Tim M. (6b) auf dem Schulhof der Goethe-Schule. Er war auf nassem Laub ausgerutscht. Die Schulsanitäter versorgten seine Schürfwunde am Knie.",
+    "worked": "Wann (Dienstag, 10 Uhr), wo (Schulhof), wer (Tim M.), was (Sturz), warum (nasses Laub), Folgen (Schürfwunde, versorgt) – sachlich und im Präteritum.",
+    "exercises": [
+     "Schreibe einen Unfallbericht für die Schulleitung.",
+     "Unterstreiche in einem Bericht die Antworten auf die W-Fragen.",
+     "Streiche aus einem Bericht alle Gefühlswörter.",
+     "Wandle eine spannende Erzählung in einen Bericht um.",
+     "Schreibe einen Bericht über ein Sportfest für die Schülerzeitung."
+    ],
+    "test": [
+     "Welche Fragen beantwortet ein Bericht?",
+     "In welcher Zeitform steht ein Bericht?",
+     "Warum steht keine wörtliche Rede im Bericht?",
+     "Warum stürzte Tim?",
+     "Was unterscheidet Bericht und Erzählung?"
+    ],
+    "steps": [
+     "Sammle Informationen zu allen W-Fragen.",
+     "Ordne sie in zeitlicher Reihenfolge.",
+     "Schreibe sachlich, knapp und im Präteritum.",
+     "Achtung: Keine Vermutungen und keine Meinung in den Bericht schreiben."
+    ],
+    "answers": [
+     "Wer, was, wann, wo, wie, warum, welche Folgen.",
+     "Im Präteritum.",
+     "Ein Bericht ist knapp und sachlich.",
+     "Er rutschte auf nassem Laub aus.",
+     "Bericht sachlich, Erzählung spannend und anschaulich."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l02": {
+   "de": {
+    "title": "Vorgänge beschreiben: Anleitungen",
+    "theory": "Eine Vorgangsbeschreibung erklärt, wie man etwas herstellt oder durchführt (Rezept, Spielanleitung, Versuch). Sie nennt Material, dann Arbeitsschritte in der richtigen Reihenfolge, im Präsens, mit einheitlicher Form (man, du oder Imperativ) und Fachwörtern.",
+    "sample": "Material: Papier, Schere, Kleber. 1. Falte das Papier in der Mitte. 2. Schneide eine Hälfte in Streifen. 3. Klebe die Enden zusammen, sodass eine Laterne entsteht.",
+    "worked": "Erst Material, dann nummerierte Schritte im Imperativ. Verbindende Wörter wie „danach“, „anschließend“ helfen, wenn man nicht nummeriert.",
+    "exercises": [
+     "Beschreibe das Zubereiten eines Müslis.",
+     "Ordne durcheinandergeratene Schritte.",
+     "Ersetze fünfmal „dann“ durch andere Wörter.",
+     "Schreibe die Spielregeln deines Lieblingsspiels.",
+     "Prüfe eine Anleitung, indem ein Partner sie ausführt."
+    ],
+    "test": [
+     "Was steht am Anfang einer Vorgangsbeschreibung?",
+     "In welcher Zeitform schreibt man?",
+     "Nenne drei Verknüpfungswörter.",
+     "Welche Formen der Anrede sind möglich?",
+     "Was entsteht im Beispiel?"
+    ],
+    "steps": [
+     "Liste alle Materialien auf.",
+     "Notiere die Schritte in der richtigen Reihenfolge.",
+     "Wähle eine einheitliche Form und verknüpfe die Schritte.",
+     "Achtung: Die Form (man/du/Imperativ) nicht mitten im Text wechseln."
+    ],
+    "answers": [
+     "Das Material.",
+     "Im Präsens.",
+     "zuerst, danach, anschließend.",
+     "man, du oder Imperativ.",
+     "Eine Laterne."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l03": {
+   "de": {
+    "title": "Erzählperspektive: Ich-Erzähler und Er-Erzähler",
+    "theory": "Eine Geschichte kann von einem Ich-Erzähler erzählt werden, der selbst beteiligt ist und nur seine eigenen Gedanken kennt, oder von einem Er-/Sie-Erzähler, der von außen erzählt. Ein allwissender Erzähler kennt die Gedanken aller Figuren.",
+    "sample": "Ich-Erzähler: Ich hielt den Atem an, als die Tür knarrte. Er-Erzähler: Jonas hielt den Atem an. Er ahnte nicht, dass seine Schwester hinter der Tür stand und kicherte.",
+    "worked": "Der Ich-Erzähler weiß nur, was er selbst wahrnimmt. Der Er-Erzähler im zweiten Satz weiß mehr als Jonas (allwissend): Er kennt auch die Schwester.",
+    "exercises": [
+     "Bestimme die Erzählperspektive in drei Textauszügen.",
+     "Schreibe eine Szene aus der Ich-Perspektive um.",
+     "Erzähle dieselbe Szene allwissend.",
+     "Erkläre, welche Wirkung die Ich-Perspektive hat.",
+     "Finde in deinem Jugendbuch die Erzählform."
+    ],
+    "test": [
+     "Was weiß ein Ich-Erzähler?",
+     "Was kann ein allwissender Erzähler?",
+     "Welche Perspektive: Jonas hielt den Atem an?",
+     "Wer steht hinter der Tür?",
+     "Welche Wirkung hat der Ich-Erzähler?"
+    ],
+    "steps": [
+     "Achte auf die Pronomen (ich oder er/sie).",
+     "Prüfe, wessen Gedanken der Erzähler kennt.",
+     "Bestimme die Perspektive und ihre Wirkung.",
+     "Achtung: Der Erzähler ist nicht der Autor."
+    ],
+    "answers": [
+     "Nur seine eigenen Gedanken und Wahrnehmungen.",
+     "Die Gedanken aller Figuren kennen.",
+     "Er-Erzähler.",
+     "Seine Schwester.",
+     "Man fühlt sich der Figur nah."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l04": {
+   "de": {
+    "title": "Nacherzählen: Inhalte zusammenfassen",
+    "theory": "Beim Nacherzählen geben wir eine Geschichte mit eigenen Worten in der richtigen Reihenfolge wieder. Wir erzählen im Präteritum, lassen Unwichtiges weg und behalten die Erzählform bei. Eine Zusammenfassung ist noch knapper und sachlich.",
+    "sample": "Originale Szene über eine halbe Seite → Nacherzählung: Der Fuchs lobte den Gesang der Krähe. Geschmeichelt öffnete sie den Schnabel, und der Käse fiel dem Fuchs zu.",
+    "worked": "Die Nacherzählung behält die Handlungsschritte, verwendet eigene Worte und lässt Ausschmückungen weg.",
+    "exercises": [
+     "Erzähle eine Sage in zehn Sätzen nach.",
+     "Streiche Unwichtiges aus einer Nacherzählung.",
+     "Ordne Handlungsschritte vor dem Nacherzählen.",
+     "Fasse ein Kapitel in drei Sätzen zusammen.",
+     "Vergleiche Nacherzählung und Zusammenfassung."
+    ],
+    "test": [
+     "Was ist beim Nacherzählen wichtig?",
+     "In welcher Zeitform erzählen wir nach?",
+     "Was lässt man weg?",
+     "Was ist knapper: Nacherzählung oder Zusammenfassung?",
+     "Warum fiel der Käse herunter?"
+    ],
+    "steps": [
+     "Lies die Geschichte zweimal aufmerksam.",
+     "Notiere die Handlungsschritte in Stichwörtern.",
+     "Erzähle mit eigenen Worten in der Reihenfolge nach.",
+     "Achtung: Nichts Neues erfinden und die Reihenfolge einhalten."
+    ],
+    "answers": [
+     "Eigene Worte und richtige Reihenfolge.",
+     "Im Präteritum.",
+     "Unwichtige Einzelheiten.",
+     "Die Zusammenfassung.",
+     "Die Krähe öffnete den Schnabel zum Singen."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l05": {
+   "de": {
+    "title": "Argumente: Behauptung, Begründung, Beispiel",
+    "theory": "Wer andere überzeugen will, braucht Argumente. Ein Argument besteht aus Behauptung (These), Begründung und Beispiel. Verknüpfungswörter wie weil, denn, deshalb, zum Beispiel machen den Zusammenhang deutlich.",
+    "sample": "Behauptung: Wir sollten einen Schulgarten anlegen. Begründung: Denn dort lernen wir, wie Pflanzen wachsen. Beispiel: Im Biologieunterricht könnten wir eigene Bohnen beobachten.",
+    "worked": "Die Behauptung allein überzeugt nicht. Erst Begründung und anschauliches Beispiel machen sie überzeugend.",
+    "exercises": [
+     "Ergänze Begründung und Beispiel: Handys sollten in der Pause erlaubt sein.",
+     "Finde ein Gegenargument zum Schulgarten.",
+     "Ordne Sätze als Behauptung, Begründung oder Beispiel.",
+     "Verbinde mit passenden Konjunktionen.",
+     "Sammle Argumente für einen Klassenausflug."
+    ],
+    "test": [
+     "Woraus besteht ein Argument?",
+     "Was ist eine These?",
+     "Welche Wörter leiten eine Begründung ein?",
+     "Welches Beispiel stützt den Schulgarten?",
+     "Warum braucht man Beispiele?"
+    ],
+    "steps": [
+     "Formuliere deine Meinung als Behauptung.",
+     "Begründe sie mit „weil“ oder „denn“.",
+     "Stütze sie durch ein Beispiel aus dem Alltag.",
+     "Achtung: Ein Beispiel ersetzt keine Begründung."
+    ],
+    "answers": [
+     "Behauptung, Begründung, Beispiel.",
+     "Eine Behauptung.",
+     "weil, denn.",
+     "Bohnen im Biologieunterricht beobachten.",
+     "Sie machen die Begründung anschaulich."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l06": {
+   "de": {
+    "title": "Einen Meinungsbrief schreiben",
+    "theory": "In einem Meinungsbrief (z. B. an die Schulleitung) wird ein Anliegen höflich vorgebracht und mit mehreren Argumenten begründet. Aufbau: Anrede, Anlass, Argumente (das stärkste zuletzt), Bitte oder Vorschlag, Grußformel.",
+    "sample": "Sehr geehrte Frau Becker, wir, die Klasse 6a, möchten Sie bitten, die Bibliothek auch in der Mittagspause zu öffnen. Erstens könnten wir dort Hausaufgaben machen … Vor allem aber würden mehr Schüler lesen …",
+    "worked": "Der Anlass wird zuerst genannt; die Argumente sind gegliedert (erstens, außerdem, vor allem). Das stärkste kommt zuletzt.",
+    "exercises": [
+     "Schreibe einen Brief an den Bürgermeister über einen Spielplatz.",
+     "Ordne drei Argumente nach Stärke.",
+     "Formuliere eine höfliche Bitte.",
+     "Finde Gliederungswörter für Argumente.",
+     "Überarbeite einen unhöflichen Brief."
+    ],
+    "test": [
+     "Wie ist ein Meinungsbrief aufgebaut?",
+     "Welches Argument steht am Schluss?",
+     "Was ist der Anlass im Beispiel?",
+     "Nenne zwei Gliederungswörter.",
+     "Warum ist Höflichkeit wichtig?"
+    ],
+    "steps": [
+     "Nenne zuerst den Anlass deines Briefes.",
+     "Ordne die Argumente steigernd.",
+     "Schließe mit Bitte und Grußformel.",
+     "Achtung: Anredepronomen (Sie, Ihnen) großschreiben."
+    ],
+    "answers": [
+     "Anrede, Anlass, Argumente, Bitte, Gruß.",
+     "Das stärkste.",
+     "Die Bibliothek soll mittags geöffnet sein.",
+     "erstens, außerdem.",
+     "Der Empfänger soll wohlwollend reagieren."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l07": {
+   "de": {
+    "title": "Diskutieren mit Rollen",
+    "theory": "In einer Diskussion vertreten Teilnehmer verschiedene Positionen. Eine Moderation erteilt das Wort und fasst zusammen. Wir hören zu, gehen auf Vorredner ein („Du hast gesagt …, aber …“) und bleiben sachlich.",
+    "sample": "Thema: Sollen Hausaufgaben abgeschafft werden? Moderatorin: „Paul, du bist dafür. Begründe bitte.“ Paul: „Ja, denn …“ Lena: „Ich verstehe dich, aber ohne Übung vergessen wir viel.“",
+    "worked": "Lena knüpft an Paul an und widerspricht höflich mit einem Gegenargument. Die Moderatorin lenkt das Gespräch.",
+    "exercises": [
+     "Bereite Argumente für eine Pro-Position vor.",
+     "Formuliere drei Satzanfänge, um auf andere einzugehen.",
+     "Spielt eine Diskussion mit Moderation.",
+     "Fasse eine Diskussion zusammen.",
+     "Beobachte und bewerte Gesprächsverhalten."
+    ],
+    "test": [
+     "Was macht die Moderation?",
+     "Wie geht man auf einen Vorredner ein?",
+     "Welche Position hat Lena?",
+     "Was heißt sachlich bleiben?",
+     "Wozu dient eine Zusammenfassung?"
+    ],
+    "steps": [
+     "Bereite Argumente und Beispiele vor.",
+     "Höre zu und knüpfe an Vorredner an.",
+     "Begründe deine Position sachlich.",
+     "Achtung: Kritisiere Argumente, nicht Personen."
+    ],
+    "answers": [
+     "Sie erteilt das Wort und fasst zusammen.",
+     "Mit „Du hast gesagt …, aber …“.",
+     "Sie ist für Hausaufgaben.",
+     "Ohne Beleidigung, mit Argumenten.",
+     "Ergebnisse festzuhalten."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l08": {
+   "de": {
+    "title": "Fabeln: Aufbau und Lehre",
+    "theory": "Fabeln sind kurze Erzählungen, in denen Tiere wie Menschen handeln und typische Eigenschaften verkörpern (Fuchs = listig). Aufbau: Ausgangssituation, Aktion, Reaktion, Ergebnis, oft eine Lehre (Moral). Bekannte Fabeldichter: Äsop, La Fontaine, Lessing.",
+    "sample": "Ein Hase verspottet die langsame Schildkröte. Sie fordert ihn zum Wettlauf. Der Hase legt sich übermütig schlafen, die Schildkröte läuft beharrlich weiter und gewinnt. Lehre: Beharrlichkeit siegt über Hochmut.",
+    "worked": "Ausgangssituation (Spott), Aktion (Herausforderung), Reaktion (Hase schläft), Ergebnis (Schildkröte gewinnt), Lehre.",
+    "exercises": [
+     "Bestimme die Teile einer Fabel.",
+     "Formuliere die Lehre einer Fabel in einem Satz.",
+     "Ordne Tieren typische Eigenschaften zu.",
+     "Schreibe eine eigene Fabel zu „Wer andern eine Grube gräbt …“.",
+     "Vergleiche zwei Fassungen derselben Fabel."
+    ],
+    "test": [
+     "Was ist eine Fabel?",
+     "Welche Eigenschaft hat der Fuchs meist?",
+     "Nenne die Teile des Fabelaufbaus.",
+     "Was ist die Lehre der Beispielfabel?",
+     "Nenne einen Fabeldichter."
+    ],
+    "steps": [
+     "Bestimme die Tiere und ihre Eigenschaften.",
+     "Gliedere die Handlung in Situation, Aktion, Reaktion, Ergebnis.",
+     "Leite daraus die Lehre für Menschen ab.",
+     "Achtung: Die Lehre gilt für Menschen, nicht für Tiere."
+    ],
+    "answers": [
+     "Kurze Erzählung mit Tieren, die menschlich handeln und eine Lehre vermitteln.",
+     "Listig.",
+     "Situation, Aktion, Reaktion, Ergebnis, Lehre.",
+     "Beharrlichkeit siegt über Hochmut.",
+     "Äsop."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l09": {
+   "de": {
+    "title": "Götter- und Heldensagen",
+    "theory": "Sagen haben einen wahren Kern (Ort, Person, Ereignis), der fantasievoll ausgeschmückt wurde. Griechische Sagen erzählen von Göttern (Zeus, Athene) und Helden (Herakles, Odysseus), die Prüfungen bestehen. Heimatsagen erklären Orte oder Namen.",
+    "sample": "Odysseus und seine Gefährten werden vom Zyklopen Polyphem gefangen. Odysseus nennt sich „Niemand“, blendet den Riesen und flieht. Als Polyphem ruft: „Niemand hat mich verletzt!“, kommt ihm keiner zu Hilfe.",
+    "worked": "Odysseus siegt durch List, nicht durch Kraft – eine typische Heldentat. Der Zyklop ist ein fantastisches Wesen.",
+    "exercises": [
+     "Erzähle eine griechische Sage nach.",
+     "Vergleiche Sage und Märchen in einer Tabelle.",
+     "Finde den wahren Kern einer Heimatsage.",
+     "Beschreibe Odysseus als Helden.",
+     "Schreibe eine eigene Sage über deinen Ort."
+    ],
+    "test": [
+     "Was ist der wahre Kern einer Sage?",
+     "Wie besiegt Odysseus den Zyklopen?",
+     "Warum hilft niemand Polyphem?",
+     "Was unterscheidet Sage und Märchen?",
+     "Nenne einen griechischen Helden."
+    ],
+    "steps": [
+     "Bestimme Ort, Personen und Ereignis.",
+     "Suche fantastische Elemente.",
+     "Unterscheide wahren Kern und Ausschmückung.",
+     "Achtung: Sagen nennen oft konkrete Orte, Märchen nicht."
+    ],
+    "answers": [
+     "Ein tatsächlicher Ort, Mensch oder ein Ereignis.",
+     "Mit einer List.",
+     "Er sagt, Niemand habe ihn verletzt.",
+     "Sagen haben konkrete Orte und einen wahren Kern.",
+     "Herakles oder Odysseus."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l10": {
+   "de": {
+    "title": "Gedichte vergleichen und vortragen",
+    "theory": "Gedichte zum gleichen Thema können sehr verschieden wirken. Beim Vergleich betrachten wir Inhalt, Form (Strophen, Reim, Metrum), Sprachbilder und Stimmung. Für den Vortrag markieren wir Pausen (|), Betonungen und Lautstärke.",
+    "sample": "Gedicht A beschreibt den Winter als stille, weiße Ruhe (ruhige Stimmung, Kreuzreim). Gedicht B als beißende Kälte (harte Stimmung, kurze Verse, keine Reime).",
+    "worked": "Gleiches Thema, verschiedene Wirkung: Form und Wortwahl erzeugen die Stimmung.",
+    "exercises": [
+     "Vergleiche zwei Frühlingsgedichte.",
+     "Lege eine Vergleichstabelle an.",
+     "Markiere Pausen und Betonungen in einem Gedicht.",
+     "Trage ein Gedicht auswendig vor.",
+     "Gib Feedback zu einem Vortrag."
+    ],
+    "test": [
+     "Was vergleicht man bei Gedichten?",
+     "Wie markierst du eine Pause?",
+     "Welche Stimmung hat Gedicht B?",
+     "Was erzeugt die Stimmung?",
+     "Worauf achtest du beim Vortrag?"
+    ],
+    "steps": [
+     "Lies beide Gedichte und notiere die Stimmung.",
+     "Untersuche Form und Sprachbilder.",
+     "Stelle Gemeinsamkeiten und Unterschiede gegenüber.",
+     "Achtung: Belege deine Aussagen mit Versangaben."
+    ],
+    "answers": [
+     "Inhalt, Form, Sprachbilder, Stimmung.",
+     "Mit einem senkrechten Strich.",
+     "Hart, kalt.",
+     "Form und Wortwahl.",
+     "Pausen, Betonung, Lautstärke, Blickkontakt."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l11": {
+   "de": {
+    "title": "Ein Jugendbuch: Figuren charakterisieren",
+    "theory": "Eine Figur charakterisieren heißt, ihre äußeren Merkmale, Verhaltensweisen, Gedanken, Gefühle und Beziehungen zu beschreiben und zu belegen. Merkmale erfahren wir direkt (vom Erzähler) oder indirekt (aus Handlungen und Rede).",
+    "sample": "Direkt: „Max war schüchtern.“ Indirekt: „Max wurde rot und starrte auf seine Schuhe, als die Lehrerin ihn ansprach.“",
+    "worked": "Beide Sätze zeigen Schüchternheit. Im zweiten müssen wir sie aus dem Verhalten erschließen.",
+    "exercises": [
+     "Sammle direkte und indirekte Merkmale einer Figur.",
+     "Belege drei Eigenschaften mit Zitaten.",
+     "Schreibe eine kurze Charakteristik.",
+     "Beschreibe die Entwicklung einer Figur.",
+     "Schreibe einen Tagebucheintrag aus Sicht der Figur."
+    ],
+    "test": [
+     "Was bedeutet charakterisieren?",
+     "Was ist eine direkte Charakterisierung?",
+     "Woran erkennt man indirekte Merkmale?",
+     "Welche Eigenschaft hat Max?",
+     "Warum braucht man Belege?"
+    ],
+    "steps": [
+     "Sammle Informationen über Aussehen, Verhalten und Gedanken.",
+     "Unterscheide direkt und indirekt.",
+     "Belege mit Zitaten und Seitenangaben.",
+     "Achtung: Zitate stehen in Anführungszeichen."
+    ],
+    "answers": [
+     "Eine Figur genau beschreiben und belegen.",
+     "Der Erzähler nennt die Eigenschaft.",
+     "An Handlungen und Rede.",
+     "Schüchtern.",
+     "Damit die Aussagen überprüfbar sind."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l12": {
+   "de": {
+    "title": "Medien: Hörspiel und Buch vergleichen",
+    "theory": "Geschichten gibt es als Buch, Hörspiel und Film. Ein Hörspiel arbeitet mit Stimmen, Geräuschen, Musik und Stille. Beim Vergleich fragen wir: Was wurde weggelassen, verändert, hinzugefügt? Wie wirkt es?",
+    "sample": "Im Buch beschreibt der Erzähler einen Sturm über eine halbe Seite. Im Hörspiel hört man Donner, Regen und eine ängstliche Stimme – in zehn Sekunden.",
+    "worked": "Das Hörspiel ersetzt Beschreibungen durch Geräusche und Stimmen. Es wirkt unmittelbar, verkürzt aber.",
+    "exercises": [
+     "Vergleiche eine Buchszene mit dem Hörspiel.",
+     "Plane Geräusche für eine Szene.",
+     "Nimm ein kurzes Hörspiel auf.",
+     "Notiere Unterschiede in einer Tabelle.",
+     "Begründe, welche Fassung dir besser gefällt."
+    ],
+    "test": [
+     "Womit arbeitet ein Hörspiel?",
+     "Was ersetzt im Hörspiel Beschreibungen?",
+     "Welche Fragen stellst du beim Vergleich?",
+     "Wie wirkt der Sturm im Hörspiel?",
+     "Nenne einen Nachteil des Hörspiels."
+    ],
+    "steps": [
+     "Lies die Buchszene und höre die Hörspielszene.",
+     "Notiere Weggelassenes, Verändertes und Hinzugefügtes.",
+     "Beschreibe die Wirkung beider Fassungen.",
+     "Achtung: Begründe deine Bewertung mit Beispielen."
+    ],
+    "answers": [
+     "Stimmen, Geräusche, Musik, Stille.",
+     "Geräusche.",
+     "Was weggelassen, verändert, hinzugefügt wurde.",
+     "Unmittelbar, kurz.",
+     "Details werden verkürzt."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l13": {
+   "de": {
+    "title": "Einen Kurzvortrag mit Folien halten",
+    "theory": "Ein Kurzvortrag informiert über ein Thema. Wir recherchieren in mehreren Quellen, gliedern in Einleitung, Hauptteil und Schluss und schreiben Stichwortkarten. Folien enthalten wenige Stichwörter und Bilder, keine langen Sätze; Quellen werden am Ende genannt.",
+    "sample": "Thema: Bienen. Folie 1: Titel und Bild. Folie 2: Gliederung. Folie 3: Bienenvolk – Königin, Arbeiterinnen, Drohnen. Folie 4: Bedeutung für Pflanzen. Folie 5: Quellen.",
+    "worked": "Jede Folie hat ein Thema und wenige Stichwörter. Die Quellenangabe am Ende zeigt, woher die Informationen stammen.",
+    "exercises": [
+     "Gestalte drei Folien zu einem Tier.",
+     "Schreibe Stichwortkarten für die Einleitung.",
+     "Prüfe eine Folie auf zu viel Text.",
+     "Nenne zwei Quellen richtig.",
+     "Halte deinen Vortrag vor einem Partner."
+    ],
+    "test": [
+     "Wie gliedert man einen Vortrag?",
+     "Was steht auf einer guten Folie?",
+     "Warum nennt man Quellen?",
+     "Was steht auf Folie 3 im Beispiel?",
+     "Wozu dienen Stichwortkarten?"
+    ],
+    "steps": [
+     "Recherchiere in mindestens zwei Quellen.",
+     "Gliedere den Vortrag und gestalte übersichtliche Folien.",
+     "Übe frei mit Stichwortkarten.",
+     "Achtung: Nicht von den Folien ablesen, sondern zum Publikum sprechen."
+    ],
+    "answers": [
+     "Einleitung, Hauptteil, Schluss.",
+     "Wenige Stichwörter und Bilder.",
+     "Damit man sie überprüfen kann und nichts abschreibt.",
+     "Das Bienenvolk.",
+     "Als Gedächtnisstütze beim freien Sprechen."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l14": {
+   "de": {
+    "title": "Sachtexte und Diagramme auswerten",
+    "theory": "Diskontinuierliche Texte (Tabellen, Diagramme, Schaubilder) stellen Informationen grafisch dar. Wir klären Thema, Quelle, Achsen und Einheiten, beschreiben die wichtigsten Werte und vergleichen. Säulendiagramme zeigen Vergleiche, Kreisdiagramme Anteile.",
+    "sample": "Kreisdiagramm: Freizeit von Kindern – 40 % Sport, 30 % Medien, 20 % Freunde treffen, 10 % Lesen.",
+    "worked": "Thema: Freizeit. Größter Anteil: Sport (40 %), kleinster: Lesen (10 %). Medien und Freunde zusammen machen die Hälfte aus.",
+    "exercises": [
+     "Beschreibe ein Säulendiagramm.",
+     "Erstelle ein Diagramm zu einer Klassenumfrage.",
+     "Formuliere drei Aussagen zu einer Tabelle.",
+     "Vergleiche zwei Werte mit „doppelt so viel“.",
+     "Prüfe, ob eine Aussage zum Diagramm stimmt."
+    ],
+    "test": [
+     "Was zeigt ein Kreisdiagramm?",
+     "Was klärst du zuerst?",
+     "Was ist der größte Anteil im Beispiel?",
+     "Was zeigt ein Säulendiagramm?",
+     "Wie viel Prozent sind Medien und Freunde zusammen?"
+    ],
+    "steps": [
+     "Kläre Thema, Quelle und Einheiten.",
+     "Nenne die auffälligsten Werte.",
+     "Vergleiche und ziehe eine Schlussfolgerung.",
+     "Achtung: Schreibe nur, was das Diagramm wirklich zeigt."
+    ],
+    "answers": [
+     "Anteile an einem Ganzen.",
+     "Thema, Quelle, Achsen, Einheiten.",
+     "Sport mit 40 %.",
+     "Vergleiche von Mengen.",
+     "50 %."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l15": {
+   "de": {
+    "title": "Attribute: Nomen genauer bestimmen",
+    "theory": "Attribute sind Teile von Satzgliedern, die ein Nomen näher beschreiben. Formen: Adjektivattribut (der rote Ball), präpositionales Attribut (das Haus am See), Genitivattribut (das Auto meines Vaters), Apposition (Herr Lang, unser Lehrer), Relativsatz.",
+    "sample": "Das alte Haus am Waldrand, ein Erbe meiner Tante, steht leer.",
+    "worked": "alte: Adjektivattribut. am Waldrand: präpositionales Attribut. ein Erbe meiner Tante: Apposition (mit Genitivattribut „meiner Tante“).",
+    "exercises": [
+     "Erweitere „der Hund“ um drei Attribute.",
+     "Bestimme die Attribute: Die Brille meines Bruders liegt auf dem Tisch.",
+     "Bilde Appositionen zu drei Personen.",
+     "Zeige mit der Umstellprobe, dass Attribute beim Nomen bleiben.",
+     "Beschreibe ein Bild mit vielen Attributen."
+    ],
+    "test": [
+     "Was sind Attribute?",
+     "Bestimme: am See.",
+     "Bestimme: meines Vaters.",
+     "Was ist eine Apposition?",
+     "Ist ein Attribut ein eigenes Satzglied?"
+    ],
+    "steps": [
+     "Suche zuerst das Nomen (Kern).",
+     "Frage: Was für ein …? Welches …?",
+     "Bestimme die Form des Attributs.",
+     "Achtung: Appositionen werden mit Kommas abgetrennt."
+    ],
+    "answers": [
+     "Nähere Bestimmungen eines Nomens.",
+     "Präpositionales Attribut.",
+     "Genitivattribut.",
+     "Ein nachgestelltes Nomen, das ein anderes erklärt.",
+     "Nein, es ist Teil eines Satzglieds."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l16": {
+   "de": {
+    "title": "Aktiv und Passiv",
+    "theory": "Im Aktiv steht der Handelnde im Mittelpunkt (Der Koch bereitet das Essen zu). Im Passiv steht der Vorgang im Mittelpunkt (Das Essen wird zubereitet). Vorgangspassiv: werden + Partizip II. Der Handelnde kann mit „von“ genannt werden oder fehlen.",
+    "sample": "Aktiv: Die Feuerwehr löschte den Brand. Passiv: Der Brand wurde (von der Feuerwehr) gelöscht.",
+    "worked": "Das Akkusativobjekt (den Brand) wird im Passiv zum Subjekt. wurde + gelöscht: Präteritum Passiv.",
+    "exercises": [
+     "Forme ins Passiv um: Der Lehrer korrigiert die Hefte.",
+     "Forme ins Aktiv um: Das Fenster wurde von Tim geöffnet.",
+     "Bilde das Passiv im Perfekt: Man baut die Brücke.",
+     "Begründe, wann das Passiv sinnvoll ist.",
+     "Finde Passivsätze in einem Zeitungsartikel."
+    ],
+    "test": [
+     "Wie bildet man das Vorgangspassiv?",
+     "Was steht im Aktiv im Mittelpunkt?",
+     "Was wird im Passiv zum Subjekt?",
+     "Welches Tempus: wurde gelöscht?",
+     "Wann verwendet man das Passiv?"
+    ],
+    "steps": [
+     "Suche das Akkusativobjekt im Aktivsatz.",
+     "Mache es zum Subjekt.",
+     "Bilde werden + Partizip II im gleichen Tempus.",
+     "Achtung: Das Perfekt Passiv lautet ist … worden."
+    ],
+    "answers": [
+     "werden + Partizip II.",
+     "Der Handelnde.",
+     "Das Akkusativobjekt.",
+     "Präteritum Passiv.",
+     "Wenn der Vorgang wichtiger ist als der Handelnde."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l17": {
+   "de": {
+    "title": "Adverbialsätze",
+    "theory": "Adverbialsätze sind Nebensätze, die eine adverbiale Bestimmung ersetzen: Temporalsatz (als, nachdem, während), Kausalsatz (weil, da), Konditionalsatz (wenn, falls), Konzessivsatz (obwohl), Finalsatz (damit), Konsekutivsatz (sodass).",
+    "sample": "Nachdem wir gegessen hatten, gingen wir hinaus, obwohl es regnete.",
+    "worked": "Nachdem wir gegessen hatten: Temporalsatz (Zeit). obwohl es regnete: Konzessivsatz (Einräumung).",
+    "exercises": [
+     "Bestimme: Ich lerne, damit ich die Arbeit bestehe.",
+     "Verwandle in einen Kausalsatz: Wegen der Hitze schwimmen wir.",
+     "Bilde einen Konditionalsatz.",
+     "Setze die Kommas: Als er kam freuten wir uns.",
+     "Schreibe zu jeder Konjunktion einen Satz."
+    ],
+    "test": [
+     "Was ist ein Adverbialsatz?",
+     "Welche Konjunktion leitet einen Finalsatz ein?",
+     "Bestimme: weil es kalt ist.",
+     "Was drückt ein Konzessivsatz aus?",
+     "Bestimme: falls es schneit."
+    ],
+    "steps": [
+     "Suche den Nebensatz (Verb am Ende).",
+     "Frage: Wann? Warum? Unter welcher Bedingung? Wozu?",
+     "Bestimme nach der Konjunktion die Art.",
+     "Achtung: Adverbialsätze werden durch Komma abgetrennt."
+    ],
+    "answers": [
+     "Ein Nebensatz in der Rolle einer adverbialen Bestimmung.",
+     "damit.",
+     "Kausalsatz.",
+     "Einen Gegengrund.",
+     "Konditionalsatz."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l18": {
+   "de": {
+    "title": "Relativsätze",
+    "theory": "Relativsätze beschreiben ein Nomen genauer. Sie beginnen mit einem Relativpronomen (der, die, das, welcher), das sich in Genus und Numerus nach dem Bezugswort richtet. Das Verb steht am Ende; der Relativsatz wird mit Kommas abgetrennt.",
+    "sample": "Der Junge, dem ich das Buch geliehen habe, wohnt nebenan.",
+    "worked": "Bezugswort: der Junge (maskulin, Singular). dem: Relativpronomen im Dativ (wem habe ich es geliehen?). Kommas vor und nach dem Relativsatz.",
+    "exercises": [
+     "Verbinde zu einem Satz: Das ist die Frau. Sie hat mir geholfen.",
+     "Setze das richtige Relativpronomen ein: Der Hund, ___ ich füttere, bellt.",
+     "Setze die Kommas: Das Haus das dort steht ist alt.",
+     "Finde das Bezugswort in drei Sätzen.",
+     "Beschreibe Gegenstände mit Relativsätzen."
+    ],
+    "test": [
+     "Womit beginnt ein Relativsatz?",
+     "Wonach richtet sich das Relativpronomen?",
+     "Wo steht das Verb?",
+     "Welcher Kasus: dem im Beispiel?",
+     "Wie wird ein Relativsatz abgetrennt?"
+    ],
+    "steps": [
+     "Finde das Bezugswort.",
+     "Bestimme Genus und Numerus.",
+     "Bestimme den Kasus durch die Rolle im Relativsatz.",
+     "Achtung: Eingeschobene Relativsätze haben ein Komma davor und danach."
+    ],
+    "answers": [
+     "Mit einem Relativpronomen.",
+     "Nach Genus und Numerus des Bezugsworts.",
+     "Am Ende.",
+     "Dativ.",
+     "Mit Kommas."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l19": {
+   "de": {
+    "title": "Wortfelder und Wortfamilien",
+    "theory": "Ein Wortfeld umfasst Wörter mit ähnlicher Bedeutung (sagen: flüstern, rufen, behaupten). Eine Wortfamilie umfasst Wörter mit gleichem Wortstamm (fahren: Fahrer, Fahrt, Fähre, fahrbar). Wortfamilien helfen beim Rechtschreiben.",
+    "sample": "Wortfeld „gehen“: schlendern, eilen, stolpern, marschieren. Wortfamilie „fahr“: Fahrrad, Abfahrt, Gefährt, fährt.",
+    "worked": "Das Wortfeld sorgt für treffende Wörter, die Wortfamilie zeigt die verwandte Schreibung: Gefährt mit ä wegen fahren.",
+    "exercises": [
+     "Stelle ein Wortfeld zu „sehen“ zusammen.",
+     "Bilde eine Wortfamilie zu „spiel“.",
+     "Ersetze „sagen“ in einem Text treffend.",
+     "Erkläre die Schreibung von „Gefährt“.",
+     "Sortiere Wörter nach Wortfeld oder Wortfamilie."
+    ],
+    "test": [
+     "Was ist ein Wortfeld?",
+     "Was ist eine Wortfamilie?",
+     "Nenne ein Wort aus dem Wortfeld „sagen“.",
+     "Warum schreibt man „Gefährt“ mit ä?",
+     "Was haben Wörter einer Wortfamilie gemeinsam?"
+    ],
+    "steps": [
+     "Wortfeld: Suche Wörter mit ähnlicher Bedeutung.",
+     "Wortfamilie: Suche den gemeinsamen Stamm.",
+     "Nutze beides beim Schreiben und Rechtschreiben.",
+     "Achtung: Wörter eines Wortfelds haben feine Bedeutungsunterschiede."
+    ],
+    "answers": [
+     "Wörter mit ähnlicher Bedeutung.",
+     "Wörter mit gleichem Wortstamm.",
+     "flüstern.",
+     "Wegen der Verwandtschaft mit fahren.",
+     "Den Wortstamm."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l20": {
+   "de": {
+    "title": "s-Laute: s, ss, ß",
+    "theory": "Nach kurzem Vokal schreibt man ss (Fluss, küssen), nach langem Vokal oder Diphthong ß, wenn der s-Laut stimmlos ist (Straße, heißen). Ist er stimmhaft (summend), schreibt man s (Rose, lesen). Verlängern hilft: Glas – Gläser.",
+    "sample": "Wir aßen am Fluss süße Beeren und lasen dabei.",
+    "worked": "aßen: langes a, stimmlos → ß. Fluss: kurzes u → ss. süße: langes ü → ß. lasen: stimmhaft → s.",
+    "exercises": [
+     "Ergänze s, ss oder ß: Gra_, Ki_en, flie_en.",
+     "Verlängere: Haus, Gras, Kuss.",
+     "Ordne Wörter nach kurzem und langem Vokal.",
+     "Erkläre die Schreibung von „heißen“.",
+     "Schreibe ein Diktat mit s-Lauten."
+    ],
+    "test": [
+     "Wann schreibt man ss?",
+     "Wann schreibt man ß?",
+     "Wann schreibt man s?",
+     "Wie prüfst du „Haus“?",
+     "Warum schreibt man „Straße“ mit ß?"
+    ],
+    "steps": [
+     "Sprich das Wort und bestimme die Vokallänge.",
+     "Kurz → ss; lang und stimmlos → ß.",
+     "Verlängere einsilbige Wörter zur Probe.",
+     "Achtung: Nach au, ei, eu steht ß, wenn der Laut stimmlos ist: heißen."
+    ],
+    "answers": [
+     "Nach kurzem Vokal.",
+     "Nach langem Vokal oder Diphthong, stimmlos.",
+     "Wenn der s-Laut stimmhaft ist.",
+     "Verlängern: Häuser → s.",
+     "Langes a, stimmloser s-Laut."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l21": {
+   "de": {
+    "title": "das oder dass",
+    "theory": "„das“ ist Artikel (das Buch) oder Pronomen (Das Buch, das ich lese …). Man kann es durch „dieses“, „welches“ oder „jenes“ ersetzen. „dass“ ist eine Konjunktion, die einen Nebensatz einleitet (Ich hoffe, dass du kommst) und nicht ersetzbar ist.",
+    "sample": "Ich glaube, dass das Buch, das du liest, spannend ist.",
+    "worked": "dass: Konjunktion (nicht ersetzbar). das Buch: Artikel. das du liest: Relativpronomen (welches).",
+    "exercises": [
+     "Setze ein: Ich weiß, ___ ___ Wetter schön wird.",
+     "Ersetzprobe bei fünf Sätzen.",
+     "Schreibe drei Sätze mit Relativpronomen „das“.",
+     "Schreibe drei Sätze mit „dass“.",
+     "Korrigiere einen Text."
+    ],
+    "test": [
+     "Wie lautet die Ersatzprobe?",
+     "Welche Wortart ist „dass“?",
+     "Bestimme: das du liest.",
+     "Steht vor „dass“ ein Komma?",
+     "Setze ein: Er sagt, ___ er kommt."
+    ],
+    "steps": [
+     "Versuche, „dieses“ oder „welches“ einzusetzen.",
+     "Passt es → das; passt es nicht → dass.",
+     "Setze vor „dass“ ein Komma.",
+     "Achtung: Nach Verben wie sagen, glauben, hoffen folgt oft „dass“."
+    ],
+    "answers": [
+     "Ersetzen durch dieses/welches.",
+     "Konjunktion.",
+     "Relativpronomen.",
+     "Ja.",
+     "dass."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l22": {
+   "de": {
+    "title": "Getrennt- und Zusammenschreibung",
+    "theory": "Verbindungen aus Verb und Verb schreibt man meist getrennt (schwimmen gehen, lesen lernen). Nomen und Verb werden meist getrennt (Rad fahren), Partikel und Verb zusammen (zusammenarbeiten, weglaufen). Nominalisierte Verbindungen schreibt man zusammen und groß (beim Radfahren).",
+    "sample": "Wir wollen heute Rad fahren und danach schwimmen gehen. Beim Radfahren ist ein Helm wichtig.",
+    "worked": "Rad fahren (Nomen + Verb): getrennt. schwimmen gehen (Verb + Verb): getrennt. Beim Radfahren: nominalisiert, zusammen und groß.",
+    "exercises": [
+     "Schreibe richtig: (spazieren gehen) / beim (spazieren gehen).",
+     "Bilde fünf Verbindungen mit „zusammen“.",
+     "Unterscheide: zusammen arbeiten / zusammenarbeiten.",
+     "Ordne nach getrennt und zusammen.",
+     "Korrigiere: Wir wollen Eislaufen."
+    ],
+    "test": [
+     "Wie schreibt man Verb + Verb?",
+     "Wie schreibt man Nomen + Verb meist?",
+     "Wie schreibt man Nominalisierungen?",
+     "Schreibe richtig: beim (Rad fahren).",
+     "Wie schreibt man Partikel + Verb?"
+    ],
+    "steps": [
+     "Bestimme, aus welchen Wortarten die Verbindung besteht.",
+     "Wende die Regel an (Verb + Verb getrennt, Partikel + Verb zusammen).",
+     "Prüfe, ob ein Begleiter auf eine Nominalisierung hinweist.",
+     "Achtung: Bei Zweifeln im Wörterbuch nachschlagen."
+    ],
+    "answers": [
+     "Getrennt.",
+     "Getrennt.",
+     "Zusammen und groß.",
+     "beim Radfahren.",
+     "Zusammen."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l23": {
+   "de": {
+    "title": "Kommas bei Appositionen und Relativsätzen",
+    "theory": "Appositionen (nachgestellte Erklärungen) und eingeschobene Relativsätze werden durch Kommas vom übrigen Satz abgetrennt – davor und danach. Steht der Einschub am Satzende, entfällt das zweite Komma, weil der Punkt folgt.",
+    "sample": "Frau Weber, unsere Klassenlehrerin, hat ein Buch geschrieben, das bald erscheint.",
+    "worked": "unsere Klassenlehrerin: Apposition mit zwei Kommas. das bald erscheint: Relativsatz am Satzende, nur ein Komma.",
+    "exercises": [
+     "Setze die Kommas: Berlin die Hauptstadt ist groß.",
+     "Setze die Kommas: Der Film den wir sahen war lang.",
+     "Bilde einen Satz mit Apposition.",
+     "Erkläre, warum am Satzende nur ein Komma steht.",
+     "Korrigiere einen Text mit fehlenden Kommas."
+    ],
+    "test": [
+     "Was ist eine Apposition?",
+     "Wie viele Kommas hat ein eingeschobener Relativsatz?",
+     "Bestimme: unsere Klassenlehrerin.",
+     "Warum fehlt am Ende das zweite Komma?",
+     "Setze die Kommas: Max mein Bruder lacht."
+    ],
+    "steps": [
+     "Suche Einschübe, die ein Nomen erklären.",
+     "Grenze sie mit Kommas davor und danach ab.",
+     "Am Satzende genügt ein Komma vor dem Einschub.",
+     "Achtung: Das zweite Komma wird oft vergessen."
+    ],
+    "answers": [
+     "Eine nachgestellte Erklärung zu einem Nomen.",
+     "Zwei.",
+     "Apposition.",
+     "Weil der Punkt den Satz beendet.",
+     "Max, mein Bruder, lacht."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l24": {
+   "de": {
+    "title": "Fremdwörter richtig schreiben",
+    "theory": "Fremdwörter behalten oft Schreibungen ihrer Herkunftssprache: ph (Physik), th (Theater), y (Gymnastik), rh (Rhythmus), -ieren (telefonieren), -ion (Station). Fremdwortendungen und das Wörterbuch helfen beim richtigen Schreiben und Verstehen.",
+    "sample": "Im Theater spielte das Orchester eine Symphonie in raschem Rhythmus.",
+    "worked": "Theater (th), Orchester (ch für k), Symphonie (y, ph), Rhythmus (rh, th, y).",
+    "exercises": [
+     "Ordne Fremdwörter nach ph, th und y.",
+     "Bilde Verben auf -ieren: Telefon, Reparatur.",
+     "Schlage drei unbekannte Fremdwörter nach.",
+     "Finde deutsche Entsprechungen für Fremdwörter.",
+     "Schreibe ein Fremdwörterdiktat."
+    ],
+    "test": [
+     "Wie wird der f-Laut in „Physik“ geschrieben?",
+     "Nenne ein Wort mit th.",
+     "Welche Endung haben viele Fremdwortverben?",
+     "Wie schreibt man „Rhythmus“?",
+     "Wo prüfst du Fremdwörter?"
+    ],
+    "steps": [
+     "Erkenne typische Fremdwortbausteine.",
+     "Merke dir ihre Schreibung (ph, th, y, rh).",
+     "Prüfe im Wörterbuch.",
+     "Achtung: Manche Fremdwörter haben zwei erlaubte Schreibungen (Fotografie/Photographie)."
+    ],
+    "answers": [
+     "Mit ph.",
+     "Theater.",
+     "-ieren.",
+     "Rhythmus.",
+     "Im Wörterbuch."
+    ]
+   }
+  }
+ }
+}
