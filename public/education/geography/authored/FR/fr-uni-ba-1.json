@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "a45309fee2e1b2dbed6f9f056d0fb561fa14f0e6426d7a0b022ac2a4da105765",
+ "source": "https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/sciences-humaines-et-sociales-SHS/licence-geographie-et-amenagement-LGEAM1L_601.html",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Géographie et aménagement, L1 (semestres 1 et 2) : fondamentaux de géographie physique et humaine, cartographie, statistiques, initiation à la démarche géographique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Licence Géographie · Licence L1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Introduction · La démarche géographique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l01",
+    "eu-year-fr-advanced-uni-ba-1-l02",
+    "eu-year-fr-advanced-uni-ba-1-l03",
+    "eu-year-fr-advanced-uni-ba-1-l04",
+    "eu-year-fr-advanced-uni-ba-1-l05",
+    "eu-year-fr-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "Géographie physique · Climats et reliefs",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l07",
+    "eu-year-fr-advanced-uni-ba-1-l08",
+    "eu-year-fr-advanced-uni-ba-1-l09",
+    "eu-year-fr-advanced-uni-ba-1-l10",
+    "eu-year-fr-advanced-uni-ba-1-l11",
+    "eu-year-fr-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "Géographie humaine · Populations et villes",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l13",
+    "eu-year-fr-advanced-uni-ba-1-l14",
+    "eu-year-fr-advanced-uni-ba-1-l15",
+    "eu-year-fr-advanced-uni-ba-1-l16",
+    "eu-year-fr-advanced-uni-ba-1-l17",
+    "eu-year-fr-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Outils · Cartographie et statistiques",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l19",
+    "eu-year-fr-advanced-uni-ba-1-l20",
+    "eu-year-fr-advanced-uni-ba-1-l21",
+    "eu-year-fr-advanced-uni-ba-1-l22",
+    "eu-year-fr-advanced-uni-ba-1-l23",
+    "eu-year-fr-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-1-l01": {
+   "fr": {
+    "title": "Qu’est-ce que la géographie ?",
+    "theory": "La géographie étudie l’organisation de l’espace par les sociétés et les relations entre sociétés et milieux. Elle articule géographie physique (climats, reliefs, hydrologie, biogéographie) et géographie humaine (populations, villes, économies, cultures). Elle mobilise des concepts : espace, territoire, lieu, échelle, réseau, distance.",
+    "sample": "Paul Vidal de La Blache (1845-1918), fondateur de l’école française de géographie, définit la géographie comme la « science des lieux ».",
+    "worked": "Son approche régionale, centrée sur les genres de vie, a dominé la géographie française jusqu’aux années 1960.",
+    "exercises": [
+     "Définis la géographie.",
+     "Distingue géographie physique et humaine.",
+     "Cite six concepts géographiques.",
+     "Qui est Vidal de La Blache ?",
+     "Qu’est-ce qu’un genre de vie ?"
+    ],
+    "test": [
+     "Qui fonde l’école française de géographie ?",
+     "Comment définit-il la géographie ?",
+     "Quelle géographie étudie climats et reliefs ?",
+     "Quelle géographie étudie villes et populations ?",
+     "Jusqu’à quelle décennie domine l’approche régionale ?"
+    ],
+    "steps": [
+     "Définis la discipline.",
+     "Identifie ses branches.",
+     "Présente un fondateur."
+    ],
+    "answers": [
+     "Paul Vidal de La Blache",
+     "la science des lieux",
+     "la géographie physique",
+     "la géographie humaine",
+     "les années 1960"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l02": {
+   "fr": {
+    "title": "Les concepts d’espace, de territoire et de lieu",
+    "theory": "L’espace est une étendue organisée par les sociétés. Le territoire est un espace approprié, délimité et contrôlé par un groupe ou un pouvoir (État, collectivité). Le lieu est un point de l’espace doté d’une identité et de sens pour ceux qui le pratiquent. Ces notions permettent de penser les relations entre sociétés et espaces.",
+    "sample": "Une commune est un territoire : elle a des limites, une autorité (le conseil municipal) et une identité.",
+    "worked": "Le territoire associe délimitation, pouvoir et appropriation symbolique par les habitants.",
+    "exercises": [
+     "Définis l’espace géographique.",
+     "Définis le territoire.",
+     "Définis le lieu.",
+     "Pourquoi une commune est-elle un territoire ?",
+     "Distingue espace et territoire."
+    ],
+    "test": [
+     "Quelle notion désigne un espace approprié et contrôlé ?",
+     "Quelle notion désigne un point doté d’une identité ?",
+     "Quelle autorité gère une commune ?",
+     "Un territoire a-t-il des limites ?",
+     "Quelle notion désigne une étendue organisée ?"
+    ],
+    "steps": [
+     "Définis les concepts.",
+     "Ensuite : Distingue-les.",
+     "Pour finir : Illustre-les."
+    ],
+    "answers": [
+     "le territoire",
+     "le lieu",
+     "le conseil municipal",
+     "oui",
+     "l’espace"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l03": {
+   "fr": {
+    "title": "Les échelles en géographie",
+    "theory": "L’échelle est le rapport entre une distance sur la carte et la distance réelle (échelle cartographique). C’est aussi le niveau d’analyse d’un phénomène : local, régional, national, continental, mondial (échelle géographique). Le jeu d’échelles consiste à étudier un phénomène à plusieurs niveaux pour en comprendre la complexité.",
+    "sample": "Sur une carte au 1/25 000, 1 cm représente 250 m sur le terrain.",
+    "worked": "Plus le dénominateur est petit, plus l’échelle est grande et la carte détaillée.",
+    "exercises": [
+     "Définis l’échelle cartographique.",
+     "Définis l’échelle géographique.",
+     "Qu’est-ce que le jeu d’échelles ?",
+     "Calcule une distance au 1/25 000.",
+     "Distingue grande et petite échelle."
+    ],
+    "test": [
+     "Que représente 1 cm au 1/25 000 ?",
+     "Une carte au 1/1 000 000 est-elle à grande échelle ?",
+     "Comment appelle-t-on l’étude à plusieurs niveaux ?",
+     "Quelle échelle est la plus détaillée : 1/25 000 ou 1/250 000 ?",
+     "Cite le niveau d’analyse le plus vaste."
+    ],
+    "steps": [
+     "Définis les échelles.",
+     "Calcule une distance.",
+     "Pratique le jeu d’échelles."
+    ],
+    "answers": [
+     "250 m",
+     "non, petite échelle",
+     "le jeu d’échelles",
+     "1/25 000",
+     "l’échelle mondiale"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l04": {
+   "fr": {
+    "title": "Les grands courants de la géographie",
+    "theory": "La géographie a connu plusieurs courants : géographie régionale vidalienne, nouvelle géographie quantitative (années 1960-1970, modèles et statistiques), géographie radicale et critique (inégalités, pouvoir), géographie humaniste et culturelle (perceptions, représentations), géographie environnementale.",
+    "sample": "Roger Brunet invente les chorèmes, structures élémentaires de l’espace, et popularise la « banane bleue » en 1989.",
+    "worked": "Ces modèles graphiques illustrent l’ambition de la nouvelle géographie de dégager des lois de l’organisation spatiale.",
+    "exercises": [
+     "Cite cinq courants de la géographie.",
+     "Qu’est-ce que la nouvelle géographie ?",
+     "Qu’est-ce que la géographie critique ?",
+     "Qu’est-ce qu’un chorème ?",
+     "Qu’est-ce que la banane bleue ?"
+    ],
+    "test": [
+     "Qui invente les chorèmes ?",
+     "En quelle année est popularisée la banane bleue ?",
+     "Quel courant utilise modèles et statistiques ?",
+     "Quel courant étudie les représentations ?",
+     "Quel courant s’intéresse aux inégalités et au pouvoir ?"
+    ],
+    "steps": [
+     "Présente les courants.",
+     "Explique un concept.",
+     "Pour finir : Situe un auteur."
+    ],
+    "answers": [
+     "Roger Brunet",
+     "1989",
+     "la nouvelle géographie quantitative",
+     "la géographie culturelle",
+     "la géographie critique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l05": {
+   "fr": {
+    "title": "Méthode : le commentaire de carte topographique",
+    "theory": "Le commentaire d’une carte topographique (IGN) consiste à présenter la carte (titre, échelle, date), à décrire le milieu (relief, hydrographie, végétation), l’occupation humaine (habitat, activités, réseaux) puis à interpréter l’organisation de l’espace. On s’appuie sur des figurés, des courbes de niveau et un croquis.",
+    "sample": "Les courbes de niveau resserrées indiquent une pente forte ; espacées, une pente douce.",
+    "worked": "Leur lecture permet de reconstituer le relief et de comprendre la localisation de l’habitat et des routes.",
+    "exercises": [
+     "Présente une carte IGN.",
+     "Décris le relief.",
+     "Décris l’hydrographie.",
+     "Décris l’habitat.",
+     "Interprète l’organisation de l’espace."
+    ],
+    "test": [
+     "Quel institut produit les cartes topographiques ?",
+     "Que signifient des courbes de niveau resserrées ?",
+     "Que signifient des courbes espacées ?",
+     "Par quoi commence le commentaire ?",
+     "Que fait-on après la description ?"
+    ],
+    "steps": [
+     "D’abord : Présente la carte.",
+     "Décris milieu et occupation.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "l’IGN",
+     "une pente forte",
+     "une pente douce",
+     "la présentation de la carte",
+     "on interprète"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l06": {
+   "fr": {
+    "title": "Méthode : la recherche documentaire et la bibliographie",
+    "theory": "Le travail universitaire exige de chercher des sources fiables : ouvrages, articles scientifiques (revues comme Annales de géographie, L’Espace géographique), données statistiques (INSEE, Eurostat), cartes. La bibliographie se présente selon des normes : auteur, titre, éditeur, année. Il faut citer ses sources pour éviter le plagiat.",
+    "sample": "Exemple de référence : BRUNET R., FERRAS R., THÉRY H., Les mots de la géographie, Paris, La Documentation française, 1992.",
+    "worked": "Cette présentation normalisée permet au lecteur de retrouver la source.",
+    "exercises": [
+     "Cite deux revues de géographie.",
+     "Cite deux producteurs de données.",
+     "Présente une référence bibliographique.",
+     "Pourquoi citer ses sources ?",
+     "Qu’est-ce que le plagiat ?"
+    ],
+    "test": [
+     "Quel institut produit les statistiques françaises ?",
+     "Quel organisme produit les statistiques européennes ?",
+     "Quelle revue s’appelle L’Espace géographique ?",
+     "Quels éléments contient une référence ?",
+     "Quel dictionnaire de géographie a dirigé Roger Brunet ?"
+    ],
+    "steps": [
+     "Cherche des sources.",
+     "Rédige une bibliographie.",
+     "Pour finir : Cite correctement."
+    ],
+    "answers": [
+     "l’INSEE",
+     "Eurostat",
+     "une revue scientifique de géographie",
+     "auteur, titre, éditeur, année",
+     "Les mots de la géographie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l07": {
+   "fr": {
+    "title": "Les grands mécanismes du climat",
+    "theory": "Le climat résulte de la répartition inégale de l’énergie solaire selon la latitude. La circulation atmosphérique (cellules de Hadley, Ferrel, polaire) redistribue la chaleur. Les zones de hautes pressions (anticyclones) et basses pressions (dépressions) organisent vents et précipitations. La classification de Köppen distingue les grands types de climats.",
+    "sample": "Les déserts tropicaux (Sahara, Kalahari) se situent sous les anticyclones subtropicaux, vers 30° de latitude.",
+    "worked": "L’air y descend, se réchauffe et s’assèche, ce qui empêche la formation de nuages et de pluies.",
+    "exercises": [
+     "Pourquoi l’énergie solaire est-elle inégale ?",
+     "Qu’est-ce que la cellule de Hadley ?",
+     "Distingue anticyclone et dépression.",
+     "Qu’est-ce que la classification de Köppen ?",
+     "Pourquoi les déserts sont-ils vers 30° de latitude ?"
+    ],
+    "test": [
+     "Quelle classification des climats est la plus utilisée ?",
+     "Vers quelle latitude se trouvent les déserts tropicaux ?",
+     "Comment appelle-t-on une zone de hautes pressions ?",
+     "Quelle cellule de circulation est proche de l’équateur ?",
+     "Dans un anticyclone, l’air monte-t-il ou descend-il ?"
+    ],
+    "steps": [
+     "D’abord : Explique l’énergie.",
+     "Décris la circulation.",
+     "Pour finir : Classe les climats."
+    ],
+    "answers": [
+     "la classification de Köppen",
+     "vers 30°",
+     "un anticyclone",
+     "la cellule de Hadley",
+     "il descend"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l08": {
+   "fr": {
+    "title": "Les climats tempérés et le climat de la France",
+    "theory": "La France métropolitaine a un climat tempéré, adouci par l’océan Atlantique et la dérive nord-atlantique. On distingue le climat océanique (Ouest), semi-continental (Est), méditerranéen (Sud) et montagnard. Les régimes de précipitations et les amplitudes thermiques varient selon la distance à la mer et l’altitude.",
+    "sample": "Brest a une amplitude thermique annuelle d’environ 9 °C, Strasbourg d’environ 18 °C.",
+    "worked": "L’écart s’explique par la continentalité : loin de la mer, les hivers sont plus froids et les étés plus chauds.",
+    "exercises": [
+     "Pourquoi le climat français est-il tempéré ?",
+     "Cite quatre climats français.",
+     "Qu’est-ce que l’amplitude thermique ?",
+     "Compare Brest et Strasbourg.",
+     "Qu’est-ce que la continentalité ?"
+    ],
+    "test": [
+     "Quelle amplitude thermique à Brest ?",
+     "Quelle amplitude à Strasbourg ?",
+     "Quel courant adoucit le climat ?",
+     "Quel climat règne dans le Sud ?",
+     "Quel climat règne à l’Ouest ?"
+    ],
+    "steps": [
+     "D’abord : Décris les climats.",
+     "Compare deux stations.",
+     "Explique les écarts."
+    ],
+    "answers": [
+     "environ 9 °C",
+     "environ 18 °C",
+     "la dérive nord-atlantique",
+     "le climat méditerranéen",
+     "le climat océanique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l09": {
+   "fr": {
+    "title": "La géomorphologie : les grandes formes du relief",
+    "theory": "La géomorphologie étudie les formes du relief et leur évolution. Les reliefs résultent de forces internes (tectonique des plaques, volcanisme, plissements) et de forces externes (érosion par l’eau, le vent, la glace). On distingue chaînes de montagnes jeunes (Alpes, Himalaya), massifs anciens (Massif central, Vosges) et bassins sédimentaires.",
+    "sample": "Les Alpes se forment par la collision entre les plaques africaine et eurasiatique depuis environ 35 millions d’années.",
+    "worked": "Leur relief vigoureux, aux sommets dépassant 4 000 m, témoigne de leur jeunesse géologique.",
+    "exercises": [
+     "Définis la géomorphologie.",
+     "Distingue forces internes et externes.",
+     "Distingue montagnes jeunes et massifs anciens.",
+     "Qu’est-ce qu’un bassin sédimentaire ?",
+     "Explique la formation des Alpes."
+    ],
+    "test": [
+     "Quelles plaques forment les Alpes ?",
+     "Depuis combien de temps se forment-elles ?",
+     "Quel massif ancien est au centre de la France ?",
+     "Quel grand bassin sédimentaire entoure Paris ?",
+     "Quel agent d’érosion a façonné les vallées en U ?"
+    ],
+    "steps": [
+     "Définis la discipline.",
+     "Distingue les reliefs.",
+     "Explique une formation."
+    ],
+    "answers": [
+     "africaine et eurasiatique",
+     "environ 35 millions d’années",
+     "le Massif central",
+     "le Bassin parisien",
+     "les glaciers"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l10": {
+   "fr": {
+    "title": "L’hydrologie et les bassins versants",
+    "theory": "L’hydrologie étudie les eaux continentales. Un bassin versant est l’espace drainé par un cours d’eau et ses affluents, limité par des lignes de partage des eaux. Le régime d’un fleuve dépend des précipitations, de la fonte des neiges et de l’évaporation. Les crues et les étiages rythment les cours d’eau.",
+    "sample": "Le bassin versant de la Loire couvre environ 117 000 km², plus d’un cinquième de la France.",
+    "worked": "Son régime irrégulier, avec de fortes crues hivernales et des étiages sévères l’été, complique la navigation.",
+    "exercises": [
+     "Définis l’hydrologie.",
+     "Qu’est-ce qu’un bassin versant ?",
+     "Qu’est-ce qu’une ligne de partage des eaux ?",
+     "Distingue crue et étiage.",
+     "De quoi dépend le régime d’un fleuve ?"
+    ],
+    "test": [
+     "Quelle superficie a le bassin de la Loire ?",
+     "Comment appelle-t-on les basses eaux ?",
+     "Quelle limite sépare deux bassins versants ?",
+     "Quel est le plus long fleuve français ?",
+     "Quel régime ont les fleuves alimentés par la fonte des neiges ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Ensuite : Analyse un régime.",
+     "Pour finir : Étudie un bassin."
+    ],
+    "answers": [
+     "environ 117 000 km²",
+     "l’étiage",
+     "la ligne de partage des eaux",
+     "la Loire",
+     "un régime nival"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l11": {
+   "fr": {
+    "title": "La biogéographie : sols et végétation",
+    "theory": "La biogéographie étudie la répartition des êtres vivants. Les grandes formations végétales (forêt équatoriale, savane, steppe, forêt tempérée, taïga, toundra) correspondent aux climats. Les sols résultent de l’altération des roches et de l’activité biologique. Les sociétés transforment profondément la végétation (défrichement, reboisement).",
+    "sample": "La forêt française a doublé de surface depuis le milieu du XIXe siècle et couvre environ 31 % du territoire.",
+    "worked": "Cette progression résulte de l’exode rural, de l’abandon des terres et de politiques de reboisement (forêt des Landes).",
+    "exercises": [
+     "Définis la biogéographie.",
+     "Cite six formations végétales.",
+     "Comment se forme un sol ?",
+     "Comment les sociétés transforment-elles la végétation ?",
+     "Pourquoi la forêt française progresse-t-elle ?"
+    ],
+    "test": [
+     "Quelle part du territoire couvre la forêt française ?",
+     "Quelle grande forêt plantée se trouve en Aquitaine ?",
+     "Quelle formation végétale borde l’Arctique ?",
+     "Quelle forêt de conifères couvre la Sibérie ?",
+     "Quelle formation herbeuse domine les régions tropicales sèches ?"
+    ],
+    "steps": [
+     "Définis la discipline.",
+     "Classe les formations.",
+     "Analyse une évolution."
+    ],
+    "answers": [
+     "environ 31 %",
+     "la forêt des Landes",
+     "la toundra",
+     "la taïga",
+     "la savane"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l12": {
+   "fr": {
+    "title": "Méthode : lire un diagramme ombrothermique",
+    "theory": "Un diagramme ombrothermique associe températures (courbe) et précipitations (barres) mensuelles d’une station. Selon la convention de Gaussen, un mois est sec quand les précipitations (mm) sont inférieures au double de la température (°C). On calcule l’amplitude thermique et le total annuel des précipitations pour identifier le climat.",
+    "sample": "À Marseille, juillet compte 10 mm de pluie pour 24 °C : P est inférieur à 2T, le mois est sec.",
+    "worked": "Plusieurs mois secs en été caractérisent le climat méditerranéen.",
+    "exercises": [
+     "Décris un diagramme ombrothermique.",
+     "Énonce la règle de Gaussen.",
+     "Calcule une amplitude thermique.",
+     "Calcule le total annuel des précipitations.",
+     "Identifie un climat."
+    ],
+    "test": [
+     "Comment sont représentées les températures ?",
+     "Comment sont représentées les précipitations ?",
+     "Quand un mois est-il sec selon Gaussen ?",
+     "Quel climat a des étés secs ?",
+     "Juillet à Marseille est-il un mois sec ?"
+    ],
+    "steps": [
+     "D’abord : Lis le diagramme.",
+     "Calcule les indicateurs.",
+     "Identifie le climat."
+    ],
+    "answers": [
+     "par une courbe",
+     "par des barres",
+     "quand P < 2T",
+     "le climat méditerranéen",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l13": {
+   "fr": {
+    "title": "La répartition de la population mondiale",
+    "theory": "La population mondiale (plus de 8 milliards) est inégalement répartie : quatre grands foyers (Asie orientale, Asie du Sud, Europe, Nord-Est des États-Unis) regroupent l’essentiel des habitants. Les vides humains correspondent souvent à des contraintes (déserts, froid, hautes montagnes, forêts denses). La densité mesure le nombre d’habitants par km².",
+    "sample": "Le Bangladesh compte plus de 1 200 habitants par km², la Mongolie environ 2.",
+    "worked": "Ces écarts reflètent l’histoire du peuplement, les conditions naturelles et le développement agricole.",
+    "exercises": [
+     "Combien d’humains peuplent la Terre ?",
+     "Cite les quatre grands foyers de peuplement.",
+     "Qu’est-ce qu’un vide humain ?",
+     "Définis la densité.",
+     "Compare Bangladesh et Mongolie."
+    ],
+    "test": [
+     "Quelle densité au Bangladesh ?",
+     "Quelle densité en Mongolie ?",
+     "Quel foyer est le plus peuplé ?",
+     "Quelle unité mesure la densité ?",
+     "Les déserts sont-ils des vides humains ?"
+    ],
+    "steps": [
+     "Décris la répartition.",
+     "Explique les contrastes.",
+     "Calcule une densité."
+    ],
+    "answers": [
+     "plus de 1 200 habitants par km²",
+     "environ 2 habitants par km²",
+     "l’Asie (orientale et du Sud)",
+     "l’habitant par km²",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l14": {
+   "fr": {
+    "title": "La géographie de la population : indicateurs et dynamiques",
+    "theory": "La démographie utilise des indicateurs : taux de natalité, taux de mortalité, accroissement naturel, indice synthétique de fécondité, espérance de vie, solde migratoire. La pyramide des âges représente la structure par âge et par sexe d’une population. Elle permet de lire l’histoire démographique d’un pays.",
+    "sample": "La pyramide de la France montre les classes creuses de 1914-1918 et le baby-boom de 1946-1973.",
+    "worked": "Sa forme révèle l’histoire démographique et annonce le vieillissement à venir.",
+    "exercises": [
+     "Définis le taux de natalité.",
+     "Définis l’accroissement naturel.",
+     "Qu’est-ce que l’indice synthétique de fécondité ?",
+     "Qu’est-ce que le solde migratoire ?",
+     "Que montre une pyramide des âges ?"
+    ],
+    "test": [
+     "Quelle période correspond au baby-boom français ?",
+     "Quel événement a créé des classes creuses ?",
+     "Quel indicateur mesure le nombre moyen d’enfants par femme ?",
+     "Comment appelle-t-on la différence entre naissances et décès ?",
+     "Que représente l’axe horizontal d’une pyramide ?"
+    ],
+    "steps": [
+     "Définis les indicateurs.",
+     "Ensuite : Lis une pyramide.",
+     "Interprète les dynamiques."
+    ],
+    "answers": [
+     "1946-1973",
+     "la Première Guerre mondiale",
+     "l’indice synthétique de fécondité",
+     "l’accroissement naturel",
+     "les effectifs par âge et sexe"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l15": {
+   "fr": {
+    "title": "La ville : définitions et mesures",
+    "theory": "La définition de la ville varie selon les pays : seuil de population (2 000 habitants agglomérés en France), continuité du bâti, fonctions. L’INSEE distingue unité urbaine (continuité du bâti) et aire d’attraction des villes (influence par les navettes). Les comparaisons internationales nécessitent des définitions harmonisées (degré d’urbanisation de l’ONU).",
+    "sample": "En France, une unité urbaine est une commune ou un ensemble de communes avec moins de 200 m entre deux constructions et au moins 2 000 habitants.",
+    "worked": "Cette définition statistique permet de mesurer l’urbanisation de façon rigoureuse.",
+    "exercises": [
+     "Pourquoi la définition de la ville varie-t-elle ?",
+     "Quel seuil utilise la France ?",
+     "Qu’est-ce qu’une unité urbaine ?",
+     "Qu’est-ce qu’une aire d’attraction des villes ?",
+     "Pourquoi harmoniser les définitions ?"
+    ],
+    "test": [
+     "Quel seuil de population définit une ville en France ?",
+     "Quelle distance maximale entre deux constructions ?",
+     "Quel institut définit l’unité urbaine ?",
+     "Sur quoi repose l’aire d’attraction ?",
+     "Quel organisme international harmonise les définitions ?"
+    ],
+    "steps": [
+     "D’abord : Définis la ville.",
+     "Distingue les zonages.",
+     "Explique les enjeux."
+    ],
+    "answers": [
+     "2 000 habitants",
+     "200 m",
+     "l’INSEE",
+     "les navettes domicile-travail",
+     "l’ONU"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l16": {
+   "fr": {
+    "title": "Les modèles de l’organisation urbaine",
+    "theory": "Les géographes et sociologues ont proposé des modèles d’organisation interne des villes : modèle concentrique de Burgess (1925), modèle sectoriel de Hoyt (1939), modèle polynucléaire de Harris et Ullman (1945). Ils ont été élaborés à partir des villes nord-américaines et doivent être adaptés aux autres contextes.",
+    "sample": "Le modèle de Burgess, fondé sur Chicago, organise la ville en cercles autour du quartier d’affaires.",
+    "worked": "Il montre la ségrégation sociale croissante du centre vers la périphérie, mais simplifie fortement la réalité.",
+    "exercises": [
+     "Présente le modèle de Burgess.",
+     "Présente le modèle de Hoyt.",
+     "Présente le modèle polynucléaire.",
+     "Sur quelles villes reposent ces modèles ?",
+     "Pourquoi faut-il les adapter ?"
+    ],
+    "test": [
+     "Quelle ville fonde le modèle de Burgess ?",
+     "En quelle année Burgess publie-t-il son modèle ?",
+     "Quel modèle organise la ville en secteurs ?",
+     "Quels auteurs proposent le modèle polynucléaire ?",
+     "Quelle est la forme du modèle de Burgess ?"
+    ],
+    "steps": [
+     "Présente les modèles.",
+     "Ensuite : Compare-les.",
+     "Critique leurs limites."
+    ],
+    "answers": [
+     "Chicago",
+     "1925",
+     "le modèle de Hoyt",
+     "Harris et Ullman",
+     "des cercles concentriques"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l17": {
+   "fr": {
+    "title": "Les réseaux urbains et la hiérarchie des villes",
+    "theory": "Les villes forment des réseaux hiérarchisés. La théorie des lieux centraux de Christaller (1933) explique la répartition des villes selon les services qu’elles offrent. La loi rang-taille (Zipf) décrit la relation entre la population d’une ville et son rang. Certains réseaux sont macrocéphales, dominés par une seule ville.",
+    "sample": "La France a un réseau macrocéphale : l’agglomération parisienne est environ six fois plus peuplée que Lyon.",
+    "worked": "Cette domination s’explique par la centralisation politique et économique ancienne du pays.",
+    "exercises": [
+     "Qu’est-ce qu’un réseau urbain ?",
+     "Présente la théorie des lieux centraux.",
+     "Énonce la loi rang-taille.",
+     "Qu’est-ce que la macrocéphalie ?",
+     "Pourquoi le réseau français est-il macrocéphale ?"
+    ],
+    "test": [
+     "Qui formule la théorie des lieux centraux ?",
+     "En quelle année ?",
+     "Quel auteur a donné son nom à la loi rang-taille ?",
+     "Combien de fois Paris est-elle plus peuplée que Lyon ?",
+     "Quel pays fédéral a un réseau urbain plus équilibré ?"
+    ],
+    "steps": [
+     "D’abord : Définis le réseau.",
+     "Présente les théories.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Walter Christaller",
+     "1933",
+     "Zipf",
+     "environ six fois",
+     "l’Allemagne"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l18": {
+   "fr": {
+    "title": "Méthode : construire une pyramide des âges",
+    "theory": "Pour construire une pyramide des âges, on place les âges (ou classes d’âges) sur l’axe vertical, les effectifs ou pourcentages sur l’axe horizontal, les hommes à gauche et les femmes à droite. On analyse ensuite sa forme (triangle, cloche, toupie) et on repère les accidents démographiques.",
+    "sample": "Une pyramide en forme de triangle à base large indique une population jeune et une forte natalité, comme au Niger.",
+    "worked": "Une pyramide en toupie, rétrécie à la base, indique un vieillissement, comme au Japon.",
+    "exercises": [
+     "Place les axes d’une pyramide.",
+     "Répartis hommes et femmes.",
+     "Identifie la forme d’une pyramide.",
+     "Repère un accident démographique.",
+     "Interprète une pyramide en toupie."
+    ],
+    "test": [
+     "Où place-t-on les hommes dans une pyramide ?",
+     "Que représente l’axe vertical ?",
+     "Que signifie une base large ?",
+     "Quelle forme indique un vieillissement ?",
+     "Quel pays a une pyramide en triangle ?"
+    ],
+    "steps": [
+     "D’abord : Construis les axes.",
+     "Ensuite : Trace la pyramide.",
+     "Interprète sa forme."
+    ],
+    "answers": [
+     "à gauche",
+     "les âges",
+     "une forte natalité",
+     "la toupie",
+     "le Niger"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l19": {
+   "fr": {
+    "title": "Les bases de la cartographie",
+    "theory": "La carte est une représentation simplifiée et codifiée de l’espace. Elle repose sur une projection (Mercator, Peters, azimutale), une échelle, une orientation et une légende. Toute projection déforme : surfaces, angles ou distances. Le choix de la projection et du centrage traduit un point de vue.",
+    "sample": "La projection de Mercator conserve les angles mais agrandit fortement les hautes latitudes : le Groenland y paraît aussi grand que l’Afrique.",
+    "worked": "En réalité, l’Afrique est environ quatorze fois plus grande : la carte n’est jamais neutre.",
+    "exercises": [
+     "Définis une carte.",
+     "Cite trois projections.",
+     "Pourquoi toute projection déforme-t-elle ?",
+     "Analyse la projection de Mercator.",
+     "Pourquoi le centrage est-il un choix ?"
+    ],
+    "test": [
+     "Quelle projection conserve les angles ?",
+     "Combien de fois l’Afrique est-elle plus grande que le Groenland ?",
+     "Quelle projection conserve les surfaces ?",
+     "Quels éléments obligatoires comporte une carte ?",
+     "Une carte est-elle neutre ?"
+    ],
+    "steps": [
+     "D’abord : Définis la carte.",
+     "Compare les projections.",
+     "Critique leurs déformations."
+    ],
+    "answers": [
+     "la projection de Mercator",
+     "environ quatorze fois",
+     "la projection de Peters",
+     "titre, échelle, orientation, légende",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l20": {
+   "fr": {
+    "title": "La sémiologie graphique",
+    "theory": "La sémiologie graphique, formalisée par Jacques Bertin (1967), définit les règles de représentation. Les variables visuelles sont la taille, la valeur (clair-foncé), le grain, la couleur, l’orientation et la forme. On représente des données quantitatives par la taille (cercles proportionnels) et des données ordonnées par la valeur.",
+    "sample": "Pour cartographier le taux de chômage par département, on utilise un dégradé de valeur d’une même couleur.",
+    "worked": "Le dégradé exprime l’ordre des données : plus la couleur est foncée, plus le taux est élevé.",
+    "exercises": [
+     "Qui formalise la sémiologie graphique ?",
+     "Cite six variables visuelles.",
+     "Comment représenter une quantité ?",
+     "Comment représenter un taux ?",
+     "Pourquoi utiliser un dégradé ?"
+    ],
+    "test": [
+     "En quelle année Bertin publie-t-il sa Sémiologie graphique ?",
+     "Quelle variable représente une quantité absolue ?",
+     "Quelle variable exprime un ordre ?",
+     "Comment représenter un taux de chômage ?",
+     "Une couleur différente exprime-t-elle un ordre ?"
+    ],
+    "steps": [
+     "Présente les variables.",
+     "Choisis la bonne variable.",
+     "Pour finir : Réalise une carte."
+    ],
+    "answers": [
+     "1967",
+     "la taille",
+     "la valeur",
+     "par un dégradé de valeur",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l21": {
+   "fr": {
+    "title": "Les statistiques descriptives en géographie",
+    "theory": "Les géographes utilisent des statistiques descriptives : moyenne, médiane, écart-type, quartiles. La discrétisation consiste à découper une série en classes pour la cartographier (classes d’égale amplitude, quantiles, seuils naturels). Le choix de la méthode modifie l’image donnée par la carte.",
+    "sample": "Les revenus médians par commune sont discrétisés en cinq classes par la méthode des quantiles.",
+    "worked": "Chaque classe contient le même nombre de communes, ce qui facilite la comparaison mais peut masquer les extrêmes.",
+    "exercises": [
+     "Définis la moyenne et la médiane.",
+     "Qu’est-ce que l’écart-type ?",
+     "Qu’est-ce que la discrétisation ?",
+     "Cite trois méthodes de discrétisation.",
+     "Pourquoi le choix de la méthode est-il important ?"
+    ],
+    "test": [
+     "Quel indicateur partage une série en deux moitiés ?",
+     "Quel indicateur mesure la dispersion ?",
+     "Quelle méthode fait des classes de même effectif ?",
+     "Comment appelle-t-on le découpage d’une série en classes ?",
+     "La méthode change-t-elle l’image de la carte ?"
+    ],
+    "steps": [
+     "Calcule les indicateurs.",
+     "Discrétise une série.",
+     "Pour finir : Évalue les choix."
+    ],
+    "answers": [
+     "la médiane",
+     "l’écart-type",
+     "les quantiles",
+     "la discrétisation",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l22": {
+   "fr": {
+    "title": "Les systèmes d’information géographique (SIG)",
+    "theory": "Un système d’information géographique (SIG) est un outil informatique qui permet de stocker, d’analyser et de représenter des données localisées. Les données sont organisées en couches (routes, bâtiments, population). Des logiciels comme QGIS (libre) ou ArcGIS sont utilisés. Les SIG servent à l’aménagement, à la gestion des risques, à l’environnement.",
+    "sample": "Une commune superpose dans un SIG la couche des zones inondables et celle des bâtiments.",
+    "worked": "Cette analyse spatiale identifie les bâtiments exposés et aide à élaborer le plan de prévention des risques.",
+    "exercises": [
+     "Définis un SIG.",
+     "Qu’est-ce qu’une couche ?",
+     "Cite deux logiciels de SIG.",
+     "À quoi servent les SIG ?",
+     "Analyse l’exemple des zones inondables."
+    ],
+    "test": [
+     "Quel logiciel de SIG est libre ?",
+     "Comment sont organisées les données dans un SIG ?",
+     "Quel logiciel commercial est très utilisé ?",
+     "Quelle opération consiste à superposer des couches ?",
+     "Les SIG servent-ils à la gestion des risques ?"
+    ],
+    "steps": [
+     "D’abord : Définis l’outil.",
+     "Décris son fonctionnement.",
+     "Analyse une application."
+    ],
+    "answers": [
+     "QGIS",
+     "en couches",
+     "ArcGIS",
+     "une analyse spatiale par superposition",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l23": {
+   "fr": {
+    "title": "La télédétection et l’imagerie satellitaire",
+    "theory": "La télédétection est l’acquisition d’informations sur la surface terrestre à distance, par satellites ou avions. Les images satellitaires (Landsat, Sentinel du programme européen Copernicus) permettent de suivre l’occupation des sols, la déforestation, l’urbanisation, les catastrophes. Les images en fausses couleurs révèlent la végétation.",
+    "sample": "Les images Sentinel-2 du programme Copernicus sont gratuites et couvrent la Terre tous les 5 jours.",
+    "worked": "Elles permettent par exemple de mesurer l’avancée de la déforestation en Amazonie presque en temps réel.",
+    "exercises": [
+     "Définis la télédétection.",
+     "Cite deux programmes satellitaires.",
+     "À quoi servent les images satellitaires ?",
+     "Qu’est-ce qu’une image en fausses couleurs ?",
+     "Analyse le suivi de la déforestation."
+    ],
+    "test": [
+     "Quel programme européen produit les images Sentinel ?",
+     "Tous les combien de jours Sentinel-2 couvre-t-il la Terre ?",
+     "Quel programme américain fournit des images depuis 1972 ?",
+     "Quelle couleur prend la végétation en fausses couleurs ?",
+     "Les images Sentinel sont-elles gratuites ?"
+    ],
+    "steps": [
+     "Définis la technique.",
+     "Présente les outils.",
+     "Analyse une application."
+    ],
+    "answers": [
+     "Copernicus",
+     "tous les 5 jours",
+     "Landsat",
+     "le rouge",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l24": {
+   "fr": {
+    "title": "Méthode : réaliser une carte thématique",
+    "theory": "Pour réaliser une carte thématique, on définit le sujet, on collecte des données fiables, on choisit la variable visuelle adaptée (taille, valeur), on discrétise si nécessaire, puis on compose la carte : titre, légende, échelle, orientation, source. Un logiciel de cartographie ou de SIG facilite la réalisation.",
+    "sample": "Carte de la densité de population par département : données INSEE, discrétisation en cinq classes, dégradé de valeur.",
+    "worked": "La carte fait apparaître la diagonale des faibles densités et les concentrations urbaines.",
+    "exercises": [
+     "Définis le sujet d’une carte.",
+     "Collecte des données fiables.",
+     "Choisis la variable visuelle.",
+     "Discrétise la série.",
+     "Compose la carte."
+    ],
+    "test": [
+     "Pourquoi indiquer la source ?",
+     "Quelle variable pour une densité ?",
+     "Quels éléments composent la mise en page ?",
+     "Que révèle la carte des densités ?",
+     "Quel outil facilite la réalisation ?"
+    ],
+    "steps": [
+     "Prépare les données.",
+     "Choisis la représentation.",
+     "Pour finir : Compose la carte."
+    ],
+    "answers": [
+     "pour garantir la fiabilité",
+     "la valeur",
+     "titre, légende, échelle, orientation, source",
+     "la diagonale des faibles densités",
+     "un logiciel de SIG"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "8d2930b430a2403738ae9a2176a410e542ad7d703856b3969ee0acec391feb06",
+ "source": "https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/sciences-humaines-et-sociales-SHS/licence-geographie-et-amenagement-LGEAM1L_601.html",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Géographie et aménagement, L3 (semestres 5 et 6) : géopolitique, géographie sociale et culturelle, aménagement et projet de territoire, méthodes de recherche et de terrain, préparation aux métiers de l’enseignement",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Licence Géographie · Licence L3",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Géopolitique et territoires",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l01",
+    "eu-year-fr-advanced-uni-ba-3-l02",
+    "eu-year-fr-advanced-uni-ba-3-l03",
+    "eu-year-fr-advanced-uni-ba-3-l04",
+    "eu-year-fr-advanced-uni-ba-3-l05",
+    "eu-year-fr-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Géographie sociale et culturelle",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l07",
+    "eu-year-fr-advanced-uni-ba-3-l08",
+    "eu-year-fr-advanced-uni-ba-3-l09",
+    "eu-year-fr-advanced-uni-ba-3-l10",
+    "eu-year-fr-advanced-uni-ba-3-l11",
+    "eu-year-fr-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Aménagement et projet de territoire",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l13",
+    "eu-year-fr-advanced-uni-ba-3-l14",
+    "eu-year-fr-advanced-uni-ba-3-l15",
+    "eu-year-fr-advanced-uni-ba-3-l16",
+    "eu-year-fr-advanced-uni-ba-3-l17",
+    "eu-year-fr-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Recherche, terrain et enseignement",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l19",
+    "eu-year-fr-advanced-uni-ba-3-l20",
+    "eu-year-fr-advanced-uni-ba-3-l21",
+    "eu-year-fr-advanced-uni-ba-3-l22",
+    "eu-year-fr-advanced-uni-ba-3-l23",
+    "eu-year-fr-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-3-l01": {
+   "fr": {
+    "title": "La géopolitique : définitions et approches",
+    "theory": "La géopolitique étudie les rivalités de pouvoir sur des territoires. Yves Lacoste, fondateur de la revue Hérodote (1976), la définit comme l’analyse des rivalités de pouvoirs et d’influence sur des territoires, à toutes les échelles. Elle prend en compte les représentations des acteurs, qui justifient leurs revendications.",
+    "sample": "Le livre d’Yves Lacoste, La géographie, ça sert d’abord à faire la guerre (1976), relance la géopolitique en France.",
+    "worked": "Il montre que le savoir géographique est un outil de pouvoir, utilisé par les États et les armées.",
+    "exercises": [
+     "Définis la géopolitique.",
+     "Qui est Yves Lacoste ?",
+     "Qu’est-ce que la revue Hérodote ?",
+     "Pourquoi les représentations sont-elles importantes ?",
+     "Explique le titre du livre de Lacoste."
+    ],
+    "test": [
+     "En quelle année est fondée la revue Hérodote ?",
+     "Quel géographe la fonde ?",
+     "Quel est le titre de son livre de 1976 ?",
+     "À quelles échelles s’applique la géopolitique ?",
+     "Comment appelle-t-on les idées que les acteurs se font d’un territoire ?"
+    ],
+    "steps": [
+     "Définis la discipline.",
+     "Ensuite : Présente un auteur.",
+     "Explique la place des représentations."
+    ],
+    "answers": [
+     "1976",
+     "Yves Lacoste",
+     "La géographie, ça sert d’abord à faire la guerre",
+     "à toutes les échelles",
+     "des représentations"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l02": {
+   "fr": {
+    "title": "Les frontières : lignes, espaces et dispositifs",
+    "theory": "La frontière est une limite politique qui sépare des souverainetés. Elle peut être une ligne (tracé), une zone (marche, espace frontalier) ou un dispositif de contrôle (murs, technologies). Michel Foucher a montré que la plupart des frontières actuelles ont moins d’un siècle. Les frontières se ferment (murs) autant qu’elles s’ouvrent.",
+    "sample": "On compte aujourd’hui plus de 70 murs frontaliers dans le monde, contre une quinzaine en 1989.",
+    "worked": "Cette multiplication contredit l’idée d’un monde sans frontières associée à la mondialisation.",
+    "exercises": [
+     "Définis la frontière.",
+     "Distingue ligne, zone et dispositif.",
+     "Quel apport de Michel Foucher ?",
+     "Pourquoi les murs se multiplient-ils ?",
+     "Discute l’idée d’un monde sans frontières."
+    ],
+    "test": [
+     "Combien de murs frontaliers aujourd’hui ?",
+     "Combien en 1989 ?",
+     "Quel géographe a étudié les frontières mondiales ?",
+     "Quel mur sépare les États-Unis du Mexique ?",
+     "Quel mur est tombé en 1989 ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Analyse son évolution.",
+     "Discute une idée reçue."
+    ],
+    "answers": [
+     "plus de 70",
+     "une quinzaine",
+     "Michel Foucher",
+     "le mur frontalier américano-mexicain",
+     "le mur de Berlin"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l03": {
+   "fr": {
+    "title": "Les conflits territoriaux et les ressources",
+    "theory": "De nombreux conflits portent sur des territoires et des ressources : eau (Nil, Tigre-Euphrate), hydrocarbures (Arctique, Méditerranée orientale), minerais (Est de la RDC), terres. Les ressources ne causent pas mécaniquement les conflits, mais elles les alimentent et les financent.",
+    "sample": "Dans l’Est de la RDC, des groupes armés contrôlent des mines de coltan et d’or.",
+    "worked": "Ces minerais, utilisés dans l’électronique, financent un conflit qui a fait des millions de victimes.",
+    "exercises": [
+     "Cite quatre ressources source de conflits.",
+     "Pourquoi les ressources alimentent-elles les conflits ?",
+     "Analyse le conflit de l’Est de la RDC.",
+     "Quels enjeux en Arctique ?",
+     "Les ressources causent-elles mécaniquement les conflits ?"
+    ],
+    "test": [
+     "Quel minerai est exploité dans l’Est de la RDC ?",
+     "Dans quelle industrie est-il utilisé ?",
+     "Quels fleuves sont disputés au Moyen-Orient ?",
+     "Quelle région polaire suscite des convoitises ?",
+     "Quelle mer recèle des gisements de gaz disputés ?"
+    ],
+    "steps": [
+     "Identifie les ressources.",
+     "Ensuite : Analyse un conflit.",
+     "Discute les causalités."
+    ],
+    "answers": [
+     "le coltan",
+     "l’électronique",
+     "le Tigre et l’Euphrate",
+     "l’Arctique",
+     "la Méditerranée orientale"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l04": {
+   "fr": {
+    "title": "Étude de cas : la guerre en Ukraine",
+    "theory": "La guerre déclenchée par la Russie contre l’Ukraine en février 2022 (après l’annexion de la Crimée en 2014) est le plus grand conflit en Europe depuis 1945. Elle a des dimensions territoriales (Donbass, Crimée, mer Noire), énergétiques (gaz russe), alimentaires (exportations de céréales) et géopolitiques (élargissement de l’OTAN à la Finlande et à la Suède).",
+    "sample": "L’Ukraine était avant la guerre l’un des premiers exportateurs mondiaux de blé et de maïs, par les ports de la mer Noire.",
+    "worked": "Le blocus des ports a fait flamber les prix alimentaires et menacé la sécurité alimentaire de pays importateurs.",
+    "exercises": [
+     "Présente le conflit.",
+     "Quelles régions sont disputées ?",
+     "Quelle dimension énergétique ?",
+     "Quelle dimension alimentaire ?",
+     "Quels effets sur l’OTAN ?"
+    ],
+    "test": [
+     "En quelle année la Russie annexe-t-elle la Crimée ?",
+     "Quand commence l’invasion à grande échelle ?",
+     "Quels pays ont rejoint l’OTAN ensuite ?",
+     "Par quelle mer l’Ukraine exporte-t-elle ses céréales ?",
+     "Quelle région de l’Est de l’Ukraine est disputée ?"
+    ],
+    "steps": [
+     "Présente le conflit.",
+     "Analyse ses dimensions.",
+     "Pour finir : Évalue ses effets."
+    ],
+    "answers": [
+     "2014",
+     "février 2022",
+     "la Finlande et la Suède",
+     "la mer Noire",
+     "le Donbass"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l05": {
+   "fr": {
+    "title": "Puissances et recompositions du monde",
+    "theory": "Le monde est multipolaire : les États-Unis restent la première puissance, la Chine s’affirme comme rivale, l’UE est une puissance économique et normative, la Russie une puissance militaire. Les BRICS élargis (2024) et le « Sud global » contestent l’ordre occidental. La puissance combine hard power, soft power et smart power.",
+    "sample": "Les BRICS se sont élargis en 2024 à l’Égypte, l’Éthiopie, l’Iran et les Émirats arabes unis.",
+    "worked": "Cet élargissement traduit la volonté des pays émergents de peser davantage dans la gouvernance mondiale.",
+    "exercises": [
+     "Pourquoi le monde est-il multipolaire ?",
+     "Distingue hard power et soft power.",
+     "Qu’est-ce que le smart power ?",
+     "Qu’est-ce que le Sud global ?",
+     "Analyse l’élargissement des BRICS."
+    ],
+    "test": [
+     "En quelle année les BRICS s’élargissent-ils ?",
+     "Quel pays du Golfe les rejoint ?",
+     "Quel politologue américain a théorisé le soft power ?",
+     "Quelle est la première puissance mondiale ?",
+     "Quel pays africain d’Afrique de l’Est rejoint les BRICS ?"
+    ],
+    "steps": [
+     "Décris la multipolarité.",
+     "Définis la puissance.",
+     "Analyse une recomposition."
+    ],
+    "answers": [
+     "2024",
+     "les Émirats arabes unis",
+     "Joseph Nye",
+     "les États-Unis",
+     "l’Éthiopie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l06": {
+   "fr": {
+    "title": "Méthode : réaliser une carte géopolitique",
+    "theory": "Une carte géopolitique représente les acteurs, leurs revendications, les territoires disputés, les lignes de front, les flux (réfugiés, armes) et les alliances. Elle exige de croiser les sources et de prendre conscience des représentations : une même zone peut être nommée différemment selon les acteurs.",
+    "sample": "La carte d’une mer disputée indique les revendications concurrentes par des traits de couleurs différentes.",
+    "worked": "Leur superposition montre les zones de chevauchement, foyers potentiels de tensions.",
+    "exercises": [
+     "Identifie les acteurs du conflit.",
+     "Représente les revendications.",
+     "Localise les zones disputées.",
+     "Représente les flux.",
+     "Croise les sources."
+    ],
+    "test": [
+     "Comment représenter des revendications concurrentes ?",
+     "Pourquoi croiser les sources ?",
+     "Que montre la superposition des revendications ?",
+     "Les toponymes peuvent-ils varier selon les acteurs ?",
+     "Comment représenter des réfugiés ?"
+    ],
+    "steps": [
+     "Identifie les acteurs.",
+     "Choisis les figurés.",
+     "Pour finir : Croise les sources."
+    ],
+    "answers": [
+     "par des traits de couleurs différentes",
+     "pour éviter un point de vue partial",
+     "les zones de chevauchement",
+     "oui",
+     "par des flèches"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l07": {
+   "fr": {
+    "title": "La géographie sociale : espaces et inégalités",
+    "theory": "La géographie sociale étudie les rapports entre sociétés et espaces, en particulier les inégalités. Elle analyse la ségrégation (séparation des groupes sociaux), la gentrification, la relégation. Les concepts de justice spatiale (Edward Soja) et de droit à la ville (Henri Lefebvre, 1968) interrogent l’accès équitable aux ressources urbaines.",
+    "sample": "Henri Lefebvre publie Le Droit à la ville en 1968, revendiquant l’accès de tous aux centres et aux services urbains.",
+    "worked": "Ce concept inspire aujourd’hui les mouvements contre l’exclusion et la gentrification.",
+    "exercises": [
+     "Définis la géographie sociale.",
+     "Qu’est-ce que la ségrégation ?",
+     "Qu’est-ce que la justice spatiale ?",
+     "Qu’est-ce que le droit à la ville ?",
+     "Qu’est-ce que la relégation ?"
+    ],
+    "test": [
+     "Qui écrit Le Droit à la ville ?",
+     "En quelle année ?",
+     "Quel géographe américain parle de justice spatiale ?",
+     "Comment appelle-t-on l’embourgeoisement d’un quartier ?",
+     "Comment appelle-t-on la mise à l’écart de populations pauvres ?"
+    ],
+    "steps": [
+     "Définis la discipline.",
+     "Présente les concepts.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Henri Lefebvre",
+     "1968",
+     "Edward Soja",
+     "la gentrification",
+     "la relégation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l08": {
+   "fr": {
+    "title": "La gentrification et ses effets",
+    "theory": "La gentrification est l’arrivée de populations aisées dans un quartier populaire, qui entraîne rénovation, hausse des prix et départ des habitants modestes. Le terme est forgé par Ruth Glass à Londres en 1964. Elle est favorisée par les politiques urbaines, les locations touristiques et l’attractivité des centres.",
+    "sample": "À Paris, le quartier de Belleville s’est fortement gentrifié depuis les années 1990.",
+    "worked": "Les prix immobiliers ont augmenté et les commerces ont changé, transformant la population du quartier.",
+    "exercises": [
+     "Définis la gentrification.",
+     "Qui forge ce terme ?",
+     "Quels sont ses effets ?",
+     "Quels facteurs la favorisent ?",
+     "Analyse l’exemple de Belleville."
+    ],
+    "test": [
+     "Quelle sociologue forge le terme de gentrification ?",
+     "En quelle année le terme apparaît-il ?",
+     "Dans quelle ville ?",
+     "Quel quartier parisien s’est gentrifié ?",
+     "Depuis quelle décennie ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Identifie ses effets.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Ruth Glass",
+     "1964",
+     "à Londres",
+     "Belleville",
+     "les années 1990"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l09": {
+   "fr": {
+    "title": "La géographie culturelle : représentations et identités",
+    "theory": "La géographie culturelle, développée en France par Paul Claval, étudie la dimension culturelle des espaces : paysages, langues, religions, patrimoines, représentations. Elle s’intéresse aux identités territoriales et au sentiment d’appartenance. Le paysage est à la fois une réalité matérielle et une construction culturelle.",
+    "sample": "Le Val de Loire est inscrit au patrimoine mondial de l’UNESCO en 2000 comme paysage culturel.",
+    "worked": "Cette inscription reconnaît la combinaison de châteaux, de villes et de vignobles façonnés par l’histoire.",
+    "exercises": [
+     "Définis la géographie culturelle.",
+     "Qui est Paul Claval ?",
+     "Qu’est-ce qu’une identité territoriale ?",
+     "Pourquoi le paysage est-il une construction culturelle ?",
+     "Analyse l’exemple du Val de Loire."
+    ],
+    "test": [
+     "Quel géographe développe la géographie culturelle en France ?",
+     "En quelle année le Val de Loire est-il inscrit à l’UNESCO ?",
+     "Comme quel type de bien est-il inscrit ?",
+     "Quels monuments caractérisent ce paysage ?",
+     "Quelle organisation gère le patrimoine mondial ?"
+    ],
+    "steps": [
+     "Définis la discipline.",
+     "Présente ses objets.",
+     "Pour finir : Analyse un paysage."
+    ],
+    "answers": [
+     "Paul Claval",
+     "2000",
+     "un paysage culturel",
+     "les châteaux",
+     "l’UNESCO"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l10": {
+   "fr": {
+    "title": "Le patrimoine et la mise en tourisme",
+    "theory": "La patrimonialisation est le processus par lequel un objet, un lieu ou une pratique devient patrimoine. Elle s’accompagne souvent d’une mise en tourisme, source de revenus mais aussi de risques (muséification, surtourisme, conflits). Le patrimoine immatériel (savoir-faire, fêtes) est reconnu par l’UNESCO depuis 2003.",
+    "sample": "Le Mont-Saint-Michel reçoit environ 2,5 millions de visiteurs par an pour une trentaine d’habitants permanents.",
+    "worked": "Les aménagements (pont-passerelle, parkings éloignés) ont cherché à concilier préservation et accueil touristique.",
+    "exercises": [
+     "Définis la patrimonialisation.",
+     "Qu’est-ce que la mise en tourisme ?",
+     "Qu’est-ce que la muséification ?",
+     "Qu’est-ce que le patrimoine immatériel ?",
+     "Analyse l’exemple du Mont-Saint-Michel."
+    ],
+    "test": [
+     "Combien de visiteurs reçoit le Mont-Saint-Michel ?",
+     "Combien d’habitants permanents ?",
+     "Depuis quelle année l’UNESCO reconnaît-elle le patrimoine immatériel ?",
+     "Quel aménagement relie le Mont au continent ?",
+     "Comment appelle-t-on la transformation d’un lieu en musée figé ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Ensuite : Analyse les effets.",
+     "Pour finir : Étudie un exemple."
+    ],
+    "answers": [
+     "environ 2,5 millions",
+     "une trentaine",
+     "2003",
+     "un pont-passerelle",
+     "la muséification"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l11": {
+   "fr": {
+    "title": "Le genre et l’espace",
+    "theory": "La géographie du genre étudie comment les espaces sont vécus différemment selon le genre. Les femmes et les hommes n’ont pas les mêmes pratiques de mobilité ni le même sentiment de sécurité dans l’espace public. Les aménagements urbains (éclairage, équipements sportifs, transports) peuvent renforcer ou réduire ces inégalités.",
+    "sample": "Des études montrent que les cours d’école et les city-stades sont majoritairement occupés par les garçons.",
+    "worked": "Des villes comme Vienne ou Bordeaux ont adopté des démarches d’urbanisme inclusif pour rééquilibrer l’usage des espaces.",
+    "exercises": [
+     "Définis la géographie du genre.",
+     "Comment les mobilités diffèrent-elles selon le genre ?",
+     "Pourquoi le sentiment de sécurité varie-t-il ?",
+     "Comment les aménagements influencent-ils les inégalités ?",
+     "Qu’est-ce que l’urbanisme inclusif ?"
+    ],
+    "test": [
+     "Quelle capitale européenne est pionnière de l’urbanisme sensible au genre ?",
+     "Quels équipements sportifs sont surtout occupés par les garçons ?",
+     "Quel aménagement améliore le sentiment de sécurité la nuit ?",
+     "Les pratiques de mobilité diffèrent-elles selon le genre ?",
+     "Quelle ville française pratique l’urbanisme inclusif ?"
+    ],
+    "steps": [
+     "D’abord : Définis l’approche.",
+     "Identifie les inégalités.",
+     "Présente des solutions."
+    ],
+    "answers": [
+     "Vienne",
+     "les city-stades",
+     "l’éclairage",
+     "oui",
+     "Bordeaux"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l12": {
+   "fr": {
+    "title": "Méthode : l’enquête par questionnaire et entretien",
+    "theory": "L’enquête permet de recueillir des données sur les pratiques et les représentations. Le questionnaire, standardisé, s’adresse à un échantillon représentatif et permet un traitement statistique. L’entretien semi-directif, guidé par une grille de thèmes, recueille des discours approfondis. Il faut respecter l’anonymat et le consentement des enquêtés.",
+    "sample": "Pour étudier les mobilités des étudiants, on combine 200 questionnaires et 10 entretiens approfondis.",
+    "worked": "Le questionnaire mesure les pratiques ; les entretiens expliquent les choix et les contraintes.",
+    "exercises": [
+     "Distingue questionnaire et entretien.",
+     "Qu’est-ce qu’un échantillon représentatif ?",
+     "Qu’est-ce qu’un entretien semi-directif ?",
+     "Construis une grille d’entretien.",
+     "Quelles règles éthiques respecter ?"
+    ],
+    "test": [
+     "Quel outil permet un traitement statistique ?",
+     "Quel type d’entretien utilise une grille de thèmes ?",
+     "Que faut-il garantir aux enquêtés ?",
+     "Pourquoi combiner questionnaires et entretiens ?",
+     "Qu’est-ce qu’un enquêté ?"
+    ],
+    "steps": [
+     "D’abord : Choisis la méthode.",
+     "Ensuite : Construis l’outil.",
+     "Pour finir : Respecte l’éthique."
+    ],
+    "answers": [
+     "le questionnaire",
+     "l’entretien semi-directif",
+     "l’anonymat et le consentement",
+     "pour mesurer et expliquer",
+     "la personne interrogée"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l13": {
+   "fr": {
+    "title": "Le projet de territoire et la gouvernance",
+    "theory": "Le projet de territoire est une démarche collective qui définit une stratégie de développement pour un territoire (intercommunalité, pays, parc). Il associe élus, techniciens, acteurs économiques, associations et habitants. La gouvernance territoriale désigne la coordination de ces acteurs multiples, au-delà du seul pouvoir des élus.",
+    "sample": "Les parcs naturels régionaux élaborent une charte de 15 ans, véritable projet de territoire.",
+    "worked": "Cette charte associe protection du patrimoine et développement économique, validée par toutes les communes adhérentes.",
+    "exercises": [
+     "Définis le projet de territoire.",
+     "Quels acteurs y participent ?",
+     "Qu’est-ce que la gouvernance territoriale ?",
+     "Qu’est-ce qu’une charte de parc ?",
+     "Pourquoi impliquer les habitants ?"
+    ],
+    "test": [
+     "Quelle durée a une charte de parc naturel régional ?",
+     "Qui valide la charte ?",
+     "Comment appelle-t-on la coordination d’acteurs multiples ?",
+     "Quel document définit la stratégie d’un parc ?",
+     "Les associations participent-elles au projet ?"
+    ],
+    "steps": [
+     "Définis la démarche.",
+     "Identifie les acteurs.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "15 ans",
+     "les communes adhérentes",
+     "la gouvernance territoriale",
+     "la charte",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l14": {
+   "fr": {
+    "title": "Les transports et l’aménagement",
+    "theory": "Les transports structurent les territoires : ils créent des effets de réseau, d’accessibilité, mais aussi d’effets tunnel (des territoires traversés sans desserte). Les grandes infrastructures (LGV, autoroutes, aéroports) font l’objet de débats publics. La mobilité durable privilégie les transports collectifs, le vélo et l’intermodalité.",
+    "sample": "La ligne à grande vitesse Paris-Bordeaux (2017) met Bordeaux à 2 h 04 de Paris.",
+    "worked": "Elle a accéléré l’attractivité de Bordeaux, mais aussi la hausse des prix immobiliers dans la métropole.",
+    "exercises": [
+     "Comment les transports structurent-ils les territoires ?",
+     "Qu’est-ce que l’effet tunnel ?",
+     "Qu’est-ce que l’intermodalité ?",
+     "Pourquoi les grandes infrastructures font-elles débat ?",
+     "Analyse les effets de la LGV Bordeaux."
+    ],
+    "test": [
+     "En quelle année ouvre la LGV Paris-Bordeaux ?",
+     "Quel temps de trajet entre Paris et Bordeaux ?",
+     "Comment appelle-t-on un territoire traversé sans desserte ?",
+     "Comment appelle-t-on la combinaison de plusieurs modes de transport ?",
+     "Quelle instance organise les débats publics ?"
+    ],
+    "steps": [
+     "D’abord : Analyse les effets.",
+     "Présente les débats.",
+     "Propose une mobilité durable."
+    ],
+    "answers": [
+     "2017",
+     "2 h 04",
+     "l’effet tunnel",
+     "l’intermodalité",
+     "la Commission nationale du débat public"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l15": {
+   "fr": {
+    "title": "Le développement local et l’économie des territoires",
+    "theory": "Le développement local mise sur les ressources propres d’un territoire : savoir-faire, patrimoine, produits de qualité, acteurs locaux. Les labels (AOP, IGP), l’économie sociale et solidaire, les circuits courts et les tiers-lieux participent à ce développement. Il s’oppose à un développement imposé d’en haut.",
+    "sample": "L’AOP comté, dans le Jura, fait vivre environ 2 500 exploitations et des fruitières coopératives.",
+    "worked": "Ce label ancre la production dans le territoire et assure des revenus élevés aux producteurs.",
+    "exercises": [
+     "Définis le développement local.",
+     "Qu’est-ce qu’une AOP ?",
+     "Qu’est-ce que l’économie sociale et solidaire ?",
+     "Qu’est-ce qu’un tiers-lieu ?",
+     "Analyse l’exemple du comté."
+    ],
+    "test": [
+     "Combien d’exploitations fait vivre l’AOP comté ?",
+     "Comment appelle-t-on une coopérative fromagère jurassienne ?",
+     "Que signifie AOP ?",
+     "Que signifie IGP ?",
+     "Dans quel massif est produit le comté ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Identifie les outils.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "environ 2 500",
+     "une fruitière",
+     "appellation d’origine protégée",
+     "indication géographique protégée",
+     "le Jura"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l16": {
+   "fr": {
+    "title": "L’aménagement des littoraux face au recul du trait de côte",
+    "theory": "Les littoraux concentrent populations et activités, mais reculent sous l’effet de l’érosion et de la montée des eaux. Les stratégies sont la défense lourde (digues, enrochements), la défense douce (rechargement en sable, dunes) et la relocalisation des biens et activités. La loi Climat et résilience (2021) impose une cartographie du recul à 30 et 100 ans.",
+    "sample": "À Soulac-sur-Mer (Gironde), l’immeuble Le Signal, menacé par l’érosion, a été évacué en 2014 puis démoli en 2023.",
+    "worked": "Il est devenu le symbole du recul du trait de côte et de la nécessité de relocaliser.",
+    "exercises": [
+     "Pourquoi les littoraux reculent-ils ?",
+     "Distingue défense lourde et défense douce.",
+     "Qu’est-ce que la relocalisation ?",
+     "Que prévoit la loi de 2021 pour les littoraux ?",
+     "Analyse le cas du Signal."
+    ],
+    "test": [
+     "Dans quelle commune se trouvait l’immeuble Le Signal ?",
+     "En quelle année a-t-il été évacué ?",
+     "En quelle année a-t-il été démoli ?",
+     "À quels horizons doit-on cartographier le recul ?",
+     "Comment appelle-t-on l’ajout de sable sur une plage ?"
+    ],
+    "steps": [
+     "Explique le phénomène.",
+     "Compare les stratégies.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Soulac-sur-Mer",
+     "2014",
+     "2023",
+     "30 et 100 ans",
+     "le rechargement"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l17": {
+   "fr": {
+    "title": "La transition écologique des territoires",
+    "theory": "La transition écologique transforme les territoires : production d’énergies renouvelables (parcs éoliens en mer, méthanisation), rénovation énergétique des bâtiments, mobilités décarbonées, agroécologie, économie circulaire. Les collectivités élaborent des plans climat-air-énergie territoriaux (PCAET). La transition doit être juste socialement.",
+    "sample": "Le parc éolien en mer de Saint-Nazaire, mis en service en 2022, est le premier parc commercial français, avec 80 éoliennes.",
+    "worked": "Il illustre l’essor des énergies marines renouvelables et les débats avec les pêcheurs et les riverains.",
+    "exercises": [
+     "Cite cinq dimensions de la transition écologique.",
+     "Qu’est-ce qu’un PCAET ?",
+     "Qu’est-ce que l’économie circulaire ?",
+     "Pourquoi la transition doit-elle être juste ?",
+     "Analyse le parc éolien de Saint-Nazaire."
+    ],
+    "test": [
+     "En quelle année le parc éolien de Saint-Nazaire est-il mis en service ?",
+     "Combien d’éoliennes compte-t-il ?",
+     "Que signifie PCAET ?",
+     "Quels acteurs s’opposent parfois aux éoliennes en mer ?",
+     "Quelle agriculture s’inspire des écosystèmes ?"
+    ],
+    "steps": [
+     "Identifie les dimensions.",
+     "Présente les outils.",
+     "Pour finir : Analyse un projet."
+    ],
+    "answers": [
+     "2022",
+     "80",
+     "plan climat-air-énergie territorial",
+     "les pêcheurs",
+     "l’agroécologie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l18": {
+   "fr": {
+    "title": "Méthode : élaborer un projet d’aménagement",
+    "theory": "Un projet d’aménagement suit plusieurs étapes : diagnostic, définition des enjeux, scénarios, concertation, choix d’un parti d’aménagement, programmation (coûts, calendrier, acteurs), évaluation. Il se présente par une note de synthèse et des documents graphiques (plans, croquis d’aménagement).",
+    "sample": "Projet de réaménagement d’une friche industrielle en écoquartier : logements, parc, équipements, mobilités douces.",
+    "worked": "Les scénarios comparés et la concertation permettent de choisir le projet le plus adapté aux attentes locales.",
+    "exercises": [
+     "Liste les étapes d’un projet.",
+     "Rédige un diagnostic.",
+     "Propose deux scénarios.",
+     "Organise une concertation.",
+     "Présente un plan d’aménagement."
+    ],
+    "test": [
+     "Quelle étape précède la définition des enjeux ?",
+     "Pourquoi proposer plusieurs scénarios ?",
+     "Qu’est-ce que la programmation ?",
+     "Quels documents accompagnent le projet ?",
+     "Pourquoi évaluer le projet ?"
+    ],
+    "steps": [
+     "Établis le diagnostic.",
+     "Compare les scénarios.",
+     "Programme et évalue."
+    ],
+    "answers": [
+     "le diagnostic",
+     "pour comparer les options",
+     "la définition des coûts, du calendrier et des acteurs",
+     "une note de synthèse et des plans",
+     "pour mesurer ses effets"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l19": {
+   "fr": {
+    "title": "La démarche de recherche en géographie",
+    "theory": "La recherche en géographie part d’une question, formule des hypothèses, choisit un terrain et des méthodes (quantitatives, qualitatives, cartographiques), collecte et analyse des données, puis discute les résultats au regard de la littérature scientifique. L’état de l’art situe le travail dans les recherches existantes.",
+    "sample": "Question de recherche : « Le télétravail transforme-t-il l’attractivité résidentielle des villes moyennes ? »",
+    "worked": "Hypothèse : l’essor du télétravail renforce l’installation de cadres dans les villes moyennes proches des métropoles.",
+    "exercises": [
+     "Formule une question de recherche.",
+     "Énonce une hypothèse.",
+     "Choisis des méthodes.",
+     "Qu’est-ce qu’un état de l’art ?",
+     "Comment discuter des résultats ?"
+    ],
+    "test": [
+     "Par quoi commence une recherche ?",
+     "Qu’est-ce qu’une hypothèse ?",
+     "Quelles sont les trois grandes familles de méthodes ?",
+     "Qu’est-ce qu’un terrain ?",
+     "Où situe-t-on son travail ?"
+    ],
+    "steps": [
+     "Formule la question.",
+     "Choisis les méthodes.",
+     "Discute les résultats."
+    ],
+    "answers": [
+     "par une question",
+     "une réponse provisoire à vérifier",
+     "quantitatives, qualitatives, cartographiques",
+     "le lieu étudié",
+     "dans l’état de l’art"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l20": {
+   "fr": {
+    "title": "Le terrain en géographie",
+    "theory": "Le terrain est un élément central de la géographie : observation directe, relevés, photographies, croquis de terrain, entretiens. Il permet de confronter les données à la réalité et de comprendre les acteurs. Le chercheur doit réfléchir à sa position (réflexivité) et à son impact sur les personnes rencontrées.",
+    "sample": "Lors d’une sortie dans un quartier en rénovation, on réalise des croquis, des photos et des entretiens avec des habitants.",
+    "worked": "Ces observations révèlent des réalités invisibles dans les statistiques, comme le vécu des habitants.",
+    "exercises": [
+     "Pourquoi le terrain est-il central ?",
+     "Cite cinq outils de terrain.",
+     "Qu’est-ce qu’un croquis de terrain ?",
+     "Qu’est-ce que la réflexivité ?",
+     "Que révèle le terrain par rapport aux statistiques ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la réflexion du chercheur sur sa position ?",
+     "Quel outil graphique utilise-t-on sur le terrain ?",
+     "Le terrain permet-il de rencontrer les acteurs ?",
+     "Que révèle le terrain que les statistiques ignorent ?",
+     "Faut-il prendre des photographies ?"
+    ],
+    "steps": [
+     "D’abord : Prépare le terrain.",
+     "Collecte les données.",
+     "Analyse avec réflexivité."
+    ],
+    "answers": [
+     "la réflexivité",
+     "le croquis de terrain",
+     "oui",
+     "le vécu des habitants",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l21": {
+   "fr": {
+    "title": "Le mémoire et l’écrit scientifique",
+    "theory": "Le mémoire de recherche présente une introduction (problématique, hypothèses), un état de l’art, une méthodologie, des résultats illustrés (cartes, graphiques, tableaux) et une discussion, puis une conclusion et une bibliographie. L’écrit scientifique exige rigueur, clarté et citation systématique des sources.",
+    "sample": "Un mémoire de L3 compte souvent 30 à 50 pages, avec cartes originales et annexes (questionnaires, entretiens).",
+    "worked": "Sa structure suit la démarche de recherche : de la question aux résultats et à leur discussion.",
+    "exercises": [
+     "Liste les parties d’un mémoire.",
+     "Que contient l’introduction ?",
+     "Qu’est-ce que la méthodologie ?",
+     "Comment illustrer les résultats ?",
+     "Pourquoi citer ses sources ?"
+    ],
+    "test": [
+     "Combien de pages compte souvent un mémoire de L3 ?",
+     "Où place-t-on questionnaires et entretiens ?",
+     "Quelle partie confronte résultats et littérature ?",
+     "Que contient la bibliographie ?",
+     "Quelles qualités exige l’écrit scientifique ?"
+    ],
+    "steps": [
+     "Structure le mémoire.",
+     "Illustre les résultats.",
+     "Rédige avec rigueur."
+    ],
+    "answers": [
+     "30 à 50 pages",
+     "en annexes",
+     "la discussion",
+     "les références des sources utilisées",
+     "rigueur et clarté"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l22": {
+   "fr": {
+    "title": "Enseigner la géographie",
+    "theory": "L’enseignement de la géographie, de l’école au lycée, vise à comprendre le monde, à se repérer dans l’espace et à former des citoyens. Il mobilise des démarches (étude de cas, changement d’échelle), des outils (cartes, croquis, numérique) et des compétences (raisonner, analyser un document, pratiquer différents langages). Les concours (CAPES, agrégation) recrutent les enseignants.",
+    "sample": "Au collège, l’étude de cas part d’un exemple précis (une ville, un territoire) avant une mise en perspective à l’échelle mondiale.",
+    "worked": "Cette démarche inductive aide les élèves à généraliser à partir du concret.",
+    "exercises": [
+     "Quels sont les objectifs de l’enseignement de la géographie ?",
+     "Qu’est-ce qu’une étude de cas ?",
+     "Qu’est-ce qu’une mise en perspective ?",
+     "Cite trois compétences travaillées.",
+     "Quels concours recrutent les enseignants ?"
+    ],
+    "test": [
+     "Quel concours recrute les professeurs du secondaire ?",
+     "Quel concours plus sélectif existe aussi ?",
+     "Quelle démarche part d’un exemple précis ?",
+     "Comment appelle-t-on une démarche du particulier au général ?",
+     "Quel outil graphique est travaillé en classe ?"
+    ],
+    "steps": [
+     "Présente les objectifs.",
+     "Décris les démarches.",
+     "Identifie les compétences."
+    ],
+    "answers": [
+     "le CAPES",
+     "l’agrégation",
+     "l’étude de cas",
+     "une démarche inductive",
+     "le croquis"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l23": {
+   "fr": {
+    "title": "Les métiers de la géographie et de l’aménagement",
+    "theory": "La licence de géographie et aménagement ouvre vers des masters et des métiers variés : urbaniste, chargé de mission en collectivité, géomaticien (SIG), chargé d’études environnementales, enseignant, chercheur. Les compétences recherchées sont l’analyse territoriale, la cartographie, la gestion de projet et la concertation.",
+    "sample": "Un géomaticien conçoit et gère des bases de données géographiques pour une collectivité ou un bureau d’études.",
+    "worked": "Ce métier, en forte demande, combine compétences en géographie, informatique et statistiques.",
+    "exercises": [
+     "Cite six métiers de la géographie.",
+     "Qu’est-ce qu’un géomaticien ?",
+     "Quelles compétences sont recherchées ?",
+     "Quels masters prolongent la licence ?",
+     "Où travaille un urbaniste ?"
+    ],
+    "test": [
+     "Quel métier gère des bases de données géographiques ?",
+     "Quel métier conçoit des projets urbains ?",
+     "Quel diplôme suit la licence ?",
+     "Quelle compétence technique est très demandée ?",
+     "Un chargé de mission travaille-t-il en collectivité ?"
+    ],
+    "steps": [
+     "Identifie les métiers.",
+     "Repère les compétences.",
+     "Construis ton projet."
+    ],
+    "answers": [
+     "le géomaticien",
+     "l’urbaniste",
+     "le master",
+     "la maîtrise des SIG",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l24": {
+   "fr": {
+    "title": "Synthèse : penser l’espace pour agir",
+    "theory": "La licence de géographie forme à penser l’espace : comprendre les relations entre sociétés et milieux, analyser les inégalités, les rivalités et les dynamiques territoriales, maîtriser les outils (cartographie, SIG, enquête) et contribuer à l’aménagement. La géographie est une science sociale engagée dans les grands défis contemporains.",
+    "sample": "Les défis du XXIe siècle (climat, urbanisation, inégalités, conflits) sont tous des enjeux spatiaux.",
+    "worked": "Le géographe apporte une lecture multiscalaire indispensable pour les comprendre et agir.",
+    "exercises": [
+     "Rappelle les grands concepts de la géographie.",
+     "Cite trois outils du géographe.",
+     "Explique la lecture multiscalaire.",
+     "Cite trois défis contemporains.",
+     "Rédige une synthèse personnelle."
+    ],
+    "test": [
+     "Pourquoi la géographie est-elle une science sociale ?",
+     "Que signifie multiscalaire ?",
+     "Le climat est-il un enjeu spatial ?",
+     "Quel outil informatique utilise le géographe ?",
+     "Quelle finalité pratique a la géographie ?"
+    ],
+    "steps": [
+     "Rassemble les concepts.",
+     "Mobilise les outils.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "elle étudie les sociétés dans l’espace",
+     "qui articule plusieurs échelles",
+     "oui",
+     "le SIG",
+     "contribuer à l’aménagement"
+    ]
+   }
+  }
+ }
+}
