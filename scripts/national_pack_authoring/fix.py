@@ -14,5 +14,9 @@ for u,ls in d['UNITS']:
         pre=f if i==0 else (l_ if i==n-1 else m)
         new=pre+st
         if len(new)<20:new=new.rstrip('.')+SUF[d['META']['lang']]
-        s=s.replace("'"+st+"'","'"+new+"'",1);k+=1
+        # anchor after this lesson's last test so exercises with identical text are untouched
+        a=s.find("'"+l[0]+"'");a=s.find("'"+l[5][-1]+"'",a) if a>=0 else -1
+        j=s.find("'"+st+"'",a if a>=0 else 0)
+        if j<0:j=s.find("'"+st+"'")
+        s=s[:j]+"'"+new+"'"+s[j+len(st)+2:];k+=1
 open(p,'w').write(s);print('fixed',k)

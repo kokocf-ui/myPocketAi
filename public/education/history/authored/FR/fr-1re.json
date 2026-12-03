@@ -3,7 +3,7 @@
  "country": "FR",
  "stage": "medium",
  "grade": "1re",
- "version": "",
+ "version": "c9a9ef1cf0b2a61dff0d3ea20f07e5fe391e6c1c472a54e2a15ea9664dc5c2b5",
  "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm",
  "sourceTitle": "Programme d’histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019), partie Histoire : Nations, empires, nationalités (de 1789 aux lendemains de la Première Guerre mondiale) — L’Europe face aux révolutions ; la France dans l’Europe des nationalités (1848–1871) ; la IIIe République avant 1914 ; la Première Guerre mondiale",
  "status": "partial-original-material-independent-review-pending",
@@ -247,7 +247,7 @@
      "Décris sa composition.",
      "Repère les symboles.",
      "Interprète le message.",
-     "Pour finir : Évalue sa portée."
+     "Évalue sa portée."
     ],
     "test": [
      "Que comprend la présentation d’une œuvre ?",
