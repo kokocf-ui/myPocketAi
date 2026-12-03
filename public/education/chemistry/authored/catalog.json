@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "c4af8a1cc5f13c8ac4045b33912390f90d66f6b4a3c16d620465c3d8e65ecf5d",
+ "version": "ed61006b0ff2606bb0bc02e26da00eb2a338109018d856f213e512844b0bd345",
  "years": [
   {
    "country": "DE",
@@ -116,6 +116,45 @@
      "name": "Deutsch",
      "file": "de-13",
      "version": "5ba78c5efbf893f48864a206feda56a2842b7282d442c60ed271c566239bc8a2"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-1",
+     "version": "ef9345632d3c12850553f094f06941ebe80d88a61050f90f5780b37f9007980b"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-2",
+     "version": "581de25d4d89de511a31ed94d40841155e946e15eaba95288092677308082759"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-3",
+     "version": "ec1529347d88f59ec07bf385e45de0dd6d9af9cbabf7a3ab6b7c4b0e17b898c4"
     }
    ]
   },
